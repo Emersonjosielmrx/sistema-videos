@@ -3,11 +3,11 @@
  "mb_dia": 300,
  "aceitar_igual_casa": false,
  "estado": {
-  "atualizado": "2026-11-28T15:59:00",
+  "atualizado": "2026-11-28T19:59:00",
   "celular_alcancavel": true,
   "tunel": false,
   "ip": null,
-  "ip_casa": "191.36.137.38",
+  "ip_casa": null,
   "igual_casa": false,
   "operadora": "Alternativa Telecom",
   "movel": false,

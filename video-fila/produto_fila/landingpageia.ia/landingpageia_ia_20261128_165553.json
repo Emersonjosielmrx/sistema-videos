@@ -1,0 +1,154 @@
+{
+ "conta": "landingpageia.ia",
+ "produto": "landing_page",
+ "marca": "Landing Page e Comunicação",
+ "titulo": "Página de vendas pronta e vídeo demo para seu negócio",
+ "legenda": "Chega de áudio longo e PDF confuso para explicar o que você vende. Uma página de vendas pronta e um vídeo de demonstração apresentam seu produto com clareza. Link no perfil.\n\n👉 Chame no direct • link no perfil",
+ "roteiro": {
+  "gancho_tela": "Sua página de vendas já está pronta?",
+  "pergunta_cliente": "Cansado de explicar seu produto por áudio e PDF para cada cliente?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Eu mandava áudios longos e PDFs confusos, e o cliente nunca entendia o que eu vendia de primeira.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "standing in a tidy, well lit modern office of a small Brazilian business, clean desk, soft natural light",
+    "real_tema": "",
+    "destaques": [
+     "áudios longos",
+     "PDFs confusos"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_landingpageia.ia_20261128_165624_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "Hoje tenho uma landing page pronta e um vídeo demo que apresentam tudo com clareza.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "standing in a tidy, well lit modern office of a small Brazilian business, clean desk, soft natural light",
+    "real_tema": "",
+    "destaques": [
+     "landing page pronta",
+     "vídeo demo"
+    ],
+    "conversa": [
+     {
+      "de": "cliente",
+      "texto": "Como fica a apresentação do meu negócio?"
+     },
+     {
+      "de": "empresa",
+      "texto": "Você recebe uma página de vendas pronta e um vídeo de demonstração."
+     },
+     {
+      "de": "cliente",
+      "texto": "E o cliente entende tudo logo de cara?"
+     },
+     {
+      "de": "empresa",
+      "texto": "Sim, a página e o vídeo apresentam seu produto com clareza."
+     }
+    ],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_landingpageia.ia_20261128_165624_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_landingpageia.ia_20261128_165624_1.png"
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Agora o cliente chega entendendo tudo de primeira, e a visita tem mais chance de virar cliente.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "standing at a tidy, well lit reception counter of a small Brazilian business, clean and organized",
+    "real_tema": "",
+    "destaques": [
+     "entendendo tudo",
+     "virar cliente"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_landingpageia.ia_20261128_165624_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_landingpageia.ia_20261128_165624_1.png"
+   }
+  ],
+  "legenda": "Chega de áudio longo e PDF confuso para explicar o que você vende. Uma página de vendas pronta e um vídeo de demonstração apresentam seu produto com clareza. Link no perfil.",
+  "titulo": "Página de vendas pronta e vídeo demo para seu negócio",
+  "modelo_roteiro": "gemini-4-argon",
+  "pauta_id": "caos_vs_clareza",
+  "pauta_tipo": "antes_depois",
+  "tempo_roteiro_s": 31,
+  "tentativas_roteiro": 3
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "moana",
+ "efeito_transicao": "fogo",
+ "trilha": "Beyond - Patrick Patrikios.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\landingpageia.ia_20261128_165553\\dono_3.mp4",
+ "duracao_s": 32.15,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-11-28T17:21:37",
+ "variante": "dono_tres_veo_final",
+ "cenas_dono_feitas": [
+  1,
+  2,
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [],
+ "veo_extra_feitos": [
+  "cartao"
+ ],
+ "veo_total": 4,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 5.37,
+   "fala": "Cansado de explicar seu produto por áudio e PDF para cada cliente?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 5.37,
+   "fim": 13.21,
+   "fala": "Eu mandava áudios longos e PDFs confusos, e o cliente nunca entendia o que eu vendia de primeira.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 13.21,
+   "fim": 20.38,
+   "fala": "Hoje tenho uma landing page pronta e um vídeo demo que apresentam tudo com clareza.",
+   "tipo": "dono"
+  },
+  {
+   "n": 3,
+   "ini": 20.38,
+   "fim": 28.21,
+   "fala": "Agora o cliente chega entendendo tudo de primeira, e a visita tem mais chance de virar cliente.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 28.21,
+   "fim": 32.15,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ],
+ "lapidar": {
+  "nota": 7.25,
+  "notas": {
+   "legibilidade": 10.0,
+   "movimento": 4.0,
+   "roteiro_marca": 10.0,
+   "diretor": 5.0
+  },
+  "graves": 4,
+  "reprovar": false,
+  "motivo": ""
+ }
+}

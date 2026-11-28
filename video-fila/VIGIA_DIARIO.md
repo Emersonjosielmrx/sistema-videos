@@ -527,3 +527,13 @@ STATUS: REVISAR - Recap longo com 25/25 GPUs sem conta verificada; aguardar reno
 - Causa provável: Limite de cota diária do YouTube nas contas associadas às GPUs e controle padrão de pausa.
 - CONSERTO PROPOSTO: Nenhum (Modo só aviso ativo; o sistema possui mecanismos automáticos de pausa por cota).
 - Estado: NADA A FAZER
+## 20261128_1835 — Recap longo pausado por cota de contas e rotina de parceiro ativa
+- Motivo / O que achei (trecho de log): `anime_nightshift.log` e `anime_health_monitor.log` apontam que o recap longo permanece pausado por limite de contas (401 / 7 de 7 GPUs sem conta verificada, aguardando reavaliação de cota), enquanto o parceiro_diario e o capar_shorts operam normalmente (gerando capas e postando vídeos na fila).
+- Causa provável: Limite de cota diária do YouTube nas contas associadas e controle padrão de pausa de segurança.
+- CONSERTO PROPOSTO: Nenhum (Modo só aviso ativo; o sistema gerencia automaticamente a pausa de cotas e o parceiro está ativo).
+- Estado: NADA A FAZER
+## 20261128_1915 � recap longo: status da VPS ileg�vel e timeout transiente / PermissionError pontual
+- Motivo / O que achei (trecho de log): anime_health_monitor.log relata verifica��o normal com worker online 100.125.7.77:8772, por�m com erro transiente anterior em capar_shorts.log (PermissionError [WinError 32] em arquivo tempor�rio) e parceiro_postar_auto.log (proxy groq .webshare.io:80 fora).
+- Causa prov�vel: Instabilidade tempor�ria de rede/proxy ou conflito moment�neo de acesso a arquivo.
+- CONSERTO PROPOSTO: nenhum (falhas transientes pontuais j� tratadas ou recuperadas automaticamente pelas rotinas).
+- Estado: NADA A FAZER

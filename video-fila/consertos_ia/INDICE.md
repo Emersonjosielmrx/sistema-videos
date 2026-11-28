@@ -1868,3 +1868,5 @@
 - 2026-11-28 15:01 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): facebook: mesmo erro 6x em 6 h EVIDÊNCIA: logs\facebook_20261128.log: upload não  → [20261128_150103_0137.md](20261128_150103_0137.md)
 - 2026-11-28 15:32 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] asusx: !! servicos falhos: bluetooth.service testes-mint.service EVIDÊNCI → [20261128_153040_8117.md](20261128_153040_8117.md)
 - 2026-11-28 15:33 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] MAQUINAS: !! ssh config diferente da lista unica: asusx: user emerson-asu → [20261128_153040_73a3.md](20261128_153040_73a3.md)
+- 2026-11-28 16:02 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: JanelaMudancaMadrugada (0x41306, 27 03:10) EVIDÊNCIA: A → [20261128_160047_3306.md](20261128_160047_3306.md)
+- 2026-11-28 18:35 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] sti: !! TEMPERATURA ACIMA DE 90 C (93 C) EVIDÊNCIA: Achado pela RONDA GER → [20261128_183045_2892.md](20261128_183045_2892.md)
