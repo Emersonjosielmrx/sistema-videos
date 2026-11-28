@@ -1865,3 +1865,6 @@
 - 2026-11-28 09:02 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): facebook: mesmo erro 6x em 6 h EVIDÊNCIA: logs\facebook_20261128.log: upload não  → [20261128_090041_a01c.md](20261128_090041_a01c.md)
 - 2026-11-28 10:02 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: JanelaMudancaMadrugada (0x41306, 27 03:10) EVIDÊNCIA: A → [20261128_100043_dcfa.md](20261128_100043_dcfa.md)
 - 2026-11-28 10:32 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: AplicarNobre28nov (0x1, 28 10:05) EVIDÊNCIA: Achado pel → [20261128_103040_81f8.md](20261128_103040_81f8.md)
+- 2026-11-28 15:01 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): facebook: mesmo erro 6x em 6 h EVIDÊNCIA: logs\facebook_20261128.log: upload não  → [20261128_150103_0137.md](20261128_150103_0137.md)
+- 2026-11-28 15:32 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] asusx: !! servicos falhos: bluetooth.service testes-mint.service EVIDÊNCI → [20261128_153040_8117.md](20261128_153040_8117.md)
+- 2026-11-28 15:33 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] MAQUINAS: !! ssh config diferente da lista unica: asusx: user emerson-asu → [20261128_153040_73a3.md](20261128_153040_73a3.md)

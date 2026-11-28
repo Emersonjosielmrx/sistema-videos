@@ -67,7 +67,8 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ]
+  ],
+  "viral_desde": "2026-11-28T15:21:25"
  },
  "bicho_noturno": {
   "degrau": 1,
@@ -95,7 +96,7 @@
     "motivo": "encheu o teto, sem bloqueio"
    }
   ],
-  "viral_desde": "2026-11-28T08:20:59"
+  "viral_desde": "2026-11-28T15:21:10"
  },
  "comedia_noturna": {
   "degrau": 0,

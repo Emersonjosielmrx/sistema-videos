@@ -63,8 +63,20 @@ def main():
             if os.environ.get("PILHA_CASA", "1") != "0":
                 t0 = time.time()
                 os.environ["PREPARO_SEM_PRIORIDADE"] = "1"  # disparo ao vivo passa na frente deste
-                if ocioso.preparar_proximo_pc2():
-                    log(f"rodada: +1 na pilha pela fila de casa ({round(time.time() - t0)} s)")
+                # 28/11 (dona: "manter todos trabalhando entre os gargalos"): sem baixador de fora (Kaggle banido, 3 VPS
+                # barradas) so a fila de casa enche a pilha, e era 1 Short a cada 5 min com teto 3 - as 7 maquinas
+                # ficavam paradas. O download leva 8-30 s e o IP de casa teve 0 bloqueio no dia. Agora prepara ate
+                # PILHA_CASA_POR_RODADA (6) por rodada, com teto PREPARO_CASA_ALVO (10), dentro de 4 min. O espacamento
+                # adaptativo do ytdlp_vez (bloqueio -> 5/10/15 min entre downloads) continua valendo.
+                # Volta ao antigo: PILHA_CASA_POR_RODADA=1 e PREPARO_CASA_ALVO=3.
+                os.environ.setdefault("PREPARO_CASA_ALVO", "10")
+                feitos, limite = 0, t0 + float(os.environ.get("PILHA_CASA_SEG", "240"))
+                for _ in range(int(os.environ.get("PILHA_CASA_POR_RODADA", "6"))):
+                    if time.time() > limite or not ocioso.preparar_proximo_pc2():
+                        break
+                    feitos += 1
+                if feitos:
+                    log(f"rodada: +{feitos} na pilha pela fila de casa ({round(time.time() - t0)} s)")
     except Exception as e:  # noqa: BLE001
         log(f"[!] {type(e).__name__}: {str(e)[:200]}")
     return 0

@@ -43,11 +43,14 @@ import prioridade_alta  # noqa: E402,F401 — 15/11: despacho acima do normal (P
 PROD = Path(r"D:\recapd-ambientes\producao")
 SHORTS = Path(r"D:\hipercool-materiais\animes recap\shorts")
 FEITOS = Path(r"D:\hipercool-materiais\anime")
-LOG = BASE / "logs" / "disparar_sti.log"
-TRAVA = BASE / "estado" / "disparar_sti.lock"
-EST = BASE / "estado" / "sti_short.json"
-FALHOU = BASE / "estado" / "sti_short_falhou.json"
-ALVO = "sti"  # alias do ~/.ssh/config
+# 28/11 (dona: "manter todos trabalhando"): o MESMO disparador serve outro notebook Linux clonado do STI (clonar_sti.sh):
+# NOTEBOOK_SHORT=itau|asusx|hp -> log, trava, estado e vez proprios de cada um. Sem a variavel = STI, igual a antes.
+ALVO = os.environ.get("NOTEBOOK_SHORT", "sti")  # alias do ~/.ssh/config
+_SUF = "" if ALVO == "sti" else "_" + ALVO
+LOG = BASE / "logs" / f"disparar_sti{_SUF}.log"
+TRAVA = BASE / "estado" / f"disparar_sti{_SUF}.lock"
+EST = BASE / "estado" / f"sti_short{_SUF}.json"
+FALHOU = BASE / "estado" / f"sti_short_falhou{_SUF}.json"
 R_BASE = "recapd-sti"
 R_SHORTS = "D/hipercool-materiais/animes recap/shorts"
 _SEM_JANELA = getattr(subprocess, "CREATE_NO_WINDOW", 0)
@@ -83,7 +86,7 @@ def _scp(*args, timeout=900):
                           creationflags=_SEM_JANELA)
 
 
-VEZ_SHORT = "short no STI"
+VEZ_SHORT = "short no STI" if ALVO == "sti" else f"short no {ALVO}"
 
 
 def _mr():
@@ -424,7 +427,7 @@ def disparar():
         raise RuntimeError("STI_SHORTS=0")
     try:
         import controle
-        ok, motivo = controle.ligado("sti", "producao")
+        ok, motivo = controle.ligado(ALVO, "producao")
         if not ok:
             raise RuntimeError(f"desligado: {motivo}")
     except ImportError:
@@ -443,7 +446,7 @@ def disparar():
     c = pdi.cfg()
     # 13/11: pilha única (ocioso.pegar_pronto) — Short já escolhido e baixado pelo PC1 = dispara em segundos. O STI
     # ficava parado enquanto o PC1 escolhia e baixava (até 50 min numa rodada). Pilha vazia = caminho antigo.
-    pronto = ocioso.pegar_pronto("sti") if ocioso.PILHA_ALVO > 1 else None
+    pronto = ocioso.pegar_pronto(ALVO) if ocioso.PILHA_ALVO > 1 else None
     if pronto:
         tmp, meta = pronto
         cand, alvo = meta["cand"], meta["alvo"]

@@ -18,7 +18,7 @@
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "confirmar_volta": true,
    "espera_min": 180,
-   "sem_cota_ate": "2026-11-28T14:17"
+   "sem_cota_ate": "2026-11-28T17:22"
   },
   {
    "email": "emersonjosiel2030@gmail.com",
@@ -38,7 +38,8 @@
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "confirmar_volta": true,
    "espera_min": 180,
-   "sem_cota_ate": "2026-11-28T14:17"
+   "sem_cota_ate": "2026-11-28T17:22",
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "comoseriasecomia@gmail.com",
@@ -79,7 +80,8 @@
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "confirmar_volta": true,
    "espera_min": 180,
-   "sem_cota_ate": "2026-11-28T14:17"
+   "sem_cota_ate": "2026-11-28T17:22",
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "inovaremanhwaverseesp@gmail.com",
@@ -120,7 +122,8 @@
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "confirmar_volta": true,
    "espera_min": 180,
-   "sem_cota_ate": "2026-11-28T14:06"
+   "sem_cota_ate": "2026-11-28T17:07",
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "solarmundo195@gmail.com",
@@ -161,7 +164,8 @@
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "confirmar_volta": true,
    "espera_min": 180,
-   "sem_cota_ate": "2026-11-28T14:17"
+   "sem_cota_ate": "2026-11-28T17:22",
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "inovaremanhwaverseing@gmail.com",
@@ -181,7 +185,7 @@
    "ultimo_erro": "HTTPSConnectionPool(host='gemini.google.com', port=443): Max retries exceeded with url: /app (Caused by SSLError(SSLEOFE",
    "confirmar_volta": true,
    "espera_min": 180,
-   "sem_cota_ate": "2026-11-28T14:32"
+   "sem_cota_ate": "2026-11-28T17:33"
   },
   {
    "email": "aulacomia@gmail.com",
@@ -240,7 +244,7 @@
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "confirmar_volta": true,
    "espera_min": 180,
-   "sem_cota_ate": "2026-11-28T12:05"
+   "sem_cota_ate": "2026-11-28T18:06"
   },
   {
    "email": "filmescomia1@gmail.com",
@@ -288,13 +292,13 @@
    "email": "murilodoctor192@gmail.com",
    "apelido": "murilodoctor192",
    "bloqueada": false,
-   "ultimo_uso": "2026-11-28T06:46",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-11-28T12:46",
+   "erros_seguidos": 2,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "volta_exata": false,
    "stats": {
     "ok": 17,
-    "erros": 35,
+    "erros": 36,
     "seg_total": 508.1
    },
    "ultimo_erro": "murilodoctor192: ressincronização pelo cofre falhou (conta deslogada?)",
@@ -342,7 +346,7 @@
    "ultimo_erro": "mentoriaiapro: ressincronização pelo cofre falhou (conta deslogada?)",
    "confirmar_volta": true,
    "espera_min": 180,
-   "sem_cota_ate": "2026-11-28T07:51",
+   "sem_cota_ate": "2026-11-28T15:53",
    "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {

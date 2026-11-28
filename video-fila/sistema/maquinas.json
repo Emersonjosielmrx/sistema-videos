@@ -52,7 +52,7 @@
    "rede": "tailscale/publico"
   },
   "asusx": {
-   "hostname": "100.121.199.93",
+   "hostname": "100.109.114.63",
    "user": "emerson",
    "port": 22,
    "tipo": "linux",
@@ -150,7 +150,7 @@
    "acesso_omarchy": true,
    "acesso_pc1": true,
    "rede": "tailscale/publico",
-   "obs": "formatado 25-26/11; IP antigo 100.100.73.28 (emerson-itau antigo) aposentado"
+   "obs": "formatado 25-26/11; IP antigo 100.90.133.57 (emerson-itau antigo) aposentado"
   },
   "pc1": {
    "hostname": "100.118.234.102",

@@ -522,3 +522,8 @@ STATUS: REVISAR - Recap longo com 25/25 GPUs sem conta verificada; aguardar reno
 - CONSERTO PROPOSTO: nenhum (falha transiente resolvida automaticamente pela rotina).
 - Estado: NADA A FAZER
 
+## 20261128_1215 — Ronda de vigilância: recap longo sem contas verificadas (pausadas) e rotinas normais
+- Motivo / O que achei (trecho de log): anime_nightshift.log e parceiro_diario.log confirmam que o recap longo está pausado devido ao limite de contas (401 / 7 de 7 GPUs sem conta verificada, aguardando reavaliação de cota), enquanto o parceiro_diario operou com sucesso e a fila de render está livre.
+- Causa provável: Limite de cota diária do YouTube nas contas associadas às GPUs e controle padrão de pausa.
+- CONSERTO PROPOSTO: Nenhum (Modo só aviso ativo; o sistema possui mecanismos automáticos de pausa por cota).
+- Estado: NADA A FAZER

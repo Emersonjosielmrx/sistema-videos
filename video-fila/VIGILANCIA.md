@@ -1,22 +1,21 @@
-# Vigilância 24 h — 2026-11-28T11:50:39
+# Vigilância 24 h — 2026-11-28T15:50:41
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (10)
+## Alarmes desta volta (11)
 - facebook: mesmo erro 6x em 6 h
-- Carrossel MS Energy: sem sucesso há 181 h (limite 60 h)
-- Longos no YouTube: sem sucesso há 56 h (limite 36 h)
+- Carrossel MS Energy: sem sucesso há 185 h (limite 60 h)
+- Longos no YouTube: sem sucesso há 60 h (limite 36 h)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - celulares: nenhum post OK há 3 h+ (8 ok de 8 hoje, 20 na fila)
 - celulares: 3 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: AplicarNobre28nov (0x1, 28 10:05)
 - [ronda] TAREFAS COM ERRO: JanelaMudancaMadrugada (0x41306, 27 03:10)
 - [ronda] PRODUCAO DE VIDEO: !! anuncios sem nenhum mp4
-- [ronda] asusx: [asusx] !! FORA
+- [ronda] MAQUINAS: !! ssh config diferente da lista unica: asusx: user emerson-asusx (deveria ser emerson)
+- [ronda] asusx: !! servicos falhos: bluetooth.service testes-mint.service
 
 ## Casos abertos (182)
-- [duplicado] canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
-- [duplicado] canal cartuchoreact com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
 - [duplicado] Facebook Filme Noturno: 0 Reels hoje (-)
 - [duplicado] Facebook Bicho Noturno: 0 Reels hoje (-)
 - [duplicado] Facebook Invento React: 0 Reels hoje (-)
@@ -197,9 +196,10 @@
 - [consertar] [ronda] asusx: [asusx] !! FORA (-)
 - [consertar] [ronda] TAREFAS COM ERRO: FacebookPaginas (0x1, 27 19:20) (-)
 - [consertar] [ronda] TAREFAS COM ERRO: AplicarNobre28nov (0x1, 28 10:05) (-)
+- [consertar] [ronda] MAQUINAS: !! ssh config diferente da lista unica: asusx: user emerson-asusx (deveria ser emerson) (-)
+- [consertar] [ronda] asusx: !! servicos falhos: bluetooth.service testes-mint.service (-)
 
 ## Últimos fechados
-- [sem_mudanca] Facebook Invento React: 0 Reels hoje — gemini-4-argon / -
 - [sem_mudanca] Facebook Cartucho React: 0 Reels hoje — gemini-4-argon / -
 - [sem_mudanca] Facebook Curiosidades Noturnas: 0 Reels hoje — gemini-4-argon / -
 - [sem_mudanca] Facebook Filme Noturno: 0 Reels hoje — gemini-4-argon / -
@@ -214,6 +214,7 @@
 - [falso] [ronda] TAREFAS COM ERRO: PlantaoTelegram (0x1, 28 06:19) — - / -
 - [falso] facebook: mesmo erro 6x em 6 h — - / -
 - [falso] [ronda] TAREFAS COM ERRO: JanelaMudancaMadrugada (0x41306, 27 03:10) — - / -
+- [falso] facebook: mesmo erro 6x em 6 h — - / -
 
 ## Placar dos consertadores
 - **gemini-4-argon**: 31 casos, nota 10% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/17 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/3 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/2 (voltou 0), sem-sucesso-longos: 0/1 (voltou 0)

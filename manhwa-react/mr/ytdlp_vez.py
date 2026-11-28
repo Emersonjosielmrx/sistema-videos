@@ -111,7 +111,9 @@ def proxy_url():
     27/11 tarde (dono: "Webshare esta muito saturada; failback com os gratis do GitHub e depois os gratis da Webshare"):
     ORDEM = 1o proxy publico do GitHub (pool testado, aviso [PROXY GRATIS - EM TESTE]); 2o Webshare GRATIS (a roda abaixo,
     sem o IP pago rnprmtfo - cadeado: pago e so do Kaggle). YTDLP_GITHUB_PRIMEIRO=0 volta a ordem antiga."""
-    if os.environ.get("YTDLP_GITHUB_PRIMEIRO", "1") != "0":
+    # 28/11 dona ("ponha todas pra trabalhar ao maximo"): GitHub primeiro derrubou 47/47 downloads do PC2 (12 h sem
+    # Short). Padrao agora = Webshare GRATIS primeiro, GitHub de reserva. YTDLP_GITHUB_PRIMEIRO=1 volta.
+    if os.environ.get("YTDLP_GITHUB_PRIMEIRO", "0") != "0":
         px_gratis = _gratis_url()
         if px_gratis:
             return px_gratis
