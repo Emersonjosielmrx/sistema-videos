@@ -515,3 +515,10 @@ STATUS: REVISAR - Recap longo com 25/25 GPUs sem conta verificada; aguardar reno
 - Causa provável: Alteração/descontinuação de modelos de texto no gateway OmniRoute e instabilidades de rede passageiras no YouTube Studio.
 - CONSERTO PROPOSTO: Nenhum (Modo só aviso ativo). Caso necessário atualizar referências de modelos descontinuados em in/claude_client.py ou arquivos de configuração para ntigravity/gemini-3-flash.
 - Estado: NADA A FAZER
+
+## 20261128_1155 — recap longo: status da VPS ilegível e timeout transiente
+- Motivo / O que achei (trecho de log): anime_health_monitor.log e parceiro_postar.log mostram verificação normal e erro transiente de proxy/rede (URLError / Groq ProxyError), sem impacto crítico na operação. Postador executou com sucesso (código 0).
+- Causa provável: Instabilidade temporária de rede ou proxy na consulta à VPS/Groq.
+- CONSERTO PROPOSTO: nenhum (falha transiente resolvida automaticamente pela rotina).
+- Estado: NADA A FAZER
+

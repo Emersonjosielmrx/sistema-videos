@@ -351,3 +351,5 @@ Medido: 1.645 Shorts de parceiro PRONTOS; 377 presos em 17 canais travados pelo 
 - 27/11 19h30: videos-comentarios producao.py usa o yt-dlp do Python principal (o do Python313 do usuario perdeu yt_dlp em 25/11); .bak_27nov_ytdlp.  
 - 28/11 00h30: ANALISE_CANAIS_PUNIDOS_28NOV.md - so_nobre nunca aplicado de verdade (politica.py empurra p/ 1o slot do dia seguinte; conserto pronto em D:\sistema\mapa\politica_nobre_PRONTO.py, aplicar 10-17h); canais punidos com Shorts agendados ate fev/2027.  
 - 28/11 00h30: Kaggle central 1 tentativa/volta + pausa 401; TikTok 3 contas pausadas; Hydrogen depois do Gemini 3.8; AplicarNobre28nov 10:05. 
+28/11 11:58 - AplicarNobre28nov recusou as 10:05 porque a guarda estranhou a linha 'if slots:' (que e o proprio conserto). Guarda corrigida (ESPERADAS), .bak_28nov_nobre mantido, rodado 1x: politica.py aplicado, 3 canais punidos publicam 21h. 
+28/11 12:00 - AplicarNobre28nov recusou por guarda rigida (linha if slots: esperada); guarda corrigida (.bak_obra_nobre), aplicado e testado 3 canais as 21h. 

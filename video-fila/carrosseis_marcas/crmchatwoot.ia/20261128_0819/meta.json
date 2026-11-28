@@ -1,0 +1,25 @@
+{
+ "conta": "crmchatwoot.ia",
+ "marca": "CRM Chatwoot IA",
+ "capa": "Chamados e vendas no mesmo lugar?",
+ "slides": [
+  {
+   "titulo": "Contexto perdido no suporte",
+   "texto": "Quando a equipe atende um cliente sem saber o histórico de compras, respostas erradas e ruídos na comunicação acontecem com frequência."
+  },
+  {
+   "titulo": "Sistemas que não conversam",
+   "texto": "Ter o atendimento em uma ferramenta e os dados comerciais em outra gera retrabalho constante e frustração para o cliente."
+  },
+  {
+   "titulo": "União de tickets e histórico",
+   "texto": "Integrar helpdesk e CRM permite acompanhar solicitações abertas, notas internas e conversas em uma única linha do tempo centralizada."
+  },
+  {
+   "titulo": "Personalizado para sua operação",
+   "texto": "Estruturar o Chatwoot sob medida para a sua rotina organiza o fluxo de trabalho e deixa cada informação relevante sempre acessível."
+  }
+ ],
+ "legenda": "Atender bem exige ter o histórico completo do cliente ao alcance da mão.\nCentralizar chamados e dados comerciais evita retrabalho e melhora cada conversa.\nDescubra como adaptar o Chatwoot para a rotina da sua equipe.",
+ "gerado_em": "2026-11-28T08:21:34"
+}

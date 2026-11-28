@@ -1,11 +1,11 @@
 {
  "contas": 29,
  "prontas": 0,
- "cookies_mortos": 23,
+ "cookies_mortos": 22,
  "sem_cota": 7,
  "bloqueadas": 0,
  "aguardando_oi": 28,
- "proxima_volta": "2026-11-28T08:06",
+ "proxima_volta": "2026-11-28T12:05",
  "ultimas_voltas": [
   [
    "2026-11-18T17:43",
@@ -40,17 +40,15 @@
    "inovaremultiatendimento"
   ]
  ],
- "em": "2026-11-28T08:01:31",
- "duracao_s": 210,
+ "em": "2026-11-28T12:01:12",
+ "duracao_s": 192,
  "conferidas": 0,
  "mortas_vistas": [
   "comoseriasecomia",
   "inovaremanhwaverseesp",
   "solarmundo195",
-  "inovaremanhwaverseing",
   "aulacomia",
   "aulasrevolution",
-  "inovaremultiatendimento",
   "filmescomia1",
   "msenergypara",
   "murilodoctor192",
@@ -69,15 +67,14 @@
   "emersonjosiel2031",
   "entrevistacomia"
  ],
- "renovadas": [
-  "inovaremanhwaverseing"
- ],
+ "renovadas": [],
  "falhas_renovar": [
   "comoseriasecomia",
   "inovaremanhwaverseesp",
   "solarmundo195",
   "aulacomia",
-  "aulasrevolution"
+  "aulasrevolution",
+  "filmescomia1"
  ],
  "voltaram": [],
  "oi_sem_cota": []

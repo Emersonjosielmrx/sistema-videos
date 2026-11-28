@@ -1064,7 +1064,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-11-15T05:08:39",
     "ultimo_sinal": {
-     "em": "2026-11-27T19:22:21",
+     "em": "2026-11-28T08:18:43",
      "tipo": "saude_morto",
      "maquina": "acer"
     },
@@ -1249,9 +1249,9 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-11-06T02:07:56",
     "ultimo_sinal": {
-     "em": "2026-11-26T15:17:22",
+     "em": "2026-11-28T08:21:11",
      "tipo": "saude_morto",
-     "maquina": "sti"
+     "maquina": "pc2"
     },
     "historico": [
      {
@@ -1659,9 +1659,9 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-11-05T01:08:03",
     "ultimo_sinal": {
-     "em": "2026-11-23T23:46:11",
-     "tipo": "sessao_expirada",
-     "maquina": "pc1"
+     "em": "2026-11-28T10:21:08",
+     "tipo": "saude_morto",
+     "maquina": "sti"
     },
     "historico": [
      {
@@ -2554,7 +2554,7 @@
     "desde": "2026-10-30T10:07:57",
     "ultimo_degrau": "2026-11-05T13:08:06",
     "ultimo_sinal": {
-     "em": "2026-11-27T21:17:02",
+     "em": "2026-11-28T09:17:08",
      "tipo": "saude_morto",
      "maquina": "acer"
     },
@@ -3177,7 +3177,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-11-05T00:08:22",
     "ultimo_sinal": {
-     "em": "2026-11-26T07:21:47",
+     "em": "2026-11-28T07:37:51",
      "tipo": "conta_restrita",
      "maquina": "pc1"
     },
@@ -3222,7 +3222,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-11-08T02:07:58",
     "ultimo_sinal": {
-     "em": "2026-11-25T08:19:26",
+     "em": "2026-11-28T07:53:53",
      "tipo": "conta_restrita",
      "maquina": "pc1"
     },
@@ -3272,7 +3272,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-11-08T02:07:58",
     "ultimo_sinal": {
-     "em": "2026-11-26T00:59:49",
+     "em": "2026-11-28T07:56:17",
      "tipo": "conta_restrita",
      "maquina": "pc1"
     },
@@ -3422,7 +3422,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-29T22:09:34",
     "ultimo_sinal": {
-     "em": "2026-11-27T07:16:07",
+     "em": "2026-11-28T07:25:48",
      "tipo": "conta_restrita",
      "maquina": "pc1"
     },
@@ -3456,14 +3456,14 @@
    },
    "canalhistoriacomia": {
     "base": 5,
-    "nivel": 3,
-    "teto": 8,
-    "estado": "subindo",
+    "nivel": 0,
+    "teto": 5,
+    "estado": "fora",
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-11-03T11:08:53",
     "ultimo_sinal": {
-     "em": "2026-10-28T20:06:52",
-     "tipo": "deslogado",
+     "em": "2026-11-28T08:04:02",
+     "tipo": "conta_restrita",
      "maquina": "pc1"
     },
     "historico": [
@@ -3491,6 +3491,11 @@
       "em": "2026-11-03T11:08:53",
       "o_que": "36 h sem sinal: sobe 1 degrau (7 → 8)",
       "teto": 8
+     },
+     {
+      "em": "2026-11-28T08:07:57",
+      "o_que": "conta restrita/suspensa: FORA da rampa (teto volta à base)",
+      "teto": 5
      }
     ]
    },
@@ -3502,7 +3507,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-11-03T11:08:53",
     "ultimo_sinal": {
-     "em": "2026-11-27T08:01:54",
+     "em": "2026-11-28T08:06:36",
      "tipo": "conta_restrita",
      "maquina": "pc1"
     },
@@ -3542,7 +3547,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-11-03T11:08:53",
     "ultimo_sinal": {
-     "em": "2026-11-25T08:39:22",
+     "em": "2026-11-28T08:09:31",
      "tipo": "conta_restrita",
      "maquina": "pc1"
     },
@@ -3587,7 +3592,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-11-03T11:08:53",
     "ultimo_sinal": {
-     "em": "2026-11-25T08:45:08",
+     "em": "2026-11-28T08:14:52",
      "tipo": "conta_restrita",
      "maquina": "pc1"
     },
@@ -3632,7 +3637,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-11-03T11:08:53",
     "ultimo_sinal": {
-     "em": "2026-11-25T08:53:31",
+     "em": "2026-11-28T08:19:01",
      "tipo": "conta_restrita",
      "maquina": "pc1"
     },
@@ -3667,7 +3672,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-11-03T11:08:53",
     "ultimo_sinal": {
-     "em": "2026-11-25T09:02:34",
+     "em": "2026-11-28T08:21:53",
      "tipo": "conta_restrita",
      "maquina": "pc1"
     },
@@ -3702,7 +3707,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-11-03T11:08:53",
     "ultimo_sinal": {
-     "em": "2026-11-25T09:10:01",
+     "em": "2026-11-28T08:30:18",
      "tipo": "conta_restrita",
      "maquina": "pc1"
     },
@@ -3964,7 +3969,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-11-03T11:08:53",
     "ultimo_sinal": {
-     "em": "2026-11-27T08:52:31",
+     "em": "2026-11-28T09:03:15",
      "tipo": "conta_restrita",
      "maquina": "pc1"
     },
@@ -4413,9 +4418,9 @@
    "desde": "2026-10-29T22:09:34",
    "ultimo_degrau": "2026-10-29T22:09:34",
    "ultimo_sinal": {
-    "em": "2026-11-28T06:23:52",
+    "em": "2026-11-28T10:21:08",
     "tipo": "saude_morto",
-    "conta": "emersonjosiel02"
+    "conta": "inovaremanhwaverserussian"
    },
    "historico": [
     {

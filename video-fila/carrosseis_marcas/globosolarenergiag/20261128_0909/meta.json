@@ -1,0 +1,25 @@
+{
+ "conta": "globosolarenergiag",
+ "marca": "Globo Solar",
+ "capa": "Como o sol paraense gera energia?",
+ "slides": [
+  {
+   "titulo": "A luz vira eletricidade",
+   "texto": "Os módulos fotovoltaicos captam a claridade do dia e iniciam a conversão natural em corrente elétrica para o seu imóvel."
+  },
+  {
+   "titulo": "Dias nublados continuam funcionando",
+   "texto": "Mesmo com chuva comum no Pará, os painéis operam com a radiação difusa que atravessa as nuvens durante o dia todo."
+  },
+  {
+   "titulo": "O papel do inversor",
+   "texto": "O equipamento instalado transforma a energia gerada no teto para o padrão compatível com os aparelhos da sua residência."
+  },
+  {
+   "titulo": "Integração com a rede",
+   "texto": "A estrutura permanece conectada ao sistema local, garantindo fornecimento contínuo a qualquer hora, faça sol ou durante a noite."
+  }
+ ],
+ "legenda": "Entender o funcionamento da energia solar mostra como a claridade do nosso estado pode abastecer o seu dia a dia.\nConheça a tecnologia que transforma a luz do sol em praticidade para a sua rotina.\nSalve este conteúdo para consultar quando quiser saber mais sobre essa solução.",
+ "gerado_em": "2026-11-28T09:14:24"
+}

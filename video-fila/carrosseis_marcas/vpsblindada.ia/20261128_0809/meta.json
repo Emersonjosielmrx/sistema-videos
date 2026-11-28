@@ -1,0 +1,25 @@
+{
+ "conta": "vpsblindada.ia",
+ "marca": "VPS Blindada",
+ "capa": "Manter automações ativas virou dor de cabeça?",
+ "slides": [
+  {
+   "titulo": "Instabilidade paralisa operações críticas",
+   "texto": "Servidores configurados sem padrão travam com facilidade, derrubando seus fluxos de trabalho e causando prejuízos silenciosos no dia a dia da sua operação."
+  },
+  {
+   "titulo": "Falhas invisíveis passam despercebidas",
+   "texto": "Descobrir que uma rotina quebrou apenas após reclamações de clientes mostra a fragilidade de operar sem monitoramento contínuo sobre cada processo."
+  },
+  {
+   "titulo": "Estrutura robusta traz tranquilidade",
+   "texto": "Ambientes preparados com isolamento de aplicações, certificados corretos e rotinas automáticas de cópia evitam perdas e mantêm o negócio funcionando sempre."
+  },
+  {
+   "titulo": "Vigilância ativa previne desastres",
+   "texto": "A VPS Blindada entrega servidor pronto, automações próprias e acompanhamento de alertas para proteger sua infraestrutura contra paradas inesperadas."
+  }
+ ],
+ "legenda": "Manter fluxos funcionando exige infraestrutura estável e monitoramento atento contra falhas inesperadas.\nA VPS Blindada estrutura seu servidor próprio com segurança e acompanhamento constante.\nConheça nossa solução completa pelo link da bio.",
+ "gerado_em": "2026-11-28T08:14:34"
+}

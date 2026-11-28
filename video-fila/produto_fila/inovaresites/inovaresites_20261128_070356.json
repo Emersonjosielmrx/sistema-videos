@@ -1,0 +1,143 @@
+{
+ "conta": "inovaresites",
+ "produto": "landing_page",
+ "marca": "Inovare Sites",
+ "titulo": "Vídeo de demonstração que ajuda a vender",
+ "legenda": "Quem chega com dúvida precisa ver o produto funcionando antes de decidir. Uma página de vendas pronta com vídeo de demonstração ajuda a apresentar o produto e transformar visita em cliente. Link no perfil. 🎬\n\n👉 Chame no direct • link no perfil",
+ "roteiro": {
+  "gancho_tela": "Visitante com dúvida não compra?",
+  "pergunta_cliente": "Visitante chega cheio de dúvida e sai da página sem comprar?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Eu via gente interessada entrar na página, ficar com dúvida sobre o produto e ir embora sem decidir nada.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "standing at a tidy, well lit counter of a small Brazilian store, clean and organized, professional look",
+    "real_tema": "visitante com dúvida sai sem comprar",
+    "destaques": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261128_070411_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "A página de vendas já vem pronta, com um vídeo de demonstração que mostra o produto em uso, do começo ao fim.",
+    "visual": "conversa",
+    "prompt_en": "",
+    "cenario_en": "",
+    "real_tema": "página pronta com vídeo de demonstração",
+    "destaques": [
+     "vídeo de demonstração",
+     "produto em uso"
+    ],
+    "conversa": [
+     {
+      "de": "cliente",
+      "texto": "Será que esse produto serve para o meu caso?"
+     },
+     {
+      "de": "empresa",
+      "texto": "Assista ao vídeo de demonstração na página. Ele mostra o produto funcionando."
+     },
+     {
+      "de": "cliente",
+      "texto": "Agora ficou claro. Vou levar."
+     },
+     {
+      "de": "empresa",
+      "texto": "Que bom! Qualquer dúvida, é só chamar por aqui."
+     }
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Hoje o cliente assiste à demonstração, tira as dúvidas sozinho e decide a compra com mais segurança.",
+    "visual": "imagem",
+    "prompt_en": "sitting at a clean, bright office desk in a small Brazilian company, tidy, well lit, no people in focus",
+    "cenario_en": "sitting at a clean, bright office desk in a small Brazilian company, tidy, well lit",
+    "real_tema": "visita vira cliente após assistir à demonstração",
+    "destaques": [],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261128_070411_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261128_070411_1.png"
+   }
+  ],
+  "legenda": "Quem chega com dúvida precisa ver o produto funcionando antes de decidir. Uma página de vendas pronta com vídeo de demonstração ajuda a apresentar o produto e transformar visita em cliente. Link no perfil. 🎬",
+  "titulo": "Vídeo de demonstração que ajuda a vender",
+  "modelo_roteiro": "gemini-4-argon",
+  "pauta_id": "cliente_indeciso",
+  "pauta_tipo": "caso_de_uso",
+  "tempo_roteiro_s": 15,
+  "tentativas_roteiro": 1
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "fatos_desconhecidos",
+ "efeito_transicao": "eletrico",
+ "trilha": "calm_chill.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\inovaresites_20261128_070356\\dono_1.mp4",
+ "duracao_s": 29.93,
+ "trava_final": {
+  "ok": true,
+  "motivos": [],
+  "obs": "versão do editor (nota dos verificadores)"
+ },
+ "formato": "explicativo+veo+editor",
+ "gerado_em": "2026-11-28T07:26:40",
+ "variante": "dono_abre_fecha",
+ "cenas_dono_feitas": [
+  1
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [],
+ "veo_extra_feitos": [],
+ "veo_total": 1,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.75,
+   "fala": "Visitante chega cheio de dúvida e sai da página sem comprar?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.75,
+   "fim": 11.98,
+   "fala": "Eu via gente interessada entrar na página, ficar com dúvida sobre o produto e ir embora sem decidir nada.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 11.98,
+   "fim": 19.25,
+   "fala": "A página de vendas já vem pronta, com um vídeo de demonstração que mostra o produto em uso, do começo ao fim.",
+   "tipo": "conversa"
+  },
+  {
+   "n": 3,
+   "ini": 19.25,
+   "fim": 25.99,
+   "fala": "Hoje o cliente assiste à demonstração, tira as dúvidas sozinho e decide a compra com mais segurança.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 4,
+   "ini": 25.99,
+   "fim": 29.93,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ],
+ "lapidar": {
+  "nota": 6.5,
+  "notas": {
+   "legibilidade": 7.0,
+   "movimento": 6.0,
+   "roteiro_marca": 7.0,
+   "diretor": 6.0
+  },
+  "graves": 5,
+  "reprovar": false,
+  "motivo": ""
+ },
+ "editor": true
+}

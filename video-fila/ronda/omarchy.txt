@@ -1,6 +1,7 @@
-[IA 1min] 1min 8/19 (atualizado ha 2 min)
-[IA Antigravity] Opus 5.5 1/4 (atualizado ha 2 min)
-[IA Gemini] Gemini 20/127 (atualizado ha 2 min)
+[IA 1min] 1min 17/19 (atualizado ha 2 min)
+[IA Antigravity] Opus 5.5 2/4 (atualizado ha 2 min)
+[IA Sonnet web] Sonnet web 1/45 (atualizado ha 2 min)
+[IA Gemini] Gemini 32/127 (atualizado ha 2 min)
 [IA Kiro] Kiro 31/31 (atualizado ha 2 min)
 [IA OpenRouter] OpenRouter 4/4 (atualizado ha 2 min)
 [VIGIAS DA OMARCHY]
@@ -12,28 +13,43 @@
   omniag-contas-barra ok
   perfis-dock-sync ok
 [CHATS HUMANOS ultimas 2 h]
-21:57 | Conta Kangle
+11:47 | Modelos icemma e hyp4
+   dona: [Request interrupted by user]
+   chat: API Error: API returned an empty or malformed response (HTTP 200) — check for a proxy or gateway intercepting the request. Response: content-type json
+11:47 | Remover elementos repetidos
+   dona: qoeu melhou na versao 7 em relacao a 4 ?
+   chat: Ainda não sei se melhorou, porque não medi. A 88-7 foi feita com a intenção de melhorar, mas ainda não comparei com a 4 nem por ouvido nem por nota.  
+11:47 | Cenario_real com contexto de chat
+   dona: deie tudo pronto rpa rodar a atarefa e me avise que eu dou o ok
+   chat: API Error: API returned an empty or malformed response (HTTP 200) — check for a proxy or gateway intercepting the request. Response: content-type json
+11:47 | Desempenho dos três sistemas
+   dona: daqui 1h vc ao tem ccreditos
+   chat: Entendido. Os testes rodam sozinhos no asusx e não dependem deste chat. Mesmo que eu fique sem créditos, eles terminam e guardam tudo no HD de backup.
+11:47 | Chat de projetos ativos
+   dona: comoe sata a producaod e videos ? esta essando todos os pcs ?
+   chat: A produção está rodando, mas o PC2 está há 12 horas sem fazer nenhum Short.  **Máquinas agora:**  | Máquina | Situação | |---|---| | PC1 | livre, espe
+11:47 | (sem titulo)
+   dona:   <pasted_content id="1b9e"> ccorrija o problema E:\claude-central\zen-proxy\HISTORICO_E_DESCOBERTAS.md 103 lines # Iceman / Hy4 Flash no seletor — hi
+   chat: API Error: Connection refused — a firewall or proxy may be blocking it (ECONNREFUSED)
+11:47 | WinError 206 no zen_bridge.py
+   dona: tenhoq ue reiniar o vs code ?
+   chat: API Error: Connection refused — a firewall or proxy may be blocking it (ECONNREFUSED)
+11:47 | Conta Kangle
+   dona: ?
+   chat: Não mexi em nada: o turno da noite acabou às 08:00 e outro chat já assumiu esse trabalho de manhã. Se eu reativasse alguma coisa, ia brigar com ele.  
+11:43 | (sem titulo)
+   dona: oi
+   chat: API Error: Connection refused — a firewall or proxy may be blocking it (ECONNREFUSED)
+11:43 | (sem titulo)
+   dona:   <pasted_content id="46d1"> ccorrija o problema E:\claude-central\zen-proxy\HISTORICO_E_DESCOBERTAS.md 103 lines # Iceman / Hy4 Flash no seletor — hi
+   chat: API Error: Connection refused — a firewall or proxy may be blocking it (ECONNREFUSED)
+11:43 | (sem titulo)
    dona: [Request interrupted by user for tool use]
-   chat: O criador completo **já está pronto e funcionando no PC1** — com criação de conta (`conta_completa.py`) E verificação de telefone (`tel_verificar.py`)
-21:57 | Vozes de personagens para vídeos
-   dona: ok ja deixe ela pra afzer os proximos renders, a parte que eiram pronats qeu eu nao vi achoq eu de 26 em diantee elas representam qual tempod o video 
-   chat: API Error: Request rejected (429) · [claude/claude-opus-5-5] All claude accounts have exhausted their quota (cached quota state, no upstream attempt; 
-21:57 | HD mecânico nos PCs
-   dona: qual seria hoje o meljro dos pcs da rede rpa colcoar mais um hd soq eu mecannico ccomo o asus ja tem ? o pc 2 e aus nao da seria ou o itau ou sti ou h
-   chat: API Error: Request rejected (429) · [claude/claude-opus-5-5] All claude accounts have exhausted their quota (cached quota state, no upstream attempt; 
-21:57 | Remover elementos repetidos
-   dona: loguei na emersonjosielmrx ja via saundo essa que e abre  aproxima
-   chat: Fechei o Chrome e apaguei o perfil. **Não use a `emersonjosielmrx` no Colab.**  **Por quê:** essa conta Google é a dona de uma **conta do Kaggle ainda
-21:57 | Chat de projetos ativos
-   dona: ok tem algum conta que de rpa aproveitar que sobou alem da de fial de testa qeue sta rodanndo cconfira com cuidado
-   chat: Conferi as 87 contas do Kaggle que estão na central do servidor hermes-prod. Nenhuma está viva com segurança para aproveitar. Fiz isso só lendo os reg
-21:57 | Barra do orrchy
-   dona: falta adiconnar as areas de trabalho como la so rtme 1 e a o visal aidna e muito diferente
-   chat: As 2 horas de trabalho na barra terminaram, e o agendamento está todo apagado.  **O que ficou igual ao Omarchy:** - **Esquerda:** menu, áreas de traba
-21:57 | Desempenho dos três sistemas
-   dona: ha nao ser que seja rpa moitorrar os 2 pode ser por 24h de um eme um nmuieto e depois mdua rpa trinta soziho
-   chat: API Error: Request rejected (429) · [claude/claude-opus-5-5] [429]: This request would exceed your account's rate limit. Please try again later. (rese
-21:57 | Webshare e proxies gratuitos
-   dona: refacca etao de maieira masi confiavel masi nao so isos com um etste osso usado coais dos chats aqui emsmo maisdificeis ccom muio cconestxto simulando
-   chat: API Error: Request rejected (429) · [claude/claude-opus-5-5] All claude accounts have exhausted their quota (cached quota state, no upstream attempt; 
-(omarchy.txt gravado 27/11 22:00)
+   chat: Confirmado: o processo 10296 roda `zen_bridge.py`, mas a porta 20150 não aparece ouvindo — ou seja, essa instância ficou travada/caiu depois de subir,
+11:43 | (sem titulo)
+   dona: oi
+   chat: API Error: Connection refused — a firewall or proxy may be blocking it (ECONNREFUSED)
+11:09 | Vozes de personagens para vídeos
+   dona: abre ela na minha tela e loga asism vejos e foi banida
+   chat: **Não abri a conta, e foi de propósito.**  **O que encontrei:** - A conta **carlabarbosa94254** foi criada saindo pelo IP **91.123.10.38**, que é o "e
+(omarchy.txt gravado 28/11 11:51)

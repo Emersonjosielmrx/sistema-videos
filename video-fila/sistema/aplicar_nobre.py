@@ -20,7 +20,9 @@ if "_janela = None" in open(ALVO, encoding="utf-8").read():
 base_teste = open(PRONTO, encoding="utf-8").read()
 atual = open(ALVO, encoding="utf-8").read()
 pronto_linhas = set(base_teste.splitlines())
-falta = [l for l in atual.splitlines() if l.strip() and l not in pronto_linhas]
+# 28/11 11:58: "if slots:" vira "elif slots:" no PRONTO (e o proprio conserto) - essa linha e esperada, nao e mudanca de terceiros.
+ESPERADAS = {"if slots:"}
+falta = [l for l in atual.splitlines() if l.strip() and l not in pronto_linhas and l.strip() not in ESPERADAS]
 if falta:
     log(f"politica.py mudou desde o teste ({len(falta)} linhas diferentes) - NAO aplico")
     avisar("Conserto do horario nobre NAO aplicado: o politica.py mudou desde o teste de 28/11 00h. Precisa refazer.")

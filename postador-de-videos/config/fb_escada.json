@@ -55,7 +55,7 @@
     "motivo": "encheu o teto, sem bloqueio"
    }
   ],
-  "viral_desde": "2026-11-27T18:37:14"
+  "viral_desde": "2026-11-28T11:24:03"
  },
  "filmes": {
   "degrau": 1,
@@ -94,7 +94,8 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ]
+  ],
+  "viral_desde": "2026-11-28T08:20:59"
  },
  "comedia_noturna": {
   "degrau": 0,
@@ -110,7 +111,8 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ]
+  ],
+  "viral_desde": "2026-11-28T11:39:34"
  },
  "cartucho_react": {
   "degrau": 1,
@@ -133,7 +135,8 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ]
+  ],
+  "viral_desde": "2026-11-28T11:20:06"
  },
  "inovare_manhwa_br": {
   "bonus_dia": "2026-11-24",
@@ -159,11 +162,11 @@
     "motivo": "encheu o teto, sem bloqueio"
    }
   ],
-  "viral_desde": "2026-11-27T20:21:11"
+  "viral_desde": "2026-11-28T11:20:06"
  },
  "mundo_que_nao_existe": {
   "degrau": 0,
-  "viral_desde": "2026-11-25T21:39:09"
+  "viral_desde": "2026-11-28T10:20:06"
  },
  "tech_noturno": {
   "degrau": 1,

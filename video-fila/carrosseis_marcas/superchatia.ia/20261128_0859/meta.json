@@ -1,0 +1,25 @@
+{
+ "conta": "superchatia.ia",
+ "marca": "SuperChat IA",
+ "capa": "Várias abas abertas para atender clientes?",
+ "slides": [
+  {
+   "titulo": "Mensagens espalhadas em vários canais",
+   "texto": "Pular entre WhatsApp, Instagram e Telegram cria lentidão no contato. Informações importantes se perdem e o tempo de resposta da equipe aumenta bastante."
+  },
+  {
+   "titulo": "Falta de histórico organizado",
+   "texto": "Sem um registro único, cada novo atendente precisa perguntar tudo de novo. O cliente se cansa e a conversa perde continuidade no suporte."
+  },
+  {
+   "titulo": "Centralização em painel único",
+   "texto": "Reunir todas as conversas em um só lugar simplifica a rotina. Toda a equipe visualiza chamados abertos sem precisar trocar de janela constantemente."
+  },
+  {
+   "titulo": "Apoio de inteligência artificial",
+   "texto": "Com IA integrada ao CRM, tarefas repetitivas ganham agilidade. O atendimento flui melhor, mantendo o contexto de cada conversa salvo com clareza."
+  }
+ ],
+ "legenda": "Alternar entre vários aplicativos atrasa o suporte e frustra quem espera resposta.\nCentralizar mensagens e histórico em um só painel deixa a rotina muito mais organizada.\nConheça o SuperChat IA e transforme a gestão do seu atendimento digital.",
+ "gerado_em": "2026-11-28T09:03:01"
+}

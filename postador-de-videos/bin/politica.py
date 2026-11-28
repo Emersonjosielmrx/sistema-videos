@@ -648,6 +648,7 @@ def horario_publicacao(canal, pedido=None, projeto=None):
     do_dono = [t for t in (_dt(r.get("publish_at")) or _dt(r["ts"]) for r in regs if r.get("projeto") == dono) if t] \
         if res else []
     gap = timedelta(hours=horas)
+    _janela = None  # 28/11: (h0, h1) quando o canal e so_nobre
     # 23/11 (medico_recuperacao "so_nobre"): canal restrito abre o vídeo SÓ no horário nobre (21h de lá = 8,9x a mediana
     # em 2160 Shorts, estado\sinais_shorts.json). Fora da janela -> próximo 21:00. MEDICO_ALAVANCAS=0 desliga.
     _nobre = ((ler_json(RAMPA_FILE, {}).get("canais") or {}).get(canal.get("id")) or {}).get("so_nobre")
@@ -657,12 +658,16 @@ def horario_publicacao(canal, pedido=None, projeto=None):
         if not (_h0 <= _l.hour < _h1):
             _d = _l if _l.hour < _h0 else _l + timedelta(days=1)
             alvo = _d.replace(hour=_h0, minute=0, second=0, microsecond=0)
+        _janela = (_h0, _h1)
     for _ in range(40):
         # Longe do VIZINHO mais proximo, nao depois do ULTIMO agendado (16/10): a rede agenda o Veo ate 2 dias a frente,
         # e "depois do ultimo" empurrava o react de hoje para depois de amanha.
         perto = [t for t in ocupados if abs(alvo - t) < gap] if horas else []
         if perto:
             alvo = max(perto) + gap
+            # 28/11: canal so_nobre - o intervalo nao pode tirar o video da janela; passou dela -> 21h do dia seguinte
+            if _janela and alvo.astimezone(tz).hour >= _janela[1]:
+                alvo = (alvo.astimezone(tz) + timedelta(days=1)).replace(hour=_janela[0], minute=0, second=0, microsecond=0)
             continue
         dia = alvo.astimezone(tz).date()
         n_dia = sum(1 for t in ocupados if t.astimezone(tz).date() == dia)
@@ -671,7 +676,9 @@ def horario_publicacao(canal, pedido=None, projeto=None):
             break
         prox = (alvo.astimezone(tz) + timedelta(days=1)).replace(second=0, microsecond=0)
         slots = _slots_canal(x)
-        if slots:
+        if _janela:  # 28/11: so_nobre - dia seguinte tambem abre na janela (antes caia no 1o slot: 9h/12h/13h)
+            prox = prox.replace(hour=_janela[0], minute=0)
+        elif slots:
             hh, mm = (int(v) for v in slots[0].split(":"))
             prox = prox.replace(hour=hh, minute=mm)
         alvo = prox
