@@ -1,24 +1,19 @@
-# Vigilância 24 h — 2026-11-28T23:50:45
+# Vigilância 24 h — 2026-11-29T04:00:48
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (12)
+## Alarmes desta volta (9)
 - facebook: mesmo erro 6x em 6 h
-- Facebook Mundo Que Não Existe: 0 Reels hoje
-- Carrossel MS Energy: sem sucesso há 193 h (limite 60 h)
-- Longos no YouTube: sem sucesso há 68 h (limite 36 h)
+- Carrossel MS Energy: sem sucesso há 197 h (limite 60 h)
+- Longos no YouTube: sem sucesso há 72 h (limite 36 h)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
-- celulares: 3 celulares fora do adb
+- celulares: 4 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: AplicarNobre28nov (0x1, 28 10:05)
-- [ronda] TAREFAS COM ERRO: ControladorVideos (0x1, 28 23:10)
-- [ronda] TAREFAS COM ERRO: JanelaMudancaMadrugada (0x41306, 27 03:10)
 - [ronda] PRODUCAO DE VIDEO: !! anuncios sem nenhum mp4
 - [ronda] MAQUINAS: !! ssh config diferente da lista unica: asusx: user emerson-asusx (deveria ser emerson)
 - [ronda] asusx: !! servicos falhos: bluetooth.service testes-mint.service
 
-## Casos abertos (176)
-- [duplicado] canal inventoreact com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
-- [duplicado] canal animescomia com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
+## Casos abertos (167)
 - [duplicado] canal dicasfinanceirasdaia com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
 - [duplicado] canal cartuchoreact com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
 - [duplicado] canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
@@ -133,16 +128,9 @@
 - [duplicado] canal cartuchoreact com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
 - [duplicado] canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
 - [revisar] canal bichonoturno com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (gemini-4-argon)
-- [consertar] Carrossel MS Energy: sem sucesso há 109 h (limite 60 h) (-)
-- [consertar] canal gamenoturno com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
-- [consertar] canal mundoquenaoexiste com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
-- [consertar] canal esportenoturno com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
-- [consertar] tiktok: 37 posts até 13:20, normal ~75 (-)
-- [consertar] celulares: nenhum post OK há 3 h+ (10 ok de 26 hoje, 12 na fila) (-)
-- [consertar] Rede: reagendar pro horário nobre: sem sucesso há 48 h (limite 30 h) (-)
-- [consertar] canal inventoreact com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
-- [consertar] _parceiro_20261125.log: mesmo erro 5x (-)
-- [consertar] canal animescomia com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
+- [consertar] Carrossel MS Energy: sem sucesso há 109 h (limite 60 h) (gemini-4-argon)
+- [consertar] canal mundoquenaoexiste com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (gemini-4-argon)
+- [revisar] _parceiro_20261125.log: mesmo erro 5x (gemini-4-argon)
 - [consertar] canal dicasfinanceirasdaia com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
 - [consertar] celulares: 2 celulares fora do adb (-)
 - [consertar] canal cartuchoreact com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
@@ -195,24 +183,24 @@
 - [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): MusicasRVC (-)
 
 ## Últimos fechados
-- [sem_mudanca] celulares: mesmo erro 4x em 6 h — gemini-4-argon / -
-- [falso] TikTok: sem sucesso há 9999 h (limite 8 h) — - / -
-- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): AplicarNobre28nov — - / -
-- [falso] facebook: mesmo erro 6x em 6 h — - / -
-- [falso] [ronda] TAREFAS COM ERRO: JanelaMudancaMadrugada (0x41306, 27 03:10) — - / -
-- [falso] [ronda] TAREFAS COM ERRO: PlantaoTelegram (0x1, 28 06:19) — - / -
-- [falso] facebook: mesmo erro 6x em 6 h — - / -
-- [falso] [ronda] TAREFAS COM ERRO: JanelaMudancaMadrugada (0x41306, 27 03:10) — - / -
-- [falso] facebook: mesmo erro 6x em 6 h — - / -
-- [falso] [ronda] TAREFAS COM ERRO: JanelaMudancaMadrugada (0x41306, 27 03:10) — - / -
-- [falso] facebook: mesmo erro 6x em 6 h — - / -
 - [falso] Facebook Mundo Que Não Existe: 0 Reels hoje — - / -
 - [falso] [ronda] TAREFAS COM ERRO: JanelaMudancaMadrugada (0x41306, 27 03:10) — - / -
 - [falso] [ronda] TAREFAS COM ERRO: PlantaoTelegram (0x1, 28 22:19) — - / -
 - [falso] [ronda] TAREFAS COM ERRO: ControladorVideos (0x1, 28 23:10) — - / -
+- [sem_mudanca] canal gamenoturno com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) — gemini-4-argon / -
+- [sem_mudanca] canal esportenoturno com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) — gemini-4-argon / -
+- [sem_mudanca] tiktok: 37 posts até 13:20, normal ~75 — gemini-4-argon / -
+- [sem_mudanca] celulares: nenhum post OK há 3 h+ (10 ok de 26 hoje, 12 na fila) — gemini-4-argon / -
+- [sem_mudanca] Rede: reagendar pro horário nobre: sem sucesso há 48 h (limite 30 h) — gemini-4-argon / -
+- [sem_mudanca] canal inventoreact com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) — gemini-4-argon / -
+- [sem_mudanca] canal animescomia com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) — gemini-4-argon / -
+- [falso] Instagram (contas de vídeo): sem sucesso há 9999 h (limite 14 h) — - / -
+- [falso] TikTok: sem sucesso há 9999 h (limite 8 h) — - / -
+- [falso] [ronda] INSTAGRAM: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min) — - / -
+- [falso] facebook: mesmo erro 6x em 6 h — - / -
 
 ## Placar dos consertadores
-- **gemini-4-argon**: 31 casos, nota 10% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/17 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/3 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/2 (voltou 0), sem-sucesso-longos: 0/1 (voltou 0)
+- **gemini-4-argon**: 36 casos, nota 8% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/19 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/2 (voltou 0), sem-sucesso-longos: 0/2 (voltou 0), sem-sucesso-msenergy: 0/1 (voltou 0)
 - **gemini/gemini-4-hydrogen**: 1 casos, nota 0% — postagem-tiktok: 0/1 (voltou 0)
 - **cw/claude-sonnet-5-5**: 32 casos, nota 6% — capa-longo: 2/27 (voltou 0), postagem-tiktok: 0/1 (voltou 0), qualidade-longo: 0/4 (voltou 0)
 - **kr/claude-sonnet-4.5**: 2 casos, nota 100% — capa-longo: 1/1 (voltou 0), solar-montagem: 1/1 (voltou 0)

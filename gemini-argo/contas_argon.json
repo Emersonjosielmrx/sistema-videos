@@ -4,16 +4,16 @@
    "email": "emersonjosiel2029@gmail.com",
    "apelido": "emersonjosiel2029",
    "bloqueada": false,
-   "ultimo_uso": "2026-11-29T00:13",
+   "ultimo_uso": "2026-11-29T04:06",
    "erros_seguidos": 0,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1476,
-    "erros": 319,
-    "seg_total": 67996.6
+    "ok": 1552,
+    "erros": 320,
+    "seg_total": 70719.4
    },
-   "ultimo_erro": "HTTPSConnectionPool(host='gemini.google.com', port=443): Max retries exceeded with url: /app (Caused by SSLError(SSLEOFE",
+   "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "voltou_em": "2026-11-28T23:27",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
@@ -21,16 +21,16 @@
    "email": "emersonjosiel2030@gmail.com",
    "apelido": "emersonjosiel2030",
    "bloqueada": false,
-   "ultimo_uso": "2026-11-28T23:54",
+   "ultimo_uso": "2026-11-29T02:59",
    "erros_seguidos": 0,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1324,
+    "ok": 1340,
     "erros": 318,
-    "seg_total": 61784.1
+    "seg_total": 63037.2
    },
-   "voltou_em": "2026-11-28T23:27",
+   "voltou_em": "2026-11-29T01:25",
    "ultimo_erro": "HTTPSConnectionPool(host='gemini.google.com', port=443): Max retries exceeded with url: /app (Caused by SSLError(SSLEOFE",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
@@ -59,16 +59,16 @@
    "email": "emersonjosiel2033@gmail.com",
    "apelido": "emersonjosiel2033",
    "bloqueada": false,
-   "ultimo_uso": "2026-11-28T23:56",
+   "ultimo_uso": "2026-11-29T02:03",
    "erros_seguidos": 0,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1371,
-    "erros": 320,
-    "seg_total": 50327.8
+    "ok": 1374,
+    "erros": 321,
+    "seg_total": 50854.5
    },
-   "ultimo_erro": "HTTPSConnectionPool(host='gemini.google.com', port=443): Max retries exceeded with url: /app (Caused by SSLError(SSLEOFE",
+   "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "voltou_em": "2026-11-28T20:47",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
@@ -97,13 +97,13 @@
    "email": "inovaremanhwaversethai@gmail.com",
    "apelido": "inovaremanhwaversethai",
    "bloqueada": false,
-   "ultimo_uso": "2026-11-28T23:24",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-11-29T01:24",
+   "erros_seguidos": 1,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 1235,
-    "erros": 329,
+    "erros": 330,
     "seg_total": 46677.9
    },
    "ultimo_erro": "resposta vazia",
@@ -349,12 +349,12 @@
    "email": "fabricadeautomacoes0@gmail.com",
    "apelido": "fabricadeautomacoes0",
    "bloqueada": false,
-   "ultimo_uso": "2026-11-28T07:02",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-11-29T01:07",
+   "erros_seguidos": 2,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 349,
-    "erros": 209,
+    "erros": 210,
     "seg_total": 10758.4
    },
    "volta_exata": false,
@@ -433,42 +433,35 @@
    "email": "empressinovare@gmail.com",
    "apelido": "empressinovare",
    "bloqueada": false,
-   "ultimo_uso": "2026-11-26T18:22",
-   "erros_seguidos": 2,
+   "ultimo_uso": "2026-11-29T02:33",
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "volta_exata": false,
    "stats": {
-    "ok": 88,
+    "ok": 89,
     "erros": 131,
-    "seg_total": 2562.0
+    "seg_total": 2675.2
    },
    "ultimo_erro": "empressinovare: ressincronização pelo cofre falhou (conta deslogada?)",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "voltou_em": "2026-11-16T04:49",
-   "confirmar_volta": true,
-   "espera_min": 180,
-   "sem_cota_ate": "2026-11-27T03:24",
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "voltou_em": "2026-11-29T02:33"
   },
   {
    "email": "fabiovideoseducativos@gmail.com",
    "apelido": "fabiovideoseducativos",
    "bloqueada": false,
-   "ultimo_uso": "2026-11-25T19:45",
+   "ultimo_uso": "2026-11-29T00:59",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 171,
+    "ok": 172,
     "erros": 148,
-    "seg_total": 8245.9
+    "seg_total": 8314.5
    },
    "ultimo_erro": "HTTPSConnectionPool(host='gemini.google.com', port=443): Max retries exceeded with url: /app (Caused by SSLError(SSLEOFE",
    "volta_exata": false,
-   "voltou_em": "2026-11-16T02:46",
+   "voltou_em": "2026-11-29T00:59",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true,
-   "espera_min": 180,
-   "sem_cota_ate": "2026-11-28T07:52",
    "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {

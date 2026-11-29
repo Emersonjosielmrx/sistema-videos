@@ -38,9 +38,10 @@ def _alfa(g):
 
 
 def _dims(video):
+    flags = 0x08000000 if os.name == "nt" else 0
     r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
                         "stream=width,height,r_frame_rate:format=duration", "-of", "json", str(video)],
-                       capture_output=True, text=True, timeout=60)
+                       capture_output=True, text=True, timeout=180, creationflags=flags)
     d = json.loads(r.stdout)
     s = d["streams"][0]
     num, den = (s.get("r_frame_rate") or "30/1").split("/")
@@ -366,15 +367,36 @@ def _marcas_fixas(video, W, H, dur, n=16):
     o traço denso de anime passa dos 70% por acaso no meio da tela e virava borrão (18/10: logo real 28%, acaso 0%)."""
     w, h = W // 2, H // 2
     cont, k = np.zeros((h, w), np.int32), 0
-    for i in range(n):
-        t = dur * (0.05 + 0.9 * i / (n - 1))
-        r = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{t:.2f}", "-i", str(video), "-frames:v", "1",
-                            "-vf", f"scale={w}:{h},format=gray", "-f", "rawvideo", "-"], capture_output=True, timeout=180)
-        if len(r.stdout) < w * h:
-            continue
-        cont += cv2.dilate(cv2.Canny(np.frombuffer(r.stdout[:w * h], np.uint8).reshape(h, w), 50, 130),
-                           np.ones((3, 3), np.uint8)) > 0
-        k += 1
+    flags = 0x08000000 if os.name == "nt" else 0
+    if dur <= 240:
+        p = subprocess.Popen(["ffmpeg", "-v", "error", "-i", str(video), "-vf",
+                              f"fps={n / max(dur, 1.0):.5f},scale={w}:{h},format=gray", "-f", "rawvideo", "-"],
+                             stdout=subprocess.PIPE, creationflags=flags)
+        try:
+            while k < n + 2:
+                buf = p.stdout.read(w * h)
+                if len(buf) < w * h:
+                    break
+                cont += cv2.dilate(cv2.Canny(np.frombuffer(buf, np.uint8).reshape(h, w), 50, 130),
+                                   np.ones((3, 3), np.uint8)) > 0
+                k += 1
+        finally:
+            p.stdout.close()
+            p.wait()
+    else:
+        for i in range(n):
+            t = dur * (0.05 + 0.9 * i / (n - 1))
+            try:
+                r = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{t:.2f}", "-i", str(video), "-frames:v", "1",
+                                    "-vf", f"scale={w}:{h},format=gray", "-f", "rawvideo", "-"],
+                                   capture_output=True, timeout=180, creationflags=flags)
+            except subprocess.TimeoutExpired:
+                continue
+            if len(r.stdout) < w * h:
+                continue
+            cont += cv2.dilate(cv2.Canny(np.frombuffer(r.stdout[:w * h], np.uint8).reshape(h, w), 50, 130),
+                               np.ones((3, 3), np.uint8)) > 0
+            k += 1
     if k < 4:
         return [], []
     # 70% e não 100%: num quadro de fundo claro ou de transição a marca some e o AND zerava tudo (OpusClip, 18/10)

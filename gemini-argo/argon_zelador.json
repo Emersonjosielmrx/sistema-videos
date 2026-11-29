@@ -1,15 +1,23 @@
 {
  "contas": 29,
- "prontas": 7,
- "cookies_mortos": 22,
+ "prontas": 8,
+ "cookies_mortos": 21,
  "sem_cota": 0,
  "bloqueadas": 0,
- "aguardando_oi": 21,
+ "aguardando_oi": 19,
  "proxima_volta": null,
  "ultimas_voltas": [
   [
-   "2026-11-28T23:27",
+   "2026-11-29T02:33",
+   "empressinovare"
+  ],
+  [
+   "2026-11-29T01:25",
    "emersonjosiel2030"
+  ],
+  [
+   "2026-11-29T00:59",
+   "fabiovideoseducativos"
   ],
   [
    "2026-11-28T23:27",
@@ -30,18 +38,10 @@
   [
    "2026-11-28T20:41",
    "inovaremanhwaverseing"
-  ],
-  [
-   "2026-11-28T20:33",
-   "inovaremanhwabr"
-  ],
-  [
-   "2026-11-18T12:31",
-   "emersongencshin"
   ]
  ],
- "em": "2026-11-29T00:04:45",
- "duracao_s": 404,
+ "em": "2026-11-29T04:07:47",
+ "duracao_s": 284,
  "conferidas": 3,
  "mortas_vistas": [
   "comoseriasecomia",
@@ -59,7 +59,6 @@
   "inovarecap",
   "emersongenc",
   "emersongencshin",
-  "empressinovare",
   "fabiovideoseducativos",
   "gameoftroneskingsroadbrasil",
   "vendeafiliados3",

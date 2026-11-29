@@ -1,0 +1,20 @@
+{
+ "titulo": "Tem um ácido dentro do seu estômago, comendo suas próprias células agora",
+ "descricao": "Tem um ácido dentro do seu estômago, comendo suas próprias células agora.\n\nHistoria e imagens criadas com inteligencia artificial.",
+ "tags": [
+  "corpo humano",
+  "fatos",
+  "curiosidades",
+  "voce sabia",
+  "fatos chocantes",
+  "ciencia"
+ ],
+ "comentario": "",
+ "llm": false,
+ "estrategia": {
+  "titulo": "pergunta",
+  "gancho": "pergunta_direta",
+  "comentario": "a_ou_b"
+ },
+ "bloqueado": null
+}

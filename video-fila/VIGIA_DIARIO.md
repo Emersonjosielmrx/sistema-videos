@@ -537,3 +537,20 @@ STATUS: REVISAR - Recap longo com 25/25 GPUs sem conta verificada; aguardar reno
 - Causa prov�vel: Instabilidade tempor�ria de rede/proxy ou conflito moment�neo de acesso a arquivo.
 - CONSERTO PROPOSTO: nenhum (falhas transientes pontuais j� tratadas ou recuperadas automaticamente pelas rotinas).
 - Estado: NADA A FAZER
+## 20261129_0035 — Recap longo pausado por limite de contas (401 / 7 GPUs) e parceiro operando
+- Motivo / O que achei: anime_health_monitor.log e parceiro_postar_auto.log mostram recap longo pausado devido ao limite de contas (401 / 7 de 7 GPUs sem conta verificada, aguardando reavaliação de cota), enquanto o parceiro_diario e o capar_shorts operam normalmente, gerando capas e postando vídeos na fila.
+- Causa provável: Limite de cota diária do YouTube nas contas associadas às GPUs e controle padrão de pausa.
+- CONSERTO PROPOSTO: nenhum (modo só aviso; aguardar reavaliação de cota e verificar rotinas).
+- Estado: NADA A FAZER
+
+## 20261129_0155 � recap longo: status da VPS ileg�vel (URLError: <urlopen error timed out>)
+- Motivo / O que achei (trecho de log): anime_health_monitor.log e parceiro_postar.log mostram verifica��o normal com falha transiente de rede/proxy (URLError / Groq ProxyError). O postador executou com c�digo 0 e sem impacto cr�tico nos processos principais.
+- Causa prov�vel: Instabilidade tempor�ria de rede ou proxy na consulta � VPS/Groq.
+- CONSERTO PROPOSTO: nenhum (falha transiente resolvida automaticamente pela rotina).
+- Estado: NADA A FAZER
+## 20261129_0335 — Vigia executado: canais e postador operando normalmente com rotinas automáticas
+- Motivo / O que achei (trecho de log): Logs de parceiro_postar.log e anime_health_monitor.log mostram rotinas rodando regularmente (postagens ativas, verificação de cota e cooldown do YouTube). Houve pequenos avisos pontuais de proxy (Groq ProxyError) e WinError 32 anterior em capar_shorts.log, sem impacto crítico na operação geral.
+- Causa provável: Variações transitórias de rede no proxy e bloqueios normais de cota/rajada do YouTube Studio.
+- CONSERTO PROPOSTO: nenhum (sistema sob controle, apenas monitoramento passivo).
+- Estado: NADA A FAZER
+STATUS: OK
