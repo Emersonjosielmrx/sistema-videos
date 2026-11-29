@@ -72,7 +72,7 @@
     "motivo": "encheu o teto, sem bloqueio"
    }
   ],
-  "viral_desde": "2026-11-29T10:28:50"
+  "viral_desde": "2026-11-29T15:24:34"
  },
  "bicho_noturno": {
   "degrau": 1,
@@ -84,7 +84,7 @@
     "motivo": "encheu o teto, sem bloqueio"
    }
   ],
-  "viral_desde": "2026-11-29T10:20:20"
+  "viral_desde": "2026-11-29T13:21:08"
  },
  "misterios_noturnos": {
   "degrau": 1,
@@ -96,7 +96,7 @@
     "motivo": "encheu o teto, sem bloqueio"
    }
   ],
-  "viral_desde": "2026-11-29T10:20:20"
+  "viral_desde": "2026-11-29T13:21:08"
  },
  "inventoreact": {
   "degrau": 1,
@@ -158,7 +158,7 @@
     "motivo": "encheu o teto, sem bloqueio"
    }
   ],
-  "viral_desde": "2026-11-29T10:20:20"
+  "viral_desde": "2026-11-29T13:21:09"
  },
  "inovare_manhwa_br": {
   "bonus_dia": "2026-11-24",
@@ -189,7 +189,7 @@
     "motivo": "encheu o teto, sem bloqueio"
    }
   ],
-  "viral_desde": "2026-11-29T10:20:20"
+  "viral_desde": "2026-11-29T13:21:08"
  },
  "mundo_que_nao_existe": {
   "degrau": 0,
@@ -208,7 +208,8 @@
   ]
  },
  "manhwa_hindi": {
-  "degrau": 0
+  "degrau": 0,
+  "viral_desde": "2026-11-29T13:22:27"
  },
  "manhwa_thai": {
   "degrau": 0,

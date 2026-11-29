@@ -4,38 +4,35 @@
    "email": "emersonjosiel2029@gmail.com",
    "apelido": "emersonjosiel2029",
    "bloqueada": false,
-   "ultimo_uso": "2026-11-29T11:28",
+   "ultimo_uso": "2026-11-29T15:52",
    "erros_seguidos": 0,
    "volta_exata": true,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1636,
-    "erros": 322,
-    "seg_total": 74782.6
+    "ok": 1657,
+    "erros": 323,
+    "seg_total": 75588.8
    },
-   "ultimo_erro": "HTTPSConnectionPool(host='gemini.google.com', port=443): Max retries exceeded with url: /_/BardChatUi/data/assistant.lam",
-   "voltou_em": "2026-11-29T10:25",
+   "ultimo_erro": "passou de 580s (a VPS já desistiu)",
+   "voltou_em": "2026-11-29T15:23",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "emersonjosiel2030@gmail.com",
    "apelido": "emersonjosiel2030",
    "bloqueada": false,
-   "ultimo_uso": "2026-11-29T11:38",
+   "ultimo_uso": "2026-11-29T15:36",
    "erros_seguidos": 0,
-   "volta_exata": false,
+   "volta_exata": true,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1386,
+    "ok": 1390,
     "erros": 318,
-    "seg_total": 65207.0
+    "seg_total": 65788.5
    },
-   "voltou_em": "2026-11-29T10:27",
+   "voltou_em": "2026-11-29T15:23",
    "ultimo_erro": "HTTPSConnectionPool(host='gemini.google.com', port=443): Max retries exceeded with url: /app (Caused by SSLError(SSLEOFE",
-   "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true,
-   "espera_min": 14,
-   "sem_cota_ate": "2026-11-29T12:08"
+   "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "comoseriasecomia@gmail.com",
@@ -62,17 +59,17 @@
    "email": "emersonjosiel2033@gmail.com",
    "apelido": "emersonjosiel2033",
    "bloqueada": false,
-   "ultimo_uso": "2026-11-29T10:40",
+   "ultimo_uso": "2026-11-29T15:14",
    "erros_seguidos": 0,
-   "volta_exata": true,
+   "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1416,
+    "ok": 1442,
     "erros": 321,
-    "seg_total": 53446.4
+    "seg_total": 54505.4
    },
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
-   "voltou_em": "2026-11-29T08:50",
+   "voltou_em": "2026-11-29T14:10",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
   {
@@ -100,22 +97,18 @@
    "email": "inovaremanhwaversethai@gmail.com",
    "apelido": "inovaremanhwaversethai",
    "bloqueada": false,
-   "ultimo_uso": "2026-11-29T11:16",
+   "ultimo_uso": "2026-11-29T16:10",
    "erros_seguidos": 0,
    "volta_exata": true,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1274,
-    "erros": 333,
-    "seg_total": 47989.2
+    "ok": 1302,
+    "erros": 334,
+    "seg_total": 49208.5
    },
    "ultimo_erro": "resposta vazia",
-   "voltou_em": "2026-11-28T20:47",
-   "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true,
-   "espera_min": 14,
-   "sem_cota_ate": "2026-11-29T13:43",
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "voltou_em": "2026-11-29T13:46",
+   "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "solarmundo195@gmail.com",
@@ -142,15 +135,15 @@
    "email": "inovaremanhwabr@gmail.com",
    "apelido": "inovaremanhwabr",
    "bloqueada": false,
-   "ultimo_uso": "2026-11-29T09:46",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-11-29T15:04",
+   "erros_seguidos": 1,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1257,
-    "erros": 306,
-    "seg_total": 44439.3
+    "ok": 1260,
+    "erros": 307,
+    "seg_total": 44617.8
    },
-   "ultimo_erro": "HTTPSConnectionPool(host='gemini.google.com', port=443): Max retries exceeded with url: /app (Caused by NameResolutionEr",
+   "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "volta_exata": false,
    "voltou_em": "2026-11-28T20:33",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>"
@@ -159,18 +152,22 @@
    "email": "inovaremanhwaverseing@gmail.com",
    "apelido": "inovaremanhwaverseing",
    "bloqueada": false,
-   "ultimo_uso": "2026-11-28T20:41",
+   "ultimo_uso": "2026-11-29T13:42",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1134,
+    "ok": 1139,
     "erros": 323,
-    "seg_total": 47147.6
+    "seg_total": 47393.8
    },
-   "volta_exata": false,
+   "volta_exata": true,
    "voltou_em": "2026-11-28T20:41",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "ultimo_erro": "HTTPSConnectionPool(host='gemini.google.com', port=443): Max retries exceeded with url: /app (Caused by SSLError(SSLEOFE"
+   "ultimo_erro": "HTTPSConnectionPool(host='gemini.google.com', port=443): Max retries exceeded with url: /app (Caused by SSLError(SSLEOFE",
+   "confirmar_volta": true,
+   "espera_min": 14,
+   "sem_cota_ate": "2026-11-29T17:09",
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "aulacomia@gmail.com",
@@ -215,13 +212,13 @@
    "email": "inovaremultiatendimento@gmail.com",
    "apelido": "inovaremultiatendimento",
    "bloqueada": false,
-   "ultimo_uso": "2026-11-28T21:06",
+   "ultimo_uso": "2026-11-29T14:54",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 590,
+    "ok": 592,
     "erros": 309,
-    "seg_total": 25941.2
+    "seg_total": 26056.0
    },
    "volta_exata": false,
    "voltou_em": "2026-11-28T21:06",
@@ -293,12 +290,12 @@
    "email": "emersonjosiel1995@gmail.com",
    "apelido": "emersonjosiel1995",
    "bloqueada": false,
-   "ultimo_uso": "2026-11-29T07:30",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-11-29T13:35",
+   "erros_seguidos": 2,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 477,
-    "erros": 234,
+    "erros": 235,
     "seg_total": 15323.8
    },
    "volta_exata": false,
@@ -416,12 +413,12 @@
    "email": "emersongencshin@gmail.com",
    "apelido": "emersongencshin",
    "bloqueada": false,
-   "ultimo_uso": "2026-11-29T07:30",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-11-29T13:36",
+   "erros_seguidos": 2,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 194,
-    "erros": 157,
+    "erros": 158,
     "seg_total": 8414.7
    },
    "ultimo_erro": "emersongencshin: ressincronização pelo cofre falhou (conta deslogada?)",
@@ -494,12 +491,12 @@
    "email": "vendeafiliados3@gmail.com",
    "apelido": "vendeafiliados3",
    "bloqueada": false,
-   "ultimo_uso": "2026-11-29T07:31",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-11-29T13:35",
+   "erros_seguidos": 1,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 67,
-    "erros": 134,
+    "erros": 135,
     "seg_total": 2673.4
    },
    "ultimo_erro": "vendeafiliados3: ressincronização pelo cofre falhou (conta deslogada?)",

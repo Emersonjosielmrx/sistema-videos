@@ -1898,3 +1898,5 @@
 - 2026-11-29 09:23 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): facebook: mesmo erro 6x em 6 h EVIDÊNCIA: logs\facebook_20261129.log: upload não  → [20261129_092052_bf04.md](20261129_092052_bf04.md)
 - 2026-11-29 09:46 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: FacebookVigia (0x1, 29 09:20) EVIDÊNCIA: Achado pela RO → [20261129_094049_b3e9.md](20261129_094049_b3e9.md)
 - 2026-11-29 09:51 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] ESTADO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min) EVIDÊNCIA: Ac → [20261129_094049_0125.md](20261129_094049_0125.md)
+- 2026-11-29 14:24 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): Rede: reagendar pro horário nobre: sem sucesso há 30 h (limite 30 h) EVIDÊNCIA: D → [20261129_142050_31f9.md](20261129_142050_31f9.md)
+- 2026-11-29 15:33 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): facebook: mesmo erro 6x em 6 h EVIDÊNCIA: logs\facebook_20261129.log: upload não  → [20261129_153052_2dc8.md](20261129_153052_2dc8.md)

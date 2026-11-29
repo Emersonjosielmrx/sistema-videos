@@ -564,3 +564,8 @@ STATUS: OK
 - Causa provável: Instabilidade temporária de rede/proxy e estado do PC2/alimentador.
 - CONSERTO PROPOSTO: nenhum (modo só aviso; verificação cíclica automática trata falhas transientes e monitora o estado).
 - Estado: NADA A FAZER
+## 20261129_1256 — recap longo: contas sem verificação / cota e parceiro operando
+- Motivo / O que achei (trecho de log): anime_ocioso_20261129.log e logs recentes de parceiro_postar_auto.log mostram recap longo pausado por falta de contas verificadas/cota (GPUs sem conta), enquanto o parceiro_diario e o capar_shorts operam normalmente.
+- Causa provável: Limite de cota diária do YouTube e verificação de contas nas GPUs.
+- CONSERTO PROPOSTO: nenhum (modo só aviso; aguardar reavaliação de cota e verificar rotinas).
+- Estado: NADA A FAZER

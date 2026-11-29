@@ -1,22 +1,21 @@
-# Vigilância 24 h — 2026-11-29T12:00:47
+# Vigilância 24 h — 2026-11-29T16:00:48
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (10)
+## Alarmes desta volta (11)
 - facebook: mesmo erro 6x em 6 h
-- Carrossel MS Energy: sem sucesso há 205 h (limite 60 h)
-- Longos no YouTube: sem sucesso há 80 h (limite 36 h)
+- Carrossel MS Energy: sem sucesso há 209 h (limite 60 h)
+- Longos no YouTube: sem sucesso há 84 h (limite 36 h)
+- Rede: reagendar pro horário nobre: sem sucesso há 32 h (limite 30 h)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - celulares: 4 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: AplicarNobre28nov (0x1, 28 10:05)
-- [ronda] TAREFAS COM ERRO: SalvarGithub (0x1, 29 08:00)
+- [ronda] TAREFAS COM ERRO: ColetarViewsLongos (0x41306, 29 15:11)
 - [ronda] PRODUCAO DE VIDEO: !! anuncios sem nenhum mp4
-- [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
+- [ronda] O QUE ESTA SEGURADO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 - [ronda] asusx: !! servicos falhos: bluetooth.service testes-mint.service
 
-## Casos abertos (165)
-- [duplicado] canal mundoquenaoexiste com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
-- [duplicado] canal esportenoturno com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
+## Casos abertos (164)
 - [duplicado] canal inventoreact com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
 - [duplicado] canal animescomia com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
 - [duplicado] canal dicasfinanceirasdaia com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
@@ -180,9 +179,9 @@
 - [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): MusicasRVC (-)
 - [consertar] [ronda] TAREFAS COM ERRO: SalvarGithub (0x1, 29 08:00) (-)
 - [consertar] [ronda] ESTADO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min) (-)
+- [consertar] Rede: reagendar pro horário nobre: sem sucesso há 30 h (limite 30 h) (-)
 
 ## Últimos fechados
-- [falso] [ronda] TAREFAS COM ERRO: PlantaoTelegram (0x1, 28 22:19) — - / -
 - [falso] [ronda] TAREFAS COM ERRO: ControladorVideos (0x1, 28 23:10) — - / -
 - [sem_mudanca] canal gamenoturno com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) — gemini-4-argon / -
 - [sem_mudanca] canal esportenoturno com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) — gemini-4-argon / -
@@ -197,6 +196,7 @@
 - [falso] facebook: mesmo erro 6x em 6 h — - / -
 - [falso] facebook: mesmo erro 6x em 6 h — - / -
 - [falso] [ronda] TAREFAS COM ERRO: FacebookVigia (0x1, 29 09:20) — - / -
+- [falso] facebook: mesmo erro 6x em 6 h — - / -
 
 ## Placar dos consertadores
 - **gemini-4-argon**: 36 casos, nota 8% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/19 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/2 (voltou 0), sem-sucesso-longos: 0/2 (voltou 0), sem-sucesso-msenergy: 0/1 (voltou 0)
