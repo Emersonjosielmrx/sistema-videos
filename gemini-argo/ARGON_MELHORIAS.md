@@ -179,3 +179,5 @@ deixa no Windows) e os pedidos caindo no que ainda subia. Argon fora ~1 h.
   respondeu nos 2 caminhos) e :20199 (normal: acentos e ferramentas ok); produção conferida depois.
 - Ligar o bloqueio (só depois de alguns dias de log limpo): `systemctl edit antigravity-cc-proxy` ->
   `[Service]` `Environment=MODO_CHAVE=exigir`, depois `systemctl restart antigravity-cc-proxy`. Desfazer = apagar a linha.
+
+- 28/11/2026: Google trocou o Gemini 4 Argon pelo 4 Neon na web. gemini_http.py: MODELOS['argon'] = 9d8ca3786ebdfbea (4 Neon), _NOME_SERVIDO argon->neon (bak: gemini_http.py.bak_2811_neon). Antes disso todo pedido gemini-4-argon caia no Sonnet 5.5 web (msg_sub_). Chave interna e id do seletor continuam 'argon'.

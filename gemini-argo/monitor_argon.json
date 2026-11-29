@@ -1,21 +1,13 @@
 {
-  "funcionando": false,
-  "previsao_avisada": "2026-11-28T20:25",
-  "teste_falhou_em": "2026-11-28T17:24:56.968795",
+  "funcionando": true,
+  "previsao_avisada": null,
+  "teste_falhou_em": null,
   "leitura": {
-    "em": "2026-11-28T19:54:56",
+    "em": "2026-11-29T00:14:58",
     "contas": 29,
-    "prontas": 0,
-    "voltas": [
-      "2026-11-28T20:25",
-      "2026-11-28T20:26",
-      "2026-11-28T20:27",
-      "2026-11-28T20:36",
-      "2026-11-28T20:42",
-      "2026-11-28T20:46",
-      "2026-11-28T21:06"
-    ],
+    "prontas": 7,
+    "voltas": [],
     "exata": false,
-    "cookies_mortos": 29
+    "cookies_mortos": 22
   }
 }

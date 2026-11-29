@@ -53,7 +53,8 @@ UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36")
 
 MODELOS = {
-    "argon": "95a4c0abcba24364",
+    # 28/11: o Google trocou o 4 Argon pelo 4 Neon; o id antigo 95a4c0abcba24364 passou a servir o 3.5 Flash Lite
+    "argon": "9d8ca3786ebdfbea",  # 4 Neon
     "pro": "e6fa609c3fa255c0",
     "flash": "56fdd199312815e2",
     "flash-lite": "8c46e95b1a07cecc",
@@ -100,7 +101,7 @@ def _buscar_volta(apelido):
     threading.Thread(target=rodar, daemon=True, name=f"volta-{apelido}").start()
 
 
-_NOME_SERVIDO = {"argon": "argon", "pro": "pro"}  # 29/10: o Pro (servido "3.1 Pro") divide a cota com o Argon
+_NOME_SERVIDO = {"argon": "neon", "pro": "pro"}  # 28/11: servido "4 Neon" (antes "4 Argon")  # 29/10: o Pro (servido "3.1 Pro") divide a cota com o Argon
 
 
 def _conferir_servido(bruto, modelo):

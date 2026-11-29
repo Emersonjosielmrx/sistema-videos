@@ -355,3 +355,5 @@ Medido: 1.645 Shorts de parceiro PRONTOS; 377 presos em 17 canais travados pelo 
 28/11 12:00 - AplicarNobre28nov recusou por guarda rigida (linha if slots: esperada); guarda corrigida (.bak_obra_nobre), aplicado e testado 3 canais as 21h. 
 - 28/11 15h: asusx formatado (Mint) = 100.109.114.63 user emerson-asusx, ffmpeg copiado do STI p/ ~/bin; itau = 100.90.133.57; ssh config, celulares.py e maquinas.json atualizados (.bak_28nov_*). Os 2 medem LIVRE. 
 - 28/11 15h40: LOGISTICA_MAQUINAS_28NOV.md - pilha enche ate 6/rodada pela casa (encher_pilha .bak_28nov_pilha); disparar_sti.py serve outros notebooks com NOTEBOOK_SHORT (.bak_28nov_multi); clonar_sti.sh copiando o pipeline do STI p/ itau e asusx (termina ~00-02h de 29/11). 
+
+- 28/11/2026: Google trocou o Gemini 4 Argon pelo 4 Neon na web. gemini_http.py: MODELOS['argon'] = 9d8ca3786ebdfbea (4 Neon), _NOME_SERVIDO argon->neon (bak: gemini_http.py.bak_2811_neon). Antes disso todo pedido gemini-4-argon caia no Sonnet 5.5 web (msg_sub_). Chave interna e id do seletor continuam 'argon'.
