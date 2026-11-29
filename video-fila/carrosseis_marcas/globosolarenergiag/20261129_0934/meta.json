@@ -1,0 +1,25 @@
+{
+ "conta": "globosolarenergiag",
+ "marca": "Globo Solar",
+ "capa": "O sol do Pará gera energia?",
+ "slides": [
+  {
+   "titulo": "Luz constante o ano todo",
+   "texto": "Em Concórdia do Pará, a luminosidade natural abundante permite que os sistemas fotovoltaicos captem claridade até mesmo em dias com céu nublado."
+  },
+  {
+   "titulo": "Como a chuva ajuda",
+   "texto": "As pancadas de chuva frequentes na nossa região limpam a poeira acumulada nos painéis, mantendo a captação de luz sempre ativa de forma natural."
+  },
+  {
+   "titulo": "Funcionamento durante o dia",
+   "texto": "A luz solar é convertida em eletricidade para abastecer ventiladores, lâmpadas e geladeiras, gerando autonomia limpa para comércios, sítios e residências."
+  },
+  {
+   "titulo": "Conexão com a rede",
+   "texto": "A energia excedente que você não consome durante a tarde é enviada para a rede elétrica local, gerando créditos para uso posterior."
+  }
+ ],
+ "legenda": "Você já reparou na força do sol que brilha aqui na nossa região?\nA luz natural de Concórdia do Pará pode ser aproveitada todos os dias.\nSalve este post para entender como funciona a energia solar.",
+ "gerado_em": "2026-11-29T09:36:46"
+}

@@ -1,0 +1,156 @@
+{
+ "conta": "sintetizerisada",
+ "produto": "agenda_ia",
+ "marca": "Agenda IA",
+ "titulo": "Como funciona a remarcação de horários",
+ "legenda": "Seus clientes remarcam horários a qualquer hora direto no WhatsApp, sem complicações. Conheça a praticidade dos agendamentos automáticos 24 horas.\nSaiba mais no link do perfil.\n\n👉 Chame no direct • link no perfil\n\n#agendamentoonline #clinica #salaodebeleza #barbearia #inteligenciaartificial",
+ "roteiro": {
+  "gancho_tela": "Remarcar horário no WhatsApp",
+  "pergunta_cliente": "Seu cliente desiste quando precisa remarcar um horário marcado?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Trocar horários manualmente pelo WhatsApp travava a rotina da recepção e gerava desencontros constantes.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "standing in a modern, tidy and well-lit dental clinic reception, professional atmosphere",
+    "real_tema": "dificuldade de remarcar",
+    "destaques": [
+     "trocar horários",
+     "gerava desencontros"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_sintetizerisada_20261129_045042_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "A IA agenda, confirma e reagenda sozinha no WhatsApp, sem conflito e sem duplo agendamento.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "standing in a bright and elegant hair salon counter, tidy and well lit",
+    "real_tema": "reagendamento automático",
+    "destaques": [
+     "reagenda sozinha",
+     "sem duplo agendamento"
+    ],
+    "conversa": [
+     {
+      "de": "cliente",
+      "texto": "Oi, preciso remarcar meu horário de amanhã."
+     },
+     {
+      "de": "empresa",
+      "texto": "Olá! Tenho quinta às 14h ou sexta às 10h. Qual prefere?"
+     },
+     {
+      "de": "cliente",
+      "texto": "Quinta às 14h, por favor."
+     },
+     {
+      "de": "empresa",
+      "texto": "Perfeito! Horário reagendado para quinta-feira às 14h."
+     }
+    ],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_sintetizerisada_20261129_045042_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_sintetizerisada_20261129_045042_1.png"
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Minha empresa tem agendamentos automáticos 24 horas, mantendo a grade sempre certa sem esforço.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "standing at the reception desk of a clean, well-lit physiotherapy studio",
+    "real_tema": "agenda organizada 24h",
+    "destaques": [
+     "agendamentos automáticos",
+     "sempre certa"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_sintetizerisada_20261129_045042_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_sintetizerisada_20261129_045042_1.png"
+   }
+  ],
+  "legenda": "Seus clientes remarcam horários a qualquer hora direto no WhatsApp, sem complicações. Conheça a praticidade dos agendamentos automáticos 24 horas.\nSaiba mais no link do perfil.",
+  "titulo": "Como funciona a remarcação de horários",
+  "modelo_roteiro": "antigravity/gemini-3.8-flash-tiered (Argon falhou)",
+  "pauta_id": "reagendamento_sem_atrito",
+  "pauta_tipo": "como_funciona",
+  "tempo_roteiro_s": 193,
+  "tentativas_roteiro": 1
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "moana",
+ "efeito_transicao": "fogo",
+ "trilha": "calm_chill.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\sintetizerisada_20261129_044728\\dono_3.mp4",
+ "duracao_s": 32.19,
+ "trava_final": {
+  "ok": true,
+  "motivos": [],
+  "obs": "versão do editor (nota dos verificadores)"
+ },
+ "formato": "explicativo+veo+editor",
+ "gerado_em": "2026-11-29T06:01:40",
+ "variante": "dono_tres_veo_final",
+ "cenas_dono_feitas": [
+  1,
+  2,
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [],
+ "veo_extra_feitos": [
+  "cartao"
+ ],
+ "veo_total": 4,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.87,
+   "fala": "Seu cliente desiste quando precisa remarcar um horário marcado?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.87,
+   "fim": 12.7,
+   "fala": "Trocar horários manualmente pelo WhatsApp travava a rotina da recepção e gerava desencontros constantes.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 12.7,
+   "fim": 20.37,
+   "fala": "A IA agenda, confirma e reagenda sozinha no WhatsApp, sem conflito e sem duplo agendamento.",
+   "tipo": "dono"
+  },
+  {
+   "n": 3,
+   "ini": 20.37,
+   "fim": 28.2,
+   "fala": "Minha empresa tem agendamentos automáticos 24 horas, mantendo a grade sempre certa sem esforço.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 28.2,
+   "fim": 32.19,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ],
+ "lapidar": {
+  "nota": 6.5,
+  "notas": {
+   "legibilidade": 7.0,
+   "movimento": 6.0,
+   "roteiro_marca": 7.0,
+   "diretor": 6.0
+  },
+  "graves": 5,
+  "reprovar": false,
+  "motivo": ""
+ },
+ "editor": true
+}

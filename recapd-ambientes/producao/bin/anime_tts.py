@@ -1660,7 +1660,10 @@ def _narrar_xtts(lines, audio_dir, so=None):
         # NÃO vira XTTS 8 escondido: avisa alto, grava marca e deixa a frase pro próximo motor.
         _v88 = os.environ.get("VOZ_CLONADA") or ""
         _ck88 = VOZES_DIR / Path(_v88).name / "xtts_ft"
-        if not (_ck88 / "model.pth").exists() and so is not None and os.environ.get("XTTS88_REVEZ_SEM_TREINO", "1") == "1":
+        if not (_ck88 / "model.pth").exists() and (
+            (so is not None and os.environ.get("XTTS88_REVEZ_SEM_TREINO", "1") == "1")
+            or (so is None and os.environ.get("XTTS88_FALLBACK_SOLO", "1") == "1")
+        ):
             # 25/11: revezamento (vários narradores no vídeo, so = só as frases desta voz): a voz SEM treino narra no
             # XTTS 8 normal (avisa no log) em vez de travar o vídeo inteiro. Vídeo solo sem treino continua = erro.
             logging.warning(f"[xtts88] {_v88} sem modelo treinado — no revezamento narra no XTTS 8 normal")

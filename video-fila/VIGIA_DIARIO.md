@@ -554,3 +554,13 @@ STATUS: REVISAR - Recap longo com 25/25 GPUs sem conta verificada; aguardar reno
 - CONSERTO PROPOSTO: nenhum (sistema sob controle, apenas monitoramento passivo).
 - Estado: NADA A FAZER
 STATUS: OK
+## 20261129_0655 — recap longo pausado por cota de contas e parceiro operando normalmente
+- Motivo / O que achei (trecho de log): Logs do controlador e anime_nightshift.log mostram recap longo pausado devido ao limite de contas (401 / 7 de 7 GPUs sem conta verificada, aguardando reavaliação de cota), enquanto o parceiro_diario e o capar_shorts operam normalmente, gerando capas e postando vídeos na fila.
+- Causa provável: Limite de cota diária do YouTube nas contas associadas às GPUs e controle padrão de pausa.
+- CONSERTO PROPOSTO: Nenhum (Modo só aviso ativo; o sistema gerencia automaticamente a pausa de cotas e o parceiro está ativo).
+- Estado: NADA A FAZER
+## 20261129_0857 — recap longo: alimentador / PC2 pendente e timeout transiente de VPS/Groq
+- Motivo / O que achei (trecho de log): anime_health_monitor.log relata que o worker do PC2 não responde (100.125.7.77:8772) e há avisos transientes de proxy Groq e PermissionError pontual em capar_shorts.log, com o postador e canais operando normalmente.
+- Causa provável: Instabilidade temporária de rede/proxy e estado do PC2/alimentador.
+- CONSERTO PROPOSTO: nenhum (modo só aviso; verificação cíclica automática trata falhas transientes e monitora o estado).
+- Estado: NADA A FAZER

@@ -1,0 +1,25 @@
+{
+ "conta": "advance_novoestrela",
+ "marca": "Advance Solar",
+ "capa": "Como a chuva afeta sua energia solar?",
+ "slides": [
+  {
+   "titulo": "Chuva limpa os painéis",
+   "texto": "A água da chuva ajuda a remover a poeira acumulada na superfície, mantendo o sistema limpo de forma natural e prática."
+  },
+  {
+   "titulo": "Geração contínua mesmo nublado",
+   "texto": "A luz do sol ainda atravessa as nuvens densas, permitindo que os painéis continuem gerando eletricidade durante todo o dia."
+  },
+  {
+   "titulo": "Resistência ao clima paraense",
+   "texto": "Os módulos fotovoltaicos modernos são projetados para suportar tempestades fortes e ventos intensos sem sofrer danos estruturais."
+  },
+  {
+   "titulo": "Aproveite a luz natural",
+   "texto": "Em regiões de clima quente e úmido, a combinação de claridade constante e chuvas passageiras favorece o funcionamento dos equipamentos."
+  }
+ ],
+ "legenda": "O clima da nossa região tem particularidades que surpreendem quem pensa em energia solar.\nA claridade constante e as chuvas rápidas trabalham juntas a favor do seu sistema.\nSalve este conteúdo para lembrar dessas curiosidades quando o tempo fechar.",
+ "gerado_em": "2026-11-29T07:28:16"
+}

@@ -1,23 +1,20 @@
-# Vigilância 24 h — 2026-11-29T04:00:48
+# Vigilância 24 h — 2026-11-29T12:00:47
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (9)
+## Alarmes desta volta (10)
 - facebook: mesmo erro 6x em 6 h
-- Carrossel MS Energy: sem sucesso há 197 h (limite 60 h)
-- Longos no YouTube: sem sucesso há 72 h (limite 36 h)
+- Carrossel MS Energy: sem sucesso há 205 h (limite 60 h)
+- Longos no YouTube: sem sucesso há 80 h (limite 36 h)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - celulares: 4 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: AplicarNobre28nov (0x1, 28 10:05)
+- [ronda] TAREFAS COM ERRO: SalvarGithub (0x1, 29 08:00)
 - [ronda] PRODUCAO DE VIDEO: !! anuncios sem nenhum mp4
-- [ronda] MAQUINAS: !! ssh config diferente da lista unica: asusx: user emerson-asusx (deveria ser emerson)
+- [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 - [ronda] asusx: !! servicos falhos: bluetooth.service testes-mint.service
 
-## Casos abertos (167)
-- [duplicado] canal dicasfinanceirasdaia com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
-- [duplicado] canal cartuchoreact com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
-- [duplicado] canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
-- [consertar] canal fatochocante com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (gemini-4-argon)
+## Casos abertos (165)
 - [duplicado] canal mundoquenaoexiste com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
 - [duplicado] canal esportenoturno com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
 - [duplicado] canal inventoreact com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
@@ -181,10 +178,10 @@
 - [consertar] [ronda] asusx: !! servicos falhos: bluetooth.service testes-mint.service (-)
 - [consertar] [ronda] sti: !! TEMPERATURA ACIMA DE 90 C (93 C) (-)
 - [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): MusicasRVC (-)
+- [consertar] [ronda] TAREFAS COM ERRO: SalvarGithub (0x1, 29 08:00) (-)
+- [consertar] [ronda] ESTADO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min) (-)
 
 ## Últimos fechados
-- [falso] Facebook Mundo Que Não Existe: 0 Reels hoje — - / -
-- [falso] [ronda] TAREFAS COM ERRO: JanelaMudancaMadrugada (0x41306, 27 03:10) — - / -
 - [falso] [ronda] TAREFAS COM ERRO: PlantaoTelegram (0x1, 28 22:19) — - / -
 - [falso] [ronda] TAREFAS COM ERRO: ControladorVideos (0x1, 28 23:10) — - / -
 - [sem_mudanca] canal gamenoturno com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) — gemini-4-argon / -
@@ -198,6 +195,8 @@
 - [falso] TikTok: sem sucesso há 9999 h (limite 8 h) — - / -
 - [falso] [ronda] INSTAGRAM: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min) — - / -
 - [falso] facebook: mesmo erro 6x em 6 h — - / -
+- [falso] facebook: mesmo erro 6x em 6 h — - / -
+- [falso] [ronda] TAREFAS COM ERRO: FacebookVigia (0x1, 29 09:20) — - / -
 
 ## Placar dos consertadores
 - **gemini-4-argon**: 36 casos, nota 8% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/19 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/2 (voltou 0), sem-sucesso-longos: 0/2 (voltou 0), sem-sucesso-msenergy: 0/1 (voltou 0)

@@ -1,4 +1,4 @@
-# Os nossos Shorts medidos — 29/11 03:25
+# Os nossos Shorts medidos — 29/11 11:34
 
 Gerado por `medir_nossos.py` (sem IA). Medidos 760: elegíveis 317, não elegíveis 417, sem dado 26. Elegível = o feed deu o lote de teste (Fable ER_01).
 
@@ -16,7 +16,7 @@ Gerado por `medir_nossos.py` (sem IA). Medidos 760: elegíveis 317, não elegív
 | vol_2s | -16.40 | -16.60 |
 | vol_dif | 0.40 | 0.30 |
 | silencio_ini_s | 0.00 | 0.00 |
-| pct_media | 53.68 | 55.14 |
+| pct_media | 53.56 | 55.14 |
 
 ### Elegível (A) x não elegível (B) — no MESMO canal (23 canais)
 
@@ -36,17 +36,17 @@ Gerado por `medir_nossos.py` (sem IA). Medidos 760: elegíveis 317, não elegív
 
 ### Geral
 
-| medida | 2º lote (n 113) | 1º lote (n 204) |
+| medida | 2º lote (n 112) | 1º lote (n 205) |
 |---|---|---|
-| dur | 26.80 | 52.40 |
-| cortes_s | 0.41 | 0.54 |
+| dur | 26.60 | 52.09 |
+| cortes_s | 0.41 | 0.55 |
 | cortes_2s | 0.00 | 1.00 |
-| primeiro_corte | 1.67 | 1.89 |
-| maior_plano_s | 7.00 | 5.96 |
+| primeiro_corte | 1.69 | 1.87 |
+| maior_plano_s | 7.04 | 5.93 |
 | vol_2s | -16.50 | -16.40 |
-| vol_dif | 0.50 | 0.40 |
+| vol_dif | 0.45 | 0.40 |
 | silencio_ini_s | 0.00 | 0.00 |
-| pct_media | 82.02 | 43.77 |
+| pct_media | 82.13 | 43.70 |
 
 ### 2º lote (A) x 1º lote (B) — no MESMO canal (19 canais)
 
@@ -54,10 +54,10 @@ Gerado por `medir_nossos.py` (sem IA). Medidos 760: elegíveis 317, não elegív
 |---|---|---|
 | dur | -15.55 | 1 / 18 |
 | cortes_s | -0.21 | 5 / 14 |
-| cortes_2s | +0.00 | 7 / 6 |
+| cortes_2s | +0.00 | 6 / 6 |
 | primeiro_corte | +0.06 | 10 / 9 |
 | maior_plano_s | +1.54 | 13 / 6 |
-| vol_2s | +0.05 | 10 / 7 |
+| vol_2s | +0.00 | 9 / 8 |
 | vol_dif | +0.10 | 14 / 5 |
 | silencio_ini_s | +0.00 | 0 / 0 |
 | pct_media | +33.65 | 19 / 0 |
@@ -68,7 +68,7 @@ Gerado por `medir_nossos.py` (sem IA). Medidos 760: elegíveis 317, não elegív
 |---|---|---|---|
 | 0–20 s | 64 | 47% | 99.17 |
 | 20–30 s | 166 | 43% | 68.8 |
-| 30–45 s | 165 | 49% | 53.32 |
+| 30–45 s | 165 | 49% | 52.73 |
 | 45–60 s | 106 | 40% | 46.78 |
 | 60–90 s | 149 | 46% | 41.730000000000004 |
 | 90–999 s | 110 | 33% | 33.0 |

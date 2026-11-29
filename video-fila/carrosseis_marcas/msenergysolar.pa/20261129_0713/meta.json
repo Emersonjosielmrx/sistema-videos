@@ -1,0 +1,25 @@
+{
+ "conta": "msenergysolar.pa",
+ "marca": "MS Energy",
+ "capa": "Como a poeira afeta seus painéis?",
+ "slides": [
+  {
+   "titulo": "Bloqueio da luz solar",
+   "texto": "A camada de poeira acumulada na superfície dos módulos cria uma barreira física que impede a passagem direta dos raios solares."
+  },
+  {
+   "titulo": "Impacto na geração diária",
+   "texto": "Com menos luminosidade atingindo as células internas, o sistema reduz o ritmo de produção de energia elétrica durante o dia."
+  },
+  {
+   "titulo": "Água da chuva ajuda",
+   "texto": "Chuvas frequentes removem parte da sujeira mais leve, mas resíduos mais densos ainda exigem atenção para manter a eficiência."
+  },
+  {
+   "titulo": "Cuidados sem danificar",
+   "texto": "A limpeza correta deve ser feita apenas com água e materiais macios, protegendo a camada de vidro contra riscos permanentes."
+  }
+ ],
+ "legenda": "Pequenos detalhes no dia a dia podem influenciar a captação da luz solar nos seus módulos.\nEntender o impacto da poeira ajuda a cuidar melhor do seu sistema no Pará.\nSalve este post para consultar quando for checar seus painéis.",
+ "gerado_em": "2026-11-29T07:24:06"
+}

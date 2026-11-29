@@ -6690,5 +6690,80 @@
    "fiodameada": 2.0,
    "assistiainvestimentos": 1.0
   }
+ },
+ "veo:danca_e_musica__20261129_040200": {
+  "canais": "3314229756",
+  "notas": {
+   "fatochocante": 4.0,
+   "fiodameada": 2.0,
+   "cenareact": 2.0,
+   "historiasemframes": 1.0,
+   "animenoturno": 1.0,
+   "inovaremanhwabr": 0.0
+  }
+ },
+ "veo:transformacao_20261129_041552": {
+  "canais": "3314229756",
+  "notas": {
+   "fatochocante": 7.0,
+   "fiodameada": 4.0,
+   "historiasemframes": 3.0,
+   "cenareact": 2.0,
+   "animenoturno": 2.0,
+   "inovaremanhwabr": 1.0
+  }
+ },
+ "veo:stand-up_ia_20261129_070952": {
+  "canais": "3314229756",
+  "notas": {}
+ },
+ "veo:curiosidades_ia_20261129_064843": {
+  "canais": "3314229756",
+  "notas": {}
+ },
+ "veo:super_slow_ia_20261129_072643": {
+  "canais": "3314229756",
+  "notas": {
+   "fatochocante": 8.0,
+   "codigobilhao3d": 4.0,
+   "fiodameada": 3.0,
+   "cenareact": 2.0,
+   "historiasemframes": 2.0,
+   "animenoturno": 1.0
+  }
+ },
+ "veo:recordes_mundia_20261129_090613": {
+  "canais": "3314229756",
+  "notas": {}
+ },
+ "veo:aulas_ia_20261129_084757": {
+  "canais": "3314229756",
+  "notas": {}
+ },
+ "veo:aulas_ia_20261129_082510": {
+  "canais": "3314229756",
+  "notas": {}
+ },
+ "veo:recordes_mundia_20261129_091634": {
+  "canais": "3314229756",
+  "notas": {
+   "fatochocante": 8.0,
+   "fiodameada": 5.0,
+   "historiasemframes": 3.0,
+   "cenareact": 2.0,
+   "animenoturno": 1.0,
+   "codigobilhao3d": 1.0
+  }
+ },
+ "veo:recenas_ia_20261129_110801": {
+  "canais": "3314229756",
+  "notas": {
+   "cenareact": 7.0,
+   "historiasemframes": 5.0,
+   "animenoturno": 4.0,
+   "fiodameada": 3.0,
+   "fatochocante": 2.0,
+   "inovaremanhwabr": 2.0
+  }
  }
 }

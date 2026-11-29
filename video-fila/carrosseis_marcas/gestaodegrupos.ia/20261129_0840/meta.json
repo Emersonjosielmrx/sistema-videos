@@ -1,0 +1,25 @@
+{
+ "conta": "gestaodegrupos.ia",
+ "marca": "Gestão de Grupos IA",
+ "capa": "Como manter seus grupos organizados no automático?",
+ "slides": [
+  {
+   "titulo": "Acolhimento e moderação constante",
+   "texto": "Receba novos membros com mensagens personalizadas e mantenha o ambiente seguro aplicando regras automaticamente, sem precisar vigiar a tela o dia todo."
+  },
+  {
+   "titulo": "Resumos claros de conversas",
+   "texto": "Acompanhe tudo o que acontece sem ler centenas de mensagens acumuladas, gerando atas objetivas e sínteses dos links compartilhados pelos participantes."
+  },
+  {
+   "titulo": "Respostas apenas quando necessário",
+   "texto": "O assistente inteligente atua com comandos condicionais e contexto dinâmico, respondendo dúvidas somente quando for acionado, sem poluir o fluxo do grupo."
+  },
+  {
+   "titulo": "Comunidade ativa e focada",
+   "texto": "Automatize tarefas repetitivas de gestão e garanta interações produtivas para os membros aproveitarem o espaço da melhor forma possível."
+  }
+ ],
+ "legenda": "Gerenciar grupos movimentados não precisa ser um trabalho manual exaustivo.\nDescubra como a automação inteligente cuida da rotina para manter sua comunidade produtiva e organizada.",
+ "gerado_em": "2026-11-29T08:48:51"
+}

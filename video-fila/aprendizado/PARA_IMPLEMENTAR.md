@@ -1,6 +1,6 @@
 # Aprendizado com os parceiros — PARA IMPLEMENTAR (refeito a cada rodada; não editar à mão)
 
-Atualizado 28/11/2026 16:13. Gerado por D:\video-fila\aprendizado.py.
+Atualizado 29/11/2026 11:07. Gerado por D:\video-fila\aprendizado.py.
 
 OBRIGATÓRIO (dona 01/11): ninguém implanta isto sozinho — o chat que for melhorar vídeo analisa estes itens
 ANTES de editar e marca cada um. Passo a passo: D:\video-fila\aprendizado\LEIA_ANTES_DE_MELHORAR.md
@@ -14,7 +14,7 @@ com backup) ou descartar com motivo. Depois:
 Candidato = o dono não respondeu em 24 h e a nota era >= 7: é sugestão, não ordem. Cuidado com o que já existe
 na produção, com humor/visual que derruba monetização e com marca do parceiro (não copiar marca).
 
-## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (12)
+## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (13)
 
 ### 1. [jeito_de_falar] Estrutura de guia rápido estilo 'checklist binário' (Entidade X -> Requisito A + Requisito B)
 - visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
@@ -99,6 +99,13 @@ na produção, com humor/visual que derruba monetização e com marca do parceir
 - por que é novo: Usa simulação 3D didática e limpa para explicar um conceito biomecânico complexo passo a passo.
 - exemplos: https://www.youtube.com/watch?v=DqV2fb1-4kU seg 1.4 (trecho f03b8877.mp4)
 - ids: f03b8877
+
+### 13. [efeito] Explosão dramática de fogo em área externa cobrindo a tela
+- visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
+- como aplicar: Utilizar como transição dramática ou clímax em vídeos de batalha ou momentos de reviravolta extrema.
+- por que é novo: Uso de efeito VFX pesado de energia/fogo em cena aberta que não temos na nossa biblioteca padrão de transições simples.
+- exemplos: https://www.youtube.com/watch?v=rXa7Dv-7-P0 seg 4158.0 (trecho 2f8fcef1.mp4)
+- ids: 2f8fcef1
 
 ## B. Candidatos (sem resposta em 24 h): 539 grupo(s), os 40 mais fortes
 

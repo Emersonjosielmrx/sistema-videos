@@ -1894,3 +1894,7 @@
 - 2026-11-29 01:35 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): TikTok: sem sucesso há 9999 h (limite 8 h) EVIDÊNCIA: D:\postador-de-videos\logs\ → [20261129_001054_7d0d.md](20261129_001054_7d0d.md)
 - 2026-11-29 01:37 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] INSTAGRAM: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min) EVIDÊNCIA: → [20261129_003051_504e.md](20261129_003051_504e.md)
 - 2026-11-29 03:22 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): facebook: mesmo erro 6x em 6 h EVIDÊNCIA: logs\facebook_20261129.log: upload não  → [20261129_032048_f805.md](20261129_032048_f805.md)
+- 2026-11-29 08:33 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: SalvarGithub (0x1, 29 08:00) EVIDÊNCIA: Achado pela RON → [20261129_083055_ac2c.md](20261129_083055_ac2c.md)
+- 2026-11-29 09:23 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): facebook: mesmo erro 6x em 6 h EVIDÊNCIA: logs\facebook_20261129.log: upload não  → [20261129_092052_bf04.md](20261129_092052_bf04.md)
+- 2026-11-29 09:46 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: FacebookVigia (0x1, 29 09:20) EVIDÊNCIA: Achado pela RO → [20261129_094049_b3e9.md](20261129_094049_b3e9.md)
+- 2026-11-29 09:51 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] ESTADO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min) EVIDÊNCIA: Ac → [20261129_094049_0125.md](20261129_094049_0125.md)

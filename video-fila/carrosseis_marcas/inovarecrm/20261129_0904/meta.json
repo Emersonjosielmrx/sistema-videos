@@ -1,0 +1,25 @@
+{
+ "conta": "inovarecrm",
+ "marca": "Inovare CRM",
+ "capa": "Informações do cliente espalhadas pela empresa?",
+ "slides": [
+  {
+   "titulo": "O ruído entre setores",
+   "texto": "Quando o suporte não conversa com as vendas, o cliente precisa repetir tudo a cada novo contato com sua equipe."
+  },
+  {
+   "titulo": "Perda de contexto diário",
+   "texto": "Usar ferramentas separadas para tickets e relacionamento gera retrabalho constante e tira a clareza sobre as reais necessidades do cliente."
+  },
+  {
+   "titulo": "Tudo centralizado no Chatwoot",
+   "texto": "Um CRM personalizado integra chamados, conversas e dados comerciais na mesma plataforma, unificando a visão de cada conta."
+  },
+  {
+   "titulo": "Atendimento com histórico completo",
+   "texto": "Sua operação ganha agilidade ao acessar pendências, conversas anteriores e oportunidades de negócio diretamente no fluxo de mensagens."
+  }
+ ],
+ "legenda": "Centralizar chamados e histórico comercial evita retrabalho na equipe.\nDescubra como estruturar seu atendimento com um CRM sob medida no Chatwoot.",
+ "gerado_em": "2026-11-29T09:07:23"
+}

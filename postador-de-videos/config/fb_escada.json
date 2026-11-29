@@ -1,8 +1,8 @@
 {
  "anime_noturno": {
-  "degrau": 0,
+  "degrau": 1,
   "segurar_ate": "2026-11-27T12:08:05",
-  "mudou_em": "2026-11-25T12:07:40",
+  "mudou_em": "2026-11-29T08:32:09",
   "historico": [
    {
     "quando": "2026-11-25T08:30:30",
@@ -13,8 +13,14 @@
     "quando": "2026-11-25T12:07:40",
     "delta": -1,
     "motivo": "finish: 368/1390008: Limitamos a frequência com que você pode postar, comentar ou fazer outras coisas em um determinado intervalo de tempo para ajudar a proteger a comunidade contra spam. Você pode te"
+   },
+   {
+    "quando": "2026-11-29T08:32:09",
+    "delta": 1,
+    "motivo": "encheu o teto, sem bloqueio"
    }
-  ]
+  ],
+  "viral_desde": "2026-11-29T11:21:32"
  },
  "assistia": {
   "degrau": -1,
@@ -26,8 +32,7 @@
     "delta": -1,
     "motivo": "finish: 368/1390008: Limitamos a frequência com que você pode postar, comentar ou fazer outras coisas em um determinado intervalo de tempo para ajudar a proteger a comunidade contra spam. Você pode te"
    }
-  ],
-  "viral_desde": "2026-11-27T12:21:23"
+  ]
  },
  "curiosidades": {
   "degrau": 1,
@@ -41,7 +46,7 @@
     "motivo": "encheu o teto, sem bloqueio"
    }
   ],
-  "viral_desde": "2026-11-27T12:21:23"
+  "viral_desde": "2026-11-29T11:21:33"
  },
  "dorama": {
   "degrau": 1,
@@ -67,7 +72,7 @@
     "motivo": "encheu o teto, sem bloqueio"
    }
   ],
-  "viral_desde": "2026-11-28T15:21:25"
+  "viral_desde": "2026-11-29T10:28:50"
  },
  "bicho_noturno": {
   "degrau": 1,
@@ -79,11 +84,10 @@
     "motivo": "encheu o teto, sem bloqueio"
    }
   ],
-  "viral_desde": "2026-11-27T18:51:52"
+  "viral_desde": "2026-11-29T10:20:20"
  },
  "misterios_noturnos": {
   "degrau": 1,
-  "viral_desde": "2026-11-26T18:41:15",
   "mudou_em": "2026-11-28T20:01:54",
   "historico": [
    {
@@ -91,7 +95,8 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ]
+  ],
+  "viral_desde": "2026-11-29T10:20:20"
  },
  "inventoreact": {
   "degrau": 1,
@@ -103,11 +108,10 @@
     "motivo": "encheu o teto, sem bloqueio"
    }
   ],
-  "viral_desde": "2026-11-28T15:21:10"
+  "viral_desde": "2026-11-29T10:20:20"
  },
  "comedia_noturna": {
   "degrau": 1,
-  "viral_desde": "2026-11-27T08:22:36",
   "mudou_em": "2026-11-28T20:01:54",
   "historico": [
    {
@@ -115,7 +119,8 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ]
+  ],
+  "viral_desde": "2026-11-29T10:20:20"
  },
  "esporte_noturno": {
   "degrau": 1,
@@ -128,7 +133,7 @@
     "motivo": "encheu o teto, sem bloqueio"
    }
   ],
-  "viral_desde": "2026-11-28T11:39:34"
+  "viral_desde": "2026-11-29T10:28:51"
  },
  "cartucho_react": {
   "degrau": 1,
@@ -141,7 +146,7 @@
     "motivo": "encheu o teto, sem bloqueio"
    }
   ],
-  "viral_desde": "2026-11-28T18:57:14"
+  "viral_desde": "2026-11-29T10:28:52"
  },
  "fio_da_meada": {
   "degrau": 1,
@@ -153,18 +158,23 @@
     "motivo": "encheu o teto, sem bloqueio"
    }
   ],
-  "viral_desde": "2026-11-28T11:20:06"
+  "viral_desde": "2026-11-29T10:20:20"
  },
  "inovare_manhwa_br": {
   "bonus_dia": "2026-11-24",
-  "degrau": -1,
-  "mudou_em": "2026-11-25T04:44:28",
+  "degrau": 0,
+  "mudou_em": "2026-11-29T08:32:09",
   "segurar_ate": "2026-11-27T12:08:05",
   "historico": [
    {
     "quando": "2026-11-25T04:44:28",
     "delta": -1,
     "motivo": "finish: 368/1390008: limite de frequência (spam) — teste manual pela API 04:41"
+   },
+   {
+    "quando": "2026-11-29T08:32:09",
+    "delta": 1,
+    "motivo": "encheu o teto, sem bloqueio"
    }
   ]
  },
@@ -179,7 +189,7 @@
     "motivo": "encheu o teto, sem bloqueio"
    }
   ],
-  "viral_desde": "2026-11-28T11:20:06"
+  "viral_desde": "2026-11-29T10:20:20"
  },
  "mundo_que_nao_existe": {
   "degrau": 0,
@@ -198,8 +208,7 @@
   ]
  },
  "manhwa_hindi": {
-  "degrau": 0,
-  "viral_desde": "2026-11-26T20:00:10"
+  "degrau": 0
  },
  "manhwa_thai": {
   "degrau": 0,

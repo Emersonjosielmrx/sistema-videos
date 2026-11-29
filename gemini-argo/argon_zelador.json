@@ -1,51 +1,52 @@
 {
  "contas": 29,
- "prontas": 8,
- "cookies_mortos": 21,
- "sem_cota": 0,
+ "prontas": 4,
+ "cookies_mortos": 24,
+ "sem_cota": 2,
  "bloqueadas": 0,
  "aguardando_oi": 19,
- "proxima_volta": null,
+ "proxima_volta": "2026-11-29T12:08",
  "ultimas_voltas": [
+  [
+   "2026-11-29T10:27",
+   "emersonjosiel2030"
+  ],
+  [
+   "2026-11-29T10:25",
+   "emersonjosiel2029"
+  ],
+  [
+   "2026-11-29T08:50",
+   "emersonjosiel2033"
+  ],
+  [
+   "2026-11-29T07:33",
+   "emersonjosiel2031"
+  ],
+  [
+   "2026-11-29T07:29",
+   "inovarecap"
+  ],
   [
    "2026-11-29T02:33",
    "empressinovare"
-  ],
-  [
-   "2026-11-29T01:25",
-   "emersonjosiel2030"
   ],
   [
    "2026-11-29T00:59",
    "fabiovideoseducativos"
   ],
   [
-   "2026-11-28T23:27",
-   "emersonjosiel2029"
-  ],
-  [
    "2026-11-28T21:06",
    "inovaremultiatendimento"
-  ],
-  [
-   "2026-11-28T20:47",
-   "inovaremanhwaversethai"
-  ],
-  [
-   "2026-11-28T20:47",
-   "emersonjosiel2033"
-  ],
-  [
-   "2026-11-28T20:41",
-   "inovaremanhwaverseing"
   ]
  ],
- "em": "2026-11-29T04:07:47",
- "duracao_s": 284,
- "conferidas": 3,
+ "em": "2026-11-29T11:58:09",
+ "duracao_s": 307,
+ "conferidas": 1,
  "mortas_vistas": [
   "comoseriasecomia",
   "inovaremanhwaverseesp",
+  "inovaremanhwaversethai",
   "solarmundo195",
   "aulacomia",
   "aulasrevolution",
@@ -59,6 +60,7 @@
   "inovarecap",
   "emersongenc",
   "emersongencshin",
+  "empressinovare",
   "fabiovideoseducativos",
   "gameoftroneskingsroadbrasil",
   "vendeafiliados3",

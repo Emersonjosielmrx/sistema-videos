@@ -1,0 +1,25 @@
+{
+ "conta": "vpsblindada.ia",
+ "marca": "VPS Blindada",
+ "capa": "Configurar servidor sozinho virou uma dor de cabeça?",
+ "slides": [
+  {
+   "titulo": "O desafio da infraestrutura própria",
+   "texto": "Manter automações rodando exige configurar containers, certificados de segurança e rotinas de salvamento. Quando algo falha no servidor, identificar a causa consome tempo precioso."
+  },
+  {
+   "titulo": "Monitoramento constante contra paradas",
+   "texto": "Descobrir falhas tarde demais prejudica suas operações diárias. Ter um alerta automático avisando sobre erros ajuda a agir rapidamente antes que fluxos essenciais parem."
+  },
+  {
+   "titulo": "Segurança com cópias automáticas",
+   "texto": "A perda de dados em atualizações ou quedas gera retrabalho imenso. Rotinas programadas de backup garantem a restauração do ambiente sem desespero operacional."
+  },
+  {
+   "titulo": "Estrutura organizada e estável",
+   "texto": "Com ambiente padronizado, gerenciador visual e vigilância de erros, suas automações ganham estabilidade e você foca apenas em criar novas soluções."
+  }
+ ],
+ "legenda": "Cuidar de servidor, backup e monitoramento consome um tempo que você deveria gastar criando automações.\nUma estrutura configurada e vigiada continuamente traz a tranquilidade necessária para o seu trabalho rodar sem sustos.",
+ "gerado_em": "2026-11-29T08:22:40"
+}

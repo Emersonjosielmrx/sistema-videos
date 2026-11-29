@@ -1,49 +1,49 @@
-# Inteligência dos Shorts — 28/11/2026 05:40
+# Inteligência dos Shorts — 29/11/2026 05:40
 
-2262 Shorts de parceiro com 48 h+ (Studio). Gerado por `video-fila/inteligencia_ajustada.py` (tarefa FocoShorts, 05:40).
+2299 Shorts de parceiro com 48 h+ (Studio). Gerado por `video-fila/inteligencia_ajustada.py` (tarefa FocoShorts, 05:40).
 
 ## Horário nobre (21-23 h de Brasília) x resto do dia — mediana de views no MESMO canal
 
 | Canal | Noite | n | Resto | n | Noite ÷ resto |
 |---|---|---|---|---|---|
-| filmenoturno | 947 | 37 | 23 | 98 | 39.5x |
-| inovareq8l | 153 | 37 | 274 | 79 | 0.6x |
-| inovareu8b | 964 | 29 | 170 | 86 | 5.6x |
+| filmenoturno | 947 | 37 | 22 | 100 | 40.3x |
+| inovareq8l | 153 | 37 | 272 | 84 | 0.6x |
+| inovareu8b | 964 | 29 | 178 | 91 | 5.4x |
 | gamenoturno | 284 | 26 | 7 | 46 | 35.6x |
-| inovaremanhwabr | 1011 | 23 | 420 | 118 | 2.4x |
+| inovaremanhwabr | 1012 | 24 | 438 | 124 | 2.3x |
 | bichonoturno | 1259 | 23 | 11 | 72 | 105.0x |
 | fiodameada | 1150 | 22 | 357 | 75 | 3.2x |
 | esportenoturno | 1292 | 22 | 1216 | 97 | 1.1x |
 | doramanoturno | 5 | 18 | 4 | 70 | 1.2x |
-| curiosidadesnoturnas | 1000 | 16 | 2 | 80 | 333.7x |
+| curiosidadesnoturnas | 1000 | 16 | 2 | 82 | 333.7x |
 | historiasemframes | 773 | 15 | 482 | 123 | 1.6x |
-| cenareact | 248 | 14 | 452 | 136 | 0.5x |
+| cenareact | 248 | 14 | 394 | 137 | 0.6x |
 | cartuchoreact | 1223 | 13 | 6 | 68 | 174.9x |
-| leielucro | 64 | 12 | 1 | 13 | 32.5x |
+| forjareact | 0 | 12 | 1 | 33 | 0.5x |
+| imovelemfoco | 83 | 12 | 1 | 36 | 42.0x |
+| leielucro | 64 | 12 | 2 | 14 | 26.0x |
 | animescomia | 1149 | 11 | 6 | 63 | 164.3x |
+| assistiainvestimentos | 1 | 11 | 4 | 112 | 0.4x |
 | inventoreact | 1083 | 11 | 1004 | 32 | 1.1x |
-| forjareact | 0 | 11 | 1 | 33 | 0.5x |
-| imovelemfoco | 90 | 11 | 1 | 36 | 45.5x |
-| assistiainvestimentos | 1 | 10 | 4 | 112 | 0.4x |
-| vendasqueescalam | 302 | 10 | 2 | 23 | 101.2x |
-| empresariointeligenteia | 34 | 9 | 2 | 20 | 10.0x |
-| clinicalucrativaia | 317 | 9 | 10 | 32 | 28.9x |
-| bilionarionoturno | 63 | 9 | 2 | 10 | 25.6x |
+| vendasqueescalam | 105 | 11 | 2 | 23 | 35.3x |
+| empresariointeligenteia | 30 | 10 | 2 | 20 | 8.9x |
+| bilionarionoturno | 70 | 10 | 2 | 12 | 28.6x |
+| clinicalucrativaia | 317 | 9 | 9 | 34 | 31.8x |
 | manhwanoturno | 3 | 8 | 3 | 21 | 1.0x |
-| animenoturno | 922 | 8 | 33 | 24 | 27.1x |
+| animenoturno | 922 | 8 | 36 | 27 | 24.9x |
 | dicasfinanceirasdaia | 729 | 4 | 1100 | 71 | 0.7x |
 
 **A noite ganha em 20 canais e perde em 5.** Se isso inverter, rever HORARIO_NOBRE_BR (parceiro_diario._ordem_horarios).
 
 ## Fontes (nota sem o efeito do horário; 1,00 = normal do canal)
 
-Melhores: richan 2.11 (21), xiuliamelo 2.09 (37), ultravoxfilmes01 1.71 (23), Migalhas 1.61 (5), Professor Baroni 1.59 (34), d_UCrQEaK 1.53 (14), levisaosensei 1.51 (8), jresumos 1.47 (12), crystalcine 1.45 (22), guilhermesouza-i5x 1.44 (18), vorin25 1.41 (7), ryukmovies 1.41 (6)
+Melhores: richan 2.12 (21), xiuliamelo 2.09 (37), ultravoxfilmes01 1.75 (23), neithkpop 1.61 (5), Professor Baroni 1.55 (35), d_UCrQEaK 1.54 (14), guilhermesouza-i5x 1.52 (18), jresumos 1.49 (12), crystalcine 1.48 (23), a_UCK9vMO 1.46 (13), Migalhas 1.44 (5), vorin25 1.41 (7)
 
-Piores: grananerd-k3r 0.4 (44), entendenciabr 0.41 (23), conspiracoessecretas 0.42 (18), spotniks 0.42 (5), RecapandoManhwa 0.44 (26), king_chan01 0.49 (23), fabioindaia2006 0.49 (13), ddedits5 0.5 (4), coldfusion 0.52 (4), edumontalvao4665 0.58 (6), eduardoflix 0.58 (13), projetopipocayt 0.61 (5)
+Piores: grananerd-k3r 0.4 (44), spotniks 0.4 (6), entendenciabr 0.41 (23), conspiracoessecretas 0.42 (18), RecapandoManhwa 0.44 (27), king_chan01 0.49 (23), fabioindaia2006 0.49 (13), ddedits5 0.5 (4), coldfusion 0.53 (4), eduardoflix 0.54 (14), edumontalvao4665 0.58 (6), projetopipocayt 0.61 (5)
 
 ## Narradores (log2 da razão ajustada; 0 = normal, +1 = dobro, -1 = metade; entre parênteses, vídeos)
 
-Melhores: jett_valorant +1.15 (11), cid_moreira +1.00 (22), sam_winchester +0.91 (9), julius +0.77 (7), ilulu_kobayashi_san_dragon_maid +0.72 (12), mei_overwatch +0.56 (15), pedro_bial +0.55 (15), harry_potter +0.52 (17), sonic_manolo_rey +0.51 (11), pato_donald +0.46 (5)
+Melhores: julius +1.18 (13), jett_valorant +1.14 (11), cid_moreira +1.07 (22), ilulu_kobayashi_san_dragon_maid +0.72 (12), mei_overwatch +0.56 (15), sam_winchester +0.48 (14), harry_potter +0.47 (18), pato_donald +0.46 (5), pedro_bial +0.39 (18), ashley_graham_re4_remake +0.35 (15)
 
-Piores: barba_branca -1.50 (5), chico_selton -1.37 (13), mc_melody_brazilian_singer_v2_500 -1.09 (15), chapolin_colorado -0.93 (53), apostolo_valdemiro_santiago -0.68 (12), joao_grilo -0.64 (7)
+Piores: barba_branca -1.50 (5), chico_selton -1.37 (13), mc_melody_brazilian_singer_v2_500 -1.09 (15), chapolin_colorado -0.92 (54), apostolo_valdemiro_santiago -0.68 (12), joao_grilo -0.66 (7)
 
