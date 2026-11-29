@@ -5412,17 +5412,17 @@
   },
   "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\veo\\limpos\\aulas_ia_20261129_082510.mp4": {
     "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\veo\\limpos\\aulas_ia_20261129_082510.mp4",
-    "status": "aprovado",
+    "status": "rejeitado",
     "tamanho": 5798028,
-    "em": "2026-11-29T09:25:33-03:00",
-    "nota": "Veo limpo (bin/limpar_veo.py): pedido do dono 15/10, InventoReact/ManhwaReact"
+    "em": "2026-11-29T16:39:34-03:00",
+    "nota": "saiu primeiro no tiktok (inovaremanhwaversethai): nunca sobe no YouTube (reserva_veo, dono 18/10)"
   },
   "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\veo\\limpos\\aulas_ia_20261129_084757.mp4": {
     "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\veo\\limpos\\aulas_ia_20261129_084757.mp4",
-    "status": "aprovado",
+    "status": "rejeitado",
     "tamanho": 7311742,
-    "em": "2026-11-29T09:35:09-03:00",
-    "nota": "Veo limpo (bin/limpar_veo.py): pedido do dono 15/10, InventoReact/ManhwaReact"
+    "em": "2026-11-29T18:39:43-03:00",
+    "nota": "saiu primeiro no tiktok (inovaremanhwaverseita): nunca sobe no YouTube (reserva_veo, dono 18/10)"
   },
   "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\animes recap\\shorts\\sem-obra-8c709a_cap1_20261129\\video.mp4": {
     "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\animes recap\\shorts\\sem-obra-8c709a_cap1_20261129\\video.mp4",
@@ -5433,10 +5433,10 @@
   },
   "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\veo\\limpos\\recordes_mundia_20261129_090613.mp4": {
     "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\veo\\limpos\\recordes_mundia_20261129_090613.mp4",
-    "status": "aprovado",
+    "status": "rejeitado",
     "tamanho": 7549439,
-    "em": "2026-11-29T09:39:46-03:00",
-    "nota": "Veo limpo (bin/limpar_veo.py): pedido do dono 15/10, InventoReact/ManhwaReact"
+    "em": "2026-11-29T19:43:57-03:00",
+    "nota": "saiu primeiro no tiktok (emersonjosiel1995): nunca sobe no YouTube (reserva_veo, dono 18/10)"
   },
   "d:\\sistema\\1-video\\1-producao\\manhwa-react\\manhwa-react\\work\\rede_marca\\veo_super_slow_ia_20261129_072643__fatochocante.mp4": {
     "arquivo": "D:\\sistema\\1-VIDEO\\1-producao\\manhwa-react\\manhwa-react\\work\\rede_marca\\veo_super_slow_ia_20261129_072643__fatochocante.mp4",
@@ -5470,7 +5470,7 @@
     "arquivo": "D:\\sistema\\1-VIDEO\\1-producao\\manhwa-react\\manhwa-react\\work\\rede_marca\\veo_recordes_mundia_20261129_091634__fatochocante.mp4",
     "status": "aprovado",
     "tamanho": 5429614,
-    "em": "2026-11-29T15:27:11-03:00",
+    "em": "2026-11-29T19:25:00-03:00",
     "nota": "herdada de D:\\hipercool-materiais\\veo\\limpos\\recordes_mundia_20261129_091634.mp4"
   },
   "d:\\sistema\\1-video\\1-producao\\manhwa-react\\manhwa-react\\work\\rede_marca\\veo_recordes_mundia_20261129_021600__fatochocante.mp4": {
@@ -5568,7 +5568,7 @@
     "arquivo": "D:\\sistema\\1-VIDEO\\1-producao\\manhwa-react\\manhwa-react\\work\\rede_marca\\veo_fatos_bizarros_20261129_135706__fatochocante.mp4",
     "status": "aprovado",
     "tamanho": 5989916,
-    "em": "2026-11-29T15:27:10-03:00",
+    "em": "2026-11-29T19:24:17-03:00",
     "nota": "herdada de D:\\hipercool-materiais\\veo\\limpos\\fatos_bizarros_20261129_135706.mp4"
   },
   "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\veo\\limpos\\noticias_de_ia_20261129_143208.mp4": {
@@ -5577,5 +5577,47 @@
     "tamanho": 8439059,
     "em": "2026-11-29T15:25:50-03:00",
     "nota": "Veo limpo (bin/limpar_veo.py): pedido do dono 15/10, InventoReact/ManhwaReact"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\veo\\limpos\\cerebro_digital_20261129_152038.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\veo\\limpos\\cerebro_digital_20261129_152038.mp4",
+    "status": "aprovado",
+    "tamanho": 5685308,
+    "em": "2026-11-29T16:21:29-03:00",
+    "nota": "Veo limpo (bin/limpar_veo.py): pedido do dono 15/10, InventoReact/ManhwaReact"
+  },
+  "d:\\sistema\\1-video\\1-producao\\manhwa-react\\manhwa-react\\work\\rede_marca\\veo_robos_desastrad_20261129_125936__fatochocante.mp4": {
+    "arquivo": "D:\\sistema\\1-VIDEO\\1-producao\\manhwa-react\\manhwa-react\\work\\rede_marca\\veo_robos_desastrad_20261129_125936__fatochocante.mp4",
+    "status": "aprovado",
+    "tamanho": 6987749,
+    "em": "2026-11-29T17:17:12-03:00",
+    "nota": "herdada de D:\\hipercool-materiais\\veo\\limpos\\robos_desastrad_20261129_125936.mp4"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\veo\\limpos\\robos_desastrad_20261129_180658.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\veo\\limpos\\robos_desastrad_20261129_180658.mp4",
+    "status": "aprovado",
+    "tamanho": 6346837,
+    "em": "2026-11-29T18:20:54-03:00",
+    "nota": "Veo limpo (bin/limpar_veo.py): pedido do dono 15/10, InventoReact/ManhwaReact"
+  },
+  "d:\\sistema\\1-video\\1-producao\\manhwa-react\\manhwa-react\\work\\rede_marca\\veo_robos_desastrad_20261129_180658__fatochocante.mp4": {
+    "arquivo": "D:\\sistema\\1-VIDEO\\1-producao\\manhwa-react\\manhwa-react\\work\\rede_marca\\veo_robos_desastrad_20261129_180658__fatochocante.mp4",
+    "status": "aprovado",
+    "tamanho": 6390105,
+    "em": "2026-11-29T19:25:38-03:00",
+    "nota": "herdada de D:\\hipercool-materiais\\veo\\limpos\\robos_desastrad_20261129_180658.mp4"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\veo\\limpos\\recordes_mundia_20261129_185038.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\veo\\limpos\\recordes_mundia_20261129_185038.mp4",
+    "status": "aprovado",
+    "tamanho": 11728590,
+    "em": "2026-11-29T19:21:18-03:00",
+    "nota": "Veo limpo (bin/limpar_veo.py): pedido do dono 15/10, InventoReact/ManhwaReact"
+  },
+  "d:\\sistema\\1-video\\1-producao\\manhwa-react\\manhwa-react\\work\\rede_marca\\veo_recordes_mundia_20261129_185038__fatochocante.mp4": {
+    "arquivo": "D:\\sistema\\1-VIDEO\\1-producao\\manhwa-react\\manhwa-react\\work\\rede_marca\\veo_recordes_mundia_20261129_185038__fatochocante.mp4",
+    "status": "aprovado",
+    "tamanho": 11118143,
+    "em": "2026-11-29T19:24:58-03:00",
+    "nota": "herdada de D:\\hipercool-materiais\\veo\\limpos\\recordes_mundia_20261129_185038.mp4"
   }
 }

@@ -7,7 +7,7 @@
  },
  "ativo": true,
  "enviados": {
-  "A": 8,
+  "A": 9,
   "B": 8
  },
  "modelo": "antigravity/gemini-3.8-flash-tiered",

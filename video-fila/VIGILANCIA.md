@@ -1,18 +1,17 @@
-# Vigilância 24 h — 2026-11-29T16:00:48
+# Vigilância 24 h — 2026-11-29T19:50:43
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (11)
+## Alarmes desta volta (10)
 - facebook: mesmo erro 6x em 6 h
-- Carrossel MS Energy: sem sucesso há 209 h (limite 60 h)
-- Longos no YouTube: sem sucesso há 84 h (limite 36 h)
-- Rede: reagendar pro horário nobre: sem sucesso há 32 h (limite 30 h)
+- Carrossel MS Energy: sem sucesso há 213 h (limite 60 h)
+- Longos no YouTube: sem sucesso há 88 h (limite 36 h)
+- Rede: reagendar pro horário nobre: sem sucesso há 36 h (limite 30 h)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - celulares: 4 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: AplicarNobre28nov (0x1, 28 10:05)
-- [ronda] TAREFAS COM ERRO: ColetarViewsLongos (0x41306, 29 15:11)
 - [ronda] PRODUCAO DE VIDEO: !! anuncios sem nenhum mp4
-- [ronda] O QUE ESTA SEGURADO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
+- [ronda] MAQUINAS: !! ssh config diferente da lista unica: asusx: user emerson-asusx (deveria ser emerson)
 - [ronda] asusx: !! servicos falhos: bluetooth.service testes-mint.service
 
 ## Casos abertos (164)

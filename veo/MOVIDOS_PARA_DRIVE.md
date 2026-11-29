@@ -3232,3 +3232,77 @@ Não mexido: `assets\overlays\elemental`, `mascote_mov`, `memes_img`, `_download
   - transformacao_20261127_195444_intro.mp4
   - transformacao_20261127_195444_prop.mp4
   - transformacao_20261127_195444_punch.mp4
+
+## 2026-11-29 17:10 — 319 MB movidos
+
+- **D:\veo\beta\pos_producao\tmp\_montar_final** -> `manhwa-drive:veo_backups/render_tmp` (319 MB) — 70 arquivos:
+  - alienigenas_20261128_121656_final.mp4
+  - alienigenas_20261128_121656_imp.mp4
+  - alienigenas_20261128_121656_intro.mp4
+  - alienigenas_20261128_121656_prop.mp4
+  - alienigenas_20261128_121656_punch.mp4
+  - cassetadas_ia_20261128_123446_final.mp4
+  - cassetadas_ia_20261128_123446_imp.mp4
+  - cassetadas_ia_20261128_123446_intro.mp4
+  - cassetadas_ia_20261128_123446_prop.mp4
+  - cassetadas_ia_20261128_123446_punch.mp4
+  - corpo_humano_20261128_114639_final.mp4
+  - corpo_humano_20261128_114639_imp.mp4
+  - corpo_humano_20261128_114639_intro.mp4
+  - corpo_humano_20261128_114639_prop.mp4
+  - corpo_humano_20261128_114639_punch.mp4
+  - corpo_humano_20261128_115939_final.mp4
+  - corpo_humano_20261128_115939_imp.mp4
+  - corpo_humano_20261128_115939_intro.mp4
+  - corpo_humano_20261128_115939_prop.mp4
+  - corpo_humano_20261128_115939_punch.mp4
+  - curiosidades_ia_20261129_064843_final.mp4
+  - curiosidades_ia_20261129_064843_imp.mp4
+  - curiosidades_ia_20261129_064843_intro.mp4
+  - curiosidades_ia_20261129_064843_prop.mp4
+  - curiosidades_ia_20261129_064843_punch.mp4
+  - humor_de_ia_20261129_024416_final.mp4
+  - humor_de_ia_20261129_024416_imp.mp4
+  - humor_de_ia_20261129_024416_intro.mp4
+  - humor_de_ia_20261129_024416_prop.mp4
+  - humor_de_ia_20261129_024416_punch.mp4
+  - motivacao_ia_20261129_025644_final.mp4
+  - motivacao_ia_20261129_025644_imp.mp4
+  - motivacao_ia_20261129_025644_intro.mp4
+  - motivacao_ia_20261129_025644_prop.mp4
+  - motivacao_ia_20261129_025644_punch.mp4
+  - recenas_ia_20261128_075538_final.mp4
+  - recenas_ia_20261128_075538_imp.mp4
+  - recenas_ia_20261128_075538_intro.mp4
+  - recenas_ia_20261128_075538_prop.mp4
+  - recenas_ia_20261128_075538_punch.mp4
+  - recenas_ia_20261129_114441_final.mp4
+  - recenas_ia_20261129_114441_imp.mp4
+  - recenas_ia_20261129_114441_intro.mp4
+  - recenas_ia_20261129_114441_prop.mp4
+  - recenas_ia_20261129_114441_punch.mp4
+  - recordes_mundia_20261128_153701_final.mp4
+  - recordes_mundia_20261128_153701_imp.mp4
+  - recordes_mundia_20261128_153701_intro.mp4
+  - recordes_mundia_20261128_153701_prop.mp4
+  - recordes_mundia_20261128_153701_punch.mp4
+  - segredos_do_oce_20261129_015641_final.mp4
+  - segredos_do_oce_20261129_015641_imp.mp4
+  - segredos_do_oce_20261129_015641_intro.mp4
+  - segredos_do_oce_20261129_015641_prop.mp4
+  - segredos_do_oce_20261129_015641_punch.mp4
+  - super_slow_ia_20261128_035008_final.mp4
+  - super_slow_ia_20261128_035008_imp.mp4
+  - super_slow_ia_20261128_035008_intro.mp4
+  - super_slow_ia_20261128_035008_prop.mp4
+  - super_slow_ia_20261128_035008_punch.mp4
+  - super_slow_ia_20261128_112549_final.mp4
+  - super_slow_ia_20261128_112549_imp.mp4
+  - super_slow_ia_20261128_112549_intro.mp4
+  - super_slow_ia_20261128_112549_prop.mp4
+  - super_slow_ia_20261128_112549_punch.mp4
+  - transformacao_20261128_133537_final.mp4
+  - transformacao_20261128_133537_imp.mp4
+  - transformacao_20261128_133537_intro.mp4
+  - transformacao_20261128_133537_prop.mp4
+  - transformacao_20261128_133537_punch.mp4

@@ -45,8 +45,7 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ],
-  "viral_desde": "2026-11-29T11:21:33"
+  ]
  },
  "dorama": {
   "degrau": 1,
@@ -59,7 +58,7 @@
     "motivo": "encheu o teto, sem bloqueio"
    }
   ],
-  "viral_desde": "2026-11-28T11:24:03"
+  "viral_desde": "2026-11-29T19:25:50"
  },
  "filmes": {
   "degrau": 1,
@@ -133,7 +132,7 @@
     "motivo": "encheu o teto, sem bloqueio"
    }
   ],
-  "viral_desde": "2026-11-29T10:28:51"
+  "viral_desde": "2026-11-29T19:20:07"
  },
  "cartucho_react": {
   "degrau": 1,
@@ -146,7 +145,7 @@
     "motivo": "encheu o teto, sem bloqueio"
    }
   ],
-  "viral_desde": "2026-11-29T10:28:52"
+  "viral_desde": "2026-11-29T19:20:07"
  },
  "fio_da_meada": {
   "degrau": 1,
@@ -196,12 +195,17 @@
   "viral_desde": "2026-11-28T10:20:06"
  },
  "tech_noturno": {
-  "degrau": 1,
+  "degrau": 2,
   "segurar_ate": "2026-11-27T12:08:05",
-  "mudou_em": "2026-11-25T20:02:16",
+  "mudou_em": "2026-11-29T20:00:45",
   "historico": [
    {
     "quando": "2026-11-25T20:02:16",
+    "delta": 1,
+    "motivo": "encheu o teto, sem bloqueio"
+   },
+   {
+    "quando": "2026-11-29T20:00:45",
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }

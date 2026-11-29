@@ -569,3 +569,14 @@ STATUS: OK
 - Causa provável: Limite de cota diária do YouTube e verificação de contas nas GPUs.
 - CONSERTO PROPOSTO: nenhum (modo só aviso; aguardar reavaliação de cota e verificar rotinas).
 - Estado: NADA A FAZER
+
+## 20261129_1855 � recap longo: status da VPS ileg�vel (URLError: <urlopen error timed out>)
+- Motivo / O que achei (trecho de log): anime_health_monitor.log mostra monitoramento normal do worker e verifica��o de logs antigos com erro transiente (PermissionError no capar_shorts.log), enquanto o alerta de status da VPS ileg�vel (URLError: timeout) indica instabilidade moment�nea de rede na consulta remota.
+- Causa prov�vel: Flutua��o ou lat�ncia tempor�ria na conex�o de rede / VPS externa.
+- CONSERTO PROPOSTO: nenhum (falha transiente de rede que se resolve automaticamente na pr�xima tentativa do monitor).
+- Estado: NADA A FAZER
+## 20261129_1915 — Recap longo com 23 de 25 GPUs sem conta verificada (aguardando cota)
+- Motivo / O que achei: vigia_geral.log relata "recap longo: 23 de 25 GPUs sem conta (sem conta livre/verificada); contas verificadas: 27 de 89".
+- Causa provável: Limite de cota diária do YouTube/serviço nas contas associadas às GPUs e controle padrão de pausa.
+- CONSERTO PROPOSTO: Nenhum necessário no código; aguardar renovação de cota e verificação de contas.
+- Estado: NADA A FAZER

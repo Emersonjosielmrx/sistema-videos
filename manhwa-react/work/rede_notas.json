@@ -6813,5 +6813,31 @@
  "veo:noticias_de_ia_20261129_143208": {
   "canais": "3314229756",
   "notas": {}
+ },
+ "veo:cerebro_digital_20261129_152038": {
+  "canais": "3314229756",
+  "notas": {}
+ },
+ "veo:robos_desastrad_20261129_180658": {
+  "canais": "3314229756",
+  "notas": {
+   "fatochocante": 8.0,
+   "fiodameada": 6.0,
+   "cenareact": 5.0,
+   "historiasemframes": 3.0,
+   "animenoturno": 0.0,
+   "inovaremanhwabr": 0.0
+  }
+ },
+ "veo:recordes_mundia_20261129_185038": {
+  "canais": "3314229756",
+  "notas": {
+   "fatochocante": 10.0,
+   "fiodameada": 7.0,
+   "historiasemframes": 5.0,
+   "cenareact": 4.0,
+   "bilionarionoturno": 3.0,
+   "animenoturno": 2.0
+  }
  }
 }
