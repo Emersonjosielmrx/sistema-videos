@@ -638,3 +638,13 @@ STATUS: OK
 - Causa prov�vel: Instabilidade moment�nea de rede ou queda tempor�ria do servi�o no PC2.
 - CONSERTO PROPOSTO: nenhum (falha transiente resolvida automaticamente pela rotina de monitoramento).
 - Estado: NADA A FAZER
+## 20261130_1615 � Monitoramento de rotina e verifica��o de espa�o no disco D:
+- Motivo / O que achei (trecho de log): Disco D: com 5.64 GB livres (abaixo do limite padr�o recomendado de 8 GB). Os servi�os do parceiro/recap est�o ativos e o Wise Memory Optimizer est� em execu��o. O trabalhador do PC2 apresentou instabilidade passageira mas recuperou a conectividade.
+- Causa prov�vel: Consumo normal de espa�o em disco por arquivos de workspace e renderiza��o de v�deos nas pastas compartilhadas.
+- CONSERTO PROPOSTO: nenhum (Modo S� Aviso ativado; proibido apagar arquivos de workspace/materiais ou realizar limpeza de disco).
+- Estado: NADA A FAZER
+## 20261130_1955 — recap longo: 7 de 7 GPUs sem conta (pausada) e worker PC2 sem resposta
+- Motivo / O que achei (trecho de log): anime_health_monitor.log relata worker PC2 NAO responde em [('100.125.7.77', 8772), ('192.168.18.7', 8771)] e recap longo pausado por falta de contas livres/verificadas (contas verificadas: 26 de 90). O parceiro operou normalmente e o Wise Memory Optimizer está ativo (PID 6340).
+- Causa provável: Limite de cota diária do YouTube nas contas associadas às GPUs, controle padrão de pausa e PC2 temporariamente inativo ou offline.
+- CONSERTO PROPOSTO: Nenhum necessário no código; aguardar renovação de cota, verificação de contas e checar o estado de alimentação/daemon do PC2.
+- Estado: NADA A FAZER

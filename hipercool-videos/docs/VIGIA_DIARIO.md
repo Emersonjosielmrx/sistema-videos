@@ -600,3 +600,11 @@ efazer_caps.log mostra histórico recente de processamento de capítulos. Nenhum
 - Como desfazer: N/A.
 - CONSERTO PROPOSTO: nenhum
 - Estado: NADA A FAZER
+## 20261130_1835 — Ronda de rotina e verificação da fila automática (Modo Só Aviso)
+- Motivo: Ronda de rotina do vigia para verificar se a fila está andando de verdade, checar travamentos e relatar o estado da produção.
+- O que achei (com trecho de log): O arquivo ila_postagem.log registra ciclos contínuos e normais a cada 20 minutos (último registro às 18:27:08 "janela: D: com 5.8 GB livres (< 10) — só o próximo capítulo de cada língua no PC" e "Shorts em pt: canal parado, sai já"). Wise Memory Optimizer está rodando (PID 6340).
+- O que fiz (comandos e arquivos mexidos, com caminho do backup): Nenhum arquivo alterado (Modo Só Aviso estrito). Apenas leitura de logs e verificação do Wise Memory Optimizer.
+- Como desfazer: N/A.
+- CONSERTO PROPOSTO: nenhum
+- Estado: NADA A FAZER
+

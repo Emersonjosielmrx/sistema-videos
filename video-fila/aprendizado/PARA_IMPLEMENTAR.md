@@ -1,6 +1,6 @@
 # Aprendizado com os parceiros — PARA IMPLEMENTAR (refeito a cada rodada; não editar à mão)
 
-Atualizado 30/11/2026 15:46. Gerado por D:\video-fila\aprendizado.py.
+Atualizado 30/11/2026 17:52. Gerado por D:\video-fila\aprendizado.py.
 
 OBRIGATÓRIO (dona 01/11): ninguém implanta isto sozinho — o chat que for melhorar vídeo analisa estes itens
 ANTES de editar e marca cada um. Passo a passo: D:\video-fila\aprendizado\LEIA_ANTES_DE_MELHORAR.md
@@ -14,7 +14,7 @@ com backup) ou descartar com motivo. Depois:
 Candidato = o dono não respondeu em 24 h e a nota era >= 7: é sugestão, não ordem. Cuidado com o que já existe
 na produção, com humor/visual que derruba monetização e com marca do parceiro (não copiar marca).
 
-## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (2)
+## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (3)
 
 ### 1. [outro] Tomada aérea/cenital de mesa de jantar redonda ao ar livre mostrando a disposição dos pratos e personagens
 - visto em 1 vídeo(s) · nota máx. 7 · modelos: gemini
@@ -29,6 +29,13 @@ na produção, com humor/visual que derruba monetização e com marca do parceir
 - por que é novo: Estilo de legenda centralizada em caixa baixa/alta com contorno preto grosso típico de fansubs de alta qualidade para anime recap.
 - exemplos: https://www.youtube.com/watch?v=KiKY7ADYBa8 seg 664.8 (trecho 48842cba.mp4)
 - ids: 48842cba
+
+### 3. [visual] HUD/Painel de comunicação holográfico diegético translúcido com gráficos e chat integrado
+- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
+- como aplicar: Criar overlays/templates no After Effects ou Blender simulando telas de status translúcidas em perspectiva 3D quando o narrador citar ganhos monetários, subida de nível ou estatísticas de personagens em manhuas/animes de sistema.
+- por que é novo: Nosso acervo possui apenas hyperframes 2D planos/badges de números e CTAs genéricas, mas não um display holográfico sci-fi/fantasia diegético (com visual de interface de videogame com barras de progresso, moedas e chat) renderizado em perspectiva no ambiente.
+- exemplos: https://www.youtube.com/watch?v=BuGHlnO1DkU seg 8030.0 (trecho ee8f8219.mp4)
+- ids: ee8f8219
 
 ## B. Candidatos (sem resposta em 24 h): 539 grupo(s), os 40 mais fortes
 

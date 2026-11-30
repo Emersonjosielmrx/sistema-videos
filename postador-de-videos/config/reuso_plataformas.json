@@ -122,7 +122,8 @@
           "sti",
           "desktop",
           "hp",
-          "asus"
+          "asus",
+          "itau"
         ],
         "perfil_remoto": "emersonjosiel2027"
       },
@@ -162,7 +163,8 @@
           "pc2",
           "desktop",
           "sti",
-          "hp"
+          "hp",
+          "itau"
         ],
         "perfil_remoto": "emersonjosiel2030",
         "pausada": "21/11: vigia_tiktok_ip — a boa inovarecap do IP 8 caiu (0 vs normal 336.4)"
@@ -183,7 +185,8 @@
           "sti",
           "x200ma",
           "acer",
-          "hp"
+          "hp",
+          "itau"
         ],
         "perfil_remoto": "emersonjosiel2033"
       },
@@ -221,7 +224,9 @@
           "pc2",
           "desktop",
           "sti",
-          "hp"
+          "hp",
+          "asusx",
+          "itau"
         ],
         "perfil_remoto": "entrevistacomia",
         "pausada_antes_25nov": "12/11 08:54: MORTA — 0 views em 7 dias e todos os vídeos em 0 (leitura 2026-11-12T07:45); dona 11/11 autorizou",
@@ -338,7 +343,8 @@
           "pc2",
           "sti",
           "hp",
-          "asus"
+          "asus",
+          "itau"
         ],
         "perfil_remoto": "emersonjosiel2032",
         "_proxy": "12/11 dona: postagem só pelo proxy (tirada a marca sem_proxy de 23/10)",
@@ -462,7 +468,8 @@
           "desktop",
           "sti",
           "hp",
-          "asus"
+          "asus",
+          "asusx"
         ],
         "perfil_remoto": "inovaremanhwaverseesp",
         "pausada_antes_25nov": "12/11 08:54: MORTA — 0 views em 7 dias e todos os vídeos em 0 (leitura 2026-11-12T07:45); dona 11/11 autorizou",
@@ -479,7 +486,9 @@
           "desktop",
           "sti",
           "hp",
-          "asus"
+          "asus",
+          "asusx",
+          "itau"
         ],
         "perfil_remoto": "gameoftroneskingsroadbrasil",
         "pausada_antes_25nov": "12/11 08:54: MORTA — 0 views em 7 dias e todos os vídeos em 0 (leitura 2026-11-12T07:45); dona 11/11 autorizou",
@@ -494,7 +503,9 @@
           "pc2",
           "desktop",
           "sti",
-          "hp"
+          "hp",
+          "asusx",
+          "itau"
         ],
         "perfil_remoto": "filmescomia1"
       },
@@ -520,7 +531,9 @@
           "desktop",
           "sti",
           "hp",
-          "asus"
+          "asus",
+          "asusx",
+          "itau"
         ],
         "perfil_remoto": "e4487017",
         "pausada": "30/11: vigia_tiktok_ip — a boa doramanoturno do IP 7 caiu (67 vs normal 479.2)"
@@ -535,7 +548,9 @@
           "desktop",
           "sti",
           "hp",
-          "asus"
+          "asus",
+          "asusx",
+          "itau"
         ],
         "perfil_remoto": "inovarecap",
         "postados_em": [
@@ -567,7 +582,9 @@
           "desktop",
           "sti",
           "hp",
-          "asus"
+          "asus",
+          "asusx",
+          "itau"
         ],
         "perfil_remoto": "en1653964",
         "pausada_antes_25nov": "12/11 08:54: MORTA — 0 views em 7 dias e todos os vídeos em 0 (leitura 2026-11-12T07:45); dona 11/11 autorizou",
@@ -583,7 +600,9 @@
           "sti",
           "acer",
           "hp",
-          "asus"
+          "asus",
+          "asusx",
+          "itau"
         ],
         "perfil_remoto": "vendeafiliados3",
         "postados_em": [
@@ -617,7 +636,9 @@
           "pc2",
           "desktop",
           "sti",
-          "hp"
+          "hp",
+          "asusx",
+          "itau"
         ],
         "perfil_remoto": "emersongencshin",
         "pausada_antes_25nov": "12/11 08:54: MORTA — 0 views em 7 dias e todos os vídeos em 0 (leitura 2026-11-12T07:45); dona 11/11 autorizou",
@@ -633,7 +654,9 @@
           "desktop",
           "sti",
           "hp",
-          "asus"
+          "asus",
+          "asusx",
+          "itau"
         ],
         "perfil_remoto": "solarmundo195",
         "pausada_antes_25nov": "12/11 08:54: MORTA — 0 views em 7 dias e todos os vídeos em 0 (leitura 2026-11-12T07:45); dona 11/11 autorizou",
@@ -706,7 +729,8 @@
           "x200ma",
           "acer",
           "hp",
-          "asus"
+          "asus",
+          "asusx"
         ],
         "perfil_remoto": "empressinovare"
       },
@@ -720,7 +744,9 @@
           "desktop",
           "sti",
           "hp",
-          "asus"
+          "asus",
+          "asusx",
+          "itau"
         ],
         "perfil_remoto": "jogoscomia",
         "postados_em": [
@@ -738,7 +764,9 @@
           "desktop",
           "sti",
           "hp",
-          "asus"
+          "asus",
+          "asusx",
+          "itau"
         ],
         "perfil_remoto": "inovaremultiatendimento",
         "pausada": "21/11: vigia_tiktok_ip — a boa fabricadeautomacoesia do IP 3 caiu (2 vs normal 368.2)"
@@ -752,7 +780,10 @@
           "pc2",
           "desktop",
           "sti",
-          "asus"
+          "asus",
+          "asusx",
+          "itau",
+          "hp"
         ],
         "perfil_remoto": "emersonjosiel1995"
       },
@@ -766,7 +797,8 @@
           "desktop",
           "sti",
           "hp",
-          "asus"
+          "asus",
+          "asusx"
         ],
         "perfil_remoto": "fabricadeautomacoes0",
         "projetos": [
@@ -784,7 +816,9 @@
           "desktop",
           "sti",
           "hp",
-          "asus"
+          "asus",
+          "asusx",
+          "itau"
         ],
         "perfil_remoto": "fabiovideoseducativos"
       },
@@ -796,7 +830,10 @@
           "acer",
           "pc2",
           "desktop",
-          "sti"
+          "sti",
+          "asusx",
+          "itau",
+          "hp"
         ],
         "perfil_remoto": "mundosolar1995",
         "postados_em": [
@@ -814,7 +851,9 @@
           "acer",
           "desktop",
           "pc2",
-          "sti"
+          "sti",
+          "asusx",
+          "itau"
         ],
         "perfil_remoto": "seebotsia",
         "postados_em": [
@@ -833,7 +872,8 @@
           "desktop",
           "sti",
           "hp",
-          "asus"
+          "asus",
+          "itau"
         ],
         "perfil_remoto": "emersonjosiel649",
         "postados_em": [
@@ -850,7 +890,8 @@
           "pc2",
           "desktop",
           "sti",
-          "hp"
+          "hp",
+          "itau"
         ],
         "perfil_remoto": "emersongenc",
         "postados_em": [
@@ -912,7 +953,8 @@
           "desktop",
           "sti",
           "hp",
-          "asus"
+          "asus",
+          "itau"
         ],
         "perfil_remoto": "mentoriaiapro"
       },
@@ -925,7 +967,8 @@
           "pc2",
           "desktop",
           "sti",
-          "hp"
+          "hp",
+          "itau"
         ],
         "perfil_remoto": "aulacomia",
         "pausada": "30/11: vigia_tiktok_ip — a boa doramanoturno do IP 7 caiu (67 vs normal 479.2)"
@@ -940,7 +983,8 @@
           "desktop",
           "sti",
           "hp",
-          "asus"
+          "asus",
+          "itau"
         ],
         "perfil_remoto": "comoseriasecomia",
         "postados_em": [
@@ -976,7 +1020,8 @@
           "sti",
           "x200ma",
           "hp",
-          "asus"
+          "asus",
+          "itau"
         ],
         "perfil_remoto": "emersonjosiel0"
       },

@@ -23,7 +23,8 @@
     "kaggle",
     "sti",
     "asusx",
-    "pc2"
+    "pc2",
+    "itau"
    ],
    "tarefas": [
     "ParceiroKaijinre-Postagem",
@@ -42,6 +43,8 @@
     "AlimentarPC2",
     "AlimentarPC3",
     "ShortsNoSTI",
+    "ShortsNoITAU",
+    "ShortsNoASUSX",
     "TrechosNoite",
     "ReacoesColheita",
     "ParceiroRvcHibrido"
@@ -70,6 +73,20 @@
      "prazo_h": 24,
      "nome": "Shorts RVC hibrido (A/B)",
      "desde": "2026-11-30T15:30"
+    },
+    {
+     "arq": "D:\\video-fila\\logs\\disparar_sti_asusx.log",
+     "sucesso": "PRONTO",
+     "prazo_h": 24,
+     "nome": "Shorts no asusx",
+     "desde": "2026-11-30T17:43"
+    },
+    {
+     "arq": "D:\\video-fila\\logs\\disparar_sti_itau.log",
+     "sucesso": "PRONTO",
+     "prazo_h": 24,
+     "nome": "Shorts no itau",
+     "desde": "2026-11-30T17:43"
     }
    ],
    "controle": {
@@ -164,6 +181,14 @@
     "ParceiroRvcHibrido": {
      "ligada": true,
      "cmd": "wscript.exe \"D:\\rodar_oculto.vbs\" \"D:\\shorts_rvc_original\\rodar_trocar_hibrido.bat\""
+    },
+    "ShortsNoASUSX": {
+     "ligada": true,
+     "cmd": "wscript.exe \"D:\\rodar_oculto.vbs\" \"D:\\video-fila\\disparar_short_asusx.bat\""
+    },
+    "ShortsNoITAU": {
+     "ligada": true,
+     "cmd": "wscript.exe \"D:\\rodar_oculto.vbs\" \"D:\\video-fila\\disparar_short_itau.bat\""
     }
    }
   },

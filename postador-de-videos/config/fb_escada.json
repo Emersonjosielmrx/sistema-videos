@@ -104,7 +104,8 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ]
+  ],
+  "viral_desde": "2026-11-30T20:02:31"
  },
  "misterios_noturnos": {
   "degrau": 1,
@@ -132,7 +133,8 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ]
+  ],
+  "viral_desde": "2026-11-30T20:02:32"
  },
  "comedia_noturna": {
   "degrau": 1,
@@ -219,7 +221,8 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ]
+  ],
+  "viral_desde": "2026-11-30T19:28:39"
  },
  "tech_noturno": {
   "degrau": 2,

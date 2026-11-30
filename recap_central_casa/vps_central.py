@@ -276,6 +276,15 @@ def kg(conta, *a):
     return _pela_saida(conta, [KAGGLE, *a])
 
 
+def _erro_rede(saida):
+    """30/11: queda de conexao ao CONSULTAR (nao é o kernel que deu erro): SSL EOF, timeout, proxy, conexao recusada.
+    Antes caía no `"error" in s` e a conta era marcada ruim sem motivo (marinateixei72728, 30/11 16:37)."""
+    s = (saida or "").lower()
+    return any(x in s for x in ("sslerror", "ssleoferror", "unexpected_eof", "max retries exceeded", "proxyerror",
+                                "connecttimeout", "readtimeout", "timed out", "connection aborted", "connectionerror",
+                                "connection reset", "remotedisconnected", "temporary failure in name resolution"))
+
+
 def _erro_auth(saida):
     s = (saida or "").lower()
     return "authentication required" in s or "401" in s and "unauthorized" in s or "permission 'kernels.get' was denied" in s
@@ -418,9 +427,38 @@ def _garantir_dataset(conta, est):
     return ok
 
 
+def _registrar_401(est, user):
+    """30/11 (regra 3 do CLAUDE-COMUM, 4 banimentos em lote): 401 em 2+ contas DIFERENTES no mesmo dia (UTC) = pausa
+    TODOS os lançamentos desta central e avisa a dona 1x. Só volta com `python vps_central.py liberar_pausa`."""
+    dia = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    r = est.setdefault("recusas_401", {})
+    for d in [d for d in r if d != dia]:
+        r.pop(d, None)
+    lst = r.setdefault(dia, [])
+    if user not in lst:
+        lst.append(user)
+    if len(lst) >= 2 and est.get("pausa_401") is None:
+        est["pausa_401"] = {"desde": datetime.now(timezone.utc).isoformat(timespec="seconds"), "contas": list(lst)}
+        print(f"PAUSA 401: {len(lst)} contas recusadas hoje ({', '.join(lst)}) - nenhum lançamento até a dona liberar",
+              flush=True)
+        try:
+            tg(f"\u26d4 Kaggle (casa): 401 em {len(lst)} contas hoje ({', '.join(lst)}). PAREI TODOS os lançamentos "
+               f"(regra contra banimento em lote). Conferir pela saída de cada conta; depois: "
+               f"python vps_central.py liberar_pausa")
+        except Exception:  # noqa: BLE001 - aviso nunca derruba a central
+            pass
+
+
+def _pausa_401_ativa(est):
+    return bool(est.get("pausa_401"))
+
+
 def _lancar_conta(conta, est, papel=None):
     """Lança o kernel recap-longo nesta conta Kaggle. papel = o trabalho que esta sessão faz (pode ser diferente do papel
     da linha quando outra linha assume o conteúdo de uma linha sem contas)."""
+    if _pausa_401_ativa(est):  # 30/11: 401 em 2+ contas hoje - nada lança até a dona liberar
+        print(f"{conta['username']}: nao lança (PAUSA 401 ativa)", flush=True)
+        return None
     # 03/11: conta NOVA (token KGAT_) não usa dataset — a criação dele pela CLI nova falha ("dataset slugs and hashlink
     # are all null") e o push que aponta pra ele dá 409. O rclone.conf vai DENTRO do script (kernel privado, mesma
     # exposição do dataset privado) e o trabalhador lê pelo RCLONE_CONF.
@@ -458,6 +496,7 @@ def _lancar_conta(conta, est, papel=None):
             # e avisa a dona 1x. Bater de novo em conta banida pelo mesmo IP das boas é o risco que se quer evitar.
             n401 = est.setdefault("n401", {})
             n401[conta["username"]] = n401.get(conta["username"], 0) + 1
+            _registrar_401(est, conta["username"])
             if n401[conta["username"]] >= 2:
                 est.setdefault("ruins", {})[conta["username"]] = {
                     "motivo": "sem internet: 401 repetido (token recusado ou banida — dona confere)",
@@ -741,7 +780,7 @@ def manter_slots(est):
         # 03/11: o status que a central JÁ consulta vai pro log (diagnóstico sem ninguém falar com o Kaggle por fora)
         print(f"status {user} (lançada {str(g.get('lancado_em'))[11:16]}): {' '.join(str(s).split())[-160:]}",
               flush=True)
-        if s == "proxy webshare sem resposta" or s.startswith("bloqueado:"):  # não sabemos: não solta a GPU
+        if s == "proxy webshare sem resposta" or s.startswith("bloqueado:") or _erro_rede(s):  # não sabemos: não solta a GPU
             # 10/11: 11 contas com token recusado pelo Kaggle (desde 09/11 14:40) ficavam PRESAS nas 14 vagas pra
             # sempre — nenhuma conta boa entrava. Sem resposta há > 3 h desde o lançamento: solta a vaga e põe a
             # conta de descanso (est['ruins'], mesma regra das contas ruins: volta sozinha depois).
@@ -955,7 +994,8 @@ def manter_teste(est):
                 est.setdefault("ultimo_uso", {})[user] = agora.isoformat(timespec="seconds")
                 estados.append(f"{user}: {'rodando' if 'running' in s else 'na fila do Kaggle'}")
                 continue
-            if s == "proxy webshare sem resposta" or s.startswith("bloqueado:") or _erro_auth(s):
+            if (s == "proxy webshare sem resposta" or s.startswith("bloqueado:") or _erro_auth(s)
+                    or _erro_rede(s)):  # 30/11: queda de rede = nao sabemos, mantém
                 estados.append(f"{user}: sem resposta — mantém")
                 continue
             if "error" in s and v.get("lancado_em") and not _deu_sinal_desde(user, v["lancado_em"]):
@@ -1190,6 +1230,15 @@ def main():
     print(hora, f"{NUM_GPUS} GPUs ({verif} contas ok)", len(linhas), "pedidos", len(avisos), "avisos")
 
 
+def liberar_pausa():
+    """30/11: tira a PAUSA 401 (dona já conferiu as contas recusadas pela saída de cada uma)."""
+    est = json.loads(EST.read_text()) if EST.exists() else {}
+    p = est.pop("pausa_401", None)
+    est.pop("recusas_401", None)
+    EST.write_text(json.dumps(est))
+    print(f"pausa 401 liberada (era: {p})")
+
+
 def liberar(users):
     """Tira contas da lista de 'ruins' pra serem re-testadas já na próxima passada (use depois de verificar o telefone
     delas no Kaggle). Sem argumento = libera todas. Solta a conta de qualquer GPU (lancado_em zerado) pra ela ser
@@ -1230,7 +1279,9 @@ def contas(forcar=False):
 
 if __name__ == "__main__":
     import sys
-    if len(sys.argv) >= 2 and sys.argv[1] == "liberar":
+    if len(sys.argv) >= 2 and sys.argv[1] == "liberar_pausa":
+        liberar_pausa()
+    elif len(sys.argv) >= 2 and sys.argv[1] == "liberar":
         liberar(sys.argv[2:])
     elif len(sys.argv) >= 2 and sys.argv[1] == "contas":
         contas()

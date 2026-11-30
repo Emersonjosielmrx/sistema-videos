@@ -5504,22 +5504,7 @@
   "nV2aNVwUL-A_He_was_Reborn_into_a_Level_1_Ant_with_an",
   "y5Pm6ba-kIM_He_got_ban_from_using_MAGIC_so_he_awaken"
  ],
- "cortes_pendentes": [
-  {
-   "nome": "4-p05wF66hw_27_Seus_Livros_Deixam_Qualquer_Um_100x_Mais_Forte_VEL80",
-   "canal": "novo_codigo_inteligente_n7j",
-   "canal_nome": "Fio da Meada",
-   "drive": "manhwa-drive:LONGOS_22NOV_COMPARAR/SERIE20H_parte27_MOMO_XTTS88_VEL80.mp4",
-   "url_longo": "https://youtu.be/In5kuM-zMv8"
-  },
-  {
-   "nome": "4-p05wF66hw_28_Seus_Livros_Deixam_Qualquer_Um_100x_Mais_Forte_VEL80",
-   "canal": "novo_codigo_inteligente_n7j",
-   "canal_nome": "Fio da Meada",
-   "drive": "manhwa-drive:LONGOS_22NOV_COMPARAR/SERIE20H_parte28_MIKE_XTTS88_VEL80.mp4",
-   "url_longo": "https://youtu.be/KP2Lj7V78q8"
-  }
- ],
+ "cortes_pendentes": [],
  "cortes_postados": [
   "2VM8tIi_79M_He_Farms_Monsters_in_His_Own_Dungeon_and/corte_01.mp4",
   "2VM8tIi_79M_He_Farms_Monsters_in_His_Own_Dungeon_and/corte_02.mp4",
@@ -6924,6 +6909,13 @@
    "status": "enviando",
    "info": "envio começou; se este registro sobrar, o processo morreu no meio (pode ter rascunho)",
    "em": "2026-11-25T08:32"
+  },
+  "4-p05wF66hw_29_Seus_Livros_Deixam_Qualquer_Um_100x_Mais_Forte_VEL80": {
+   "canal": "novo_codigo_inteligente_n7j",
+   "canal_nome": "Fio da Meada",
+   "status": "morto",
+   "info": "perfil do navegador não está logado (rode --logar)",
+   "em": "2026-11-30T16:17"
   }
  }
 }

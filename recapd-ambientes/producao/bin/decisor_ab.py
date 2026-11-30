@@ -59,6 +59,11 @@ def decidir(res):
             novo = vence or ref
             out[nome] = (novo, f"placar PRONTO (D3+D16): {sug or 'referência venceu'}; n por braço {ns}")
         elif estado.startswith("dados suficientes") and ns and min(ns.values()) >= EMPATE_N:
+            # 30/11 dona: rvc_hibrido em empate = a hibrida (B) assume (mesmas views, ~30% menos maquina e sem TTS)
+            if nome == "rvc_hibrido":
+                out[nome] = ("B", f"EMPATE: {min(ns.values())}+ medidos por braco sem perda de views; a hibrida (B) "
+                                  f"assume (dona 30/11); n por braco {ns}")
+                continue
             out[nome] = (ref, f"EMPATE: {min(ns.values())}+ medidos por braço sem diferença (P<0,95); fica o padrão "
                               f"{ref}; n por braço {ns}")
     return out

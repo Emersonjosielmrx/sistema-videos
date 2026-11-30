@@ -148,7 +148,7 @@ Ao explicar uma trava para a dona, diga o motivo real (limite, decolando, cota, 
 
 Fonte: memória `feedback_formato_ronda.md` (PC1). Resumo das regras:
 
-1. **Rodar o script** `python D:\video-fila\relatorio_ronda.py` (todas as seções, com as colunas **desde a última** e
+1. **Rodar o script** `python D:\video-fila\relatorio_ronda.py --gravar` (30/11: só a ronda oficial passa `--gravar`; sem ele o script só mostra e NÃO zera o "desde a última") (todas as seções, com as colunas **desde a última** e
    **hoje**; guarda a hora em `estado\relatorio_ronda.json`). Faltou um dado: acrescente uma seção **no script**, não à
    mão no chat.
 2. **Colar o relatório do script INTEIRO**, sem cortar nem resumir. A dona já reclamou disso em 16/11.

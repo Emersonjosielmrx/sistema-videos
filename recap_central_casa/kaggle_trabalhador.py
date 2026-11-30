@@ -1457,11 +1457,16 @@ def loop_teste():
         # rodando. 1 teste de voz por volta, antes da fila_teste. TESTE_VOZ_NA_CONTA_TESTE=0 desliga.
         # 30/11: pedido na fila_teste com "conta_teste": QUEM tem prioridade sobre fila_teste_voz
         def _tem_meu_teste_fn():
+            # 30/11 tarde (revisao Opus): 1 listagem recursiva em vez de 1 lsf por pasta (~100 chamadas por volta)
             try:
-                for _p in rc("lsf", FILA_TESTE, "--dirs-only").split():
-                    _p = _p.rstrip("/")
-                    _ns = set(rc("lsf", f"{FILA_TESTE}/{_p}").split())
-                    if _livre(_ns) and json.loads(rc("cat", f"{FILA_TESTE}/{_p}/pedido.json")).get("conta_teste") == QUEM:
+                _pastas = {}
+                for _x in json.loads(rc("lsjson", FILA_TESTE, "-R", "--max-depth", "2", "--files-only") or "[]"):
+                    _pa, _, _no = str(_x.get("Path", "")).partition("/")
+                    if _no:
+                        _pastas.setdefault(_pa, set()).add(_no)
+                for _p, _ns in sorted(_pastas.items()):
+                    if "pedido.json" in _ns and _livre(_ns) and \
+                            json.loads(rc("cat", f"{FILA_TESTE}/{_p}/pedido.json")).get("conta_teste") == QUEM:
                         return True
             except Exception:
                 pass

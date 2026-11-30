@@ -23,6 +23,14 @@
     "asus": {
       "resultado": "logado @inovaremanhwaverseesp",
       "t": 1794771833.0294778
+    },
+    "asusx": {
+      "resultado": "logado @inovaremanhwaverseesp",
+      "t": 1796065974.3415961
+    },
+    "itau": {
+      "resultado": "nao_logou",
+      "t": 1796066267.3545723
     }
   },
   "filmescomia00": {
@@ -59,6 +67,14 @@
     "asus": {
       "resultado": "logado @iapro518",
       "t": 1794788594.8350816
+    },
+    "itau": {
+      "resultado": "logado @iapro518",
+      "t": 1796076656.0083015
+    },
+    "asusx": {
+      "resultado": "nao_logou",
+      "t": 1796078647.550841
     }
   },
   "jogoscomia": {
@@ -85,6 +101,14 @@
     "asus": {
       "resultado": "logado @jogos.com.ia8",
       "t": 1794790814.9665728
+    },
+    "asusx": {
+      "resultado": "logado @jogos.com.ia8",
+      "t": 1796070438.4924438
+    },
+    "itau": {
+      "resultado": "logado @jogos.com.ia8",
+      "t": 1796070602.8398216
     }
   },
   "emersonjosiel2032": {
@@ -115,6 +139,14 @@
     "asus": {
       "resultado": "logado @emerson20324",
       "t": 1794793275.4280643
+    },
+    "itau": {
+      "resultado": "logado @emerson20324",
+      "t": 1796077121.213942
+    },
+    "asusx": {
+      "resultado": "nao_logou",
+      "t": 1796079251.656537
     }
   },
   "jornalcomia": {
@@ -201,6 +233,14 @@
     "hp": {
       "resultado": "logado @entrevista.com.ia",
       "t": 1794693492.208041
+    },
+    "asusx": {
+      "resultado": "logado @entrevista.com.ia",
+      "t": 1796065568.2178886
+    },
+    "itau": {
+      "resultado": "logado @entrevista.com.ia",
+      "t": 1796065739.5419638
     }
   },
   "emersonjosiel2027": {
@@ -231,6 +271,10 @@
     "asus": {
       "resultado": "logado @emerson2026586",
       "t": 1794793719.6217918
+    },
+    "itau": {
+      "resultado": "logado @emerson2026586",
+      "t": 1796077525.355784
     }
   },
   "gameoftroneskingsroadbrasil": {
@@ -257,6 +301,14 @@
     "asus": {
       "resultado": "logado @gameoftroneskings",
       "t": 1794784906.374495
+    },
+    "asusx": {
+      "resultado": "logado @gameoftroneskings",
+      "t": 1796066456.9103236
+    },
+    "itau": {
+      "resultado": "logado @gameoftroneskings",
+      "t": 1796066587.871513
     }
   },
   "aulacomia": {
@@ -279,6 +331,14 @@
     "hp": {
       "resultado": "logado @aulacomia",
       "t": 1794654734.3753233
+    },
+    "itau": {
+      "resultado": "logado @aulacomia",
+      "t": 1796076812.7238328
+    },
+    "asusx": {
+      "resultado": "nao_logou",
+      "t": 1796078808.5596366
     }
   },
   "inovaremanhwaverse": {
@@ -471,6 +531,14 @@
     "hp": {
       "resultado": "logado @filmescomia7",
       "t": 1794664194.1334274
+    },
+    "asusx": {
+      "resultado": "logado @filmescomia7",
+      "t": 1796066800.9525433
+    },
+    "itau": {
+      "resultado": "logado @filmescomia7",
+      "t": 1796066983.6819532
     }
   },
   "aulasrevolution": {
@@ -519,6 +587,14 @@
     "asus": {
       "resultado": "logado @msica.e.dana.ia",
       "t": 1794775501.9460554
+    },
+    "asusx": {
+      "resultado": "logado @msica.e.dana.ia",
+      "t": 1796067209.0953262
+    },
+    "itau": {
+      "resultado": "logado @msica.e.dana.ia",
+      "t": 1796067510.736475
     }
   },
   "inovarecap": {
@@ -545,6 +621,14 @@
     "asus": {
       "resultado": "logado @inovare.cap",
       "t": 1794824319.8134298
+    },
+    "asusx": {
+      "resultado": "logado @inovare.cap",
+      "t": 1796067752.9761837
+    },
+    "itau": {
+      "resultado": "logado @inovare.cap",
+      "t": 1796067929.7663264
     }
   },
   "emersonjosielmrx1995": {
@@ -571,6 +655,14 @@
     "asus": {
       "resultado": "logado @fatos.e.curiosida65",
       "t": 1794776397.994629
+    },
+    "asusx": {
+      "resultado": "codigo_noite",
+      "t": 1796068435.862439
+    },
+    "itau": {
+      "resultado": "nao_logou",
+      "t": 1796068691.5985427
     }
   },
   "en1653964": {
@@ -584,7 +676,7 @@
     },
     "pc2": {
       "resultado": "nao_logou",
-      "t": 1796057018.4210107
+      "t": 1796079524.0451016
     },
     "sti": {
       "resultado": "logado @emersonn598",
@@ -597,6 +689,14 @@
     "asus": {
       "resultado": "logado @emersonn598",
       "t": 1794824658.8488722
+    },
+    "asusx": {
+      "resultado": "logado @emersonn598",
+      "t": 1796068810.9621248
+    },
+    "itau": {
+      "resultado": "logado @emersonn598",
+      "t": 1796072289.2377422
     }
   },
   "vendeafiliados3": {
@@ -623,6 +723,14 @@
     "asus": {
       "resultado": "logado @vendeafiliados",
       "t": 1794783769.2557116
+    },
+    "asusx": {
+      "resultado": "logado @vendeafiliados",
+      "t": 1796069049.0576103
+    },
+    "itau": {
+      "resultado": "logado @vendeafiliados",
+      "t": 1796069199.5035107
     }
   },
   "comoseriasecomia": {
@@ -649,6 +757,14 @@
     "asus": {
       "resultado": "logado @comoseriasecomia",
       "t": 1794789091.0239305
+    },
+    "itau": {
+      "resultado": "logado @comoseriasecomia",
+      "t": 1796077008.2134657
+    },
+    "asusx": {
+      "resultado": "nao_logou",
+      "t": 1796078962.146787
     }
   },
   "emersonjosiel2030": {
@@ -671,6 +787,14 @@
     "hp": {
       "resultado": "logado @emerson20308",
       "t": 1794678626.5323887
+    },
+    "itau": {
+      "resultado": "logado @emerson20308",
+      "t": 1796077258.3065221
+    },
+    "asusx": {
+      "resultado": "nao_logou",
+      "t": 1796079684.1424289
     }
   },
   "inovaremanhwaverse2": {
@@ -719,6 +843,10 @@
     "asus": {
       "resultado": "logado @emersonjosiel2027",
       "t": 1794824803.1903872
+    },
+    "itau": {
+      "resultado": "logado @emersonjosiel2027",
+      "t": 1796077425.6444821
     }
   },
   "gabriellyvitoriaisabelaaraujo": {
@@ -899,6 +1027,14 @@
     "hp": {
       "resultado": "logado @emersonjosiel105",
       "t": 1794623355.7329063
+    },
+    "asusx": {
+      "resultado": "logado @emersonjosiel105",
+      "t": 1796069328.6389308
+    },
+    "itau": {
+      "resultado": "logado @emersonjosiel105",
+      "t": 1796069433.9279153
     }
   },
   "solarmundo195": {
@@ -925,6 +1061,14 @@
     "asus": {
       "resultado": "logado @mundosolar8",
       "t": 1794785433.7443376
+    },
+    "asusx": {
+      "resultado": "logado @mundosolar8",
+      "t": 1796069626.0079107
+    },
+    "itau": {
+      "resultado": "logado @mundosolar8",
+      "t": 1796072431.1167805
     }
   },
   "inovaremanhwaverseing": {
@@ -1081,6 +1225,14 @@
     "asus": {
       "resultado": "logado @fabioyoutube",
       "t": 1794774277.9316468
+    },
+    "asusx": {
+      "resultado": "logado @fabioyoutube",
+      "t": 1796075018.5079687
+    },
+    "itau": {
+      "resultado": "logado @fabioyoutube",
+      "t": 1796075151.6137037
     }
   },
   "mundosolar1995": {
@@ -1099,6 +1251,18 @@
     "sti": {
       "resultado": "logado @video.cassetadas0",
       "t": 1794494236.7125654
+    },
+    "asusx": {
+      "resultado": "logado @video.cassetadas0",
+      "t": 1796075263.5526116
+    },
+    "itau": {
+      "resultado": "logado @video.cassetadas0",
+      "t": 1796075390.9750066
+    },
+    "hp": {
+      "resultado": "logado @video.cassetadas0",
+      "t": 1796075888.5020335
     }
   },
   "seebotsia": {
@@ -1121,6 +1285,18 @@
     "sti": {
       "resultado": "logado @re.cenas.ia",
       "t": 1794494499.8847394
+    },
+    "asusx": {
+      "resultado": "logado @re.cenas.ia",
+      "t": 1796075615.90075
+    },
+    "itau": {
+      "resultado": "logado @re.cenas.ia",
+      "t": 1796076037.2248578
+    },
+    "hp": {
+      "resultado": "nao_logou",
+      "t": 1796076225.5721858
     }
   },
   "inovaremanhwaverserussian": {
@@ -1173,6 +1349,14 @@
     "asus": {
       "resultado": "logado @plataforma.multia",
       "t": 1794786343.3600285
+    },
+    "asusx": {
+      "resultado": "logado @plataforma.multia",
+      "t": 1796070817.4498491
+    },
+    "itau": {
+      "resultado": "logado @plataforma.multia",
+      "t": 1796070999.0935428
     }
   },
   "emersonjosiel1995": {
@@ -1195,6 +1379,18 @@
     "asus": {
       "resultado": "logado @motivao.ia74",
       "t": 1794792299.7788074
+    },
+    "asusx": {
+      "resultado": "logado @motivao.ia74",
+      "t": 1796072868.8822284
+    },
+    "itau": {
+      "resultado": "logado @motivao.ia74",
+      "t": 1796073117.405842
+    },
+    "hp": {
+      "resultado": "logado @motivao.ia74",
+      "t": 1796074723.792613
     }
   },
   "fabricadeautomacoes0": {
@@ -1221,6 +1417,14 @@
     "asus": {
       "resultado": "logado @fbrica.de.automae",
       "t": 1794787359.4935088
+    },
+    "asusx": {
+      "resultado": "logado @fbrica.de.automae",
+      "t": 1796073465.0914524
+    },
+    "itau": {
+      "resultado": "nao_logou",
+      "t": 1796074904.1969345
     }
   },
   "emersonjosiel649": {
@@ -1247,6 +1451,14 @@
     "asus": {
       "resultado": "logado @emerson.josiel",
       "t": 1794774899.970747
+    },
+    "itau": {
+      "resultado": "logado @emerson.josiel",
+      "t": 1796076437.638343
+    },
+    "asusx": {
+      "resultado": "nao_logou",
+      "t": 1796078273.1231987
     }
   },
   "emersongenc": {
@@ -1269,6 +1481,14 @@
     "hp": {
       "resultado": "logado @emersonjosiel378",
       "t": 1794677681.5782452
+    },
+    "itau": {
+      "resultado": "logado @emersonjosiel378",
+      "t": 1796076549.0123904
+    },
+    "asusx": {
+      "resultado": "nao_logou",
+      "t": 1796078497.5383475
     }
   },
   "emersonjosiel2031": {
@@ -1369,6 +1589,10 @@
     "hp": {
       "resultado": "logado @emerson20332",
       "t": 1794679398.0195382
+    },
+    "itau": {
+      "resultado": "logado @emerson20332",
+      "t": 1796077640.0751836
     }
   },
   "empressinovare": {
@@ -1399,6 +1623,14 @@
     "asus": {
       "resultado": "logado @dicas.financeiras77",
       "t": 1794838257.723907
+    },
+    "asusx": {
+      "resultado": "logado @dicas.financeiras77",
+      "t": 1796077839.1983283
+    },
+    "itau": {
+      "resultado": "nao_logou",
+      "t": 1796077988.8388288
     }
   }
 }

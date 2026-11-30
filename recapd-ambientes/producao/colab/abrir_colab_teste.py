@@ -75,13 +75,16 @@ def celula(apelido):
     conf = subprocess.run([RCLONE, "config", "show", "manhwa-drive"], capture_output=True, text=True,
                           check=True).stdout.strip()
     b64 = base64.b64encode((conf + "\n").encode()).decode()
-    return "\n".join([
+    corpo = "\n".join([
         "# 26/11: trabalhador do recap (mesmo do Kaggle) — fila de TESTE. Não fechar esta aba.",
         "import os, base64, subprocess, urllib.request, zipfile, io, pathlib",
         f"os.environ['TRAB_NOME'] = 'colab_{apelido}'",
         "os.environ['TRAB_PAPEL'] = 'teste'",
-        "os.environ['TRAB_SESSAO_MAX_H'] = '5'",
-        "os.environ['TRAB_LIMITE_H'] = '4'",
+        # 30/11 dona ("use o maximo que der Colab"): treino de voz XTTS 88-4 leva horas; sessao de ate 11 h,
+        # margem de 2 h antes do fim para pegar voz nova (a voz cortada volta a fila sozinha depois de 4 h)
+        "os.environ['TRAB_SESSAO_MAX_H'] = '11'",
+        "os.environ['TRAB_LIMITE_H'] = '10'",
+        "os.environ['TESTE_VOZ_MARGEM_H'] = '2'",
         "pathlib.Path('/tmp/rclone_in.conf').write_bytes(base64.b64decode('" + b64 + "'))",
         "os.environ['RCLONE_CONF'] = '/tmp/rclone_in.conf'",
         "rc = pathlib.Path('/tmp/rclone_bin')",
@@ -92,8 +95,11 @@ def celula(apelido):
         "    rc.chmod(0o755)",
         f"subprocess.run([str(rc), '--config', '/tmp/rclone_in.conf', 'copyto', '{CODIGO}', '/content/trab.py'], check=True)",
         "subprocess.run('nvidia-smi -L', shell=True)",
-        "!python /content/trab.py 2>&1 | tee -a /content/trab.log",
+        "subprocess.run('python -u /content/trab.py 2>&1 | tee -a /content/trab.log', shell=True)",
     ])
+    # 30/11: o editor do Colab auto-indenta ao colar várias linhas (IndentationError). Vai tudo numa linha só.
+    b64c = base64.b64encode(corpo.encode()).decode()
+    return f"exec(__import__('base64').b64decode('{b64c}').decode())  # trabalhador do recap - {apelido}"
 
 
 def clicar_avisos(pg):
@@ -109,22 +115,24 @@ def clicar_avisos(pg):
 
 
 def gpu(pg):
-    """Ambiente de execução -> Alterar o tipo -> GPU T4 -> Salvar (pt ou en)."""
-    for menu, item in (("Ambiente de execução", "Alterar o tipo de ambiente de execução"),
-                       ("Runtime", "Change runtime type")):
+    """Ambiente de execucao -> Alterar o tipo -> GPU T4 -> Salvar (pt ou en).
+    30/11: o Colab escreve "execução" (com til) e o rótulo virou "GPUs: T4" - busca por regex, sem acento exato."""
+    import re
+    for menu, item in ((r"^Ambiente de execu", r"^Alterar o tipo de ambiente"), (r"^Runtime$", r"^Change runtime type")):
         try:
-            m = pg.get_by_text(menu, exact=True)
+            m = pg.get_by_text(re.compile(menu))
             if not m.count():
                 continue
-            m.first.click(timeout=5000)
+            m.first.click(timeout=8000)
             pg.wait_for_timeout(1200)
-            pg.get_by_text(item, exact=True).first.click(timeout=5000)
+            pg.get_by_text(re.compile(item)).first.click(timeout=8000)
             pg.wait_for_timeout(2500)
-            for rot in ("GPU T4", "T4 GPU"):
-                r = pg.get_by_text(rot, exact=True)
-                if r.count():
-                    r.first.click(timeout=5000)
-                    break
+            r = pg.get_by_text(re.compile(r"(GPUs?:?\s*T4|T4 GPU)"))
+            if not r.count():
+                log("GPU T4 não aparece na janela (cota de GPU acabou?)")
+                pg.keyboard.press("Escape")
+                return False
+            r.first.click(timeout=5000)
             pg.wait_for_timeout(800)
             for salvar in ("Salvar", "Save"):
                 s = pg.get_by_role("button", name=salvar, exact=True)
@@ -145,19 +153,39 @@ def main(apelido):
     n = LIVRES[apelido]
     email = f"{apelido}@gmail.com"
     _, e = cofre.conta(apelido)
-    if cofre._cdp_vivo(e["porta"]):  # 27/11: ja aberta = NAO fecha a forca (derrubou a filmescomia1 em 26/11); para
-        sys.exit(f"{apelido}: Chrome ja aberto na porta {e['porta']} - feche ele antes (nao fecho a forca)")
     pp = ponte(n)
-    flags = [f"--proxy-server=http://127.0.0.1:{pp}", "--proxy-bypass-list=<-loopback>",
-             "--force-webrtc-ip-handling-policy=disable_non_proxied_udp"]
-    porta, _proc = cofre.abrir(apelido, url="about:blank", visivel=True, extra=flags)
-    log(f"{email}: Chrome na porta {porta} pelo rnprmtfo-{n} (ponte {pp})")
+    if cofre._cdp_vivo(e["porta"]):
+        # 30/11: Chrome ja aberto (a dona acabou de logar nele, pela ponte da conta) = USA o mesmo, numa aba nova.
+        # Nunca fecha a forca (derrubou a filmescomia1 em 26/11).
+        porta = e["porta"]
+        log(f"{email}: usando o Chrome ja aberto na porta {porta} (rnprmtfo-{n})")
+    else:
+        flags = [f"--proxy-server=http://127.0.0.1:{pp}", "--proxy-bypass-list=<-loopback>",
+                 "--force-webrtc-ip-handling-policy=disable_non_proxied_udp"]
+        porta, _proc = cofre.abrir(apelido, url="about:blank", visivel=True, extra=flags)
+        log(f"{email}: Chrome na porta {porta} pelo rnprmtfo-{n} (ponte {pp})")
     p = sync_playwright().start()
     br = p.chromium.connect_over_cdp(f"http://127.0.0.1:{porta}")
     ctx = br.contexts[0]
     pg = ctx.new_page()
-    pg.goto("https://colab.research.google.com/#create=true", timeout=120000)
-    pg.wait_for_timeout(15000)
+    # 30/11: "/#create=true" ficava em branco; "/notebook#create=true" cria o caderno. Espera a célula (até 90 s)
+    # 30/11: aba nova no Chrome já aberto fica em branco até recarregar e vir pra frente (testado)
+    for c_ab in [x for x in ctx.pages if "colab.research" in x.url and x != pg]:
+        try:
+            c_ab.close(run_before_unload=False)
+        except Exception:  # noqa: BLE001
+            pass
+    pg.bring_to_front()
+    pg.goto("https://colab.research.google.com/notebook#create=true", timeout=120000)
+    for _t in range(3):
+        try:
+            pg.locator(".cell.code").first.wait_for(timeout=60000)
+            break
+        except Exception:  # noqa: BLE001
+            log(f"{email}: célula não apareceu - recarregando ({_t + 1}/3)")
+            pg.bring_to_front()
+            pg.reload(timeout=120000)
+    pg.wait_for_timeout(5000)
     foto(pg, "aberto")
     if "accounts.google.com" in pg.url:
         log(f"{email}: pediu LOGIN do Google — parei (a dona loga e roda de novo)")
@@ -189,7 +217,7 @@ def main(apelido):
     pg.wait_for_timeout(1500)
     foto(pg, "codigo")
     texto = cel.inner_text(timeout=10000)
-    if "trabalhador do recap" not in texto:
+    if "trabalhador do recap" not in texto and "b64decode" not in texto:  # 30/11: célula em 1 linha (exec base64)
         log(f"{email}: o código NÃO entrou na célula (foco em outro lugar) — não rodo. Ver o print 'codigo'.")
         return
     cel.locator("colab-run-button, .cell-execution").first.click(timeout=10000)
@@ -210,4 +238,10 @@ def main(apelido):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1] if len(sys.argv) > 1 else "filmescomia1")
+    # 30/11: com pythonw o erro sumia sem deixar rastro - agora vai pro log
+    try:
+        main(sys.argv[1] if len(sys.argv) > 1 else "filmescomia1")
+    except Exception as _e:  # noqa: BLE001
+        import traceback
+        log("ERRO: " + traceback.format_exc()[-600:])
+        raise

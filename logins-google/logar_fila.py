@@ -33,7 +33,7 @@ def _bloqueadas():
 
 def _logado(ctx, page):
     url = page.url
-    if "accounts.google.com" in url and any(t in url for t in ("signin", "challenge", "ServiceLogin", "speedbump")):
+    if "accounts.google.com" in url:
         return False
     return any(c["name"] == "SID" and c["domain"].endswith("google.com") for c in ctx.cookies())
 
@@ -64,6 +64,8 @@ def logar_um(email):
         inicio = time.time()
         ok = False
         while time.time() - inicio < ESPERA_MAX:
+            if proc and proc.poll() is not None:
+                break
             try:
                 if _logado(ctx, page):
                     ok = True

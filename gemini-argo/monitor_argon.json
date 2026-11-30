@@ -3,13 +3,14 @@
   "previsao_avisada": null,
   "teste_falhou_em": null,
   "leitura": {
-    "em": "2026-11-30T16:05:08",
+    "em": "2026-11-30T20:04:58",
     "contas": 29,
-    "prontas": 3,
+    "prontas": 2,
     "voltas": [
-      "2026-11-30T18:43"
+      "2026-11-30T21:16",
+      "2026-11-30T21:18"
     ],
-    "exata": false,
+    "exata": true,
     "cookies_mortos": 24
   }
 }
