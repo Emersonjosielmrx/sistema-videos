@@ -83,7 +83,7 @@
     "motivo": "encheu o teto, sem bloqueio"
    }
   ],
-  "viral_desde": "2026-11-29T13:21:08"
+  "viral_desde": "2026-11-29T21:21:47"
  },
  "misterios_noturnos": {
   "degrau": 1,
@@ -95,7 +95,7 @@
     "motivo": "encheu o teto, sem bloqueio"
    }
   ],
-  "viral_desde": "2026-11-29T13:21:08"
+  "viral_desde": "2026-11-29T21:21:49"
  },
  "inventoreact": {
   "degrau": 1,
@@ -212,8 +212,7 @@
   ]
  },
  "manhwa_hindi": {
-  "degrau": 0,
-  "viral_desde": "2026-11-29T13:22:27"
+  "degrau": 0
  },
  "manhwa_thai": {
   "degrau": 0,

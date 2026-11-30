@@ -357,3 +357,5 @@ Medido: 1.645 Shorts de parceiro PRONTOS; 377 presos em 17 canais travados pelo 
 - 28/11 15h40: LOGISTICA_MAQUINAS_28NOV.md - pilha enche ate 6/rodada pela casa (encher_pilha .bak_28nov_pilha); disparar_sti.py serve outros notebooks com NOTEBOOK_SHORT (.bak_28nov_multi); clonar_sti.sh copiando o pipeline do STI p/ itau e asusx (termina ~00-02h de 29/11). 
 
 - 28/11/2026: Google trocou o Gemini 4 Argon pelo 4 Neon na web. gemini_http.py: MODELOS['argon'] = 9d8ca3786ebdfbea (4 Neon), _NOME_SERVIDO argon->neon (bak: gemini_http.py.bak_2811_neon). Antes disso todo pedido gemini-4-argon caia no Sonnet 5.5 web (msg_sub_). Chave interna e id do seletor continuam 'argon'.
+
+- 29/11 20:10: relatorio_ronda.py (.bak_29nov): UTF-8 no stdout, --gravar explicito (padrao nao grava), MS Energy em checkpoint vai pra 'So voce', correcoes de exibicao (3D celular, Pesquisador, Melhoradores, Kaggle dedup, OmniRoute Hydrogen). reagendar_nobre.py (.bak_29nov) + config_processos_vigiados.json (.bak_29nov): pula canais em trava_conta e aceita 'sem pendencias'. carrossel_ms.py (.bak_29nov): backoff 24/48/72h em checkpoint preservando 'desde'.

@@ -2434,5 +2434,53 @@
   "estado": "feito",
   "tentativas": 2,
   "em": "2026-11-26T04:00"
+ },
+ {
+  "canal": "novo_codigo_inteligente_n7j",
+  "vid": "KNAtrqYDjXs",
+  "pasta": "D:\\hipercool-materiais\\animes recap\\videos laterais\\seus-livros-deixam-qualquer-um-100x-mais-forte_cap1_20261129",
+  "params": {
+   "anime": "Seus Livros Deixam Qualquer Um 100x Mais Forte",
+   "cap": 1,
+   "texto": "O DISFARCE CHOCOU",
+   "cena": "Ele foi humilhado mas DESPERTOU o SISTEMA e virou o mais FORTE com esses livros",
+   "protagonista": "young adult male protagonist, short dark hair, casual modern clothes, surprised facial expression, anime style, clean background",
+   "generos": [
+    "acao",
+    "comedia",
+    "romance",
+    "sistema"
+   ],
+   "formato": "16:9",
+   "source_url": "https://www.youtube.com/watch?v=4-p05wF66hw"
+  },
+  "publicar": true,
+  "estado": "pendente",
+  "tentativas": 0,
+  "em": "2026-11-29T23:07"
+ },
+ {
+  "canal": "novo_codigo_inteligente_n7j",
+  "vid": "TQmlCHwCf8M",
+  "pasta": "D:\\hipercool-materiais\\animes recap\\videos laterais\\seus-livros-deixam-qualquer-um-100x-mais-forte_cap1_20261129",
+  "params": {
+   "anime": "Seus Livros Deixam Qualquer Um 100x Mais Forte",
+   "cap": 1,
+   "texto": "FUGA IMPOSSÍVEL",
+   "cena": "Ele foi traído mas DESPERTOU O PODER OCULTO e agora foge da IGREJA",
+   "protagonista": "young adult male protagonist, short messy dark hair, anxious expression, wearing a tattered medieval scholar robe, glowing golden book in hands, dusty and sweat-covered, dramatic lighting, dark fantasy background with fire and ruins",
+   "generos": [
+    "acao",
+    "fantasia",
+    "sistema",
+    "aventura"
+   ],
+   "formato": "16:9",
+   "source_url": "https://www.youtube.com/watch?v=4-p05wF66hw"
+  },
+  "publicar": true,
+  "estado": "pendente",
+  "tentativas": 0,
+  "em": "2026-11-29T23:38"
  }
 ]

@@ -520,8 +520,22 @@ def main():
             import avisos
             if checkpoint:
                 ja = marca.exists()
-                marca.write_text(json.dumps({"ate": time.time() + 24 * 3600, "desde": datetime.now().isoformat(
-                    timespec="seconds"), "erro": str(e)[:300]}, ensure_ascii=False), "utf-8")
+                ant = {}
+                if ja:
+                    try:
+                        ant = json.loads(marca.read_text("utf-8"))
+                    except (OSError, ValueError):
+                        ant = {}
+                tent = int(ant.get("tentativas") or 0) + 1
+                horas = min(72, 24 * tent)
+                tmp_m = marca.with_suffix(".tmp")
+                tmp_m.write_text(json.dumps({
+                    "ate": time.time() + horas * 3600,
+                    "desde": ant.get("desde") or datetime.now().isoformat(timespec="seconds"),
+                    "tentativas": tent,
+                    "erro": str(e)[:300],
+                }, ensure_ascii=False), "utf-8")
+                tmp_m.replace(marca)
                 if not ja:
                     avisos.enviar("MS Energy (CLIENTE): o Instagram da MS Energy pediu VERIFICAÇÃO (checkpoint) e "
                                   "o carrossel não posta. Precisa da dona: entrar em instagram.com com a conta da MS "

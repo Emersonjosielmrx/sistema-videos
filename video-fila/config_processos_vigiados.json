@@ -68,7 +68,7 @@
   {
    "nome": "Rede: reagendar pro horário nobre",
    "log": "D:\\video-fila\\logs\\reagendar_nobre.log",
-   "sucesso": "feitos: [1-9]",
+   "sucesso": "feitos: [1-9]|sem pendencias",
    "max_h": 30,
    "projeto": "postador"
   },

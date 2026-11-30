@@ -1,6 +1,6 @@
 # Aprendizado com os parceiros — PARA IMPLEMENTAR (refeito a cada rodada; não editar à mão)
 
-Atualizado 29/11/2026 19:56. Gerado por D:\video-fila\aprendizado.py.
+Atualizado 29/11/2026 20:37. Gerado por D:\video-fila\aprendizado.py.
 
 OBRIGATÓRIO (dona 01/11): ninguém implanta isto sozinho — o chat que for melhorar vídeo analisa estes itens
 ANTES de editar e marca cada um. Passo a passo: D:\video-fila\aprendizado\LEIA_ANTES_DE_MELHORAR.md
@@ -14,7 +14,7 @@ com backup) ou descartar com motivo. Depois:
 Candidato = o dono não respondeu em 24 h e a nota era >= 7: é sugestão, não ordem. Cuidado com o que já existe
 na produção, com humor/visual que derruba monetização e com marca do parceiro (não copiar marca).
 
-## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (13)
+## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (14)
 
 ### 1. [jeito_de_falar] Estrutura de guia rápido estilo 'checklist binário' (Entidade X -> Requisito A + Requisito B)
 - visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
@@ -106,6 +106,13 @@ na produção, com humor/visual que derruba monetização e com marca do parceir
 - por que é novo: Uso de efeito VFX pesado de energia/fogo em cena aberta que não temos na nossa biblioteca padrão de transições simples.
 - exemplos: https://www.youtube.com/watch?v=rXa7Dv-7-P0 seg 4158.0 (trecho 2f8fcef1.mp4)
 - ids: 2f8fcef1
+
+### 14. [visual] Mascote em forma de capivara lendo livro no canto inferior direito
+- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
+- como aplicar: Criar um asset de mascote temático leitor/estudioso segurando um livro/mangá no canto inferior para momentos de recapitulação ou narração dramática da trama.
+- por que é novo: Nosso banco de mascotes foca em reações humanas/anime de garotas ou poses expressivas avulsas, não temos uma pose ou mascote animal narrador/leitor segurando um livro com laranja na cabeça simulando narração da história.
+- exemplos: https://www.youtube.com/watch?v=2nbZnl0yoCs seg 2235.0 (trecho dcec1ddf.mp4)
+- ids: dcec1ddf
 
 ## B. Candidatos (sem resposta em 24 h): 539 grupo(s), os 40 mais fortes
 

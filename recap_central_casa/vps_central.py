@@ -124,6 +124,13 @@ IP_USO = AQUI / "ip_uso.json"
 IP_TROCA_MIN = 60  # minutos mínimos antes de OUTRA conta falar pelo mesmo IP
 
 
+def _host_proxy_direto(c):
+    """29/11: host do proxy_fixo quando e um IP direto (nao p.webshare.io); senao None."""
+    pf = c.get("proxy_fixo") or ""
+    host = pf.split("@", 1)[-1].split(":", 1)[0] if "@" in pf else ""
+    return host if host and host != "p.webshare.io" else None
+
+
 def _guarda_ip(conta):
     """03/11 — REGRA DA DONA, VALE ATÉ EM TESTE: nunca 2 contas pelo mesmo IP. Em 02/11 uma medição de cota consultou
     as 25 contas da hermes-prod em sequência pelo mesmo IP, de hora em hora, e as 14 contas verificadas foram banidas
@@ -152,6 +159,8 @@ def _guarda_ip(conta):
 def _chave_saida(c):
     """Identidade do IP de saída da conta: 'ws-N' (Webshare grátis -N), 'px-rnprmtfo-N' (proxy fixo) ou 'vps-<saida>'."""
     if c.get("proxy_fixo"):
+        if _host_proxy_direto(c):
+            return f"px-ip-{_host_proxy_direto(c)}"
         p = c["proxy_fixo"].split("//", 1)[-1].split("@", 1)[0].split(":", 1)[0]
         return f"px-{p}"
     if c.get("webshare_ip"):
@@ -581,6 +590,8 @@ def _ip_da_conta(c):
     if c.get("webshare_ip"):
         return f"webshare-{c['webshare_ip']}"
     if c.get("proxy_fixo"):
+        if _host_proxy_direto(c):
+            return f"proxy-ip-{_host_proxy_direto(c)}"
         u = c["proxy_fixo"].split("://")[-1].split(":")[0]
         return f"proxy-{u}"
     return f"direto-{c.get('saida', 'hermes-prod')}"

@@ -4,33 +4,30 @@
    "email": "emersonjosiel2029@gmail.com",
    "apelido": "emersonjosiel2029",
    "bloqueada": false,
-   "ultimo_uso": "2026-11-29T18:42",
+   "ultimo_uso": "2026-11-30T00:45",
    "erros_seguidos": 0,
    "volta_exata": true,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1704,
-    "erros": 323,
-    "seg_total": 76942.7
+    "ok": 1714,
+    "erros": 325,
+    "seg_total": 77769.8
    },
-   "ultimo_erro": "passou de 580s (a VPS já desistiu)",
-   "voltou_em": "2026-11-29T15:23",
-   "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true,
-   "espera_min": 14,
-   "sem_cota_ate": "2026-11-29T20:16"
+   "ultimo_erro": "resposta vazia",
+   "voltou_em": "2026-11-29T20:19",
+   "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "emersonjosiel2030@gmail.com",
    "apelido": "emersonjosiel2030",
    "bloqueada": false,
-   "ultimo_uso": "2026-11-29T19:27",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-11-30T00:45",
+   "erros_seguidos": 2,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 1422,
-    "erros": 319,
+    "erros": 321,
     "seg_total": 66805.4
    },
    "voltou_em": "2026-11-29T19:16",
@@ -62,16 +59,16 @@
    "email": "emersonjosiel2033@gmail.com",
    "apelido": "emersonjosiel2033",
    "bloqueada": false,
-   "ultimo_uso": "2026-11-29T19:07",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-11-30T00:45",
+   "erros_seguidos": 2,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 1448,
-    "erros": 321,
+    "erros": 323,
     "seg_total": 54868.7
    },
-   "ultimo_erro": "passou de 580s (a VPS já desistiu)",
+   "ultimo_erro": "resposta vazia",
    "voltou_em": "2026-11-29T14:10",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
@@ -222,7 +219,8 @@
    "volta_exata": false,
    "voltou_em": "2026-11-28T21:06",
    "ultimo_erro": "HTTPSConnectionPool(host='gemini.google.com', port=443): Max retries exceeded with url: /app (Caused by SSLError(SSLEOFE",
-   "cookies_novos_em": "<SEGREDO_REMOVIDO>"
+   "cookies_novos_em": "<SEGREDO_REMOVIDO>",
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "filmescomia1@gmail.com",

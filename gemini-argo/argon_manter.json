@@ -1,11 +1,11 @@
 {
  "proxy_pid": 6920,
- "tunnel_pid": 15732,
- "em": "2026-11-29T20:01:09",
+ "tunnel_pid": 9540,
+ "em": "2026-11-30T00:46:33",
  "proxy_local": true,
  "tunnel": true,
  "ultimo": [
-  "ok"
+  "VPS :20133 mudo -> reiniciado (agora 401)"
  ],
- "vps_20133": true
+ "vps_20133": false
 }

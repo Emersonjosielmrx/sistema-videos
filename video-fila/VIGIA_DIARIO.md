@@ -580,3 +580,10 @@ STATUS: OK
 - Causa provável: Limite de cota diária do YouTube/serviço nas contas associadas às GPUs e controle padrão de pausa.
 - CONSERTO PROPOSTO: Nenhum necessário no código; aguardar renovação de cota e verificação de contas.
 - Estado: NADA A FAZER
+
+## 20261129_2156 — vigia: disco D com 6.38 GB livres e PC2 offline/sem resposta
+- Motivo / O que achei (trecho de log): anime_health_monitor.log relata que o worker do PC2 não responde (100.125.7.77:8772 / 192.168.18.7:8771) e o espaço em D: está em 6.38 GB (< 7.1 GB / mínimo de 8 GB), enquanto serviços de postagem rodam normalmente.
+- Causa provável: Espaço em disco baixo no D: e PC2 desligado ou daemon inativo.
+- CONSERTO PROPOSTO: Nenhum (modo só aviso; aguardar liberação de espaço e verificação do PC2 pelo operador).
+- Estado: NADA A FAZER
+STATUS: OK

@@ -76,6 +76,10 @@ def candidatos():
     sys.path.insert(1, r"D:\postador-de-videos\bin")
     import politica as pol
     import youtube_web_poster as ywp
+    try:
+        import trava_conta
+    except Exception:  # noqa: BLE001
+        trava_conta = None
     c = p.cfg()
     rend = p._rendimento_canais()
     agora = datetime.now(p.FUSO_BR)
@@ -103,7 +107,7 @@ def candidatos():
             slug, _e = ywp.entrada_do_cred(d["canal"])
         except Exception:  # noqa: BLE001
             slug = None
-        if not slug:
+        if not slug or (trava_conta and trava_conta.checar(slug)):
             continue
         tz = ZoneInfo(d["fuso"])
         slot = None
@@ -264,8 +268,9 @@ def main():
         except Exception as e:  # noqa: BLE001
             log(f"{rot} — falhou ({type(e).__name__}: {str(e)[:140]}) — não tento os outros deste canal nesta rodada")
             falhou.add(o["slug"])
+    extra = " | sem pendencias" if (fazer and not falhou and feitos == 0) else ""
     log(f"{'feitos' if fazer else 'ensaio'}: {feitos if fazer else len(cands) - pulados} | sem HTTP neste PC: {pulados} "
-        f"| candidatos: {len(cands)}")
+        f"| candidatos: {len(cands)}{extra}")
     return 0
 
 

@@ -2,22 +2,22 @@
 
 | Página | Seguidores | Reels | Views (soma) | Ganho desde a anterior | Medido |
 |---|---|---|---|---|---|
-| Bicho Noturno | 5 | 10 | 3633 | -8062 | 2026-11-29 20:00 |
-| Mistérios Noturnos | 14 | 10 | 3357 | -6702 | 2026-11-29 20:00 |
-| Inovare Manhwa Thai | 0 | 10 | 2970 | -2441 | 2026-11-29 20:00 |
-| Invento React | 3 | 10 | 2720 | -4095 | 2026-11-29 20:00 |
-| Fio da Meada | 1 | 10 | 2664 | -4890 | 2026-11-29 20:00 |
-| Forja React | 1 | 10 | 1939 | -695 | 2026-11-29 20:00 |
-| Mundo Que Não Existe | 14 | 10 | 1717 | -6933 | 2026-11-29 20:00 |
-| Comédia Noturna | 6 | 10 | 1696 | -6724 | 2026-11-29 20:00 |
-| Inovare Manhwa Hindi | 2 | 10 | 1216 | -4425 | 2026-11-29 20:00 |
-| Assist-IA Investimentos | 0 | 10 | 610 | -1964 | 2026-11-29 20:00 |
-| Esporte Noturno | 1 | 10 | 482 | -982 | 2026-11-29 20:00 |
-| Cartucho React | 0 | 10 | 478 | -726 | 2026-11-29 20:00 |
-| Inovare Manhwa BR | 1 | 8 | 382 | +0 | 2026-11-29 20:00 |
-| Tech Noturno | 1 | 10 | 353 | +2 | 2026-11-29 20:00 |
-| Dorama Noturno | 4 | 10 | 259 | -2844 | 2026-11-29 20:00 |
+| Curiosidades Noturnas | 6 | 21 | 6150 | +6150 | 2026-11-29 21:15 |
+| Mistérios Noturnos | 14 | 10 | 3428 | -6902 | 2026-11-30 00:32 |
+| Bicho Noturno | 5 | 10 | 3125 | -8760 | 2026-11-30 00:32 |
+| Dorama Noturno | 4 | 19 | 3103 | +2844 | 2026-11-29 21:16 |
+| Invento React | 3 | 10 | 2720 | -4097 | 2026-11-30 00:32 |
+| Fio da Meada | 2 | 10 | 2688 | -6832 | 2026-11-30 00:32 |
+| Assist-IA Investimentos | 0 | 15 | 2574 | +1964 | 2026-11-29 21:15 |
+| Mundo Que Não Existe | 15 | 10 | 2361 | -6638 | 2026-11-30 00:32 |
+| Inovare Manhwa Thai | 0 | 10 | 2355 | -3167 | 2026-11-30 00:32 |
+| Anime Noturno | 0 | 19 | 1980 | +0 | 2026-11-29 21:14 |
+| Forja React | 1 | 10 | 1939 | -695 | 2026-11-30 00:32 |
+| Comédia Noturna | 6 | 10 | 1701 | -7214 | 2026-11-30 00:32 |
+| Esporte Noturno | 1 | 13 | 1464 | +982 | 2026-11-29 21:17 |
+| Cartucho React | 0 | 12 | 1204 | +726 | 2026-11-29 21:17 |
+| Filme Noturno | 0 | 16 | 936 | +936 | 2026-11-29 21:16 |
+| Inovare Manhwa Hindi | 2 | 10 | 904 | -4737 | 2026-11-30 00:32 |
+| Inovare Manhwa BR | 1 | 8 | 382 | +0 | 2026-11-29 21:17 |
+| Tech Noturno | 1 | 13 | 356 | +0 | 2026-11-29 21:18 |
 | Cena React | 0 | 1 | 6 | +1 | 2026-11-20 12:24 |
-| Filme Noturno | 0 | 10 | 0 | -936 | 2026-11-29 20:00 |
-| Curiosidades Noturnas | 6 | 10 | 0 | -6150 | 2026-11-29 20:00 |
-| Anime Noturno | 0 | 10 | 0 | -1980 | 2026-11-29 20:00 |

@@ -7,8 +7,8 @@ Kaggle, progresso no Drive (1 cat por arquivo, só os 3 da série), uso_maquinas
 pesquisador, Instagram. Cada número sai com "desde a última ronda" e "hoje"; o horário da ronda fica em
 estado\relatorio_ronda.json (a próxima compara com ele). Seções na ordem da memória feedback_formato_ronda.md.
 
-    python relatorio_ronda.py            # imprime o relatório (markdown) e grava a hora da ronda
-    python relatorio_ronda.py --nao-gravar
+    python relatorio_ronda.py            # imprime o relatório (markdown) SEM gravar a hora da ronda
+    python relatorio_ronda.py --gravar   # imprime e grava a hora da ronda (usar só na ronda oficial)
 """
 import json
 import os
@@ -16,6 +16,11 @@ import re
 import subprocess
 import sys
 import time
+
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+if hasattr(sys.stderr, "reconfigure"):
+    sys.stderr.reconfigure(encoding="utf-8", errors="replace")
 import urllib.request
 from collections import Counter
 from datetime import datetime, timedelta
@@ -23,6 +28,8 @@ from pathlib import Path
 
 BASE = Path(__file__).resolve().parent
 EST = BASE / "estado" / "relatorio_ronda.json"
+_GRAVAR = "--gravar" in sys.argv and "--nao-gravar" not in sys.argv
+_SO_DONA = []
 COLAB = Path(r"D:\recapd-ambientes\producao\colab")
 CFG = Path(r"D:\recapd-ambientes\producao\config")
 PESQ = Path(r"D:\hipercool-materiais\pesquisador_melhorias")
@@ -174,10 +181,11 @@ def sec_numeros():
     tot = _json(tot_arq, {}) or {}
     tot[agora.strftime("%Y-%m-%d")] = {n: h for n, _, h in itens}
     ontem_d = tot.get((agora - timedelta(days=1)).strftime("%Y-%m-%d"), {})
-    try:
-        tot_arq.write_text(json.dumps(dict(sorted(tot.items())[-10:]), ensure_ascii=False, indent=1), encoding="utf-8")
-    except OSError:
-        pass
+    if _GRAVAR:
+        try:
+            tot_arq.write_text(json.dumps(dict(sorted(tot.items())[-10:]), ensure_ascii=False, indent=1), encoding="utf-8")
+        except OSError:
+            pass
     com_ontem = __import__("os").environ.get("RELATORIO_ONTEM", "1") != "0"
     if com_ontem:
         out = ["## 📊 Números", "| Item | Desde a última ronda | Hoje | Ontem |", "|---|---:|---:|---:|"]
@@ -421,7 +429,14 @@ def sec_kaggle():
         al = [re.sub(r"status (\S+) (\(lançada [^)]*\)): proxy webshare sem resposta",
                      lambda m: f"{m.group(1)} {m.group(2)}: {mot.get(m.group(1), 'sem resposta')}", a) for a in al]
         if al:
+            al = list(dict.fromkeys(al))
             out.append("- Alertas da central: " + " / ".join(al))
+            for a in al:
+                if "TOKEN RECUSADO" in a:
+                    conta_al = a.split()[0]
+                    if conta_al in rod:
+                        out.append(f"- ⚠️ `{conta_al}` ainda aparece como rodando no status.json, mas o central.log registrou token recusado — conferir pela saída da conta")
+                    _SO_DONA.append(f"Kaggle: conferir conta `{conta_al}` (token recusado) pela saída da própria conta")
     except Exception:  # noqa: BLE001
         pass
     return out
@@ -517,8 +532,11 @@ def sec_vigia_melhorador():
             ls = arq.read_text(encoding="utf-8", errors="ignore").splitlines()
             hj = [l for l in ls if l.startswith(f"[{hoje}")]
             mud = [l for l in hj if re.search(r"aplic|mudou|implant|conserto|vencedor|promov", l, re.I)]
-            out.append(f"- {nome}: última {hj[-1][1:12] if hj else '—'} | {len(mud)} mudanças hoje | "
-                       f"{(hj[-1][14:] if hj else '')[:120]}")
+            if hj:
+                out.append(f"- {nome}: última {hj[-1][1:12]} | {len(mud)} mudanças hoje | {hj[-1][14:][:120]}")
+            else:
+                ult_ts = next((l[1:12] for l in reversed(ls) if re.match(r"\[\d\d/\d\d \d\d:\d\d", l)), "—")
+                out.append(f"- {nome}: sem rodadas hoje (última em {ult_ts}) | 0 mudanças hoje")
         except OSError:
             out.append(f"- {nome}: sem log")
     # 14/11 dona ("considerar uma fila: estamos em atraso de X vídeos que saíram e ainda não foram analisados — assim
@@ -585,8 +603,12 @@ def sec_pesquisador():
         t = painel.read_text(encoding="utf-8")
         m = re.search(r"Motor: \*\*(\w+)\*\*.*?teto hoje: \*\*(\d+)\*\*", t)
         lin = re.search(rf"\| {agora:%Y-%m-%d} \| (\d+) \| (\d+) \|", t)
-        out.append(f"- Motor {m.group(1) if m else '?'} | hoje {lin.group(1) if lin else '?'} pesquisas, "
-                   f"{lin.group(2) if lin else '?'} ok")
+        if lin:
+            out.append(f"- Motor {m.group(1) if m else '?'} | hoje {lin.group(1)} pesquisas, {lin.group(2)} ok")
+        else:
+            dias_p = re.findall(r"\| (\d{4}-\d{2}-\d{2}) \| (\d+) \| (\d+) \|", t)
+            ult_p = f" (último registro em {dias_p[-1][0][8:10]}/{dias_p[-1][0][5:7]}: {dias_p[-1][1]} pesquisas, {dias_p[-1][2]} ok)" if dias_p else ""
+            out.append(f"- Motor {m.group(1) if m else '?'} | hoje 0 pesquisas{ult_p}")
     except OSError:
         pass
     for linha in ("LONGOS", "CAPAS"):
@@ -853,8 +875,24 @@ def sec_urgente():
         return ["## 🚨 Processos parados", f"- não consegui conferir ({type(e).__name__}: {e})"]
     if not achados:
         return ["## 🚨 Processos parados", "- nenhum: todos os processos vigiados tiveram sucesso dentro do prazo"]
-    return ["## 🚨 PROCESSOS PARADOS — consertar AGORA"] + [f"- **{a['titulo']}** — {a['evidencia'][:220]}"
-                                                           for a in achados]
+    cp_ms = Path(r"D:\ms-energy\logs\checkpoint_ig.json").exists()
+    agora_fix, so_dona = [], []
+    for a in achados:
+        tit, ev = a.get("titulo", ""), a.get("evidencia", "")
+        if "Carrossel MS Energy" in tit and (cp_ms or "checkpoint" in ev.lower()):
+            msg = "Carrossel MS Energy: Instagram @msenergycap em checkpoint (entrar em instagram.com e confirmar identidade)"
+            so_dona.append(msg)
+            _SO_DONA.append(msg)
+        else:
+            agora_fix.append(a)
+    out = []
+    if agora_fix:
+        out += ["## 🚨 PROCESSOS PARADOS — consertar AGORA"] + [f"- **{a['titulo']}** — {a['evidencia'][:220]}" for a in agora_fix]
+    else:
+        out += ["## 🚨 Processos parados", "- nenhum processo consertável parado"]
+    if so_dona:
+        out += ["", "### 🙋 Aguardando a dona (não é bug de código)"] + [f"- {m}" for m in so_dona]
+    return out
 
 
 def sec_facebook():
@@ -932,9 +970,24 @@ def sec_3d():
     for pj in Path(r"D:\hipercool-materiais\historias-em-frames").glob("3d-*/postar.json"):
         d = _json(pj, {}) or {}
         url = d.get("posted_url") or ""
-        vids.append((pj.parent.name, url.rsplit("/", 1)[-1] if url else "", d.get("canal_postado") or ""))
+        canal = d.get("canal_postado") or ""
+        vid = ""
+        if url.startswith("http"):
+            vid = url.rsplit("/", 1)[-1]
+            link = f"https://youtu.be/{vid}"
+        elif url.startswith("celular:"):
+            partes = url.split(":", 2)
+            if not canal and len(partes) > 1:
+                canal = partes[1]
+            quando = partes[2][:16] if len(partes) > 2 and partes[2] != "None" else "sem data"
+            link = f"celular ({quando})"
+        elif url:
+            link = url
+        else:
+            link = "não postado"
+        vids.append((pj.parent.name, vid, canal, link))
     views = {}
-    if any(v for _, v, _ in vids):
+    if any(v for _, v, _, _ in vids):
         try:
             import urllib.request as _u
             rk = json.loads(_u.urlopen("http://127.0.0.1:8790/api/ranking?dias=30", timeout=150).read())
@@ -942,7 +995,7 @@ def sec_3d():
         except Exception:  # noqa: BLE001
             pass
     out.append(f"- Hoje: {feitos} prontos, {falhas} falharam | total: {len(vids)} Shorts 3D, "
-               f"{sum(1 for _, v, _ in vids if v)} postados")
+               f"{sum(1 for _, _, _, lk in vids if lk != 'não postado')} postados")
     # 18/11: "0 postados" escondia que a rede já tinha reservado os 3D (12:07/19:04/21:41) — mostra a agenda da rede.
     # RONDA_3D_AGENDA=0 tira.
     if os.environ.get("RONDA_3D_AGENDA", "1") != "0":
@@ -961,9 +1014,8 @@ def sec_3d():
             pass
     if vids:
         out += ["", "| Short | Canal | Link | Views |", "|---|---|---|---:|"]
-        for nome, vid, canal in sorted(vids, key=lambda t: (not t[1], t[0])):
-            out.append(f"| {nome} | {canal or '—'} | {('https://youtu.be/' + vid) if vid else 'não postado'} | "
-                       f"{views.get(vid, '—') if vid else '—'} |")
+        for nome, vid, canal, link in sorted(vids, key=lambda t: (t[3] == "não postado", t[0])):
+            out.append(f"| {nome} | {canal or '—'} | {link} | {views.get(vid, '—') if vid else '—'} |")
     return out
 
 
@@ -1000,7 +1052,7 @@ def sec_hydrogen():
         d = json.loads(p.stdout.strip().splitlines()[-1])["modelos"]
         partes = []
         for m, x in sorted(d.items(), key=lambda t: -t[1]["total"]):
-            nome = "Hydrogen" if "hydrogen" in m else m.split("/")[-1]
+            nome = "Hydrogen (sonar)" if "hydrogen-sonar" in m else m.split("/")[-1]
             partes.append(f"{nome}: {x['ok']}/{x['total']} ok, {x['mediana_s'] or '—'} s")
         out.append("- Chamadas no OmniRoute hoje (todos os lugares): " + " · ".join(partes))
     except Exception:  # noqa: BLE001
@@ -1199,12 +1251,16 @@ def main(gravar):
             partes += [""] + f()
         except Exception as e:  # noqa: BLE001 — uma seção quebrada não derruba o relatório
             partes += ["", f"## {f.__name__}: falhou ({type(e).__name__}: {str(e)[:120]})"]
+    if _SO_DONA:
+        partes += ["", "## 🙋 Só você (detectado automático)"] + [f"- {x}" for x in dict.fromkeys(_SO_DONA)]
     partes += ["", "## 🛠️ O que consertei / 🙋 Só você / 🔜 Em seguida",
                "_(o chat preenche: consertos desta hora, pendências da dona e próximos passos)_"]
     print("\n".join(partes))
     if gravar:
-        EST.write_text(json.dumps({"em": agora.isoformat(timespec="seconds")}), encoding="utf-8")
+        tmp_est = EST.with_suffix(".tmp")
+        tmp_est.write_text(json.dumps({"em": agora.isoformat(timespec="seconds")}), encoding="utf-8")
+        tmp_est.replace(EST)
 
 
 if __name__ == "__main__":
-    main("--nao-gravar" not in sys.argv)
+    main(_GRAVAR)
