@@ -299,7 +299,7 @@ _IMPACTO_FIM = 1.0
 # do manhwa-react). impacto_* = choque cortando a tela sob a palavra de impacto; varredura_* = a faixa atravessa a tela
 # na troca de cena. Teste T6 (CORTES_FX_CHOQUE). Estilo fixo por vídeo.
 _FX_DIR = Path(r"D:\hipercool-materiais\assets\cortes_fx")
-_FX_ESTILOS = ["raio_00d1ff", "raio_ffc83d", "fogo_ff2a1a"]  # glitch: render do Remotion travou (28/10)
+_FX_ESTILOS = ["raio_00d1ff", "fogo_ff2a1a"]  # glitch: render do Remotion travou (28/10)
 _FX_VARREDURAS, _FX_INTERVALO, _FX_INICIO = 2, 6.0, 3.5
 
 

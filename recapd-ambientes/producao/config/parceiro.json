@@ -1848,8 +1848,13 @@
    "fila_alvo": 4,
    "ativo": true,
    "_obs": "12/11 dona: canal NOVO (público que compra automação); conta = a do Kaggle, YouTube pelo MESMO IP",
-   "nicho_fixo": true,
-   "_obs_nobre": "13/11: + 21:55 — horário nobre (21-22 h rende ~100x nos canais fracos, mesmo canal/mesma mídia; analise_sinais_shorts.py)"
+   "nicho_fixo": false,
+   "_obs_nobre": "13/11: + 21:55 — horário nobre (21-22 h rende ~100x nos canais fracos, mesmo canal/mesma mídia; analise_sinais_shorts.py)",
+   "nichos_foco": {
+    "fatos": 2.0,
+    "negocios": 1.0
+   },
+   "_fatos_teste_30nov": "30/11: testar fatos (1.28x) em canal restrito de nicho 0.27x"
   },
   {
    "canal": "novo_clinicalucrativaia",
@@ -1868,8 +1873,13 @@
    "fila_alvo": 4,
    "ativo": true,
    "_obs": "12/11 dona: canal NOVO (público que compra automação); conta = a do Kaggle, YouTube pelo MESMO IP",
-   "nicho_fixo": true,
-   "_obs_nobre": "13/11: + 21:12 — horário nobre (21-22 h rende ~100x nos canais fracos, mesmo canal/mesma mídia; analise_sinais_shorts.py)"
+   "nicho_fixo": false,
+   "_obs_nobre": "13/11: + 21:12 — horário nobre (21-22 h rende ~100x nos canais fracos, mesmo canal/mesma mídia; analise_sinais_shorts.py)",
+   "nichos_foco": {
+    "fatos": 2.0,
+    "saude": 1.0
+   },
+   "_fatos_teste_30nov": "30/11: testar fatos (1.28x) em canal restrito de nicho 0.27x"
   },
   {
    "canal": "novo_imovelemfoco",
@@ -1888,11 +1898,13 @@
    "fila_alvo": 4,
    "ativo": true,
    "_obs": "12/11 dona: canal NOVO (público que compra automação); conta = a do Kaggle, YouTube pelo MESMO IP",
-   "nicho_fixo": true,
+   "nicho_fixo": false,
    "_obs_nobre": "13/11: + 21:27 — horário nobre (21-22 h rende ~100x nos canais fracos, mesmo canal/mesma mídia; analise_sinais_shorts.py)",
    "nichos_foco": {
-    "imobiliario": 28.0
-   }
+    "fatos": 2.0,
+    "imobiliario": 1.0
+   },
+   "_fatos_teste_30nov": "30/11: testar fatos (1.28x) em canal restrito de nicho 0.27x"
   },
   {
    "canal": "novo_vendasqueescalam",

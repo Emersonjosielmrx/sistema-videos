@@ -600,6 +600,28 @@ def _fish_pronto(n):
     return True
 
 
+def _esconder_janela(pid):
+    """XFCE (xfwm4) ignora --window-position=-3000,0 e joga a janela na tela. Move pra outra área de trabalho (se houver)
+    e põe atrás/fora da barra, sem minimizar (screenshot e página seguem funcionando)."""
+    if WIN or not pid or not shutil.which("wmctrl"):
+        return False
+    env = _ambiente()
+    try:
+        out = subprocess.run(["wmctrl", "-lp"], capture_output=True, text=True, env=env, timeout=5).stdout
+        wids = [l.split()[0] for l in out.splitlines() if f" {int(pid)} " in l]
+        if not wids:
+            return False
+        ds = subprocess.run(["wmctrl", "-d"], capture_output=True, text=True, env=env, timeout=5).stdout.splitlines()
+        outro = next((l.split()[0] for l in ds if len(l.split()) > 1 and l.split()[1] != "*"), None)
+        for w in wids:
+            if outro is not None:
+                subprocess.run(["wmctrl", "-i", "-r", w, "-t", outro], capture_output=True, env=env, timeout=5)
+            subprocess.run(["wmctrl", "-i", "-r", w, "-b", "add,below,skip_taskbar"], capture_output=True, env=env, timeout=5)
+        return True
+    except Exception:  # noqa: BLE001
+        return False
+
+
 def abrir(perfil, porta, url="about:blank", espera_trava_s=900, proxy_n=None, proxy_fish=None):
     perfil = "".join(c for c in perfil if c.isalnum() or c in "._-") or "sem_nome"
     if proxy_n is not None and not _proxy_pronto(proxy_n):
@@ -688,8 +710,17 @@ def abrir(perfil, porta, url="about:blank", espera_trava_s=900, proxy_n=None, pr
     pid = _lancar(cmd)
     OCUPADO.write_text(json.dumps({"pid": pid, "porta": porta, "perfil": perfil, "desde": time.time(), "login": login}),
                        encoding="utf-8")
+    escondida = False
+    tem_wmctrl = not WIN and not login and bool(shutil.which("wmctrl"))
     for _ in range(120):  # Celeron: o Chrome leva até ~30 s pra subir com a máquina ocupada
+        if tem_wmctrl and not escondida:
+            escondida = _esconder_janela(pid)
         if _cdp_vivo(porta):
+            if tem_wmctrl and not escondida:
+                for _ in range(4):
+                    time.sleep(0.5)
+                    if _esconder_janela(pid):
+                        break
             log(f"abriu {perfil} na porta {porta} (RAM livre antes: {livre} MB)"
                 + (f" pelo proxy {proxy_n}" if proxy_n is not None else ""))
             if proxy_n is not None:

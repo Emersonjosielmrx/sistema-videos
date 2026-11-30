@@ -1,16 +1,16 @@
-# Teste gradual de formatos e vozes — 30/11 09:35
+# Teste gradual de formatos e vozes — 30/11 15:36
 
 Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: recapd `bin\anime_testes.py`, config `config\testes_voz.json` (ligado=True, 15% dos Shorts com clone + 15% pros promovidos).
 
-**Controle (solo):** 871.0 de 1709 Shorts medidos passaram da mediana do canal (taxa 0.51). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
+**Controle (solo):** 875.0 de 1717 Shorts medidos passaram da mediana do canal (taxa 0.51). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
 
 | Item | Estado | Produzidos | Refeitos solo | Segurados | Postados | Medidos 48 h | Vitórias | Taxa | Views (mediana) | Continuaram (mediana) | Áudio ok/ruim | Falhas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| voz:cintilante_she_ra_flavia_saddy | testando | 60 | 0 | 0 | 41 | 30 | 22.0/37 | 0.59 | 18 | 48% (14) | 59/0 | 0 |
+| voz:cintilante_she_ra_flavia_saddy | testando | 60 | 0 | 0 | 40 | 30 | 22.0/37 | 0.59 | 18 | 48% (14) | 59/0 | 0 |
 | voz:moana | promovido | 13 | 0 | 0 | 7 | 7 | 21.0/34 | 0.61 | 278 | 49% (6) | 13/0 | 0 |
-| voz:chapolin_colorado | testando | 9 | 0 | 0 | 5 | 4 | 11.5/25 | 0.46 | 903 | 53% (2) | 9/0 | 0 |
+| voz:chapolin_colorado | testando | 9 | 0 | 0 | 4 | 4 | 11.5/25 | 0.46 | 903 | 53% (2) | 9/0 | 0 |
 | voz:chamber_valorant | promovido | 2 | 0 | 0 | 1 | 1 | 10.0/15 | 0.65 | 1091 | 36% (1) | 2/0 | 0 |
-| formato:chaves_chiquinha | testando | 24 | 0 | 0 | 14 | 10 | 5.5/13 | 0.43 | 53 | 47% (6) | 22/0 | 0 |
+| formato:chaves_chiquinha | testando | 24 | 0 | 0 | 13 | 10 | 5.5/13 | 0.43 | 53 | 47% (6) | 22/0 | 0 |
 | formato:joao_chico | testando | 7 | 0 | 0 | 4 | 4 | 3.5/7 | 0.50 | 13 | 19% (1) | 4/0 | 0 |
 | formato:show_do_milhao | testando | 4 | 0 | 0 | 4 | 4 | 2.0/5 | 0.43 | 123 | 66% (2) | 4/0 | 0 |
 | voz:chaves_chapolin | testando | 8 | 0 | 0 | 6 | 5 | 2.5/5 | 0.50 | 2 | 38% (1) | 8/0 | 0 |
@@ -40,7 +40,7 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | voz:pan_dbz | testando | 2 | 0 | 0 | 1 | 1 | 1.0/2 | 0.50 | 0 | - | 2/0 | 0 |
 | voz:puss_in_boots_gato_de_botas_portuguese_d | testando | 2 | 0 | 0 | 2 | 2 | 1.0/2 | 0.50 | 2007 | 49% (2) | 2/0 | 0 |
 | voz:ram | testando | 2 | 0 | 0 | 1 | 1 | 0.5/2 | 0.38 | 0 | - | 2/0 | 0 |
-| voz:seu_madruga | testando | 2 | 0 | 0 | 2 | 1 | 1.0/2 | 0.50 | 83 | 35% (1) | 2/0 | 0 |
+| voz:seu_madruga | testando | 2 | 0 | 0 | 1 | 1 | 1.0/2 | 0.50 | 83 | 35% (1) | 2/0 | 0 |
 | formato:trio_chaves | testando | 4 | 0 | 0 | 2 | 1 | 0.5/1 | 0.50 | 0 | - | 2/0 | 0 |
 | voz:alex_madagascar | testando | 1 | 0 | 0 | 1 | 1 | 0.0/1 | 0.33 | 8 | - | 1/0 | 0 |
 | voz:ashe_overwatch | testando | 1 | 0 | 0 | 1 | 0 | 0.0/1 | 0.33 | - | - | 1/0 | 0 |

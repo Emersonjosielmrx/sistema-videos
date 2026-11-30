@@ -135,6 +135,13 @@ def post_one_cdp(video_path, port, description):
             has_input = evaluate(browser_ws, 'document.querySelector("input[type=file]") ? true : false', session_id)
             if has_input:
                 break
+            if attempt in (15, 25):
+                body_txt = evaluate(browser_ws, 'document.body ? document.body.innerText.slice(0, 200) : ""', session_id) or ""
+                if "Unexpected Application Error" in body_txt or attempt == 25:
+                    print(f"  reloading /tiktokstudio/upload (attempt {attempt})...", flush=True)
+                    send_no_wait(browser_ws, 'Page.reload', {'ignoreCache': True}, session_id)
+                    time.sleep(10)
+                    continue
             time.sleep(3)
         else:
             print('  ERROR: file input not found after 120s', flush=True)
@@ -309,14 +316,22 @@ result = post_one_cdp({str(video_path)!r}, {port}, {description!r})
 sys.exit(0 if result else 1)
 '''
     # 16/10: repr() e nao '...' - a legenda da fala do video tem quebra de linha e apostrofo, que quebravam o codigo
-    result = subprocess.run(
-        [sys.executable, '-u', '-c', code],
-        capture_output=True, text=True, timeout=400,
-        env={**os.environ, 'PYTHONUTF8': '1'}
-    )
-    output = result.stdout + result.stderr
-    print(output, end='', flush=True)
-    return 'Post confirmed' in output
+    try:
+        result = subprocess.run(
+            [sys.executable, '-u', '-c', code],
+            capture_output=True, text=True, timeout=600,
+            env={**os.environ, 'PYTHONUTF8': '1'}
+        )
+        output = (result.stdout or '') + (result.stderr or '')
+        print(output, end='', flush=True)
+        return 'Post confirmed' in output
+    except subprocess.TimeoutExpired as e:
+        out_p = (e.stdout.decode('utf-8', 'replace') if isinstance(e.stdout, bytes) else (e.stdout or ''))
+        err_p = (e.stderr.decode('utf-8', 'replace') if isinstance(e.stderr, bytes) else (e.stderr or ''))
+        if out_p or err_p:
+            print(out_p + err_p, end='', flush=True)
+        print('ERRO: timeout apos 600s em post_one_subprocess', flush=True)
+        return False
 
 
 def main():

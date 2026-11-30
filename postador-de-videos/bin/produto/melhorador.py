@@ -535,7 +535,7 @@ def foto_codigo():
     return pasta
 
 
-EXECUTORES = ["ag-hydrogen", "agy/gemini-3.8-flash-high"]  # 18/11 (dona): Hydrogen na frente (código 37/37 x 22/37)
+EXECUTORES = ["agy/gemini-3.8-flash-high"]  # 18/11 (dona): Hydrogen na frente (código 37/37 x 22/37)
 
 
 def caixa_codigo(ideia, modelo=None, base=None):

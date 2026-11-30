@@ -59,7 +59,11 @@ CANAIS = [
     ("novo_manhwareact_ia", "ManhwaReact"),
     # dona 27/10: "um grande por canal, por ordem dos mais associados a manhwa, e ver qual performa melhor"
     ("KOpyXE9rBy1YirlZ", "Animescomia"), ("novo_cartuchoreact", "CartuchoReact"),
-    ("novo_ia_agora_h3n", "InventoReact")]
+    ("novo_ia_agora_h3n", "InventoReact"),
+    ("novo_inovareq8l", "Mistérios Noturnos"),
+    ("novo_inovareu8b", "Tech Noturno"),
+    ("novo_animenoturno", "Anime Noturno"),
+    ("novo_vendasqueescalam", "Vendas que Escalam")]
 sys.path.append(r"D:\postador-de-videos\bin")
 
 

@@ -1208,14 +1208,14 @@ def _upscale_celular(arquivo, tmp, escala):
         nome = f"up_{uuid.uuid4().hex[:10]}"
         try:
             if cel == "a3":  # celular de uso da dona, sempre fora da tomada: < 30% sem carregador = não usa
-                b = _sp.run(["ssh", "-o", "ConnectTimeout=8", "-o", "BatchMode=yes", cel, "termux-battery-status"],
-                            capture_output=True, text=True, timeout=40, creationflags=sem).stdout
+                b = _sp.run(["ssh", "-o", "ConnectTimeout=4", "-o", "BatchMode=yes", cel, "termux-battery-status"],
+                            capture_output=True, text=True, timeout=15, creationflags=sem).stdout
                 import json as _js
                 b = _js.loads(b or "{}")
                 if b.get("plugged") == "UNPLUGGED" and int(b.get("percentage") or 0) < 30:
                     continue
-            ok = _sp.run(["scp", "-q", "-o", "ConnectTimeout=8", "-o", "BatchMode=yes", str(arquivo), f"{cel}:{nome}.in.mp4"],
-                         capture_output=True, timeout=300, creationflags=sem).returncode == 0
+            ok = _sp.run(["scp", "-q", "-o", "ConnectTimeout=4", "-o", "BatchMode=yes", str(arquivo), f"{cel}:{nome}.in.mp4"],
+                         capture_output=True, timeout=120, creationflags=sem).returncode == 0
             if ok:
                 r = _sp.run(["ssh", "-o", "ConnectTimeout=8", "-o", "BatchMode=yes", cel,
                              f'ffmpeg -y -v error -i {nome}.in.mp4 -vf "{escala},format=nv12" -c:v h264_mediacodec '

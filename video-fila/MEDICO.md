@@ -1,4 +1,4 @@
-# 🩺 Médico da recuperação — 30/11 07:10
+# 🩺 Médico da recuperação — 30/11 12:33 (ensaio)
 
 Leitura principal (dona 25/11): **ontem x anteontem** — 🟢 subiu 10%+, 🔴 caiu 10%+, ⚪ igual. O % da média de antes do ban fica só de referência.
 
@@ -16,22 +16,18 @@ Leitura principal (dona 25/11): **ontem x anteontem** — 🟢 subiu 10%+, 🔴 
 | Vendas que Escalam | 312 | 167 | -46% 🔴 | 20 / 312 / 167 | 46% | 🟡 parcial | 11/17 | observar |
 | inovare manhwa br | 8.921 | 4.578 | -49% 🔴 | 7.999 / 8.921 / 4.578 | 70% | 🟡 parcial | 8/36 | observar |
 | Lei e Lucro | 139 | 38 | -73% 🔴 | 47 / 139 / 38 | 10% | 🔴 restrito | 7/8 | observar |
-| Comédia Noturna | 30 | 4 | -87% 🔴 | 12 / 30 / 4 | 0% | 🔴 restrito | 0/0 | DESCANSO 3 dias |
+| Comédia Noturna | 30 | 4 | -87% 🔴 | 12 / 30 / 4 | 0% | 🔴 restrito | 0/0 | em descanso até 2026-12-03 |
 | Imóvel em Foco | 0 | 1 | novo | 27 / 0 / 1 | 0% | 🔴 restrito | 6/9 | observar |
 
 **Resumo:** 3 subiram, 10 caíram, 1 iguais (ontem x anteontem).
 
 ## Decisões desta rodada
-- Comédia Noturna: **descanso** — restrito há 6 dias sem reagir (0%)
+- nenhuma
 
 ## Resultado das alavancas
-- HistoriasEmFrames: **descanso** 22 -> 15 views/dia (❌ não mudou)
-- Assist-IA Investimentos: **controle_descanso** 8 -> 8 views/dia (❌ não mudou)
-- Vendas que Escalam: **so_nobre** 402 -> 240 views/dia (❌ não mudou)
-- Vendas que Escalam: so_nobre vs controle = 0.94x
-- HistoriasEmFrames: descanso vs controle = 0.86x
+- nada pra medir ainda (precisa de 3 dias depois de aplicar)
 
 ## Placar das alavancas (aprendizado)
-- so_nobre: 3 melhorou / 6 não
+- so_nobre_pre28nov: 3 melhorou / 6 não
 - descanso: 0 melhorou / 1 não
 - não funcionam (o médico não usa mais): nenhuma

@@ -1,5 +1,5 @@
 {
- "gerado": "2026-11-17 20:44",
+ "gerado": "2026-11-30 15:29",
  "regua": {
   "elegivel_views": 20,
   "min_por_braco_canal": 6,
@@ -20,32 +20,32 @@
     "centro": {
      "n_total": 106,
      "n_medidos": 104,
-     "n_elegiveis": 50,
-     "pct_elegivel": 0.481,
-     "chega_500": 0.5,
-     "chega_1500": 0.14,
-     "pct_media": 56.5,
-     "pct_ge65": 0.36,
-     "log_views_rel": 0.82,
+     "n_elegiveis": 46,
+     "pct_elegivel": 0.442,
+     "chega_500": 0.37,
+     "chega_1500": 0.109,
+     "pct_media": 54.4,
+     "pct_ge65": 0.326,
+     "log_views_rel": 0.801,
      "n_ajustados": 104,
      "n_noite": 33,
-     "acima_grupo": 0.365,
-     "log_rz": -0.432
+     "acima_grupo": 0.375,
+     "log_rz": -0.435
     },
     "lateral": {
      "n_total": 88,
      "n_medidos": 86,
-     "n_elegiveis": 37,
-     "pct_elegivel": 0.43,
-     "chega_500": 0.622,
-     "chega_1500": 0.216,
+     "n_elegiveis": 34,
+     "pct_elegivel": 0.395,
+     "chega_500": 0.647,
+     "chega_1500": 0.206,
      "pct_media": 52.1,
-     "pct_ge65": 0.162,
-     "log_views_rel": 1.262,
+     "pct_ge65": 0.176,
+     "log_views_rel": 1.331,
      "n_ajustados": 86,
      "n_noite": 19,
-     "acima_grupo": 0.337,
-     "log_rz": -0.363
+     "acima_grupo": 0.279,
+     "log_rz": -0.477
     }
    },
    "elegiveis_por_canal": {
@@ -54,8 +54,8 @@
      "centro": 2
     },
     "AssistIA Investimentos": {
-     "lateral": 2,
-     "centro": 1
+     "centro": 1,
+     "lateral": 1
     },
     "Bicho Noturno": {
      "lateral": 4,
@@ -89,8 +89,8 @@
      "lateral": 1
     },
     "Inovare": {
-     "centro": 3,
-     "lateral": 2
+     "centro": 1,
+     "lateral": 1
     },
     "InventoReact": {
      "lateral": 3,
@@ -103,8 +103,8 @@
      "centro": 2
     },
     "inovaremanhwabr": {
-     "centro": 4,
-     "lateral": 3
+     "centro": 2,
+     "lateral": 2
     }
    },
    "canais_com_6_por_braco": [
@@ -117,13 +117,13 @@
    ],
    "n12_por_braco": true,
    "p_melhor_que_ref_500": {
-    "lateral": 0.862
+    "lateral": 0.992
    },
    "p_melhor_que_ref_pct65": {
-    "lateral": 0.023
+    "lateral": 0.073
    },
    "p_melhor_que_ref_ajustado": {
-    "lateral": 0.343
+    "lateral": 0.085
    },
    "decide_por": "ajustado+pct65",
    "medidos_por_canal_ajustado": {
@@ -207,120 +207,125 @@
      "lateral": 2
     }
    },
-   "sugestao": "; ['lateral'] pior que centro",
+   "sugestao": "",
    "nota": "fechado em 'lateral' pelo melhorador em 30/10 04:44 (sem views); só vídeos de antes têm braço."
   },
   "gancho_meio": {
-   "valor_atual": "ab",
+   "valor_atual": "A",
    "bracos_sorteados": [
     "A",
     "B"
    ],
    "referencia": "A",
-   "estado": "dados suficientes, sem diferença clara ainda",
+   "estado": "sem teste agora (valor fixo 'A')",
    "por_braco": {
     "A": {
-     "n_total": 841,
-     "n_medidos": 574,
-     "n_elegiveis": 346,
-     "pct_elegivel": 0.603,
-     "chega_500": 0.694,
-     "chega_1500": 0.234,
-     "pct_media": 61.1,
-     "pct_ge65": 0.34,
-     "log_views_rel": 1.239,
-     "n_ajustados": 574,
-     "n_noite": 111,
-     "acima_grupo": 0.491,
-     "log_rz": 0.007
+     "n_total": 1084,
+     "n_medidos": 904,
+     "n_elegiveis": 529,
+     "pct_elegivel": 0.585,
+     "chega_500": 0.631,
+     "chega_1500": 0.195,
+     "pct_media": 60.8,
+     "pct_ge65": 0.321,
+     "log_views_rel": 1.369,
+     "n_ajustados": 904,
+     "n_noite": 219,
+     "acima_grupo": 0.512,
+     "log_rz": 0.041
     },
     "B": {
-     "n_total": 807,
-     "n_medidos": 552,
-     "n_elegiveis": 322,
-     "pct_elegivel": 0.583,
-     "chega_500": 0.689,
-     "chega_1500": 0.27,
-     "pct_media": 62.3,
-     "pct_ge65": 0.353,
-     "log_views_rel": 1.267,
-     "n_ajustados": 552,
-     "n_noite": 98,
-     "acima_grupo": 0.514,
-     "log_rz": 0.044
+     "n_total": 1008,
+     "n_medidos": 835,
+     "n_elegiveis": 471,
+     "pct_elegivel": 0.564,
+     "chega_500": 0.62,
+     "chega_1500": 0.225,
+     "pct_media": 59.6,
+     "pct_ge65": 0.318,
+     "log_views_rel": 1.459,
+     "n_ajustados": 835,
+     "n_noite": 202,
+     "acima_grupo": 0.517,
+     "log_rz": 0.037
     }
    },
    "elegiveis_por_canal": {
     "@CodigoInteligente-n7j": {
-     "B": 15,
-     "A": 15
+     "B": 16,
+     "A": 16
     },
     "Anime Noturno": {
-     "A": 1
+     "A": 18,
+     "B": 9
     },
     "Animescomia": {
-     "A": 11,
+     "A": 13,
      "B": 15
     },
     "AssistIA Investimentos": {
-     "A": 9,
-     "B": 6
+     "A": 12,
+     "B": 9
     },
     "Bicho Noturno": {
      "B": 17,
-     "A": 23
+     "A": 25
+    },
+    "Bilionário Noturno": {
+     "B": 5,
+     "A": 3
     },
     "CartuchoReact": {
-     "A": 9,
+     "A": 10,
      "B": 7
     },
     "CenaReact": {
-     "A": 33,
-     "B": 30
+     "A": 39,
+     "B": 37
     },
     "Clínica Lucrativa IA": {
-     "A": 4,
-     "B": 2
+     "A": 14,
+     "B": 9
     },
     "Curiosidades Noturnas": {
-     "B": 13,
-     "A": 5
+     "B": 15,
+     "A": 8
     },
     "DicasFinanceirasDaIA": {
-     "A": 32,
-     "B": 29
+     "A": 36,
+     "B": 33
     },
     "Dorama Noturno": {
      "B": 9,
      "A": 6
     },
     "Empresário Inteligente IA": {
-     "B": 2,
-     "A": 1
+     "B": 7,
+     "A": 5
     },
     "Esporte Noturno": {
-     "A": 43,
-     "B": 42
+     "A": 49,
+     "B": 44
     },
     "Filme Noturno": {
-     "B": 18,
-     "A": 16
+     "B": 19,
+     "A": 20
     },
     "Game Noturno": {
      "A": 7,
      "B": 5
     },
     "HistoriasEmFrames": {
-     "A": 35,
-     "B": 29
+     "A": 43,
+     "B": 36
     },
     "Imóvel em Foco": {
-     "A": 4,
-     "B": 4
+     "A": 10,
+     "B": 9
     },
     "Inovare": {
-     "B": 21,
-     "A": 34
+     "A": 97,
+     "B": 67
     },
     "Inovare Manhwa eng": {
      "A": 1,
@@ -331,150 +336,164 @@
      "B": 14
     },
     "Lei e Lucro": {
-     "A": 2,
-     "B": 2
+     "A": 6,
+     "B": 8
     },
     "Manhwa Noturno": {
-     "A": 3
+     "A": 4,
+     "B": 2
     },
     "ManhwaReact-ia": {
      "A": 3,
-     "B": 7
+     "B": 8
     },
     "MundoQueNaoExiste": {
      "B": 4,
      "A": 2
     },
     "Vendas que Escalam": {
-     "A": 4
+     "A": 11,
+     "B": 7
     },
     "YouTube inovaremanhwaverseind": {
      "B": 1
     },
     "YouTube inovaremanhwaverseviet": {
-     "A": 2,
+     "A": 3,
      "B": 2
     },
     "inovaremanhwabr": {
-     "B": 27,
-     "A": 29
+     "B": 56,
+     "A": 56
     }
    },
    "canais_com_6_por_braco": [
     "@CodigoInteligente-n7j",
+    "Anime Noturno",
     "Animescomia",
     "AssistIA Investimentos",
     "Bicho Noturno",
+    "Bilionário Noturno",
     "CartuchoReact",
     "CenaReact",
+    "Clínica Lucrativa IA",
     "Curiosidades Noturnas",
     "DicasFinanceirasDaIA",
     "Dorama Noturno",
+    "Empresário Inteligente IA",
     "Esporte Noturno",
     "Filme Noturno",
     "ForjaReact",
     "Game Noturno",
     "HistoriasEmFrames",
+    "Imóvel em Foco",
     "Inovare",
     "InventoReact",
+    "Lei e Lucro",
     "Manhwa Noturno",
     "ManhwaReact-ia",
+    "Vendas que Escalam",
     "YouTube inovaremanhwaverseind",
     "inovaremanhwabr"
    ],
    "n12_por_braco": true,
    "p_melhor_que_ref_500": {
-    "B": 0.455
+    "B": 0.354
    },
    "p_melhor_que_ref_pct65": {
-    "B": 0.637
+    "B": 0.462
    },
    "p_melhor_que_ref_ajustado": {
-    "B": 0.782
+    "B": 0.589
    },
    "decide_por": "ajustado+pct65",
    "medidos_por_canal_ajustado": {
     "@CodigoInteligente-n7j": {
-     "B": 16,
-     "A": 15
+     "B": 24,
+     "A": 18
     },
     "Anime Noturno": {
-     "A": 1
+     "A": 23,
+     "B": 13
     },
     "Animescomia": {
-     "A": 24,
-     "B": 33
+     "A": 27,
+     "B": 35
     },
     "AssistIA Investimentos": {
-     "A": 31,
-     "B": 28
+     "A": 45,
+     "B": 43
     },
     "Bicho Noturno": {
      "B": 30,
-     "A": 42
+     "A": 46
+    },
+    "Bilionário Noturno": {
+     "B": 13,
+     "A": 10
     },
     "CartuchoReact": {
-     "A": 24,
+     "A": 25,
      "B": 32
     },
     "CenaReact": {
-     "B": 33,
-     "A": 37
+     "B": 57,
+     "A": 61
     },
     "Clínica Lucrativa IA": {
-     "A": 5,
-     "B": 2
+     "A": 29,
+     "B": 19
     },
     "Curiosidades Noturnas": {
-     "A": 21,
-     "B": 25
+     "A": 31,
+     "B": 38
     },
     "DicasFinanceirasDaIA": {
-     "A": 36,
-     "B": 32
+     "A": 40,
+     "B": 36
     },
     "Dorama Noturno": {
      "A": 19,
      "B": 14
     },
     "Empresário Inteligente IA": {
-     "B": 5,
-     "A": 2
+     "B": 19,
+     "A": 12
     },
     "Esporte Noturno": {
-     "A": 44,
-     "B": 43
+     "A": 51,
+     "B": 45
     },
     "Filme Noturno": {
-     "A": 24,
-     "B": 31
+     "A": 42,
+     "B": 34
     },
     "ForjaReact": {
-     "A": 14,
-     "B": 11
+     "A": 23,
+     "B": 18
     },
     "Game Noturno": {
      "B": 15,
-     "A": 17
+     "A": 18
     },
     "HistoriasEmFrames": {
-     "A": 36,
-     "B": 38
+     "A": 60,
+     "B": 56
     },
     "Imóvel em Foco": {
-     "A": 4,
-     "B": 4
+     "A": 25,
+     "B": 23
     },
     "Inovare": {
-     "B": 64,
-     "A": 74
+     "B": 113,
+     "A": 144
     },
     "Inovare Manhwa eng": {
      "A": 2,
      "B": 1
     },
     "Inovaremanhwaversethai": {
-     "A": 4,
+     "A": 6,
      "B": 4
     },
     "InventoReact": {
@@ -482,38 +501,39 @@
      "B": 15
     },
     "Lei e Lucro": {
-     "A": 3,
-     "B": 2
+     "A": 11,
+     "B": 16
     },
     "Manhwa Noturno": {
-     "B": 6,
-     "A": 9
+     "B": 8,
+     "A": 10
     },
     "ManhwaReact-ia": {
      "A": 13,
-     "B": 20
+     "B": 21
     },
     "MundoQueNaoExiste": {
      "A": 4,
      "B": 8
     },
     "Vendas que Escalam": {
-     "A": 7
+     "A": 19,
+     "B": 15
     },
     "YouTube inovaremanhwaverseind": {
      "A": 7,
      "B": 7
     },
     "YouTube inovaremanhwaverseviet": {
-     "A": 4,
+     "A": 5,
      "B": 4
     },
     "inovare manhwa verse ru": {
      "A": 1
     },
     "inovaremanhwabr": {
-     "B": 27,
-     "A": 33
+     "B": 57,
+     "A": 60
     },
     "inovaremanhwaverseita": {
      "A": 2,
@@ -524,117 +544,124 @@
    "nota": ""
   },
   "gancho_remotion": {
-   "valor_atual": "ab",
+   "valor_atual": "B",
    "bracos_sorteados": [
     "A",
-    "B"
+    "A_falhou",
+    "B",
+    "fora"
    ],
    "referencia": "A",
-   "estado": "dados suficientes, sem diferença clara ainda",
+   "estado": "sem teste agora (valor fixo 'B')",
    "por_braco": {
     "A": {
-     "n_total": 810,
-     "n_medidos": 552,
-     "n_elegiveis": 316,
-     "pct_elegivel": 0.572,
-     "chega_500": 0.687,
-     "chega_1500": 0.285,
-     "pct_media": 61.9,
-     "pct_ge65": 0.366,
-     "log_views_rel": 1.28,
-     "n_ajustados": 552,
-     "n_noite": 103,
-     "acima_grupo": 0.495,
-     "log_rz": 0.0
+     "n_total": 1024,
+     "n_medidos": 845,
+     "n_elegiveis": 465,
+     "pct_elegivel": 0.55,
+     "chega_500": 0.622,
+     "chega_1500": 0.241,
+     "pct_media": 60.2,
+     "pct_ge65": 0.339,
+     "log_views_rel": 1.435,
+     "n_ajustados": 845,
+     "n_noite": 201,
+     "acima_grupo": 0.492,
+     "log_rz": -0.024
     },
     "A_falhou": {
      "n_total": 23,
      "n_medidos": 23,
-     "n_elegiveis": 11,
-     "pct_elegivel": 0.478,
-     "chega_500": 0.636,
-     "chega_1500": 0.091,
-     "pct_media": 54.4,
-     "pct_ge65": 0.364,
-     "log_views_rel": 0.511,
+     "n_elegiveis": 10,
+     "pct_elegivel": 0.435,
+     "chega_500": 0.6,
+     "chega_1500": 0.1,
+     "pct_media": 51.9,
+     "pct_ge65": 0.3,
+     "log_views_rel": 0.559,
      "n_ajustados": 23,
      "n_noite": 8,
      "acima_grupo": 0.217,
-     "log_rz": -0.69
+     "log_rz": -0.773
     },
     "B": {
-     "n_total": 792,
-     "n_medidos": 528,
-     "n_elegiveis": 332,
-     "pct_elegivel": 0.629,
-     "chega_500": 0.693,
-     "chega_1500": 0.226,
-     "pct_media": 61.9,
-     "pct_ge65": 0.33,
-     "log_views_rel": 1.222,
-     "n_ajustados": 528,
-     "n_noite": 94,
-     "acima_grupo": 0.527,
-     "log_rz": 0.086
+     "n_total": 1022,
+     "n_medidos": 848,
+     "n_elegiveis": 516,
+     "pct_elegivel": 0.608,
+     "chega_500": 0.628,
+     "chega_1500": 0.184,
+     "pct_media": 60.5,
+     "pct_ge65": 0.304,
+     "log_views_rel": 1.402,
+     "n_ajustados": 848,
+     "n_noite": 208,
+     "acima_grupo": 0.546,
+     "log_rz": 0.122
     },
     "fora": {
      "n_total": 21,
      "n_medidos": 21,
      "n_elegiveis": 8,
      "pct_elegivel": 0.381,
-     "chega_500": 0.875,
-     "chega_1500": 0.25,
+     "chega_500": 0.75,
+     "chega_1500": 0.125,
      "pct_media": 55.6,
      "pct_ge65": 0.25,
-     "log_views_rel": 2.643,
+     "log_views_rel": 1.815,
      "n_ajustados": 21,
      "n_noite": 3,
      "acima_grupo": 0.476,
-     "log_rz": 0.055
+     "log_rz": 0.117
     }
    },
    "elegiveis_por_canal": {
     "@CodigoInteligente-n7j": {
-     "B": 14,
-     "A": 16
+     "B": 15,
+     "A": 17
     },
     "Anime Noturno": {
-     "B": 1
+     "B": 12,
+     "A": 15
     },
     "Animescomia": {
-     "A": 11,
-     "B": 14,
+     "A": 12,
+     "B": 15,
      "fora": 1
     },
     "AssistIA Investimentos": {
-     "A": 6,
+     "A": 8,
      "fora": 1,
-     "B": 8
+     "B": 12
     },
     "Bicho Noturno": {
-     "A": 20,
-     "B": 20
+     "A": 21,
+     "B": 21
+    },
+    "Bilionário Noturno": {
+     "A": 3,
+     "B": 5
     },
     "CartuchoReact": {
-     "B": 8,
+     "B": 9,
      "A": 8
     },
     "CenaReact": {
-     "A": 29,
+     "A": 38,
      "A_falhou": 2,
-     "B": 32
+     "B": 36
     },
     "Clínica Lucrativa IA": {
-     "B": 5,
-     "A": 1
+     "B": 15,
+     "A": 8
     },
     "Curiosidades Noturnas": {
-     "B": 7,
-     "A": 11
+     "B": 9,
+     "A": 14
     },
     "DicasFinanceirasDaIA": {
-     "A": 25,
-     "B": 36
+     "A": 28,
+     "B": 41
     },
     "Dorama Noturno": {
      "A_falhou": 1,
@@ -642,17 +669,18 @@
      "B": 5
     },
     "Empresário Inteligente IA": {
-     "A": 3
+     "A": 7,
+     "B": 5
     },
     "Esporte Noturno": {
      "A_falhou": 3,
-     "A": 46,
+     "A": 50,
      "fora": 2,
-     "B": 34
+     "B": 38
     },
     "Filme Noturno": {
-     "A": 10,
-     "B": 23,
+     "A": 14,
+     "B": 24,
      "A_falhou": 1
     },
     "Game Noturno": {
@@ -661,19 +689,18 @@
     },
     "HistoriasEmFrames": {
      "A_falhou": 1,
-     "A": 33,
+     "A": 37,
      "fora": 2,
-     "B": 27
+     "B": 38
     },
     "Imóvel em Foco": {
-     "A": 3,
-     "B": 5
+     "A": 10,
+     "B": 9
     },
     "Inovare": {
-     "A_falhou": 1,
-     "A": 24,
-     "B": 29,
-     "fora": 1
+     "B": 91,
+     "fora": 1,
+     "A": 72
     },
     "Inovare Manhwa eng": {
      "B": 2
@@ -684,16 +711,16 @@
     },
     "Lei e Lucro": {
      "A": 3,
-     "B": 1
+     "B": 11
     },
     "Manhwa Noturno": {
-     "A": 1,
-     "B": 2
+     "A": 2,
+     "B": 4
     },
     "ManhwaReact-ia": {
      "fora": 1,
      "A": 4,
-     "B": 5
+     "B": 6
     },
     "MundoQueNaoExiste": {
      "A_falhou": 1,
@@ -701,105 +728,89 @@
      "B": 2
     },
     "Vendas que Escalam": {
-     "A": 3,
-     "B": 1
+     "A": 11,
+     "B": 7
     },
     "YouTube inovaremanhwaverseind": {
      "A": 1
     },
     "YouTube inovaremanhwaverseviet": {
      "A": 3,
-     "B": 1
+     "B": 2
     },
     "inovaremanhwabr": {
-     "A": 23,
+     "A": 47,
      "A_falhou": 1,
-     "B": 32
+     "B": 64
     }
    },
-   "canais_com_6_por_braco": [
-    "@CodigoInteligente-n7j",
-    "Animescomia",
-    "AssistIA Investimentos",
-    "Bicho Noturno",
-    "CartuchoReact",
-    "CenaReact",
-    "Curiosidades Noturnas",
-    "DicasFinanceirasDaIA",
-    "Dorama Noturno",
-    "Esporte Noturno",
-    "Filme Noturno",
-    "ForjaReact",
-    "Game Noturno",
-    "HistoriasEmFrames",
-    "Inovare",
-    "InventoReact",
-    "Manhwa Noturno",
-    "ManhwaReact-ia",
-    "YouTube inovaremanhwaverseind",
-    "inovaremanhwabr"
-   ],
+   "canais_com_6_por_braco": [],
    "n12_por_braco": true,
    "p_melhor_que_ref_500": {
-    "A_falhou": 0.318,
-    "B": 0.561,
-    "fora": 0.822
+    "A_falhou": 0.411,
+    "B": 0.581,
+    "fora": 0.722
    },
    "p_melhor_que_ref_pct65": {
-    "A_falhou": 0.532,
-    "B": 0.173,
-    "fora": 0.301
+    "A_falhou": 0.459,
+    "B": 0.119,
+    "fora": 0.363
    },
    "p_melhor_que_ref_ajustado": {
     "A_falhou": 0.004,
-    "B": 0.85,
-    "fora": 0.435
+    "B": 0.987,
+    "fora": 0.441
    },
    "decide_por": "ajustado+pct65",
    "medidos_por_canal_ajustado": {
     "@CodigoInteligente-n7j": {
-     "B": 15,
-     "A": 16
+     "B": 20,
+     "A": 22
     },
     "Anime Noturno": {
-     "B": 1
+     "B": 17,
+     "A": 19
     },
     "Animescomia": {
-     "A": 25,
-     "B": 30,
+     "A": 28,
+     "B": 32,
      "fora": 2
     },
     "AssistIA Investimentos": {
-     "B": 28,
-     "A": 27,
+     "B": 42,
+     "A": 42,
      "fora": 4
     },
     "Bicho Noturno": {
-     "A": 34,
+     "A": 36,
      "A_falhou": 2,
      "fora": 2,
-     "B": 34
+     "B": 36
+    },
+    "Bilionário Noturno": {
+     "A": 10,
+     "B": 13
     },
     "CartuchoReact": {
-     "B": 27,
+     "B": 28,
      "A": 29
     },
     "CenaReact": {
      "A_falhou": 4,
-     "A": 31,
-     "B": 35
+     "A": 59,
+     "B": 55
     },
     "Clínica Lucrativa IA": {
-     "B": 6,
-     "A": 1
+     "B": 26,
+     "A": 22
     },
     "Curiosidades Noturnas": {
-     "A": 25,
-     "B": 21
+     "A": 33,
+     "B": 36
     },
     "DicasFinanceirasDaIA": {
-     "A": 30,
-     "B": 38
+     "A": 33,
+     "B": 43
     },
     "Dorama Noturno": {
      "B": 9,
@@ -808,45 +819,45 @@
      "fora": 4
     },
     "Empresário Inteligente IA": {
-     "A": 6,
-     "B": 1
+     "A": 20,
+     "B": 11
     },
     "Esporte Noturno": {
      "A_falhou": 3,
-     "A": 47,
+     "A": 51,
      "fora": 2,
-     "B": 34
+     "B": 39
     },
     "Filme Noturno": {
      "A_falhou": 2,
-     "A": 23,
-     "B": 30
+     "A": 38,
+     "B": 36
     },
     "ForjaReact": {
-     "A": 12,
+     "A": 21,
      "A_falhou": 1,
-     "B": 12
+     "B": 19
     },
     "Game Noturno": {
      "A_falhou": 3,
      "A": 18,
-     "B": 10,
+     "B": 11,
      "fora": 1
     },
     "HistoriasEmFrames": {
-     "A": 40,
+     "A": 56,
      "A_falhou": 1,
      "fora": 2,
-     "B": 30
+     "B": 56
     },
     "Imóvel em Foco": {
-     "A": 3,
-     "B": 5
+     "A": 27,
+     "B": 21
     },
     "Inovare": {
      "A_falhou": 2,
-     "A": 70,
-     "B": 65,
+     "A": 122,
+     "B": 132,
      "fora": 1
     },
     "Inovare Manhwa eng": {
@@ -854,24 +865,24 @@
     },
     "Inovaremanhwaversethai": {
      "A": 7,
-     "B": 1
+     "B": 3
     },
     "InventoReact": {
      "A": 15,
      "B": 15
     },
     "Lei e Lucro": {
-     "A": 3,
-     "B": 2
+     "A": 5,
+     "B": 22
     },
     "Manhwa Noturno": {
-     "B": 9,
-     "A": 6
+     "B": 11,
+     "A": 7
     },
     "ManhwaReact-ia": {
      "fora": 3,
      "A": 17,
-     "B": 13
+     "B": 14
     },
     "MundoQueNaoExiste": {
      "A": 8,
@@ -879,8 +890,8 @@
      "B": 2
     },
     "Vendas que Escalam": {
-     "A": 4,
-     "B": 3
+     "A": 21,
+     "B": 13
     },
     "YouTube inovaremanhwaverseind": {
      "A": 6,
@@ -888,135 +899,140 @@
     },
     "YouTube inovaremanhwaverseviet": {
      "A": 5,
-     "B": 3
+     "B": 4
     },
     "inovare manhwa verse ru": {
      "B": 1
     },
     "inovaremanhwabr": {
-     "A": 24,
+     "A": 48,
      "A_falhou": 2,
-     "B": 34
+     "B": 67
     },
     "inovaremanhwaverseita": {
      "B": 3,
      "A": 1
     }
    },
-   "sugestao": "",
+   "sugestao": "['B'] melhor que A; ['A_falhou'] pior que A",
    "nota": "braço 'A_falhou' = sorteado B mas o render caiu no ASS (falha de RAM/PC2): não é sorteio, compare só os braços sorteados."
   },
   "fx_choque": {
-   "valor_atual": "ab",
+   "valor_atual": "B",
    "bracos_sorteados": [
     "A",
     "B"
    ],
    "referencia": "A",
-   "estado": "PRONTO PARA DECIDIR (D3+D16)",
+   "estado": "sem teste agora (valor fixo 'B')",
    "por_braco": {
     "A": {
-     "n_total": 858,
-     "n_medidos": 570,
-     "n_elegiveis": 329,
-     "pct_elegivel": 0.577,
-     "chega_500": 0.678,
-     "chega_1500": 0.246,
-     "pct_media": 60.7,
-     "pct_ge65": 0.339,
-     "log_views_rel": 1.166,
-     "n_ajustados": 570,
-     "n_noite": 104,
-     "acima_grupo": 0.479,
-     "log_rz": -0.042
+     "n_total": 979,
+     "n_medidos": 844,
+     "n_elegiveis": 471,
+     "pct_elegivel": 0.558,
+     "chega_500": 0.616,
+     "chega_1500": 0.217,
+     "pct_media": 59.6,
+     "pct_ge65": 0.333,
+     "log_views_rel": 1.405,
+     "n_ajustados": 844,
+     "n_noite": 198,
+     "acima_grupo": 0.501,
+     "log_rz": 0.004
     },
     "B": {
-     "n_total": 785,
-     "n_medidos": 551,
-     "n_elegiveis": 338,
-     "pct_elegivel": 0.613,
-     "chega_500": 0.704,
-     "chega_1500": 0.257,
-     "pct_media": 62.6,
-     "pct_ge65": 0.354,
-     "log_views_rel": 1.341,
-     "n_ajustados": 551,
-     "n_noite": 104,
-     "acima_grupo": 0.53,
-     "log_rz": 0.098
+     "n_total": 914,
+     "n_medidos": 785,
+     "n_elegiveis": 456,
+     "pct_elegivel": 0.581,
+     "chega_500": 0.651,
+     "chega_1500": 0.221,
+     "pct_media": 61.9,
+     "pct_ge65": 0.324,
+     "log_views_rel": 1.466,
+     "n_ajustados": 785,
+     "n_noite": 195,
+     "acima_grupo": 0.524,
+     "log_rz": 0.057
     }
    },
    "elegiveis_por_canal": {
     "@CodigoInteligente-n7j": {
-     "B": 14,
-     "A": 16
+     "B": 15,
+     "A": 17
     },
     "Anime Noturno": {
-     "A": 1
+     "B": 10,
+     "A": 9
     },
     "Animescomia": {
-     "A": 11,
-     "B": 15
+     "A": 12,
+     "B": 16
     },
     "AssistIA Investimentos": {
-     "A": 11,
-     "B": 4
+     "A": 12,
+     "B": 9
     },
     "Bicho Noturno": {
      "B": 17,
-     "A": 23
+     "A": 25
+    },
+    "Bilionário Noturno": {
+     "B": 3,
+     "A": 5
     },
     "CartuchoReact": {
-     "A": 4,
+     "A": 5,
      "B": 12
     },
     "CenaReact": {
-     "A": 32,
-     "B": 31
+     "A": 41,
+     "B": 35
     },
     "Clínica Lucrativa IA": {
-     "A": 5,
-     "B": 1
+     "A": 15,
+     "B": 4
     },
     "Curiosidades Noturnas": {
-     "B": 7,
-     "A": 11
+     "B": 8,
+     "A": 15
     },
     "DicasFinanceirasDaIA": {
-     "B": 27,
-     "A": 34
+     "B": 30,
+     "A": 39
     },
     "Dorama Noturno": {
      "A": 6,
      "B": 9
     },
     "Empresário Inteligente IA": {
-     "A": 2,
-     "B": 1
+     "A": 8,
+     "B": 2
     },
     "Esporte Noturno": {
-     "B": 43,
-     "A": 42
+     "B": 47,
+     "A": 46
     },
     "Filme Noturno": {
-     "B": 19,
-     "A": 15
+     "B": 21,
+     "A": 18
     },
     "Game Noturno": {
      "B": 6,
      "A": 6
     },
     "HistoriasEmFrames": {
-     "B": 30,
-     "A": 33
+     "B": 34,
+     "A": 44
     },
     "Imóvel em Foco": {
-     "A": 3,
-     "B": 5
+     "A": 7,
+     "B": 11
     },
     "Inovare": {
-     "A": 25,
-     "B": 30
+     "A": 60,
+     "B": 69
     },
     "Inovare Manhwa eng": {
      "B": 1,
@@ -1027,143 +1043,156 @@
      "A": 10
     },
     "Lei e Lucro": {
-     "B": 2,
-     "A": 2
+     "B": 5,
+     "A": 8
     },
     "Manhwa Noturno": {
-     "B": 2,
-     "A": 1
+     "B": 4,
+     "A": 2
     },
     "ManhwaReact-ia": {
      "A": 6,
-     "B": 4
+     "B": 5
     },
     "MundoQueNaoExiste": {
      "B": 4,
      "A": 2
     },
     "Vendas que Escalam": {
-     "A": 3,
-     "B": 1
+     "A": 8,
+     "B": 6
     },
     "YouTube inovaremanhwaverseind": {
      "A": 1
     },
     "YouTube inovaremanhwaverseviet": {
-     "B": 3,
+     "B": 4,
      "A": 1
     },
     "inovaremanhwabr": {
-     "B": 34,
-     "A": 22
+     "B": 53,
+     "A": 42
     }
    },
    "canais_com_6_por_braco": [
     "@CodigoInteligente-n7j",
+    "Anime Noturno",
     "Animescomia",
     "AssistIA Investimentos",
     "Bicho Noturno",
+    "Bilionário Noturno",
     "CartuchoReact",
     "CenaReact",
+    "Clínica Lucrativa IA",
     "Curiosidades Noturnas",
     "DicasFinanceirasDaIA",
     "Dorama Noturno",
+    "Empresário Inteligente IA",
     "Esporte Noturno",
     "Filme Noturno",
+    "ForjaReact",
     "Game Noturno",
     "HistoriasEmFrames",
+    "Imóvel em Foco",
     "Inovare",
     "InventoReact",
+    "Lei e Lucro",
     "ManhwaReact-ia",
+    "Vendas que Escalam",
     "YouTube inovaremanhwaverseind",
     "inovaremanhwabr"
    ],
    "n12_por_braco": true,
    "p_melhor_que_ref_500": {
-    "B": 0.77
+    "B": 0.864
    },
    "p_melhor_que_ref_pct65": {
-    "B": 0.659
+    "B": 0.39
    },
    "p_melhor_que_ref_ajustado": {
-    "B": 0.954
+    "B": 0.821
    },
    "decide_por": "ajustado+pct65",
    "medidos_por_canal_ajustado": {
     "@CodigoInteligente-n7j": {
-     "B": 15,
-     "A": 16
+     "B": 22,
+     "A": 20
     },
     "Anime Noturno": {
-     "A": 1
+     "B": 13,
+     "A": 13
     },
     "Animescomia": {
-     "A": 27,
-     "B": 30
+     "A": 29,
+     "B": 33
     },
     "AssistIA Investimentos": {
-     "B": 31,
-     "A": 28
+     "B": 49,
+     "A": 39
     },
     "Bicho Noturno": {
-     "A": 44,
-     "B": 28
+     "A": 46,
+     "B": 30
+    },
+    "Bilionário Noturno": {
+     "B": 9,
+     "A": 11
     },
     "CartuchoReact": {
-     "A": 22,
+     "A": 23,
      "B": 34
     },
     "CenaReact": {
-     "A": 34,
-     "B": 36
+     "A": 57,
+     "B": 60
     },
     "Clínica Lucrativa IA": {
-     "A": 6,
-     "B": 1
+     "A": 31,
+     "B": 9
     },
     "Curiosidades Noturnas": {
-     "B": 19,
-     "A": 27
+     "B": 27,
+     "A": 42
     },
     "DicasFinanceirasDaIA": {
-     "B": 28,
-     "A": 40
+     "B": 31,
+     "A": 45
     },
     "Dorama Noturno": {
      "A": 14,
      "B": 19
     },
     "Empresário Inteligente IA": {
-     "A": 5,
-     "B": 2
+     "A": 16,
+     "B": 11
     },
     "Esporte Noturno": {
-     "B": 43,
-     "A": 43
+     "B": 48,
+     "A": 47
     },
     "Filme Noturno": {
-     "A": 28,
-     "B": 27
+     "A": 40,
+     "B": 32
     },
     "ForjaReact": {
-     "A": 19,
-     "B": 4
+     "A": 28,
+     "B": 11
     },
     "Game Noturno": {
-     "A": 18,
+     "A": 19,
      "B": 14
     },
     "HistoriasEmFrames": {
-     "A": 39,
-     "B": 34
+     "A": 60,
+     "B": 46
     },
     "Imóvel em Foco": {
-     "A": 3,
-     "B": 5
+     "A": 20,
+     "B": 24
     },
     "Inovare": {
-     "A": 69,
-     "B": 69
+     "A": 111,
+     "B": 111
     },
     "Inovare Manhwa eng": {
      "B": 2,
@@ -1171,167 +1200,174 @@
     },
     "Inovaremanhwaversethai": {
      "A": 4,
-     "B": 3
+     "B": 4
     },
     "InventoReact": {
      "B": 18,
      "A": 12
     },
     "Lei e Lucro": {
-     "B": 3,
-     "A": 2
+     "B": 9,
+     "A": 17
     },
     "Manhwa Noturno": {
-     "A": 4,
-     "B": 11
+     "A": 5,
+     "B": 13
     },
     "ManhwaReact-ia": {
      "A": 16,
-     "B": 17
+     "B": 18
     },
     "MundoQueNaoExiste": {
      "A": 5,
      "B": 7
     },
     "Vendas que Escalam": {
-     "A": 4,
-     "B": 3
+     "A": 13,
+     "B": 13
     },
     "YouTube inovaremanhwaverseind": {
      "B": 6,
      "A": 8
     },
     "YouTube inovaremanhwaverseviet": {
-     "B": 4,
+     "B": 5,
      "A": 4
     },
     "inovare manhwa verse ru": {
      "A": 1
     },
     "inovaremanhwabr": {
-     "B": 36,
-     "A": 24
+     "B": 55,
+     "A": 45
     },
     "inovaremanhwaverseita": {
      "A": 2,
      "B": 2
     }
    },
-   "sugestao": "['B'] melhor que A",
+   "sugestao": "",
    "nota": ""
   },
   "mascote": {
-   "valor_atual": "ab",
+   "valor_atual": "A",
    "bracos_sorteados": [
     "A",
+    "A_falhou",
     "B"
    ],
    "referencia": "A",
-   "estado": "dados suficientes, sem diferença clara ainda",
+   "estado": "sem teste agora (valor fixo 'A')",
    "por_braco": {
     "A": {
-     "n_total": 803,
-     "n_medidos": 532,
-     "n_elegiveis": 315,
-     "pct_elegivel": 0.592,
-     "chega_500": 0.695,
-     "chega_1500": 0.251,
-     "pct_media": 60.3,
-     "pct_ge65": 0.326,
-     "log_views_rel": 1.16,
-     "n_ajustados": 532,
-     "n_noite": 90,
-     "acima_grupo": 0.498,
-     "log_rz": 0.036
+     "n_total": 1026,
+     "n_medidos": 854,
+     "n_elegiveis": 495,
+     "pct_elegivel": 0.58,
+     "chega_500": 0.638,
+     "chega_1500": 0.206,
+     "pct_media": 59.2,
+     "pct_ge65": 0.31,
+     "log_views_rel": 1.454,
+     "n_ajustados": 854,
+     "n_noite": 198,
+     "acima_grupo": 0.522,
+     "log_rz": 0.089
     },
     "A_falhou": {
      "n_total": 30,
      "n_medidos": 30,
-     "n_elegiveis": 11,
-     "pct_elegivel": 0.367,
-     "chega_500": 0.545,
+     "n_elegiveis": 8,
+     "pct_elegivel": 0.267,
+     "chega_500": 0.5,
      "chega_1500": 0.0,
-     "pct_media": 62.3,
-     "pct_ge65": 0.455,
-     "log_views_rel": 1.844,
+     "pct_media": 56.1,
+     "pct_ge65": 0.375,
+     "log_views_rel": 1.213,
      "n_ajustados": 30,
      "n_noite": 9,
-     "acima_grupo": 0.367,
-     "log_rz": -0.326
+     "acima_grupo": 0.233,
+     "log_rz": -0.929
     },
     "B": {
-     "n_total": 807,
-     "n_medidos": 556,
-     "n_elegiveis": 341,
-     "pct_elegivel": 0.613,
-     "chega_500": 0.692,
-     "chega_1500": 0.261,
-     "pct_media": 63.0,
-     "pct_ge65": 0.363,
-     "log_views_rel": 1.324,
-     "n_ajustados": 556,
-     "n_noite": 109,
-     "acima_grupo": 0.52,
-     "log_rz": 0.038
+     "n_total": 1028,
+     "n_medidos": 847,
+     "n_elegiveis": 496,
+     "pct_elegivel": 0.586,
+     "chega_500": 0.615,
+     "chega_1500": 0.216,
+     "pct_media": 61.3,
+     "pct_ge65": 0.328,
+     "log_views_rel": 1.373,
+     "n_ajustados": 847,
+     "n_noite": 213,
+     "acima_grupo": 0.518,
+     "log_rz": 0.023
     }
    },
    "elegiveis_por_canal": {
     "@CodigoInteligente-n7j": {
-     "B": 14,
-     "A": 16
+     "B": 15,
+     "A": 17
     },
     "Anime Noturno": {
-     "A": 1
+     "B": 12,
+     "A": 15
     },
     "Animescomia": {
      "A": 12,
-     "B": 14
+     "B": 16
     },
     "AssistIA Investimentos": {
      "A_falhou": 1,
-     "B": 6,
-     "A": 8
+     "B": 9,
+     "A": 11
     },
     "Bicho Noturno": {
-     "A": 20,
-     "B": 20
+     "A": 21,
+     "B": 21
+    },
+    "Bilionário Noturno": {
+     "A": 5,
+     "B": 3
     },
     "CartuchoReact": {
      "B": 11,
-     "A": 5
-    },
-    "CenaReact": {
-     "A": 36,
-     "B": 27
-    },
-    "Clínica Lucrativa IA": {
      "A": 6
     },
+    "CenaReact": {
+     "A": 41,
+     "B": 35
+    },
+    "Clínica Lucrativa IA": {
+     "A": 13,
+     "B": 10
+    },
     "Curiosidades Noturnas": {
-     "B": 11,
-     "A": 7
+     "B": 14,
+     "A": 9
     },
     "DicasFinanceirasDaIA": {
-     "B": 36,
-     "A": 25
+     "B": 39,
+     "A": 30
     },
     "Dorama Noturno": {
      "A": 7,
      "B": 8
     },
     "Empresário Inteligente IA": {
-     "B": 2,
-     "A": 1
+     "B": 6,
+     "A": 6
     },
     "Esporte Noturno": {
-     "A": 43,
+     "A": 48,
      "A_falhou": 2,
-     "B": 40
+     "B": 43
     },
     "Filme Noturno": {
      "A_falhou": 3,
-     "A": 13,
-     "B": 18
+     "A": 14,
+     "B": 22
     },
     "Game Noturno": {
      "A_falhou": 1,
@@ -1340,17 +1376,16 @@
     },
     "HistoriasEmFrames": {
      "A_falhou": 1,
-     "B": 33,
-     "A": 29
+     "B": 39,
+     "A": 38
     },
     "Imóvel em Foco": {
-     "B": 2,
-     "A": 6
+     "B": 5,
+     "A": 14
     },
     "Inovare": {
-     "A_falhou": 3,
-     "A": 26,
-     "B": 26
+     "A": 87,
+     "B": 77
     },
     "Inovare Manhwa eng": {
      "B": 1,
@@ -1361,14 +1396,14 @@
      "A": 10
     },
     "Lei e Lucro": {
-     "B": 3,
-     "A": 1
+     "B": 8,
+     "A": 6
     },
     "Manhwa Noturno": {
-     "A": 3
+     "A": 6
     },
     "ManhwaReact-ia": {
-     "B": 7,
+     "B": 8,
      "A": 3
     },
     "MundoQueNaoExiste": {
@@ -1376,96 +1411,85 @@
      "B": 2
     },
     "Vendas que Escalam": {
-     "A": 2,
-     "B": 2
+     "A": 8,
+     "B": 10
     },
     "YouTube inovaremanhwaverseind": {
      "A": 1
     },
     "YouTube inovaremanhwaverseviet": {
-     "B": 4
+     "B": 4,
+     "A": 1
     },
     "inovaremanhwabr": {
-     "B": 32,
-     "A": 24
+     "B": 56,
+     "A": 56
     }
    },
    "canais_com_6_por_braco": [
-    "@CodigoInteligente-n7j",
-    "Animescomia",
-    "AssistIA Investimentos",
-    "Bicho Noturno",
-    "CartuchoReact",
-    "CenaReact",
-    "Curiosidades Noturnas",
-    "DicasFinanceirasDaIA",
-    "Dorama Noturno",
-    "Esporte Noturno",
-    "Filme Noturno",
-    "ForjaReact",
-    "Game Noturno",
-    "HistoriasEmFrames",
-    "Inovare",
-    "InventoReact",
-    "Manhwa Noturno",
-    "ManhwaReact-ia",
-    "inovaremanhwabr"
+    "Inovare"
    ],
    "n12_por_braco": true,
    "p_melhor_que_ref_500": {
-    "A_falhou": 0.134,
-    "B": 0.463
+    "A_falhou": 0.197,
+    "B": 0.224
    },
    "p_melhor_que_ref_pct65": {
-    "A_falhou": 0.833,
-    "B": 0.837
+    "A_falhou": 0.706,
+    "B": 0.722
    },
    "p_melhor_que_ref_ajustado": {
-    "A_falhou": 0.085,
-    "B": 0.761
+    "A_falhou": 0.001,
+    "B": 0.435
    },
    "decide_por": "ajustado+pct65",
    "medidos_por_canal_ajustado": {
     "@CodigoInteligente-n7j": {
-     "B": 15,
-     "A": 16
+     "B": 21,
+     "A": 21
     },
     "Anime Noturno": {
-     "A": 1
+     "B": 15,
+     "A": 21
     },
     "Animescomia": {
-     "A": 32,
-     "B": 25
+     "A": 34,
+     "B": 28
     },
     "AssistIA Investimentos": {
      "A_falhou": 4,
-     "A": 23,
-     "B": 32
+     "A": 37,
+     "B": 47
     },
     "Bicho Noturno": {
      "A_falhou": 1,
-     "A": 32,
-     "B": 39
+     "A": 35,
+     "B": 40
+    },
+    "Bilionário Noturno": {
+     "A": 8,
+     "B": 15
     },
     "CartuchoReact": {
      "B": 32,
-     "A": 24
+     "A": 25
     },
     "CenaReact": {
-     "A": 39,
+     "A": 64,
      "A_falhou": 1,
-     "B": 30
+     "B": 53
     },
     "Clínica Lucrativa IA": {
-     "A": 7
-    },
-    "Curiosidades Noturnas": {
-     "A": 24,
+     "A": 26,
      "B": 22
     },
+    "Curiosidades Noturnas": {
+     "A": 36,
+     "B": 33
+    },
     "DicasFinanceirasDaIA": {
-     "B": 40,
-     "A": 28
+     "B": 43,
+     "A": 33
     },
     "Dorama Noturno": {
      "A_falhou": 2,
@@ -1473,64 +1497,64 @@
      "B": 14
     },
     "Empresário Inteligente IA": {
-     "B": 4,
-     "A": 3
+     "B": 15,
+     "A": 16
     },
     "Esporte Noturno": {
-     "A": 43,
+     "A": 48,
      "A_falhou": 2,
-     "B": 41
+     "B": 45
     },
     "Filme Noturno": {
-     "A": 25,
+     "A": 32,
      "A_falhou": 3,
-     "B": 27
+     "B": 41
     },
     "ForjaReact": {
-     "A": 11,
-     "B": 9
+     "A": 22,
+     "B": 14
     },
     "Game Noturno": {
      "A_falhou": 5,
      "A": 14,
-     "B": 13
+     "B": 14
     },
     "HistoriasEmFrames": {
-     "A": 35,
-     "B": 37,
+     "A": 61,
+     "B": 53,
      "A_falhou": 1
     },
     "Imóvel em Foco": {
-     "B": 2,
-     "A": 6
+     "B": 20,
+     "A": 28
     },
     "Inovare": {
      "A_falhou": 7,
-     "A": 63,
-     "B": 68
+     "A": 127,
+     "B": 123
     },
     "Inovare Manhwa eng": {
      "B": 1,
      "A": 2
     },
     "Inovaremanhwaversethai": {
-     "A": 3,
-     "B": 4
+     "A": 4,
+     "B": 5
     },
     "InventoReact": {
      "B": 18,
      "A": 12
     },
     "Lei e Lucro": {
-     "B": 3,
-     "A": 2
+     "B": 16,
+     "A": 11
     },
     "Manhwa Noturno": {
-     "A": 8,
+     "A": 11,
      "B": 7
     },
     "ManhwaReact-ia": {
-     "B": 20,
+     "B": 21,
      "A": 13
     },
     "MundoQueNaoExiste": {
@@ -1539,143 +1563,148 @@
      "B": 2
     },
     "Vendas que Escalam": {
-     "A": 2,
-     "B": 5
+     "A": 15,
+     "B": 19
     },
     "YouTube inovaremanhwaverseind": {
      "A": 9,
      "B": 5
     },
     "YouTube inovaremanhwaverseviet": {
-     "A": 2,
+     "A": 3,
      "B": 6
     },
     "inovare manhwa verse ru": {
      "A_falhou": 1
     },
     "inovaremanhwabr": {
-     "B": 34,
-     "A": 26
+     "B": 58,
+     "A": 59
     },
     "inovaremanhwaverseita": {
      "A": 3,
      "B": 1
     }
    },
-   "sugestao": "",
+   "sugestao": "; ['A_falhou'] pior que A",
    "nota": "braço 'A_falhou' = sorteado B mas falhou: não é sorteio, compare só os braços sorteados."
   },
   "curto": {
-   "valor_atual": "ab",
+   "valor_atual": "B",
    "bracos_sorteados": [
     "A",
     "B"
    ],
    "referencia": "A",
-   "estado": "PRONTO PARA DECIDIR (D3+D16)",
+   "estado": "sem teste agora (valor fixo 'B')",
    "por_braco": {
     "A": {
-     "n_total": 829,
-     "n_medidos": 555,
-     "n_elegiveis": 333,
-     "pct_elegivel": 0.6,
-     "chega_500": 0.679,
-     "chega_1500": 0.243,
-     "pct_media": 57.7,
-     "pct_ge65": 0.316,
-     "log_views_rel": 1.159,
-     "n_ajustados": 555,
-     "n_noite": 98,
-     "acima_grupo": 0.517,
-     "log_rz": 0.051
+     "n_total": 956,
+     "n_medidos": 821,
+     "n_elegiveis": 461,
+     "pct_elegivel": 0.562,
+     "chega_500": 0.616,
+     "chega_1500": 0.213,
+     "pct_media": 58.0,
+     "pct_ge65": 0.302,
+     "log_views_rel": 1.387,
+     "n_ajustados": 821,
+     "n_noite": 201,
+     "acima_grupo": 0.53,
+     "log_rz": 0.029
     },
     "B": {
-     "n_total": 779,
-     "n_medidos": 531,
-     "n_elegiveis": 322,
-     "pct_elegivel": 0.606,
-     "chega_500": 0.705,
-     "chega_1500": 0.264,
-     "pct_media": 66.1,
-     "pct_ge65": 0.379,
-     "log_views_rel": 1.352,
-     "n_ajustados": 531,
-     "n_noite": 103,
-     "acima_grupo": 0.507,
-     "log_rz": 0.048
+     "n_total": 902,
+     "n_medidos": 773,
+     "n_elegiveis": 454,
+     "pct_elegivel": 0.587,
+     "chega_500": 0.65,
+     "chega_1500": 0.227,
+     "pct_media": 63.7,
+     "pct_ge65": 0.355,
+     "log_views_rel": 1.463,
+     "n_ajustados": 773,
+     "n_noite": 185,
+     "acima_grupo": 0.502,
+     "log_rz": 0.054
     }
    },
    "elegiveis_por_canal": {
     "@CodigoInteligente-n7j": {
-     "A": 14,
-     "B": 16
+     "A": 15,
+     "B": 17
     },
     "Anime Noturno": {
-     "B": 1
+     "B": 8,
+     "A": 11
     },
     "Animescomia": {
-     "A": 7,
+     "A": 9,
      "B": 16
     },
     "AssistIA Investimentos": {
-     "A": 6,
-     "B": 8
+     "A": 9,
+     "B": 11
     },
     "Bicho Noturno": {
      "B": 19,
-     "A": 21
+     "A": 23
+    },
+    "Bilionário Noturno": {
+     "A": 6,
+     "B": 2
     },
     "CartuchoReact": {
-     "B": 8,
+     "B": 9,
      "A": 8
     },
     "CenaReact": {
-     "A": 24,
-     "B": 34
+     "A": 28,
+     "B": 43
     },
     "Clínica Lucrativa IA": {
-     "B": 3,
-     "A": 3
+     "B": 13,
+     "A": 6
     },
     "Curiosidades Noturnas": {
-     "A": 9,
-     "B": 9
+     "A": 12,
+     "B": 11
     },
     "DicasFinanceirasDaIA": {
-     "B": 27,
-     "A": 34
+     "B": 30,
+     "A": 39
     },
     "Dorama Noturno": {
      "A": 8,
      "B": 7
     },
     "Empresário Inteligente IA": {
-     "A": 2,
-     "B": 1
+     "A": 6,
+     "B": 4
     },
     "Esporte Noturno": {
-     "B": 43,
-     "A": 42
+     "B": 47,
+     "A": 46
     },
     "Filme Noturno": {
-     "B": 14,
-     "A": 20
+     "B": 16,
+     "A": 23
     },
     "Game Noturno": {
      "A": 5,
      "B": 7
     },
     "HistoriasEmFrames": {
-     "A": 34,
-     "B": 28
+     "A": 41,
+     "B": 36
     },
     "Imóvel em Foco": {
-     "A": 6,
-     "B": 2
+     "A": 12,
+     "B": 6
     },
     "Inovare": {
-     "A": 27,
-     "B": 28
+     "A": 66,
+     "B": 63
     },
     "Inovare Manhwa eng": {
      "A": 2
@@ -1685,141 +1714,156 @@
      "B": 13
     },
     "Lei e Lucro": {
-     "A": 3,
-     "B": 1
+     "A": 8,
+     "B": 5
     },
     "Manhwa Noturno": {
-     "B": 3
+     "B": 5,
+     "A": 1
     },
     "ManhwaReact-ia": {
      "A": 5,
-     "B": 5
+     "B": 6
     },
     "MundoQueNaoExiste": {
      "A": 4
     },
     "Vendas que Escalam": {
-     "B": 2,
-     "A": 2
+     "B": 10,
+     "A": 4
     },
     "YouTube inovaremanhwaverseind": {
      "A": 1
     },
     "YouTube inovaremanhwaverseviet": {
-     "A": 4
+     "A": 4,
+     "B": 1
     },
     "inovaremanhwabr": {
-     "B": 27,
-     "A": 29
+     "B": 49,
+     "A": 46
     }
    },
    "canais_com_6_por_braco": [
     "@CodigoInteligente-n7j",
+    "Anime Noturno",
     "Animescomia",
     "AssistIA Investimentos",
     "Bicho Noturno",
+    "Bilionário Noturno",
     "CartuchoReact",
     "CenaReact",
+    "Clínica Lucrativa IA",
     "Curiosidades Noturnas",
     "DicasFinanceirasDaIA",
     "Dorama Noturno",
+    "Empresário Inteligente IA",
     "Esporte Noturno",
     "Filme Noturno",
     "ForjaReact",
     "Game Noturno",
     "HistoriasEmFrames",
+    "Imóvel em Foco",
     "Inovare",
     "InventoReact",
+    "Lei e Lucro",
+    "Manhwa Noturno",
     "ManhwaReact-ia",
+    "Vendas que Escalam",
     "YouTube inovaremanhwaverseind",
     "inovaremanhwabr"
    ],
    "n12_por_braco": true,
    "p_melhor_que_ref_500": {
-    "B": 0.767
+    "B": 0.852
    },
    "p_melhor_que_ref_pct65": {
     "B": 0.952
    },
    "p_melhor_que_ref_ajustado": {
-    "B": 0.365
+    "B": 0.133
    },
    "decide_por": "ajustado+pct65",
    "medidos_por_canal_ajustado": {
     "@CodigoInteligente-n7j": {
-     "A": 15,
-     "B": 16
+     "A": 21,
+     "B": 21
     },
     "Anime Noturno": {
-     "B": 1
+     "B": 11,
+     "A": 15
     },
     "Animescomia": {
-     "A": 27,
-     "B": 27
+     "A": 30,
+     "B": 29
     },
     "AssistIA Investimentos": {
-     "A": 32,
-     "B": 24
+     "A": 51,
+     "B": 34
     },
     "Bicho Noturno": {
-     "A": 34,
-     "B": 37
+     "A": 37,
+     "B": 38
+    },
+    "Bilionário Noturno": {
+     "A": 12,
+     "B": 8
     },
     "CartuchoReact": {
-     "B": 25,
+     "B": 26,
      "A": 31
     },
     "CenaReact": {
-     "B": 36,
-     "A": 25
+     "B": 58,
+     "A": 50
     },
     "Clínica Lucrativa IA": {
-     "B": 4,
-     "A": 3
+     "B": 23,
+     "A": 17
     },
     "Curiosidades Noturnas": {
-     "B": 25,
-     "A": 19
+     "B": 39,
+     "A": 28
     },
     "DicasFinanceirasDaIA": {
-     "B": 28,
-     "A": 40
+     "B": 31,
+     "A": 45
     },
     "Dorama Noturno": {
      "A": 17,
      "B": 16
     },
     "Empresário Inteligente IA": {
-     "A": 2,
-     "B": 5
+     "A": 13,
+     "B": 14
     },
     "Esporte Noturno": {
-     "B": 44,
-     "A": 42
+     "B": 49,
+     "A": 46
     },
     "Filme Noturno": {
-     "B": 23,
-     "A": 32
+     "B": 30,
+     "A": 42
     },
     "ForjaReact": {
-     "A": 11,
-     "B": 9
+     "A": 19,
+     "B": 17
     },
     "Game Noturno": {
      "A": 15,
-     "B": 14
+     "B": 15
     },
     "HistoriasEmFrames": {
-     "B": 33,
-     "A": 38
+     "B": 48,
+     "A": 56
     },
     "Imóvel em Foco": {
-     "A": 6,
-     "B": 2
+     "A": 30,
+     "B": 14
     },
     "Inovare": {
-     "A": 68,
-     "B": 70
+     "A": 113,
+     "B": 109
     },
     "Inovare Manhwa eng": {
      "A": 2,
@@ -1827,31 +1871,31 @@
     },
     "Inovaremanhwaversethai": {
      "B": 4,
-     "A": 3
+     "A": 4
     },
     "InventoReact": {
      "A": 16,
      "B": 14
     },
     "Lei e Lucro": {
-     "A": 4,
-     "B": 1
+     "A": 13,
+     "B": 13
     },
     "Manhwa Noturno": {
-     "A": 5,
-     "B": 10
+     "A": 6,
+     "B": 12
     },
     "ManhwaReact-ia": {
      "A": 13,
-     "B": 20
+     "B": 21
     },
     "MundoQueNaoExiste": {
      "A": 4,
      "B": 2
     },
     "Vendas que Escalam": {
-     "B": 3,
-     "A": 4
+     "B": 16,
+     "A": 10
     },
     "YouTube inovaremanhwaverseind": {
      "B": 6,
@@ -1859,14 +1903,14 @@
     },
     "YouTube inovaremanhwaverseviet": {
      "A": 6,
-     "B": 1
+     "B": 2
     },
     "inovare manhwa verse ru": {
      "A": 1
     },
     "inovaremanhwabr": {
-     "B": 29,
-     "A": 31
+     "B": 51,
+     "A": 49
     },
     "inovaremanhwaverseita": {
      "A": 2,
@@ -1877,116 +1921,121 @@
    "nota": ""
   },
   "fala_rapida": {
-   "valor_atual": "ab",
+   "valor_atual": "A",
    "bracos_sorteados": [
     "A",
     "B"
    ],
    "referencia": "A",
-   "estado": "dados suficientes, sem diferença clara ainda",
+   "estado": "sem teste agora (valor fixo 'A')",
    "por_braco": {
     "A": {
-     "n_total": 777,
-     "n_medidos": 532,
-     "n_elegiveis": 323,
-     "pct_elegivel": 0.607,
-     "chega_500": 0.666,
-     "chega_1500": 0.251,
-     "pct_media": 60.8,
-     "pct_ge65": 0.344,
-     "log_views_rel": 1.193,
-     "n_ajustados": 532,
-     "n_noite": 94,
-     "acima_grupo": 0.515,
-     "log_rz": 0.036
+     "n_total": 1004,
+     "n_medidos": 834,
+     "n_elegiveis": 488,
+     "pct_elegivel": 0.585,
+     "chega_500": 0.621,
+     "chega_1500": 0.215,
+     "pct_media": 59.4,
+     "pct_ge65": 0.322,
+     "log_views_rel": 1.379,
+     "n_ajustados": 834,
+     "n_noite": 196,
+     "acima_grupo": 0.525,
+     "log_rz": 0.056
     },
     "B": {
-     "n_total": 817,
-     "n_medidos": 540,
-     "n_elegiveis": 324,
-     "pct_elegivel": 0.6,
-     "chega_500": 0.713,
-     "chega_1500": 0.256,
-     "pct_media": 62.6,
-     "pct_ge65": 0.344,
-     "log_views_rel": 1.27,
-     "n_ajustados": 540,
-     "n_noite": 102,
-     "acima_grupo": 0.504,
-     "log_rz": 0.047
+     "n_total": 1034,
+     "n_medidos": 851,
+     "n_elegiveis": 494,
+     "pct_elegivel": 0.58,
+     "chega_500": 0.628,
+     "chega_1500": 0.202,
+     "pct_media": 61.1,
+     "pct_ge65": 0.314,
+     "log_views_rel": 1.437,
+     "n_ajustados": 851,
+     "n_noite": 212,
+     "acima_grupo": 0.515,
+     "log_rz": 0.061
     }
    },
    "elegiveis_por_canal": {
     "@CodigoInteligente-n7j": {
-     "A": 17,
-     "B": 13
+     "A": 18,
+     "B": 14
     },
     "Anime Noturno": {
-     "B": 1
+     "A": 10,
+     "B": 17
     },
     "Animescomia": {
-     "A": 15,
-     "B": 8
+     "A": 16,
+     "B": 9
     },
     "AssistIA Investimentos": {
-     "A": 4,
-     "B": 10
+     "A": 7,
+     "B": 13
     },
     "Bicho Noturno": {
      "B": 22,
-     "A": 18
+     "A": 20
+    },
+    "Bilionário Noturno": {
+     "A": 2,
+     "B": 6
     },
     "CartuchoReact": {
-     "B": 5,
+     "B": 6,
      "A": 11
     },
     "CenaReact": {
-     "B": 29,
-     "A": 29
+     "B": 35,
+     "A": 36
     },
     "Clínica Lucrativa IA": {
-     "B": 3,
-     "A": 3
+     "B": 10,
+     "A": 13
     },
     "Curiosidades Noturnas": {
-     "B": 9,
-     "A": 9
+     "B": 12,
+     "A": 11
     },
     "DicasFinanceirasDaIA": {
-     "B": 33,
-     "A": 28
+     "B": 38,
+     "A": 31
     },
     "Dorama Noturno": {
      "A": 3,
      "B": 12
     },
     "Empresário Inteligente IA": {
-     "B": 1,
-     "A": 2
+     "B": 5,
+     "A": 7
     },
     "Esporte Noturno": {
-     "B": 42,
-     "A": 40
+     "B": 45,
+     "A": 45
     },
     "Filme Noturno": {
-     "A": 18,
-     "B": 16
+     "A": 19,
+     "B": 20
     },
     "Game Noturno": {
      "A": 6,
      "B": 6
     },
     "HistoriasEmFrames": {
-     "B": 35,
-     "A": 27
+     "B": 38,
+     "A": 39
     },
     "Imóvel em Foco": {
-     "A": 5,
-     "B": 3
+     "A": 10,
+     "B": 9
     },
     "Inovare": {
-     "A": 26,
-     "B": 24
+     "A": 77,
+     "B": 85
     },
     "Inovare Manhwa eng": {
      "B": 2
@@ -1996,15 +2045,15 @@
      "A": 17
     },
     "Lei e Lucro": {
-     "B": 2,
-     "A": 2
+     "B": 5,
+     "A": 9
     },
     "Manhwa Noturno": {
-     "A": 2,
-     "B": 1
+     "A": 3,
+     "B": 3
     },
     "ManhwaReact-ia": {
-     "B": 3,
+     "B": 4,
      "A": 7
     },
     "MundoQueNaoExiste": {
@@ -2012,152 +2061,164 @@
      "B": 1
     },
     "Vendas que Escalam": {
-     "A": 2,
-     "B": 2
+     "A": 8,
+     "B": 10
     },
     "YouTube inovaremanhwaverseind": {
      "B": 1
     },
     "YouTube inovaremanhwaverseviet": {
-     "B": 2,
+     "B": 3,
      "A": 2
     },
     "inovaremanhwabr": {
-     "B": 29,
-     "A": 27
+     "B": 54,
+     "A": 58
     }
    },
    "canais_com_6_por_braco": [
     "@CodigoInteligente-n7j",
+    "Anime Noturno",
     "Animescomia",
     "AssistIA Investimentos",
     "Bicho Noturno",
+    "Bilionário Noturno",
     "CartuchoReact",
     "CenaReact",
+    "Clínica Lucrativa IA",
     "Curiosidades Noturnas",
     "DicasFinanceirasDaIA",
     "Dorama Noturno",
+    "Empresário Inteligente IA",
     "Esporte Noturno",
     "Filme Noturno",
     "ForjaReact",
     "Game Noturno",
     "HistoriasEmFrames",
+    "Imóvel em Foco",
     "Inovare",
     "InventoReact",
+    "Lei e Lucro",
     "Manhwa Noturno",
     "ManhwaReact-ia",
+    "Vendas que Escalam",
     "YouTube inovaremanhwaverseind",
     "inovaremanhwabr"
    ],
    "n12_por_braco": true,
    "p_melhor_que_ref_500": {
-    "B": 0.901
+    "B": 0.579
    },
    "p_melhor_que_ref_pct65": {
-    "B": 0.492
+    "B": 0.404
    },
    "p_melhor_que_ref_ajustado": {
-    "B": 0.349
+    "B": 0.338
    },
    "decide_por": "ajustado+pct65",
    "medidos_por_canal_ajustado": {
     "@CodigoInteligente-n7j": {
-     "A": 17,
-     "B": 14
+     "A": 22,
+     "B": 20
     },
     "Anime Noturno": {
-     "B": 1
+     "A": 14,
+     "B": 22
     },
     "Animescomia": {
-     "A": 28,
-     "B": 26
+     "A": 31,
+     "B": 28
     },
     "AssistIA Investimentos": {
-     "B": 30,
-     "A": 26
+     "B": 47,
+     "A": 38
     },
     "Bicho Noturno": {
-     "B": 41,
-     "A": 30
+     "B": 43,
+     "A": 32
+    },
+    "Bilionário Noturno": {
+     "A": 9,
+     "B": 14
     },
     "CartuchoReact": {
-     "B": 22,
+     "B": 23,
      "A": 34
     },
     "CenaReact": {
-     "B": 32,
-     "A": 29
+     "B": 57,
+     "A": 52
     },
     "Clínica Lucrativa IA": {
-     "B": 3,
-     "A": 4
+     "B": 21,
+     "A": 27
     },
     "Curiosidades Noturnas": {
-     "A": 20,
-     "B": 24
+     "A": 32,
+     "B": 35
     },
     "DicasFinanceirasDaIA": {
-     "B": 34,
-     "A": 34
+     "B": 39,
+     "A": 37
     },
     "Dorama Noturno": {
      "B": 22,
      "A": 10
     },
     "Empresário Inteligente IA": {
-     "B": 4,
-     "A": 3
+     "B": 15,
+     "A": 16
     },
     "Esporte Noturno": {
-     "B": 42,
-     "A": 41
+     "B": 46,
+     "A": 46
     },
     "Filme Noturno": {
-     "A": 28,
-     "B": 27
+     "A": 38,
+     "B": 38
     },
     "ForjaReact": {
-     "A": 10,
-     "B": 10
+     "A": 19,
+     "B": 17
     },
     "Game Noturno": {
-     "A": 12,
+     "A": 13,
      "B": 17
     },
     "HistoriasEmFrames": {
-     "B": 39,
-     "A": 32
+     "B": 54,
+     "A": 59
     },
     "Imóvel em Foco": {
-     "A": 5,
-     "B": 3
+     "A": 22,
+     "B": 26
     },
     "Inovare": {
-     "A": 69,
-     "B": 60
+     "A": 124,
+     "B": 124
     },
     "Inovare Manhwa eng": {
      "B": 2,
      "A": 1
     },
     "Inovaremanhwaversethai": {
-     "A": 3,
-     "B": 4
+     "A": 4,
+     "B": 5
     },
     "InventoReact": {
      "B": 10,
      "A": 20
     },
     "Lei e Lucro": {
-     "B": 3,
-     "A": 2
+     "B": 11,
+     "A": 16
     },
     "Manhwa Noturno": {
-     "A": 7,
-     "B": 8
+     "A": 8,
+     "B": 10
     },
     "ManhwaReact-ia": {
-     "B": 14,
+     "B": 15,
      "A": 19
     },
     "MundoQueNaoExiste": {
@@ -2165,20 +2226,20 @@
      "B": 2
     },
     "Vendas que Escalam": {
-     "A": 4,
-     "B": 3
+     "A": 15,
+     "B": 19
     },
     "YouTube inovaremanhwaverseind": {
      "B": 6,
      "A": 7
     },
     "YouTube inovaremanhwaverseviet": {
-     "B": 3,
+     "B": 4,
      "A": 4
     },
     "inovaremanhwabr": {
-     "B": 32,
-     "A": 28
+     "B": 57,
+     "A": 60
     },
     "inovaremanhwaverseita": {
      "B": 2,
@@ -2189,116 +2250,121 @@
    "nota": ""
   },
   "saudacao": {
-   "valor_atual": "ab",
+   "valor_atual": "A",
    "bracos_sorteados": [
     "A",
     "B"
    ],
    "referencia": "A",
-   "estado": "dados suficientes, sem diferença clara ainda",
+   "estado": "sem teste agora (valor fixo 'A')",
    "por_braco": {
     "A": {
-     "n_total": 747,
-     "n_medidos": 482,
-     "n_elegiveis": 299,
-     "pct_elegivel": 0.62,
-     "chega_500": 0.682,
-     "chega_1500": 0.241,
-     "pct_media": 62.2,
-     "pct_ge65": 0.365,
-     "log_views_rel": 1.227,
-     "n_ajustados": 482,
-     "n_noite": 83,
-     "acima_grupo": 0.504,
-     "log_rz": 0.056
+     "n_total": 973,
+     "n_medidos": 793,
+     "n_elegiveis": 474,
+     "pct_elegivel": 0.598,
+     "chega_500": 0.629,
+     "chega_1500": 0.211,
+     "pct_media": 61.4,
+     "pct_ge65": 0.35,
+     "log_views_rel": 1.457,
+     "n_ajustados": 793,
+     "n_noite": 185,
+     "acima_grupo": 0.54,
+     "log_rz": 0.131
     },
     "B": {
-     "n_total": 762,
-     "n_medidos": 505,
-     "n_elegiveis": 310,
-     "pct_elegivel": 0.614,
-     "chega_500": 0.7,
-     "chega_1500": 0.281,
-     "pct_media": 62.0,
-     "pct_ge65": 0.333,
-     "log_views_rel": 1.238,
-     "n_ajustados": 505,
-     "n_noite": 93,
-     "acima_grupo": 0.535,
-     "log_rz": 0.071
+     "n_total": 980,
+     "n_medidos": 807,
+     "n_elegiveis": 472,
+     "pct_elegivel": 0.585,
+     "chega_500": 0.625,
+     "chega_1500": 0.214,
+     "pct_media": 59.4,
+     "pct_ge65": 0.289,
+     "log_views_rel": 1.411,
+     "n_ajustados": 807,
+     "n_noite": 203,
+     "acima_grupo": 0.517,
+     "log_rz": 0.025
     }
    },
    "elegiveis_por_canal": {
     "@CodigoInteligente-n7j": {
-     "A": 14,
-     "B": 16
+     "A": 15,
+     "B": 17
     },
     "Anime Noturno": {
-     "A": 1
+     "A": 14,
+     "B": 13
     },
     "Animescomia": {
-     "B": 7,
-     "A": 14
+     "B": 8,
+     "A": 15
     },
     "AssistIA Investimentos": {
-     "A": 8,
-     "B": 5
+     "B": 7,
+     "A": 12
     },
     "Bicho Noturno": {
-     "B": 22,
-     "A": 16
+     "B": 23,
+     "A": 17
+    },
+    "Bilionário Noturno": {
+     "B": 5,
+     "A": 3
     },
     "CartuchoReact": {
-     "B": 10,
+     "B": 11,
      "A": 6
     },
     "CenaReact": {
-     "A": 28,
-     "B": 29
+     "A": 35,
+     "B": 35
     },
     "Clínica Lucrativa IA": {
-     "A": 3,
-     "B": 3
+     "A": 12,
+     "B": 11
     },
     "Curiosidades Noturnas": {
-     "B": 7,
-     "A": 11
+     "B": 10,
+     "A": 13
     },
     "DicasFinanceirasDaIA": {
-     "A": 29,
-     "B": 32
+     "A": 34,
+     "B": 35
     },
     "Dorama Noturno": {
      "A": 9,
      "B": 4
     },
     "Empresário Inteligente IA": {
-     "B": 1,
-     "A": 2
+     "B": 6,
+     "A": 6
     },
     "Esporte Noturno": {
-     "B": 38,
-     "A": 37
+     "B": 41,
+     "A": 42
     },
     "Filme Noturno": {
-     "A": 16,
-     "B": 14
+     "A": 18,
+     "B": 17
     },
     "Game Noturno": {
      "A": 5,
      "B": 6
     },
     "HistoriasEmFrames": {
-     "B": 27,
-     "A": 30
+     "B": 34,
+     "A": 38
     },
     "Imóvel em Foco": {
-     "A": 4,
-     "B": 4
+     "A": 10,
+     "B": 9
     },
     "Inovare": {
-     "A": 21,
-     "B": 25
+     "A": 80,
+     "B": 80
     },
     "Inovare Manhwa eng": {
      "A": 2
@@ -2308,14 +2374,15 @@
      "B": 14
     },
     "Lei e Lucro": {
-     "B": 4
+     "B": 8,
+     "A": 6
     },
     "Manhwa Noturno": {
-     "B": 2,
-     "A": 1
+     "B": 3,
+     "A": 3
     },
     "ManhwaReact-ia": {
-     "B": 7,
+     "B": 8,
      "A": 2
     },
     "MundoQueNaoExiste": {
@@ -2323,150 +2390,163 @@
      "B": 1
     },
     "Vendas que Escalam": {
-     "B": 2,
-     "A": 2
+     "B": 9,
+     "A": 9
     },
     "YouTube inovaremanhwaverseind": {
      "A": 1
     },
     "YouTube inovaremanhwaverseviet": {
-     "A": 2,
+     "A": 3,
      "B": 2
     },
     "inovaremanhwabr": {
-     "B": 28,
-     "A": 24
+     "B": 55,
+     "A": 53
     }
    },
    "canais_com_6_por_braco": [
     "@CodigoInteligente-n7j",
+    "Anime Noturno",
     "Animescomia",
     "AssistIA Investimentos",
     "Bicho Noturno",
+    "Bilionário Noturno",
     "CartuchoReact",
     "CenaReact",
+    "Clínica Lucrativa IA",
     "Curiosidades Noturnas",
     "DicasFinanceirasDaIA",
     "Dorama Noturno",
+    "Empresário Inteligente IA",
     "Esporte Noturno",
     "Filme Noturno",
     "ForjaReact",
     "Game Noturno",
     "HistoriasEmFrames",
+    "Imóvel em Foco",
     "Inovare",
     "InventoReact",
+    "Lei e Lucro",
     "Manhwa Noturno",
     "ManhwaReact-ia",
+    "Vendas que Escalam",
     "inovaremanhwabr"
    ],
    "n12_por_braco": true,
    "p_melhor_que_ref_500": {
-    "B": 0.681
+    "B": 0.458
    },
    "p_melhor_que_ref_pct65": {
-    "B": 0.207
+    "B": 0.022
    },
    "p_melhor_que_ref_ajustado": {
-    "B": 0.826
+    "B": 0.182
    },
    "decide_por": "ajustado+pct65",
    "medidos_por_canal_ajustado": {
     "@CodigoInteligente-n7j": {
-     "A": 15,
-     "B": 16
+     "A": 20,
+     "B": 22
     },
     "Anime Noturno": {
-     "A": 1
+     "A": 20,
+     "B": 16
     },
     "Animescomia": {
-     "B": 26,
-     "A": 24
+     "B": 30,
+     "A": 25
     },
     "AssistIA Investimentos": {
-     "A": 26,
-     "B": 23
+     "A": 45,
+     "B": 33
     },
     "Bicho Noturno": {
-     "A": 29,
-     "B": 35
+     "A": 30,
+     "B": 38
+    },
+    "Bilionário Noturno": {
+     "B": 12,
+     "A": 11
     },
     "CartuchoReact": {
-     "B": 29,
+     "B": 30,
      "A": 27
     },
     "CenaReact": {
-     "A": 29,
-     "B": 30
+     "A": 49,
+     "B": 58
     },
     "Clínica Lucrativa IA": {
-     "A": 4,
-     "B": 3
+     "A": 23,
+     "B": 25
     },
     "Curiosidades Noturnas": {
-     "A": 24,
-     "B": 20
+     "A": 38,
+     "B": 29
     },
     "DicasFinanceirasDaIA": {
-     "A": 33,
-     "B": 35
+     "A": 38,
+     "B": 38
     },
     "Dorama Noturno": {
      "A": 13,
      "B": 8
     },
     "Empresário Inteligente IA": {
-     "B": 3,
-     "A": 4
+     "B": 17,
+     "A": 14
     },
     "Esporte Noturno": {
-     "B": 38,
-     "A": 38
+     "B": 41,
+     "A": 44
     },
     "Filme Noturno": {
-     "A": 25,
-     "B": 24
+     "A": 34,
+     "B": 36
     },
     "ForjaReact": {
-     "A": 10,
-     "B": 10
+     "A": 20,
+     "B": 16
     },
     "Game Noturno": {
      "A": 11,
-     "B": 13
+     "B": 14
     },
     "HistoriasEmFrames": {
-     "B": 33,
-     "A": 31
+     "B": 52,
+     "A": 54
     },
     "Imóvel em Foco": {
-     "A": 4,
-     "B": 4
+     "A": 23,
+     "B": 25
     },
     "Inovare": {
-     "B": 66,
-     "A": 58
+     "B": 123,
+     "A": 120
     },
     "Inovare Manhwa eng": {
      "A": 2,
      "B": 1
     },
     "Inovaremanhwaversethai": {
-     "A": 5,
-     "B": 1
+     "A": 6,
+     "B": 2
     },
     "InventoReact": {
      "A": 8,
      "B": 15
     },
     "Lei e Lucro": {
-     "B": 5
+     "B": 13,
+     "A": 14
     },
     "Manhwa Noturno": {
-     "A": 9,
-     "B": 6
+     "A": 11,
+     "B": 7
     },
     "ManhwaReact-ia": {
-     "B": 16,
+     "B": 17,
      "A": 11
     },
     "MundoQueNaoExiste": {
@@ -2474,139 +2554,144 @@
      "B": 3
     },
     "Vendas que Escalam": {
-     "B": 4,
-     "A": 3
+     "B": 20,
+     "A": 14
     },
     "YouTube inovaremanhwaverseind": {
      "A": 7,
      "B": 2
     },
     "YouTube inovaremanhwaverseviet": {
-     "A": 3,
+     "A": 4,
      "B": 3
     },
     "inovaremanhwabr": {
-     "B": 30,
-     "A": 25
+     "B": 58,
+     "A": 54
     },
     "inovaremanhwaverseita": {
      "B": 3
     }
    },
-   "sugestao": "",
+   "sugestao": "; ['B'] pior que A",
    "nota": ""
   },
   "ninguem_esperava": {
-   "valor_atual": "ab",
+   "valor_atual": "A",
    "bracos_sorteados": [
     "A",
     "B"
    ],
    "referencia": "A",
-   "estado": "PRONTO PARA DECIDIR (D3+D16)",
+   "estado": "sem teste agora (valor fixo 'A')",
    "por_braco": {
     "A": {
-     "n_total": 746,
-     "n_medidos": 493,
-     "n_elegiveis": 307,
-     "pct_elegivel": 0.623,
-     "chega_500": 0.707,
-     "chega_1500": 0.277,
-     "pct_media": 64.7,
-     "pct_ge65": 0.39,
-     "log_views_rel": 1.353,
-     "n_ajustados": 493,
-     "n_noite": 89,
-     "acima_grupo": 0.529,
-     "log_rz": 0.108
+     "n_total": 881,
+     "n_medidos": 744,
+     "n_elegiveis": 437,
+     "pct_elegivel": 0.587,
+     "chega_500": 0.654,
+     "chega_1500": 0.249,
+     "pct_media": 62.9,
+     "pct_ge65": 0.363,
+     "log_views_rel": 1.581,
+     "n_ajustados": 744,
+     "n_noite": 185,
+     "acima_grupo": 0.526,
+     "log_rz": 0.089
     },
     "B": {
-     "n_total": 763,
-     "n_medidos": 494,
-     "n_elegiveis": 302,
-     "pct_elegivel": 0.611,
-     "chega_500": 0.675,
-     "chega_1500": 0.245,
-     "pct_media": 59.5,
-     "pct_ge65": 0.307,
-     "log_views_rel": 1.11,
-     "n_ajustados": 494,
-     "n_noite": 87,
-     "acima_grupo": 0.51,
-     "log_rz": 0.019
+     "n_total": 878,
+     "n_medidos": 751,
+     "n_elegiveis": 437,
+     "pct_elegivel": 0.582,
+     "chega_500": 0.616,
+     "chega_1500": 0.197,
+     "pct_media": 59.0,
+     "pct_ge65": 0.294,
+     "log_views_rel": 1.34,
+     "n_ajustados": 751,
+     "n_noite": 176,
+     "acima_grupo": 0.527,
+     "log_rz": 0.054
     }
    },
    "elegiveis_por_canal": {
     "@CodigoInteligente-n7j": {
      "B": 16,
-     "A": 14
+     "A": 16
     },
     "Anime Noturno": {
-     "B": 1
+     "B": 8,
+     "A": 11
     },
     "Animescomia": {
-     "A": 10,
-     "B": 11
+     "A": 11,
+     "B": 12
     },
     "AssistIA Investimentos": {
-     "B": 4,
-     "A": 9
+     "B": 8,
+     "A": 11
     },
     "Bicho Noturno": {
-     "A": 21,
-     "B": 17
+     "A": 22,
+     "B": 18
+    },
+    "Bilionário Noturno": {
+     "B": 3,
+     "A": 5
     },
     "CartuchoReact": {
      "B": 11,
-     "A": 5
+     "A": 6
     },
     "CenaReact": {
-     "A": 24,
-     "B": 33
+     "A": 30,
+     "B": 40
     },
     "Clínica Lucrativa IA": {
-     "B": 2,
-     "A": 4
+     "B": 8,
+     "A": 11
     },
     "Curiosidades Noturnas": {
-     "A": 14,
+     "A": 19,
      "B": 4
     },
     "DicasFinanceirasDaIA": {
-     "B": 29,
-     "A": 32
+     "B": 33,
+     "A": 36
     },
     "Dorama Noturno": {
      "A": 6,
      "B": 7
     },
     "Empresário Inteligente IA": {
-     "A": 2,
-     "B": 1
+     "A": 5,
+     "B": 5
     },
     "Esporte Noturno": {
-     "A": 40,
-     "B": 35
+     "A": 43,
+     "B": 40
     },
     "Filme Noturno": {
-     "B": 20,
-     "A": 10
+     "B": 23,
+     "A": 12
     },
     "Game Noturno": {
      "A": 7,
      "B": 4
     },
     "HistoriasEmFrames": {
-     "A": 28,
-     "B": 29
+     "A": 38,
+     "B": 34
     },
     "Imóvel em Foco": {
-     "B": 6,
-     "A": 2
+     "B": 12,
+     "A": 6
     },
     "Inovare": {
-     "A": 24,
-     "B": 22
+     "A": 56,
+     "B": 69
     },
     "Inovare Manhwa eng": {
      "A": 2
@@ -2616,15 +2701,15 @@
      "B": 9
     },
     "Lei e Lucro": {
-     "B": 3,
-     "A": 1
+     "B": 8,
+     "A": 5
     },
     "Manhwa Noturno": {
      "B": 1,
-     "A": 2
+     "A": 5
     },
     "ManhwaReact-ia": {
-     "A": 5,
+     "A": 6,
      "B": 4
     },
     "MundoQueNaoExiste": {
@@ -2632,133 +2717,145 @@
      "B": 2
     },
     "Vendas que Escalam": {
-     "A": 1,
-     "B": 3
+     "A": 6,
+     "B": 8
     },
     "YouTube inovaremanhwaverseind": {
      "B": 1
     },
     "YouTube inovaremanhwaverseviet": {
      "A": 2,
-     "B": 2
+     "B": 3
     },
     "inovaremanhwabr": {
-     "B": 25,
-     "A": 27
+     "B": 46,
+     "A": 45
     }
    },
    "canais_com_6_por_braco": [
     "@CodigoInteligente-n7j",
+    "Anime Noturno",
     "Animescomia",
     "AssistIA Investimentos",
     "Bicho Noturno",
+    "Bilionário Noturno",
     "CartuchoReact",
     "CenaReact",
+    "Clínica Lucrativa IA",
     "Curiosidades Noturnas",
     "DicasFinanceirasDaIA",
     "Dorama Noturno",
+    "Empresário Inteligente IA",
     "Esporte Noturno",
     "Filme Noturno",
     "ForjaReact",
     "Game Noturno",
     "HistoriasEmFrames",
+    "Imóvel em Foco",
     "Inovare",
     "InventoReact",
+    "Lei e Lucro",
     "ManhwaReact-ia",
+    "Vendas que Escalam",
     "inovaremanhwabr"
    ],
    "n12_por_braco": true,
    "p_melhor_que_ref_500": {
-    "B": 0.203
+    "B": 0.117
    },
    "p_melhor_que_ref_pct65": {
     "B": 0.016
    },
    "p_melhor_que_ref_ajustado": {
-    "B": 0.272
+    "B": 0.532
    },
    "decide_por": "ajustado+pct65",
    "medidos_por_canal_ajustado": {
     "@CodigoInteligente-n7j": {
-     "B": 17,
-     "A": 14
+     "B": 20,
+     "A": 22
     },
     "Anime Noturno": {
-     "B": 1
+     "B": 10,
+     "A": 16
     },
     "Animescomia": {
-     "A": 25,
-     "B": 25
+     "A": 27,
+     "B": 28
     },
     "AssistIA Investimentos": {
-     "A": 23,
-     "B": 26
+     "A": 41,
+     "B": 37
     },
     "Bicho Noturno": {
-     "A": 33,
-     "B": 31
+     "A": 34,
+     "B": 34
+    },
+    "Bilionário Noturno": {
+     "B": 11,
+     "A": 9
     },
     "CartuchoReact": {
      "B": 37,
-     "A": 19
+     "A": 20
     },
     "CenaReact": {
-     "A": 26,
-     "B": 33
+     "A": 48,
+     "B": 58
     },
     "Clínica Lucrativa IA": {
-     "B": 3,
-     "A": 4
+     "B": 20,
+     "A": 20
     },
     "Curiosidades Noturnas": {
-     "B": 18,
-     "A": 26
+     "B": 28,
+     "A": 39
     },
     "DicasFinanceirasDaIA": {
-     "B": 34,
-     "A": 34
+     "B": 38,
+     "A": 38
     },
     "Dorama Noturno": {
      "B": 11,
      "A": 10
     },
     "Empresário Inteligente IA": {
-     "A": 4,
-     "B": 3
+     "A": 12,
+     "B": 15
     },
     "Esporte Noturno": {
-     "A": 41,
-     "B": 35
+     "A": 44,
+     "B": 41
     },
     "Filme Noturno": {
-     "B": 28,
-     "A": 21
+     "B": 35,
+     "A": 31
     },
     "ForjaReact": {
-     "B": 10,
-     "A": 10
+     "B": 17,
+     "A": 19
     },
     "Game Noturno": {
      "A": 12,
-     "B": 12
+     "B": 13
     },
     "HistoriasEmFrames": {
-     "B": 34,
-     "A": 30
+     "B": 47,
+     "A": 50
     },
     "Imóvel em Foco": {
-     "B": 6,
-     "A": 2
+     "B": 24,
+     "A": 20
     },
     "Inovare": {
-     "B": 51,
-     "A": 73
+     "B": 101,
+     "A": 107
     },
     "Inovare Manhwa eng": {
      "A": 3
     },
     "Inovaremanhwaversethai": {
-     "A": 4,
+     "A": 5,
      "B": 2
     },
     "InventoReact": {
@@ -2766,15 +2863,15 @@
      "B": 10
     },
     "Lei e Lucro": {
-     "B": 3,
-     "A": 2
+     "B": 16,
+     "A": 10
     },
     "Manhwa Noturno": {
      "B": 5,
-     "A": 10
+     "A": 13
     },
     "ManhwaReact-ia": {
-     "A": 15,
+     "A": 16,
      "B": 12
     },
     "MundoQueNaoExiste": {
@@ -2782,20 +2879,20 @@
      "B": 3
     },
     "Vendas que Escalam": {
-     "A": 4,
-     "B": 3
+     "A": 12,
+     "B": 14
     },
     "YouTube inovaremanhwaverseind": {
      "B": 7,
      "A": 2
     },
     "YouTube inovaremanhwaverseviet": {
-     "B": 4,
+     "B": 5,
      "A": 2
     },
     "inovaremanhwabr": {
-     "B": 28,
-     "A": 27
+     "B": 50,
+     "A": 45
     },
     "inovaremanhwaverseita": {
      "A": 1,
@@ -2814,83 +2911,224 @@
     "custo"
    ],
    "referencia": "fato",
-   "estado": "esperando dados",
+   "estado": "dados suficientes, sem diferença clara ainda",
    "por_braco": {
     "contraste": {
-     "n_total": 15,
-     "n_medidos": 0,
-     "n_elegiveis": 0,
-     "pct_elegivel": 0.0,
-     "chega_500": null,
-     "chega_1500": null,
-     "pct_media": null,
-     "pct_ge65": null,
-     "log_views_rel": null,
-     "n_ajustados": 0,
-     "n_noite": 0,
-     "acima_grupo": null,
-     "log_rz": null
+     "n_total": 96,
+     "n_medidos": 49,
+     "n_elegiveis": 29,
+     "pct_elegivel": 0.592,
+     "chega_500": 0.379,
+     "chega_1500": 0.069,
+     "pct_media": 49.8,
+     "pct_ge65": 0.207,
+     "log_views_rel": 0.854,
+     "n_ajustados": 49,
+     "n_noite": 16,
+     "acima_grupo": 0.388,
+     "log_rz": -0.314
     },
     "custo": {
-     "n_total": 19,
-     "n_medidos": 0,
-     "n_elegiveis": 0,
-     "pct_elegivel": 0.0,
-     "chega_500": null,
-     "chega_1500": null,
-     "pct_media": null,
-     "pct_ge65": null,
-     "log_views_rel": null,
-     "n_ajustados": 0,
-     "n_noite": 0,
-     "acima_grupo": null,
-     "log_rz": null
+     "n_total": 91,
+     "n_medidos": 59,
+     "n_elegiveis": 29,
+     "pct_elegivel": 0.492,
+     "chega_500": 0.517,
+     "chega_1500": 0.103,
+     "pct_media": 73.4,
+     "pct_ge65": 0.276,
+     "log_views_rel": 1.396,
+     "n_ajustados": 59,
+     "n_noite": 22,
+     "acima_grupo": 0.373,
+     "log_rz": -0.58
     },
     "fato": {
-     "n_total": 17,
-     "n_medidos": 0,
-     "n_elegiveis": 0,
-     "pct_elegivel": 0.0,
-     "chega_500": null,
-     "chega_1500": null,
-     "pct_media": null,
-     "pct_ge65": null,
-     "log_views_rel": null,
-     "n_ajustados": 0,
-     "n_noite": 0,
-     "acima_grupo": null,
-     "log_rz": null
+     "n_total": 102,
+     "n_medidos": 63,
+     "n_elegiveis": 34,
+     "pct_elegivel": 0.54,
+     "chega_500": 0.324,
+     "chega_1500": 0.029,
+     "pct_media": 55.8,
+     "pct_ge65": 0.206,
+     "log_views_rel": 1.409,
+     "n_ajustados": 63,
+     "n_noite": 18,
+     "acima_grupo": 0.429,
+     "log_rz": -0.137
     },
     "pergunta": {
-     "n_total": 14,
-     "n_medidos": 1,
-     "n_elegiveis": 1,
-     "pct_elegivel": 1.0,
-     "chega_500": 0.0,
-     "chega_1500": 0.0,
-     "pct_media": 57.1,
-     "pct_ge65": 0.0,
-     "log_views_rel": 0.0,
-     "n_ajustados": 1,
-     "n_noite": 0,
-     "acima_grupo": 0.0,
-     "log_rz": 0.0
+     "n_total": 91,
+     "n_medidos": 53,
+     "n_elegiveis": 29,
+     "pct_elegivel": 0.547,
+     "chega_500": 0.483,
+     "chega_1500": 0.069,
+     "pct_media": 52.1,
+     "pct_ge65": 0.241,
+     "log_views_rel": 1.069,
+     "n_ajustados": 53,
+     "n_noite": 21,
+     "acima_grupo": 0.415,
+     "log_rz": -0.303
     }
    },
    "elegiveis_por_canal": {
     "Anime Noturno": {
+     "fato": 5,
+     "pergunta": 4,
+     "contraste": 6,
+     "custo": 3
+    },
+    "Bilionário Noturno": {
+     "contraste": 1,
+     "custo": 4,
+     "fato": 1
+    },
+    "Clínica Lucrativa IA": {
+     "custo": 2,
+     "pergunta": 2,
+     "contraste": 2,
+     "fato": 1
+    },
+    "Empresário Inteligente IA": {
+     "custo": 1,
+     "contraste": 1,
+     "fato": 2,
      "pergunta": 1
+    },
+    "Imóvel em Foco": {
+     "fato": 3,
+     "contraste": 1,
+     "custo": 1
+    },
+    "Inovare": {
+     "custo": 9,
+     "pergunta": 9,
+     "fato": 11,
+     "contraste": 6
+    },
+    "Lei e Lucro": {
+     "contraste": 2,
+     "fato": 2,
+     "pergunta": 3
+    },
+    "Manhwa Noturno": {
+     "pergunta": 1
+    },
+    "Vendas que Escalam": {
+     "pergunta": 2,
+     "fato": 4
+    },
+    "inovaremanhwabr": {
+     "custo": 9,
+     "contraste": 10,
+     "fato": 5,
+     "pergunta": 7
     }
    },
-   "canais_com_6_por_braco": [],
-   "n12_por_braco": false,
-   "p_melhor_que_ref_500": {},
-   "p_melhor_que_ref_pct65": {},
-   "p_melhor_que_ref_ajustado": {},
+   "canais_com_6_por_braco": [
+    "Inovare"
+   ],
+   "n12_por_braco": true,
+   "p_melhor_que_ref_500": {
+    "contraste": 0.679,
+    "custo": 0.938,
+    "pergunta": 0.9
+   },
+   "p_melhor_que_ref_pct65": {
+    "contraste": 0.519,
+    "custo": 0.742,
+    "pergunta": 0.632
+   },
+   "p_melhor_que_ref_ajustado": {
+    "contraste": 0.332,
+    "custo": 0.265,
+    "pergunta": 0.446
+   },
    "decide_por": "ajustado+pct65",
    "medidos_por_canal_ajustado": {
     "Anime Noturno": {
+     "fato": 5,
+     "pergunta": 6,
+     "contraste": 6,
+     "custo": 5
+    },
+    "Bilionário Noturno": {
+     "contraste": 4,
+     "fato": 4,
+     "custo": 5,
+     "pergunta": 2
+    },
+    "CenaReact": {
+     "fato": 6,
+     "custo": 8,
+     "contraste": 3,
+     "pergunta": 5
+    },
+    "Clínica Lucrativa IA": {
+     "custo": 5,
+     "fato": 4,
+     "pergunta": 4,
+     "contraste": 4
+    },
+    "Empresário Inteligente IA": {
+     "custo": 2,
+     "contraste": 1,
+     "pergunta": 2,
+     "fato": 3
+    },
+    "Filme Noturno": {
+     "custo": 5,
+     "contraste": 1,
      "pergunta": 1
+    },
+    "ForjaReact": {
+     "fato": 1,
+     "pergunta": 1
+    },
+    "HistoriasEmFrames": {
+     "fato": 3,
+     "contraste": 5,
+     "pergunta": 5,
+     "custo": 3
+    },
+    "Imóvel em Foco": {
+     "fato": 13,
+     "contraste": 1,
+     "pergunta": 3,
+     "custo": 4
+    },
+    "Inovare": {
+     "custo": 9,
+     "pergunta": 9,
+     "fato": 11,
+     "contraste": 6
+    },
+    "Inovaremanhwaversethai": {
+     "contraste": 1
+    },
+    "Lei e Lucro": {
+     "contraste": 5,
+     "custo": 3,
+     "fato": 3,
+     "pergunta": 5
+    },
+    "Manhwa Noturno": {
+     "pergunta": 1
+    },
+    "Vendas que Escalam": {
+     "pergunta": 2,
+     "fato": 5,
+     "contraste": 2,
+     "custo": 1
+    },
+    "inovaremanhwabr": {
+     "custo": 9,
+     "contraste": 10,
+     "fato": 5,
+     "pergunta": 7
     }
    },
    "sugestao": "",
@@ -2906,207 +3144,233 @@
    "estado": "dá pra olhar (só indício: braço por canal)",
    "por_braco": {
     "A": {
-     "n_total": 918,
-     "n_medidos": 635,
-     "n_elegiveis": 384,
-     "pct_elegivel": 0.605,
-     "chega_500": 0.656,
-     "chega_1500": 0.219,
-     "pct_media": 61.7,
-     "pct_ge65": 0.334,
-     "log_views_rel": 1.151,
-     "n_ajustados": 635,
-     "n_noite": 125,
-     "acima_grupo": 0.476,
-     "log_rz": 0.025
+     "n_total": 1241,
+     "n_medidos": 1030,
+     "n_elegiveis": 634,
+     "pct_elegivel": 0.616,
+     "chega_500": 0.607,
+     "chega_1500": 0.177,
+     "pct_media": 60.0,
+     "pct_ge65": 0.303,
+     "log_views_rel": 1.091,
+     "n_ajustados": 1030,
+     "n_noite": 267,
+     "acima_grupo": 0.517,
+     "log_rz": 0.088
     },
     "B": {
-     "n_total": 779,
-     "n_medidos": 517,
-     "n_elegiveis": 338,
-     "pct_elegivel": 0.654,
-     "chega_500": 0.683,
-     "chega_1500": 0.24,
-     "pct_media": 65.8,
-     "pct_ge65": 0.331,
-     "log_views_rel": 0.936,
-     "n_ajustados": 517,
-     "n_noite": 77,
-     "acima_grupo": 0.526,
-     "log_rz": -0.049
+     "n_total": 948,
+     "n_medidos": 766,
+     "n_elegiveis": 442,
+     "pct_elegivel": 0.577,
+     "chega_500": 0.629,
+     "chega_1500": 0.21,
+     "pct_media": 63.6,
+     "pct_ge65": 0.314,
+     "log_views_rel": 1.696,
+     "n_ajustados": 766,
+     "n_noite": 155,
+     "acima_grupo": 0.525,
+     "log_rz": 0.005
     }
    },
    "elegiveis_por_canal": {
     "@CodigoInteligente-n7j": {
-     "A": 59
+     "A": 66
     },
     "Anime Noturno": {
-     "B": 1
+     "B": 27
     },
     "Animescomia": {
-     "B": 25
+     "B": 27
     },
     "AssistIA Investimentos": {
-     "A": 16
+     "A": 22
     },
     "Bicho Noturno": {
-     "A": 38
+     "A": 40
+    },
+    "Bilionário Noturno": {
+     "A": 8
     },
     "CartuchoReact": {
-     "B": 20
+     "B": 21
     },
     "CenaReact": {
-     "B": 71
+     "B": 86
     },
     "Clínica Lucrativa IA": {
-     "B": 6
+     "B": 23
     },
     "Curiosidades Noturnas": {
-     "A": 20
+     "A": 26
     },
     "DicasFinanceirasDaIA": {
-     "B": 64
+     "B": 72
     },
     "Dorama Noturno": {
-     "B": 17
+     "B": 18
     },
     "Empresário Inteligente IA": {
-     "A": 3
+     "A": 12
     },
     "Esporte Noturno": {
-     "A": 80
+     "A": 88
     },
     "Filme Noturno": {
-     "B": 35
+     "B": 40
     },
     "Game Noturno": {
      "B": 12
     },
     "HistoriasEmFrames": {
-     "B": 67
+     "B": 84
     },
     "Imóvel em Foco": {
-     "B": 8
+     "B": 19
     },
     "Inovare": {
-     "A": 46
+     "A": 160
     },
     "InventoReact": {
-     "A": 33
+     "A": 34
     },
     "Lei e Lucro": {
-     "A": 4
+     "A": 14
     },
     "Manhwa Noturno": {
-     "A": 6
+     "A": 9
     },
     "ManhwaReact-ia": {
-     "B": 12
+     "B": 13
     },
     "MundoQueNaoExiste": {
      "A": 4
     },
     "Vendas que Escalam": {
-     "A": 4
+     "A": 18
     },
     "inovaremanhwabr": {
-     "A": 71
+     "A": 133
     }
    },
    "canais_com_6_por_braco": [],
    "n12_por_braco": true,
    "p_melhor_que_ref_500": {
-    "B": 0.783
+    "B": 0.764
    },
    "p_melhor_que_ref_pct65": {
-    "B": 0.465
+    "B": 0.657
    },
    "p_melhor_que_ref_ajustado": {
-    "B": 0.955
+    "B": 0.622
    },
    "decide_por": "ajustado+pct65",
    "medidos_por_canal_ajustado": {
     "@CodigoInteligente-n7j": {
-     "A": 65
+     "A": 90
     },
     "Anime Noturno": {
-     "B": 1
+     "B": 36
     },
     "Animescomia": {
-     "B": 57
+     "B": 62
     },
     "AssistIA Investimentos": {
-     "A": 57
+     "A": 86
     },
     "Bicho Noturno": {
-     "A": 64
+     "A": 68
+    },
+    "Bilionário Noturno": {
+     "A": 23
     },
     "CartuchoReact": {
-     "B": 67
+     "B": 68
     },
     "CenaReact": {
-     "B": 76
+     "B": 127
     },
     "Clínica Lucrativa IA": {
-     "B": 7
+     "B": 48
     },
     "Curiosidades Noturnas": {
-     "A": 55
+     "A": 85
     },
     "DicasFinanceirasDaIA": {
-     "B": 74
+     "B": 82
     },
     "Dorama Noturno": {
-     "B": 31
+     "B": 32
     },
     "Empresário Inteligente IA": {
-     "A": 7
+     "A": 31
     },
     "Esporte Noturno": {
-     "A": 81
+     "A": 90
     },
     "Filme Noturno": {
-     "B": 56
+     "B": 77
     },
     "ForjaReact": {
-     "A": 30
+     "A": 46
     },
     "Game Noturno": {
-     "B": 29
+     "B": 30
     },
     "HistoriasEmFrames": {
-     "B": 74
+     "B": 118
     },
     "Imóvel em Foco": {
-     "B": 8
+     "B": 48
     },
     "Inovare": {
-     "A": 125
+     "A": 244
     },
     "InventoReact": {
-     "A": 38
+     "A": 39
     },
     "Lei e Lucro": {
-     "A": 5
+     "A": 27
     },
     "Manhwa Noturno": {
-     "A": 19
+     "A": 22
     },
     "ManhwaReact-ia": {
-     "B": 37
+     "B": 38
     },
     "MundoQueNaoExiste": {
      "A": 6
     },
     "Vendas que Escalam": {
-     "A": 7
+     "A": 34
     },
     "inovaremanhwabr": {
-     "A": 76
+     "A": 139
     }
    },
-   "sugestao": "['B'] melhor que A",
+   "sugestao": "",
    "nota": "sorteio por CANAL (cada canal fica num braço só): não dá pra estratificar por canal; a comparação é entre canais diferentes e vale só como indício."
+  },
+  "rvc_hibrido": {
+   "valor_atual": "ab",
+   "bracos_sorteados": [
+    "A",
+    "B"
+   ],
+   "referencia": "A",
+   "estado": "esperando dados",
+   "por_braco": {},
+   "elegiveis_por_canal": {},
+   "canais_com_6_por_braco": [],
+   "n12_por_braco": false,
+   "p_melhor_que_ref_500": {},
+   "p_melhor_que_ref_pct65": {},
+   "p_melhor_que_ref_ajustado": {},
+   "decide_por": "ajustado+pct65",
+   "medidos_por_canal_ajustado": {},
+   "sugestao": "",
+   "nota": ""
   }
  }
 }

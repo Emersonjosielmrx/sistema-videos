@@ -49,6 +49,8 @@ TESTES = {
     "abertura": dict(prefixo="abt", env="CORTES_ABERTURA", campo="abertura", padrao="fato",
                      nomes=["fato", "pergunta", "contraste", "custo"]),
     "horario_fraco": dict(prefixo="hf", env=None, campo="horario_fraco", por="canal"),
+    # 30/11 (dona): versao hibrida RVC (narracao original com RVC + falas curtas do personagem, edicao completa)
+    "rvc_hibrido": dict(prefixo="rh", env=None, campo="rvc_hibrido"),
 }
 
 _LETRAS = "ABCDEFGHIJ"

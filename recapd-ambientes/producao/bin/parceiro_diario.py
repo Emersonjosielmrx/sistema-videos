@@ -1509,9 +1509,11 @@ def postar(args):
                             # de todos os projetos, 1 h do vizinho): Tech Noturno pedia 13/11 21:25 e o postador
                             # devolvia 17/11 12:00 — o Short escolhido pro nobre saía num horário fraco, calado.
                             # Não manteve = este horário não serve; segue pro próximo horário/dia.
-                            if dst["idioma"] == "pt" and t.astimezone(FUSO_BR).hour in horas_nobres():
+                            if dst["idioma"] == "pt":
                                 real = pol.horario_publicacao(canal, t, PROJETO) or t
-                                if abs((real - t).total_seconds()) > 1800:
+                                if real > agora_la + timedelta(days=DIAS_FRENTE):
+                                    continue  # teto de 7 dias: não empilha em 2027
+                                if t.astimezone(FUSO_BR).hour in horas_nobres() and abs((real - t).total_seconds()) > 1800:
                                     if so_nobre:
                                         break  # dia cheio e o nobre não cabe no teto do canal: próximo dia
                                     continue

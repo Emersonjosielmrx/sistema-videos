@@ -261,7 +261,7 @@ REGRAS = (
     "Nomes dos personagens podem ir na descrição.\n"
     "2) Título = provocação/curiosidade forte + o MÁXIMO que couber de palavras que o público busca e que tenham a "
     "ver com a história. Estilo dos canais que mais crescem: frases longas tipo 'ELE FOI HUMILHADO por ser FRACO mas "
-    "DESPERTOU o SISTEMA mais FORTE e agora TODOS o TEMEM'. Até {limite} caracteres, 3-5 palavras-chave em "
+    "DESPERTOU o SISTEMA mais FORTE e agora TODOS o TEMEM'. Entre 65 e {limite} caracteres (NUNCA título curto com menos de 50 caracteres), 3-5 palavras-chave em "
     "MAIÚSCULAS, no máximo 1 emoji. Sem prometer o que não acontece, sem palavrão.\n"
     "3) Descrição de 3 parágrafos curtos: 1ª linha = gancho com palavras buscadas; o que acontece sem contar o final "
     "(com as palavras buscadas naturalmente: anime recap, resumo anime, o gênero); pergunta pro público comentar + "
@@ -447,7 +447,7 @@ def gerar_seo_anime(titulo_original, descricao_original="", tags_originais=(), v
         estilos = dict(estilos, provocacao="provocação curiosa/chocante (ex.: ELE PERDEU TUDO, O PODER PROIBIDO, "
                                            "NINGUÉM ESPERAVA) + 2-3 palavras buscadas da história")
     short = formato == "short"
-    limite = 85 if short else 95
+    limite = 95
     regras = REGRAS.format(limite=limite, hashtag_extra=" + #shorts" if short else "")
     for de, para in _MIDIAS.get(midia, ()):  # manhwa/dorama trocam os termos de anime (parceiros, 16-17/10)
         regras = regras.replace(de, para)
@@ -553,7 +553,8 @@ def gerar_seo_anime(titulo_original, descricao_original="", tags_originais=(), v
         logging.info(f"[seo] título com palavra colada descartado: "
                      f"{[t for e, t in r['titulos'].items() if e not in bons]}")
         r["titulos"] = bons
-    estilo = escolher_estilo(list(r["titulos"]))
+    _longos_t = {e: t for e, t in r["titulos"].items() if len(t) >= 55}
+    estilo = escolher_estilo(list(_longos_t or r["titulos"]))
     titulo = r["titulos"][estilo]
     # L-12 (LONGOS_MELHORIAS, 01/11): sufixo de maratona ("- Completo", como o 1TXD) só quando o longo É a história
     # inteira — quem sabe é quem chama (ANIME_LONGO_COMPLETO=1); "(1-2)" do vídeo-fonte é mantido se ele já veio assim

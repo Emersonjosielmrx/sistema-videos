@@ -72,16 +72,41 @@ VIRAL_X, VIRAL_MIN, VIRAL_MAX_H = 2.0, 300, 18
 
 
 def _ganho(chave):
-    """(ganho da última medição, ganho médio por medição antes dela) ou None."""
-    m = [s for _, s, _n in _medicoes(chave)]
-    if len(m) < 3:
+    """(ganho nas últimas ~6 h, ganho médio por 6 h nas ~24 h anteriores) ou None.
+    30/11: usa apenas uma fonte consistente (preferindo 'api') e janelas de tempo reais (como rampa_canais._ganhos_6h),
+    evitando falsos virais causados por alternância entre http (10 reels) e api (todos os reels)."""
+    pts = []
+    for q, s, _n in _medicoes(chave):
+        try:
+            pts.append((datetime.fromisoformat(q[:19]), s))
+        except ValueError:
+            continue
+    if len(pts) < 3:
         return None
-    difs = [b - a for a, b in zip(m, m[1:])]
-    return difs[-1], sum(difs[:-1]) / len(difs[:-1])
+    agora = datetime.now()
+    t_fim, v_fim = pts[-1]
+    if (agora - t_fim).total_seconds() > 8 * 3600:
+        return None
+    alvo_6h = t_fim - timedelta(hours=6)
+    p_6h = min(pts[:-1], key=lambda p: abs((p[0] - alvo_6h).total_seconds()))
+    h_rec = (t_fim - p_6h[0]).total_seconds() / 3600
+    if h_rec < 4:
+        return None
+    ganho_6h = max(0, v_fim - p_6h[1]) * (6.0 / h_rec)
+    alvo_base = p_6h[0] - timedelta(hours=24)
+    anteriores = [p for p in pts if p[0] < p_6h[0]]
+    if not anteriores:
+        return None
+    p_base = min(anteriores, key=lambda p: abs((p[0] - alvo_base).total_seconds()))
+    h_base = (p_6h[0] - p_base[0]).total_seconds() / 3600
+    if h_base < 18:
+        return None
+    media_6h = max(0, p_6h[1] - p_base[1]) * (6.0 / h_base)
+    return round(ganho_6h), round(media_6h, 1)
 
 
 def _medicoes(chave):
-    out = []
+    por_fonte = {}
     if VIEWS.exists():
         for linha in VIEWS.read_text(encoding="utf-8").splitlines():
             try:
@@ -89,8 +114,12 @@ def _medicoes(chave):
             except Exception:
                 continue
             if r.get("pagina") == chave:
-                out.append((r["quando"], sum(x["views"] for x in r["reels"]), len(r["reels"])))
-    return out
+                fonte = r.get("fonte") or "chrome"
+                por_fonte.setdefault(fonte, []).append((r["quando"], sum(x["views"] for x in r["reels"]), len(r["reels"])))
+    for f in ("api", "http", "chrome"):
+        if len(por_fonte.get(f, [])) >= 3:
+            return por_fonte[f]
+    return max(por_fonte.values(), key=len) if por_fonte else []
 
 
 def segurar_viral(chave):
@@ -156,7 +185,7 @@ def descer(chave, motivo):
 
 
 def _views_por_pagina():
-    """{chave: [(data, soma_views, n_reels)]} das medições do fb_medir.py (1 por dia, a última do dia)."""
+    """{chave: [(data, soma_views, n_reels)]} preferindo fonte 'api' por (pagina, dia) para não misturar http e api."""
     out = {}
     if not VIEWS.exists():
         return out
@@ -166,8 +195,13 @@ def _views_por_pagina():
             r = json.loads(linha)
         except Exception:
             continue
-        por_dia[(r["pagina"], r["quando"][:10])] = (sum(x["views"] for x in r["reels"]), len(r["reels"]))
-    for (chave, dia), (soma, n) in sorted(por_dia.items(), key=lambda t: t[0][1]):
+        k = (r["pagina"], r["quando"][:10])
+        fonte = r.get("fonte") or "chrome"
+        ant = por_dia.get(k)
+        if ant and ant[2] == "api" and fonte != "api":
+            continue
+        por_dia[k] = (sum(x["views"] for x in r["reels"]), len(r["reels"]), fonte)
+    for (chave, dia), (soma, n, _f) in sorted(por_dia.items(), key=lambda t: t[0][1]):
         out.setdefault(chave, []).append((dia, soma, n))
     return out
 

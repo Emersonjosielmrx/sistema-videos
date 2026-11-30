@@ -158,11 +158,16 @@ def main():
                     pass
     seguidas = est.get("atrasadas_antes", [])
     if not vivo:
-        for k in atrasadas:
-            if k in seguidas:
-                log(f"{cfg['paginas'][k]['nome']}: atrasada 2 voltas seguidas -> posto 1 agora")
-                rodar_bg(["postar_facebook_paginas.py", "--pagina", k, "--um"]); acoes += 1
-                break  # 1 por volta (não abre 2 Chromes da mesma conta)
+        contas_disp = set()
+        cands_atras = [k for k in atrasadas if k in seguidas]
+        cands_atras.sort(key=lambda k: (P.hoje_na_pagina(reg, k), k))
+        for k in cands_atras:
+            conta_k = cfg["paginas"][k].get("conta")
+            if conta_k in contas_disp:
+                continue
+            contas_disp.add(conta_k)
+            log(f"{cfg['paginas'][k]['nome']}: atrasada 2 voltas seguidas -> posto 1 agora")
+            rodar_bg(["postar_facebook_paginas.py", "--pagina", k, "--um"]); acoes += 1
         fila = _ler(BIN.parent / "logs" / "fb_fila_estado.json", {})
         meio = [k for k, v in fila.get("paginas", {}).items() if v.get("etapa") not in (None, "pronta")]
         if meio and not acoes:

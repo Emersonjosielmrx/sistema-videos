@@ -44,7 +44,7 @@ MAPA = {
     "novo_cartuchoreact": ["novo_inovareu8b", "novo_forjareact"],
     "novo_gamenoturno": ["novo_inovareu8b", "novo_forjareact"],
     "novo_dicasfinanceirasdaia": ["novo_bilionarionoturno", "novo_historias_em_frames", "novo_codigo_inteligente_n7j"],
-    "novo_doramanoturno": ["novo_historias_em_frames", "novo_codigo_inteligente_n7j"],
+    "novo_doramanoturno": ["novo_historias_em_frames", "novo_codigo_inteligente_n7j", "novo_animenoturno", "novo_inovareq8l"],
     "novo_manhwanoturno": ["novo_animenoturno", "hNQrW5ouNe0Ni5Me"],
     "novo_manhwareact_ia": ["novo_animenoturno", "hNQrW5ouNe0Ni5Me"],
     "KOpyXE9rBy1YirlZ": ["novo_animenoturno", "hNQrW5ouNe0Ni5Me"],

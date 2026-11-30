@@ -141,6 +141,14 @@
     "asus": {
       "resultado": "logado @jornal.ia3",
       "t": 1794766313.042306
+    },
+    "asusx": {
+      "resultado": "nao_logou",
+      "t": 1796062737.5937595
+    },
+    "itau": {
+      "resultado": "logado @jornal.ia3",
+      "t": 1796065151.5358262
     }
   },
   "canalhistoriacomia": {
@@ -163,6 +171,14 @@
     "hp": {
       "resultado": "logado @histria.com.ia35",
       "t": 1794658816.1378913
+    },
+    "asusx": {
+      "resultado": "logado @histria.com.ia35",
+      "t": 1796063797.1510432
+    },
+    "itau": {
+      "resultado": "logado @histria.com.ia35",
+      "t": 1796065327.1449957
     }
   },
   "entrevistacomia": {
@@ -568,7 +584,7 @@
     },
     "pc2": {
       "resultado": "nao_logou",
-      "t": 1796034024.6653326
+      "t": 1796057018.4210107
     },
     "sti": {
       "resultado": "logado @emersonn598",

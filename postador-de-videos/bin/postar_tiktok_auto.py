@@ -94,7 +94,7 @@ def post_via_cdp(video_path, port, desc=None):
     env = dict(os.environ, PYTHONUTF8="1")
     try:
         r = subprocess.run(cmd, env=env, capture_output=True, text=True,
-                           timeout=420, encoding="utf-8", errors="replace")
+                           timeout=630, encoding="utf-8", errors="replace")
         out = (r.stdout or "") + (r.stderr or "")
         if "Post confirmed" in out:
             return True, out
@@ -102,7 +102,7 @@ def post_via_cdp(video_path, port, desc=None):
             return False, "not_logged_in"
         if "Post clicked" in out:  # 23/10: já clicou em Publicar — pode ter saído; NÃO reposta em outra máquina
             return False, "clicou_sem_confirmar: " + out.strip()[-300:]
-        return False, out.strip()[-400:]
+        return False, out.strip()[-1500:]
     except subprocess.TimeoutExpired:
         return False, "timeout"
     except Exception as e:
@@ -119,8 +119,8 @@ def falhou_antes_de_publicar(msg):
 def motivo_falha(msg):
     """A linha que explica a falha (antes saía só a 1ª linha da saída: "Chrome disponivel nas portas")."""
     linhas = [l.strip() for l in str(msg).splitlines() if l.strip()]
-    uteis = [l for l in linhas if re.search(r"ERRO|ERROR|NAO CONFIRMADO|failed|Error|nao |não ", l)]
-    return " | ".join((uteis or linhas)[-2:])[:160]
+    uteis = [l for l in linhas if re.search(r"ERRO|ERROR|NAO CONFIRMADO|failed|Error|timeout|nao |não ", l, re.I)]
+    return " | ".join((uteis or linhas)[-2:])[:240]
 
 
 CHROME = r"C:\Program Files\Google\Chrome\Application\chrome.exe"
@@ -247,7 +247,8 @@ def produto_meio(v, local, conta, posted, cfg, log):
         log(f"  produto no meio: falhou ({type(e).__name__}: {str(e)[:120]}) — vai o normal")
         return None
     if not res or not Path(res.get("arquivo", "")).exists():
-        log(f"  produto no meio: não montou ({(r.stderr or '')[-160:].strip()}) — vai o normal")
+        _err_pm = ([l.strip() for l in (r.stderr or "").splitlines() if l.strip()] or [""])[-1][:220]
+        log(f"  produto no meio: não montou ({_err_pm}) — vai o normal")
         return None
     log(f"  produto no meio: {res['produto']} aos {res['em_s']}s «{res['fala']}» (1 a cada {n} nesta conta)")
     return {"arquivo": res["arquivo"], "produto": res["produto"], "formato": "produto_meio"}
@@ -455,6 +456,17 @@ def main():
                 else:
                     ordem = iter([None])
                 try:
+                    from politica import garantir_1080 as _g1080
+                    _arq_base = com["arquivo"] if com else local
+                    if Path(_arq_base).exists():
+                        _arq_1080 = str(_g1080(_arq_base))
+                        if com:
+                            com["arquivo"] = _arq_1080
+                        else:
+                            local = _arq_1080
+                except Exception as _e1080:
+                    log(f"  aviso 1080p prévio: {_e1080}")
+                try:
                     for rem in ordem:
                         proc = None
                         pc1 = False
@@ -464,8 +476,7 @@ def main():
                             arquivo = com["arquivo"] if com else local
                             if rem:
                                 porta_post = rem.porta_local
-                                from politica import garantir_1080 as _g1080
-                                arquivo = rem.enviar(str(_g1080(arquivo)))  # 1080p feito aqui, antes de mandar
+                                arquivo = rem.enviar(str(arquivo))
                                 VIA[conta] = f"remoto:{rem.nome}:webshare{n_px}"
                                 log(f"  pelo Chrome do {rem.nome} (proxy Webshare {n_px} da conta)")
                             else:

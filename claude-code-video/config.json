@@ -152,19 +152,6 @@
    ]
   },
   {
-   "modelo": "ag-hydrogen",
-   "so_etapas": [
-    "corrigir",
-    "consertar_render"
-   ],
-   "prazos": {
-    "corrigir": 1500,
-    "consertar_render": 600
-   },
-   "padrao": 600,
-   "_18nov": "dona: Hydrogen na frente do Gemini 3.8 só no conserto de código (37/37 x 22/37); nas outras etapas é pulado (motor.chamar so_etapas)"
-  },
-  {
    "modelo": "agy/gemini-3.8-flash-high",
    "prazos": {
     "roteiro": 300,

@@ -1141,7 +1141,9 @@
   "negocios": 0,
   "saude": 0,
   "imobiliario": 0,
-  "juridico": 0
+  "juridico": 0,
+  "fora": true,
+  "_fora_motivo": "30/11: 0.63x mediana em sinais_shorts.json"
  },
  "patrick_estrela": {
   "anime": 1,

@@ -41,6 +41,12 @@
       "google": true,
       "youtube": true,
       "tiktok": true
+    },
+    "asusx": {
+      "google": true
+    },
+    "itau": {
+      "google": true
     }
   },
   "_flow": {
@@ -197,6 +203,9 @@
     "asusx": {
       "google": true,
       "youtube": true
+    },
+    "itau": {
+      "google": true
     }
   },
   "inovaremanhwaverseviet": {
@@ -240,6 +249,9 @@
     },
     "asusx": {
       "google": true
+    },
+    "itau": {
+      "google": true
     }
   },
   "inovaremanhwaversehindi": {
@@ -281,6 +293,12 @@
       "google": true,
       "youtube": true,
       "tiktok": true
+    },
+    "itau": {
+      "google": true
+    },
+    "asusx": {
+      "google": true
     }
   },
   "inovaremanhwaverserussian": {
@@ -323,6 +341,9 @@
       "tiktok": true
     },
     "asusx": {
+      "google": true
+    },
+    "itau": {
       "google": true
     }
   },
@@ -367,6 +388,9 @@
       "tiktok": true
     },
     "asusx": {
+      "google": true
+    },
+    "itau": {
       "google": true
     }
   },
@@ -413,6 +437,10 @@
     "asusx": {
       "google": true,
       "youtube": true
+    },
+    "itau": {
+      "google": true,
+      "youtube": true
     }
   },
   "inovaremanhwaverseesp": {
@@ -453,6 +481,9 @@
       "tiktok": true
     },
     "asusx": {
+      "google": true
+    },
+    "itau": {
       "google": true
     }
   },
@@ -498,6 +529,9 @@
     },
     "asusx": {
       "google": true
+    },
+    "itau": {
+      "google": true
     }
   },
   "inovaremanhwaverseing": {
@@ -540,6 +574,9 @@
     },
     "asusx": {
       "google": true
+    },
+    "itau": {
+      "google": true
     }
   },
   "inovaremanhwaverse": {
@@ -579,6 +616,12 @@
     },
     "asus": {
       "youtube": false
+    },
+    "itau": {
+      "google": true
+    },
+    "asusx": {
+      "google": true
     }
   },
   "inovaremanhwabr": {
@@ -621,6 +664,10 @@
     "asusx": {
       "google": true,
       "youtube": true
+    },
+    "itau": {
+      "google": true,
+      "youtube": true
     }
   },
   "mentoriaiapro": {
@@ -660,6 +707,12 @@
     "asus": {
       "google": true,
       "tiktok": true
+    },
+    "itau": {
+      "google": true
+    },
+    "asusx": {
+      "google": true
     }
   },
   "jogoscomia": {
@@ -701,6 +754,9 @@
     },
     "asusx": {
       "google": true
+    },
+    "itau": {
+      "google": true
     }
   },
   "entrevistacomia": {
@@ -740,6 +796,9 @@
       "youtube": false
     },
     "asusx": {
+      "google": true
+    },
+    "itau": {
       "google": true
     }
   },
@@ -782,6 +841,10 @@
     },
     "asusx": {
       "google": true
+    },
+    "itau": {
+      "google": true,
+      "tiktok": true
     }
   },
   "canalhistoriacomia": {
@@ -821,7 +884,12 @@
       "youtube": false
     },
     "asusx": {
-      "google": true
+      "google": true,
+      "tiktok": true
+    },
+    "itau": {
+      "google": true,
+      "tiktok": true
     }
   },
   "aulacomia": {
@@ -857,6 +925,12 @@
     },
     "asus": {
       "youtube": false
+    },
+    "itau": {
+      "google": true
+    },
+    "asusx": {
+      "google": true
     }
   },
   "gameoftroneskingsroadbrasil": {
@@ -892,6 +966,12 @@
     "asus": {
       "google": true,
       "tiktok": true
+    },
+    "asusx": {
+      "google": true
+    },
+    "itau": {
+      "google": true
     }
   },
   "canalanimescomia": {
@@ -931,6 +1011,12 @@
       "google": true,
       "youtube": true,
       "tiktok": true
+    },
+    "asusx": {
+      "google": true
+    },
+    "itau": {
+      "google": true
     }
   },
   "fabricadeautomacoesia": {
@@ -962,6 +1048,12 @@
     },
     "asus": {
       "youtube": false
+    },
+    "asusx": {
+      "google": true
+    },
+    "itau": {
+      "google": true
     }
   },
   "en1653964": {
@@ -998,6 +1090,9 @@
       "youtube": false,
       "google": true,
       "tiktok": true
+    },
+    "asusx": {
+      "google": true
     }
   },
   "vendeafiliados3": {
@@ -1033,6 +1128,12 @@
       "youtube": false,
       "google": true,
       "tiktok": true
+    },
+    "asusx": {
+      "google": true
+    },
+    "itau": {
+      "google": true
     }
   },
   "comoseriasecomia": {
@@ -1070,6 +1171,9 @@
       "tiktok": true
     },
     "asusx": {
+      "google": true
+    },
+    "itau": {
       "google": true
     }
   },
@@ -1147,6 +1251,10 @@
     "asusx": {
       "google": true,
       "youtube": true
+    },
+    "itau": {
+      "google": true,
+      "youtube": true
     }
   },
   "simonerebecaluizasilva": {
@@ -1176,6 +1284,14 @@
       "youtube": true,
       "google": true,
       "tiktok": true
+    },
+    "asusx": {
+      "google": true,
+      "youtube": true
+    },
+    "itau": {
+      "google": true,
+      "youtube": true
     }
   },
   "revolutionemerson1": {
@@ -1215,6 +1331,9 @@
     },
     "asusx": {
       "google": true
+    },
+    "itau": {
+      "google": true
     }
   },
   "revolutionemerson2": {
@@ -1251,6 +1370,12 @@
       "youtube": true,
       "google": true,
       "tiktok": true
+    },
+    "itau": {
+      "google": true
+    },
+    "asusx": {
+      "google": true
     }
   },
   "murilodoctor192": {
@@ -1318,6 +1443,12 @@
     },
     "asus": {
       "youtube": false
+    },
+    "asusx": {
+      "google": true
+    },
+    "itau": {
+      "google": true
     }
   },
   "solarmundo195": {
@@ -1354,6 +1485,12 @@
       "youtube": false,
       "google": true,
       "tiktok": true
+    },
+    "asusx": {
+      "google": true
+    },
+    "itau": {
+      "google": true
     }
   },
   "revolutionemerson3": {
@@ -1389,6 +1526,12 @@
       "google": true,
       "youtube": true,
       "tiktok": true
+    },
+    "itau": {
+      "google": true
+    },
+    "asusx": {
+      "google": true
     }
   },
   "emersonjosiel2029": {
@@ -1427,6 +1570,14 @@
       "youtube": false,
       "google": true,
       "tiktok": true
+    },
+    "asusx": {
+      "google": true,
+      "youtube": true
+    },
+    "itau": {
+      "google": true,
+      "youtube": true
     }
   },
   "inovaremanhwaverse2": {
@@ -1455,6 +1606,12 @@
       "google": true,
       "youtube": true,
       "tiktok": true
+    },
+    "asusx": {
+      "google": true
+    },
+    "itau": {
+      "google": true
     }
   },
   "fabiovideoseducativos": {
@@ -1489,6 +1646,12 @@
     "asus": {
       "google": true,
       "tiktok": true
+    },
+    "asusx": {
+      "google": true
+    },
+    "itau": {
+      "google": true
     }
   },
   "mundosolar1995": {
@@ -1517,6 +1680,12 @@
       "youtube": false,
       "google": true,
       "tiktok": true
+    },
+    "asusx": {
+      "google": true
+    },
+    "itau": {
+      "youtube": false
     }
   },
   "seebotsia": {
@@ -1545,6 +1714,12 @@
       "youtube": false,
       "google": true,
       "tiktok": true
+    },
+    "asusx": {
+      "google": true
+    },
+    "itau": {
+      "google": true
     }
   },
   "filmescomia1": {
@@ -1580,6 +1755,12 @@
     },
     "asus": {
       "youtube": false
+    },
+    "asusx": {
+      "google": true
+    },
+    "itau": {
+      "google": true
     }
   },
   "aulasrevolution": {
@@ -1642,6 +1823,12 @@
     "asus": {
       "google": true,
       "tiktok": true
+    },
+    "asusx": {
+      "google": true
+    },
+    "itau": {
+      "google": true
     }
   },
   "inovarecap": {
@@ -1677,6 +1864,12 @@
     "asus": {
       "google": true,
       "tiktok": true
+    },
+    "asusx": {
+      "google": true
+    },
+    "itau": {
+      "google": true
     }
   },
   "emersonjosielmrx1995": {
@@ -1714,6 +1907,12 @@
       "youtube": false,
       "google": true,
       "tiktok": true
+    },
+    "asusx": {
+      "google": true
+    },
+    "itau": {
+      "google": true
     }
   },
   "inovaremultiatendimento": {
@@ -1750,6 +1949,12 @@
       "youtube": false,
       "google": true,
       "tiktok": true
+    },
+    "asusx": {
+      "google": true
+    },
+    "itau": {
+      "google": true
     }
   },
   "emersonjosiel1995": {
@@ -1784,6 +1989,12 @@
     "asus": {
       "google": true,
       "tiktok": true
+    },
+    "asusx": {
+      "google": true
+    },
+    "itau": {
+      "google": true
     }
   },
   "fabricadeautomacoes0": {
@@ -1820,6 +2031,12 @@
       "youtube": false,
       "google": true,
       "tiktok": true
+    },
+    "asusx": {
+      "google": true
+    },
+    "itau": {
+      "google": true
     }
   },
   "emersonjosiel649": {
@@ -1854,6 +2071,12 @@
     "asus": {
       "google": true,
       "tiktok": true
+    },
+    "asusx": {
+      "google": true
+    },
+    "itau": {
+      "youtube": false
     }
   },
   "emersongenc": {
@@ -1887,6 +2110,12 @@
     },
     "asus": {
       "youtube": false
+    },
+    "asusx": {
+      "google": true
+    },
+    "itau": {
+      "google": true
     }
   },
   "emersonjosiel2030": {
@@ -1926,6 +2155,12 @@
     },
     "asus": {
       "youtube": false
+    },
+    "asusx": {
+      "google": true
+    },
+    "itau": {
+      "google": true
     }
   },
   "maiteanajessicajesus": {
@@ -1962,6 +2197,12 @@
       "youtube": false,
       "google": true,
       "tiktok": true
+    },
+    "asusx": {
+      "google": true
+    },
+    "itau": {
+      "google": true
     }
   },
   "gabriellyvitoriaisabelaaraujo": {
@@ -1990,6 +2231,14 @@
     "acer": {
       "google": true,
       "tiktok": true
+    },
+    "asusx": {
+      "google": true,
+      "youtube": true
+    },
+    "itau": {
+      "google": true,
+      "youtube": true
     }
   },
   "emersonjosiel2026": {
@@ -2029,6 +2278,9 @@
       "tiktok": true
     },
     "asusx": {
+      "google": true
+    },
+    "itau": {
       "google": true
     }
   },
@@ -2070,6 +2322,14 @@
     "asus": {
       "google": true,
       "tiktok": true
+    },
+    "asusx": {
+      "google": true,
+      "youtube": true
+    },
+    "itau": {
+      "google": true,
+      "youtube": true
     }
   },
   "emersonjosiel0": {
@@ -2109,6 +2369,14 @@
       "google": true,
       "youtube": true,
       "tiktok": true
+    },
+    "asusx": {
+      "google": true,
+      "youtube": true
+    },
+    "itau": {
+      "google": true,
+      "youtube": true
     }
   },
   "emersonjosiel2033": {
@@ -2143,6 +2411,14 @@
     },
     "asus": {
       "youtube": false
+    },
+    "asusx": {
+      "google": true,
+      "youtube": true
+    },
+    "itau": {
+      "google": true,
+      "youtube": true
     }
   },
   "empressinovare": {
@@ -2181,6 +2457,12 @@
       "youtube": false,
       "google": true,
       "tiktok": true
+    },
+    "asusx": {
+      "google": true
+    },
+    "itau": {
+      "google": true
     }
   },
   "ig__lucrocomia_": {
@@ -2238,6 +2520,14 @@
     "acer": {
       "youtube": true,
       "google": true
+    },
+    "asusx": {
+      "google": true,
+      "youtube": true
+    },
+    "itau": {
+      "google": true,
+      "youtube": true
     }
   },
   "inovaremanhwaverse5": {
@@ -2257,6 +2547,14 @@
       "youtube": true
     },
     "acer": {
+      "google": true,
+      "youtube": true
+    },
+    "asusx": {
+      "google": true,
+      "youtube": true
+    },
+    "itau": {
       "google": true,
       "youtube": true
     }
@@ -2279,10 +2577,22 @@
     },
     "acer": {
       "google": true
+    },
+    "asusx": {
+      "google": true,
+      "youtube": true
+    },
+    "itau": {
+      "google": true,
+      "youtube": true
     }
   },
   "inovaremanhwaverse8": {
     "sti": {
+      "google": true,
+      "youtube": true
+    },
+    "asusx": {
       "google": true,
       "youtube": true
     }
@@ -2291,10 +2601,18 @@
     "sti": {
       "google": true,
       "youtube": true
+    },
+    "asusx": {
+      "google": true,
+      "youtube": true
     }
   },
   "inovaremanhwaverse9": {
     "sti": {
+      "google": true,
+      "youtube": true
+    },
+    "asusx": {
       "google": true,
       "youtube": true
     }
@@ -2302,10 +2620,18 @@
   "emersonjosiel2035": {
     "sti": {
       "google": true
+    },
+    "asusx": {
+      "google": true,
+      "youtube": true
     }
   },
   "emersonjosiel2034": {
     "sti": {
+      "google": true,
+      "youtube": true
+    },
+    "asusx": {
       "google": true,
       "youtube": true
     }
@@ -2313,6 +2639,44 @@
   "contapessoal": {
     "asus": {
       "youtube": false
+    },
+    "asusx": {
+      "google": true,
+      "youtube": true
+    },
+    "itau": {
+      "google": true,
+      "youtube": true
+    }
+  },
+  "emersonjosiel2037": {
+    "asusx": {
+      "google": true,
+      "youtube": true
+    },
+    "itau": {
+      "google": true,
+      "youtube": true
+    }
+  },
+  "emersonjosiel2038": {
+    "asusx": {
+      "google": true,
+      "youtube": true
+    },
+    "itau": {
+      "google": true,
+      "youtube": true
+    }
+  },
+  "quangnguye79": {
+    "asusx": {
+      "google": true,
+      "youtube": true
+    },
+    "itau": {
+      "google": true,
+      "youtube": true
     }
   }
 }

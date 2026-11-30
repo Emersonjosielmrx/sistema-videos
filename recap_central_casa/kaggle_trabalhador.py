@@ -1043,25 +1043,36 @@ def fazer_treino(pid):
 FILA_TV = "manhwa-drive:colab_recap/fila_teste_voz"
 
 
-def lote_teste_voz(parar_fn=None):
-    """17/11 dona ("use essa conta com proxy pra acelerar os testes"): testes de voz/motor na GPU (fila_teste_voz).
-    30/11: com 2 T4 roda 2 vozes em paralelo (GPU 0 e GPU 1) em lote deslizante (TESTE_VOZ_LOTE=4) para aproveitar
-    cache de pacotes/modelos na mesma sessao. TESTE_VOZ=0 desliga; TESTE_VOZ_PARALELO=0 volta a 1 GPU."""
+def lote_teste_voz(parar_fn=None, max_lote=1):
+    """17/11 dona: testes de voz/motor na GPU (fila_teste_voz).
+    30/11: max_lote > 1 (so contas de teste e de voz exclusiva) roda 2 vozes em paralelo (GPU 0 e GPU 1) em lote
+    deslizante; loop_curto chama com 1 (producao alterna). Revisao Opus 30/11: parar_fn so com vaga e no maximo 1x/min;
+    timeout de 4 h mata o grupo inteiro de processos (treino/demucs/whisper) e grava erro.json; margem de 3 h antes do
+    fim da sessao. TESTE_VOZ=0 desliga; TESTE_VOZ_PARALELO=0 volta a 1 GPU; TESTE_VOZ_MARGEM_H muda a margem."""
+    import signal
     if not _APPLIO_OK or os.environ.get("TESTE_VOZ", "1") == "0":
         return
     _gpu_paralela()
-    sem_gpu = globals().get("_SEM_GPU", False)
-    n_gpus = 2 if (not sem_gpu and _GPUS and _GPUS[0] >= 2 and os.environ.get("TESTE_VOZ_PARALELO", "1") != "0") else 1
-    max_lote = int(os.environ.get("TESTE_VOZ_LOTE", "4" if n_gpus >= 2 else ("1" if sem_gpu else "2")))
+    duas = bool(_GPUS and _GPUS[0] >= 2)
+    n_gpus = 2 if (max_lote > 1 and duas and os.environ.get("TESTE_VOZ_PARALELO", "1") != "0") else 1
+    margem = float(os.environ.get("TESTE_VOZ_MARGEM_H", "3")) * 3600
     try:
         pids = sorted(p.rstrip("/") for p in rc("lsf", FILA_TV, "--dirs-only").split())
     except RuntimeError:
         return
+    em_curso, tentados, feitos = {}, set(), [0]
+    ult_vivo = 0.0
+    ult_parar = time.time()  # quem chama acabou de conferir
+    parar = False
 
-    em_curso = {}  # gpu_idx -> (thread, pid)
-    tentados = set()
-    feitos = [0]
-    ult_vivo = time.time()
+    def _matar(pr):
+        try:
+            os.killpg(pr.pid, signal.SIGKILL)
+        except (ProcessLookupError, PermissionError, OSError):
+            try:
+                pr.kill()
+            except OSError:
+                pass
 
     def _um(p, gpu_idx):
         local = TRABALHO / "tv" / p
@@ -1070,16 +1081,30 @@ def lote_teste_voz(parar_fn=None):
         try:
             rc("copy", f"{FILA_TV}/{p}", str(local))
             env_tv = {**os.environ}
-            if not sem_gpu and _GPUS and _GPUS[0] >= 2:
+            if duas:
                 env_tv["CUDA_VISIBLE_DEVICES"] = str(gpu_idx)
-            r = subprocess.run([str(APPLIO_VENV / "bin" / "python"), str(local / "job_teste_voz.py"),
-                                str(local), str(APPLIO_DIR)], capture_output=True, text=True,
-                               env=env_tv, timeout=4 * 3600)
+            pr = subprocess.Popen([str(APPLIO_VENV / "bin" / "python"), str(local / "job_teste_voz.py"),
+                                   str(local), str(APPLIO_DIR)], stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+                                  text=True, env=env_tv, start_new_session=True)
+            erro = None
+            try:
+                out, err = pr.communicate(timeout=4 * 3600)
+                rcode = pr.returncode
+            except subprocess.TimeoutExpired:
+                _matar(pr)
+                try:
+                    out, err = pr.communicate(timeout=60)
+                except subprocess.TimeoutExpired:
+                    out, err = "", ""
+                rcode = -9
+                erro = "TIMEOUT 4 h: processos do treino encerrados (grupo inteiro)"
             if (local / "saida").exists():
                 rc("copy", str(local / "saida"), f"{FILA_TV}/{p}/saida")
-            ok = r.returncode == 0 and (local / "saida" / "video.mp4").exists()
+            ok = rcode == 0 and (local / "saida" / "video.mp4").exists()
+            if not ok and not erro:
+                erro = (err or out or "")[-1500:]
             _marcar(None, "tv.json", {"fim": _agora(), "segundos": int(time.time() - t0), "por": QUEM,
-                                      "gpu": gpu_idx, **({} if ok else {"erro": (r.stderr or r.stdout or "")[-1500:]})},
+                                      "gpu": gpu_idx, **({} if ok else {"erro": erro})},
                     destino=f"{FILA_TV}/{p}/{'pronto' if ok else 'erro'}.json")
             print(f"[{_agora()}] teste de voz {p} (gpu {gpu_idx}): {'OK' if ok else 'ERRO'} em {int(time.time() - t0)} s",
                   flush=True)
@@ -1092,31 +1117,32 @@ def lote_teste_voz(parar_fn=None):
                 pass
             shutil.rmtree(local, ignore_errors=True)
 
-    def _recolher():
+    while True:
         for g in [k for k, (th, _) in em_curso.items() if not th.is_alive()]:
             em_curso.pop(g, None)
             feitos[0] += 1
-
-    while True:
-        _recolher()
-        if time.time() - ult_vivo > 300:
-            ult_vivo = time.time()
+        agora = time.time()
+        if em_curso and agora - ult_vivo > 300:
+            ult_vivo = agora
             try:
                 _marcar(None, f"vivo_{QUEM}.json", {"em": _agora(), "applio": _APPLIO_OK, "applio_msg": _APPLIO_MSG,
                                                     "fish": os.environ.get("FISH_NUVEM") == "1",
+                                                    "papel": PAPEL or "voz", "limite_h": _LIM_H,
                                                     "tv_gpus": [p for _, p in em_curso.values()]},
                         destino=f"manhwa-drive:colab_recap/vivo_{QUEM}.json")
             except Exception:  # noqa: BLE001
                 pass
-        pode_novo = (time.time() - INICIO <= SESSAO_MAX_S - 1.5 * 3600) and (feitos[0] + len(em_curso) < max_lote)
-        if pode_novo and parar_fn:
+        vaga = (not parar and len(em_curso) < n_gpus and feitos[0] + len(em_curso) < max_lote
+                and agora - INICIO <= SESSAO_MAX_S - margem)
+        if vaga and parar_fn and agora - ult_parar >= 60:
+            ult_parar = agora
             try:
                 if parar_fn():
-                    pode_novo = False
+                    parar, vaga = True, False
             except Exception:  # noqa: BLE001
                 pass
-        if pode_novo and len(em_curso) < n_gpus:
-            achou = False
+        achou = False
+        if vaga:
             for pid in pids:
                 if pid in tentados:
                     continue
@@ -1126,12 +1152,6 @@ def lote_teste_voz(parar_fn=None):
                                                 "teste_voz", limite_s=14400)
                     if "job_teste_voz.py" not in nomes or not _livre(nomes):
                         continue
-                    if sem_gpu:
-                        try:
-                            if not json.loads(rc("cat", f"{FILA_TV}/{pid}/plano.json") or "{}").get("cpu_ok"):
-                                continue
-                        except (RuntimeError, ValueError):
-                            continue
                     eu = {"desde": _agora(), "por": QUEM}
                     _marcar(None, "tv.json", eu, destino=f"{FILA_TV}/{pid}/em_andamento_{QUEM}.json")
                     time.sleep(15)
@@ -1147,8 +1167,8 @@ def lote_teste_voz(parar_fn=None):
                     break
                 except Exception as e:  # noqa: BLE001
                     print(f"[{_agora()}] teste de voz {pid}: falhou ({type(e).__name__}: {str(e)[-200:]})", flush=True)
-            if achou:
-                continue
+        if achou:
+            continue
         if not em_curso:
             break
         time.sleep(5)
@@ -1404,7 +1424,7 @@ def loop_voz_exclusiva():
                                             "fish": os.environ.get("FISH_NUVEM") == "1"},
                 destino=f"manhwa-drive:colab_recap/vivo_{QUEM}.json")
         antes = _TRAB["ultimo"]
-        lote_teste_voz()
+        lote_teste_voz(max_lote=int(os.environ.get("TESTE_VOZ_LOTE", "4")))
         if _TRAB["ultimo"] == antes:
             vazio += 1
             time.sleep(120)
@@ -1450,7 +1470,7 @@ def loop_teste():
         if not _tem_meu_teste and os.environ.get("TESTE_VOZ_NA_CONTA_TESTE", "1") != "0":
             _antes_tv = _TRAB["ultimo"]
             try:
-                lote_teste_voz(parar_fn=_tem_meu_teste_fn)
+                lote_teste_voz(parar_fn=_tem_meu_teste_fn, max_lote=int(os.environ.get("TESTE_VOZ_LOTE", "4")))
             except Exception as e:  # noqa: BLE001 — teste de voz nunca derruba a vaga de teste
                 print(f"[{_agora()}] teste de voz falhou ({type(e).__name__}: {str(e)[-150:]})", flush=True)
             if _TRAB["ultimo"] != _antes_tv:

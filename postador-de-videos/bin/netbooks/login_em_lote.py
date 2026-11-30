@@ -256,13 +256,59 @@ class Lote:
                         time.sleep(2)
         mr.log(f"login em lote {self.m}: {p} -> {res}")
         if res.get("google"):
-            est["feitas"].append(p)
+            if p not in est["feitas"]:
+                est["feitas"].append(p)
             est["falhas"] = [x for x in est["falhas"] if x != p]
         else:
             est["falhas"] = sorted(set(est["falhas"]) | {p})
         print(f"{time.strftime('%H:%M')} {p}: google={res.get('google')!r} youtube={res.get('youtube')!r}", flush=True)
 
+    def _trava_unica(self):
+        """Impede dois login_em_lote.py na mesma máquina ao mesmo tempo (evita sobrescrever o JSON e colidir no Chrome)."""
+        arq = mr.ROOT / "config" / f"login_em_lote_{self.m}.lock"
+        arq.parent.mkdir(parents=True, exist_ok=True)
+        f = open(arq, "a+", encoding="utf-8")
+        try:
+            if os.name == "nt":
+                import msvcrt
+                f.seek(0)
+                msvcrt.locking(f.fileno(), msvcrt.LK_NBLCK, 1)
+            else:
+                import fcntl
+                fcntl.flock(f.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except OSError:
+            try:
+                f.seek(0)
+                dono = f.read().strip()
+            except OSError:
+                dono = ""
+            f.close()
+            print(f"Já existe login_em_lote rodando para {self.m} ({dono or 'outro processo'}). Saindo sem duplicar.",
+                  flush=True)
+            return None
+        f.seek(0)
+        f.truncate()
+        f.write(f"PID={os.getpid()} em {time.strftime('%Y-%m-%d %H:%M:%S')}\n")
+        f.flush()
+        return f
+
     def monitor(self, n, so=None):
+        trava = self._trava_unica()
+        if trava is None:
+            return
+        try:
+            self._monitor(n, so=so)
+        finally:
+            try:
+                if os.name == "nt":
+                    import msvcrt
+                    trava.seek(0)
+                    msvcrt.locking(trava.fileno(), msvcrt.LK_UNLCK, 1)
+            except OSError:
+                pass
+            trava.close()
+
+    def _monitor(self, n, so=None):
         est = self.ler()
         todas = self.contas()
         if so:  # 01/11 dona: logar só estas contas (as deslogadas do Flow), não a lista toda

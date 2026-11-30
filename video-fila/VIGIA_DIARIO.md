@@ -623,3 +623,18 @@ STATUS: OK
 - Causa prov�vel: Ac�mulo normal de arquivos de produ��o de v�deos e renders nas pastas compartilhadas e workspace.
 - CONSERTO PROPOSTO: nenhum (Modo S� Aviso: pro�bido apagar arquivos de workspace/materiais ou fazer limpeza de disco).
 - Estado: NADA A FAZER
+## 20261130_1216 — Recap longo: alimentador/PC2 pendente e avisos de worker
+- Motivo / O que achei (trecho de log): `anime_health_monitor.log` relata que o worker do PC2 não responde (100.125.7.77:8772 / 192.168.18.7:8771) — ver se o PC2 está ligado. O Wise Memory Optimizer (PID 6340) está ativo e rodando.
+- Causa provável: PC2 ou daemon de renderização/alimentação offline/inacessível.
+- CONSERTO PROPOSTO: nenhum (Modo só aviso ativo — o vigia não pode religar PCs remotos, alterar configurações ou rodar comandos de escrita).
+- Estado: NADA A FAZER
+## 20261130_1343 � recap longo: worker PC2 inativo e disco D: com espa�o reduzido (~3.7 GB livres)
+- Motivo / O que achei (trecho de log): nime_health_monitor.log indica worker PC2 NAO responde em [('100.125.7.77', 8772), ('192.168.18.7', 8771)] � cheque se o PC2 esta ligado e o daemon rodando, e ronda de disco aponta D: com ~3.69 GB livres. O Wise Memory Optimizer (PID 6340) est� ativo e rodando.
+- Causa prov�vel: PC2 desligado/offline ou daemon de renderiza��o inativo na m�quina remota, aliado ao uso cont�nuo de espa�o em disco D:.
+- CONSERTO PROPOSTO: nenhum (Modo s� aviso ativo � proibido alterar processos, religar computadores remotos ou executar limpeza de disco).
+- Estado: PRECISA REVIS�O
+## 20261130_1536 � Recap longo / status da VPS / PC2 temporariamente inacess�vel
+- Motivo / O que achei (trecho de log): anime_health_monitor.log registrava falhas tempor�rias de conex�o com o worker PC2 ("worker PC2 NAO responde em 100.125.7.77:8772"), que se recuperou automaticamente �s 15:36 ("worker online 100.125.7.77:8772").
+- Causa prov�vel: Instabilidade moment�nea de rede ou queda tempor�ria do servi�o no PC2.
+- CONSERTO PROPOSTO: nenhum (falha transiente resolvida automaticamente pela rotina de monitoramento).
+- Estado: NADA A FAZER

@@ -43,7 +43,8 @@
     "AlimentarPC3",
     "ShortsNoSTI",
     "TrechosNoite",
-    "ReacoesColheita"
+    "ReacoesColheita",
+    "ParceiroRvcHibrido"
    ],
    "saida": {
     "pasta": "D:\\hipercool-materiais\\animes recap\\shorts",
@@ -62,6 +63,13 @@
      "prazo_h": 24,
      "nome": "Shorts no PC2",
      "desde": "2026-11-20T14:00"
+    },
+    {
+     "arq": "D:\\shorts_rvc_original\\trocar_por_hibrido.log",
+     "sucesso": "rodada concluida",
+     "prazo_h": 24,
+     "nome": "Shorts RVC hibrido (A/B)",
+     "desde": "2026-11-30T15:30"
     }
    ],
    "controle": {
@@ -152,6 +160,10 @@
     "ReacoesColheita": {
      "ligada": true,
      "cmd": "wscript.exe \"D:\\rodar_oculto.vbs\" \"D:\\hipercool-materiais\\bin\\reacoes_colheita.bat\""
+    },
+    "ParceiroRvcHibrido": {
+     "ligada": true,
+     "cmd": "wscript.exe \"D:\\rodar_oculto.vbs\" \"D:\\shorts_rvc_original\\rodar_trocar_hibrido.bat\""
     }
    }
   },

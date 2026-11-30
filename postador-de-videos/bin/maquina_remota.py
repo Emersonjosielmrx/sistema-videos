@@ -56,8 +56,8 @@ MAQUINAS = {"x200ma": {"ssh": "emerson@100.87.195.108", "porta": 9460,
             # 30/10 (D39): puxar_http = arquivos vão/voltam por HTTP temporário do PC1 (o sshd do desktop derruba scp)
             "desktop": {"ssh": "desktop", "porta": 9460, "win": True, "puxar_http": True},
             # 25/11 (dona: "todos workers"): notebooks Omarchy (asusx formatado com Mint 22.3 em 28/11).
-            "asusx": {"ssh": "emerson-asusx@100.109.114.63", "porta": 9460},
-            "itau": {"ssh": "emerson@100.100.73.28", "porta": 9460},
+            "asusx": {"ssh": "asusx", "porta": 9460},
+            "itau": {"ssh": "itau", "porta": 9460},
             # 23/10 (dona): o PC2 também, "deixe pronto pra quando eu for logar" — sem conta ativada não recebe nada
             # (as tentativas só passam por máquina ativada na conta). Ele renderiza o anime: fica atrás dos notebooks.
             "pc2": {"ssh": "pc2", "porta": 9460, "win": True, "lento": True,

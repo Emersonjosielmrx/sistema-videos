@@ -29,9 +29,18 @@ def seguro(mp4, fracs=(0.2, 0.5, 0.8)):
             corpo = {"model": "antigravity/gemini-3-flash", "max_tokens": 80, "messages": [{"role": "user", "content": [
                 {"type": "text", "text": PERGUNTA},
                 {"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + base64.b64encode(img).decode()}}]}]}
-            req = urllib.request.Request(url, data=json.dumps(corpo).encode(), headers={
-                "Authorization": "Bearer " + gw["gateway_key"], "Content-Type": "application/json"})
-            txt = json.loads(urllib.request.urlopen(req, timeout=90).read())["choices"][0]["message"]["content"]
+            txt = None
+            for _tent in range(3):
+                try:
+                    req = urllib.request.Request(url, data=json.dumps(corpo).encode(), headers={
+                        "Authorization": "Bearer " + gw["gateway_key"], "Content-Type": "application/json"})
+                    txt = json.loads(urllib.request.urlopen(req, timeout=45).read())["choices"][0]["message"]["content"]
+                    break
+                except Exception:
+                    if _tent == 2:
+                        raise
+                    import time as _t
+                    _t.sleep(2 + _tent * 3)
             m = re.search(r'"contato"\s*:\s*"(\w+)"', txt)
             if not m or m.group(1).lower() != "nao":
                 return False, f"quadro {int(f * 100)}%: {txt.strip()[:120]}"

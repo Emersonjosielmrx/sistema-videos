@@ -41,7 +41,7 @@ INDICE = Path(r"D:\sistema\mapa\SCRIPTS_NO_DRIVE.md")
 DIAS_LOCAL = int(os.environ.get("LIMPEZA_DIAS_LOCAL", "7"))
 EXT = (".py", ".pyw", ".bat", ".ps1", ".vbs", ".cmd", ".sh")
 DIAS_NOVO = int(os.environ.get("LIMPEZA_DIAS_NOVO", "14"))
-PULA_DIR = re.compile(r"^(venv[^\\]*|\.venv|site-packages|node_modules|__pycache__|\.git|catalogo|comum|mapa|"
+PULA_DIR = re.compile(r"^(venv[^\\]*|\.venv|runtimes|site-packages|node_modules|__pycache__|\.git|catalogo|comum|mapa|"
                       r"quarentena|secrets|perfis|cofre)$", re.I)
 TOKEN = re.compile(r"[A-Za-z_][\w\-]*(?:\.(?:py|pyw|bat|ps1|vbs|cmd|sh))?", re.I)
 
@@ -273,7 +273,7 @@ def rede():
     desde = time.time() - 1800
     achados = set()
     for dp, dn, fn in os.walk(RAIZ):
-        dn[:] = [d for d in dn if not re.match(r"^(venv[^\\]*|\.venv|site-packages|node_modules|__pycache__|\.git)$",
+        dn[:] = [d for d in dn if not re.match(r"^(venv[^\\]*|\.venv|runtimes|site-packages|node_modules|__pycache__|\.git)$",
                                                 d, re.I) and not e_juncao(os.path.join(dp, d))]
         for f in fn:
             if not f.lower().endswith((".log", ".txt", ".err", ".out")):

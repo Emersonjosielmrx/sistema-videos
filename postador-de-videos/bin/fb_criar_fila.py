@@ -185,7 +185,8 @@ def proxima(fila, est, conta_forcada=None, chave=None):
             return item
     for _, conta in livres:
         for item in fila["fila"]:
-            if item["conta"] == conta and not est.get("paginas", {}).get(item["chave"], {}).get("etapa"):
+            st_i = est.get("paginas", {}).get(item["chave"], {})
+            if item["conta"] == conta and not st_i.get("etapa") and st_i.get("falhas_criacao", 0) < 3:
                 return item
     return None
 
@@ -213,7 +214,7 @@ def fazer(item, fila, est):
                 parar(est, conta, f"aviso ao criar ({b}): {out[-200:]}"); return False
             url, pid, asset = achar_pagina(conta, nome)
             if not url:
-                log(f"   não achei a Página depois de criar: {out[-400:]}"); st["erro"] = "criação"; salvar(); return False
+                log(f"   não achei a Página depois de criar: {out[-400:]}"); st["erro"] = "criação"; st["falhas_criacao"] = st.get("falhas_criacao", 0) + 1; salvar(); return False
         st.update(criada=datetime.now().isoformat(timespec="seconds"), url=url, id=pid, asset_id=asset, etapa="criada")
         est["contas"][conta]["ultima"] = st["criada"]
         salvar()
@@ -263,7 +264,7 @@ def fazer(item, fila, est):
         if not ok:
             st["erro"] = "1º reel"; st["falhas_1reel"] = st.get("falhas_1reel", 0) + 1; salvar()
             if "nenhum vídeo postável" in out:  # sem estoque: a Página fica pronta, a escada posta quando houver
-                st["etapa"] = "pronta"; st["sem_estoque"] = True; salvar()
+                st["etapa"] = "pronta"; st["sem_estoque"] = True; st.pop("erro", None); salvar(); _token_nova(conta)
             return False
         st["etapa"] = "pronta"; st["pronta"] = datetime.now().isoformat(timespec="seconds"); st.pop("erro", None); salvar()
         log(f"   PRONTA: {nome}")

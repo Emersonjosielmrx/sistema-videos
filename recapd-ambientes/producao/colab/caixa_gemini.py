@@ -17,7 +17,7 @@ import juri_longo  # noqa: E402
 
 RAIZ = Path(r"D:\hipercool-materiais\_melhorador_caixa")
 # 18/11 (dona): Hydrogen na frente do Gemini (conserto de código curto 37/37 x 22/37); sem mudança = o Gemini assume
-MODELOS = [("ag-hydrogen", 40), ("agy/gemini-3.8-flash-high", 40), ("antigravity/gemini-3.8-flash-tiered", 50)]
+MODELOS = [("agy/gemini-3.8-flash-high", 40), ("antigravity/gemini-3.8-flash-tiered", 50)]
 
 
 def caixa(nome, tarefa, arquivos, modelos=None, texto=False):

@@ -42,6 +42,10 @@ def _duracao(video):
 
 def _roteiro(ficha, d):
     """Roteiro que devia ser narrado (pasta de trabalho do metadata.json), ou None."""
+    if d.get("rvc_hibrido") == "B" and d.get("idioma", "pt") == "pt":
+        rh = ficha / "roteiro_hibrido.txt"
+        if rh.exists():
+            return rh.read_text(encoding="utf-8")
     try:
         m = json.loads((ficha / "metadata.json").read_text(encoding="utf-8"))
         work = Path(((m.get("video") or {}).get("path")) or "").parent

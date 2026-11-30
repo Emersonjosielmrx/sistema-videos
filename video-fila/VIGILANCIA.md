@@ -1,22 +1,22 @@
-# Vigilância 24 h — 2026-11-30T11:50:39
+# Vigilância 24 h — 2026-11-30T16:00:49
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (8)
+## Alarmes desta volta (12)
 - facebook: mesmo erro 6x em 6 h
-- Carrossel MS Energy: sem sucesso há 229 h (limite 60 h)
+- Carrossel MS Energy: sem sucesso há 233 h (limite 60 h)
+- canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
+- celulares: nenhum post OK há 3 h+ (3 ok de 13 hoje, 16 na fila)
+- celulares: mesmo erro 4x em 6 h
 - celulares: 4 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: DriveChaveRenovar (0x1, 30 04:20)
-- [ronda] TAREFAS COM ERRO: PainelExterno (0x1, 30 11:19)
-- [ronda] PRODUCAO DE VIDEO: !! anuncios sem nenhum mp4
+- [ronda] TAREFAS COM ERRO: EngenhariaReversaMedir (0x1, 30 14:56)
+- [ronda] TAREFAS COM ERRO: FacebookVigia (0x1, 30 15:20)
+- [ronda] TAREFAS COM ERRO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 - [ronda] asusx: !! servicos falhos: bluetooth.service testes-mint.service
 
 ## Casos abertos (132)
-- [duplicado] canal inventoreact com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
-- [duplicado] canal animescomia com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
-- [duplicado] canal dicasfinanceirasdaia com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
-- [duplicado] canal cartuchoreact com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
 - [duplicado] canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
 - [duplicado] canal bichonoturno com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
 - [duplicado] Carrossel MS Energy: sem sucesso há 78 h (limite 60 h) (-)
@@ -145,10 +145,12 @@
 - [consertar] [ronda] TAREFAS COM ERRO: ProxiesGratisTeste (0x41306, 30 00:00) (-)
 - [consertar] [ronda] TAREFAS COM ERRO: MonitorArgon (0x41306, 30 05:14) (-)
 - [consertar] celulares: nenhum post OK há 3 h+ (2 ok de 3 hoje, 41 na fila) (-)
+- [consertar] canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
+- [consertar] celulares: mesmo erro 4x em 6 h (-)
+- [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): RefazerVel80_27_29 (-)
+- [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): RepostarVel80_27_29 (-)
 
 ## Últimos fechados
-- [falso] [ronda] TAREFAS COM ERRO: VigiaCelularesIA (0x41306, 29 22:35) — - / -
-- [falso] [ronda] TAREFAS COM ERRO: VigiaChats (0x41306, 30 00:25) — - / -
 - [falso] [ronda] TAREFAS COM ERRO: VigiaDesktop (0x41306, 30 00:09) — - / -
 - [falso] [ronda] TAREFAS COM ERRO: VigiaMemoria (0x41306, 30 00:23) — - / -
 - [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): Treino88_110pers — - / -
@@ -162,6 +164,8 @@
 - [falso] facebook: mesmo erro 6x em 6 h — - / -
 - [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): AbrirP27c — - / -
 - [falso] [ronda] TAREFAS COM ERRO: PainelExterno (0x1, 30 11:19) — - / -
+- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: AbrirP27c — - / -
+- [falso] facebook: mesmo erro 6x em 6 h — - / -
 
 ## Placar dos consertadores
 - **gemini-4-argon**: 41 casos, nota 7% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/21 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/2 (voltou 0), sem-sucesso-longos: 0/2 (voltou 0), sem-sucesso-msenergy: 0/2 (voltou 0), postagem-celulares: 0/1 (voltou 0), ronda-tarefa: 0/1 (voltou 0)

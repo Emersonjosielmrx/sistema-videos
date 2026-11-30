@@ -66,10 +66,15 @@ def montar():
         ult = rs[-1] if rs else None
         reels = ult["reels"] if ult else []
         total = sum(x["views"] for x in reels)
-        # série: última medição de cada dia (soma de views da página)
-        dia = {}
+        # série: última medição de cada dia (preferindo fonte 'api' sobre 'http')
+        dia, dia_f = {}, {}
         for r in rs:
-            dia[r["quando"][:10]] = sum(x["views"] for x in r["reels"])
+            d_k = r["quando"][:10]
+            f_k = r.get("fonte") or "chrome"
+            if dia_f.get(d_k) == "api" and f_k != "api":
+                continue
+            dia[d_k] = sum(x["views"] for x in r["reels"])
+            dia_f[d_k] = f_k
         for d, v in dia.items():
             serie_geral.setdefault(d, {})[chave] = v
         # ganho nas últimas ~24 h

@@ -112,7 +112,15 @@ def postar_api(conta, asset_id, video, texto, esperar_s=300):
             return False, "start: rupload 429 (limite de envio) — API em descanso 2 h", None
     except Exception:  # noqa: BLE001
         pass
-    r = s.post(f"{G}/{asset_id}/video_reels", data={"upload_phase": "start", "access_token": tok}, timeout=60)
+    r = None
+    for tent in range(3):
+        try:
+            r = s.post(f"{G}/{asset_id}/video_reels", data={"upload_phase": "start", "access_token": tok}, timeout=60)
+            break
+        except Exception:  # noqa: BLE001
+            if tent == 2:
+                raise
+            time.sleep(5)
     if r.status_code != 200 or "video_id" not in r.text:
         return False, f"start: {_erro(r)}", None
     vid = r.json()["video_id"]
@@ -131,9 +139,17 @@ def postar_api(conta, asset_id, video, texto, esperar_s=300):
             time.sleep(15)
     if r.status_code != 200 or not r.json().get("success"):
         return False, f"upload ({mb:.0f} MB): {_erro(r)}", vid
-    r = s.post(f"{G}/{asset_id}/video_reels", timeout=60,
-               data={"upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED", "description": texto,
-                     "access_token": tok})
+    r = None
+    for tent in range(3):
+        try:
+            r = s.post(f"{G}/{asset_id}/video_reels", timeout=60,
+                       data={"upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED", "description": texto,
+                             "access_token": tok})
+            break
+        except Exception:  # noqa: BLE001
+            if tent == 2:
+                raise
+            time.sleep(5)
     if r.status_code != 200 or not r.json().get("success"):
         return False, f"finish: {_erro(r)}", vid
     # status até publicar (o FB processa o vídeo)

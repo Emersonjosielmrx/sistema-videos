@@ -375,6 +375,7 @@ def run_one(video_path, script_path, orient, out_name, max_panels):
         melhores_cortes.gerar(final_out, [e[0] for e in entries], offsets, workspace,
                               pular=int(os.environ.get("ANIME_RESUMO_N", "0") or 0), proibidas=cta)
     if orient == "landscape":
+        _velocidade_final(final_out, workspace)  # 30/11 dona: serie 20h a 80% (teste p27_5min_80pct)
         _tempo_diferente_do_original(final_out, video_path, workspace)
 
     logging.info(f"[{orient}] PRONTO: {final_out}")
@@ -387,6 +388,46 @@ def run_one(video_path, script_path, orient, out_name, max_panels):
 # dos cortes (que usam os tempos originais) e reescala os capítulos da descrição junto.
 DIF_MIN_S = 90.0
 VEL_MAX = 0.05
+
+
+def _velocidade_final(final_out, workspace):
+    """30/11 dona ("o video esta saindo muito rapido"; teste p27 5 min em 100/90/85/80%: "o 80 ficou melhor"):
+    velocidade_final (config/longo.json ou longo_override do pedido) < 1 desacelera o longo pronto INTEIRO - imagem
+    (setpts) + voz e musica (atempo, tom mantido) - igual ao D:\\tmp\\p27_lento.py. 1.0/vazio = como antes.
+    GPU (h264_nvenc) quando houver, senao libx264 veryfast. Reescala os capitulos. Falhou = segue na velocidade normal."""
+    import time as _time_vf
+    try:
+        v = float(_cfg_longo().get("velocidade_final") or 1.0)
+    except (OSError, ValueError, TypeError):
+        v = 1.0
+    if abs(v - 1.0) < 0.005 or not 0.5 <= v <= 2.0:
+        return
+    tmp = Path(workspace) / "_velocidade_final.mp4"
+    fps = "30" if os.environ.get("ANIME_60FPS") == "0" else "60"
+    filtro = f"[0:v]setpts=PTS/{v:.5f}[v];[0:a]atempo={v:.5f}[a]"
+    t0 = _time_vf.time()
+    for enc in (["-c:v", "h264_nvenc", "-preset", "p4", "-rc", "vbr", "-cq", "21", "-b:v", "0"],
+                ["-c:v", "libx264", "-preset", "veryfast", "-crf", "20"]):
+        r = subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(final_out), "-filter_complex", filtro,
+                            "-map", "[v]", "-map", "[a]", "-r", fps, *enc, "-pix_fmt", "yuv420p", "-g", "60",
+                            "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart",
+                            str(tmp)], capture_output=True, text=True, timeout=4 * 3600)
+        if r.returncode == 0 and tmp.exists() and tmp.stat().st_size > 10000:
+            break
+        logging.warning(f"[velocidade] {enc[1]} falhou ({(r.stderr or '')[-200:]})")
+        tmp.unlink(missing_ok=True)
+    else:
+        logging.warning("[velocidade] nao deu pra desacelerar - segue na velocidade normal")
+        return
+    tmp.replace(final_out)
+    cap = Path(workspace) / "capitulos.json"
+    try:
+        if cap.exists():
+            c = json.loads(cap.read_text(encoding="utf-8"))
+            cap.write_text(json.dumps([[round(s / v), tt] for s, tt in c], ensure_ascii=False), encoding="utf-8")
+    except (OSError, ValueError, TypeError):
+        pass
+    logging.info(f"[velocidade] longo inteiro a {v:.0%} ({enc[1]}, {_time_vf.time() - t0:.0f} s)")
 
 
 def _tempo_diferente_do_original(final_out, video_path, workspace):
