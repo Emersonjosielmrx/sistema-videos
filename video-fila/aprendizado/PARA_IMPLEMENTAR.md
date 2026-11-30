@@ -1,6 +1,6 @@
 # Aprendizado com os parceiros — PARA IMPLEMENTAR (refeito a cada rodada; não editar à mão)
 
-Atualizado 29/11/2026 20:37. Gerado por D:\video-fila\aprendizado.py.
+Atualizado 30/11/2026 00:35. Gerado por D:\video-fila\aprendizado.py.
 
 OBRIGATÓRIO (dona 01/11): ninguém implanta isto sozinho — o chat que for melhorar vídeo analisa estes itens
 ANTES de editar e marca cada um. Passo a passo: D:\video-fila\aprendizado\LEIA_ANTES_DE_MELHORAR.md
@@ -14,7 +14,7 @@ com backup) ou descartar com motivo. Depois:
 Candidato = o dono não respondeu em 24 h e a nota era >= 7: é sugestão, não ordem. Cuidado com o que já existe
 na produção, com humor/visual que derruba monetização e com marca do parceiro (não copiar marca).
 
-## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (14)
+## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (16)
 
 ### 1. [jeito_de_falar] Estrutura de guia rápido estilo 'checklist binário' (Entidade X -> Requisito A + Requisito B)
 - visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
@@ -113,6 +113,20 @@ na produção, com humor/visual que derruba monetização e com marca do parceir
 - por que é novo: Nosso banco de mascotes foca em reações humanas/anime de garotas ou poses expressivas avulsas, não temos uma pose ou mascote animal narrador/leitor segurando um livro com laranja na cabeça simulando narração da história.
 - exemplos: https://www.youtube.com/watch?v=2nbZnl0yoCs seg 2235.0 (trecho dcec1ddf.mp4)
 - ids: dcec1ddf
+
+### 15. [visual] Overlay de repetição de texto vermelho 'ERROR' com glitch e distorção em perspectiva cilíndrica cobrindo o frame
+- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
+- como aplicar: Aplicar como transição de choque/bug mental quando um personagem erra feio ou surta, com ruído de alerta digital ao fundo
+- por que é novo: Nosso acervo de efeitos e memes não possui overlay de HUD de erro cibernético/sci-fi para momentos de falha crítica ou surto mental
+- exemplos: https://www.youtube.com/watch?v=dI3kj3gJUtU seg 1139.6 (trecho af8e47b9.mp4)
+- ids: af8e47b9
+
+### 16. [visual] Uso de transição com glitch/erro digital em tela vermelha estilo cyberpunk
+- visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
+- como aplicar: Aplicar filtros de distorção RGB e sobreposição de linhas vermelhas com texto 'ERROR' em transições de cenas tensas.
+- por que é novo: Cria uma estética de falha de sistema/Cyberpunk 2077 imersiva que nossos recursos padrão não cobrem com essa fidelidade dramática.
+- exemplos: https://www.youtube.com/watch?v=dI3kj3gJUtU seg 964.2 (trecho 6dfabc6a.mp4)
+- ids: 6dfabc6a
 
 ## B. Candidatos (sem resposta em 24 h): 539 grupo(s), os 40 mais fortes
 

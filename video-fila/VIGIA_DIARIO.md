@@ -587,3 +587,13 @@ STATUS: OK
 - CONSERTO PROPOSTO: Nenhum (modo só aviso; aguardar liberação de espaço e verificação do PC2 pelo operador).
 - Estado: NADA A FAZER
 STATUS: OK
+## 20261130_0031 � parceiro_postar parado h� 89 min, controlador parado, recap longo alimentador travado, modelo agy/gemini-3.8-flash-high descontinuado e disco D com 5.6 GB
+- Motivo / O que achei (trecho de log): `vigia_geral.log` e `anime_health_monitor.log` apontam: (1) `parceiro_postar.log` sem escrever h� 89 min; (2) controlador �ltima rodada h� 35 min; (3) recap longo alimentador travado (127 min sem dar a volta) e worker PC2 sem responder; (4) modelo `agy/gemini-3.8-flash-high` descontinuado no gateway; (5) disco D com 5.6 GB livres (abaixo de 8 GB).
+- Causa prov�vel: Instabilidade tempor�ria de rede/gateway OmniRoute, travamento transit�rio de processos e gargalos de I/O e espa�o em disco no Drive/cache.
+- CONSERTO PROPOSTO: Nenhum (Modo s� aviso ativo � respeitando a regra de n�o interferir, apenas monitorar e relatar).
+- Estado: PRECISA REVIS�O
+## 20261130_0135 — Vigia geral rodando em modo exclusivo de monitoramento (só aviso); conexões SSH com PC2 com timeout e instabilidade temporária na API do Telegram (URLError)
+- Motivo / O que achei (trecho de log): `desktop_vigia.log` relata falhas contínuas de conexão SSH com o PC2 (`100.73.7.19 port 2223: Connection timed out — 931 seguidas`), enquanto `bots_conversa.log` apresenta intermitências ocasionais (`getUpdates falhou (URLError)`). Espaço no disco D: mantido sob vigilância.
+- Causa provável: PC2 desligado, inacessível ou com serviço SSH temporariamente indisponível, aliado a flutuações pontuais de rede / conectividade com a API externa.
+- CONSERTO PROPOSTO: nenhum (falha de rede externa/conectividade ao nó remoto e API que se recuperam automaticamente ou requerem verificação física do operador).
+- Estado: NADA A FAZER

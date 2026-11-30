@@ -1,90 +1,92 @@
-RONDA AUTOMATICA 29/11 21:20 (PC1)
+RONDA AUTOMATICA 30/11 03:20 (PC1)
 ########## PC1
-RONDA PC1 29/11 21:20
-[MAQUINA] D livre 12,5 GB | C livre 15,1 GB | RAM livre 6,2 GB | commit 15,9 GB | CPU 100%
+RONDA PC1 30/11 03:20
+[MAQUINA] D livre 3,5 GB | C livre 15 GB | RAM livre 10,5 GB | commit 11,6 GB | CPU 25%
+  !! DISCO D QUASE CHEIO (preparo de celular para abaixo de 3 GB)
 [POSTAGEM] ligada
-[TAREFAS COM ERRO] 4
+[TAREFAS COM ERRO] 6
   - AplicarNobre28nov (0x1, 28 10:05)
-  - MSEnergy_VigiaClientes (0x1, 29 21:15)
+  - FacebookPaginas (0x1, 29 23:20)
+  - MSEnergy_VigiaClientes (0x1, 30 03:15)
   - Produto_Videos (0x41306, 29 13:41)
-  - ShortsNoSTI (0x1, 29 21:16)
+  - SalvarGithub (0x1, 30 00:00)
+  - Treino88_110pers (0x41306, 30 00:21)
 [LACOS] todos vivos
 [PONTES KAGGLE/COLAB] 63 portas abertas
-[CELULARES adb] 1 conectados (esperado 5: A2 G20 A3 S20 S20U): 100.92.36.34:5555
-[ALARMES DO VIGIA] (relatorio de 0 min atras)
+[CELULARES adb] 0 conectados (esperado 5: A2 G20 A3 S20 S20U): 
+[ALARMES DO VIGIA] (relatorio de 10 min atras)
   - facebook: mesmo erro 6x em 6 h
-  - Carrossel MS Energy: sem sucesso há 215 h (limite 60 h)
-  - Longos no YouTube: sem sucesso há 89 h (limite 36 h)
-  - Rede: reagendar pro horário nobre: sem sucesso há 37 h (limite 30 h)
+  - Carrossel MS Energy: sem sucesso há 221 h (limite 60 h)
+  - Rede: reagendar pro horário nobre: sem sucesso há 43 h (limite 30 h)
   - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
-  - celulares: 4 celulares fora do adb
+  - celulares: 5 celulares fora do adb
   - [ronda] TAREFAS COM ERRO: AplicarNobre28nov (0x1, 28 10:05)
+  - [ronda] TAREFAS COM ERRO: FacebookPaginas (0x1, 29 23:20)
+  - [ronda] TAREFAS COM ERRO: ProxiesGratisTeste (0x41306, 30 00:00)
+  - [ronda] TAREFAS COM ERRO: SalvarGithub (0x1, 30 00:00)
+  - [ronda] TAREFAS COM ERRO: Treino88_110pers (0x41306, 30 00:21)
   - [ronda] PRODUCAO DE VIDEO: !! anuncios sem nenhum mp4
   - [ronda] MAQUINAS: !! ssh config diferente da lista unica: asusx: user emerson-asusx (deveria ser emerson)
   - [ronda] asusx: !! servicos falhos: bluetooth.service testes-mint.service
-[RELATORIOS] todos frescos
-[ANUNCIOS REMOTION] ultimo: msenergycap_20261126_184048 (38,1 h atras)
-[LOGS COM TRACEBACK no fim do log (mexidos na ultima hora)] vigia_clientes.log (4)
+[RELATORIOS VELHOS] Diario supervisor (7 h)
+[ANUNCIOS REMOTION] ultimo: msenergycap_20261126_184048 (44,1 h atras)
+[LOGS COM TRACEBACK no fim do log (mexidos na ultima hora)] vigia_clientes.log (5)
 [FACEBOOK] pontes: 18558 ok, 18569 ok / travas de PID morto: 0 / bloqueios 368 em 2h: 0
-[CELULARES] posts PRONTO hoje: 2 / ultimo: 29/11 01:02:02 20261130_1500_S20_el2043: PRONTO 
-  !! nenhum post de celular ha mais de 4 h
-[SUPERVISOR] Shorts parceiro AGENDADO hoje: 14 / TikTok OK hoje: 85
-[INSTAGRAM] OK hoje: 8 / falhas de link publico (uguu/litterbox): 0 / ultimo OK: 06:11
-  !! Instagram sem post OK ha mais de 6 h
+[CELULARES] posts PRONTO hoje: 2 / ultimo: 30/11 01:27:00 20261201_1230_A2_el2042: PRONTO 
+[SUPERVISOR] Shorts parceiro AGENDADO hoje: 16 / TikTok OK hoje: 25
+[INSTAGRAM] OK hoje: 4 / falhas de link publico (uguu/litterbox): 0 / ultimo OK: 01:40
 [TAREFAS ATRASADAS] nenhuma
-  !! TAREFA NOVA no PC1 (incluir na lista mestra): Treino88_5novos
-[INVENTARIO] 258 tarefas / novas: 1 / sumiram: 0
+[INVENTARIO] 259 tarefas / novas: 0 / sumiram: 0
 [HANDOFFS 24h no PC1] 
-[VIEWS 24h x 24h antes] 42 canais medidos | coleta de 2 h atras | subiram: ManhwaReact 437->1833, Bicho Noturno 1173->2900, Manhwa Noturno 1103->2945
+[VIEWS 24h x 24h antes] 42 canais medidos | coleta de 1 h atras | subiram: ManhwaReact 437->1833, Bicho Noturno 1173->2900, Manhwa Noturno 1103->2945, Anime Noturno 1187->3090
   !! VIEWS DESABARARAM: Game Noturno 1025->86 (ganho do dia anterior -> ultimas 24 h)
-[KAGGLE] GPUs curto 2/46 | longo 0/11 | reserva na meta 2/22 | balanco de 0.2 h atras | canais sem estoque: 2
+[KAGGLE] GPUs curto 1/46 | longo 0/11 | reserva na meta 3/22 | balanco de 0.2 h atras | canais sem estoque: 2
 [ESTADO] arquivos .json de controle conferidos em 15 pastas | vazios/quebrados: 0
-[CATALOGO] 41 projetos (ativo 32, parado 4, parcial 4, teste 1) | 217 tarefas com dono | 24 avulsas | sem dono: 3 | avisos: 3
+[CATALOGO] 41 projetos (ativo 32, parado 4, parcial 4, teste 1) | 217 tarefas com dono | 24 avulsas | sem dono: 4 | avisos: 4
   !! AVISO catalogo: TAREFA SEM DONO no catalogo (ligada): AplicarNobre28nov
   !! AVISO catalogo: TAREFA SEM DONO no catalogo (desligada): MusicasRVC
+  !! AVISO catalogo: TAREFA SEM DONO no catalogo (ligada): Treino88_110pers
   !! AVISO catalogo: TAREFA SEM DONO no catalogo (ligada): Treino88_5novos
-[PRODUCAO DE VIDEO] (do catalogo) ok: parceiro 3h, empresas 1h, produtos 2h, ia-midia 0h, manhwa-react 2h
+[PRODUCAO DE VIDEO] (do catalogo) ok: parceiro 0h, empresas 2h, produtos 8h, ia-midia 0h, manhwa-react 6h, celulares 1h
   !! anuncios sem nenhum mp4
-  !! celulares parado ha 20 h (limite 8 h)
-[UNIFICACAO] 4 dia(s) de uso real, 75685 processos | vivos reais 1064 | mortos candidatos 2201 | python: PRONTA para trocar 67, falta no principal 1, ja no principal 34, sem uso registrado ainda 68, so manual 4
+[UNIFICACAO] 5 dia(s) de uso real, 79232 processos | vivos reais 1174 | mortos candidatos 2201 | python: PRONTA para trocar 67, falta no principal 1, ja no principal 34, sem uso registrado ainda 68, so manual 4
 [O QUE ESTA SEGURADO] PROJETO 1, CANAL 19 (python D:\sistema\catalogo\motivos.py)
 [MAQUINAS] 23 na lista unica | ssh config desta maquina: 22 conferidas | diferentes: 1
   !! ssh config diferente da lista unica: asusx: user emerson-asusx (deveria ser emerson)
 [COMUM] 71 arquivos compartilhados, 167 caminhos ligados | vinculos quebrados: 0
-!! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 ########## NOTEBOOKS
-[asusx] disco 13% | carga 0.08 | ram livre 10423 MB | ligado desde 2026-11-28 00:59:58
+[asusx] disco 13% | carga 0.13 | ram livre 10044 MB | ligado desde 2026-11-28 00:59:58
   !! servicos falhos: bluetooth.service testes-mint.service 
-  temperatura max 44 C
-[hp] disco 40% | carga 0.47 | ram livre 6335 MB | ligado desde 2026-11-25 23:08:53
-  temperatura max 55 C
-[sti] disco 82% | carga 0.21 | ram livre 6557 MB | ligado desde 2026-11-27 23:48:32
+  temperatura max 56 C
+[hp] disco 40% | carga 0.32 | ram livre 6355 MB | ligado desde 2026-11-25 23:08:54
+  temperatura max 54 C
+[sti] disco 82% | carga 0.65 | ram livre 6570 MB | ligado desde 2026-11-27 23:48:32
+  temperatura max 53 C
+[x200ma] disco 17% | carga 0.00 | ram livre 1267 MB | ligado desde 2026-11-25 20:10:43
   temperatura max 50 C
-[x200ma] disco 17% | carga 0.00 | ram livre 1240 MB | ligado desde 2026-11-25 20:10:43
-  temperatura max 50 C
-[itau] disco 14% | carga 0.00 | ram livre 10747 MB | ligado desde 2026-11-27 22:10:50
-  temperatura max 51 C
-[asus] disco 9% | carga 0.01 | ram livre 1014 MB | ligado desde 2026-11-27 12:12:25
+[itau] disco 14% | carga 0.02 | ram livre 10751 MB | ligado desde 2026-11-27 22:10:50
+  temperatura max 54 C
+[asus] disco 9% | carga 0.00 | ram livre 1013 MB | ligado desde 2026-11-27 12:12:25
   temperatura max 72 C
 ########## VPS
-[hermes-prod] disco 53% | ram livre 5183 MB
+[hermes-prod] disco 53% | ram livre 5240 MB
   !! servico falho: hermes-backup-vps.service
   !! backup_v2.log: [backup] ERRO: container infra_postgres não encontrado
-[hermes-staging] disco 36% | ram livre 16959 MB
-  !! container parou recente: evo3_evolution.1.6ap5gd61or5mln9ilth718q2k Exited (137) 3 hours ago
-  !! container parou recente: evo3_evolution.1.3dk0kvfk7vo17kpi1cp09vh5u Exited (137) 9 hours ago
-  !! container parou recente: evo3_evolution.1.kr3brxe3t0se8pbhp9wbjuobz Exited (137) 15 hours ago
-  !! container parou recente: evo3_evolution.1.aw9ayrz5ypsybvjsnhi2hrljf Exited (137) 21 hours ago
-[hermes-bloqueio] disco 87% | ram livre 6897 MB
+[hermes-staging] disco 36% | ram livre 16982 MB
+  !! container parou recente: evo3_evolution.1.sgkns6i88a8l1nzcnte76aqhk Exited (137) 3 hours ago
+  !! container parou recente: evo3_evolution.1.6ap5gd61or5mln9ilth718q2k Exited (137) 9 hours ago
+  !! container parou recente: evo3_evolution.1.3dk0kvfk7vo17kpi1cp09vh5u Exited (137) 15 hours ago
+  !! container parou recente: evo3_evolution.1.kr3brxe3t0se8pbhp9wbjuobz Exited (137) 21 hours ago
+[hermes-bloqueio] disco 85% | ram livre 6914 MB
   !! servico falho: systemd-networkd-wait-online.service
-  !! container parou recente: redroid-act_9a9027ca Exited (137) 20 hours ago
-  !! container parou recente: redroid Exited (137) 3 hours ago
-  !! VPS hermes-bloqueio DISCO ACIMA DE 85% (87%)
+  !! container parou recente: redroid-act_9a9027ca Exited (137) 26 hours ago
+  !! container parou recente: redroid Exited (137) 2 hours ago
+  !! VPS hermes-bloqueio DISCO ACIMA DE 85% (85%)
 ########## CELULARES
 [s20] !! sem ssh
-[s20ultra] ok | bateria 39% CHARGING | 36.1 C
-[a2] ok | bateria 100% FULL | 35.4 C
-[a3] ok | bateria 59% DISCHARGING | 31.0 C
+[s20ultra] ok | bateria 30% CHARGING | 36.7 C
+[a2] !! sem ssh
+[a3] ok | bateria 38% DISCHARGING | 24.0 C | !! BATERIA BAIXA FORA DA TOMADA
 [g20] !! sem ssh
 ########## OMARCHY (creditos das IAs, vigias, chats - gravado pela Omarchy)
 [IA 1min] 1min 17/19 (atualizado ha 2 min)
@@ -148,4 +150,4 @@ RONDA PC1 29/11 21:20
    dona: oi
    chat: Oi! Como posso ajudar?
 (omarchy.txt gravado 28/11 13:47)
-  !! parte da Omarchy velha ha 1898 min (Omarchy desligada ou timer ronda-omarchy parado)
+  !! parte da Omarchy velha ha 2253 min (Omarchy desligada ou timer ronda-omarchy parado)

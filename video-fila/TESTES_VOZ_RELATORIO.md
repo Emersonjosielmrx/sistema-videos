@@ -1,13 +1,13 @@
-# Teste gradual de formatos e vozes — 29/11 21:35
+# Teste gradual de formatos e vozes — 30/11 03:35
 
 Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: recapd `bin\anime_testes.py`, config `config\testes_voz.json` (ligado=True, 15% dos Shorts com clone + 15% pros promovidos).
 
-**Controle (solo):** 864.5 de 1692 Shorts medidos passaram da mediana do canal (taxa 0.51). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
+**Controle (solo):** 871.0 de 1703 Shorts medidos passaram da mediana do canal (taxa 0.51). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
 
 | Item | Estado | Produzidos | Refeitos solo | Segurados | Postados | Medidos 48 h | Vitórias | Taxa | Views (mediana) | Continuaram (mediana) | Áudio ok/ruim | Falhas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| voz:cintilante_she_ra_flavia_saddy | testando | 60 | 0 | 0 | 41 | 30 | 22.0/37 | 0.59 | 18 | 48% (13) | 59/0 | 0 |
-| voz:moana | promovido | 13 | 0 | 0 | 7 | 7 | 21.0/34 | 0.61 | 278 | 49% (6) | 13/0 | 0 |
+| voz:cintilante_she_ra_flavia_saddy | testando | 60 | 0 | 0 | 41 | 30 | 22.0/37 | 0.59 | 18 | 48% (14) | 59/0 | 0 |
+| voz:moana | testando | 13 | 0 | 0 | 7 | 7 | 21.0/34 | 0.61 | 278 | 49% (6) | 13/0 | 0 |
 | voz:chapolin_colorado | testando | 9 | 0 | 0 | 5 | 4 | 11.5/25 | 0.46 | 903 | 53% (2) | 9/0 | 0 |
 | voz:chamber_valorant | promovido | 2 | 0 | 0 | 1 | 1 | 10.0/15 | 0.65 | 1091 | 36% (1) | 2/0 | 0 |
 | formato:chaves_chiquinha | testando | 24 | 0 | 0 | 14 | 10 | 5.5/13 | 0.43 | 53 | 47% (6) | 22/0 | 0 |
@@ -27,14 +27,15 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | voz:bills | testando | 3 | 0 | 0 | 3 | 3 | 1.0/3 | 0.40 | 6 | 81% (1) | 3/0 | 0 |
 | voz:cell | testando | 3 | 0 | 0 | 3 | 3 | 3.0/3 | 0.80 | 1204 | 45% (3) | 3/0 | 0 |
 | voz:chico_selton | testando | 3 | 0 | 0 | 3 | 3 | 2.5/3 | 0.70 | 1043 | 44% (2) | 3/0 | 0 |
-| voz:homem_de_ferro_tony_stark | testando | 3 | 0 | 0 | 3 | 3 | 2.0/3 | 0.60 | 1600 | 42% (3) | 3/0 | 0 |
+| voz:homem_de_ferro_tony_stark | testando | 3 | 0 | 0 | 3 | 3 | 2.0/3 | 0.60 | 1600 | 57% (3) | 3/0 | 0 |
 | voz:husk_hazbin_hotel | testando | 6 | 0 | 0 | 4 | 3 | 2.0/3 | 0.60 | 1272 | 58% (3) | 6/0 | 0 |
 | voz:mestre_kame | testando | 3 | 0 | 0 | 3 | 3 | 2.0/3 | 0.60 | 17 | 44% (1) | 3/0 | 0 |
 | voz:quico | testando | 5 | 0 | 0 | 5 | 2 | 2.5/3 | 0.70 | 1783 | 56% (4) | 5/0 | 0 |
 | formato:chaves_quico | testando | 7 | 0 | 0 | 2 | 2 | 2.0/2 | 0.75 | 1145 | 47% (1) | 3/0 | 0 |
 | formato:transmissao | testando | 1 | 0 | 0 | 1 | 1 | 0.0/2 | 0.25 | 3 | - | 1/0 | 0 |
+| voz:cassidy_overwatch | testando | 3 | 0 | 0 | 3 | 2 | 1.0/2 | 0.50 | 10 | - | 3/0 | 0 |
 | voz:jett_valorant | testando | 2 | 0 | 0 | 2 | 2 | 1.0/2 | 0.50 | 1317 | 51% (1) | 2/0 | 0 |
-| voz:joao_grilo | testando | 4 | 0 | 0 | 4 | 3 | 2.0/2 | 0.75 | 1796 | 47% (3) | 4/0 | 0 |
+| voz:joao_grilo | testando | 4 | 0 | 0 | 4 | 3 | 2.0/2 | 0.75 | 1796 | 46% (3) | 4/0 | 0 |
 | voz:kratos_god_of_war_2018 | testando | 2 | 0 | 0 | 2 | 2 | 1.5/2 | 0.62 | 1537 | 53% (1) | 2/0 | 0 |
 | voz:pan_dbz | testando | 2 | 0 | 0 | 1 | 1 | 1.0/2 | 0.50 | 0 | - | 2/0 | 0 |
 | voz:puss_in_boots_gato_de_botas_portuguese_d | testando | 2 | 0 | 0 | 2 | 2 | 1.0/2 | 0.50 | 2007 | 49% (2) | 2/0 | 0 |
@@ -45,7 +46,6 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | voz:ashe_overwatch | testando | 1 | 0 | 0 | 1 | 0 | 0.0/1 | 0.33 | - | - | 1/0 | 0 |
 | voz:ashley_graham_re4_remake | testando | 3 | 0 | 0 | 1 | 1 | 1.0/1 | 0.67 | 1741 | 61% (1) | 3/0 | 0 |
 | voz:bulma | testando | 1 | 0 | 0 | 1 | 1 | 0.0/1 | 0.33 | 108 | 11% (1) | 1/0 | 0 |
-| voz:cassidy_overwatch | testando | 3 | 0 | 0 | 3 | 1 | 1.0/1 | 0.67 | 10 | - | 3/0 | 0 |
 | voz:chopper | testando | 3 | 0 | 0 | 1 | 1 | 0.0/1 | 0.33 | 0 | - | 3/0 | 0 |
 | voz:gru_hassum | testando | 1 | 0 | 0 | 1 | 1 | 0.0/1 | 0.33 | 2 | - | 1/0 | 0 |
 | voz:harry_potter | testando | 2 | 0 | 0 | 2 | 1 | 0.0/1 | 0.33 | 4 | - | 2/0 | 0 |

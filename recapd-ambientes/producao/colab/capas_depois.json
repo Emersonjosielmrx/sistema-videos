@@ -2455,8 +2455,8 @@
    "source_url": "https://www.youtube.com/watch?v=4-p05wF66hw"
   },
   "publicar": true,
-  "estado": "pendente",
-  "tentativas": 0,
+  "estado": "feito",
+  "tentativas": 2,
   "em": "2026-11-29T23:07"
  },
  {
@@ -2479,8 +2479,8 @@
    "source_url": "https://www.youtube.com/watch?v=4-p05wF66hw"
   },
   "publicar": true,
-  "estado": "pendente",
-  "tentativas": 0,
+  "estado": "feito",
+  "tentativas": 1,
   "em": "2026-11-29T23:38"
  }
 ]
