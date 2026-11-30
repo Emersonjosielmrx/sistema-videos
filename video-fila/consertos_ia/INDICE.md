@@ -1946,3 +1946,7 @@
 - 2026-11-30 07:34 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: PrepararSerie31_40 EVIDÊNCIA:  → [20261130_073112_9655.md](20261130_073112_9655.md)
 - 2026-11-30 07:36 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: Treino88_110pers EVIDÊNCIA: Ac → [20261130_073112_3654.md](20261130_073112_3654.md)
 - 2026-11-30 07:38 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: Treino88_5novos EVIDÊNCIA: Ach → [20261130_073112_3045.md](20261130_073112_3045.md)
+- 2026-11-30 09:42 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): facebook: mesmo erro 6x em 6 h EVIDÊNCIA: logs\facebook_20261130.log: upload não  → [20261130_094051_0c82.md](20261130_094051_0c82.md)
+- 2026-11-30 10:06 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): celulares: nenhum post OK há 3 h+ (2 ok de 3 hoje, 41 na fila) EVIDÊNCIA: último  → [20261130_100039_59c1.md](20261130_100039_59c1.md)
+- 2026-11-30 10:32 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): Abrir → [20261130_103043_cea3.md](20261130_103043_cea3.md)
+- 2026-11-30 11:32 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: PainelExterno (0x1, 30 11:19) EVIDÊNCIA: Achado pela RO → [20261130_113044_2013.md](20261130_113044_2013.md)

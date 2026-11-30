@@ -1043,58 +1043,115 @@ def fazer_treino(pid):
 FILA_TV = "manhwa-drive:colab_recap/fila_teste_voz"
 
 
-def lote_teste_voz():
+def lote_teste_voz(parar_fn=None):
     """17/11 dona ("use essa conta com proxy pra acelerar os testes"): testes de voz/motor na GPU (fila_teste_voz).
-    Pedido = plano.json + ref.wav + modelos/ + source.mp4 + job_teste_voz.py; devolve saida/ (áudios + video.mp4).
-    1 por chamada (produção alterna, como o treino). TESTE_VOZ=0 desliga."""
+    30/11: com 2 T4 roda 2 vozes em paralelo (GPU 0 e GPU 1) em lote deslizante (TESTE_VOZ_LOTE=4) para aproveitar
+    cache de pacotes/modelos na mesma sessao. TESTE_VOZ=0 desliga; TESTE_VOZ_PARALELO=0 volta a 1 GPU."""
     if not _APPLIO_OK or os.environ.get("TESTE_VOZ", "1") == "0":
         return
+    _gpu_paralela()
+    sem_gpu = globals().get("_SEM_GPU", False)
+    n_gpus = 2 if (not sem_gpu and _GPUS and _GPUS[0] >= 2 and os.environ.get("TESTE_VOZ_PARALELO", "1") != "0") else 1
+    max_lote = int(os.environ.get("TESTE_VOZ_LOTE", "4" if n_gpus >= 2 else ("1" if sem_gpu else "2")))
     try:
         pids = sorted(p.rstrip("/") for p in rc("lsf", FILA_TV, "--dirs-only").split())
     except RuntimeError:
         return
-    for pid in pids:
-        if time.time() - INICIO > SESSAO_MAX_S - 1.5 * 3600:
-            return
-        try:
-            nomes = set(rc("lsf", f"{FILA_TV}/{pid}").split())
-            if "job_teste_voz.py" not in nomes or not _livre(nomes):
-                continue
-            eu = {"desde": _agora(), "por": QUEM}
-            _marcar(None, "tv.json", eu, destino=f"{FILA_TV}/{pid}/em_andamento_{QUEM}.json")
-            time.sleep(15)
-            if any(n.startswith("em_andamento_") and n != f"em_andamento_{QUEM}.json"
-                   for n in rc("lsf", f"{FILA_TV}/{pid}").split()):
-                rc("deletefile", f"{FILA_TV}/{pid}/em_andamento_{QUEM}.json")
-                continue
 
-            def _um(p=pid):
-                local = TRABALHO / "tv" / p
-                shutil.rmtree(local, ignore_errors=True)
-                t0 = time.time()
-                try:
-                    rc("copy", f"{FILA_TV}/{p}", str(local))
-                    r = subprocess.run([str(APPLIO_VENV / "bin" / "python"), str(local / "job_teste_voz.py"),
-                                        str(local), str(APPLIO_DIR)], capture_output=True, text=True,
-                                       timeout=4 * 3600)
-                    if (local / "saida").exists():
-                        rc("copy", str(local / "saida"), f"{FILA_TV}/{p}/saida")
-                    ok = r.returncode == 0 and (local / "saida" / "video.mp4").exists()
-                    _marcar(None, "tv.json", {"fim": _agora(), "segundos": int(time.time() - t0), "por": QUEM,
-                                              **({} if ok else {"erro": (r.stderr or r.stdout or "")[-1500:]})},
-                            destino=f"{FILA_TV}/{p}/{'pronto' if ok else 'erro'}.json")
-                    print(f"[{_agora()}] teste de voz {p}: {'OK' if ok else 'ERRO'} em {int(time.time() - t0)} s",
-                          flush=True)
-                finally:
-                    try:
-                        rc("deletefile", f"{FILA_TV}/{p}/em_andamento_{QUEM}.json")
-                    except RuntimeError:
-                        pass
-                    shutil.rmtree(local, ignore_errors=True)
-            _ocupado(_um)
-            return
+    em_curso = {}  # gpu_idx -> (thread, pid)
+    tentados = set()
+    feitos = [0]
+    ult_vivo = time.time()
+
+    def _um(p, gpu_idx):
+        local = TRABALHO / "tv" / p
+        shutil.rmtree(local, ignore_errors=True)
+        t0 = time.time()
+        try:
+            rc("copy", f"{FILA_TV}/{p}", str(local))
+            env_tv = {**os.environ}
+            if not sem_gpu and _GPUS and _GPUS[0] >= 2:
+                env_tv["CUDA_VISIBLE_DEVICES"] = str(gpu_idx)
+            r = subprocess.run([str(APPLIO_VENV / "bin" / "python"), str(local / "job_teste_voz.py"),
+                                str(local), str(APPLIO_DIR)], capture_output=True, text=True,
+                               env=env_tv, timeout=4 * 3600)
+            if (local / "saida").exists():
+                rc("copy", str(local / "saida"), f"{FILA_TV}/{p}/saida")
+            ok = r.returncode == 0 and (local / "saida" / "video.mp4").exists()
+            _marcar(None, "tv.json", {"fim": _agora(), "segundos": int(time.time() - t0), "por": QUEM,
+                                      "gpu": gpu_idx, **({} if ok else {"erro": (r.stderr or r.stdout or "")[-1500:]})},
+                    destino=f"{FILA_TV}/{p}/{'pronto' if ok else 'erro'}.json")
+            print(f"[{_agora()}] teste de voz {p} (gpu {gpu_idx}): {'OK' if ok else 'ERRO'} em {int(time.time() - t0)} s",
+                  flush=True)
         except Exception as e:  # noqa: BLE001
-            print(f"[{_agora()}] teste de voz {pid}: falhou ({type(e).__name__}: {str(e)[-200:]})", flush=True)
+            print(f"[{_agora()}] teste de voz {p} (gpu {gpu_idx}): erro ({type(e).__name__}: {str(e)[-200:]})", flush=True)
+        finally:
+            try:
+                rc("deletefile", f"{FILA_TV}/{p}/em_andamento_{QUEM}.json")
+            except RuntimeError:
+                pass
+            shutil.rmtree(local, ignore_errors=True)
+
+    def _recolher():
+        for g in [k for k, (th, _) in em_curso.items() if not th.is_alive()]:
+            em_curso.pop(g, None)
+            feitos[0] += 1
+
+    while True:
+        _recolher()
+        if time.time() - ult_vivo > 300:
+            ult_vivo = time.time()
+            try:
+                _marcar(None, f"vivo_{QUEM}.json", {"em": _agora(), "applio": _APPLIO_OK, "applio_msg": _APPLIO_MSG,
+                                                    "fish": os.environ.get("FISH_NUVEM") == "1",
+                                                    "tv_gpus": [p for _, p in em_curso.values()]},
+                        destino=f"manhwa-drive:colab_recap/vivo_{QUEM}.json")
+            except Exception:  # noqa: BLE001
+                pass
+        pode_novo = (time.time() - INICIO <= SESSAO_MAX_S - 1.5 * 3600) and (feitos[0] + len(em_curso) < max_lote)
+        if pode_novo and parar_fn:
+            try:
+                if parar_fn():
+                    pode_novo = False
+            except Exception:  # noqa: BLE001
+                pass
+        if pode_novo and len(em_curso) < n_gpus:
+            achou = False
+            for pid in pids:
+                if pid in tentados:
+                    continue
+                tentados.add(pid)
+                try:
+                    nomes = _soltar_abandonadas(FILA_TV, pid, set(rc("lsf", f"{FILA_TV}/{pid}").split()),
+                                                "teste_voz", limite_s=14400)
+                    if "job_teste_voz.py" not in nomes or not _livre(nomes):
+                        continue
+                    if sem_gpu:
+                        try:
+                            if not json.loads(rc("cat", f"{FILA_TV}/{pid}/plano.json") or "{}").get("cpu_ok"):
+                                continue
+                        except (RuntimeError, ValueError):
+                            continue
+                    eu = {"desde": _agora(), "por": QUEM}
+                    _marcar(None, "tv.json", eu, destino=f"{FILA_TV}/{pid}/em_andamento_{QUEM}.json")
+                    time.sleep(15)
+                    if any(n.startswith("em_andamento_") and n != f"em_andamento_{QUEM}.json"
+                           for n in rc("lsf", f"{FILA_TV}/{pid}").split()):
+                        rc("deletefile", f"{FILA_TV}/{pid}/em_andamento_{QUEM}.json")
+                        continue
+                    gpu_idx = 0 if 0 not in em_curso else 1
+                    th = threading.Thread(target=_ocupado, args=(_um, pid, gpu_idx), daemon=True)
+                    em_curso[gpu_idx] = (th, pid)
+                    th.start()
+                    achou = True
+                    break
+                except Exception as e:  # noqa: BLE001
+                    print(f"[{_agora()}] teste de voz {pid}: falhou ({type(e).__name__}: {str(e)[-200:]})", flush=True)
+            if achou:
+                continue
+        if not em_curso:
+            break
+        time.sleep(5)
 
 
 def lote_treino():
@@ -1379,20 +1436,21 @@ def loop_teste():
         # réplicas) — antes ela só olhava a fila_teste de vídeo e os 13 testes de voz ficaram parados com a conta
         # rodando. 1 teste de voz por volta, antes da fila_teste. TESTE_VOZ_NA_CONTA_TESTE=0 desliga.
         # 30/11: pedido na fila_teste com "conta_teste": QUEM tem prioridade sobre fila_teste_voz
-        _tem_meu_teste = False
-        try:
-            for _p in rc("lsf", FILA_TESTE, "--dirs-only").split():
-                _p = _p.rstrip("/")
-                _ns = set(rc("lsf", f"{FILA_TESTE}/{_p}").split())
-                if _livre(_ns) and json.loads(rc("cat", f"{FILA_TESTE}/{_p}/pedido.json")).get("conta_teste") == QUEM:
-                    _tem_meu_teste = True
-                    break
-        except Exception:
-            pass
+        def _tem_meu_teste_fn():
+            try:
+                for _p in rc("lsf", FILA_TESTE, "--dirs-only").split():
+                    _p = _p.rstrip("/")
+                    _ns = set(rc("lsf", f"{FILA_TESTE}/{_p}").split())
+                    if _livre(_ns) and json.loads(rc("cat", f"{FILA_TESTE}/{_p}/pedido.json")).get("conta_teste") == QUEM:
+                        return True
+            except Exception:
+                pass
+            return False
+        _tem_meu_teste = _tem_meu_teste_fn()
         if not _tem_meu_teste and os.environ.get("TESTE_VOZ_NA_CONTA_TESTE", "1") != "0":
             _antes_tv = _TRAB["ultimo"]
             try:
-                lote_teste_voz()
+                lote_teste_voz(parar_fn=_tem_meu_teste_fn)
             except Exception as e:  # noqa: BLE001 — teste de voz nunca derruba a vaga de teste
                 print(f"[{_agora()}] teste de voz falhou ({type(e).__name__}: {str(e)[-150:]})", flush=True)
             if _TRAB["ultimo"] != _antes_tv:

@@ -6,15 +6,19 @@ ashe_overwatch
 asuka_langley_evangelion
 barba_branca
 bolsonaro
+bulma
 buzz_lightyear
 capitao_nascimento
 chamber_valorant
+chiquinha
 cid_moreira
+cintilante_she_ra_flavia_saddy
 d_va_overwatch
 darkness
 darth_vader
 dio_brando
 doinsuka
+dona_florinda
 drezin
 fatos_desconhecidos
 galvao_bueno
@@ -23,6 +27,7 @@ gojo_satoru_2
 goku
 guugou
 harry_potter
+hinata_hyuga
 homem_de_ferro_tony_stark
 ibere_thenorio
 ijax
@@ -47,6 +52,7 @@ mei_overwatch
 mikasa_ackerman
 mike
 momo
+mulher_maravilha
 muzan
 narrador_chris
 narrador_chris_novo
@@ -76,4 +82,5 @@ verosika_helluva_boss_fandub
 visao_vingadores
 waldo_morais
 walter_white_breaking_bad
+yor_forger
 zoro

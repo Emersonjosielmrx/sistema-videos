@@ -1,0 +1,25 @@
+{
+ "conta": "followupia.ia",
+ "marca": "Follow-up IA",
+ "capa": "O silêncio do cliente custa caro",
+ "slides": [
+  {
+   "titulo": "O vácuo não é recusa",
+   "texto": "Muitas vezes o cliente apenas se distraiu com a rotina e esqueceu de responder a sua mensagem sobre a proposta enviada."
+  },
+  {
+   "titulo": "Humanos cansam de insistir",
+   "texto": "Um SDR humano custa caro e desiste após poucas tentativas sem resposta, deixando contatos valiosos abandonados no histórico do aplicativo."
+  },
+  {
+   "titulo": "Acompanhamento que não para",
+   "texto": "Uma inteligência artificial retoma essas conversas de forma consistente, enviando lembretes no WhatsApp sem esquecer de ninguém e sem desanimar."
+  },
+  {
+   "titulo": "Recuperação com baixo custo",
+   "texto": "A Follow-up IA recupera leads inativos e ajuda a converter vendas paradas com planos a partir de cento e noventa e nove reais."
+  }
+ ],
+ "legenda": "Perder vendas por falta de acompanhamento é um erro comum na rotina comercial.\nAcompanhe cada lead inativo no WhatsApp sem sobrecarregar sua equipe.\nConheça a Follow-up IA e reative oportunidades esquecidas.",
+ "gerado_em": "2026-11-30T08:20:01"
+}

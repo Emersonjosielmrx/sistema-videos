@@ -1,0 +1,25 @@
+{
+ "conta": "disparoemmassa.ia",
+ "marca": "Disparo em Massa IA",
+ "capa": "Como automatizar mensagens sem perder clientes?",
+ "slides": [
+  {
+   "titulo": "O risco do envio único",
+   "texto": "Disparar milhares de mensagens usando apenas um número sobrecarrega o canal e aumenta drasticamente os riscos de bloqueio da sua conta comercial."
+  },
+  {
+   "titulo": "Alternância inteligente de números",
+   "texto": "A rotação automática distribui a lista entre diferentes instâncias conectadas, mantendo o fluxo contínuo e preservando a estabilidade de cada chip."
+  },
+  {
+   "titulo": "Personalização em cada contato",
+   "texto": "Mensagens personalizadas com dados do cliente, cobranças via Pix e felicitações de aniversário constroem relações mais próximas e humanizadas."
+  },
+  {
+   "titulo": "Estrutura pronta para escalar",
+   "texto": "O Disparo em Massa IA combina revezamento de números e envios automáticos para sua empresa se comunicar com segurança em grande escala."
+  }
+ ],
+ "legenda": "Enviar mensagens para toda a sua base não precisa colocar seus números em risco.\nConheça como a rotação de instâncias e a automação personalizada protegem suas campanhas de WhatsApp.\nComente abaixo para saber como estruturar seus disparos com segurança.",
+ "gerado_em": "2026-11-30T08:16:34"
+}

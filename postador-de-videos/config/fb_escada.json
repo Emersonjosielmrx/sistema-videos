@@ -20,7 +20,7 @@
     "motivo": "encheu o teto, sem bloqueio"
    }
   ],
-  "viral_desde": "2026-11-29T11:21:32"
+  "viral_desde": "2026-11-30T11:26:47"
  },
  "assistia": {
   "degrau": -1,
@@ -32,7 +32,8 @@
     "delta": -1,
     "motivo": "finish: 368/1390008: Limitamos a frequência com que você pode postar, comentar ou fazer outras coisas em um determinado intervalo de tempo para ajudar a proteger a comunidade contra spam. Você pode te"
    }
-  ]
+  ],
+  "viral_desde": "2026-11-30T10:21:21"
  },
  "curiosidades": {
   "degrau": 1,
@@ -45,7 +46,8 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ]
+  ],
+  "viral_desde": "2026-11-30T10:21:21"
  },
  "dorama": {
   "degrau": 1,
@@ -58,7 +60,7 @@
     "motivo": "encheu o teto, sem bloqueio"
    }
   ],
-  "viral_desde": "2026-11-29T19:25:50"
+  "viral_desde": "2026-11-30T11:26:47"
  },
  "filmes": {
   "degrau": 1,
@@ -71,7 +73,7 @@
     "motivo": "encheu o teto, sem bloqueio"
    }
   ],
-  "viral_desde": "2026-11-29T15:24:34"
+  "viral_desde": "2026-11-30T10:21:21"
  },
  "bicho_noturno": {
   "degrau": 1,
@@ -132,7 +134,7 @@
     "motivo": "encheu o teto, sem bloqueio"
    }
   ],
-  "viral_desde": "2026-11-29T19:20:07"
+  "viral_desde": "2026-11-30T11:26:48"
  },
  "cartucho_react": {
   "degrau": 1,
@@ -145,7 +147,7 @@
     "motivo": "encheu o teto, sem bloqueio"
    }
   ],
-  "viral_desde": "2026-11-29T19:20:07"
+  "viral_desde": "2026-11-30T10:21:21"
  },
  "fio_da_meada": {
   "degrau": 1,
@@ -157,7 +159,7 @@
     "motivo": "encheu o teto, sem bloqueio"
    }
   ],
-  "viral_desde": "2026-11-29T13:21:09"
+  "viral_desde": "2026-11-30T11:28:04"
  },
  "inovare_manhwa_br": {
   "bonus_dia": "2026-11-24",
@@ -188,11 +190,11 @@
     "motivo": "encheu o teto, sem bloqueio"
    }
   ],
-  "viral_desde": "2026-11-29T13:21:08"
+  "viral_desde": "2026-11-30T11:28:04"
  },
  "mundo_que_nao_existe": {
   "degrau": 0,
-  "viral_desde": "2026-11-28T10:20:06"
+  "viral_desde": "2026-11-30T10:21:21"
  },
  "tech_noturno": {
   "degrau": 2,
@@ -212,7 +214,8 @@
   ]
  },
  "manhwa_hindi": {
-  "degrau": 0
+  "degrau": 0,
+  "viral_desde": "2026-11-30T10:21:21"
  },
  "manhwa_thai": {
   "degrau": 0,

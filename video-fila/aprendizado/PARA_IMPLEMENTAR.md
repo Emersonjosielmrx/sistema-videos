@@ -1,6 +1,6 @@
 # Aprendizado com os parceiros — PARA IMPLEMENTAR (refeito a cada rodada; não editar à mão)
 
-Atualizado 30/11/2026 07:04. Gerado por D:\video-fila\aprendizado.py.
+Atualizado 30/11/2026 09:16. Gerado por D:\video-fila\aprendizado.py.
 
 OBRIGATÓRIO (dona 01/11): ninguém implanta isto sozinho — o chat que for melhorar vídeo analisa estes itens
 ANTES de editar e marca cada um. Passo a passo: D:\video-fila\aprendizado\LEIA_ANTES_DE_MELHORAR.md
@@ -14,9 +14,14 @@ com backup) ou descartar com motivo. Depois:
 Candidato = o dono não respondeu em 24 h e a nota era >= 7: é sugestão, não ordem. Cuidado com o que já existe
 na produção, com humor/visual que derruba monetização e com marca do parceiro (não copiar marca).
 
-## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (0)
+## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (1)
 
-(nenhum)
+### 1. [outro] Tomada aérea/cenital de mesa de jantar redonda ao ar livre mostrando a disposição dos pratos e personagens
+- visto em 1 vídeo(s) · nota máx. 7 · modelos: gemini
+- como aplicar: Incorporar tomadas aéreas ou cenitais simuladas para cenas de interação em mesas ou cenários abertos para variar a dinâmica visual.
+- por que é novo: Perspectiva de cima para baixo (bird's-eye view) em cena de refeição ao ar livre, dando um aspecto cinematográfico e de observação externa.
+- exemplos: https://www.youtube.com/watch?v=lFpvRGilVpw seg 3020.0 (trecho dd6b8841.mp4)
+- ids: dd6b8841
 
 ## B. Candidatos (sem resposta em 24 h): 539 grupo(s), os 40 mais fortes
 

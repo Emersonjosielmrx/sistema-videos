@@ -193,6 +193,10 @@
     },
     "asus": {
       "youtube": false
+    },
+    "asusx": {
+      "google": true,
+      "youtube": true
     }
   },
   "inovaremanhwaverseviet": {
@@ -233,6 +237,9 @@
       "youtube": true,
       "google": true,
       "tiktok": true
+    },
+    "asusx": {
+      "google": true
     }
   },
   "inovaremanhwaversehindi": {
@@ -314,6 +321,9 @@
       "google": true,
       "youtube": true,
       "tiktok": true
+    },
+    "asusx": {
+      "google": true
     }
   },
   "inovaremanhwaversefrench": {
@@ -355,6 +365,9 @@
       "google": true,
       "youtube": true,
       "tiktok": true
+    },
+    "asusx": {
+      "google": true
     }
   },
   "inovaremanhwaverseita": {
@@ -396,6 +409,10 @@
       "youtube": true,
       "google": true,
       "tiktok": true
+    },
+    "asusx": {
+      "google": true,
+      "youtube": true
     }
   },
   "inovaremanhwaverseesp": {
@@ -434,6 +451,9 @@
     "asus": {
       "google": true,
       "tiktok": true
+    },
+    "asusx": {
+      "google": true
     }
   },
   "inovaremanhwaverseind": {
@@ -475,6 +495,9 @@
       "youtube": true,
       "google": true,
       "tiktok": true
+    },
+    "asusx": {
+      "google": true
     }
   },
   "inovaremanhwaverseing": {
@@ -514,6 +537,9 @@
     },
     "asus": {
       "youtube": false
+    },
+    "asusx": {
+      "google": true
     }
   },
   "inovaremanhwaverse": {
@@ -591,6 +617,10 @@
     },
     "asus": {
       "youtube": false
+    },
+    "asusx": {
+      "google": true,
+      "youtube": true
     }
   },
   "mentoriaiapro": {
@@ -668,6 +698,9 @@
     "asus": {
       "google": true,
       "tiktok": true
+    },
+    "asusx": {
+      "google": true
     }
   },
   "entrevistacomia": {
@@ -705,6 +738,9 @@
     },
     "asus": {
       "youtube": false
+    },
+    "asusx": {
+      "google": true
     }
   },
   "jornalcomia": {
@@ -743,6 +779,9 @@
     "asus": {
       "google": true,
       "tiktok": true
+    },
+    "asusx": {
+      "google": true
     }
   },
   "canalhistoriacomia": {
@@ -780,6 +819,9 @@
     },
     "asus": {
       "youtube": false
+    },
+    "asusx": {
+      "google": true
     }
   },
   "aulacomia": {
@@ -1026,6 +1068,9 @@
       "youtube": false,
       "google": true,
       "tiktok": true
+    },
+    "asusx": {
+      "google": true
     }
   },
   "rezaulkarimul355": {
@@ -1098,6 +1143,10 @@
       "youtube": false,
       "google": true,
       "tiktok": true
+    },
+    "asusx": {
+      "google": true,
+      "youtube": true
     }
   },
   "simonerebecaluizasilva": {
@@ -1163,6 +1212,9 @@
       "google": true,
       "youtube": true,
       "tiktok": true
+    },
+    "asusx": {
+      "google": true
     }
   },
   "revolutionemerson2": {
@@ -1975,6 +2027,9 @@
       "youtube": true,
       "google": true,
       "tiktok": true
+    },
+    "asusx": {
+      "google": true
     }
   },
   "emersonjosiel2031": {

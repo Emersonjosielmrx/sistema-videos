@@ -217,9 +217,15 @@ class Lote:
             p = e.split("@")[0].lower()
             vistos.add(p)
             out.append((p, e))
+        try:
+            cofre_contas = json.loads(Path(r"D:\logins-google\cofre\contas.json").read_text(encoding="utf-8")).get("contas", {})
+        except (OSError, ValueError):
+            cofre_contas = {}
         for p, info in sorted(mr._mapa_perfis().items()):
             if not p.startswith("ig_") and p not in vistos:
-                out.append((p, info.get("email") or f"{p}@gmail.com"))
+                email = info.get("email") or f"{p}@gmail.com"
+                eg = (cofre_contas.get(email) or {}).get("email_google")
+                out.append((p, eg or email))
         return out
 
     def abrir(self, p, e, k):

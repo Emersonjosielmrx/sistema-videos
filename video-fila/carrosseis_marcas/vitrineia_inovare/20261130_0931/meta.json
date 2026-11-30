@@ -1,0 +1,25 @@
+{
+ "conta": "vitrineia_inovare",
+ "marca": "Vitrine IA",
+ "capa": "Dúvidas simples travam suas vendas?",
+ "slides": [
+  {
+   "titulo": "O cliente quer decidir rápido",
+   "texto": "Quando alguém entra em contato para comprar, quer detalhes imediatos sobre modelos, medidas ou utilidade. Qualquer demora gera abandono."
+  },
+  {
+   "titulo": "Respostas genéricas não ajudam",
+   "texto": "Mensagens automáticas padrão não tiram dúvidas reais sobre itens do catálogo. O cliente precisa de orientação precisa para fechar o pedido."
+  },
+  {
+   "titulo": "Catálogo completo na conversa",
+   "texto": "O Vitrine IA aprende os detalhes de cada produto da sua loja, explicando características e recomendando a melhor opção na hora."
+  },
+  {
+   "titulo": "Atendimento pronto para vender",
+   "texto": "Sua vitrine passa a ter um suporte ativo que tira dúvidas pontuais e conduz o cliente com clareza até a finalização da compra."
+  }
+ ],
+ "legenda": "Dúvidas sem resposta na hora certa esfriam o interesse de quem quer comprar.\nCom o Vitrine IA, seu catálogo responde perguntas e orienta escolhas no momento certo.\nConheça como transformar conversas em pedidos finalizados.",
+ "gerado_em": "2026-11-30T09:35:01"
+}

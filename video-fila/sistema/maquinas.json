@@ -53,10 +53,10 @@
   },
   "asusx": {
    "hostname": "100.109.114.63",
-   "user": "emerson",
+   "user": "emerson-asusx",
    "port": 22,
    "tipo": "linux",
-   "papel": "render série/montagem, Fish, armazém (Omarchy/Arch)",
+   "papel": "render série/montagem, Fish, armazém (Linux Mint 22.3)",
    "acesso_omarchy": true,
    "acesso_pc1": true,
    "rede": "tailscale/publico"

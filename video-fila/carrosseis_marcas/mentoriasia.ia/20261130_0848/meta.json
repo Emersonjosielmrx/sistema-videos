@@ -1,0 +1,25 @@
+{
+ "conta": "mentoriasia.ia",
+ "marca": "Treinamentos e Mentorias IA",
+ "capa": "Cansado de travar criando automações?",
+ "slides": [
+  {
+   "titulo": "O abismo técnico",
+   "texto": "Tentar criar fluxos automáticos sem base técnica gera frustração constante e projetos abandonados no meio do caminho."
+  },
+  {
+   "titulo": "Comandos sem clareza",
+   "texto": "Usar instruções genéricas na inteligência artificial entrega soluções incompletas que exigem correções manuais o tempo todo."
+  },
+  {
+   "titulo": "Construção guiada e prática",
+   "texto": "Aprender a direcionar a tecnologia com clareza permite desenvolver sistemas funcionais mesmo sem dominar linguagens de programação."
+  },
+  {
+   "titulo": "Processos prontos para aplicar",
+   "texto": "Com orientações pontuais, comandos validados e mapas visuais, você transforma ideias em fluxos operacionais com autonomia."
+  }
+ ],
+ "legenda": "Criar automações não precisa ser um processo desgastante.\nCom direcionamento estruturado, você aprende a tirar ideias do papel com segurança e autonomia.",
+ "gerado_em": "2026-11-30T08:51:32"
+}

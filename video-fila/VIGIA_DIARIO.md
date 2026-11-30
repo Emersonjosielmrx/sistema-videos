@@ -612,3 +612,14 @@ STATUS: OK
 - Causa provável: Limite de cota diária do YouTube nas contas associadas às GPUs e controle padrão de pausa.
 - CONSERTO PROPOSTO: Nenhum necessário no código; aguardar renovação de cota e verificação de contas.
 - Estado: NADA A FAZER
+
+## 20261130_0835 — Guardião do disco e monitoramento de rotina ativo (D: com 4.68 GB livres)
+- Motivo / O que achei (trecho de log): Disco D: com 4.68 GB livres. Acionamento automático de backup_drive e limpeza de cache do Chrome realizados. Wise Memory Optimizer operando normalmente.
+- Causa provável: Uso contínuo de renderização e cache em disco.
+- CONSERTO PROPOSTO: Nenhum (Modo só aviso ativo — monitorando o ambiente com integridade preservada e otimização de RAM ativa).
+- Estado: NADA A FAZER
+## 20261130_1015 � Alerta de disco D: com 3.69 GB livres (abaixo do limite m�nimo de 8 GB)
+- Motivo / O que achei: Ronda autom�tica de 30/11 09:20 registrou "[MAQUINA] D livre 3,4 GB | C livre 15,8 GB", e checagem ao vivo confirmou D: com apenas 3.69 GB livres.
+- Causa prov�vel: Ac�mulo normal de arquivos de produ��o de v�deos e renders nas pastas compartilhadas e workspace.
+- CONSERTO PROPOSTO: nenhum (Modo S� Aviso: pro�bido apagar arquivos de workspace/materiais ou fazer limpeza de disco).
+- Estado: NADA A FAZER

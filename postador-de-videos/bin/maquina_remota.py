@@ -55,9 +55,8 @@ MAQUINAS = {"x200ma": {"ssh": "emerson@100.87.195.108", "porta": 9460,
             # quem confere é o chrome_conta.py de lá ("OCUPADO gravando"); entra na conta só depois do `ativar`
             # 30/10 (D39): puxar_http = arquivos vão/voltam por HTTP temporário do PC1 (o sshd do desktop derruba scp)
             "desktop": {"ssh": "desktop", "porta": 9460, "win": True, "puxar_http": True},
-            # 25/11 (dona: "todos workers"): notebooks Omarchy (Arch + Hyprland/Wayland), os mais rápidos. Por ora SÓ a
-            # fábrica do Fish (chrome_conta --proxy-fish + ponte na máquina); nenhuma conta de YouTube/TikTok ativada.
-            "asusx": {"ssh": "emerson@100.121.199.93", "porta": 9460},
+            # 25/11 (dona: "todos workers"): notebooks Omarchy (asusx formatado com Mint 22.3 em 28/11).
+            "asusx": {"ssh": "emerson-asusx@100.109.114.63", "porta": 9460},
             "itau": {"ssh": "emerson@100.100.73.28", "porta": 9460},
             # 23/10 (dona): o PC2 também, "deixe pronto pra quando eu for logar" — sem conta ativada não recebe nada
             # (as tentativas só passam por máquina ativada na conta). Ele renderiza o anime: fica atrás dos notebooks.
@@ -1492,9 +1491,10 @@ def logar(perfil, maquinas=None):
           f"\nFeche as janelas e rode: python bin\\maquina_remota.py ativar {perfil}")
 
 
-def instalar():
+def instalar(maquinas=None):
     codigo = (BIN / "netbooks" / "chrome_conta.py").read_bytes().replace(b"\r\n", b"\n")
-    for nome in MAQUINAS:
+    alvos = _lista(maquinas) or list(MAQUINAS)
+    for nome in alvos:
         r = Remoto(nome)
         if r.win:
             try:
@@ -1630,7 +1630,7 @@ def main(a):
         return 1
     cmd, resto = a[0], a[1:]
     if cmd == "instalar":
-        return instalar()
+        return instalar(resto)
     if cmd == "instalar-nsn":  # instalar-nsn [maquina ...]
         return instalar_nsn(resto)
     if cmd == "colher-flow" and resto:  # colher-flow <perfil> [maquina ...]: cookies Google p/ a saúde do Flow HTTP

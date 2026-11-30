@@ -1,0 +1,25 @@
+{
+ "conta": "gestaodegrupos.ia",
+ "marca": "Gestão de Grupos IA",
+ "capa": "Como manter seus grupos organizados?",
+ "slides": [
+  {
+   "titulo": "Mensagens demais para acompanhar",
+   "texto": "Grupos ativos acumulam centenas de mensagens ao longo do dia, tornando quase impossível acompanhar dúvidas importantes e manter as conversas realmente produtivas."
+  },
+  {
+   "titulo": "Moderação e recepção automáticas",
+   "texto": "Receba novos membros com mensagens personalizadas e mantenha o ambiente seguro aplicando regras de moderação sem precisar vigiar a tela o tempo todo."
+  },
+  {
+   "titulo": "Resumos claros e organizados",
+   "texto": "Em vez de ler centenas de mensagens acumuladas, você recebe atas e sínteses com os pontos principais discutidos pela comunidade durante o dia."
+  },
+  {
+   "titulo": "Respostas apenas quando necessário",
+   "texto": "O assistente inteligente atua pontualmente apenas quando é chamado ou ao detectar links, mantendo o fluxo natural da conversa entre os participantes."
+  }
+ ],
+ "legenda": "Manter uma comunidade ativa e produtiva exige organização constante.\nAutomatize a recepção, a moderação e os resumos das conversas dos seus grupos.\nSalve este post para transformar a gestão das suas comunidades.",
+ "gerado_em": "2026-11-30T09:03:35"
+}

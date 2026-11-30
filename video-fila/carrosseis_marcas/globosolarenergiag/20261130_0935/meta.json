@@ -1,0 +1,25 @@
+{
+ "conta": "globosolarenergiag",
+ "marca": "Globo Solar",
+ "capa": "Como o sol paraense gera energia?",
+ "slides": [
+  {
+   "titulo": "Luz que vira eletricidade",
+   "texto": "Os painéis no telhado captam a claridade do dia e iniciam a conversão dessa luz natural diretamente em corrente elétrica para o imóvel."
+  },
+  {
+   "titulo": "O papel do inversor",
+   "texto": "Essa energia gerada precisa ser adaptada pelo inversor solar para abastecer lâmpadas, geladeiras e outros aparelhos da sua rotina diária com segurança."
+  },
+  {
+   "titulo": "Funcionamento em dias nublados",
+   "texto": "Mesmo quando o céu fica encoberto pela chuva típica da região amazônica, o sistema continua operando com a radiação difusa disponível durante o dia."
+  },
+  {
+   "titulo": "Integração com a rede",
+   "texto": "A estrutura permanece conectada à rede elétrica local, garantindo fornecimento contínuo durante a noite ou em momentos de maior necessidade de consumo."
+  }
+ ],
+ "legenda": "Entenda como a claridade diária da nossa região se transforma em energia limpa para abastecer sua casa.\nO sol do Pará tem um potencial enorme que funciona até em dias com céu nublado.\nSalve este post para consultar sempre que quiser aprender sobre energia solar.",
+ "gerado_em": "2026-11-30T09:41:39"
+}
