@@ -486,6 +486,8 @@ def _lancar_conta(conta, est, papel=None):
                  f"_P('/tmp/rclone_in.conf').write_bytes(_b64.b64decode({conf_embutido!r}))\n"
                  "os.environ['RCLONE_CONF'] = '/tmp/rclone_in.conf'\n")
     topo += f"os.environ['TRAB_PAPEL'] = {(papel or _papel(conta))!r}\n"  # 02/11: longo OU curto, nunca os dois
+    if conta.get("sem_teste_voz"):
+        topo += "os.environ['TESTE_VOZ_NA_CONTA_TESTE'] = '0'\n"
     if livre:  # 02/11: o trabalhador não pega longo que a cota da semana corta no meio (conta nova = 6 h)
         topo += f"os.environ['TRAB_COTA_H'] = {str(livre)!r}\n"
     (d / trab).write_text(topo + codigo, encoding="utf-8")
@@ -971,6 +973,7 @@ def manter_teste(est):
         if not pend[0] and not pend[1]:
             estados.append(f"{user}: parada (sem teste nem longo)")
             continue
+        lancou = True  # 30/11: tentativa conta como 1 por volta (regra 27/11 contra 401 em lote)
         if _lancar_conta(conta, est, "teste") is None:
             estados.append(f"{user}: não lançou")
             continue

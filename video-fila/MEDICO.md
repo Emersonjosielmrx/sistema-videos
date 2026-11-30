@@ -1,38 +1,37 @@
-# 🩺 Médico da recuperação — 29/11 07:10
+# 🩺 Médico da recuperação — 30/11 07:10
 
 Leitura principal (dona 25/11): **ontem x anteontem** — 🟢 subiu 10%+, 🔴 caiu 10%+, ⚪ igual. O % da média de antes do ban fica só de referência.
 
 | Canal | Anteontem | Ontem | Ontem x anteontem | Últimos 3 dias | % da média pré-ban | Situação | Nobre 7 d | Decisão |
 |---|---:|---:|---:|---|---:|---|---:|---|
-| Vendas que Escalam | 20 | 312 | +1460% 🟢 | 85 / 20 / 312 | 86% | ✅ recuperado | 10/18 | observar |
-| Lei e Lucro | 47 | 139 | +196% 🟢 | 11 / 47 / 139 | 35% | 🟡 parcial | 7/9 | observar |
-| Comédia Noturna | 12 | 30 | +150% 🟢 | 14 / 12 / 30 | 1% | 🔴 restrito | 0/1 | observar |
-| Curiosidades Noturnas | 9 | 18 | +100% 🟢 | 7 / 9 / 18 | 2% | 🔴 restrito | 6/16 | observar |
-| Fio da Meada | 14 | 27 | +93% 🟢 | 31 / 14 / 27 | 1% | 🔴 restrito | 4/9 | observar |
-| Assist-IA Investimentos | 7 | 9 | +29% 🟢 | 5 / 7 / 9 | 1% | 🔴 restrito | 6/8 | em descanso até 2026-12-01 |
-| Mistérios Noturnos | 4.360 | 5.601 | +28% 🟢 | 4.878 / 4.360 / 5.601 | 161% | ✅ recuperado | 11/45 | recuperado — nada |
-| Tech Noturno | 2.013 | 2.562 | +27% 🟢 | 4.335 / 2.013 / 2.562 | 43% | 🟡 parcial | 8/42 | observar |
-| HistoriasEmFrames | 15 | 18 | +20% 🟢 | 17 / 15 / 18 | 0% | 🔴 restrito | 8/16 | observar |
-| inovare manhwa br | 7.999 | 8.921 | +12% 🟢 | 7.125 / 7.999 / 8.921 | 136% | ✅ recuperado | 9/35 | recuperado — nada |
-| Filme Noturno | 28 | 30 | +7% ⚪ | 36 / 28 / 30 | 2% | 🔴 restrito | 5/9 | em descanso até 2026-11-30 |
-| CenaReact | 34 | 25 | -26% 🔴 | 35 / 34 / 25 | 0% | 🔴 restrito | 7/13 | observar |
-| Clínica Lucrativa IA | 349 | 95 | -73% 🔴 | 612 / 349 / 95 | 10% | 🔴 restrito | 8/21 | SÓ NOBRE (21-22 h) |
-| Imóvel em Foco | 27 | 0 | -100% 🔴 | 45 / 27 / 0 | 0% | 🔴 restrito | 5/13 | observar |
+| Clínica Lucrativa IA | 95 | 993 | +945% 🟢 | 349 / 95 / 993 | 100% | ✅ recuperado | 8/18 | observar |
+| Mistérios Noturnos | 5.601 | 10.382 | +85% 🟢 | 4.360 / 5.601 / 10.382 | 298% | ✅ recuperado | 11/47 | recuperado — nada |
+| CenaReact | 25 | 33 | +32% 🟢 | 34 / 25 / 33 | 0% | 🔴 restrito | 7/11 | observar |
+| Tech Noturno | 2.562 | 2.364 | -8% ⚪ | 2.013 / 2.562 / 2.364 | 40% | 🟡 parcial | 8/44 | observar |
+| Fio da Meada | 27 | 24 | -11% 🔴 | 14 / 27 / 24 | 1% | 🔴 restrito | 4/7 | observar |
+| Assist-IA Investimentos | 9 | 8 | -11% 🔴 | 7 / 9 / 8 | 1% | 🔴 restrito | 5/6 | em descanso até 2026-12-01 |
+| Filme Noturno | 30 | 26 | -13% 🔴 | 28 / 30 / 26 | 2% | 🔴 restrito | 5/8 | observar |
+| HistoriasEmFrames | 18 | 12 | -33% 🔴 | 15 / 18 / 12 | 0% | 🔴 restrito | 8/13 | observar |
+| Curiosidades Noturnas | 18 | 12 | -33% 🔴 | 9 / 18 / 12 | 1% | 🔴 restrito | 7/16 | observar |
+| Vendas que Escalam | 312 | 167 | -46% 🔴 | 20 / 312 / 167 | 46% | 🟡 parcial | 11/17 | observar |
+| inovare manhwa br | 8.921 | 4.578 | -49% 🔴 | 7.999 / 8.921 / 4.578 | 70% | 🟡 parcial | 8/36 | observar |
+| Lei e Lucro | 139 | 38 | -73% 🔴 | 47 / 139 / 38 | 10% | 🔴 restrito | 7/8 | observar |
+| Comédia Noturna | 30 | 4 | -87% 🔴 | 12 / 30 / 4 | 0% | 🔴 restrito | 0/0 | DESCANSO 3 dias |
+| Imóvel em Foco | 0 | 1 | novo | 27 / 0 / 1 | 0% | 🔴 restrito | 6/9 | observar |
 
-**Resumo:** 10 subiram, 3 caíram, 1 iguais (ontem x anteontem).
+**Resumo:** 3 subiram, 10 caíram, 1 iguais (ontem x anteontem).
 
 ## Decisões desta rodada
-- Clínica Lucrativa IA: **so_nobre** — 10% da média e só 8/21 Shorts às 21-22 h
+- Comédia Noturna: **descanso** — restrito há 6 dias sem reagir (0%)
 
 ## Resultado das alavancas
-- Fio da Meada: **so_nobre** 26 -> 24 views/dia (❌ não mudou)
-- Filme Noturno: **controle_descanso** 39 -> 31 views/dia (❌ não mudou)
-- Imóvel em Foco: **controle_descanso** 84 -> 24 views/dia (❌ não mudou)
-- Assist-IA Investimentos: **controle_so_nobre** 13 -> 7 views/dia (❌ não mudou)
-- Filme Noturno: **controle_descanso** 36 -> 29 views/dia (❌ não mudou)
-- Assist-IA Investimentos: **controle_descanso** 10 -> 8 views/dia (❌ não mudou)
-- Fio da Meada: so_nobre vs controle = 1.46x
+- HistoriasEmFrames: **descanso** 22 -> 15 views/dia (❌ não mudou)
+- Assist-IA Investimentos: **controle_descanso** 8 -> 8 views/dia (❌ não mudou)
+- Vendas que Escalam: **so_nobre** 402 -> 240 views/dia (❌ não mudou)
+- Vendas que Escalam: so_nobre vs controle = 0.94x
+- HistoriasEmFrames: descanso vs controle = 0.86x
 
 ## Placar das alavancas (aprendizado)
-- so_nobre: 3 melhorou / 5 não
+- so_nobre: 3 melhorou / 6 não
+- descanso: 0 melhorou / 1 não
 - não funcionam (o médico não usa mais): nenhuma

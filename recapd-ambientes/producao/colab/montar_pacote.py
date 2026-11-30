@@ -31,7 +31,7 @@ SOLTOS = [r"D:\hipercool-videos\config\repertorio_narrador.json", r"D:\hipercool
 
 
 def _destino(caminho_win):
-    p = str(caminho_win)
+    p = str(caminho_win).replace("\\sistema\\0-BASE-COMPARTILHADA\\", "\\")
     return f"{DESTINO}/{p[0].upper()}/" + p[3:].replace("\\", "/")
 
 

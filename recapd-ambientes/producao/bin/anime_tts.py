@@ -1659,17 +1659,18 @@ def _narrar_xtts(lines, audio_dir, so=None):
         # 25/11 dona: XTTS 88 = XTTS 8 + modelo TREINADO do narrador (vozes/<voz>/xtts_ft/model.pth). Sem treino
         # NÃO vira XTTS 8 escondido: avisa alto, grava marca e deixa a frase pro próximo motor.
         _v88 = os.environ.get("VOZ_CLONADA") or ""
-        _ck88 = VOZES_DIR / Path(_v88).name / "xtts_ft"
-        if not (_ck88 / "model.pth").exists() and (
+        _pv88 = VOZES_DIR / Path(_v88).name
+        _ck88 = _pv88 / "xtts_ft"
+        _tem88 = bool(_v88 and (_ck88 / "model.pth").exists() and (_pv88 / "referencia_fish.wav").exists())
+        if not _tem88 and (
             (so is not None and os.environ.get("XTTS88_REVEZ_SEM_TREINO", "1") == "1")
             or (so is None and os.environ.get("XTTS88_FALLBACK_SOLO", "1") == "1")
         ):
-            # 25/11: revezamento (vários narradores no vídeo, so = só as frases desta voz): a voz SEM treino narra no
-            # XTTS 8 normal (avisa no log) em vez de travar o vídeo inteiro. Vídeo solo sem treino continua = erro.
-            logging.warning(f"[xtts88] {_v88} sem modelo treinado — no revezamento narra no XTTS 8 normal")
+            modo_fb = "no revezamento" if so is not None else "em solo"
+            logging.warning(f"[xtts88] {_v88} sem modelo/ref treinado — {modo_fb} narra no XTTS 8 normal")
             os.environ.pop("XTTS_CKPT", None)
             versao = "8"
-        elif not (_v88 and (_ck88 / "model.pth").exists()):
+        elif not _tem88:
             logging.error(f"[xtts88] {_v88 or 'sem narrador'} NÃO tem modelo treinado em {_ck88} — "
                           "XTTS 88 exige treino do narrador; treine a voz antes (job_xtts_finetune.py)")
             try:
@@ -1686,7 +1687,10 @@ def _narrar_xtts(lines, audio_dir, so=None):
         return
     try:
         voz = os.environ.get("VOZ_CLONADA") or ""
-        pv = _pasta_fish()
+        pv = (VOZES_DIR / Path(voz).name) if (os.environ.get("XTTS_CKPT") and voz) else _pasta_fish()
+        if pv is None:
+            logging.warning("[xtts] sem pasta de referencia — segue no Fish/Kitten")
+            return
         ref = pv / "referencia_fish.wav"
         if not ref.exists():
             logging.warning(f"[xtts] {pv.name} sem trecho real — segue no Fish/Kitten")

@@ -357,7 +357,10 @@ def _baixar_voz_drive(voz, destino):
     if not rcl or not conf:
         return
     try:
-        subprocess.run([rcl, "--config", conf, "copy", f"manhwa-drive:colab_recap/vozes/{voz}", str(destino)],
+        import anime_tts as _at
+        _q88 = str(_at._xtts_versao() or "").startswith("88")
+        _ex = ["--exclude", "xtts_ft_completo_5gb/**"] + ([] if _q88 else ["--exclude", "xtts_ft/**"])
+        subprocess.run([rcl, "--config", conf, "copy", f"manhwa-drive:colab_recap/vozes/{voz}", str(destino), *_ex],
                        capture_output=True, timeout=900)
         logging.info(f"[personagem] voz {voz} baixada do Drive")
     except Exception as e:  # noqa: BLE001
@@ -384,8 +387,16 @@ def _falas_personagem(lines, originais, audio_dir, impactos):
     try:
         for voz in dict.fromkeys(marc.values()):
             pv_ = anime_tts.VOZES_DIR / voz
-            if not (pv_ / f"{voz}.pth").exists() and not (pv_ / "referencia_fish.wav").exists():
+            _q88 = str(anime_tts._xtts_versao() or "").startswith("88")
+            _falta_88 = _q88 and not (pv_ / "xtts_ft" / "model.pth").exists() and not (pv_ / "_sem_xtts_ft").exists()
+            if (not (pv_ / f"{voz}.pth").exists() and not (pv_ / "referencia_fish.wav").exists()) or _falta_88:
                 _baixar_voz_drive(voz, pv_)  # 23/11: o elenco é escolhido aqui dentro; o pedido não trazia as vozes
+                if _q88 and not (pv_ / "xtts_ft" / "model.pth").exists():
+                    try:
+                        pv_.mkdir(parents=True, exist_ok=True)
+                        (pv_ / "_sem_xtts_ft").write_text("0", encoding="utf-8")
+                    except OSError:
+                        pass
             if not (pv_ / f"{voz}.pth").exists() and not (pv_ / "referencia_fish.wav").exists():
                 logging.warning(f"[personagem] voz {voz} não está nesta máquina — falas ficam com o narrador")
                 continue

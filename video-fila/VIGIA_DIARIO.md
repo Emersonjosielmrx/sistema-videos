@@ -597,3 +597,18 @@ STATUS: OK
 - Causa provável: PC2 desligado, inacessível ou com serviço SSH temporariamente indisponível, aliado a flutuações pontuais de rede / conectividade com a API externa.
 - CONSERTO PROPOSTO: nenhum (falha de rede externa/conectividade ao nó remoto e API que se recuperam automaticamente ou requerem verificação física do operador).
 - Estado: NADA A FAZER
+## 20261130_0415 — Vigia em modo de monitoramento; disco D com 3.32 GB livres e Wise Memory Optimizer ativo
+- Motivo / O que achei (trecho de log): O disco D: encontra-se com 3.32 GB livres (abaixo do limite ideal de 8 GB). O Wise Memory Optimizer (PID 6340) está ativo e rodando. Ronda e monitores em execução contínua.
+- Causa provável: Acúmulo normal de arquivos de render e artefatos de vídeo nos projetos e pastas de saída no disco D:.
+- CONSERTO PROPOSTO: Nenhum (Modo só aviso ativo — sem limpeza ou alteração de código/processos permitida).
+- Estado: PRECISA REVISÃO
+## 20261130_0715 � recap longo: status da VPS ileg�vel por falha transiente de rede (Timeout SSH/URLError)
+- Motivo / O que achei (trecho de log): `desktop_vigia.log` relata falhas cont�nuas de conex�o SSH com o PC2 (`100.73.7.19 port 2223: Connection timed out`) e indisponibilidade transit�ria na consulta � VPS. Os demais processos e renderiza��es locais continuam funcionando perfeitamente (conforme `celulares.log`).
+- Causa prov�vel: Instabilidade tempor�ria de rede ou PC2 inacess�vel momentaneamente.
+- CONSERTO PROPOSTO: nenhum (falha transiente e rotineira de conex�o SSH/rede sem impacto cr�tico nos processos locais).
+- Estado: NADA A FAZER
+## 20261130_0735 — Recap longo com 24 de 25 GPUs sem conta verificada e rotinas normais
+- Motivo / O que achei (trecho de log): Monitoramento de rotina indica que o recap longo está pausado devido ao limite de contas (24 de 25 GPUs sem conta verificada / cota esgotada), enquanto os Shorts do parceiro e demais rotinas locais operam normalmente. O Wise Memory Optimizer (PID 6340) está ativo e rodando.
+- Causa provável: Limite de cota diária do YouTube nas contas associadas às GPUs e controle padrão de pausa.
+- CONSERTO PROPOSTO: Nenhum necessário no código; aguardar renovação de cota e verificação de contas.
+- Estado: NADA A FAZER

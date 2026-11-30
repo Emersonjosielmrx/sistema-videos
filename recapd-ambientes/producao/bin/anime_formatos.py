@@ -535,6 +535,10 @@ def preparar_formato(falas, audio_dir):
     bases = audio_dir / "_base_formato"
     bases.mkdir(parents=True, exist_ok=True)
     por_voz, depois = {}, []
+    _xtts_v = str(anime_tts._xtts_versao() or "")
+    _xtts_ok = bool(_xtts_v and anime_tts._xtts_pronto())
+    _falas_txt = [anime_tts._seguro(x["fala"].strip()) for x in falas]
+    _por_voz_xtts = {}
     for i, x in enumerate(falas):
         out = audio_dir / f"audio_{i}.wav"
         if out.exists() and out.stat().st_size > 500:
@@ -543,6 +547,27 @@ def preparar_formato(falas, audio_dir):
         if _trecho_original(voz, x["fala"], out):  # bordão com o áudio real: nivela igual, sem o efeito da voz clonada
             depois.append((out, None, None))
             continue
+        if _xtts_ok and (not _xtts_v.startswith("88") or (anime_tts.VOZES_DIR / voz / "xtts_ft" / "model.pth").exists()):
+            _por_voz_xtts.setdefault(voz, set()).add(i)
+    if _por_voz_xtts:
+        _antes_vc = os.environ.get("VOZ_CLONADA")
+        try:
+            for _vx, _idxs in _por_voz_xtts.items():
+                os.environ["VOZ_CLONADA"] = _vx
+                try:
+                    anime_tts.preparar_clone(_falas_txt, audio_dir, [], so=_idxs, abertura=False)
+                except Exception as _ex:
+                    logging.warning(f"[formato] xtts {_vx} falhou ({type(_ex).__name__}: {_ex}) - segue RVC")
+        finally:
+            if _antes_vc is None:
+                os.environ.pop("VOZ_CLONADA", None)
+            else:
+                os.environ["VOZ_CLONADA"] = _antes_vc
+    for i, x in enumerate(falas):
+        out = audio_dir / f"audio_{i}.wav"
+        if out.exists() and out.stat().st_size > 500:
+            continue
+        voz = x["voz"]
         pv = cfg["vozes"].get(voz, {"base": "K", "st": 0})
         es = cfg["estilos"].get(x.get("estilo", "normal"), cfg["estilos"]["normal"])
         extra = {"tom_extra": int(pv["st"]) + int(es["st"]), "f0_escala": es["f0_escala"], "final_st": es["final_st"],

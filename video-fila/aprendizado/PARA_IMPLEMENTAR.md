@@ -1,6 +1,6 @@
 # Aprendizado com os parceiros — PARA IMPLEMENTAR (refeito a cada rodada; não editar à mão)
 
-Atualizado 30/11/2026 00:35. Gerado por D:\video-fila\aprendizado.py.
+Atualizado 30/11/2026 07:04. Gerado por D:\video-fila\aprendizado.py.
 
 OBRIGATÓRIO (dona 01/11): ninguém implanta isto sozinho — o chat que for melhorar vídeo analisa estes itens
 ANTES de editar e marca cada um. Passo a passo: D:\video-fila\aprendizado\LEIA_ANTES_DE_MELHORAR.md
@@ -14,119 +14,9 @@ com backup) ou descartar com motivo. Depois:
 Candidato = o dono não respondeu em 24 h e a nota era >= 7: é sugestão, não ordem. Cuidado com o que já existe
 na produção, com humor/visual que derruba monetização e com marca do parceiro (não copiar marca).
 
-## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (16)
+## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (0)
 
-### 1. [jeito_de_falar] Estrutura de guia rápido estilo 'checklist binário' (Entidade X -> Requisito A + Requisito B)
-- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
-- como aplicar: Adotar o formato 'Qual [item] usar pra cada [situação]?' em roteiros tutoriais rápidos (ex: qual software/configuração/estratégia pra cada objetivo).
-- por que é novo: Nossos roteiros costumam focar em narrativa ou curiosidades soltas; essa fórmula de pareamento direto e prático (Qual X para cada Y: 'Pra X, vara A e isca B') gera alto salvamento/compartilhamento.
-- exemplos: https://www.youtube.com/watch?v=GTUW7cbj9rI seg 0.0 (trecho 3b2e209d.mp3)
-- ids: 3b2e209d
-
-### 2. [visual] Split-screen temático 50/50 com cena de entrevista na sauna em cima e foto/contexto do jogador embaixo
-- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
-- como aplicar: Quando narrar bastidores de atletas ou criadores, dividir a tela exatamente ao meio: topo com a gravação do podcast/entrevista e base com imagem de arquivo em alta da notícia/lance
-- por que é novo: Nossos cortes utilizam layouts verticais cheios ou recortes de mascote/memes sobrepostos, sem essa divisão simétrica 50/50 separando o bate-papo informal da matéria/jogada em questão
-- exemplos: https://www.youtube.com/watch?v=TaBrCh6Je4o seg 2.5 (trecho 159b89de.mp4)
-- ids: 159b89de
-
-### 3. [visual] Miniaturas flutuantes redondas com borda branca mostrando fotos dos jogadores/técnicos citados (ex: Nuno Espírito Santo, escalação em campo)
-- visto em 1 vídeo(s) · nota máx. 9 · modelos: gemini
-- como aplicar: Adicionar assets de fotos de jogadores/clubes dentro de um container circular com borda branca grossa e sombra projetada (drop shadow) flutuando dinamicamente na tela quando forem mencionados.
-- por que é novo: Uso de imagens recortadas em círculos com borda branca e sombra suave flutuando para ilustrar o contexto da história sem ocupar a tela inteira.
-- exemplos: https://www.youtube.com/watch?v=TaBrCh6Je4o seg 2.5
-- ids: 4dd92ea1
-
-### 4. [visual] Uso de painel de controle industrial (botão de acionamento) em close-up para marcar o início de uma ação mecânica pesada.
-- visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
-- como aplicar: Inserir shots de close-up operando botões, alavancas ou telas touch em vídeos de processos industriais ou tecnologia antes de uma reviravolta ou corte dinâmico.
-- por que é novo: Mostra a interação física humana direta com o comando da máquina de forma imersiva e tátil, o que gera expectativa para a ação.
-- exemplos: https://www.youtube.com/watch?v=sVORL2G36OM seg 21.2 (trecho 16bdb1eb.mp4)
-- ids: 16bdb1eb
-
-### 5. [visual] Corte transversal em perspectiva 'raio-x' mostrando a parte aérea da planta e a camada de compostagem/solo subterrânea simultaneamente
-- visto em 1 vídeo(s) · nota máx. 8 · modelos: claude-sonnet
-- como aplicar: Usar em ganchos ou explicações científicas/curiosidades de cultivo: gerar ou gravar tomadas divididas em duas camadas (superfície + corte subterrâneo detalhado)
-- por que é novo: Nosso pipeline usa cortes retos ou imagens planas; não temos esse enquadramento visual split/corte geológico de solo mostrando raízes e adubo agindo por baixo da lona plástica
-- exemplos: https://www.youtube.com/watch?v=f9Xxl1 seg 1.3 (trecho 959da680.mp4)
-- ids: 959da680
-
-### 6. [visual] Corte transversal mostrando a camada subterrânea de composto orgânico/húmus sob as árvores
-- visto em 1 vídeo(s) · nota máx. 9 · modelos: gemini
-- como aplicar: Utilizar imagens geradas por IA em corte transversal (mockup 2D/3D) para explicar conceitos de agricultura ou biologia de solos em vídeos educativos.
-- por que é novo: Visual revelador de seção transversal (solo + matéria orgânica + raízes) que ilustra processos de permacultura de forma didática e estética.
-- exemplos: https://www.youtube.com/watch?v=f9Xxl1 seg 0.0 (trecho a0910f13.mp4)
-- ids: a0910f13
-
-### 7. [visual] Legenda centralizada e espaçada em maiúsculas com tom dramático/narrativo estilo mini-documentário.
-- visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
-- como aplicar: Aplicar legendas centralizadas em caixa alta com fonte limpa e traçado sutil para conteúdos de narrativa de histórias longas.
-- por que é novo: Usa estilo minimalista de legenda centralizada linha por linha com transição limpa para vídeos em formato estilo 'storytelling/relato real'.
-- exemplos: https://www.youtube.com/watch?v=qmUX6oao2Sw seg 4.8 (trecho 37e73200.mp4)
-- ids: 37e73200
-
-### 8. [efeito] Dupla exposição / overlay translúcido de tela de celular com gráfico sobreposto ao vídeo do Capitólio em movimento
-- visto em 1 vídeo(s) · nota máx. 8 · modelos: claude-sonnet
-- como aplicar: Aplicar blend mode 'screen' ou opacidade ~60% em vídeos verticais de telas (gráficos, prints, apps) por cima de filmagens temáticas para ilustrar dados sem cortar a dinâmica visual.
-- por que é novo: Não temos nos nossos cortes_fx ou hyperframes um blend mode (screen/add/opacity) mesclando tela de smartphone com app financeiro e o b-roll ao fundo.
-- exemplos: https://www.youtube.com/watch?v=1TgrZsZRMfY seg 1.5 (trecho b11b175a.mp4)
-- ids: b11b175a
-
-### 9. [visual] Dupla exposição / sobreposição de tela com gráfico de celular transparente sobre a fachada do Capitólio americano.
-- visto em 1 vídeo(s) · nota máx. 9 · modelos: gemini
-- como aplicar: Aplicar o efeito de sobreposição (blend mode screen/overlay) com baixa opacidade de um gráfico de ações sobre cenas de contexto político ou econômico nos primeiros segundos.
-- por que é novo: Mistura interface de aplicativo de trading sobre imagens de arquivo institucionais/políticas para criar um apelo visual dinâmico e investigativo.
-- exemplos: https://www.youtube.com/watch?v=1TgrZsZRMfY seg 0.0 (trecho a0dae8ab.mp4)
-- ids: a0dae8ab
-
-### 10. [visual] Destaque cromático por segmento em modelo 3D com anel de torção
-- visto em 1 vídeo(s) · nota máx. 7.5 · modelos: claude-sonnet
-- como aplicar: Aplicar tint/máscara bicolor com highlight circular na área de transição quando explicar mecânicas corporais ou fatiamento de objetos técnicos.
-- por que é novo: Usa coloração segmentada (metade salmão / metade cinza) com um anel indicador na junção para explicar visualmente rotação biomecânica independente.
-- exemplos: https://www.youtube.com/watch?v=DqV2fb1-4kU seg 17.9 (trecho 2ffa3111.mp4)
-- ids: 2ffa3111
-
-### 11. [visual] Multiplicação em grid 3D com variações de dano/acessório
-- visto em 1 vídeo(s) · nota máx. 8 · modelos: claude-sonnet
-- como aplicar: Ao citar dados de porcentagem ou fração populacional, enfileirar modelos idênticos repetidos aplicando variações visuais (ex: curativo) nos itens afetados.
-- por que é novo: Exibe formação de vários clones do modelo 3D em perspectiva isométrica onde alguns elementos têm ataduras/gesso para ilustrar estatística real.
-- exemplos: https://www.youtube.com/watch?v=DqV2fb1-4kU seg 26.2 (trecho 64df9614.mp4)
-- ids: 64df9614
-
-### 12. [visual] Modelo 3D animado demonstrando a física do gato caindo e girando em duas metades (cintura e coluna)
-- visto em 1 vídeo(s) · nota máx. 10 · modelos: gemini
-- como aplicar: Criar ou utilizar animações 3D esquemáticas simples para explicar mecânica, física ou biologia nos nossos vídeos explicativos.
-- por que é novo: Usa simulação 3D didática e limpa para explicar um conceito biomecânico complexo passo a passo.
-- exemplos: https://www.youtube.com/watch?v=DqV2fb1-4kU seg 1.4 (trecho f03b8877.mp4)
-- ids: f03b8877
-
-### 13. [efeito] Explosão dramática de fogo em área externa cobrindo a tela
-- visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
-- como aplicar: Utilizar como transição dramática ou clímax em vídeos de batalha ou momentos de reviravolta extrema.
-- por que é novo: Uso de efeito VFX pesado de energia/fogo em cena aberta que não temos na nossa biblioteca padrão de transições simples.
-- exemplos: https://www.youtube.com/watch?v=rXa7Dv-7-P0 seg 4158.0 (trecho 2f8fcef1.mp4)
-- ids: 2f8fcef1
-
-### 14. [visual] Mascote em forma de capivara lendo livro no canto inferior direito
-- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
-- como aplicar: Criar um asset de mascote temático leitor/estudioso segurando um livro/mangá no canto inferior para momentos de recapitulação ou narração dramática da trama.
-- por que é novo: Nosso banco de mascotes foca em reações humanas/anime de garotas ou poses expressivas avulsas, não temos uma pose ou mascote animal narrador/leitor segurando um livro com laranja na cabeça simulando narração da história.
-- exemplos: https://www.youtube.com/watch?v=2nbZnl0yoCs seg 2235.0 (trecho dcec1ddf.mp4)
-- ids: dcec1ddf
-
-### 15. [visual] Overlay de repetição de texto vermelho 'ERROR' com glitch e distorção em perspectiva cilíndrica cobrindo o frame
-- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
-- como aplicar: Aplicar como transição de choque/bug mental quando um personagem erra feio ou surta, com ruído de alerta digital ao fundo
-- por que é novo: Nosso acervo de efeitos e memes não possui overlay de HUD de erro cibernético/sci-fi para momentos de falha crítica ou surto mental
-- exemplos: https://www.youtube.com/watch?v=dI3kj3gJUtU seg 1139.6 (trecho af8e47b9.mp4)
-- ids: af8e47b9
-
-### 16. [visual] Uso de transição com glitch/erro digital em tela vermelha estilo cyberpunk
-- visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
-- como aplicar: Aplicar filtros de distorção RGB e sobreposição de linhas vermelhas com texto 'ERROR' em transições de cenas tensas.
-- por que é novo: Cria uma estética de falha de sistema/Cyberpunk 2077 imersiva que nossos recursos padrão não cobrem com essa fidelidade dramática.
-- exemplos: https://www.youtube.com/watch?v=dI3kj3gJUtU seg 964.2 (trecho 6dfabc6a.mp4)
-- ids: 6dfabc6a
+(nenhum)
 
 ## B. Candidatos (sem resposta em 24 h): 539 grupo(s), os 40 mais fortes
 

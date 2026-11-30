@@ -528,8 +528,8 @@ def fazer(pid, gpu=None):
             destino_voz = RAIZ / "D/hipercool-materiais/models/rvc/vozes" / voz
             # 26/10: vozes ficam num cache único do Drive (colab_recap/vozes/<voz>); pedido antigo ainda traz a dele
             # 25/11: vozes/<voz>/xtts_ft = modelo XTTS 88 treinado (1,8-5,6 GB) — só baixa se o pedido for 88
-            _quer88 = str((pedido.get("longo_override") or {}).get("xtts_versao") or "").startswith("88")
-            _sem88 = [] if _quer88 else ["--exclude", "xtts_ft/**", "--exclude", "xtts_ft_completo_5gb/**"]
+            _quer88 = _quer_xtts88(pedido)
+            _sem88 = ["--exclude", "xtts_ft_completo_5gb/**"] if _quer88 else ["--exclude", "xtts_ft/**", "--exclude", "xtts_ft_completo_5gb/**"]
             try:
                 rc("copy", f"manhwa-drive:colab_recap/vozes/{voz}", str(destino_voz), *_sem88)
             except RuntimeError:
@@ -553,7 +553,7 @@ def fazer(pid, gpu=None):
             for v in pedido.get("vozes_extra") or []:  # 28/10: vozes de personagem (anime-pipeline._falas_personagem)
                 try:
                     rc("copy", f"manhwa-drive:colab_recap/vozes/{v}", str(RAIZ / "D/hipercool-materiais/models/rvc/vozes" / v),
-                       "--exclude", "xtts_ft/**", "--exclude", "xtts_ft_completo_5gb/**")  # 25/11: personagem não usa o 88
+                       *_sem88)
                 except RuntimeError:
                     print(f"[{_agora()}] {pid}: voz de personagem {v} não baixou — essas falas ficam com o narrador",
                           flush=True)
@@ -865,11 +865,11 @@ def fazer_short(pid):
     shutil.rmtree(local, ignore_errors=True)
     rc("copy", f"{FILA_SH}/{pid}", str(local))
     ped = json.loads((local / "pedido.json").read_text(encoding="utf-8"))
-    _q88 = str((ped.get("longo_override") or {}).get("xtts_versao") or ped.get("xtts_versao") or "").startswith("88")
+    _q88 = _quer_xtts88(ped)
     for voz in ped.get("vozes") or []:
         try:
             rc("copy", f"manhwa-drive:colab_recap/vozes/{voz}", str(RAIZ / "D/hipercool-materiais/models/rvc/vozes" / voz),
-               *([] if _q88 else ["--exclude", "xtts_ft/**", "--exclude", "xtts_ft_completo_5gb/**"]))  # 25/11
+               *(["--exclude", "xtts_ft_completo_5gb/**"] if _q88 else ["--exclude", "xtts_ft/**", "--exclude", "xtts_ft_completo_5gb/**"]))
         except RuntimeError:
             pass
     env_ped = {k: str(v) for k, v in (ped.get("env") or {}).items()}
@@ -1378,7 +1378,18 @@ def loop_teste():
         # 27/11: a conta de teste também faz a fila de TESTES DE VOZ (fila_teste_voz: XTTS 88, treinos de narrador,
         # réplicas) — antes ela só olhava a fila_teste de vídeo e os 13 testes de voz ficaram parados com a conta
         # rodando. 1 teste de voz por volta, antes da fila_teste. TESTE_VOZ_NA_CONTA_TESTE=0 desliga.
-        if os.environ.get("TESTE_VOZ_NA_CONTA_TESTE", "1") != "0":
+        # 30/11: pedido na fila_teste com "conta_teste": QUEM tem prioridade sobre fila_teste_voz
+        _tem_meu_teste = False
+        try:
+            for _p in rc("lsf", FILA_TESTE, "--dirs-only").split():
+                _p = _p.rstrip("/")
+                _ns = set(rc("lsf", f"{FILA_TESTE}/{_p}").split())
+                if _livre(_ns) and json.loads(rc("cat", f"{FILA_TESTE}/{_p}/pedido.json")).get("conta_teste") == QUEM:
+                    _tem_meu_teste = True
+                    break
+        except Exception:
+            pass
+        if not _tem_meu_teste and os.environ.get("TESTE_VOZ_NA_CONTA_TESTE", "1") != "0":
             _antes_tv = _TRAB["ultimo"]
             try:
                 lote_teste_voz()

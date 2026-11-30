@@ -1,0 +1,25 @@
+{
+ "conta": "fakenews.ia4",
+ "marca": "Fato ou Fake",
+ "capa": "O vidro é realmente um líquido?",
+ "slides": [
+  {
+   "titulo": "A lenda das catedrais",
+   "texto": "Muitos acreditam que janelas antigas são mais grossas embaixo porque o vidro escorreu com o tempo, mas isso é um mito antigo de fabricação."
+  },
+  {
+   "titulo": "Estado físico incomum",
+   "texto": "O vidro é classificado cientificamente como um sólido amorfo, uma estrutura rígida onde as moléculas não formam um padrão cristalino perfeitamente organizado."
+  },
+  {
+   "titulo": "Comportamento quase congelado",
+   "texto": "Suas moléculas estão presas em posições fixas, exatamente como nos sólidos, impedindo qualquer movimento ou fluxo perceptível na temperatura ambiente comum."
+  },
+  {
+   "titulo": "Verdadeiro veredito científico",
+   "texto": "Embora tenha uma estrutura atômica desordenada semelhante aos líquidos, o vidro se comporta na prática e na física puramente como um sólido rígido."
+  }
+ ],
+ "legenda": "Você provavelmente já ouviu falar que o vidro escorre bem devagar com os séculos.\nA ciência explica que essa estrutura curiosa não funciona exatamente dessa forma.\nSalve este post para consultar mais curiosidades científicas no seu dia a dia.",
+ "gerado_em": "2026-11-30T07:57:26"
+}

@@ -575,8 +575,9 @@ def _publicar(ficha, d):
         if (ficha / extra).exists():
             shutil.copy2(ficha / extra, pasta / extra)
     anota = pasta / "_postar_path.txt"
+    _n_cap = _parte(ficha.name)
     cmd = [PY, "-X", "utf8", str(PUBLISH), "--video", str(video), "--anime", d.get("anime") or ficha.name[:40],
-           "--cap", "1", "--formato", "deitado", "--midia", "manhwa", "--source-url", d.get("source_url", ""),
+           "--cap", str(_n_cap if _n_cap < 999 else 1), "--formato", "deitado", "--midia", "manhwa", "--source-url", d.get("source_url", ""),
            "--titulo-original", d.get("titulo_original", ""), "--anota-postar", str(anota), "--sem-qa"]
     if (pasta / "roteiro.txt").exists():
         cmd += ["--roteiro", str(pasta / "roteiro.txt")]
@@ -1058,7 +1059,7 @@ def rodada(ver=False):
                     ja = []
                 # 19/11 dona ("eu disse pra postar público pra eu ver"): TODO longo novo abre público assim que sobe (com a
                 # capa reserva; a própria troca depois). LONGO_TODOS_PUBLICO_JA=0 volta a só a lista publicar_ja.
-                if os.environ.get("LONGO_TODOS_PUBLICO_JA", "1") != "0":
+                if os.environ.get("LONGO_TODOS_PUBLICO_JA", "0") != "0":
                     ja = list(ja) + [ficha.name[:11]]
                 if p.get("capa_depois"):  # 05/11: capa gerada depois; o capas_depois.py abre quando aplicar
                     try:

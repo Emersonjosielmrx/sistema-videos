@@ -5,7 +5,7 @@
       "bonus_dia": "2026-11-17",
       "ultima_mudanca": "2026-11-14T21:12:15-03:00",
       "motivo": "desceu: rende pouco (mediana 5 em 48 h) — vagas vão pros canais fortes",
-      "bonus_negado": "2026-11-30T03"
+      "bonus_negado": "2026-11-30T08"
     },
     "novo_assistiainvestimentos": {
       "extra": 0,
@@ -22,7 +22,7 @@
     },
     "novo_bichonoturno": {
       "extra": 0,
-      "bonus_negado": "2026-11-30T03",
+      "bonus_negado": "2026-11-30T08",
       "ultima_mudanca": "2026-11-15T21:12:48-03:00",
       "motivo": "desceu: rende pouco (mediana 22 em 48 h) — vagas vão pros canais fortes"
     },
@@ -31,7 +31,7 @@
       "bonus_dia": "2026-11-17",
       "ultima_mudanca": "2026-11-14T21:12:15-03:00",
       "motivo": "desceu: rende pouco (mediana 6 em 48 h) — vagas vão pros canais fortes",
-      "bonus_negado": "2026-11-30T03"
+      "bonus_negado": "2026-11-30T08"
     },
     "novo_universo_ia_d6s": {
       "extra": 0,
@@ -54,7 +54,9 @@
       "bonus_dia": "2026-11-23",
       "punido": "2026-11-20T23:15:47-03:00",
       "so_nobre": "21-23",
-      "medico": "so_nobre 2026-11-23T11:33: 22% da média e só 0/25 Shorts às 21-22 h"
+      "medico": "descanso 2026-11-30T07:10: restrito há 6 dias sem reagir (0%)",
+      "descanso_ate": "2026-12-03T07:10:02-03:00",
+      "descanso_feito": "2026-11-30"
     },
     "novo_curiosidadesnoturnas": {
       "extra": 0,
@@ -72,18 +74,18 @@
       "bonus_dia": "2026-11-17",
       "ultima_mudanca": "2026-11-17T13:23:49-03:00",
       "motivo": "desceu: pegou 'limite diário' do YouTube",
-      "bonus_negado": "2026-11-30T03",
+      "bonus_negado": "2026-11-30T08",
       "limite_em": "2026-11-17T13:23:49-03:00"
     },
     "novo_doramanoturno": {
       "extra": 0,
-      "bonus_negado": "2026-11-30T03",
+      "bonus_negado": "2026-11-30T08",
       "ultima_mudanca": "2026-11-24T01:23:37-03:00",
       "motivo": "desceu: rende pouco (mediana 3 em 48 h) — vagas vão pros canais fortes"
     },
     "novo_esportenoturno": {
       "extra": 5,
-      "bonus_negado": "2026-11-30T03",
+      "bonus_negado": "2026-11-30T08",
       "ultima_mudanca": "2026-11-14T21:12:15-03:00",
       "motivo": "subiu (canal forte, mediana 1267 em 48 h, 1 degrau/dia): encheu o teto 8"
     },
@@ -124,7 +126,7 @@
     },
     "novo_gamenoturno": {
       "extra": 0,
-      "bonus_negado": "2026-11-30T03",
+      "bonus_negado": "2026-11-30T08",
       "ultima_mudanca": "2026-11-06T05:47:28-03:00",
       "motivo": "desceu: pegou 'limite diário' do YouTube"
     },
@@ -174,11 +176,11 @@
       "bonus_dia": "2026-11-17",
       "ultima_mudanca": "2026-11-19T21:22:50-03:00",
       "motivo": "subiu (canal forte, mediana 1105 em 48 h, 1 degrau/dia): encheu o teto 5",
-      "bonus_negado": "2026-11-30T03"
+      "bonus_negado": "2026-11-30T08"
     },
     "novo_manhwareact_ia": {
       "extra": 0,
-      "bonus_negado": "2026-11-30T03",
+      "bonus_negado": "2026-11-30T08",
       "ultima_mudanca": "2026-11-11T02:31:57-03:00",
       "motivo": "desceu: pegou 'limite diário' do YouTube",
       "bonus_dia": "2026-11-17"
@@ -186,18 +188,18 @@
     "novo_mundoquenaoexiste": {
       "extra": 0,
       "bonus_dia": "2026-11-04",
-      "bonus_negado": "2026-11-30T04"
+      "bonus_negado": "2026-11-30T08"
     },
     "novo_manhwanoturno": {
       "extra": 0,
-      "bonus_negado": "2026-11-30T03"
+      "bonus_negado": "2026-11-30T08"
     },
     "novo_ia_sem_limites_h4b": {
       "extra": 1,
       "ultima_mudanca": "2026-11-14T21:12:15-03:00",
       "motivo": "desceu: rende pouco (mediana 6 em 48 h) — vagas vão pros canais fortes",
       "bonus_dia": "2026-11-17",
-      "bonus_negado": "2026-11-29T07"
+      "bonus_negado": "2026-11-30T07"
     },
     "novo_ia_agora_n7h": {
       "extra": 4,
@@ -212,49 +214,49 @@
       "ultima_mudanca": "2026-11-10T21:27:15-03:00",
       "motivo": "subiu: encheu o teto 4 em 2 dos últimos 3 dias, sem 'limite diário', mediana 4 (geral 4) / pct1000 11%",
       "bonus_dia": "2026-11-17",
-      "bonus_negado": "2026-11-29T07"
+      "bonus_negado": "2026-11-30T07"
     },
     "GtuH5ezUK8eBaC60": {
       "extra": 0,
-      "bonus_negado": "2026-11-30T03"
+      "bonus_negado": "2026-11-30T08"
     },
     "nYsAKUb3DbR1QOEm": {
       "extra": 0,
-      "bonus_negado": "2026-11-30T03"
+      "bonus_negado": "2026-11-30T08"
     },
     "7zpNZNll2jlBnQ0J": {
       "extra": 0,
-      "bonus_negado": "2026-11-30T03",
+      "bonus_negado": "2026-11-30T08",
       "bonus_dia": "2026-11-12"
     },
     "TkfzifstYEoG4jKg": {
       "extra": 0,
-      "bonus_negado": "2026-11-30T03"
+      "bonus_negado": "2026-11-30T08"
     },
     "q3mik36FjtTgFkNC": {
       "extra": 0,
-      "bonus_negado": "2026-11-30T03"
+      "bonus_negado": "2026-11-30T08"
     },
     "8ROQmZVjbpwiwMoX": {
       "extra": 0,
-      "bonus_negado": "2026-11-30T03"
+      "bonus_negado": "2026-11-30T08"
     },
     "UYjkdFO3V3kjmKU5": {
       "extra": 0,
-      "bonus_negado": "2026-11-30T03",
+      "bonus_negado": "2026-11-30T08",
       "bonus_dia": "2026-11-16"
     },
     "novo_inovaremanhwaverse": {
       "extra": 0,
-      "bonus_negado": "2026-11-30T03"
+      "bonus_negado": "2026-11-30T08"
     },
     "0RW4rz4ekPpkPcZx": {
       "extra": 0,
-      "bonus_negado": "2026-11-30T03"
+      "bonus_negado": "2026-11-30T08"
     },
     "GG97QQt8lmyv0dDG": {
       "extra": 0,
-      "bonus_negado": "2026-11-30T03"
+      "bonus_negado": "2026-11-30T08"
     },
     "novo_empresariointeligenteia": {
       "extra": 0,
@@ -313,7 +315,7 @@
     },
     "novo_animenoturno": {
       "extra": 3,
-      "bonus_negado": "2026-11-30T04",
+      "bonus_negado": "2026-11-30T08",
       "liberado": "2026-11-19T01:17:21-03:00",
       "liberado_nota": "dona 29/10: verificado no YouTube, longos + mais Shorts; sobe 1 degrau/dia até 12/dia",
       "ultima_mudanca": "2026-11-29T21:03:56-03:00",
@@ -330,25 +332,25 @@
     },
     "novo_dentrodascoisas3d": {
       "extra": 0,
-      "bonus_negado": "2026-11-30T04",
+      "bonus_negado": "2026-11-30T08",
       "liberado": "2026-11-19T01:17:21-03:00",
       "liberado_nota": "dona 29/10: verificado no YouTube, longos + mais Shorts; sobe 1 degrau/dia até 12/dia"
     },
     "novo_fatochocante": {
       "extra": 0,
-      "bonus_negado": "2026-11-30T04",
+      "bonus_negado": "2026-11-30T08",
       "liberado": "2026-11-19T01:17:21-03:00",
       "liberado_nota": "dona 29/10: verificado no YouTube, longos + mais Shorts; sobe 1 degrau/dia até 12/dia"
     },
     "novo_pordentro": {
       "extra": 0,
-      "bonus_negado": "2026-11-30T03",
+      "bonus_negado": "2026-11-30T08",
       "liberado": "2026-11-19T01:17:21-03:00",
       "liberado_nota": "dona 29/10: verificado no YouTube, longos + mais Shorts; sobe 1 degrau/dia até 12/dia"
     },
     "novo_codigobilhao3d": {
       "extra": 0,
-      "bonus_negado": "2026-11-30T04"
+      "bonus_negado": "2026-11-30T08"
     }
   },
   "_leia": "Degraus EXTRAS de upload por canal (bin/rampa_canais.py; soma ao teto da política em teto_canal/cota_restante). Sobe com dados, desce na hora se pegar 'limite diário'. Não editar à mão: use python bin/rampa_canais.py --subir/--zerar.",
