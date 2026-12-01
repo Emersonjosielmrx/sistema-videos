@@ -53,7 +53,7 @@ def atualizar():
         if v is not None:
             cache[yid] = {"views": v, "canal": p.get("canal_nome"), "cred": p.get("canal"), "lido": agora.isoformat("T", "minutes"),
                           "postado": p.get("em")}
-        time.sleep(3)
+        time.sleep(1)
     ARQ.write_text(json.dumps(cache, ensure_ascii=False, indent=1), encoding="utf-8")
     return cache
 

@@ -414,6 +414,27 @@ def _textos_alternativos(meta):
     return alts
 
 
+def reel_pelo_navegador(conta, mp4, legenda):
+    """01/12: checkpoint na API (OAuthException 190) desde 20/11 — fallback pelo Chrome do cofre, igual Advance/Globo
+    fazem desde 06/11. O instagram_cdp_poster.py aceita múltiplas imagens separadas por "|" (linha 242-243). Devolve True/False."""
+    import subprocess
+    sys.path.insert(0, r"D:\logins-google")
+    import cofre
+    porta, proc = cofre.abrir(f"ig_{conta}", "https://www.instagram.com/", visivel=False)
+    try:
+        r = subprocess.run([r"D:\veo\venv\Scripts\python.exe", "-X", "utf8", r"D:\postador-de-videos\bin\instagram_cdp_poster.py",
+                            "--video", str(mp4), "--caption", legenda, "--port", str(porta)], capture_output=True, text=True,
+                           encoding="utf-8", errors="replace", timeout=600, creationflags=0x08000000)
+        log("navegador: " + " | ".join(l.strip() for l in (r.stdout or "").splitlines()[-3:]))
+        return r.returncode == 0 and "POSTADO" in (r.stdout or "")
+    finally:
+        if proc is not None:
+            try:
+                cofre.fechar(proc, None, f"ig_{conta}")
+            except Exception:  # noqa: BLE001
+                pass
+
+
 def postar(pasta):
     pasta = Path(pasta)
     meta = json.loads((pasta / "meta.json").read_text("utf-8"))
@@ -421,7 +442,6 @@ def postar(pasta):
         log(f"já postado: {meta['postado'].get('permalink')}")
         return meta["postado"]
     tok = next(c for c in json.loads(CREDS.read_text("utf-8")) if "msenergycap" in c["name"].lower())["data"]["accessToken"]
-    ig = _graph("me", fields="user_id", access_token=tok)["user_id"]
     sys.path.insert(0, r"D:\postador-de-videos\bin")
     from postar_ms_energy import upload_video_publico  # litterbox -> uguu -> tmpfiles (serve pra imagem também)
     try:  # 25/10: carrossel gerado antes da legenda nova (frase morna + rodapé fixo) é refeito: pergunta + Comente SOL
@@ -430,43 +450,58 @@ def postar(pasta):
             log("legenda refeita no formato novo (pergunta + Comente SOL)")
     except Exception as e:  # noqa: BLE001
         log(f"legenda nova falhou ({type(e).__name__}: {e}) - fica a antiga")
-    alts = _textos_alternativos(meta)
-    filhos = []
-    for i, img in enumerate(sorted(pasta.glob("slide_*.jpg"))):
-        url = upload_video_publico(str(img))
-        if not url:
-            raise RuntimeError(f"upload público falhou: {img.name}")
-        item = {"image_url": url, "is_carousel_item": "true", "access_token": tok}
-        if i < len(alts) and alts[i]:
-            item["alt_text"] = alts[i][:1000]  # 25/10: busca/acessibilidade lêem isto (testado: a API aceita)
-        filhos.append(_graph(f"{ig}/media", item)["id"])
-    car = _graph(f"{ig}/media", {"media_type": "CAROUSEL", "children": ",".join(filhos),
-                                 "caption": meta["legenda_insta"], "access_token": tok})["id"]
-    for _ in range(24):
-        st = _graph(car, fields="status_code", access_token=tok).get("status_code")
-        if st == "FINISHED":
-            break
-        if st == "ERROR":
-            raise RuntimeError("Instagram recusou o carrossel (status ERROR)")
-        time.sleep(5)
-    for tent in range(6):  # 05/11 14:41: FINISHED e mesmo assim 2207027 "mídia não está pronta" -> carrossel do dia perdido
-        try:
-            mid = _graph(f"{ig}/media_publish", {"creation_id": car, "access_token": tok})["id"]
-            break
-        except RuntimeError as e:
-            if "2207027" not in str(e) or tent == 5:
-                raise
-            time.sleep(20)
-    link =_graph(mid, fields="permalink", access_token=tok).get("permalink")
-    meta["postado"] = {"media_id": mid, "permalink": link, "em": datetime.now().isoformat(timespec="seconds")}
-    meta["postado"]["story"] = _story_da_capa(ig, tok, pasta, upload_video_publico)
+    imgs = sorted(pasta.glob("slide_*.jpg"))
+    pelo_nav = False
+    try:  # 01/12: checkpoint na API (OAuthException 190) desde 20/11 — tenta pela API, se falhar: navegador do cofre
+        ig = _graph("me", fields="user_id", access_token=tok)["user_id"]
+        alts = _textos_alternativos(meta)
+        filhos = []
+        for i, img in enumerate(imgs):
+            url = upload_video_publico(str(img))
+            if not url:
+                raise RuntimeError(f"upload público falhou: {img.name}")
+            item = {"image_url": url, "is_carousel_item": "true", "access_token": tok}
+            if i < len(alts) and alts[i]:
+                item["alt_text"] = alts[i][:1000]  # 25/10: busca/acessibilidade lêem isto (testado: a API aceita)
+            filhos.append(_graph(f"{ig}/media", item)["id"])
+        car = _graph(f"{ig}/media", {"media_type": "CAROUSEL", "children": ",".join(filhos),
+                                     "caption": meta["legenda_insta"], "access_token": tok})["id"]
+        for _ in range(24):
+            st = _graph(car, fields="status_code", access_token=tok).get("status_code")
+            if st == "FINISHED":
+                break
+            if st == "ERROR":
+                raise RuntimeError("Instagram recusou o carrossel (status ERROR)")
+            time.sleep(5)
+        for tent in range(6):  # 05/11 14:41: FINISHED e mesmo assim 2207027 "mídia não está pronta" -> carrossel do dia perdido
+            try:
+                mid = _graph(f"{ig}/media_publish", {"creation_id": car, "access_token": tok})["id"]
+                break
+            except RuntimeError as e:
+                if "2207027" not in str(e) or tent == 5:
+                    raise
+                time.sleep(20)
+        link = _graph(mid, fields="permalink", access_token=tok).get("permalink")
+        meta["postado"] = {"media_id": mid, "permalink": link, "em": datetime.now().isoformat(timespec="seconds")}
+        meta["postado"]["story"] = _story_da_capa(ig, tok, pasta, upload_video_publico)
+    except Exception as e:  # noqa: BLE001
+        # 01/12: checkpoint ou outro erro da API — fallback pelo Chrome do cofre (igual Advance/Globo desde 06/11)
+        if "checkpoint" not in str(e).lower():
+            raise
+        log("API em CHECKPOINT — carrossel pelo navegador do cofre")
+        if not reel_pelo_navegador("msenergycap", "|".join(str(i) for i in imgs), meta["legenda_insta"]):
+            raise
+        link = f"https://www.instagram.com/msenergycap/"
+        meta["postado"] = {"permalink": link, "em": datetime.now().isoformat(timespec="seconds"), "via": "navegador"}
+        meta["postado"]["story"] = "pulado: checkpoint (navegador não posta story)"
+        pelo_nav = True
     (pasta / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), "utf-8")
     h = _hist()
     h.append({"data": meta["postado"]["em"], "pauta": meta["pauta"], "capa": meta["capa"], "pasta": str(pasta),
               "permalink": link})
     HIST.parent.mkdir(parents=True, exist_ok=True)
     HIST.write_text(json.dumps(h[-200:], ensure_ascii=False, indent=1), "utf-8")
-    log(f"PUBLICADO: {link}")
+    log(f"PUBLICADO: {link}" + (" (via navegador)" if pelo_nav else ""))
     return meta["postado"]
 
 

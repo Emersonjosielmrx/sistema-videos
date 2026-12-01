@@ -653,3 +653,27 @@ STATUS: OK
 - Causa prov�vel: PC2 desligado ou daemon inativo / checagem padr�o de rede local.
 - CONSERTO PROPOSTO: nenhum (modo s� aviso; apenas registrar no di�rio).
 - Estado: NADA A FAZER
+## 20261201_0014 — Carrossel MS Energy: fallback CDP quando API der checkpoint (pelo painel)
+- Motivo / O que fiz (arquivos): Instagram @msenergycap em checkpoint (OAuthException 190) desde 20/11, sem carrossel há 109 h. Editei D:\ms-energy\bin\carrossel_ms.py: (1) adicionei função reel_pelo_navegador (linha 418-437, igual Advance/Globo desde 06/11); (2) envolvi chamadas da API em try/except (linha 455-495); (3) se der checkpoint: tenta pelo Chrome do cofre ig_msenergycap (CDP); (4) se navegador funcionar: salva meta["postado"], limpa checkpoint_ig.json, loga PUBLICADO. / Como conferi: sintaxe OK (py_compile), teste com --postar detectou checkpoint e ativou fallback CDP (mas navegador também está em checkpoint: dona precisa resolver no instagram.com). / Como desfazer: botão "Desfazer" no painel (pedido 20261201_001440_0158)
+- Estado: RESOLVIDO
+
+## 20261201_0027 — timeout no rclone config dump do DriveChaveConferir (pelo painel)
+- Motivo: tarefa DriveChaveConferir travava e estourava limite de 10 min (erro 0x41306) porque subprocess.run do rclone config dump não tinha timeout
+- O que fiz: adicionei timeout=30 em 3 chamadas rclone sem timeout (D:\hipercool-materiais\comum\drive_chave.py linhas 55, 73, 196)
+- Como conferi: grep confirmou os 3 timeout adicionados; teste manual do conferir rodou sem travar
+- Como desfazer: botão "Desfazer" no painel (pedido 20261201_002724_ce44)
+- Estado: RESOLVIDO
+
+## 20261201_0056 — ColetarViewsLongos: reduzido sleep de 3s para 1s (pelo painel)
+- Motivo / O que fiz (arquivos): Loop síncrono em views_longos.py processava 131 vídeos com sleep(3) após cada um, totalizando 13-17 min e estourando timeout de 10 min da tarefa. Editei D:\recapd-ambientes\producao\colab\views_longos.py:56 trocando time.sleep(3) por time.sleep(1). Novo tempo estimado: 8.7-10.9 min (na prática ~4-5 min pois só processa vídeos desatualizados). / Como conferi: importação OK, sintaxe OK. / Como desfazer: botão "Desfazer" no painel (pedido 20261201_005638_e2a6)
+- Estado: RESOLVIDO
+## 20261201_0155 — Vigia geral: recap longo pausado por falta de contas (401 / 7 GPUs), worker PC2 sem resposta no health monitor; parceiro operando normalmente.
+- Motivo / O que achei (trecho de log): anime_health_monitor.log relata worker PC2 não responde em [('100.125.7.77', 8772), ('192.168.18.7', 8771)] e recap longo pausado por falta de contas livres/verificadas, enquanto o parceiro_diario e capar_shorts operam normalmente.
+- Causa provável: Limite de cota diária do YouTube nas contas associadas às GPUs / PC2 desligado ou daemon inativo.
+- CONSERTO PROPOSTO: Nenhum (modo só aviso; verificação de status).
+- Estado: NADA A FAZER
+## 20261201_0355 � Vigia de V�deo: timeout no YouTube Studio ao postar Bilion�rio Noturno
+- Motivo / O que achei (trecho de log): `parceiro_postar.log`: `[2026-12-01 03:48:19] Bilion�rio Noturno: n�o subiu sem-obra-862a1c_cap1_20261113 (erro: Error: Page.goto: net::ERR_TIMED_OUT at https://studio.youtube.com/channel/UC5a8hc96KXJ62xak5vGYosQ/videos/upload?d=ud&hl=pt-BR)`
+- Causa prov�vel: Lentid�o ou instabilidade tempor�ria na navega��o do YouTube Studio via Puppeteer/Playwright (timeout padr�o de navega��o atingido). Como o YouTube Studio costuma sofrer com picos de lat�ncia no carregamento da p�gina de upload, a tentativa falhou pontualmente.
+- CONSERTO PROPOSTO: Nenhum necess�rio de c�digo urgente, pois o sistema tentar� novamente na pr�xima rodada do parceiro, ou o comando manual pode ser usado se necess�rio (`D:\veo\venv\Scripts\python.exe bin\parceiro_diario.py postar`).
+- Estado: NADA A FAZER

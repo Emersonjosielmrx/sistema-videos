@@ -186,6 +186,14 @@ def comentarios_pendentes(cfg, politica, yp, reg):
         canal = next((por_id[c] for c in (rc or {}).get("creds", []) if c in por_id), None) or por_id.get(r.get("canal_id"))
         if not canal:
             continue
+        # 01/12 (noite): canal só de navegador (sem clientId/refresh_token da API — Fato Chocante, Código Bilhão) dava
+        # KeyError 'clientId' a cada 30 min, para sempre. Vai direto pro navegador (extras_rede comenta pelo Studio),
+        # igual ao 403 de permissão abaixo. COMENTARIO_SEM_API_NAVEGADOR=0 volta ao antigo.
+        if (os.environ.get("COMENTARIO_SEM_API_NAVEGADOR", "1") != "0"
+                and not (canal.get("clientId") and canal.get("refresh_token"))):
+            r["comentario"] = "navegador"
+            log(f"comentario: {r['canal']} {r['url']} canal sem credencial da API - vai pelo navegador (extras_rede)")
+            continue
         try:
             _comentar(yp, canal, r["video_id"], r["comentario_texto"])
             r["comentario"] = "ok"

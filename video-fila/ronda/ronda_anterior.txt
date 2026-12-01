@@ -1,50 +1,44 @@
-RONDA AUTOMATICA 30/11 22:20 (PC1)
+RONDA AUTOMATICA 01/12 02:20 (PC1)
 ########## PC1
-RONDA PC1 30/11 22:20
-[MAQUINA] D livre 11 GB | C livre 15,6 GB | RAM livre 9,4 GB | commit 12,2 GB | CPU 54%
+RONDA PC1 01/12 02:20
+[MAQUINA] D livre 10,1 GB | C livre 13,9 GB | RAM livre 8,2 GB | commit 17,7 GB | CPU 100%
 [POSTAGEM] ligada
-[TAREFAS COM ERRO] 6
+[TAREFAS COM ERRO] 5
   - DriveChaveRenovar (0x1, 30 04:20)
-  - FacebookPaginas (0x1, 30 22:20)
   - LogarColab (0x41306, 30 16:15)
-  - MSEnergy_VigiaClientes (0x1, 30 22:15)
+  - MSEnergy_VigiaClientes (0x1, 01 02:15)
+  - PararQR_G20_tmp (0x1, 30 23:59)
   - Produto_Videos (0x41306, 30 13:41)
-  - ShortsNoSTI (0x1, 30 22:16)
 [LACOS] todos vivos
 [PONTES KAGGLE/COLAB] 64 portas abertas
 [CELULARES adb] 4 conectados (esperado 5: A2 G20 A3 S20 S20U): 100.75.139.24:5555 100.87.168.9:5555 192.168.18.177:5555 192.168.18.50:5555
-[ALARMES DO VIGIA] (relatorio de 9 min atras)
+[ALARMES DO VIGIA] (relatorio de 0 min atras)
   - facebook: mesmo erro 6x em 6 h
-  - Carrossel MS Energy: sem sucesso há 240 h (limite 60 h)
-  - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
+  - Carrossel MS Energy: sem sucesso há 244 h (limite 60 h)
   - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
   - celulares: 3 celulares fora do adb
   - [ronda] TAREFAS COM ERRO: DriveChaveRenovar (0x1, 30 04:20)
+  - [ronda] TAREFAS COM ERRO: FacebookCriarPaginas (0x41306, 01 01:05)
   - [ronda] TAREFAS COM ERRO: LogarColab (0x41306, 30 16:15)
-  - [ronda] TAREFAS COM ERRO: LongoHibrido_Etapa1 (0x1, 30 16:20)
-  - [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): LogarColab7
-  - [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): RepostarP29_Itau
+  - [ronda] TAREFAS COM ERRO: PararQR_G20_tmp (0x1, 30 23:59)
   - [ronda] PRODUCAO DE VIDEO: !! anuncios sem nenhum mp4
   - [ronda] asusx: !! servicos falhos: bluetooth.service testes-mint.service
 [RELATORIOS] todos frescos
-[ANUNCIOS REMOTION] ultimo: msenergycap_20261126_184048 (63,1 h atras)
-[LOGS COM TRACEBACK no fim do log (mexidos na ultima hora)] vigia_clientes.log (6)
-[FACEBOOK] pontes: 18558 ok, 18569 !! CAIDA / travas de PID morto: 1 / bloqueios 368 em 2h: 0
-  !! travas mortas: fb_postando_emersonjosiel02.lock
-[CELULARES] posts PRONTO hoje: 6 / ultimo: 30/11 18:35:59 20261201_1500_G20_el2056: PRONTO 
-[SUPERVISOR] Shorts parceiro AGENDADO hoje: 50 / TikTok OK hoje: 84
-[INSTAGRAM] OK hoje: 8 / falhas de link publico (uguu/litterbox): 0 / ultimo OK: 06:09
-  !! Instagram sem post OK ha mais de 6 h
+[ANUNCIOS REMOTION] ultimo: msenergycap_20261126_184048 (67,1 h atras)
+[LOGS COM TRACEBACK no fim do log (mexidos na ultima hora)] vigia_clientes.log (5), lote_noturno.log (1)
+[FACEBOOK] pontes: 18558 ok, 18569 ok / travas de PID morto: 0 / bloqueios 368 em 2h: 0
+[CELULARES] posts PRONTO hoje: 2 / ultimo: 01/12 01:03:59 20261202_1500_G20_el2056: PRONTO 
+[SUPERVISOR] Shorts parceiro AGENDADO hoje: 15 / TikTok OK hoje: 12
+[INSTAGRAM] OK hoje: 4 / falhas de link publico (uguu/litterbox): 0 / ultimo OK: 00:22
 [KIT 3D] !! parado: fila de temas vazia (temas.json) - a dona precisa acrescentar temas
 [TAREFAS ATRASADAS] nenhuma
-  !! TAREFA NOVA no PC1 (incluir na lista mestra): LongoHibrido_Noite
-  !! TAREFA SUMIU do PC1: LongoHibrido_Etapa1
-  !! TAREFA SUMIU do PC1: LongoHibrido_Etapa2
-[INVENTARIO] 268 tarefas / novas: 1 / sumiram: 2
+[INVENTARIO] 268 tarefas / novas: 0 / sumiram: 0
 [HANDOFFS 24h no PC1] HANDOFF_26NOV_0845.md
-[VIEWS 24h x 24h antes] 42 canais medidos | coleta de 0 h atras | subiram: ManhwaReact 437->1833, Bicho Noturno 1173->2900, Manhwa Noturno 1103->2945
+[VIEWS 24h x 24h antes] 42 canais medidos | coleta de 1 h atras | subiram: ManhwaReact 437->1833, Bicho Noturno 1173->2900, Manhwa Noturno 1103->2945
   !! VIEWS DESABARARAM: Game Noturno 1025->86 (ganho do dia anterior -> ultimas 24 h)
-[KAGGLE] GPUs curto 0/46 | longo 0/11 | reserva na meta 4/22 | balanco de 0.2 h atras | canais sem estoque: 4
+  !! VIEWS DESABARARAM: Mistérios Noturnos 12780->2280 (ganho do dia anterior -> ultimas 24 h)
+  !! VIEWS DESABARARAM: inovare manhwa br 4578->1193 (ganho do dia anterior -> ultimas 24 h)
+[KAGGLE] GPUs curto 0/46 | longo 0/11 | reserva na meta 5/22 | balanco de 0.2 h atras | canais sem estoque: 3
   !! NENHUMA GPU do Kaggle rodando
 [ESTADO] arquivos .json de controle conferidos em 15 pastas | vazios/quebrados: 0
 [CATALOGO] 41 projetos (ativo 32, parado 4, parcial 4, teste 1) | 220 tarefas com dono | 24 avulsas | sem dono: 10 | avisos: 10
@@ -58,9 +52,9 @@ RONDA PC1 30/11 22:20
   !! AVISO catalogo: TAREFA SEM DONO no catalogo (ligada): RefazerVel80_27_29
   !! AVISO catalogo: TAREFA SEM DONO no catalogo (ligada): RepostarP29_Itau
   !! AVISO catalogo: TAREFA SEM DONO no catalogo (ligada): RepostarVel80_27_29
-[PRODUCAO DE VIDEO] (do catalogo) ok: parceiro 1h, empresas 1h, produtos 5h, ia-midia 2h, manhwa-react 1h, celulares 3h
+[PRODUCAO DE VIDEO] (do catalogo) ok: parceiro 0h, empresas 1h, produtos 9h, ia-midia 0h, manhwa-react 5h, celulares 0h
   !! anuncios sem nenhum mp4
-[UNIFICACAO] 5 dia(s) de uso real, 98716 processos | vivos reais 1548 | mortos candidatos 2194 | python: PRONTA para trocar 65, falta no principal 1, ja no principal 35, sem uso registrado ainda 70, so manual 6
+[UNIFICACAO] 6 dia(s) de uso real, 102256 processos | vivos reais 1569 | mortos candidatos 2194 | python: PRONTA para trocar 65, falta no principal 1, ja no principal 35, sem uso registrado ainda 70, so manual 6
 [O QUE ESTA SEGURADO] PROJETO 1, CANAL 19 (python D:\sistema\catalogo\motivos.py)
 [MAQUINAS] 23 na lista unica | ssh config desta maquina: 22 conferidas | diferentes: 0
 [COMUM] 72 arquivos compartilhados, 169 caminhos ligados | vinculos quebrados: 4
@@ -69,39 +63,37 @@ RONDA PC1 30/11 22:20
   !! copia virou arquivo solto (alguem editou so ela): D:\recapd-ambientes\producao\colab\kaggle_trabalhador.py
   !! copia virou arquivo solto (alguem editou so ela): D:\sistema\1-VIDEO\1-producao\longos\recap_central_casa\kaggle_trabalhador.py
 ########## NOTEBOOKS
-[asusx] disco 20% | carga 3.22 | ram livre 6870 MB | ligado desde 2026-11-28 00:59:58
+[asusx] disco 20% | carga 0.13 | ram livre 9489 MB | ligado desde 2026-11-28 00:59:58
   !! servicos falhos: bluetooth.service testes-mint.service 
-  temperatura max 85 C
-[hp] disco 41% | carga 0.60 | ram livre 6045 MB | ligado desde 2026-11-25 23:08:54
+  temperatura max 63 C
+[hp] disco 41% | carga 0.63 | ram livre 6040 MB | ligado desde 2026-11-25 23:08:54
   temperatura max 53 C
-[sti] disco 83% | carga 1.81 | ram livre 3896 MB | ligado desde 2026-11-27 23:48:32
-  temperatura max 88 C
-[x200ma] disco 18% | carga 1.27 | ram livre 1195 MB | ligado desde 2026-11-25 20:10:43
-  temperatura max 52 C
-[itau] disco 20% | carga 2.72 | ram livre 7740 MB | ligado desde 2026-11-27 22:10:50
-  temperatura max 94 C
-  !! TEMPERATURA ACIMA DE 90 C (94 C)
-[asus] disco 9% | carga 0.00 | ram livre 1021 MB | ligado desde 2026-11-27 12:12:25
+[sti] disco 83% | carga 2.08 | ram livre 4884 MB | ligado desde 2026-11-27 23:48:32
+  temperatura max 82 C
+[x200ma] disco 18% | carga 2.41 | ram livre 814 MB | ligado desde 2026-11-25 20:10:43
+  temperatura max 54 C
+[itau] disco 21% | carga 0.10 | ram livre 10415 MB | ligado desde 2026-11-27 22:10:50
+  temperatura max 55 C
+[asus] disco 9% | carga 0.14 | ram livre 1019 MB | ligado desde 2026-11-27 12:12:25
   temperatura max 75 C
 ########## VPS
-[hermes-prod] disco 53% | ram livre 5210 MB
+[hermes-prod] disco 53% | ram livre 5170 MB
   !! backup_v2.log: [backup] ERRO: container infra_postgres não encontrado
-[hermes-staging] disco 36% | ram livre 16967 MB
-  !! container parou recente: evo3_evolution.1.sforhwdu8inetdi0c1jtzttwu Exited (137) 4 hours ago
-  !! container parou recente: evo3_evolution.1.i3umvj0e9s6oawsklnggj68zl Exited (137) 10 hours ago
-  !! container parou recente: evo3_evolution.1.t1vdsotw50zann6jqkbg9nj10 Exited (137) 16 hours ago
-  !! container parou recente: evo3_evolution.1.sgkns6i88a8l1nzcnte76aqhk Exited (137) 22 hours ago
-[hermes-bloqueio] disco 85% | ram livre 5466 MB
+[hermes-staging] disco 36% | ram livre 16986 MB
+  !! container parou recente: evo3_evolution.1.huvg0nkruhq1kod4aliif99tq Exited (137) 2 hours ago
+  !! container parou recente: evo3_evolution.1.sforhwdu8inetdi0c1jtzttwu Exited (137) 8 hours ago
+  !! container parou recente: evo3_evolution.1.i3umvj0e9s6oawsklnggj68zl Exited (137) 14 hours ago
+  !! container parou recente: evo3_evolution.1.t1vdsotw50zann6jqkbg9nj10 Exited (137) 20 hours ago
+[hermes-bloqueio] disco 85% | ram livre 5393 MB
   !! servico falho: systemd-networkd-wait-online.service
-  !! container parou recente: redroid-act_9a9027ca Exited (137) 45 hours ago
-  !! container parou recente: redroid Exited (137) 2 hours ago
+  !! container parou recente: redroid Exited (137) 25 minutes ago
   !! VPS hermes-bloqueio DISCO ACIMA DE 85% (85%)
 ########## CELULARES
 [s20] !! sem ssh
 [s20ultra] !! sem ssh
 [a2] !! sem ssh
-[a3] ok | bateria 56% DISCHARGING | 33.0 C
-[g20] ok | bateria 100% FULL | 34.7 C
+[a3] ok | bateria 39% DISCHARGING | 27.0 C | !! BATERIA BAIXA FORA DA TOMADA
+[g20] ok | bateria 98% CHARGING | 33.9 C
 ########## OMARCHY (creditos das IAs, vigias, chats - gravado pela Omarchy)
 [IA 1min] 1min 17/19 (atualizado ha 2 min)
 [IA Antigravity] Opus 5.5 2/4 (atualizado ha 68 min)
@@ -164,4 +156,4 @@ RONDA PC1 30/11 22:20
    dona: oi
    chat: Oi! Como posso ajudar?
 (omarchy.txt gravado 28/11 13:47)
-  !! parte da Omarchy velha ha 3393 min (Omarchy desligada ou timer ronda-omarchy parado)
+  !! parte da Omarchy velha ha 3635 min (Omarchy desligada ou timer ronda-omarchy parado)

@@ -1,6 +1,6 @@
 # Aprendizado com os parceiros — PARA IMPLEMENTAR (refeito a cada rodada; não editar à mão)
 
-Atualizado 30/11/2026 17:52. Gerado por D:\video-fila\aprendizado.py.
+Atualizado 01/12/2026 03:56. Gerado por D:\video-fila\aprendizado.py.
 
 OBRIGATÓRIO (dona 01/11): ninguém implanta isto sozinho — o chat que for melhorar vídeo analisa estes itens
 ANTES de editar e marca cada um. Passo a passo: D:\video-fila\aprendizado\LEIA_ANTES_DE_MELHORAR.md
@@ -14,7 +14,7 @@ com backup) ou descartar com motivo. Depois:
 Candidato = o dono não respondeu em 24 h e a nota era >= 7: é sugestão, não ordem. Cuidado com o que já existe
 na produção, com humor/visual que derruba monetização e com marca do parceiro (não copiar marca).
 
-## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (3)
+## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (4)
 
 ### 1. [outro] Tomada aérea/cenital de mesa de jantar redonda ao ar livre mostrando a disposição dos pratos e personagens
 - visto em 1 vídeo(s) · nota máx. 7 · modelos: gemini
@@ -36,6 +36,13 @@ na produção, com humor/visual que derruba monetização e com marca do parceir
 - por que é novo: Nosso acervo possui apenas hyperframes 2D planos/badges de números e CTAs genéricas, mas não um display holográfico sci-fi/fantasia diegético (com visual de interface de videogame com barras de progresso, moedas e chat) renderizado em perspectiva no ambiente.
 - exemplos: https://www.youtube.com/watch?v=BuGHlnO1DkU seg 8030.0 (trecho ee8f8219.mp4)
 - ids: ee8f8219
+
+### 4. [visual] Chibi/caricatura gigante de raiva cobrindo um personagem menor
+- visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
+- como aplicar: Usar overlay de mascote em formato chibi com expressão exagerada de raiva cobrindo grande parte da tela durante momentos de bronca ou frustração.
+- por que é novo: Uso de uma cabeça/expressão chibi gigante estática cobrindo o fundo para enfatizar irritação extrema de um personagem sobre o outro.
+- exemplos: https://www.youtube.com/watch?v=Y2RsuCJNyuI seg 2441.6 (trecho a7c01e5e.mp4)
+- ids: a7c01e5e
 
 ## B. Candidatos (sem resposta em 24 h): 539 grupo(s), os 40 mais fortes
 
