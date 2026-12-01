@@ -1,0 +1,30 @@
+{
+ "conta": "jornalcomia",
+ "marca": "Jornal com IA",
+ "capa": "Como a IA interpreta o mundo?",
+ "slides": [
+  {
+   "titulo": "Leitura constante de dados",
+   "texto": "A tecnologia analisa fluxos contínuos de informação para identificar acontecimentos relevantes e transformar sinais digitais em relatos compreensíveis para o leitor."
+  },
+  {
+   "titulo": "Identificação de temas emergentes",
+   "texto": "Sistemas avançados agrupam assuntos semelhantes em tempo real, permitindo mapear novidades e tendências com agilidade antes que se tornem notícias populares."
+  },
+  {
+   "titulo": "Diferenciação entre fatos e ruídos",
+   "texto": "Algoritmos examinam padrões contextuais para separar informações de relevância pública de repetições desnecessárias ou dados sem utilidade jornalística."
+  },
+  {
+   "titulo": "Estruturação clara da mensagem",
+   "texto": "Após decodificar o contexto, a inteligência organiza os pontos centrais de forma direta para facilitar a compreensão imediata do público."
+  }
+ ],
+ "legenda": "A forma como a inteligência artificial processa informações transforma a produção de notícias.\nEntender esse processo ajuda a consumir conteúdo digital com mais consciência.\nSalve este post para consultar quando quiser acompanhar as novidades.",
+ "gerado_em": "2026-12-01T07:55:30",
+ "postado": {
+  "como": "reel de slides",
+  "msg": "http",
+  "em": "2026-12-01T07:56:16"
+ }
+}

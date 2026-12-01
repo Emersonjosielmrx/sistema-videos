@@ -1,0 +1,16 @@
+export const CORES = {
+  marca: '#FFA94D',
+  apoio: '#1F2937',
+  fundoEscuro: '#1F2937',
+  destaque: '#FFA94D',
+  textoSobreMarca: '#1F2937',
+  superficie: '#0B0D13',
+  borda: 'rgba(255, 169, 77, 0.3)',
+  branco: '#FFFFFF',
+  cinzaClaro: '#E2E8F0',
+  cinzaMuted: '#94A3B8',
+  verde: '#10B981',
+  verdeWhatsapp: '#25D366',
+  balaoCliente: '#1E293B',
+  balaoEmpresa: '#0D3829',
+};

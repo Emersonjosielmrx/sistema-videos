@@ -14,7 +14,7 @@
 | A | **kit3d** — Kit 3D / canais 3D | ativo | 1/1 | — | 0 | — |
 | A | **longos** — Vídeos longos (recap longo, Fio da Meada, mascote) | ativo | 9/11 | — | 1 | Melhoria de vídeos longos |
 | A | **manhwa-react** — ManhwaReact | ativo | 4/4 | parado > 30 h | 0 | — |
-| A | **parceiro** — Shorts de recap de parceiros (todos os nichos, voz clonada) | ativo | 17/18 | parado > 30 h | 2 | Melhoria de vídeos longos |
+| A | **parceiro** — Shorts de recap de parceiros (todos os nichos, voz clonada) | ativo | 20/21 | parado > 30 h | 5 | Melhoria de vídeos longos |
 | A | **produtos** — Vídeos de produtos | ativo | 1/2 | parado > 30 h | 0 | — |
 | A | **serie20h** — Série de 20 h em partes de 30 min (XTTS 88 + RVC) | ativo | 0/0 | — | 0 | Vozes de personagens para vídeos |
 | A | **virjao** — Projeto João Lucas Virjão (elementos/transições estilo Virjão/Momo) | ativo | 1/1 | — | 0 | Transições de som e imagem para vídeos |

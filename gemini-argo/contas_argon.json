@@ -4,31 +4,31 @@
    "email": "emersonjosiel2029@gmail.com",
    "apelido": "emersonjosiel2029",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-01T03:29",
+   "ultimo_uso": "2026-12-01T07:57",
    "erros_seguidos": 0,
-   "volta_exata": true,
+   "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1829,
-    "erros": 371,
-    "seg_total": 83210.2
+    "ok": 1839,
+    "erros": 378,
+    "seg_total": 84244.9
    },
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
-   "voltou_em": "2026-11-30T21:24",
+   "voltou_em": "2026-12-01T07:57",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "emersonjosiel2030@gmail.com",
    "apelido": "emersonjosiel2030",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-01T01:34",
+   "ultimo_uso": "2026-12-01T07:45",
    "erros_seguidos": 0,
    "volta_exata": true,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1448,
-    "erros": 349,
-    "seg_total": 69967.3
+    "ok": 1449,
+    "erros": 355,
+    "seg_total": 69979.8
    },
    "voltou_em": "2026-11-30T21:25",
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
@@ -98,13 +98,13 @@
    "email": "inovaremanhwaversethai@gmail.com",
    "apelido": "inovaremanhwaversethai",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-01T00:15",
+   "ultimo_uso": "2026-12-01T07:12",
    "erros_seguidos": 1,
    "volta_exata": true,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 1358,
-    "erros": 363,
+    "erros": 367,
     "seg_total": 50935.7
    },
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
@@ -136,12 +136,12 @@
    "email": "inovaremanhwabr@gmail.com",
    "apelido": "inovaremanhwabr",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-01T00:20",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-12-01T05:31",
+   "erros_seguidos": 2,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 1277,
-    "erros": 333,
+    "erros": 334,
     "seg_total": 45731.9
    },
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
@@ -164,7 +164,8 @@
    "volta_exata": true,
    "voltou_em": "2026-11-29T17:11",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "ultimo_erro": "resposta vazia"
+   "ultimo_erro": "resposta vazia",
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "aulacomia@gmail.com",
@@ -537,12 +538,12 @@
    "email": "entrevistacomia@gmail.com",
    "apelido": "entrevistacomia",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-01T00:50",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-12-01T06:53",
+   "erros_seguidos": 2,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 30,
-    "erros": 132,
+    "erros": 133,
     "seg_total": 1313.3
    },
    "ultimo_erro": "entrevistacomia: ressincronização pelo cofre falhou (conta deslogada?)",

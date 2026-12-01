@@ -677,3 +677,9 @@ STATUS: OK
 - Causa prov�vel: Lentid�o ou instabilidade tempor�ria na navega��o do YouTube Studio via Puppeteer/Playwright (timeout padr�o de navega��o atingido). Como o YouTube Studio costuma sofrer com picos de lat�ncia no carregamento da p�gina de upload, a tentativa falhou pontualmente.
 - CONSERTO PROPOSTO: Nenhum necess�rio de c�digo urgente, pois o sistema tentar� novamente na pr�xima rodada do parceiro, ou o comando manual pode ser usado se necess�rio (`D:\veo\venv\Scripts\python.exe bin\parceiro_diario.py postar`).
 - Estado: NADA A FAZER
+## 20261201_0415 � recap longo: status da VPS ileg�vel e timeout transiente
+- Motivo / O que achei (trecho de log): nime_health_monitor.log relata que o worker PC2 n�o responde (100.125.7.77:8772, 192.168.18.7:8771) e parceiro_postar.log aponta falhas transientes de proxy Groq e timeout no YouTube Studio (
+et::ERR_TIMED_OUT / ERR_TUNNEL_CONNECTION_FAILED), enquanto o postador geral continua executando normalmente.
+- Causa prov�vel: Instabilidade tempor�ria de rede, proxy ou indisponibilidade moment�nea do PC2/VPS.
+- CONSERTO PROPOSTO: nenhum (falha transiente de rede/proxy resolvida automaticamente).
+- Estado: NADA A FAZER

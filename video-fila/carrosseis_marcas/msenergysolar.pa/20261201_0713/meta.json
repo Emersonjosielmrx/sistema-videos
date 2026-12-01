@@ -1,0 +1,25 @@
+{
+ "conta": "msenergysolar.pa",
+ "marca": "MS Energy",
+ "capa": "O que acontece na falta de luz?",
+ "slides": [
+  {
+   "titulo": "A rede pública desliga",
+   "texto": "Por segurança dos técnicos que consertam a fiação na rua, o sistema conectado à rede interrompe o envio de energia imediatamente."
+  },
+  {
+   "titulo": "Proteção automática do inversor",
+   "texto": "O inversor solar detecta a queda na rede externa e desliga sozinho para evitar acidentes elétricos dentro e fora do imóvel."
+  },
+  {
+   "titulo": "Retorno rápido e seguro",
+   "texto": "Assim que a distribuidora restabelece o fornecimento normal na sua rua, seu sistema solar religa sozinho sem você precisar mexer."
+  },
+  {
+   "titulo": "Alternativa para ter autonomia",
+   "texto": "Quem precisa de energia contínua durante apagões pode adotar baterias próprias, que mantêm aparelhos essenciais ligados sem depender da rede."
+  }
+ ],
+ "legenda": "Você sabia que o sistema solar conectado à rede desliga por segurança quando falta energia na rua?\nEntender como a tecnologia protege sua casa e os trabalhadores da rede faz toda a diferença.\nSalve este post para consultar sempre que tiver dúvidas sobre energia solar.",
+ "gerado_em": "2026-12-01T07:15:21"
+}

@@ -1,6 +1,6 @@
 # Aprendizado com os parceiros — PARA IMPLEMENTAR (refeito a cada rodada; não editar à mão)
 
-Atualizado 01/12/2026 03:56. Gerado por D:\video-fila\aprendizado.py.
+Atualizado 01/12/2026 07:03. Gerado por D:\video-fila\aprendizado.py.
 
 OBRIGATÓRIO (dona 01/11): ninguém implanta isto sozinho — o chat que for melhorar vídeo analisa estes itens
 ANTES de editar e marca cada um. Passo a passo: D:\video-fila\aprendizado\LEIA_ANTES_DE_MELHORAR.md
@@ -14,7 +14,7 @@ com backup) ou descartar com motivo. Depois:
 Candidato = o dono não respondeu em 24 h e a nota era >= 7: é sugestão, não ordem. Cuidado com o que já existe
 na produção, com humor/visual que derruba monetização e com marca do parceiro (não copiar marca).
 
-## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (4)
+## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (6)
 
 ### 1. [outro] Tomada aérea/cenital de mesa de jantar redonda ao ar livre mostrando a disposição dos pratos e personagens
 - visto em 1 vídeo(s) · nota máx. 7 · modelos: gemini
@@ -43,6 +43,20 @@ na produção, com humor/visual que derruba monetização e com marca do parceir
 - por que é novo: Uso de uma cabeça/expressão chibi gigante estática cobrindo o fundo para enfatizar irritação extrema de um personagem sobre o outro.
 - exemplos: https://www.youtube.com/watch?v=Y2RsuCJNyuI seg 2441.6 (trecho a7c01e5e.mp4)
 - ids: a7c01e5e
+
+### 5. [visual] Círculos mágicos luminosos em 3D e projeção mística no chão e ar
+- visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
+- como aplicar: Adicionar assets de círculos mágicos luminosos animados (verde/neon) em cenas de magia ou tensão.
+- por que é novo: Uso de overlays complexos de círculos rúnicos brilhantes em estilo animação chinesa (Donghua) que ainda não utilizamos.
+- exemplos: https://www.youtube.com/watch?v=y91vZ-o5cDg seg 26.0 (trecho b85c50e3.mp4)
+- ids: b85c50e3
+
+### 6. [visual] Letterbox cinemático com barras translúcidas esfumadas em degradê superior/inferior
+- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
+- como aplicar: Criar um overlay PNG/shader de vinheta tipo letterbox cinematográfico semitransparente (gradiente preto com opacidade de 60% a 80%) para focar a visão na ação central em cortes de gameplay/cinemáticas nos Shorts.
+- por que é novo: Em vez de barras pretas sólidas clássicas de corte 16:9 para 9:16 ou cortes secos, o vídeo usa faixas semitransparentes com gradiente suave nas bordas superior e inferior, focando a atenção no centro do gameplay sem cobrir totalmente o cenário de fundo.
+- exemplos: https://www.youtube.com/watch?v=gqyI8lqp1js seg 157.8 (trecho 949d3e62.mp4)
+- ids: 949d3e62
 
 ## B. Candidatos (sem resposta em 24 h): 539 grupo(s), os 40 mais fortes
 

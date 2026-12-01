@@ -1997,3 +1997,5 @@
 - 2026-12-01 03:32 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: PlantaoTelegram (0x1, 01 03:19) EVIDÊNCIA: Achado pela  → [20261201_033050_06cc.md](20261201_033050_06cc.md)
 - 2026-12-01 03:42 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): facebook: mesmo erro 6x em 6 h EVIDÊNCIA: logs\facebook_20261201.log: upload não  → [20261201_034050_e97d.md](20261201_034050_e97d.md)
 - 2026-12-01 03:46 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: LogarColab (0x41306, 30 16:15) EVIDÊNCIA: Achado pela R → [20261201_034050_8202.md](20261201_034050_8202.md)
+- 2026-12-01 06:33 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: LongoHibrido_Noite (0xFFFFFFFF, 01 03:16) EVIDÊNCIA: Ac → [20261201_063046_6efd.md](20261201_063046_6efd.md)
+- 2026-12-01 06:43 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): celulares: mesmo erro 4x em 6 h EVIDÊNCIA: postagens_celular.jsonl motivo: não ch → [20261201_064051_3612.md](20261201_064051_3612.md)

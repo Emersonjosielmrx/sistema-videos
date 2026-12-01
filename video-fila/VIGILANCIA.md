@@ -1,21 +1,21 @@
-# Vigilância 24 h — 2026-12-01T03:50:48
+# Vigilância 24 h — 2026-12-01T07:50:42
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (10)
-- facebook: mesmo erro 6x em 6 h
-- Carrossel MS Energy: sem sucesso há 245 h (limite 60 h)
+## Alarmes desta volta (11)
+- tiktok: mesmo erro 7x em 6 h
+- tiktok: mesmo erro 6x em 6 h
+- Carrossel MS Energy: sem sucesso há 249 h (limite 60 h)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
+- celulares: mesmo erro 5x em 6 h
 - celulares: 3 celulares fora do adb
-- [ronda] TAREFAS COM ERRO: DriveChaveRenovar (0x1, 30 04:20)
 - [ronda] TAREFAS COM ERRO: LogarColab (0x41306, 30 16:15)
+- [ronda] TAREFAS COM ERRO: LongoHibrido_Noite (0xFFFFFFFF, 01 03:16)
 - [ronda] TAREFAS COM ERRO: PararQR_G20_tmp (0x1, 30 23:59)
-- [ronda] TAREFAS COM ERRO: PlantaoTelegram (0x1, 01 03:19)
 - [ronda] PRODUCAO DE VIDEO: !! anuncios sem nenhum mp4
 - [ronda] asusx: !! servicos falhos: bluetooth.service testes-mint.service
 
 ## Casos abertos (118)
-- [duplicado] canal animescomia com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
 - [duplicado] canal dicasfinanceirasdaia com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
 - [duplicado] celulares: nenhum post OK há 3 h+ (5 ok de 14 hoje, 1 na fila) (-)
 - [duplicado] canal cartuchoreact com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
@@ -133,9 +133,9 @@
 - [consertar] [ronda] TAREFAS COM ERRO: ShortsNoASUSX (0x1, 30 18:16) (-)
 - [consertar] [ronda] TAREFAS COM ERRO: ShortsNoITAU (0x1, 30 18:21) (-)
 - [consertar] celulares: 6 vídeos esperando conferência da troca da @ (-)
+- [consertar] celulares: mesmo erro 4x em 6 h (-)
 
 ## Últimos fechados
-- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): PararQR_G20_tmp — - / -
 - [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): ShortsNoASUSX — - / -
 - [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): ShortsNoITAU — - / -
 - [falso] [ronda] TAREFAS COM ERRO: PlantaoTelegram (0x1, 30 19:19) — - / -
@@ -150,6 +150,7 @@
 - [falso] [ronda] TAREFAS COM ERRO: PlantaoTelegram (0x1, 01 03:19) — - / -
 - [falso] facebook: mesmo erro 6x em 6 h — - / -
 - [falso] [ronda] TAREFAS COM ERRO: LogarColab (0x41306, 30 16:15) — - / -
+- [falso] [ronda] TAREFAS COM ERRO: LongoHibrido_Noite (0xFFFFFFFF, 01 03:16) — - / -
 
 ## Placar dos consertadores
 - **gemini-4-argon**: 41 casos, nota 7% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/21 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/2 (voltou 0), sem-sucesso-longos: 0/2 (voltou 0), sem-sucesso-msenergy: 0/2 (voltou 0), postagem-celulares: 0/1 (voltou 0), ronda-tarefa: 0/1 (voltou 0)

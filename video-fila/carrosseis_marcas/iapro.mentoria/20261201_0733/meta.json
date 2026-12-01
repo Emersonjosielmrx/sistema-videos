@@ -1,0 +1,30 @@
+{
+ "conta": "iapro.mentoria",
+ "marca": "IA Pro Mentoria",
+ "capa": "Como a IA aprende com erros?",
+ "slides": [
+  {
+   "titulo": "Tentativa inicial e desvio",
+   "texto": "No começo do treinamento, o modelo produz respostas aleatórias e compara cada tentativa com o resultado esperado para calcular o tamanho da diferença."
+  },
+  {
+   "titulo": "O cálculo do ajuste",
+   "texto": "Um cálculo matemático percorre as conexões internas de trás para frente, identificando exatamente quais partes influenciaram a falha cometida na resposta."
+  },
+  {
+   "titulo": "Ajuste fino de pesos",
+   "texto": "Milhões de parâmetros internos recebem pequenas correções para diminuir a margem de erro, repetindo esse ciclo até alcançar precisão consistente."
+  },
+  {
+   "titulo": "Generalização para novos casos",
+   "texto": "Ao corrigir falhas sucessivas, o sistema deixa de memorizar exemplos prontos e desenvolve a capacidade de resolver tarefas nunca vistas antes."
+  }
+ ],
+ "legenda": "Aprender com os próprios desvios é a base do treinamento de qualquer modelo inteligente.\nEntender esse processo revela como sistemas computacionais evoluem na prática.\nSalve este post para consultar quando estudar sobre o funcionamento da inteligência artificial.",
+ "gerado_em": "2026-12-01T07:38:33",
+ "postado": {
+  "como": "reel de slides",
+  "msg": "http",
+  "em": "2026-12-01T07:39:53"
+ }
+}

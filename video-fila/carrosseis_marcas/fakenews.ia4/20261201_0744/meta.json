@@ -1,0 +1,25 @@
+{
+ "conta": "fakenews.ia4",
+ "marca": "Fato ou Fake",
+ "capa": "A água tem prazo de validade?",
+ "slides": [
+  {
+   "titulo": "A água pura nunca estraga",
+   "texto": "Moléculas de água pura não se decompõem com o tempo. Em condições perfeitamente isoladas, ela pode durar indefinidamente sem perder a pureza natural."
+  },
+  {
+   "titulo": "O problema é o recipiente",
+   "texto": "Garrafas plásticas liberam substâncias químicas com o tempo, especialmente quando expostas ao calor constante ou à luz solar direta ao longo dos meses."
+  },
+  {
+   "titulo": "Bactérias invadem o líquido",
+   "texto": "Após aberta, a garrafa recebe microrganismos do ar e da boca humana, multiplicando pequenas colônias que podem estragar a qualidade da bebida guardada."
+  },
+  {
+   "titulo": "A validade protege você",
+   "texto": "A data impressa no rótulo serve para garantir a segurança da embalagem e manter o sabor fresco, evitando compostos estranhos no líquido."
+  }
+ ],
+ "legenda": "Você já reparou na data de validade impressa nas garrafas de água?\nEntenda o verdadeiro motivo por trás dessa informação curiosa e salve para consultar depois.",
+ "gerado_em": "2026-12-01T07:52:53"
+}
