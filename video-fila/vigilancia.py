@@ -385,6 +385,8 @@ def med_sem_sucesso(agora):
             m2 = re.match(r"\[(\d\d)/(\d\d) (\d\d):(\d\d)", l)
             if m2:
                 dia = datetime(agora.year, int(m2.group(2)), int(m2.group(1)), int(m2.group(3)), int(m2.group(4)))
+                if dia > agora + timedelta(hours=1):  # 01/12: em janeiro, linhas de dezembro nao viram futuro
+                    dia = dia.replace(year=agora.year - 1)
             if re.search(pr["sucesso"], l):  # regex (texto simples também funciona)
                 ultimo_ok = dia or ultimo_ok
             elif re.search(r"(ERRO|ERROR|erro:|falhou|recusad)", l):

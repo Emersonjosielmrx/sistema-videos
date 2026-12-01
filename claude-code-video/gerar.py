@@ -1694,8 +1694,13 @@ def main():
         if pid:
             try:
                 import psutil
-                vivo = any("gerar.py" in x for x in psutil.Process(pid).cmdline())
-            except Exception:  # noqa: BLE001 - processo sumiu ou sem acesso = trava velha
+                _p = psutil.Process(pid)
+                try:
+                    vivo = any("gerar.py" in x for x in _p.cmdline())
+                except psutil.AccessDenied:
+                    # sem acesso (outro usuario/elevado): dono = processo criado antes da trava
+                    vivo = _p.create_time() <= TRAVA.stat().st_mtime + 5
+            except Exception:  # noqa: BLE001 - processo sumiu = trava velha
                 vivo = False
         if vivo:
             log(f"já tem um rodando (PID {pid})")

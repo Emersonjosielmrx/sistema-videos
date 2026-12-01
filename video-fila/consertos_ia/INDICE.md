@@ -2011,3 +2011,7 @@
 - 2026-12-01 15:37 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): Facebook Fio da Meada: mesmo erro 3x em 6 h EVIDÊNCIA: erro: Page.goto: net::ERR_ → [20261201_153046_3a45.md](20261201_153046_3a45.md)
 - 2026-12-01 15:44 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: LogarColab (0x41306, 30 16:15) EVIDÊNCIA: Achado pela R → [20261201_154053_68c3.md](20261201_154053_68c3.md)
 - 2026-12-01 15:50 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): facebook: mesmo erro 6x em 6 h EVIDÊNCIA: logs\facebook_20261201.log: upload não  → [20261201_154053_3aa3.md](20261201_154053_3aa3.md)
+- 2026-12-01 17:23 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): facebook: mesmo erro 5x em 6 h EVIDÊNCIA: logs\facebook_20261201.log: erro: Page. → [20261201_172055_b095.md](20261201_172055_b095.md)
+- 2026-12-01 19:26 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): Facebook Fio da Meada: mesmo erro 3x em 6 h EVIDÊNCIA: erro: Page.goto: Timeout N → [20261201_192106_126e.md](20261201_192106_126e.md)
+- 2026-12-01 19:47 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] FACEBOOK: !! travas mortas: fb_postando_mundosolar1995.lock EVIDÊNCIA: Ac → [20261201_193051_ee89.md](20261201_193051_ee89.md)
+- 2026-12-01 19:50 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): Facebook Fio da Meada: mesmo erro 3x em 6 h EVIDÊNCIA: erro: Page.goto: Timeout N → [20261201_194042_9f6a.md](20261201_194042_9f6a.md)

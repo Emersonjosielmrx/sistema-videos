@@ -30,7 +30,7 @@
     },
     "itau": {
       "resultado": "nao_logou",
-      "t": 1796143922.9264047
+      "t": 1796166007.0112002
     }
   },
   "filmescomia00": {
@@ -73,8 +73,8 @@
       "t": 1796076656.0083015
     },
     "asusx": {
-      "resultado": "nao_logou",
-      "t": 1796121818.5325038
+      "resultado": "erro: TimeoutError: Page.goto: Timeout 120000ms exceeded.\nCall log:\n  - navigating to \"https://www.tiktok.com/login\", wa",
+      "t": 1796161330.686501
     }
   },
   "jogoscomia": {
@@ -146,7 +146,7 @@
     },
     "asusx": {
       "resultado": "nao_logou",
-      "t": 1796122319.4523008
+      "t": 1796163293.7133386
     }
   },
   "jornalcomia": {
@@ -176,7 +176,7 @@
     },
     "asusx": {
       "resultado": "nao_logou",
-      "t": 1796143587.6744978
+      "t": 1796165859.033965
     },
     "itau": {
       "resultado": "logado @jornal.ia3",
@@ -278,7 +278,7 @@
     },
     "asusx": {
       "resultado": "nao_logou",
-      "t": 1796122816.1084251
+      "t": 1796165012.1197557
     }
   },
   "gameoftroneskingsroadbrasil": {
@@ -342,7 +342,7 @@
     },
     "asusx": {
       "resultado": "nao_logou",
-      "t": 1796121988.8954556
+      "t": 1796162842.9049544
     }
   },
   "inovaremanhwaverse": {
@@ -372,11 +372,11 @@
     },
     "itau": {
       "resultado": "nao_logou",
-      "t": 1796123350.9788556
+      "t": 1796164324.689738
     },
     "asusx": {
       "resultado": "nao_logou",
-      "t": 1796123515.395585
+      "t": 1796164481.7204602
     }
   },
   "inovaremanhwaversehindi": {
@@ -544,7 +544,7 @@
     },
     "asusx": {
       "resultado": "nao_logou",
-      "t": 1796124040.1368139
+      "t": 1796165616.7752583
     },
     "itau": {
       "resultado": "nao_logou",
@@ -808,7 +808,7 @@
     },
     "asusx": {
       "resultado": "nao_logou",
-      "t": 1796122164.5930521
+      "t": 1796163010.809327
     }
   },
   "emersonjosiel2030": {
@@ -838,7 +838,7 @@
     },
     "asusx": {
       "resultado": "nao_logou",
-      "t": 1796122493.2677772
+      "t": 1796164697.291814
     }
   },
   "inovaremanhwaverse2": {
@@ -864,15 +864,15 @@
     },
     "asusx": {
       "resultado": "nao_logou",
-      "t": 1796123681.83515
+      "t": 1796165158.812717
     },
     "itau": {
       "resultado": "nao_logou",
-      "t": 1796123883.6585069
+      "t": 1796165316.2161262
     },
     "hp": {
       "resultado": "nao_logou",
-      "t": 1796125279.9525812
+      "t": 1796165471.4553893
     }
   },
   "emersonjosiel0": {
@@ -906,7 +906,7 @@
     },
     "asusx": {
       "resultado": "nao_logou",
-      "t": 1796122661.1558464
+      "t": 1796164859.8643572
     }
   },
   "gabriellyvitoriaisabelaaraujo": {
@@ -1455,8 +1455,8 @@
       "t": 1796076037.2248578
     },
     "hp": {
-      "resultado": "erro: RuntimeError: This event loop is already running",
-      "t": 1796151620.3359573
+      "resultado": "nao_logou",
+      "t": 1796162618.0977025
     }
   },
   "inovaremanhwaverserussian": {
@@ -1625,8 +1625,8 @@
       "t": 1796076437.638343
     },
     "asusx": {
-      "resultado": "erro: RuntimeError: This event loop is already running",
-      "t": 1796146471.0253568
+      "resultado": "nao_logou",
+      "t": 1796157917.6164768
     }
   },
   "emersongenc": {
@@ -1656,7 +1656,7 @@
     },
     "asusx": {
       "resultado": "nao_logou",
-      "t": 1796121628.5471218
+      "t": 1796159043.5085242
     }
   },
   "emersonjosiel2031": {
@@ -1788,7 +1788,7 @@
     },
     "asusx": {
       "resultado": "nao_logou",
-      "t": 1796122972.3166585
+      "t": 1796163954.1057298
     }
   },
   "empressinovare": {
@@ -1826,7 +1826,7 @@
     },
     "itau": {
       "resultado": "nao_logou",
-      "t": 1796123194.081724
+      "t": 1796164163.1394558
     }
   }
 }

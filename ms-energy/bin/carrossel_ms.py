@@ -486,9 +486,10 @@ def postar(pasta):
         meta["postado"]["story"] = _story_da_capa(ig, tok, pasta, upload_video_publico)
     except Exception as e:  # noqa: BLE001
         # 01/12: checkpoint ou outro erro da API — fallback pelo Chrome do cofre (igual Advance/Globo desde 06/11)
-        if "checkpoint" not in str(e).lower():
+        _err = str(e).lower()
+        if not any(k in _err for k in ("checkpoint", "oauthexception", "session has been invalidated", '"code":190', '"code": 190')):
             raise
-        log("API em CHECKPOINT — carrossel pelo navegador do cofre")
+        log(f"API indisponivel ({type(e).__name__}) - carrossel pelo navegador do cofre")
         if not reel_pelo_navegador("msenergycap", "|".join(str(i) for i in imgs), meta["legenda_insta"]):
             raise
         link = f"https://www.instagram.com/msenergycap/"

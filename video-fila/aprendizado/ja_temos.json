@@ -4273,5 +4273,40 @@
   "descricao": "Uso de transição com glitch/erro digital em tela vermelha estilo cyberpunk",
   "origem": "reprovado pela sessão: Glitch e estilo cyberpunk vermelho ERROR quebram tom profissional de agencia",
   "em": "2026-11-30T05:44:00"
+ },
+ {
+  "descricao": "Tomada aérea/cenital de mesa de jantar redonda ao ar livre mostrando a disposição dos pratos e personagens",
+  "origem": "reprovado pela sessão: Nao se aplica a anuncio comercial sem stock aereo de mesa",
+  "em": "2026-12-01T17:01:09"
+ },
+ {
+  "descricao": "Uso de legenda cinematográfica com borda escura e destaque em branco em cenas de anime sombrias",
+  "origem": "reprovado pela sessão: Legenda sombria de anime recap nao se aplica a anuncio de produto comercial",
+  "em": "2026-12-01T17:01:16"
+ },
+ {
+  "descricao": "HUD/Painel de comunicação holográfico diegético translúcido com gráficos e chat integrado",
+  "origem": "reprovado pela sessão: HUD sci-fi de videogame/anime nao se aplica a produto de restaurante",
+  "em": "2026-12-01T17:01:23"
+ },
+ {
+  "descricao": "Chibi/caricatura gigante de raiva cobrindo um personagem menor",
+  "origem": "reprovado pela sessão: Mascote chibi de raiva de anime nao se aplica a tom profissional de empresa",
+  "em": "2026-12-01T17:01:29"
+ },
+ {
+  "descricao": "Círculos mágicos luminosos em 3D e projeção mística no chão e ar",
+  "origem": "reprovado pela sessão: Circulos magicos de fantasia nao se aplicam a produto comercial",
+  "em": "2026-12-01T17:01:36"
+ },
+ {
+  "descricao": "Letterbox cinemático com barras translúcidas esfumadas em degradê superior/inferior",
+  "origem": "reprovado pela sessão: Letterbox de gameplay 16:9 nao se aplica a video 9:16 vertical de anuncio",
+  "em": "2026-12-01T17:01:41"
+ },
+ {
+  "descricao": "Card de pergunta com borda vermelha e sombra no estilo 'pergunta de seguidor'",
+  "origem": "aplicado pela sessão: Card flutuante com borda vermelha e sombra no estilo pergunta de seguidor/cliente na Cena 0",
+  "em": "2026-12-01T17:02:03"
  }
 ]

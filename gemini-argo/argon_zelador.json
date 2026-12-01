@@ -1,12 +1,20 @@
 {
  "contas": 29,
- "prontas": 6,
- "cookies_mortos": 23,
- "sem_cota": 1,
- "bloqueadas": 0,
+ "prontas": 2,
+ "cookies_mortos": 21,
+ "sem_cota": 4,
+ "bloqueadas": 3,
  "aguardando_oi": 13,
- "proxima_volta": "2026-12-01T16:49",
+ "proxima_volta": "2026-12-01T20:59",
  "ultimas_voltas": [
+  [
+   "2026-12-01T19:05",
+   "emersonjosiel2029"
+  ],
+  [
+   "2026-12-01T16:37",
+   "emersonjosiel2030"
+  ],
   [
    "2026-12-01T15:36",
    "inovaremanhwaversethai"
@@ -14,14 +22,6 @@
   [
    "2026-12-01T15:08",
    "mentoriaiapro"
-  ],
-  [
-   "2026-12-01T13:16",
-   "emersonjosiel2029"
-  ],
-  [
-   "2026-12-01T12:08",
-   "emersonjosiel2030"
   ],
   [
    "2026-12-01T01:20",
@@ -40,32 +40,29 @@
    "emersonjosiel2033"
   ]
  ],
- "em": "2026-12-01T16:02:48",
- "duracao_s": 587,
+ "em": "2026-12-01T20:01:36",
+ "duracao_s": 215,
  "conferidas": 3,
  "mortas_vistas": [
   "comoseriasecomia",
   "emersonjosiel2033",
   "inovaremanhwaverseesp",
   "solarmundo195",
-  "inovaremanhwabr",
   "aulacomia",
   "aulasrevolution",
   "inovaremultiatendimento",
-  "filmescomia1",
   "msenergypara",
   "murilodoctor192",
   "emersonjosiel1995",
+  "mentoriaiapro",
   "e4487017",
   "fabricadeautomacoes0",
   "inovarecap",
   "emersongenc",
-  "emersongencshin",
   "empressinovare",
   "fabiovideoseducativos",
   "gameoftroneskingsroadbrasil",
   "vendeafiliados3",
-  "en1653964",
   "emersonjosiel2031",
   "entrevistacomia"
  ],

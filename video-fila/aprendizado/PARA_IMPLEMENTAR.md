@@ -1,6 +1,6 @@
 # Aprendizado com os parceiros — PARA IMPLEMENTAR (refeito a cada rodada; não editar à mão)
 
-Atualizado 01/12/2026 07:03. Gerado por D:\video-fila\aprendizado.py.
+Atualizado 01/12/2026 19:59. Gerado por D:\video-fila\aprendizado.py.
 
 OBRIGATÓRIO (dona 01/11): ninguém implanta isto sozinho — o chat que for melhorar vídeo analisa estes itens
 ANTES de editar e marca cada um. Passo a passo: D:\video-fila\aprendizado\LEIA_ANTES_DE_MELHORAR.md
@@ -14,51 +14,23 @@ com backup) ou descartar com motivo. Depois:
 Candidato = o dono não respondeu em 24 h e a nota era >= 7: é sugestão, não ordem. Cuidado com o que já existe
 na produção, com humor/visual que derruba monetização e com marca do parceiro (não copiar marca).
 
-## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (6)
+## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (2)
 
-### 1. [outro] Tomada aérea/cenital de mesa de jantar redonda ao ar livre mostrando a disposição dos pratos e personagens
-- visto em 1 vídeo(s) · nota máx. 7 · modelos: gemini
-- como aplicar: Incorporar tomadas aéreas ou cenitais simuladas para cenas de interação em mesas ou cenários abertos para variar a dinâmica visual.
-- por que é novo: Perspectiva de cima para baixo (bird's-eye view) em cena de refeição ao ar livre, dando um aspecto cinematográfico e de observação externa.
-- exemplos: https://www.youtube.com/watch?v=lFpvRGilVpw seg 3020.0 (trecho dd6b8841.mp4)
-- ids: dd6b8841
-
-### 2. [visual] Uso de legenda cinematográfica com borda escura e destaque em branco em cenas de anime sombrias
-- visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
-- como aplicar: Aplicar o estilo de legenda com fonte Montserrat-Black ou Impact com drop-shadow pesado e cor branca pura nas cenas de recapitulação de história.
-- por que é novo: Estilo de legenda centralizada em caixa baixa/alta com contorno preto grosso típico de fansubs de alta qualidade para anime recap.
-- exemplos: https://www.youtube.com/watch?v=KiKY7ADYBa8 seg 664.8 (trecho 48842cba.mp4)
-- ids: 48842cba
-
-### 3. [visual] HUD/Painel de comunicação holográfico diegético translúcido com gráficos e chat integrado
+### 1. [visual] Close-up com bokeh suave de luzes/chamas desfocadas na lateral
 - visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
-- como aplicar: Criar overlays/templates no After Effects ou Blender simulando telas de status translúcidas em perspectiva 3D quando o narrador citar ganhos monetários, subida de nível ou estatísticas de personagens em manhuas/animes de sistema.
-- por que é novo: Nosso acervo possui apenas hyperframes 2D planos/badges de números e CTAs genéricas, mas não um display holográfico sci-fi/fantasia diegético (com visual de interface de videogame com barras de progresso, moedas e chat) renderizado em perspectiva no ambiente.
-- exemplos: https://www.youtube.com/watch?v=BuGHlnO1DkU seg 8030.0 (trecho ee8f8219.mp4)
-- ids: ee8f8219
+- como aplicar: Adicionar overlay/máscara de bokeh circular desfocado nos cantos durante closes dramáticos de personagens nos shorts.
+- por que é novo: Nosso acervo foca em recortes rápidos e transições dinâmicas/elétricas, sem esse tratamento de profundidade de campo cinematográfica (bokeh dourado circular) que eleva a estética em momentos de revelação de personagem.
+- exemplos: https://www.youtube.com/watch?v=6pbhGtHRTwA seg 3560.0 (trecho a8acc905.mp4)
+- ids: a8acc905
 
-### 4. [visual] Chibi/caricatura gigante de raiva cobrindo um personagem menor
-- visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
-- como aplicar: Usar overlay de mascote em formato chibi com expressão exagerada de raiva cobrindo grande parte da tela durante momentos de bronca ou frustração.
-- por que é novo: Uso de uma cabeça/expressão chibi gigante estática cobrindo o fundo para enfatizar irritação extrema de um personagem sobre o outro.
-- exemplos: https://www.youtube.com/watch?v=Y2RsuCJNyuI seg 2441.6 (trecho a7c01e5e.mp4)
-- ids: a7c01e5e
+### 2. [visual] Alternância rápida entre câmera subjetiva (POV) de fuga noturna e closes dramáticos de personagens com olhos marcantes e texturas cinematográficas de alta qualidade em Unreal Engine 5
+- visto em 1 vídeo(s) · nota máx. 9 · modelos: gemini
+- como aplicar: Usar sequências narrativas com prompts focados em dark fantasy cinematográfico mantendo a mesma paleta de cores e proporção de tela (letterbox).
+- por que é novo: Nosso acervo possui cenas aleatórias, mas este vídeo mantém uma narrativa visual coesa de dark fantasy realista em formato 2.35:1 com progressão dramática exata.
+- exemplos: https://www.youtube.com/watch?v=6pbhGtHRTwA seg 324.1 (trecho 4b8a78ce.mp4)
+- ids: 4b8a78ce
 
-### 5. [visual] Círculos mágicos luminosos em 3D e projeção mística no chão e ar
-- visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
-- como aplicar: Adicionar assets de círculos mágicos luminosos animados (verde/neon) em cenas de magia ou tensão.
-- por que é novo: Uso de overlays complexos de círculos rúnicos brilhantes em estilo animação chinesa (Donghua) que ainda não utilizamos.
-- exemplos: https://www.youtube.com/watch?v=y91vZ-o5cDg seg 26.0 (trecho b85c50e3.mp4)
-- ids: b85c50e3
-
-### 6. [visual] Letterbox cinemático com barras translúcidas esfumadas em degradê superior/inferior
-- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
-- como aplicar: Criar um overlay PNG/shader de vinheta tipo letterbox cinematográfico semitransparente (gradiente preto com opacidade de 60% a 80%) para focar a visão na ação central em cortes de gameplay/cinemáticas nos Shorts.
-- por que é novo: Em vez de barras pretas sólidas clássicas de corte 16:9 para 9:16 ou cortes secos, o vídeo usa faixas semitransparentes com gradiente suave nas bordas superior e inferior, focando a atenção no centro do gameplay sem cobrir totalmente o cenário de fundo.
-- exemplos: https://www.youtube.com/watch?v=gqyI8lqp1js seg 157.8 (trecho 949d3e62.mp4)
-- ids: 949d3e62
-
-## B. Candidatos (sem resposta em 24 h): 539 grupo(s), os 40 mais fortes
+## B. Candidatos (sem resposta em 24 h): 538 grupo(s), os 40 mais fortes
 
 ### 1. [visual] Gráfico de escala de pH com garrafa e indicador de nível (seta preta apontando para o 7).
 - visto em 1 vídeo(s) · nota máx. 9 · modelos: gemini
@@ -221,123 +193,123 @@ na produção, com humor/visual que derruba monetização e com marca do parceir
 - exemplos: https://www.youtube.com/watch?v=tm seg 50.3 (trecho 4bce5ec2.mp4)
 - ids: 4bce5ec2
 
-### 24. [visual] Card de pergunta com borda vermelha e sombra no estilo 'pergunta de seguidor'
-- visto em 1 vídeo(s) · nota máx. 9 · modelos: gemini
-- como aplicar: Criar um template de card flutuante com borda colorida simulando um comentário ou pergunta enviada pelo usuário.
-- por que é novo: Apresenta a dúvida do espectador em formato de post de rede social estilizado no início do vídeo para engajamento.
-- exemplos: https://www.youtube.com/watch?v=8fHmCH50wPI seg 0.0 (trecho 89ab42b0.mp4)
-- ids: 89ab42b0
-
-### 25. [visual] Corte em perfil geológico mostrando as camadas subterrâneas da terra e raízes de plantas
+### 24. [visual] Corte em perfil geológico mostrando as camadas subterrâneas da terra e raízes de plantas
 - visto em 1 vídeo(s) · nota máx. 9 · modelos: gemini
 - como aplicar: Usar animações em 3D de seções transversais do solo para explicar conceitos de agricultura ou geologia
 - por que é novo: Demonstração visual do subsolo em 3D explicativo cortado ao meio que não utilizamos em nossos vídeos
 - exemplos: https://www.youtube.com/watch?v=e2H-sIWaqbU seg 22.6 (trecho 38398e53.mp4)
 - ids: 38398e53
 
-### 26. [outro] Transição cômica de POV estressante/extremo em alto mar direto para o marinheiro fazendo flexão em ambiente interno calmo
+### 25. [outro] Transição cômica de POV estressante/extremo em alto mar direto para o marinheiro fazendo flexão em ambiente interno calmo
 - visto em 1 vídeo(s) · nota máx. 9 · modelos: gemini
 - como aplicar: Criar cortes secos imprevistos conectando uma situação caótica ou perigosa a uma ação mundana e descontraída.
 - por que é novo: Contraste extremo entre perigo mortal em alto mar e calmaria/exercício casual dentro da cabine do navio.
 - exemplos: https://www.youtube.com/watch?v=Z65nztXTT3Q seg 23.5 (trecho fe5fd7d3.mp4)
 - ids: fe5fd7d3
 
-### 27. [jeito_de_falar] Estrutura narrativa em cadeia de causas/escalada com encerramento em loop infinito
+### 26. [jeito_de_falar] Estrutura narrativa em cadeia de causas/escalada com encerramento em loop infinito
 - visto em 1 vídeo(s) · nota máx. 9 · modelos: claude-sonnet
 - como aplicar: Adotar no gerador de roteiros uma fórmula de 'efeito dominó' em histórias de sobrevivência/crafting onde a última frase fica sintaticamente incompleta e encaixa no primeiro segundo do vídeo para loop perfeito.
 - por que é novo: A narração encadeia cada item como degrau para o próximo ('item A vira B que pega C que atrai D') e termina a frase final conectando perfeitamente de volta ao início ('e tudo isso começou quando ele pegou uma simples mola de lanterna e... [volta para: Ele tira a mola da lanterna]'), criando retenção máxima e repetição infinita que não temos automatizada nos roteiros.
 - exemplos: https://www.youtube.com/watch?v=G-RYguL5Ig4 seg 1.7 (trecho 1bcaa805.mp3)
 - ids: 1bcaa805
 
-### 28. [visual] Zoom com lupa/esfera macro mostrando os detalhes internos da mandíbula da formiga e esporos do fungo
+### 27. [visual] Zoom com lupa/esfera macro mostrando os detalhes internos da mandíbula da formiga e esporos do fungo
 - visto em 1 vídeo(s) · nota máx. 9 · modelos: gemini
 - como aplicar: Criar sobreposições circulares em 3D simulando lente de aumento/microscópio com elementos internos destacados para explicar conceitos anatômicos ou científicos nos nossos vídeos
 - por que é novo: Usa gráficos 3D explicativos em estilo lupa microscópica flutuante sobre filmagem real/macro para explicar biologia de forma lúdica
 - exemplos: https://www.youtube.com/watch?v=wyR18FmRm84 seg 7.6 (trecho fd2ed735.mp4)
 - ids: fd2ed735
 
-### 29. [efeito] Zoom in rápido com impacto de velocidade (speed lines/anime action lines) em cenas de comédia/surpresa
+### 28. [efeito] Zoom in rápido com impacto de velocidade (speed lines/anime action lines) em cenas de comédia/surpresa
 - visto em 1 vídeo(s) · nota máx. 9 · modelos: gemini
 - como aplicar: Aplicar camada de efeito de linhas de velocidade radiais (anime speed lines) combinada com um zoom repentino de 110% na keyframe inicial.
 - por que é novo: Foco em linhas de velocidade estilo mangá/anime enfatizando o salto da personagem com alta saturação
 - exemplos: https://www.youtube.com/watch?v=fyQTRywBafk seg 26.2 (trecho 184b416b.mp4)
 - ids: 184b416b
 
-### 30. [outro] Revelação progressiva de um objeto escondido/anômalo dentro da natureza (pedra com entalhes dentro de uma árvore oca).
+### 29. [outro] Revelação progressiva de um objeto escondido/anômalo dentro da natureza (pedra com entalhes dentro de uma árvore oca).
 - visto em 1 vídeo(s) · nota máx. 9 · modelos: gemini
 - como aplicar: Criar conteúdos focados em 'achados impossíveis' ou mistérios naturais com zoom progressivo para gerar curiosidade.
 - por que é novo: Ganha alto engajamento pelo formato de 'enigma arqueológico ou mistério na floresta' que força o usuário a assistir até o fim.
 - exemplos: https://www.youtube.com/watch?v=S1B9qKMdNy0 seg 1.6 (trecho c14a696b.mp4)
 - ids: c14a696b
 
-### 31. [visual] Corte dinâmico combinando filmagem real subaquática com animação em 3D dos peixes no mesmo habitat
+### 30. [visual] Corte dinâmico combinando filmagem real subaquática com animação em 3D dos peixes no mesmo habitat
 - visto em 1 vídeo(s) · nota máx. 9 · modelos: gemini
 - como aplicar: Utilizar cenas de stock subaquáticas intercaladas com closes de iscas e peixes para ilustrar comportamentos de pesca.
 - por que é novo: Mistura imagens reais de pescaria com renders subaquáticos detalhados dos personagens apresentados.
 - exemplos: https://www.youtube.com/watch?v=SDvVwZbXoPU seg 3.1 (trecho e1be19b4.mp4)
 - ids: e1be19b4
 
-### 32. [visual] Efeito visual de transformação de personagem em estátua de vidro/areia após raio
+### 31. [visual] Efeito visual de transformação de personagem em estátua de vidro/areia após raio
 - visto em 1 vídeo(s) · nota máx. 9 · modelos: gemini
 - como aplicar: Usar ferramentas de image-to-video combinadas com inpainting/controlnet para gerar a transição do ator preso na areia/vidro.
 - por que é novo: Criação de cenas dramáticas/chocantes com IA integrando personagens soterrados ou transformados em material incomum.
 - exemplos: https://www.youtube.com/watch?v= seg 8.9 (trecho ab5b2229.mp4)
 - ids: ab5b2229
 
-### 33. [jeito_de_falar] Narração esportiva empolgada estilo Galvão Bueno aplicada a tema financeiro sério
+### 32. [jeito_de_falar] Narração esportiva empolgada estilo Galvão Bueno aplicada a tema financeiro sério
 - visto em 1 vídeo(s) · nota máx. 8.5 · modelos: claude-sonnet
 - como aplicar: Roteirizar tópicos densos de finanças/negócios com locução e vocabulário de narração esportiva de clássico de futebol nos primeiros 30-40 segundos.
 - por que é novo: Usa metáforas de futebol ('Haja coração', 'avançando no campo', 'tabela rápida', 'pressão total na área', 'golaço tá armando') para explicar uma operação técnica de M&A entre FIIs, criando contraste cômico e retenção alta sem parecer aula chata.
 - exemplos: https://www.youtube.com/watch?v=GKjI-xCZJx8 seg 2.6 (trecho dbc46ca0.mp3)
 - ids: dbc46ca0
 
-### 34. [piada] Dica final anti-clímax que quebra a lógica do filme com conselho prático da vida real ('Arrume um emprego')
+### 33. [piada] Dica final anti-clímax que quebra a lógica do filme com conselho prático da vida real ('Arrume um emprego')
 - visto em 1 vídeo(s) · nota máx. 8 · modelos: claude-sonnet
 - como aplicar: Em vídeos de 'como sobreviver / como derrotar vilão de filme', fechar com dica realista/moral cômica acompanhada de meme ou homem de terno para gerar humor por quebra de expectativa.
 - por que é novo: Estrutura de roteiro humorístico onde a última dica de sobrevivência em filme de assalto/invasão ignora o perigo imediato e ataca a causa raiz dos personagens serem ladrões.
 - exemplos: https://www.youtube.com/watch?v=uEibbO00qvg seg 28.0 (trecho 19f17dea.mp3)
 - ids: 19f17dea
 
-### 35. [jeito_de_falar] Hook contra-intuitivo de quebra de objeção emocional ('E antes de você sentir raiva ou inveja, vou te mostrar o que isso significa para você')
+### 34. [jeito_de_falar] Hook contra-intuitivo de quebra de objeção emocional ('E antes de você sentir raiva ou inveja, vou te mostrar o que isso significa para você')
 - visto em 1 vídeo(s) · nota máx. 8 · modelos: claude-sonnet
 - como aplicar: Em roteiros polêmicos sobre bilionários, riqueza ou privilégio, estruturar os primeiros 3 segundos desarmando o julgamento moral do espectador para focar na utilidade prática para a vida dele.
 - por que é novo: Nossos scripts de intro focam em curiosidade direta ou choque; antecipar a emoção negativa do espectador (inveja/revolta) e redirecioná-la imediatamente para benefício próprio é uma técnica de retenção que ainda não aplicamos na copywriting.
 - exemplos: https://www.youtube.com/watch?v=JGGdTT7rxdE seg 0.0 (trecho 746b7a80.mp3)
 - ids: 746b7a80
 
-### 36. [visual] Uso de imagens de arquivo reais de eventos e palestras reais (como a Nasdaq/SpaceX) como b-roll de fundo
+### 35. [visual] Uso de imagens de arquivo reais de eventos e palestras reais (como a Nasdaq/SpaceX) como b-roll de fundo
 - visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
 - como aplicar: Integrar trechos curtos de vídeos públicos reais de anúncios ou eventos corporativos ao ilustrar notícias de grandes empresas.
 - por que é novo: Dá autoridade e aspecto jornalístico/documental ao vídeo em vez de usar apenas memes ou imagens genéricas de banco.
 - exemplos: https://www.youtube.com/watch?v=JGGdTT7rxdE seg 9.0 (trecho fa72b2fd.mp4)
 - ids: fa72b2fd
 
-### 37. [visual] Texto com contorno amarelo e fonte arredondada conversacional ('Jennie's skirt blew up...')
+### 36. [visual] Texto com contorno amarelo e fonte arredondada conversacional ('Jennie's skirt blew up...')
 - visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
 - como aplicar: Aplicar legenda central com fonte grossa (ex: LuckiestGuy ou Montserrat Black), contorno preto forte e cor amarela.
 - por que é novo: Legenda centralizada chamativa típica de edits virais do TikTok com destaque em cor contrastante.
 - exemplos: https://www.youtube.com/watch?v=kpOcL4dgh80 seg 2.6 (trecho e8cd84ff.mp4)
 - ids: e8cd84ff
 
-### 38. [visual] Texto cursor/destaque humorístico com asteriscos ('*Her shy smile*', '*notice* 👀')
+### 37. [visual] Texto cursor/destaque humorístico com asteriscos ('*Her shy smile*', '*notice* 👀')
 - visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
 - como aplicar: Inserir caixas de texto curtas no topo central com asteriscos para narrar o pensamento do editor ou o foco da cena.
 - por que é novo: Adiciona comentário irônico em formato de pensamento/narração interna no topo da tela.
 - exemplos: https://www.youtube.com/watch?v=kpOcL4dgh80 seg 7.7 (trecho 541173a5.mp4)
 - ids: 541173a5
 
-### 39. [visual] Uso de setas coloridas dinâmicas apontando para a boca/comida e círculos vermelhos enfatizando os exageros
+### 38. [visual] Uso de setas coloridas dinâmicas apontando para a boca/comida e círculos vermelhos enfatizando os exageros
 - visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
 - como aplicar: Inserir setas e círculos vermelhos/verdes pontuais para guiar o olhar do espectador para detalhes cômicos em vídeos de reação.
 - por que é novo: Destaca com setas e círculos minimalistas de edição rápida a forma engraçada como os ídolos comem.
 - exemplos: https://www.youtube.com/watch?v=kHe8oWuoU8o seg 1.6 (trecho 0c6db3cc.mp4)
 - ids: 0c6db3cc
 
-### 40. [visual] Infográfico minimalista estilo 2D vetorizado com escala de pH colorida (1 a 14) e ponteiro indicador ao lado do objeto
+### 39. [visual] Infográfico minimalista estilo 2D vetorizado com escala de pH colorida (1 a 14) e ponteiro indicador ao lado do objeto
 - visto em 1 vídeo(s) · nota máx. 8 · modelos: claude-sonnet
 - como aplicar: Criar templates de infográficos dinâmicos (ex: termômetro, escala de nível, régua comparativa) em fundo com textura sutil e ponteiro animado para momentos explicativos/didáticos dos shorts.
 - por que é novo: Temos recortes de memes e hyperframes com números grandes ou badges, mas não temos overlays infográficos verticais didáticos em estética vetor limpo/sketch para explicar métricas ou comparações técnicas de forma direta.
 - exemplos: https://www.youtube.com/watch?v=MaL4mZoNZ5A seg 27.0 (trecho c10fb495.mp4)
 - ids: c10fb495
 
-(+ 499 grupo(s) mais fracos: vistos em 1 vídeo só; ficam no acervo.jsonl)
+### 40. [piada] Conselhos absurdos/literais de sobrevivência contra clichês de terror ('dormir na rua porque não tem porta pra bater', 'tacar fogo na casa')
+- visto em 1 vídeo(s) · nota máx. 8 · modelos: claude-sonnet
+- como aplicar: Roteirizar shorts com guias de sobrevivência zombando de clichês de animes ou filmes famosos que cobrimos
+- por que é novo: Formato de lista satírica de 'como derrotar [filme/monstro] em 30 segundos' desconstruindo clichês clássicos do gênero com soluções burras/extremas
+- exemplos: https://www.youtube.com/watch?v=p4F3hWc-VUQ seg 4.9 (trecho 25b636e0.mp3)
+- ids: 25b636e0
+
+(+ 498 grupo(s) mais fracos: vistos em 1 vídeo só; ficam no acervo.jsonl)

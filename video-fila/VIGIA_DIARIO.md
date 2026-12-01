@@ -709,3 +709,13 @@ et::ERR_TIMED_OUT / ERR_TUNNEL_CONNECTION_FAILED), enquanto o postador geral con
 - Causa prov�vel: Lentid�o moment�nea de rede ou carregamento do YouTube Studio pelo Playwright no canal Bilion�rio Noturno, estourando o timeout padr�o do `Page.goto`.
 - CONSERTO PROPOSTO: Nenhum (Modo s� aviso ativo � aguardar pr�xima tentativa autom�tica do parceiro de postagem ou reexecutar se persistir).
 - Estado: NADA A FAZER
+## 20261201_1838 � Recap longo: alimentador / PC2 pendente
+- Motivo / O que achei (trecho de log): `anime_health_monitor.log` relata que o worker do PC2 n�o responde em `('100.125.7.77', 8772), ('192.168.18.7', 8771)`.
+- Causa prov�vel: PC2 desligado ou daemon de renderiza��o offline/inacess�vel na rede.
+- CONSERTO PROPOSTO: nenhum (Modo s� aviso ativo � sem permiss�o para religar PCs remotos, reiniciar servi�os ou modificar configura��es de produ��o).
+- Estado: PRECISA REVIS�O
+## 20261201_1859 — recap longo: alimentador travado e PC2 sem resposta (100.125.7.77)
+- Motivo / O que achei (trecho de log): anime_health_monitor.log relata que o worker do PC2 não responde (100.125.7.77:8772 / 192.168.18.7:8771) e há timeouts de rede no postador do parceiro, com capar_shorts rodando normalmente mas sem novos Shorts nas últimas rodadas.
+- Causa provável: PC2 ou daemon de renderização/alimentação offline ou inacessível, e instabilidade transiente de rede no postador.
+- CONSERTO PROPOSTO: nenhum (Modo só aviso ativo — sem intervenção remota ou reinicialização de processos).
+- Estado: PRECISA REVISÃO

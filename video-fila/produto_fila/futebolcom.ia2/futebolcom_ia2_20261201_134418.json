@@ -1,0 +1,138 @@
+{
+ "conta": "futebolcom.ia2",
+ "produto": "cardapio_digital",
+ "marca": "Cardápio Digital",
+ "titulo": "Como evitar confusão ao anotar pedidos",
+ "legenda": "Deixe o cliente escolher pelo cardápio digital com fotos e enviar os itens pelo WhatsApp sem confusão na anotação.\nConheça no link do perfil.\n\n👉 Chame no direct • link no perfil\n\n#cardapiodigital #delivery #restaurante #lanchonete #gestaoderestaurante",
+ "roteiro": {
+  "gancho_tela": "Pedidos anotados com erro?",
+  "pergunta_cliente": "Ajuda a diminuir erro na hora de anotar o pedido?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Eu anotava pedidos no papel às pressas e qualquer distração gerava prato errado na mesa.",
+    "visual": "imagem",
+    "cenario_en": "standing behind the clean, tidy counter of a Brazilian diner, wearing glasses, well lit",
+    "prompt_en": "standing behind the clean, tidy counter of a Brazilian diner, wearing glasses, well lit, no people in focus",
+    "real_tema": "",
+    "destaques": [
+     "gerava prato errado"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261201_044805_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "Pelo celular, o cliente visualiza as fotos, seleciona as opções e manda pelo WhatsApp com apoio da IA.",
+    "visual": "conversa",
+    "cenario_en": "",
+    "prompt_en": "",
+    "real_tema": "",
+    "destaques": [],
+    "conversa": [
+     {
+      "de": "cliente",
+      "texto": "Boa noite! Esse lanche acompanha molho especial?"
+     },
+     {
+      "de": "empresa",
+      "texto": "Olá! Sim, acompanha o molho da casa. Você pode ver as fotos e montar o pedido no cardápio."
+     },
+     {
+      "de": "cliente",
+      "texto": "Perfeito! Acabei de enviar o pedido selecionado pelo cardápio."
+     }
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "A comanda chega detalhada no WhatsApp exatamente como o cliente escolheu, facilitando a rotina da cozinha.",
+    "visual": "imagem",
+    "cenario_en": "inside a bright, modern Brazilian burger joint counter, man with glasses, professional atmosphere",
+    "prompt_en": "inside a bright, modern Brazilian burger joint counter, man with glasses, professional atmosphere, no people in focus",
+    "real_tema": "",
+    "destaques": [
+     "chega detalhada",
+     "cliente escolheu"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261201_044805_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261201_044805_1.png"
+   }
+  ],
+  "legenda": "Deixe o cliente escolher pelo cardápio digital com fotos e enviar os itens pelo WhatsApp sem confusão na anotação.\nConheça no link do perfil.",
+  "titulo": "Como evitar confusão ao anotar pedidos",
+  "modelo_roteiro": "antigravity/gemini-3.8-flash-tiered (Argon falhou)",
+  "pauta_id": "confusao_anotacao_papel",
+  "pauta_tipo": "antes_depois",
+  "tempo_roteiro_s": 278,
+  "tentativas_roteiro": 3
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "fatos_desconhecidos",
+ "efeito_transicao": "fogo",
+ "trilha": "Beyond - Patrick Patrikios.mp3",
+ "veo": null,
+ "duracao_s": 29.13,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo",
+ "gerado_em": "2026-12-01T16:09:04",
+ "variante": "dono_abre_fecha",
+ "cenas_dono_feitas": [],
+ "mesma_foto": false,
+ "veo_broll_feitos": [],
+ "veo_extra_feitos": [],
+ "veo_total": 0,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.03,
+   "fala": "Ajuda a diminuir erro na hora de anotar o pedido?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.03,
+   "fim": 10.0,
+   "fala": "Eu anotava pedidos no papel às pressas e qualquer distração gerava prato errado na mesa.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 2,
+   "ini": 10.0,
+   "fim": 18.32,
+   "fala": "Pelo celular, o cliente visualiza as fotos, seleciona as opções e manda pelo WhatsApp com apoio da IA.",
+   "tipo": "conversa"
+  },
+  {
+   "n": 3,
+   "ini": 18.32,
+   "fim": 25.28,
+   "fala": "A comanda chega detalhada no WhatsApp exatamente como o cliente escolheu, facilitando a rotina da cozinha.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 4,
+   "ini": 25.28,
+   "fim": 29.13,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ],
+ "lapidar": {
+  "nota": 5.5,
+  "notas": {
+   "legibilidade": 6.0,
+   "movimento": 5.0,
+   "roteiro_marca": 6.0,
+   "diretor": 5.0
+  },
+  "graves": 8,
+  "reprovar": false,
+  "motivo": ""
+ }
+}

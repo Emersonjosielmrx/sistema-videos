@@ -131,8 +131,9 @@ def carregar_log():
 
 def salvar_log(log):
     LOG_FILE.parent.mkdir(parents=True, exist_ok=True)
-    with open(LOG_FILE, "w", encoding="utf-8") as f:
-        json.dump(log, f, ensure_ascii=False, indent=2)
+    tmp = LOG_FILE.with_suffix(".tmp")
+    tmp.write_text(json.dumps(log, ensure_ascii=False, indent=2), encoding="utf-8")
+    tmp.replace(LOG_FILE)
 
 
 def coletar_videos():
@@ -262,8 +263,10 @@ def graph_post(path, params):
         with urllib.request.urlopen(req, timeout=30) as resp:
             return json.loads(resp.read().decode())
     except urllib.error.HTTPError as e:
-        body = e.read().decode()
+        body = e.read().decode("utf-8", "replace")
         return {"error": json.loads(body) if body.startswith("{") else body, "status": e.code}
+    except (urllib.error.URLError, TimeoutError, OSError) as e:
+        return {"error": str(e), "status": 0}
 
 
 def graph_get(path, params):
@@ -275,8 +278,10 @@ def graph_get(path, params):
         with urllib.request.urlopen(req, timeout=30) as resp:
             return json.loads(resp.read().decode())
     except urllib.error.HTTPError as e:
-        body = e.read().decode()
+        body = e.read().decode("utf-8", "replace")
         return {"error": json.loads(body) if body.startswith("{") else body, "status": e.code}
+    except (urllib.error.URLError, TimeoutError, OSError) as e:
+        return {"error": str(e), "status": 0}
 
 
 def _get_ig_account():
@@ -320,7 +325,37 @@ def postar_instagram(video_path, caption):
     output = r.stdout + r.stderr
     if r.returncode == 0 and "publicado" in output.lower():
         return True, output.strip().split("\n")[-1]
+    err_low = output.lower()
+    if any(k in err_low for k in ("checkpoint", "oauthexception", "session has been invalidated", "'code': 190", '"code": 190', '"code":190')):
+        print("  API indisponivel (190/checkpoint) - tentando Reel pelo navegador do cofre...", flush=True)
+        return _reel_pelo_navegador(video_path, caption)
     return False, output.strip()[-200:] if output else f"exit={r.returncode}"
+
+
+def _reel_pelo_navegador(video_path, caption):
+    """01/12: fallback pelo Chrome do cofre quando o token da API cai em checkpoint/190."""
+    import subprocess
+    sys.path.insert(0, r"D:\logins-google")
+    import cofre
+    porta, proc = cofre.abrir(f"ig_{INSTA_CONTA}", "https://www.instagram.com/", visivel=False)
+    try:
+        r = subprocess.run(
+            [str(PY_EXE), "-X", "utf8", r"D:\postador-de-videos\bin\instagram_cdp_poster.py",
+             "--video", str(video_path), "--caption", caption, "--port", str(porta)],
+            capture_output=True, text=True, encoding="utf-8", errors="replace",
+            timeout=600, creationflags=0x08000000,
+        )
+        out = (r.stdout or "") + (r.stderr or "")
+        resumo = " | ".join(l.strip() for l in out.splitlines()[-3:])
+        if r.returncode == 0 and "POSTADO" in out:
+            return True, f"publicado via navegador ({resumo})"
+        return False, f"navegador falhou: {resumo[-200:]}"
+    finally:
+        if proc is not None:
+            try:
+                cofre.fechar(proc, None, f"ig_{INSTA_CONTA}")
+            except Exception:  # noqa: BLE001
+                pass
 
 
 # ── Postagem Instagram Stories ────────────────────────────────────────────────
@@ -593,6 +628,7 @@ def main():
         video_url_publica = None
 
         # Instagram Feed (Reel)
+        pular_stories_nav = False
         if fazer_insta and fazer_insta_feed_ok and not log[nome].get("insta"):
             print(f"\n[IG Feed] {nome}...", end=" ", flush=True)
             ok, msg = postar_instagram(v["mp4"], caption_viral)
@@ -601,6 +637,8 @@ def main():
                 log[nome]["insta"] = datetime.now().isoformat()
                 total["insta"] += 1
                 salvar_log(log)
+                if "via navegador" in msg:
+                    pular_stories_nav = True
                 time.sleep(10)
             else:
                 print(f"ERRO — {msg[:120]}")
@@ -610,7 +648,7 @@ def main():
                     fazer_insta_feed_ok = False
 
         # Instagram Stories
-        if fazer_insta and fazer_insta_stories_ok and not log[nome].get("stories"):
+        if fazer_insta and fazer_insta_stories_ok and not pular_stories_nav and not log[nome].get("stories"):
             print(f"[IG Stories] {nome}...", end=" ", flush=True)
             ok, msg = postar_instagram_stories(v["mp4"], video_url=video_url_publica)
             if ok:

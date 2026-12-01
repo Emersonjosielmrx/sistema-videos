@@ -3385,3 +3385,37 @@ Não mexido: `assets\overlays\elemental`, `mascote_mov`, `memes_img`, `_download
   - robos_desastrad_20261130_050802_intro.mp4
   - robos_desastrad_20261130_050802_prop.mp4
   - robos_desastrad_20261130_050802_punch.mp4
+
+## 2026-12-01 17:10 — 157 MB movidos
+
+- **D:\veo\beta\pos_producao\tmp\_montar_final** -> `manhwa-drive:veo_backups/render_tmp` (157 MB) — 30 arquivos:
+  - aulas_ia_20261130_202726_final.mp4
+  - aulas_ia_20261130_202726_imp.mp4
+  - aulas_ia_20261130_202726_intro.mp4
+  - aulas_ia_20261130_202726_prop.mp4
+  - aulas_ia_20261130_202726_punch.mp4
+  - cerebro_digital_20261201_034923_final.mp4
+  - cerebro_digital_20261201_034923_imp.mp4
+  - cerebro_digital_20261201_034923_intro.mp4
+  - cerebro_digital_20261201_034923_prop.mp4
+  - cerebro_digital_20261201_034923_punch.mp4
+  - corpo_humano_20261201_030157_final.mp4
+  - corpo_humano_20261201_030157_imp.mp4
+  - corpo_humano_20261201_030157_intro.mp4
+  - corpo_humano_20261201_030157_prop.mp4
+  - corpo_humano_20261201_030157_punch.mp4
+  - e_se..._20261117_121102_final.mp4
+  - e_se..._20261117_121102_imp.mp4
+  - e_se..._20261117_121102_intro.mp4
+  - e_se..._20261117_121102_prop.mp4
+  - e_se..._20261117_121102_punch.mp4
+  - motivacao_ia_20261201_031438_final.mp4
+  - motivacao_ia_20261201_031438_imp.mp4
+  - motivacao_ia_20261201_031438_intro.mp4
+  - motivacao_ia_20261201_031438_prop.mp4
+  - motivacao_ia_20261201_031438_punch.mp4
+  - recordes_mundia_20261130_070601_final.mp4
+  - recordes_mundia_20261130_070601_imp.mp4
+  - recordes_mundia_20261130_070601_intro.mp4
+  - recordes_mundia_20261130_070601_prop.mp4
+  - recordes_mundia_20261130_070601_punch.mp4
