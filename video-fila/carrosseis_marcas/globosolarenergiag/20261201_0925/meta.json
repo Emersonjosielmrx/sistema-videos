@@ -1,0 +1,25 @@
+{
+ "conta": "globosolarenergiag",
+ "marca": "Globo Solar",
+ "capa": "Como a chuva afeta sua energia solar?",
+ "slides": [
+  {
+   "titulo": "Chuva limpa os módulos",
+   "texto": "A água da chuva ajuda a remover poeira e folhas secas acumuladas na superfície, auxiliando na manutenção natural do sistema fotovoltaico."
+  },
+  {
+   "titulo": "Geração continua em dias nublados",
+   "texto": "A tecnologia capta a radiação difusa da luz do dia, permitindo que a geração elétrica aconteça mesmo com o céu encoberto."
+  },
+  {
+   "titulo": "Segurança contra raios e ventos",
+   "texto": "Instalações profissionais contam com dispositivos de proteção elétrica específicos e estruturas de fixação resistentes ao clima característico da nossa região."
+  },
+  {
+   "titulo": "Impacto na média do ano",
+   "texto": "O projeto considera os períodos de chuva e sol locais, equilibrando a produção de energia ao longo de todos os meses."
+  }
+ ],
+ "legenda": "O clima da nossa região tem particularidades que despertam dúvidas sobre a energia solar.\nEntender como o sistema lida com chuva e nebulosidade ajuda a planejar melhor cada instalação.\nSalve este conteúdo para consultar quando o tempo fechar.",
+ "gerado_em": "2026-12-01T09:28:32"
+}

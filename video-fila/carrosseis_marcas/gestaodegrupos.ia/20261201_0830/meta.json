@@ -1,0 +1,25 @@
+{
+ "conta": "gestaodegrupos.ia",
+ "marca": "Gestão de Grupos IA",
+ "capa": "Como manter seus grupos organizados?",
+ "slides": [
+  {
+   "titulo": "Mensagens acumuladas sem controle",
+   "texto": "Acompanhar dezenas de mensagens diárias consome energia e faz você perder discussões úteis no meio de tantas conversas paralelas no grupo."
+  },
+  {
+   "titulo": "Moderação e recepção automáticas",
+   "texto": "Novos membros recebem boas-vindas na hora, enquanto filtros cuidam de regras básicas para manter o espaço sempre agradável para todos."
+  },
+  {
+   "titulo": "Resumos e atas pontuais",
+   "texto": "Em vez de ler centenas de mensagens, você recebe sínteses dos tópicos principais e links compartilhados de forma rápida e clara."
+  },
+  {
+   "titulo": "Assistente presente apenas quando chamado",
+   "texto": "Com respostas condicionais, o bot tira dúvidas pontuais sem poluir o chat ou interromper o fluxo natural entre os membros."
+  }
+ ],
+ "legenda": "Cuidar de uma comunidade ativa não precisa exigir horas de leitura diária.\nCom as automações certas, seu grupo ganha moderação, acolhimento e resumos práticos.\nDescubra como estruturar sua gestão de forma simples.",
+ "gerado_em": "2026-12-01T08:39:36"
+}

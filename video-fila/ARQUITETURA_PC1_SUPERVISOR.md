@@ -372,3 +372,6 @@ Medido: 1.645 Shorts de parceiro PRONTOS; 377 presos em 17 canais travados pelo 
 - 01/12 01:10 (melhoria noturna): manhwa-react\mr\publish.py — comentário em canal só de navegador (sem clientId da API: Fato Chocante, Código Bilhão) vai pro navegador (extras_rede) em vez de KeyError a cada 30 min. .bak_30nov_noite.
 - 01/12 04:00 (melhoria noturna): canal_pronto\garantir_noite.py — se o Tailscale do A2 cair e ele estiver no adb pela rede de casa (192.168.18.50), reabre o app do Tailscale por ali e reconecta o 100.92.36.34. .bak_30nov_noite.
 - 01/12 05:00: DESFEITA a espera de 12 min do A2 no editor (postar_celular.py voltou ao .bak_30nov_noite; não resolveu e prendia o A2 mais tempo). A correção do calendário do fim do mês continua.
+- 01/12 10:00 (dona: 'pode subir' + 'tire os da punição'): canais.json max_dia Mistérios 2->4, Tech 2->3; rampa_canais.json sem 'punido' e com 'sem_punicao' em 14 canais; inovare br sem 'so_nobre' e com 'sem_so_nobre'. rampa_canais.py respeita sem_punicao; medico_recuperacao.py respeita sem_so_nobre. Backups .bak_01dez.
+
+- 01/12/2026: claude-code-video - gerar.lock agora so vale se o PID for mesmo um gerar.py (psutil; antes um PID reusado travou 27/11-01/12; bak gerar.py.bak-20261201-trava). gerar.log entrou em config_processos_vigiados.json (sucesso '[OK] ...mp4', max 36 h) -> vigilancia.med_sem_sucesso cobra.

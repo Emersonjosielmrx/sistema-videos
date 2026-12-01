@@ -465,7 +465,7 @@
    "arquivo": "inovareclone_20261102_153502.mp4",
    "variante": "dono_abre_fecha",
    "views": 0,
-   "medido": "2026-11-30T13:41"
+   "medido": "2026-12-01T13:41"
   },
   "18036075140856154": {
    "conta": "inovarecrm",
@@ -479,7 +479,7 @@
    "arquivo": "inovareagenda_20261103_130005.mp4",
    "variante": "dono_uma_cena",
    "views": 0,
-   "medido": "2026-12-01T04:42"
+   "medido": "2026-12-01T13:41"
   },
   "ig:DfT2_shPoJk": {
    "conta": "agentesdeia.ia",
@@ -496,14 +496,14 @@
    "arquivo": "inovareclone_20261105_162751.mp4",
    "variante": "dono_e_cena_veo",
    "views": 0,
-   "medido": "2026-11-30T13:41"
+   "medido": "2026-12-01T13:41"
   },
   "18129368782914280": {
    "conta": "inovarecrm",
    "arquivo": "inovarecrm_20261105_181349.mp4",
    "variante": "dono_e_cena_veo",
    "views": 1,
-   "medido": "2026-11-30T13:41"
+   "medido": "2026-12-01T13:41"
   },
   "18132555643827392": {
    "conta": "inovaresites",
@@ -517,7 +517,7 @@
    "arquivo": "inovareagenda_20261105_223057.mp4",
    "variante": "dono_tres",
    "views": 1,
-   "medido": "2026-12-01T04:43"
+   "medido": "2026-12-01T13:42"
   },
   "ig:DfXHH9JyrnL": {
    "conta": "crmchatwoot.ia",
@@ -574,7 +574,7 @@
    "arquivo": "inovareclone_20261112_210030.mp4",
    "variante": "sem_dono",
    "views": 0,
-   "medido": "2026-12-01T04:43"
+   "medido": "2026-12-01T13:42"
   },
   "ig:DfqxQEZsckk": {
    "conta": "disparoemmassa.ia",
@@ -844,7 +844,7 @@
    "curtidas": 0,
    "comentarios": 0,
    "plataforma": "instagram",
-   "medido": "2026-11-30T13:41"
+   "medido": "2026-12-01T13:43"
   },
   "ig:DgKqbNqyW1l": {
    "conta": "futebolcom.ia2",
@@ -854,7 +854,7 @@
    "curtidas": 0,
    "comentarios": 0,
    "plataforma": "instagram",
-   "medido": "2026-11-30T13:41"
+   "medido": "2026-12-01T13:43"
   },
   "ig:DgKJDHVOF8b": {
    "conta": "sintetizerisada",
@@ -864,7 +864,7 @@
    "curtidas": 0,
    "comentarios": 0,
    "plataforma": "instagram",
-   "medido": "2026-11-30T13:42"
+   "medido": "2026-12-01T13:44"
   },
   "ig:DgMMkR2y1ZA": {
    "conta": "futebolcom.ia2",
@@ -874,7 +874,7 @@
    "curtidas": 0,
    "comentarios": 0,
    "plataforma": "instagram",
-   "medido": "2026-11-30T13:41"
+   "medido": "2026-12-01T13:43"
   },
   "ig:DgRSXS_yK69": {
    "conta": "futebolcom.ia2",
@@ -884,7 +884,7 @@
    "curtidas": 0,
    "comentarios": 0,
    "plataforma": "instagram",
-   "medido": "2026-11-30T04:41"
+   "medido": "2026-12-01T13:43"
   },
   "ig:DgRSjihunk1": {
    "conta": "sintetizerisada",
@@ -905,6 +905,16 @@
    "comentarios": 0,
    "plataforma": "instagram",
    "medido": "2026-12-01T04:44"
+  },
+  "ig:DgT9ChsSP9V": {
+   "conta": "futebolcom.ia2",
+   "arquivo": "futebolcom_ia2_20261128_134246.mp4",
+   "variante": "dono_tres_veo_final",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "plataforma": "instagram",
+   "medido": "2026-12-01T13:43"
   }
  }
 }

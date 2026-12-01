@@ -3,16 +3,9 @@
  "mb_dia": 300,
  "aceitar_igual_casa": false,
  "estado": {
-  "atualizado": "2026-12-01T07:59:01",
-  "celular_alcancavel": true,
-  "tunel": true,
-  "ip": "191.36.137.48",
-  "ip_casa": "191.36.137.48",
-  "igual_casa": true,
-  "operadora": "Alternativa Telecom",
-  "movel": false,
-  "pais": "BR",
-  "cidade": "Paragominas",
+  "atualizado": "2026-12-01T15:59:01",
+  "celular_alcancavel": false,
+  "tunel": false,
   "mb_hoje": 0
  },
  "uso_mb": {}

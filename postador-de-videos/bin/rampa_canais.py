@@ -332,6 +332,9 @@ def rodar(simular=False):
         # bom, não pra alimentar canal morto. Esses DESCEM até a base. RAMPA_PUNIDO_DESCE=0 volta.
         punido = (os.environ.get("RAMPA_PUNIDO_DESCE", "1") != "0" and m.get("_de") == "recente"
                   and (m.get("mediana", 0) < 30 or chave in _DESABOU))  # _DESABOU: caiu > 80% da própria história
+        # 01/12 dona ("tire os da punição"): canal com "sem_punicao" no rampa_canais.json não é punido de novo
+        if punido and any((d["canais"].get(cr) or {}).get("sem_punicao") for cr in x["creds"]):
+            punido = False
         if fraco and lib and not punido and os.environ.get("RAMPA_LIBERADO_NAO_DESCE", "1") != "0":
             fraco = False
         # 20/11 dona ("pode ser, faça o melhor"): punido fica com 1/dia (politica._extra_rampa lê "punido"); volta ao

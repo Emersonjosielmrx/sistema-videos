@@ -1,13 +1,13 @@
-# Teste gradual de formatos e vozes — 01/12 06:35
+# Teste gradual de formatos e vozes — 01/12 15:35
 
 Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: recapd `bin\anime_testes.py`, config `config\testes_voz.json` (ligado=True, 15% dos Shorts com clone + 15% pros promovidos).
 
-**Controle (solo):** 888.5 de 1741 Shorts medidos passaram da mediana do canal (taxa 0.51). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
+**Controle (solo):** 894.5 de 1750 Shorts medidos passaram da mediana do canal (taxa 0.51). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
 
 | Item | Estado | Produzidos | Refeitos solo | Segurados | Postados | Medidos 48 h | Vitórias | Taxa | Views (mediana) | Continuaram (mediana) | Áudio ok/ruim | Falhas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| voz:cintilante_she_ra_flavia_saddy | testando | 60 | 0 | 0 | 42 | 30 | 22.0/37 | 0.59 | 18 | 48% (14) | 59/0 | 0 |
-| voz:moana | promovido | 13 | 0 | 0 | 7 | 7 | 21.0/34 | 0.61 | 278 | 49% (6) | 13/0 | 0 |
+| voz:cintilante_she_ra_flavia_saddy | testando | 60 | 0 | 0 | 44 | 31 | 23.0/38 | 0.60 | 18 | 48% (14) | 59/0 | 0 |
+| voz:moana | testando | 13 | 0 | 0 | 7 | 7 | 21.0/34 | 0.61 | 278 | 50% (6) | 13/0 | 0 |
 | voz:chapolin_colorado | testando | 9 | 0 | 0 | 4 | 4 | 11.5/25 | 0.46 | 903 | 53% (2) | 9/0 | 0 |
 | voz:chamber_valorant | promovido | 2 | 0 | 0 | 1 | 1 | 10.0/15 | 0.65 | 1091 | 36% (1) | 2/0 | 0 |
 | formato:chaves_chiquinha | testando | 24 | 0 | 0 | 13 | 10 | 5.5/13 | 0.43 | 53 | 47% (6) | 22/0 | 0 |
@@ -27,7 +27,7 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | voz:bills | testando | 3 | 0 | 0 | 3 | 3 | 1.0/3 | 0.40 | 6 | 81% (1) | 3/0 | 0 |
 | voz:cell | testando | 3 | 0 | 0 | 3 | 3 | 3.0/3 | 0.80 | 1204 | 45% (3) | 3/0 | 0 |
 | voz:chico_selton | testando | 3 | 0 | 0 | 3 | 3 | 2.5/3 | 0.70 | 1043 | 44% (2) | 3/0 | 0 |
-| voz:homem_de_ferro_tony_stark | testando | 3 | 0 | 0 | 3 | 3 | 2.0/3 | 0.60 | 1600 | 57% (3) | 3/0 | 0 |
+| voz:homem_de_ferro_tony_stark | testando | 3 | 0 | 0 | 3 | 3 | 2.0/3 | 0.60 | 1600 | 58% (3) | 3/0 | 0 |
 | voz:husk_hazbin_hotel | testando | 6 | 0 | 0 | 4 | 3 | 2.0/3 | 0.60 | 1272 | 58% (3) | 6/0 | 0 |
 | voz:mestre_kame | testando | 3 | 0 | 0 | 3 | 3 | 2.0/3 | 0.60 | 17 | 44% (1) | 3/0 | 0 |
 | voz:quico | testando | 5 | 0 | 0 | 5 | 2 | 2.5/3 | 0.70 | 1783 | 56% (4) | 5/0 | 0 |
@@ -51,7 +51,7 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | voz:harry_potter | testando | 2 | 0 | 0 | 2 | 1 | 0.0/1 | 0.33 | 4 | - | 2/0 | 0 |
 | voz:jessie_toy_story | testando | 2 | 0 | 0 | 1 | 1 | 0.0/1 | 0.33 | 0 | - | 2/0 | 0 |
 | voz:mei_overwatch | testando | 1 | 0 | 0 | 1 | 1 | 0.0/1 | 0.33 | 0 | - | 1/0 | 0 |
-| voz:mulher_maravilha | testando | 2 | 0 | 0 | 1 | 1 | 1.0/1 | 0.67 | 1003 | 32% (1) | 2/0 | 0 |
+| voz:mulher_maravilha | testando | 2 | 0 | 0 | 2 | 1 | 1.0/1 | 0.67 | 1003 | 32% (1) | 2/0 | 0 |
 | voz:professor_girafales | testando | 1 | 0 | 0 | 1 | 1 | 0.0/1 | 0.33 | 3 | - | 1/0 | 0 |
 | voz:seu_sirigueijo_peter_griffin | testando | 1 | 0 | 0 | 1 | 1 | 0.0/1 | 0.33 | 4 | - | 1/0 | 0 |
 | voz:trunks_crianca | testando | 1 | 0 | 0 | 1 | 1 | 0.0/1 | 0.33 | 0 | - | 1/0 | 0 |
@@ -61,7 +61,7 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | voz:akali_lol | testando | 1 | 0 | 0 | 0 | 0 | 0/0 | 0.50 | - | - | 1/0 | 0 |
 | voz:anya_forger | testando | 1 | 0 | 0 | 1 | 0 | 0/0 | 0.50 | - | 61% (1) | 1/0 | 0 |
 | voz:anya_forger_e500 | novo | 0 | 0 | 0 | 0 | 0 | 0/0 | 0.50 | - | - | 0/0 | 0 |
-| voz:asta | testando | 1 | 0 | 0 | 0 | 0 | 0/0 | 0.50 | - | - | 1/0 | 0 |
+| voz:asta | testando | 1 | 0 | 0 | 1 | 0 | 0/0 | 0.50 | - | - | 1/0 | 0 |
 | voz:barba_branca | novo | 0 | 0 | 0 | 0 | 0 | 0/0 | 0.50 | - | - | 0/0 | 0 |
 | voz:emilia | novo | 0 | 0 | 0 | 0 | 0 | 0/0 | 0.50 | - | - | 0/0 | 0 |
 | voz:enel | novo | 0 | 0 | 0 | 0 | 0 | 0/0 | 0.50 | - | - | 0/0 | 0 |

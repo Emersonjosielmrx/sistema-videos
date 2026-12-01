@@ -1,33 +1,28 @@
-# Vigilância 24 h — 2026-12-01T07:50:42
+# Vigilância 24 h — 2026-12-01T15:50:43
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (11)
-- tiktok: mesmo erro 7x em 6 h
-- tiktok: mesmo erro 6x em 6 h
-- Carrossel MS Energy: sem sucesso há 249 h (limite 60 h)
+## Alarmes desta volta (18)
+- facebook: mesmo erro 6x em 6 h
+- facebook: mesmo erro 6x em 6 h
+- Facebook Fio da Meada: mesmo erro 3x em 6 h
+- Carrossel MS Energy: sem sucesso há 257 h (limite 60 h)
+- Vídeos Claude Code (gerar.py - Advance/Globo/MS e produtos): sem sucesso há 117 h (limite 36 h)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
-- celulares: mesmo erro 5x em 6 h
+- celulares: nenhum post OK há 3 h+ (4 ok de 26 hoje, 19 na fila)
 - celulares: 3 celulares fora do adb
+- [ronda] TAREFAS COM ERRO: ColetarViewsLongos (0x41306, 01 15:11)
+- [ronda] TAREFAS COM ERRO: JoaoLucasVirjaoDrive (0x1, 01 15:19)
 - [ronda] TAREFAS COM ERRO: LogarColab (0x41306, 30 16:15)
 - [ronda] TAREFAS COM ERRO: LongoHibrido_Noite (0xFFFFFFFF, 01 03:16)
 - [ronda] TAREFAS COM ERRO: PararQR_G20_tmp (0x1, 30 23:59)
-- [ronda] PRODUCAO DE VIDEO: !! anuncios sem nenhum mp4
+- [ronda] TAREFAS COM ERRO: ReservaShortsDrive (0x41306, 01 14:06)
+- [ronda] TAREFAS COM ERRO: SalvarGithub (0x1, 01 12:00)
+- [ronda] TAREFAS COM ERRO: VigiaVideos (0x1, 01 15:15)
+- [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 - [ronda] asusx: !! servicos falhos: bluetooth.service testes-mint.service
 
-## Casos abertos (118)
-- [duplicado] canal dicasfinanceirasdaia com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
-- [duplicado] celulares: nenhum post OK há 3 h+ (5 ok de 14 hoje, 1 na fila) (-)
-- [duplicado] canal cartuchoreact com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
-- [duplicado] canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
-- [duplicado] canal bichonoturno com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
-- [duplicado] instagram: 0 posts até 17:01, normal ~8 (-)
-- [duplicado] celulares: 5 celulares fora do adb (-)
-- [duplicado] Carrossel MS Energy: sem sucesso há 91 h (limite 60 h) (-)
-- [duplicado] canal gamenoturno com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
-- [duplicado] canal mundoquenaoexiste com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
-- [duplicado] canal esportenoturno com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
-- [duplicado] tiktok: 0 posts até 18:42, normal ~76 (-)
+## Casos abertos (112)
 - [duplicado] Longos no YouTube: sem sucesso há 42 h (limite 36 h) (-)
 - [duplicado] Rede: reagendar pro horário nobre: sem sucesso há 30 h (limite 30 h) (-)
 - [duplicado] canal inventoreact com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
@@ -134,14 +129,14 @@
 - [consertar] [ronda] TAREFAS COM ERRO: ShortsNoITAU (0x1, 30 18:21) (-)
 - [consertar] celulares: 6 vídeos esperando conferência da troca da @ (-)
 - [consertar] celulares: mesmo erro 4x em 6 h (-)
+- [consertar] Vídeos Claude Code (gerar.py - Advance/Globo/MS e produtos): sem sucesso há 114 h (limite 36 h) (-)
+- [consertar] [ronda] TAREFAS COM ERRO: LongoHibrido_Noite (0xFFFFFFFF, 01 03:16) (-)
+- [consertar] facebook: mesmo erro 5x em 6 h (-)
+- [consertar] [ronda] TAREFAS COM ERRO: MoverShortsPostadosDrive (0x1, 01 14:03) (-)
+- [consertar] Facebook Fio da Meada: mesmo erro 3x em 6 h (-)
+- [consertar] [ronda] TAREFAS COM ERRO: ReservaShortsDrive (0x41306, 01 14:06) (-)
 
 ## Últimos fechados
-- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): ShortsNoASUSX — - / -
-- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): ShortsNoITAU — - / -
-- [falso] [ronda] TAREFAS COM ERRO: PlantaoTelegram (0x1, 30 19:19) — - / -
-- [falso] [ronda] TAREFAS COM ERRO: LogarColab (0x41306, 30 16:15) — - / -
-- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): LogarColab7 — - / -
-- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): RepostarP29_Itau — - / -
 - [falso] facebook: mesmo erro 6x em 6 h — - / -
 - [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): LongoHibrido_Noite — - / -
 - [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: LongoHibrido_Etapa1 — - / -
@@ -151,6 +146,12 @@
 - [falso] facebook: mesmo erro 6x em 6 h — - / -
 - [falso] [ronda] TAREFAS COM ERRO: LogarColab (0x41306, 30 16:15) — - / -
 - [falso] [ronda] TAREFAS COM ERRO: LongoHibrido_Noite (0xFFFFFFFF, 01 03:16) — - / -
+- [falso] facebook: mesmo erro 6x em 6 h — - / -
+- [falso] [ronda] TAREFAS COM ERRO: LogarColab (0x41306, 30 16:15) — - / -
+- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): AbrirQuang_tmp — - / -
+- [falso] [ronda] sti: [sti] !! FORA — - / -
+- [falso] facebook: mesmo erro 6x em 6 h — - / -
+- [falso] [ronda] TAREFAS COM ERRO: LogarColab (0x41306, 30 16:15) — - / -
 
 ## Placar dos consertadores
 - **gemini-4-argon**: 41 casos, nota 7% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/21 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/2 (voltou 0), sem-sucesso-longos: 0/2 (voltou 0), sem-sucesso-msenergy: 0/2 (voltou 0), postagem-celulares: 0/1 (voltou 0), ronda-tarefa: 0/1 (voltou 0)

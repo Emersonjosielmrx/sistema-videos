@@ -1688,8 +1688,15 @@ def main():
             pid = int(TRAVA.read_text().strip() or 0)
         except (ValueError, OSError):
             pid = 0
-        vivo = pid and str(pid) in subprocess.run(["tasklist", "/FI", f"PID eq {pid}", "/NH"], capture_output=True,
-                                                  text=True).stdout
+        # 01/12: o PID da trava velha foi reusado por outro python (noite_encher.py) e travou tudo 4 dias ->
+        # só vale se o processo vivo for MESMO um gerar.py
+        vivo = False
+        if pid:
+            try:
+                import psutil
+                vivo = any("gerar.py" in x for x in psutil.Process(pid).cmdline())
+            except Exception:  # noqa: BLE001 - processo sumiu ou sem acesso = trava velha
+                vivo = False
         if vivo:
             log(f"já tem um rodando (PID {pid})")
             return

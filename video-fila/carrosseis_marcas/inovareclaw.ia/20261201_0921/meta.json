@@ -1,0 +1,25 @@
+{
+ "conta": "inovareclaw.ia",
+ "marca": "Inovare Claw",
+ "capa": "Sua IA apenas sugere ou age?",
+ "slides": [
+  {
+   "titulo": "O limite do chat comum",
+   "texto": "Modelos tradicionais de linguagem dão ótimas ideias e respostas em texto, mas deixam toda a execução prática por sua conta."
+  },
+  {
+   "titulo": "Ação real no computador",
+   "texto": "Um agente autônomo vai além da conversa ao interagir com ferramentas, abrir sistemas e concluir etapas de trabalho de ponta a ponta."
+  },
+  {
+   "titulo": "Menos cliques, mais foco",
+   "texto": "Delegar demandas operacionais para um agente liberta a sua atenção, permitindo que você cuide do que realmente exige decisão humana."
+  },
+  {
+   "titulo": "Inovare Claw em ação",
+   "texto": "Com tecnologia focada em autonomia, o Inovare Claw recebe seu comando e realiza a tarefa por você com precisão e segurança."
+  }
+ ],
+ "legenda": "Conversar com a inteligência artificial é útil, mas ter um agente que executa suas tarefas muda tudo.\nConheça o Inovare Claw e leve autonomia prática para o seu dia a dia.",
+ "gerado_em": "2026-12-01T09:24:28"
+}

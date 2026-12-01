@@ -683,3 +683,29 @@ et::ERR_TIMED_OUT / ERR_TUNNEL_CONNECTION_FAILED), enquanto o postador geral con
 - Causa prov�vel: Instabilidade tempor�ria de rede, proxy ou indisponibilidade moment�nea do PC2/VPS.
 - CONSERTO PROPOSTO: nenhum (falha transiente de rede/proxy resolvida automaticamente).
 - Estado: NADA A FAZER
+## 20261201_0815 � Recap longo pausado por falta de contas e avisos de proxy/Gemini 429
+- Motivo / O que achei (trecho de log): anime_health_monitor relata worker online, mas logs mostram avisos pontuais de `ProxyError` (webshare), erros HTTP 429 / 503 do Gemini LLM (`gemini-3.7-flash` temporariamente desativado por falhas/demanda) e recap longo pausado por limite de contas/cota (7/7 GPUs sem conta ou aguardando renova��o).
+- Causa prov�vel: Limite de cota di�ria do YouTube nas contas associadas �s GPUs, cooldown padr�o e instabilidade intermitente de proxy/API LLM.
+- CONSERTO PROPOSTO: Nenhum (modo s� aviso e funcionamento aut�nomo padr�o da fila).
+- Estado: NADA A FAZER
+## 20261201_1115 — Imóvel em Foco: falha de timeout (net::ERR_TIMED_OUT) ao carregar o YouTube Studio
+- Motivo / O que achei: `[2026-12-01 10:58:19] Imóvel em Foco: não subiu sem-obra-ac7aa3_cap1_20261120 (erro: Error: Page.goto: net::ERR_TIMED_OUT at https://studio.youtube.com/channel/UCfDa2choRM5dvEyuwTPLlTA/videos/upload?d=ud&hl=pt-BR)`
+- Causa provável: Oscilação momentânea de rede ou lentidão pontual no carregamento da página de upload do YouTube Studio pelo Playwright (timeout padrão excedido).
+- CONSERTO PROPOSTO: Nenhum (transitório de rede/Studio; na próxima execução o postador tentará novamente).
+- Estado: NADA A FAZER
+
+## 20261201_1415 � recap longo: status da VPS ileg�vel e timeout transiente
+- Motivo / O que achei (trecho de log): nime_health_monitor.log e parceiro_postar.log mostram verifica��o normal de rotina e intermit�ncias transientes de rede/proxy (URLError / Groq ProxyError / HTTP 429 / 503) e timeout/ERR_EMPTY_RESPONSE no navegador. Os processos de render e postagem continuam rodando normalmente e gerando recaps e Shorts (c�digo 0).
+- Causa prov�vel: Instabilidade tempor�ria de rede ou proxy na consulta � VPS/Groq/YouTube Studio.
+- CONSERTO PROPOSTO: nenhum (falha transiente resolvida automaticamente pela rotina e pelo sistema de fallback de modelos/proxies).
+- Estado: NADA A FAZER
+## 20261201_1435 — Recap longo pausado por falta de contas e erros pontuais de postagem no parceiro
+- Motivo / O que achei (trecho de log): anime_health_monitor.log relata worker PC2 online, mas capar_shorts.log teve erro de KeyError: 'streams' e parceiro_postar_auto.log relatou erros de timeout/conexão em uploads (Ex: Bilionário Noturno e Imóvel em Foco). Recap longo pausado por falta de contas.
+- Causa provável: Limite de cota/contas no YouTube para recap longo e falhas intermitentes de rede/proxy ou timeout no Playwright para o parceiro.
+- CONSERTO PROPOSTO: Nenhum (modo só aviso; ajustes em tratamento de erro de streams no capar_shorts e timeouts de Playwright).
+- Estado: NADA A FAZER
+## 20261201_1535 � Bilion�rio Noturno: falha de timeout no YouTube Studio ao carregar p�gina de upload
+- Motivo / O que achei (trecho de log): `[2026-12-01 15:26:03] Bilion�rio Noturno: n�o subiu sem-obra-862a1c_cap1_20261113 (erro: Error: Page.goto: net::ERR_TIMED_OUT at https://studio.youtube.com/channel/UC5a8hc96KXJ62xak5vGYosQ/videos/upload?d=ud&hl=pt-BR)`
+- Causa prov�vel: Lentid�o moment�nea de rede ou carregamento do YouTube Studio pelo Playwright no canal Bilion�rio Noturno, estourando o timeout padr�o do `Page.goto`.
+- CONSERTO PROPOSTO: Nenhum (Modo s� aviso ativo � aguardar pr�xima tentativa autom�tica do parceiro de postagem ou reexecutar se persistir).
+- Estado: NADA A FAZER

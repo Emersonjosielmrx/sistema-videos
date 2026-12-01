@@ -1,0 +1,25 @@
+{
+ "conta": "inovareagenda",
+ "marca": "Inovare Agenda",
+ "capa": "Sua clínica perde consultas na recepção?",
+ "slides": [
+  {
+   "titulo": "Atraso no retorno",
+   "texto": "Pacientes buscam agilidade e desistem quando a resposta demora. Sem atendimento contínuo, as mensagens acumulam e oportunidades de consulta são perdidas diariamente."
+  },
+  {
+   "titulo": "Conflitos de horários",
+   "texto": "Anotações manuais facilitam erros comuns como duplo agendamento. Essa confusão gera constrangimento na sala de espera e sobrecarrega a equipe da recepção."
+  },
+  {
+   "titulo": "Atendimento automatizado",
+   "texto": "A inteligência artificial agenda, confirma e reagenda horários diretamente no WhatsApp. O processo funciona sem pausas e elimina totalmente os conflitos de agenda."
+  },
+  {
+   "titulo": "Eficiência sem sobrecarga",
+   "texto": "Sua recepção fica livre para acolher quem já está no local, enquanto a tecnologia cuida das mensagens e organiza os atendimentos."
+  }
+ ],
+ "legenda": "Mensagens sem retorno e erros de horário prejudicam a rotina da sua clínica.\nA inteligência artificial organiza seus agendamentos no WhatsApp sem sobrecarregar sua equipe.\nConheça a Inovare Agenda e modernize seu atendimento.",
+ "gerado_em": "2026-12-01T09:05:39"
+}

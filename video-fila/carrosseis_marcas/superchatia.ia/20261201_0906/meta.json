@@ -1,0 +1,25 @@
+{
+ "conta": "superchatia.ia",
+ "marca": "SuperChat IA",
+ "capa": "Várias conversas abertas e clientes esquecidos?",
+ "slides": [
+  {
+   "titulo": "Canais separados geram confusão",
+   "texto": "Pular entre abas de aplicativos diferentes faz mensagens importantes passarem despercebidas e atrasa respostas que poderiam ser imediatas."
+  },
+  {
+   "titulo": "Histórico disperso prejudica o suporte",
+   "texto": "Quando cada atendente olha uma tela diferente, o contexto da conversa se perde e o cliente precisa repetir tudo."
+  },
+  {
+   "titulo": "Centralize todos os canais",
+   "texto": "Reunir mensagens de diferentes plataformas em um único painel permite que sua equipe visualize filas com clareza e rapidez."
+  },
+  {
+   "titulo": "Inteligência para organizar demandas",
+   "texto": "O suporte com apoio de IA ajuda a classificar contatos, agiliza a triagem inicial e organiza cada etapa do atendimento."
+  }
+ ],
+ "legenda": "Alternar entre vários canais de mensagens atrapalha a rotina da sua equipe.\nCentralizar o contato com auxílio de IA traz clareza para o suporte.\nConheça o SuperChat IA e organize suas conversas em um único lugar.",
+ "gerado_em": "2026-12-01T09:11:25"
+}

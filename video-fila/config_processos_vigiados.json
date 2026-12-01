@@ -78,6 +78,14 @@
    "sucesso": "(imagem|video) OK",
    "max_h": 6,
    "projeto": "midia"
+  },
+  {
+   "nome": "Vídeos Claude Code (gerar.py - Advance/Globo/MS e produtos)",
+   "log": "D:\\claude-code-video\\estado\\gerar.log",
+   "sucesso": "\\[OK\\] .*\\.mp4",
+   "max_h": 36,
+   "projeto": "claude-code-video",
+   "_por_que": "01/12: trava gerar.lock com PID reusado parou a produção de 27/11 a 01/12 e ninguém viu"
   }
  ]
 }

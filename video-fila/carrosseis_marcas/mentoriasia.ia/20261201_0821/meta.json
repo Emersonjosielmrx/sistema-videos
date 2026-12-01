@@ -1,0 +1,25 @@
+{
+ "conta": "mentoriasia.ia",
+ "marca": "Treinamentos e Mentorias IA",
+ "capa": "Cansado de travar criando automações?",
+ "slides": [
+  {
+   "titulo": "O desafio da programação",
+   "texto": "Tentar criar soluções sozinho muitas vezes gera frustração com erros técnicos e códigos confusos, tornando o aprendizado demorado e cansativo no dia a dia."
+  },
+  {
+   "titulo": "Prompts sem direcionamento claro",
+   "texto": "Copiar comandos soltos da internet entrega respostas genéricas que não se encaixam no fluxo real das tarefas que você precisa automatizar com inteligência artificial."
+  },
+  {
+   "titulo": "Aprenda com método prático",
+   "texto": "O Vibe Coding orienta a construção de projetos usando a lógica correta, mapas mentais estruturados e comandos validados para guiar ferramentas com precisão."
+  },
+  {
+   "titulo": "Construa com autonomia",
+   "texto": "Com acompanhamento de mentoria e materiais direcionados, você aprende a estruturar suas próprias rotinas automáticas de forma organizada e sem depender de fórmulas prontas."
+  }
+ ],
+ "legenda": "Criar suas próprias automações com IA fica muito mais simples com método e direcionamento certo.\nConheça nosso treinamento com consultoria e aprenda a estruturar projetos práticos com autonomia.",
+ "gerado_em": "2026-12-01T08:24:21"
+}

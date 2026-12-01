@@ -280,8 +280,8 @@
    "comentario": {
     "texto": "Seus R$100 na conta viraram R$1000 no sistema e você nem sabia... assustador ou genial?",
     "status": "aviso: o comentário não apareceu depois de enviar",
-    "em": "2026-12-01T05:26:33",
-    "tentativas": 2
+    "em": "2026-12-01T15:36:06",
+    "tentativas": 5
    }
   }
  },
@@ -321,6 +321,32 @@
     "status": "pendente: comentário postado; fixar libera depois da verificação do canal",
     "em": "2026-12-01T01:17:50",
     "tentativas": 1
+   }
+  }
+ },
+ "as2oMVlvDNc": {
+  "canal": "novo_clinicalucrativaia",
+  "titulo": "Você ENGOLIU chiclete? Veja o que acontece AGORA no corpo 😱 #shorts #saude",
+  "publish_at": "2026-12-01T12:45:00.000Z",
+  "extras": {
+   "comentario": {
+    "texto": "Quantos de vocês cresceram achando que o chiclete ia grudar no estômago pra sempre?",
+    "status": "pendente: comentário postado; fixar libera depois da verificação do canal",
+    "em": "2026-12-01T10:17:35",
+    "tentativas": 1
+   }
+  }
+ },
+ "Ni0cY15IPCE": {
+  "canal": "novo_codigobilhao3d",
+  "titulo": "NINGUÉM percebeu o que acontece com seu dinheiro quando ISSO sobe 💰 #shorts #selic",
+  "publish_at": "2026-12-01T15:00:00.000Z",
+  "extras": {
+   "comentario": {
+    "texto": "Selic a 12% ou Selic a 6%: em qual momento você GANHA mais dinheiro na renda fixa?",
+    "status": "aviso: o comentário não apareceu depois de enviar",
+    "em": "2026-12-01T15:36:06",
+    "tentativas": 2
    }
   }
  }

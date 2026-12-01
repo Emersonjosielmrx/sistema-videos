@@ -185,7 +185,7 @@ def main():
             if cr.get("so_nobre") or cr.get("punido"):
                 dec = {"alavanca": "liberar", "motivo": f"{pct:.0%} da média 2 dias seguidos"}
             acao = "recuperado — " + ("liberar (tira so_nobre/punido)" if dec else "nada")
-        elif sit == "🔴 restrito" and frac_nobre < NOBRE_MIN and not cr.get("so_nobre") \
+        elif sit == "🔴 restrito" and frac_nobre < NOBRE_MIN and not cr.get("so_nobre") and not cr.get("sem_so_nobre") \
                 and "so_nobre" not in est["nao_funciona"]:
             dec = {"alavanca": "so_nobre", "motivo": f"{pct:.0%} da média e só {n_nob}/{n_tot} Shorts às 21-22 h"}
             acao = "SÓ NOBRE (21-22 h)"
