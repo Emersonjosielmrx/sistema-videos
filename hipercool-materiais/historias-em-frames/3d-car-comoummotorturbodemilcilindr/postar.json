@@ -27,8 +27,7 @@
   "thumb": "capa.png",
   "capa_shorts_em": "2026-11-19T21:06",
   "canais": [
-    "curiosidadesnoturnas",
-    "inovareq8l",
     "inovareu8b"
-  ]
+  ],
+  "canal_fixo": "inovareu8b"
 }

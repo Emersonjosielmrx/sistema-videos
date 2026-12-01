@@ -1,28 +1,18 @@
-# Vigilância 24 h — 2026-11-30T19:50:44
+# Vigilância 24 h — 2026-11-30T23:50:48
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (13)
+## Alarmes desta volta (8)
 - facebook: mesmo erro 6x em 6 h
-- Carrossel MS Energy: sem sucesso há 237 h (limite 60 h)
-- canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
+- Carrossel MS Energy: sem sucesso há 241 h (limite 60 h)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - celulares: 3 celulares fora do adb
-- [ronda] TAREFAS COM ERRO: ColabVoz_filmescomia1 (0x1, 30 17:55)
 - [ronda] TAREFAS COM ERRO: DriveChaveRenovar (0x1, 30 04:20)
-- [ronda] TAREFAS COM ERRO: LongoHibrido_Etapa1 (0x1, 30 16:20)
-- [ronda] TAREFAS COM ERRO: PararQR_G20_tmp (0x1, 30 17:45)
-- [ronda] TAREFAS COM ERRO: PlantaoTelegram (0x1, 30 19:19)
-- [ronda] TAREFAS COM ERRO: ShortsNoITAU (0x1, 30 19:11)
+- [ronda] TAREFAS COM ERRO: LogarColab (0x41306, 30 16:15)
 - [ronda] PRODUCAO DE VIDEO: !! anuncios sem nenhum mp4
 - [ronda] asusx: !! servicos falhos: bluetooth.service testes-mint.service
 
-## Casos abertos (127)
-- [duplicado] canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
-- [duplicado] canal bichonoturno com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
-- [duplicado] instagram: 0 posts até 10:51, normal ~8 (-)
-- [duplicado] Carrossel MS Energy: sem sucesso há 85 h (limite 60 h) (-)
-- [duplicado] canal gamenoturno com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
+## Casos abertos (122)
 - [duplicado] canal mundoquenaoexiste com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
 - [duplicado] canal esportenoturno com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
 - [duplicado] tiktok: 0 posts até 12:40, normal ~74 (-)
@@ -147,12 +137,6 @@
 - [consertar] [ronda] TAREFAS COM ERRO: ShortsNoITAU (0x1, 30 18:21) (-)
 
 ## Últimos fechados
-- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: Treino88_110pers — - / -
-- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: Treino88_5novos — - / -
-- [falso] facebook: mesmo erro 6x em 6 h — - / -
-- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): AbrirP27c — - / -
-- [falso] [ronda] TAREFAS COM ERRO: PainelExterno (0x1, 30 11:19) — - / -
-- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: AbrirP27c — - / -
 - [falso] facebook: mesmo erro 6x em 6 h — - / -
 - [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): ColabVoz_fabricadeautomacoes0 — - / -
 - [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): ParceiroRvcHibrido — - / -
@@ -162,6 +146,12 @@
 - [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): ShortsNoASUSX — - / -
 - [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): ShortsNoITAU — - / -
 - [falso] [ronda] TAREFAS COM ERRO: PlantaoTelegram (0x1, 30 19:19) — - / -
+- [falso] [ronda] TAREFAS COM ERRO: LogarColab (0x41306, 30 16:15) — - / -
+- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): LogarColab7 — - / -
+- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): RepostarP29_Itau — - / -
+- [falso] facebook: mesmo erro 6x em 6 h — - / -
+- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): LongoHibrido_Noite — - / -
+- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: LongoHibrido_Etapa1 — - / -
 
 ## Placar dos consertadores
 - **gemini-4-argon**: 41 casos, nota 7% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/21 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/2 (voltou 0), sem-sucesso-longos: 0/2 (voltou 0), sem-sucesso-msenergy: 0/2 (voltou 0), postagem-celulares: 0/1 (voltou 0), ronda-tarefa: 0/1 (voltou 0)

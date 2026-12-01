@@ -6079,7 +6079,7 @@
     "arquivo": "D:\\sistema\\1-VIDEO\\1-producao\\manhwa-react\\manhwa-react\\work\\rede_marca\\veo_corpo_humano_20261130_034647__fatochocante.mp4",
     "status": "aprovado",
     "tamanho": 4751432,
-    "em": "2026-11-30T19:27:30-03:00",
+    "em": "2026-11-30T23:17:17-03:00",
     "nota": "herdada de D:\\hipercool-materiais\\veo\\limpos\\corpo_humano_20261130_034647.mp4"
   },
   "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\animes recap\\shorts\\sem-obra-9bb984_cap1_20261124\\video.mp4": {
@@ -6121,7 +6121,7 @@
     "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\animes recap\\videos laterais\\seus-livros-deixam-qualquer-um-100x-mais-forte_cap29_20261130\\video.mp4",
     "status": "aprovado",
     "tamanho": 622452240,
-    "em": "2026-11-30T16:07:58-03:00",
+    "em": "2026-11-30T20:48:39-03:00",
     "nota": "postar_longos: revisão dispensada (fonte de parceiro já no YouTube; dono 17/10)"
   },
   "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\veo\\limpos\\danca_e_musica__20261130_074915.mp4": {
@@ -6154,17 +6154,17 @@
   },
   "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\veo\\limpos\\transformacao_20261130_044804.mp4": {
     "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\veo\\limpos\\transformacao_20261130_044804.mp4",
-    "status": "aprovado",
+    "status": "rejeitado",
     "tamanho": 7348014,
-    "em": "2026-11-30T09:29:37-03:00",
-    "nota": "Veo limpo (bin/limpar_veo.py): pedido do dono 15/10, InventoReact/ManhwaReact"
+    "em": "2026-11-30T20:43:57-03:00",
+    "nota": "saiu primeiro no tiktok (emersonjosiel2026): nunca sobe no YouTube (reserva_veo, dono 18/10)"
   },
   "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\veo\\limpos\\aulas_ia_20261130_101215.mp4": {
     "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\veo\\limpos\\aulas_ia_20261130_101215.mp4",
-    "status": "aprovado",
+    "status": "rejeitado",
     "tamanho": 7994358,
-    "em": "2026-11-30T10:21:04-03:00",
-    "nota": "Veo limpo (bin/limpar_veo.py): pedido do dono 15/10, InventoReact/ManhwaReact"
+    "em": "2026-11-30T21:40:30-03:00",
+    "nota": "saiu primeiro no tiktok (inovaremanhwaverseviet): nunca sobe no YouTube (reserva_veo, dono 18/10)"
   },
   "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\veo\\limpos\\danca_e_musica__20261130_115435.mp4": {
     "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\veo\\limpos\\danca_e_musica__20261130_115435.mp4",
@@ -6240,7 +6240,7 @@
     "arquivo": "D:\\sistema\\1-VIDEO\\1-producao\\manhwa-react\\manhwa-react\\work\\rede_marca\\veo_dicas_financeir_20261130_142102__fatochocante.mp4",
     "status": "aprovado",
     "tamanho": 8230611,
-    "em": "2026-11-30T19:27:52-03:00",
+    "em": "2026-11-30T22:17:23-03:00",
     "nota": "herdada de D:\\hipercool-materiais\\veo\\limpos\\dicas_financeir_20261130_142102.mp4"
   },
   "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\veo\\limpos\\dicas_fitness_20261130_185248.mp4": {
@@ -6261,7 +6261,189 @@
     "arquivo": "D:\\sistema\\1-VIDEO\\1-producao\\manhwa-react\\manhwa-react\\work\\rede_marca\\veo_dicas_financeir_20261130_175611__fatochocante.mp4",
     "status": "aprovado",
     "tamanho": 7342123,
-    "em": "2026-11-30T19:27:45-03:00",
+    "em": "2026-11-30T23:17:25-03:00",
     "nota": "herdada de D:\\hipercool-materiais\\veo\\limpos\\dicas_financeir_20261130_175611.mp4"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\veo\\limpos\\recenas_ia_20261130_201017.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\veo\\limpos\\recenas_ia_20261130_201017.mp4",
+    "status": "aprovado",
+    "tamanho": 7398108,
+    "em": "2026-11-30T20:28:33-03:00",
+    "nota": "Veo limpo (bin/limpar_veo.py): pedido do dono 15/10, InventoReact/ManhwaReact"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\animes recap\\shorts\\sem-obra-555ad7_cap1_20261123\\video.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\animes recap\\shorts\\sem-obra-555ad7_cap1_20261123\\video.mp4",
+    "status": "aprovado",
+    "tamanho": 28228078,
+    "em": "2026-11-30T21:18:01-03:00",
+    "nota": "parceiro @kaijinre: análise do vídeo pronto ok; dono liberou a produção em 16/10"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\veo\\limpos\\aulas_ia_20261130_202726.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\veo\\limpos\\aulas_ia_20261130_202726.mp4",
+    "status": "aprovado",
+    "tamanho": 8370994,
+    "em": "2026-11-30T21:21:45-03:00",
+    "nota": "Veo limpo (bin/limpar_veo.py): pedido do dono 15/10, InventoReact/ManhwaReact"
+  },
+  "d:\\sistema\\1-video\\1-producao\\manhwa-react\\manhwa-react\\work\\rede_marca\\veo_aulas_ia_20261130_202726__fatochocante.mp4": {
+    "arquivo": "D:\\sistema\\1-VIDEO\\1-producao\\manhwa-react\\manhwa-react\\work\\rede_marca\\veo_aulas_ia_20261130_202726__fatochocante.mp4",
+    "status": "aprovado",
+    "tamanho": 8104499,
+    "em": "2026-11-30T22:17:13-03:00",
+    "nota": "herdada de D:\\hipercool-materiais\\veo\\limpos\\aulas_ia_20261130_202726.mp4"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\historias-em-frames\\3d-airbag-do-carro\\3d-airbag-do-carro.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\historias-em-frames\\3d-airbag-do-carro\\3d-airbag-do-carro.mp4",
+    "status": "aprovado",
+    "tamanho": 18325024,
+    "em": "2026-11-30T23:10:50-03:00",
+    "nota": "kit3d: dona 16/11 mandou pôr em produção (aprovação automática do kit3d; reaplicada 30/11 noite)"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\historias-em-frames\\3d-car-comoummotorturbodemilcilindr\\3d-car-comoummotorturbodemilcilindr.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\historias-em-frames\\3d-car-comoummotorturbodemilcilindr\\3d-car-comoummotorturbodemilcilindr.mp4",
+    "status": "aprovado",
+    "tamanho": 18648484,
+    "em": "2026-11-30T23:10:50-03:00",
+    "nota": "kit3d: dona 16/11 mandou pôr em produção (aprovação automática do kit3d; reaplicada 30/11 noite)"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\historias-em-frames\\3d-chiclete-engolido\\3d-chiclete-engolido.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\historias-em-frames\\3d-chiclete-engolido\\3d-chiclete-engolido.mp4",
+    "status": "aprovado",
+    "tamanho": 20501530,
+    "em": "2026-11-30T23:10:50-03:00",
+    "nota": "kit3d: dona 16/11 mandou pôr em produção (aprovação automática do kit3d; reaplicada 30/11 noite)"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\historias-em-frames\\3d-colher-mcflurry\\3d-colher-mcflurry.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\historias-em-frames\\3d-colher-mcflurry\\3d-colher-mcflurry.mp4",
+    "status": "aprovado",
+    "tamanho": 19407790,
+    "em": "2026-11-30T23:10:50-03:00",
+    "nota": "kit3d: dona 16/11 mandou pôr em produção (aprovação automática do kit3d; reaplicada 30/11 noite)"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\historias-em-frames\\3d-elevador-nao-cai\\3d-elevador-nao-cai.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\historias-em-frames\\3d-elevador-nao-cai\\3d-elevador-nao-cai.mp4",
+    "status": "aprovado",
+    "tamanho": 19309786,
+    "em": "2026-11-30T23:10:51-03:00",
+    "nota": "kit3d: dona 16/11 mandou pôr em produção (aprovação automática do kit3d; reaplicada 30/11 noite)"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\historias-em-frames\\3d-enxerto-de-osso\\3d-enxerto-de-osso.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\historias-em-frames\\3d-enxerto-de-osso\\3d-enxerto-de-osso.mp4",
+    "status": "aprovado",
+    "tamanho": 17964281,
+    "em": "2026-11-30T23:10:51-03:00",
+    "nota": "kit3d: dona 16/11 mandou pôr em produção (aprovação automática do kit3d; reaplicada 30/11 noite)"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\historias-em-frames\\3d-estalar-os-dedos\\3d-estalar-os-dedos.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\historias-em-frames\\3d-estalar-os-dedos\\3d-estalar-os-dedos.mp4",
+    "status": "aprovado",
+    "tamanho": 17916180,
+    "em": "2026-11-30T23:10:51-03:00",
+    "nota": "kit3d: dona 16/11 mandou pôr em produção (aprovação automática do kit3d; reaplicada 30/11 noite)"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\historias-em-frames\\3d-farpa-sai-sozinha\\3d-farpa-sai-sozinha.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\historias-em-frames\\3d-farpa-sai-sozinha\\3d-farpa-sai-sozinha.mp4",
+    "status": "aprovado",
+    "tamanho": 13053353,
+    "em": "2026-11-30T23:10:51-03:00",
+    "nota": "kit3d: dona 16/11 mandou pôr em produção (aprovação automática do kit3d; reaplicada 30/11 noite)"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\historias-em-frames\\3d-fin-banco-cria-dinheiro\\3d-fin-banco-cria-dinheiro.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\historias-em-frames\\3d-fin-banco-cria-dinheiro\\3d-fin-banco-cria-dinheiro.mp4",
+    "status": "aprovado",
+    "tamanho": 16575477,
+    "em": "2026-11-30T23:10:51-03:00",
+    "nota": "kit3d: dona 16/11 mandou pôr em produção (aprovação automática do kit3d; reaplicada 30/11 noite)"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\historias-em-frames\\3d-fin-cartao-rotativo\\3d-fin-cartao-rotativo.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\historias-em-frames\\3d-fin-cartao-rotativo\\3d-fin-cartao-rotativo.mp4",
+    "status": "aprovado",
+    "tamanho": 18960341,
+    "em": "2026-11-30T23:10:51-03:00",
+    "nota": "kit3d: dona 16/11 mandou pôr em produção (aprovação automática do kit3d; reaplicada 30/11 noite)"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\historias-em-frames\\3d-fin-dinheiro-falso\\3d-fin-dinheiro-falso.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\historias-em-frames\\3d-fin-dinheiro-falso\\3d-fin-dinheiro-falso.mp4",
+    "status": "aprovado",
+    "tamanho": 19778000,
+    "em": "2026-11-30T23:10:51-03:00",
+    "nota": "kit3d: dona 16/11 mandou pôr em produção (aprovação automática do kit3d; reaplicada 30/11 noite)"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\historias-em-frames\\3d-fin-inflacao\\3d-fin-inflacao.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\historias-em-frames\\3d-fin-inflacao\\3d-fin-inflacao.mp4",
+    "status": "aprovado",
+    "tamanho": 20359022,
+    "em": "2026-11-30T23:10:51-03:00",
+    "nota": "kit3d: dona 16/11 mandou pôr em produção (aprovação automática do kit3d; reaplicada 30/11 noite)"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\historias-em-frames\\3d-fin-pix-por-dentro\\3d-fin-pix-por-dentro.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\historias-em-frames\\3d-fin-pix-por-dentro\\3d-fin-pix-por-dentro.mp4",
+    "status": "aprovado",
+    "tamanho": 22815864,
+    "em": "2026-11-30T23:10:51-03:00",
+    "nota": "kit3d: dona 16/11 mandou pôr em produção (aprovação automática do kit3d; reaplicada 30/11 noite)"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\historias-em-frames\\3d-inv-oqueacontececomoseudinheiroq\\3d-inv-oqueacontececomoseudinheiroq.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\historias-em-frames\\3d-inv-oqueacontececomoseudinheiroq\\3d-inv-oqueacontececomoseudinheiroq.mp4",
+    "status": "aprovado",
+    "tamanho": 23787864,
+    "em": "2026-11-30T23:10:51-03:00",
+    "nota": "kit3d: dona 16/11 mandou pôr em produção (aprovação automática do kit3d; reaplicada 30/11 noite)"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\historias-em-frames\\3d-pontos-cirurgia\\3d-pontos-cirurgia.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\historias-em-frames\\3d-pontos-cirurgia\\3d-pontos-cirurgia.mp4",
+    "status": "aprovado",
+    "tamanho": 17182307,
+    "em": "2026-11-30T23:10:51-03:00",
+    "nota": "kit3d: dona 16/11 mandou pôr em produção (aprovação automática do kit3d; reaplicada 30/11 noite)"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\historias-em-frames\\3d-serra-para-no-dedo\\3d-serra-para-no-dedo.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\historias-em-frames\\3d-serra-para-no-dedo\\3d-serra-para-no-dedo.mp4",
+    "status": "aprovado",
+    "tamanho": 18585711,
+    "em": "2026-11-30T23:10:51-03:00",
+    "nota": "kit3d: dona 16/11 mandou pôr em produção (aprovação automática do kit3d; reaplicada 30/11 noite)"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\historias-em-frames\\3d-tamanho-das-veias\\3d-tamanho-das-veias.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\historias-em-frames\\3d-tamanho-das-veias\\3d-tamanho-das-veias.mp4",
+    "status": "aprovado",
+    "tamanho": 26017414,
+    "em": "2026-11-30T23:10:51-03:00",
+    "nota": "kit3d: dona 16/11 mandou pôr em produção (aprovação automática do kit3d; reaplicada 30/11 noite)"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\historias-em-frames\\3d-tatuagem-na-pele\\3d-tatuagem-na-pele.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\historias-em-frames\\3d-tatuagem-na-pele\\3d-tatuagem-na-pele.mp4",
+    "status": "aprovado",
+    "tamanho": 19211054,
+    "em": "2026-11-30T23:10:51-03:00",
+    "nota": "kit3d: dona 16/11 mandou pôr em produção (aprovação automática do kit3d; reaplicada 30/11 noite)"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\historias-em-frames\\3d-vaso-sanitario\\3d-vaso-sanitario.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\historias-em-frames\\3d-vaso-sanitario\\3d-vaso-sanitario.mp4",
+    "status": "aprovado",
+    "tamanho": 26065056,
+    "em": "2026-11-30T23:10:51-03:00",
+    "nota": "kit3d: dona 16/11 mandou pôr em produção (aprovação automática do kit3d; reaplicada 30/11 noite)"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\historias-em-frames\\3d-veia-estourada\\3d-veia-estourada.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\historias-em-frames\\3d-veia-estourada\\3d-veia-estourada.mp4",
+    "status": "aprovado",
+    "tamanho": 16838139,
+    "em": "2026-11-30T23:10:51-03:00",
+    "nota": "kit3d: dona 16/11 mandou pôr em produção (aprovação automática do kit3d; reaplicada 30/11 noite)"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\historias-em-frames\\3d-veneno-de-cobra\\3d-veneno-de-cobra.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\historias-em-frames\\3d-veneno-de-cobra\\3d-veneno-de-cobra.mp4",
+    "status": "aprovado",
+    "tamanho": 15703942,
+    "em": "2026-11-30T23:10:51-03:00",
+    "nota": "kit3d: dona 16/11 mandou pôr em produção (aprovação automática do kit3d; reaplicada 30/11 noite)"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\animes recap\\shorts\\blue-lock_cap1_20261124\\video.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\animes recap\\shorts\\blue-lock_cap1_20261124\\video.mp4",
+    "status": "aprovado",
+    "tamanho": 24744043,
+    "em": "2026-11-30T23:16:10-03:00",
+    "nota": "parceiro @kaijinre: análise do vídeo pronto ok; dono liberou a produção em 16/10"
   }
 }

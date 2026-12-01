@@ -89,7 +89,8 @@ def celula(apelido):
         "os.environ['RCLONE_CONF'] = '/tmp/rclone_in.conf'",
         "rc = pathlib.Path('/tmp/rclone_bin')",
         "if not rc.exists():",
-        "    z = urllib.request.urlopen('https://downloads.rclone.org/rclone-current-linux-amd64.zip', timeout=300).read()",
+        # 30/11: sem User-Agent o downloads.rclone.org responde 403 (o trabalhador ja fazia assim)
+        "    z = urllib.request.urlopen(urllib.request.Request('https://downloads.rclone.org/rclone-current-linux-amd64.zip', headers={'User-Agent': 'Mozilla/5.0'}), timeout=300).read()",
         "    with zipfile.ZipFile(io.BytesIO(z)) as zf:",
         "        rc.write_bytes(zf.read(next(n for n in zf.namelist() if n.endswith('/rclone'))))",
         "    rc.chmod(0o755)",

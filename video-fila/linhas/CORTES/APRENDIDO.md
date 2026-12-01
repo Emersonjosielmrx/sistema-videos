@@ -1,9 +1,9 @@
-# Regras aprendidas — CORTES (atualizado 30/11 07:52; a sessão da linha aplica no pipeline)
+# Regras aprendidas — CORTES (atualizado 30/11 20:18; a sessão da linha aplica no pipeline)
 1. Posicionar legendas dinâmicas estritamente na zona segura vertical (y 150-1580), mantendo margem lateral mínima de 60px e evitando sobreposição de botões de UI e rostos.
-2. Garantir gancho inicial magnético nos primeiros 2s com pergunta instigante, conflito forte ou palavra de impacto emocional/ação imediata (ex: 'OLHA', 'INTRUSO'), evitando termos isolados vagos.
+2. Garantir gancho inicial magnético forte nos primeiros 2s com pergunta instigante, conflito direto ou problema relevante do tema (ex: 'PERDEU ISCA?'), evitando palavras isoladas vagas.
 3. Manter movimento visual ativo acima de 4% por cena com zoom dinâmico contínuo (ken burns), pan, jump cuts ou transições frequentes a cada ~5 segundos.
 4. Sincronizar perfeitamente cada palavra exibida com a narração em 1ª pessoa do protagonista, ajustando timing, espaçamento e agrupamento natural.
-5. Remover textos estáticos redundantes, tarjas poluídas, botões de UI, caixas de alerta iniciais, elementos borrados e resíduos gráficos, posicionando legendas afastadas de elementos gráficos como alertas e avisos visuais.
+5. Remover textos estáticos redundantes, tarjas poluídas, botões de UI, caixas de alerta iniciais, elementos borrados e resíduos gráficos, posicionando legendas afastadas de tarjas de título.
 6. Garantir limpeza completa de resíduos visuais e cobrir legendas nativas com tarjas adequadas, contornos ou fundos fortes, sem invadir rostos ou topo (y<200).
 7. Garantir alinhamento rigoroso e altura ideal de tarjas e legendas, cobrindo integralmente legendas residuais sem cortar partes da cabeça ou invadir o topo.
 8. Exibir as palavras estritamente de forma sequencial (palavra-a-palavra) em bloco único e limpo, garantindo fonte mínima de 32px sem embolamento e com padding adequado.
@@ -23,4 +23,4 @@
 22. Garantir renderização limpa do texto palavra-a-palavra sem truncamentos, sílabas cortadas, fontes menores que 32px ou letras invadindo a barra inferior, a zona de respiro ou com distorções excessivas em arco.
 23. Evitar que legendas e balões nativos invadam rostos e bordas lateralmente, mantendo centralização perfeita na zona segura e reduzindo opacidade de tarjas superiores.
 24. Posicionar legendas e palavras de forma dinâmica na zona segura inferior (acima da barra de progresso) e evitar obstruir os olhos, testa ou expressões faciais dos personagens.
-25. Garantir que o gancho inicial e a primeira frase criem uma pergunta ou conflito aberto instantâneo nos primeiros 2 segundos sem fragmentação excessiva de palavras curtas.
+25. Garantir alta variação visual e evitar legendas estáticas ou palavras isoladas sem contexto na zona superior de títulos e tarjas.

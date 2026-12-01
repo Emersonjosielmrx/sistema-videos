@@ -26,11 +26,10 @@
     9
   ],
   "canais": [
-    "curiosidadesnoturnas",
-    "inovareq8l",
-    "inovareu8b"
+    "clinicalucrativaia"
   ],
   "capa_no_inicio": 0.5,
   "thumb": "capa.png",
-  "capa_shorts_em": "2026-11-17T09:42"
+  "capa_shorts_em": "2026-11-17T09:42",
+  "canal_fixo": "clinicalucrativaia"
 }

@@ -24,10 +24,10 @@
   "defeitos_visuais": 8,
   "cenas_nao_conferidas": [],
   "canais": [
-    "vendasqueescalam",
-    "leielucro"
+    "codigobilhao3d"
   ],
   "capa_no_inicio": 0.5,
   "thumb": "capa.png",
-  "capa_shorts_em": "2026-11-20T11:04"
+  "capa_shorts_em": "2026-11-20T11:04",
+  "canal_fixo": "codigobilhao3d"
 }

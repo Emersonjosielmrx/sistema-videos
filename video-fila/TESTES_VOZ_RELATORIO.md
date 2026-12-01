@@ -1,8 +1,8 @@
-# Teste gradual de formatos e vozes — 30/11 18:35
+# Teste gradual de formatos e vozes — 30/11 21:35
 
 Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: recapd `bin\anime_testes.py`, config `config\testes_voz.json` (ligado=True, 15% dos Shorts com clone + 15% pros promovidos).
 
-**Controle (solo):** 880.0 de 1723 Shorts medidos passaram da mediana do canal (taxa 0.51). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
+**Controle (solo):** 884.0 de 1732 Shorts medidos passaram da mediana do canal (taxa 0.51). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
 
 | Item | Estado | Produzidos | Refeitos solo | Segurados | Postados | Medidos 48 h | Vitórias | Taxa | Views (mediana) | Continuaram (mediana) | Áudio ok/ruim | Falhas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -17,11 +17,11 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | voz:chiquinha | testando | 6 | 0 | 0 | 6 | 5 | 2.0/5 | 0.43 | 1011 | 36% (4) | 6/0 | 0 |
 | voz:woody | testando | 5 | 0 | 0 | 4 | 4 | 3.0/5 | 0.57 | 1378 | 59% (2) | 5/0 | 0 |
 | formato:escolinha | testando | 5 | 0 | 0 | 4 | 3 | 3.0/4 | 0.67 | 16 | 28% (1) | 5/0 | 0 |
+| formato:fofoca | testando | 12 | 0 | 0 | 5 | 4 | 2.0/4 | 0.50 | 1218 | 50% (3) | 8/0 | 0 |
 | formato:videocassetadas | testando | 2 | 0 | 0 | 2 | 2 | 1.5/4 | 0.42 | 9 | - | 2/0 | 0 |
 | voz:naruto | testando | 7 | 0 | 0 | 4 | 4 | 4.0/4 | 0.83 | 1097 | 67% (4) | 6/0 | 0 |
 | voz:pato_donald | testando | 3 | 0 | 0 | 3 | 3 | 1.0/4 | 0.33 | 9 | - | 3/0 | 0 |
 | formato:cameo_interrupcao | testando | 3 | 0 | 0 | 2 | 2 | 1.0/3 | 0.40 | 31 | - | 2/0 | 0 |
-| formato:fofoca | testando | 12 | 0 | 0 | 5 | 3 | 2.0/3 | 0.60 | 1218 | 50% (3) | 8/0 | 0 |
 | formato:madruga_chaves | testando | 11 | 1 | 0 | 3 | 3 | 2.0/3 | 0.60 | 986 | 70% (2) | 6/0 | 0 |
 | voz:aracy_top_therm | testando | 2 | 0 | 0 | 2 | 2 | 1.5/3 | 0.50 | 13 | - | 2/0 | 0 |
 | voz:bills | testando | 3 | 0 | 0 | 3 | 3 | 1.0/3 | 0.40 | 6 | 81% (1) | 3/0 | 0 |

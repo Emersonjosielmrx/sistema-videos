@@ -24,11 +24,10 @@
   "defeitos_visuais": 1,
   "cenas_nao_conferidas": [],
   "canais": [
-    "curiosidadesnoturnas",
-    "inovareq8l",
-    "inovareu8b"
+    "clinicalucrativaia"
   ],
   "capa_no_inicio": 0.5,
   "thumb": "capa.png",
-  "capa_shorts_em": "2026-11-19T05:25"
+  "capa_shorts_em": "2026-11-19T05:25",
+  "canal_fixo": "clinicalucrativaia"
 }

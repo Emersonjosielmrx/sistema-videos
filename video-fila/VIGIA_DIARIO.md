@@ -648,3 +648,8 @@ STATUS: OK
 - Causa provável: Limite de cota diária do YouTube nas contas associadas às GPUs, controle padrão de pausa e PC2 temporariamente inativo ou offline.
 - CONSERTO PROPOSTO: Nenhum necessário no código; aguardar renovação de cota, verificação de contas e checar o estado de alimentação/daemon do PC2.
 - Estado: NADA A FAZER
+## 20261130_2055 � Vigia geral rodando normalmente; PC2 sem resposta no health monitor (verificar se est� ligado); parceiro postando com sucesso.
+- Motivo / O que achei (trecho de log): `anime_health_monitor.log` reporta worker PC2 sem resposta em Tailscale/LAN, e `parceiro_postar.log` mostra execu��o normal e postagem de canais ativos.
+- Causa prov�vel: PC2 desligado ou daemon inativo / checagem padr�o de rede local.
+- CONSERTO PROPOSTO: nenhum (modo s� aviso; apenas registrar no di�rio).
+- Estado: NADA A FAZER

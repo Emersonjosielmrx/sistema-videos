@@ -1144,7 +1144,15 @@
    "antes": null,
    "depois": "ab",
    "porque": "teste A/B versao hibrida RVC (narracao original com RVC + falas curtas do personagem, edicao completa) vs versao de hoje"
+  },
+  {
+   "em": "2026-11-30T20:28",
+   "quem": "dona",
+   "chave": "<SEGREDO_REMOVIDO>",
+   "antes": "ab",
+   "depois": "B",
+   "porque": "dona 30/11: 'nao precisa mais fazer os 2, so o novo' - todo Short de parceiro elegivel vira a versao hibrida RVC"
   }
  ],
- "rvc_hibrido": "ab"
+ "rvc_hibrido": "B"
 }
