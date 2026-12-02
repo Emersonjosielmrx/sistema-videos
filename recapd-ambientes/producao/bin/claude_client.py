@@ -474,6 +474,12 @@ def _texto_video(content, max_tokens, temperature, timeout):
 
             erro = "vazio"
 
+        elif _recusa_ia(texto):
+
+            erro = f"recusa: {texto[:60]}"
+
+            texto = None
+
     except Exception as e:  # noqa: BLE001 — qualquer falha = Gemini; nunca desliga o claude_client
 
         erro = f"{type(e).__name__}: {str(e)[:120]}"
@@ -527,6 +533,21 @@ def _placeholder(texto):
     return bool(texto) and bool(_PLACEHOLDER.match(str(texto)))
 
 
+# 02/12: gemini-4-argon no STI devolvia recusa curta ("Não fui programado...", "Sou apenas uma IA...") com HTTP 200;
+# _texto_video marcava ok=True e não caía na reserva (agy/gemini-3.8-flash-high). "[ERRO: LIXO]" continua passando.
+_RECUSA_IA = re.compile(
+    r"(?:não fui programad[oa]|sou (?:apenas|só) (?:uma ia|um modelo de linguagem)|"
+    r"não (?:tenho como|consigo|posso) (?:te )?ajudar|como modelo de linguagem|"
+    r"as an? (?:ai|language model)|i can(?:'|no)t (?:help|assist))",
+    re.IGNORECASE,
+)
+
+
+def _recusa_ia(texto):
+    s = str(texto or "").strip()
+    return bool(s) and len(s) < 350 and bool(_RECUSA_IA.search(s))
+
+
 
 
 
@@ -556,7 +577,7 @@ def _generate_text(prompt, system=None, max_tokens=2048, temperature=0.4, model=
 
         texto, _erro = _texto_video(content, max_tokens, temperature, timeout)
 
-        if _placeholder(texto):
+        if _placeholder(texto) or _recusa_ia(texto):
 
             texto, _erro = None, f"aviso {texto[:30]!r}"
 
@@ -590,7 +611,7 @@ def _generate_text(prompt, system=None, max_tokens=2048, temperature=0.4, model=
 
                 pass
 
-            if texto and not _placeholder(texto):
+            if texto and not _placeholder(texto) and not _recusa_ia(texto):
 
                 return texto
 

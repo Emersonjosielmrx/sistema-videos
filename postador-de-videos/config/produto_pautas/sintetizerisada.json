@@ -160,6 +160,83 @@
    "ideia": "Com agendamentos automáticos com IA, a própria ferramenta agenda e confirma sozinha direto no WhatsApp do cliente.",
    "pergunta_cliente": "A confirmação da presença é feita automaticamente pelo sistema?",
    "criada": "2026-11-18T08:01:33"
+  },
+  {
+   "id": "dor_fim_semana_perdido",
+   "tipo": "dor",
+   "ideia": "Você recebe mensagem de agendamento no sábado à noite e só vê na segunda, perdendo o cliente; com agendamentos automáticos com IA, a IA agenda, confirma e reagenda sozinha direto no WhatsApp, sem conflito e sem duplo agendamento.",
+   "pergunta_cliente": "Como não perder cliente que chama fora do horário comercial?",
+   "criada": "2026-12-02T13:45:05"
+  },
+  {
+   "id": "caso_barbearia_lotada",
+   "tipo": "caso_de_uso",
+   "ideia": "O barbeiro está com a tesoura na mão cortando cabelo e o WhatsApp apitando; a IA resolve tudo sozinha, agendando, confirmando e reagendando direto no WhatsApp sem conflito e sem duplo agendamento.",
+   "pergunta_cliente": "Como agendar clientes enquanto estou ocupado atendendo?",
+   "criada": "2026-12-02T13:45:05"
+  },
+  {
+   "id": "faq_duplo_agendamento",
+   "tipo": "pergunta_frequente",
+   "ideia": "O medo de marcar duas pessoas no mesmo horário acaba porque a IA agenda, confirma e reagenda sozinha direto no WhatsApp, sem conflito e sem duplo agendamento.",
+   "pergunta_cliente": "Tem risco de marcar dois clientes no mesmo horário?",
+   "criada": "2026-12-02T13:45:05"
+  },
+  {
+   "id": "dor_cliente_vago_sumiu",
+   "tipo": "dor",
+   "ideia": "O cliente cancela em cima da hora e deixa um buraco na sua receita; a IA reagenda e preenche o horário sozinha, direto no WhatsApp, sem conflito e sem duplo agendamento.",
+   "pergunta_cliente": "O que fazer quando o cliente desmarca em cima da hora?",
+   "criada": "2026-12-02T13:45:05"
+  },
+  {
+   "id": "obj_aplicativo_cliente",
+   "tipo": "objecao",
+   "ideia": "Pensar que o cliente vai recusar baixar aplicativo novo não é problema, pois a IA agenda, confirma e reagenda sozinha direto no WhatsApp, sem aplicativo extra.",
+   "pergunta_cliente": "O cliente precisa baixar algum aplicativo para marcar?",
+   "criada": "2026-12-02T13:45:05"
+  },
+  {
+   "id": "func_troca_horario",
+   "tipo": "como_funciona",
+   "ideia": "Quando o cliente pede para mudar o horário da consulta, a IA gerencia o pedido e reagenda sozinha direto no WhatsApp, sem conflito e sem duplo agendamento.",
+   "pergunta_cliente": "Como é feito o reagendamento quando o cliente quer mudar?",
+   "criada": "2026-12-02T13:45:05"
+  },
+  {
+   "id": "caso_clinica_estetica",
+   "tipo": "caso_de_uso",
+   "ideia": "A recepcionista da clínica está ocupada atendendo na recepção e o WhatsApp acumulando mensagens; a IA assume, agendando, confirmando e reagendando sozinha direto no WhatsApp.",
+   "pergunta_cliente": "Como ajudar a recepcionista a dar conta das mensagens?",
+   "criada": "2026-12-02T13:45:05"
+  },
+  {
+   "id": "antes_depois_esquecimento",
+   "tipo": "antes_depois",
+   "ideia": "Antes você perdia tempo precioso ligando para confirmar presença; depois a IA passou a confirmar e reagendar sozinha direto no WhatsApp.",
+   "pergunta_cliente": "Como parar de perder tempo confirmando horários?",
+   "criada": "2026-12-02T13:45:05"
+  },
+  {
+   "id": "dor_concorrente_mais_rapido",
+   "tipo": "dor",
+   "ideia": "Você demora horas para responder no WhatsApp e o cliente fecha com o concorrente; com os agendamentos automáticos com IA, a resposta é imediata direto no WhatsApp.",
+   "pergunta_cliente": "Como responder rápido no WhatsApp sem ficar o dia todo no celular?",
+   "criada": "2026-12-02T13:45:05"
+  },
+  {
+   "id": "obj_sistema_complexo",
+   "tipo": "objecao",
+   "ideia": "Achar que sistema automatizado é difícil de mexer é superado por uma ferramenta onde a IA agenda, confirma e reagenda sozinha direto no WhatsApp de forma simples.",
+   "pergunta_cliente": "É difícil configurar esse sistema para começar a usar?",
+   "criada": "2026-12-02T13:45:05"
+  },
+  {
+   "id": "dor_mensagens_repetitivas",
+   "tipo": "dor",
+   "ideia": "Responder sempre as mesmas perguntas sobre tabela de preços e horários disponíveis esgota o profissional; a IA assume isso direto no WhatsApp sem conflito.",
+   "pergunta_cliente": "Como automatizar as respostas repetitivas do WhatsApp?",
+   "criada": "2026-12-02T13:45:05"
   }
  ]
 }

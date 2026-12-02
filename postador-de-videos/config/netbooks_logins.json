@@ -43,7 +43,8 @@
       "tiktok": true
     },
     "asusx": {
-      "google": true
+      "google": true,
+      "tiktok": true
     },
     "itau": {
       "google": true,
@@ -252,7 +253,8 @@
       "google": true
     },
     "itau": {
-      "google": true
+      "google": true,
+      "tiktok": true
     }
   },
   "inovaremanhwaversehindi": {
@@ -2225,7 +2227,8 @@
       "youtube": false
     },
     "asusx": {
-      "google": true
+      "google": true,
+      "tiktok": true
     },
     "itau": {
       "google": true,
@@ -2447,7 +2450,8 @@
     },
     "asusx": {
       "google": true,
-      "youtube": true
+      "youtube": true,
+      "tiktok": true
     },
     "itau": {
       "google": true,
@@ -2490,7 +2494,8 @@
     },
     "asusx": {
       "google": true,
-      "youtube": true
+      "youtube": true,
+      "tiktok": true
     },
     "itau": {
       "google": true,

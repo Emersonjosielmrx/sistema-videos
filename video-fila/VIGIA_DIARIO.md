@@ -775,3 +775,20 @@ et::ERR_TIMED_OUT / ERR_TUNNEL_CONNECTION_FAILED), enquanto o postador geral con
 - Causa prov�vel: Limite de cota di�ria do YouTube nas contas associadas �s GPUs / excedimento de requisi��es nas contas ativas (erro 401).
 - CONSERTO PROPOSTO: Nenhum (Modo s� aviso ativo; o sistema aguarda a reavalia��o de cota e o reabastecimento manual das contas pela dona, conforme rotina padr�o).
 - Estado: NADA A FAZER
+
+## 20261202_1204 � recap longo: alimentador do PC1 / PC2 operando normalmente
+- Motivo / O que achei (trecho de log): anime_health_monitor.log e alimentar_pc2.log mostram que os alimentadores e workers do PC1/PC2 est�o despachando Shorts e executando normalmente (ex: Shorts prontos e trazidos para postagem �s 11:48 e 12:03).
+- Causa prov�vel: Falso alarme ou flutua��o tempor�ria j� superada.
+- CONSERTO PROPOSTO: nenhum.
+- Estado: NADA A FAZER
+
+## 20261202_1438 — Falha transiente de timeout no YouTube Studio (Bilionário Noturno) e timeout na VPS de recap longo
+- Motivo / O que achei (trecho de log): [2026-12-02 14:19:44] Bilionário Noturno: não subiu sem-obra-862a1c_cap1_20261113 (erro: Error: Page.goto: net::ERR_TIMED_OUT at https://studio.youtube.com/channel/UC5a8hc96KXJ62xak5vGYosQ/videos/upload?d=ud&hl=pt-BR) e status da VPS ilegível (URLError: <urlopen error timed out>).
+- Causa provável: Oscilação momentânea de rede ou lentidão pontual no carregamento da página de upload do YouTube Studio pelo Playwright no canal Bilionário Noturno, além de instabilidade temporária na consulta à VPS.
+- CONSERTO PROPOSTO: nenhum (falha transiente resolvida automaticamente pela rotina de postagem subsequente).
+- Estado: NADA A FAZER
+## 20261202_1538 — Recap longo alimentador reiniciado e disco D: com 7.16 GB livres
+- Motivo / O que achei (trecho de log): anime_health_monitor.log relatou alimentador do recap longo travado (48 min sem dar a volta) e reiniciado automaticamente; disco D: com 7.16 GB livres (abaixo de 8 GB).
+- Causa provável: Lentidão momentânea no loop do alimentador longo e acúmulo normal de dados no disco D: da produção.
+- CONSERTO PROPOSTO: nenhum (alimentador já reiniciado pelo próprio monitor; modo só aviso ativo proíbe limpeza de disco e alterações manuais).
+- Estado: NADA A FAZER

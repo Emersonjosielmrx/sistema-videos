@@ -141,7 +141,10 @@ def main():
             continue
         feitos, lim = P.hoje_na_pagina(reg, k), E.teto(k, pag)
         # atrasada = o relógio já pedia o post da hora ANTERIOR (a rodada de :20 já devia ter feito)
-        if feitos < lim and P.deve_postar_agora(feitos, lim, agora - timedelta(hours=1)) and agora.minute >= 35:
+        # 02/12: entre 00:00 e 00:59 'agora - 1h' cai no dia anterior (23 h) e toda Página virava atrasada fora da
+        # janela 08-23 h, gastando a cota do dia novo. Só conta atrasada quando a hora anterior é do mesmo dia.
+        if feitos < lim and (agora - timedelta(hours=1)).date() == agora.date() \
+                and P.deve_postar_agora(feitos, lim, agora - timedelta(hours=1)) and agora.minute >= 35:
             atrasadas.append(k)
         erros = [m for q, m in (reg.get("erros", {}).get(k) or {}).items() if q.startswith(hoje)]
         for m, n in Counter(m[:80] for m in erros).items():

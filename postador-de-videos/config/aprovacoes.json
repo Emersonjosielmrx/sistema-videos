@@ -6555,7 +6555,7 @@
     "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\animes recap\\shorts\\sem-obra-862a1c_cap1_20261113\\video.mp4",
     "status": "aprovado",
     "tamanho": 14166865,
-    "em": "2026-12-02T11:46:37-03:00",
+    "em": "2026-12-02T16:01:07-03:00",
     "nota": "parceiro @kaijinre: análise do vídeo pronto ok; dono liberou a produção em 16/10"
   },
   "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\animes recap\\shorts\\bonnie-and-clyde_cap1_20261128\\video.mp4": {
@@ -7941,7 +7941,7 @@
     "arquivo": "D:\\sistema\\1-VIDEO\\1-producao\\manhwa-react\\manhwa-react\\work\\rede_marca\\hist_3d-farpa-sai-sozinha__clinicalucrativaia.mp4",
     "status": "aprovado",
     "tamanho": 14890487,
-    "em": "2026-12-02T11:22:54-03:00",
+    "em": "2026-12-02T12:18:10-03:00",
     "nota": "herdada de D:\\hipercool-materiais\\historias-em-frames\\3d-farpa-sai-sozinha\\3d-farpa-sai-sozinha.mp4"
   },
   "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\animes recap\\shorts\\sem-obra-9f64de_cap1_20261121\\video.mp4": {
@@ -7949,6 +7949,27 @@
     "status": "aprovado",
     "tamanho": 27720559,
     "em": "2026-12-02T11:55:26-03:00",
+    "nota": "parceiro @kaijinre: análise do vídeo pronto ok; dono liberou a produção em 16/10"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\animes recap\\shorts\\crash-landing-on-you_cap1_20261121\\video.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\animes recap\\shorts\\crash-landing-on-you_cap1_20261121\\video.mp4",
+    "status": "aprovado",
+    "tamanho": 21629832,
+    "em": "2026-12-02T12:55:51-03:00",
+    "nota": "parceiro @kaijinre: análise do vídeo pronto ok; dono liberou a produção em 16/10"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\veo\\limpos\\noticias_de_ia_20261202_123034.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\veo\\limpos\\noticias_de_ia_20261202_123034.mp4",
+    "status": "aprovado",
+    "tamanho": 6366541,
+    "em": "2026-12-02T13:23:10-03:00",
+    "nota": "Veo limpo (bin/limpar_veo.py): pedido do dono 15/10, InventoReact/ManhwaReact"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\animes recap\\shorts\\sem-obra-c2c5e2_cap1_20261202\\video.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\animes recap\\shorts\\sem-obra-c2c5e2_cap1_20261202\\video.mp4",
+    "status": "aprovado",
+    "tamanho": 77186821,
+    "em": "2026-12-02T13:44:02-03:00",
     "nota": "parceiro @kaijinre: análise do vídeo pronto ok; dono liberou a produção em 16/10"
   }
 }

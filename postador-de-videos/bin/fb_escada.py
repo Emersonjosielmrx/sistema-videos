@@ -113,7 +113,7 @@ def _medicoes(chave):
                 r = json.loads(linha)
             except Exception:
                 continue
-            if r.get("pagina") == chave:
+            if r.get("pagina") == chave and r.get("reels"):
                 fonte = r.get("fonte") or "chrome"
                 por_fonte.setdefault(fonte, []).append((r["quando"], sum(x["views"] for x in r["reels"]), len(r["reels"])))
     for f in ("api", "http", "chrome"):
@@ -194,6 +194,8 @@ def _views_por_pagina():
         try:
             r = json.loads(linha)
         except Exception:
+            continue
+        if not r.get("reels"):
             continue
         k = (r["pagina"], r["quando"][:10])
         fonte = r.get("fonte") or "chrome"

@@ -404,7 +404,7 @@ def _instalar():
             if la.get(p.name) not in (hashlib.md5(dados).hexdigest(), hashlib.md5(dados.replace(b"\r\n", b"\n")).hexdigest()):
                 shutil.copy2(p, tmp / p.name)
                 mudou.append(p.name)
-        for nome in ("parceiro.json", "narradores_nichos.json", "narradores_ajustado.json"):
+        for nome in ("parceiro.json", "narradores_nichos.json", "narradores_ajustado.json", "vozes_com_fish.txt"):
             if (PROD / "config" / nome).exists():
                 shutil.copy2(PROD / "config" / nome, tmp / ("_cfg_" + nome))
         if mudou or True:
@@ -419,6 +419,50 @@ def _instalar():
         return True
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
+
+
+
+def _esportes_fish_prontos(pdi):
+    n = 0
+    for pj in SHORTS.glob("*/postar.json"):
+        try:
+            j = json.loads(pj.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        if (j.get("midia") == "esportes" and j.get("idioma") == "pt" and j.get("pronto")
+                and not j.get("posted_url") and not j.get("teste") and not j.get("reservado_canal_pronto")
+                and pdi._motor_novo({"d": j, "pj": pj})):
+            n += 1
+    return n
+
+
+def _escolher_esportes(pdi, anime_discover, c, ocioso):
+    """02/12 (dona: 'faça vídeos de esportes'): enquanto houver < ESPORTES_MIN (10) Shorts Fish de esportes prontos,
+    prioriza fontes de esportes (futtres/score90) pro Esporte Noturno antes da pilha geral."""
+    alvo_min = int(os.environ.get("ESPORTES_MIN", "10"))
+    if alvo_min <= 0:
+        return None
+    n_esp = _esportes_fish_prontos(pdi)
+    if n_esp >= alvo_min:
+        return None
+    alvo = next((d for d in c.get("pt", []) if d.get("canal") == "novo_esportenoturno" and d.get("ativo", True)), None)
+    if not alvo:
+        return None
+    usados = ocioso._ler_feitos("_feitos_short.txt") | ocioso._ler_feitos("_feitos_short_attempted.txt") | ocioso._reservados()
+    try:
+        for _por in json.loads((FEITOS / "_fontes_postadas.json").read_text(encoding="utf-8")).values():
+            usados |= set(_por)
+    except (OSError, ValueError, AttributeError, TypeError):
+        pass
+    fontes = [f for f in (c.get("fontes") or []) if f.get("tipo") == "esportes" and not f.get("pausada")
+              and f.get("nome") in ("futtres", "score90")]
+    fontes.sort(key=lambda f: -float(f.get("peso", 1) or 1))
+    for f in fontes:
+        for cand in anime_discover.discover_canal(f["url"]):
+            if cand["id"] not in usados and ocioso._reservar(cand["id"]):
+                log(f"STI prioriza esportes ({n_esp}/{alvo_min}): {cand['id']} ({f['nome']}) pra {alvo['nome']}")
+                return alvo, (f["url"], "esportes", f["nome"]), cand
+    return None
 
 
 def disparar():
@@ -446,18 +490,23 @@ def disparar():
     c = pdi.cfg()
     # 13/11: pilha única (ocioso.pegar_pronto) — Short já escolhido e baixado pelo PC1 = dispara em segundos. O STI
     # ficava parado enquanto o PC1 escolhia e baixava (até 50 min numa rodada). Pilha vazia = caminho antigo.
-    pronto = ocioso.pegar_pronto(ALVO) if ocioso.PILHA_ALVO > 1 else None
-    if pronto:
-        tmp, meta = pronto
-        cand, alvo = meta["cand"], meta["alvo"]
-        escolha = (meta["fonte"], meta["tipo"], meta["rodizio"]) if meta.get("rodizio") else (meta["fonte"], meta["tipo"])
-        log(f"STI pega da pilha: {cand['id']} pra {alvo['nome']}")
+    esp = _escolher_esportes(pdi, anime_discover, c, ocioso)
+    if esp:
+        alvo, escolha, cand = esp
+        pronto, tmp = None, None
     else:
-        esc = ocioso._escolher_pc2(pdi, anime_discover, c)
-        if not esc:
-            raise RuntimeError("nenhum canal que falta tem vídeo novo (ou filas cheias)")
-        alvo, escolha, cand = esc
-        tmp = None
+        pronto = ocioso.pegar_pronto(ALVO) if ocioso.PILHA_ALVO > 1 else None
+        if pronto:
+            tmp, meta = pronto
+            cand, alvo = meta["cand"], meta["alvo"]
+            escolha = (meta["fonte"], meta["tipo"], meta["rodizio"]) if meta.get("rodizio") else (meta["fonte"], meta["tipo"])
+            log(f"STI pega da pilha: {cand['id']} pra {alvo['nome']}")
+        else:
+            esc = ocioso._escolher_pc2(pdi, anime_discover, c)
+            if not esc:
+                raise RuntimeError("nenhum canal que falta tem vídeo novo (ou filas cheias)")
+            alvo, escolha, cand = esc
+            tmp = None
     fonte, tipo = escolha[0], escolha[1]
     if not _instalar():
         if pronto:

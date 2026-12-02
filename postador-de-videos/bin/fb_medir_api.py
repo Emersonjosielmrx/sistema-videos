@@ -36,15 +36,21 @@ def medir(so=()):
     cfg = json.loads(CFG.read_text(encoding="utf-8"))["paginas"]
     por_conta = {}
     for k, p in cfg.items():
-        if p.get("pausada") or (so and k not in so) or not A.token_pagina(p["conta"], p["asset_id"]):
+        if p.get("pausada") or (so and k not in so):
+            continue
+        try:
+            if not A.token_pagina(p["conta"], p["asset_id"]):
+                continue
+        except Exception as e:  # noqa: BLE001
+            print(f"[{p.get('nome', k)}] token erro: {str(e)[:100]}", flush=True)
             continue
         por_conta.setdefault(p["conta"], []).append(k)
     for conta, chaves in por_conta.items():  # uma conta por vez, cada uma pela saída dela
         s = A._sessao(conta)
         for k in chaves:
             p = cfg[k]
-            tok = A.token_pagina(conta, p["asset_id"])
             try:
+                tok = A.token_pagina(conta, p["asset_id"])
                 pag = s.get(f"{A.G}/{p['asset_id']}", params={"fields": "followers_count", "access_token": tok},
                             timeout=30).json()
                 lst = s.get(f"{A.G}/{p['asset_id']}/video_reels", params={"fields": "id", "limit": 100,

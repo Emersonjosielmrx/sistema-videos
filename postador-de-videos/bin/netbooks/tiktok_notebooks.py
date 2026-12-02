@@ -269,7 +269,21 @@ def _logar(perfil, nome, porta_extra=None):
     try:
         # URL de login = janela NA TELA e o painel do telão sai da frente (chrome_conta marca login)
         r.ceder_veo()
-        porta = r.abrir(perfil, "https://www.tiktok.com/login", sem_espera=True)
+        # 02/12: o login saia pela internet de casa e o passport do TikTok passou a devolver resposta vazia pra ela
+        # (CORS -> "account-api error -202"). Login agora sai pelo MESMO IP Webshare em que a conta posta.
+        _px = None
+        try:
+            import json as _j
+            _tts = (mr._mapa_perfis().get(perfil) or {}).get("tiktok") or []
+            _cfg = (_j.loads((mr.ROOT / "config" / "reuso_plataformas.json").read_text(encoding="utf-8"))
+                    .get("tiktok") or {}).get("contas", {})
+            if _tts and not (_cfg.get(_tts[0]) or {}).get("sem_proxy"):
+                import proxy_tiktok as _pt
+                if _pt.garantir() and _pt.pronto(_pt.ip_da_conta(_tts[0])):
+                    _px = _pt.ip_da_conta(_tts[0])
+        except Exception as _e:  # noqa: BLE001
+            mr.log(f"tiktok {perfil} no {nome}: proxy do login indisponivel ({type(_e).__name__})")
+        porta = r.abrir(perfil, "https://www.tiktok.com/login", sem_espera=True, proxy_n=_px)
         with sync_playwright() as p:
             br = p.chromium.connect_over_cdp(f"http://127.0.0.1:{porta}")
             ctx = br.contexts[0]

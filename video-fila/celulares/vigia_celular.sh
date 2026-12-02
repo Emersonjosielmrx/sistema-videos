@@ -9,7 +9,8 @@ LOG=~/vigia_celular.log
 termux-wake-lock 2>/dev/null
 pgrep -x sshd >/dev/null || { sshd; echo "$(date '+%d/%m %H:%M') sshd subiu" >> $LOG; }
 if ! ifconfig 2>/dev/null | grep -q "inet 100\."; then
-  am start --user 0 -n com.tailscale.ipn/.MainActivity >/dev/null 2>&1
+  # 02/12: religa a VPN sem abrir a tela (o app aberto por cima do YouTube derrubava o post)
+  am broadcast --user 0 -a com.tailscale.ipn.CONNECT_VPN -n com.tailscale.ipn/.IPNReceiver >/dev/null 2>&1
   echo "$(date '+%d/%m %H:%M') tailscale sem IP 100.x — reabri o app" >> $LOG
 fi
 if [ $(( $(date +%s) / 60 % 30 )) -eq 0 ]; then

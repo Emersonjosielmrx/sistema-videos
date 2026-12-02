@@ -1,23 +1,27 @@
 {
  "contas": 29,
- "prontas": 4,
- "cookies_mortos": 25,
- "sem_cota": 1,
+ "prontas": 6,
+ "cookies_mortos": 23,
+ "sem_cota": 0,
  "bloqueadas": 0,
  "aguardando_oi": 13,
- "proxima_volta": "2026-12-02T12:43",
+ "proxima_volta": null,
  "ultimas_voltas": [
   [
-   "2026-12-02T10:31",
+   "2026-12-02T15:55",
+   "inovaremanhwabr"
+  ],
+  [
+   "2026-12-02T15:46",
    "emersonjosiel2029"
+  ],
+  [
+   "2026-12-02T14:15",
+   "emersonjosiel2030"
   ],
   [
    "2026-12-02T10:13",
    "inovaremanhwaverseing"
-  ],
-  [
-   "2026-12-01T23:23",
-   "emersonjosiel2030"
   ],
   [
    "2026-12-01T15:36",
@@ -34,21 +38,17 @@
   [
    "2026-12-01T00:53",
    "e4487017"
-  ],
-  [
-   "2026-11-30T21:13",
-   "gameoftroneskingsroadbrasil"
   ]
  ],
- "em": "2026-12-02T12:14:38",
- "duracao_s": 684,
+ "em": "2026-12-02T16:07:23",
+ "duracao_s": 561,
  "conferidas": 0,
  "mortas_vistas": [
   "comoseriasecomia",
   "emersonjosiel2033",
   "inovaremanhwaverseesp",
   "solarmundo195",
-  "inovaremanhwabr",
+  "inovaremanhwaverseing",
   "aulacomia",
   "aulasrevolution",
   "inovaremultiatendimento",
@@ -70,14 +70,15 @@
   "emersonjosiel2031",
   "entrevistacomia"
  ],
- "renovadas": [],
+ "renovadas": [
+  "inovaremanhwaverseing"
+ ],
  "falhas_renovar": [
   "comoseriasecomia",
   "emersonjosiel2033",
   "inovaremanhwaverseesp",
   "solarmundo195",
-  "aulacomia",
-  "aulasrevolution"
+  "aulacomia"
  ],
  "voltaram": [],
  "oi_sem_cota": []

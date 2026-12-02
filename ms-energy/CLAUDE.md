@@ -46,3 +46,7 @@ Shorts de propaganda da **MS Energy**, empresa REAL de energia solar no Pará (P
 - Foto com rosto de cliente não vira 1º quadro (não fazer cliente real "falar").
 - Não religar o loop antigo `bin\run_loop_ms_energy.bat` (gastava crédito sem parar).
 - Vídeo só vai pra fila aprovado pela trava; conferir quadros reais antes de dizer que está bom.
+
+
+## Horarios (02/12/2026, dona: maximo de posts)
+Instagram MS: Reel 08:40, 11:40, 14:40, 17:40, 20:40 (`MSEnergy_PostarInsta`) e carrossel 10:10, 13:10, 16:10, 19:10, 22:10 (`MSEnergy_Carrossel`) = 10 posts/dia, 1 a cada ~90 min. Sem token da API (OAuthException 190): Reel e carrossel saem pelo Chrome do cofre `ig_msenergycap`; Stories nao saem ate renovar o token. XML antigos: `D:\tmp\bak_tarefas_ms_20261202`.
