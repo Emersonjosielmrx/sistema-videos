@@ -210,7 +210,7 @@ class Remoto:
         confere que os dois respondem antes de abrir; sem eles, recusa."""
         self.tunel_proxy = subprocess.Popen(
             [SSH, "-o", "BatchMode=yes", "-o", "LogLevel=ERROR", "-o", "ServerAliveInterval=15", "-N",
-             "-R", "18200:127.0.0.1:18200", "-R", f"{18200 + int(n)}:127.0.0.1:{18200 + int(n)}", *self.opts, self.alvo],
+             "-R", "18200:127.0.0.1:18200", "-R", f"{(18200 + int(n) if int(n) < 10 else 18210 + int(n))}:127.0.0.1:{(18200 + int(n) if int(n) < 10 else 18210 + int(n))}", *self.opts, self.alvo],
             stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, creationflags=SEM_JANELA)
         time.sleep(4)  # o ssh sobe e registra os encaminhamentos lá
 

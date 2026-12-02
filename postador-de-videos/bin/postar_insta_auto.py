@@ -354,6 +354,16 @@ def main():
     ap.add_argument("--contas", nargs="*", help="roda so para estas contas")
     args = ap.parse_args()
     log("=== INICIO Instagram Auto (reuso pelo catalogo) ===")
+    # 02/12 (chat central aprovou, dados da aba INSTAGRAM: 15-17h mediana 6,5 views x 0,0 em 00-02h, n=148):
+    # Reels só na janela 11:00-22:30. Fora dela a rodada sai sem postar nem avisar. INSTA_JANELA=0 desliga;
+    # INSTA_JANELA=HH:MM-HH:MM troca a janela.
+    _jan = os.environ.get("INSTA_JANELA", "11:00-22:30")
+    if _jan != "0" and not args.simular:
+        _ini, _fim = _jan.split("-")
+        _agora = datetime.now().strftime("%H:%M")
+        if not (_ini <= _agora <= _fim):
+            log(f"fora da janela de postagem {_jan} (agora {_agora}) — nada a postar nesta rodada")
+            return
     cfg = catalogo._ler(catalogo.REUSO, {}).get("instagram") or {}
     creds = {c.get("name", "").lower().replace("instagram", "").strip(): c for c in ig.carregar_contas()}
     posted = catalogo._ler(POSTED_LOG, [])

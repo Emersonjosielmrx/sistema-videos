@@ -199,7 +199,7 @@ def _atender(cli, n, pool):
             return
         linhas = [x for x in cab.decode("latin-1").split("\r\n") if x]
         tunel = linhas[0].upper().startswith("CONNECT ")
-        for _ in range(8):
+        for _ in range(30):  # 02/12: 8 dava 502 quando varias credenciais esgotavam a banda juntas (402)
             cred = _proxima(n, pool)
             if not cred:
                 break

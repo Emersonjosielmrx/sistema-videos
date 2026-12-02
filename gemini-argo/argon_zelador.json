@@ -1,18 +1,18 @@
 {
  "contas": 29,
- "prontas": 3,
- "cookies_mortos": 26,
+ "prontas": 4,
+ "cookies_mortos": 25,
  "sem_cota": 1,
  "bloqueadas": 0,
  "aguardando_oi": 13,
- "proxima_volta": "2026-12-02T09:39",
+ "proxima_volta": "2026-12-02T12:43",
  "ultimas_voltas": [
   [
-   "2026-12-02T07:02",
+   "2026-12-02T10:31",
    "emersonjosiel2029"
   ],
   [
-   "2026-12-02T00:16",
+   "2026-12-02T10:13",
    "inovaremanhwaverseing"
   ],
   [
@@ -40,9 +40,9 @@
    "gameoftroneskingsroadbrasil"
   ]
  ],
- "em": "2026-12-02T08:05:34",
- "duracao_s": 449,
- "conferidas": 5,
+ "em": "2026-12-02T12:14:38",
+ "duracao_s": 684,
+ "conferidas": 0,
  "mortas_vistas": [
   "comoseriasecomia",
   "emersonjosiel2033",

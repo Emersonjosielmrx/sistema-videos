@@ -1,6 +1,6 @@
 # Aprendizado com os parceiros — PARA IMPLEMENTAR (refeito a cada rodada; não editar à mão)
 
-Atualizado 02/12/2026 01:20. Gerado por D:\video-fila\aprendizado.py.
+Atualizado 02/12/2026 11:17. Gerado por D:\video-fila\aprendizado.py.
 
 OBRIGATÓRIO (dona 01/11): ninguém implanta isto sozinho — o chat que for melhorar vídeo analisa estes itens
 ANTES de editar e marca cada um. Passo a passo: D:\video-fila\aprendizado\LEIA_ANTES_DE_MELHORAR.md
@@ -14,9 +14,28 @@ com backup) ou descartar com motivo. Depois:
 Candidato = o dono não respondeu em 24 h e a nota era >= 7: é sugestão, não ordem. Cuidado com o que já existe
 na produção, com humor/visual que derruba monetização e com marca do parceiro (não copiar marca).
 
-## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (0)
+## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (3)
 
-(nenhum)
+### 1. [visual] Inversão espelhada (flip horizontal) e efeito de reflexo/vidro de cafeteria com texto invertido.
+- visto em 1 vídeo(s) · nota máx. 7 · modelos: gemini
+- como aplicar: Aplicar sobreposição PNG/overlay com texto desfocado e espelhado simulando letreiro de vidro em cenas de diálogo estáticas.
+- por que é novo: Cria um apelo visual diferenciado simulando uma gravação através de um vidro com letreiro invertido (estilo POV de dentro de estabelecimento).
+- exemplos: https://www.youtube.com/watch?v= seg 941.0 (trecho 2620a8f2.mp4)
+- ids: 2620a8f2
+
+### 2. [efeito] Correntes místicas/energéticas brilhantes envolvendo o pescoço do personagem.
+- visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
+- como aplicar: Usar overlays de correntes com blend mode 'Screen' ou 'Add' combinados com glow roxo/magenta em cenas dramáticas.
+- por que é novo: Adiciona elementos gráficos de energia brilhante interativa sobre o personagem para destacar momentos de tensão ou possessão/poder.
+- exemplos: https://www.youtube.com/watch?v= seg 1694.0 (trecho 8d7517c3.mp4)
+- ids: 8d7517c3
+
+### 3. [visual] Olhos heterocrômicos detalhados (um amarelo e um azul/ciano) com destaque marcante.
+- visto em 1 vídeo(s) · nota máx. 7 · modelos: gemini
+- como aplicar: Aplicar zoom rápido com ajuste de cor e brilho focado nos olhos em momentos de revelação de personagem.
+- por que é novo: Foco em características oculares marcantes e distintas para gerar curiosidade visual imediata.
+- exemplos: https://www.youtube.com/watch?v= seg 3200.0 (trecho c60b9b03.mp4)
+- ids: c60b9b03
 
 ## B. Candidatos (sem resposta em 24 h): 538 grupo(s), os 40 mais fortes
 

@@ -465,8 +465,20 @@ def main():
         postar(a.postar)
         return
     contas = list(pe.marcas()) if a.todas else [a.conta]
+    # 02/12 (aba Views, dona 'resolva tudo'): o --todas postava em conta pausada/inativa (recenas.ia, fakenews.ia4,
+    # videocassetadascom.ia: 3 recusas 'This user is inactive' no mesmo dia = regra anti-ban). Agora respeita
+    # config\instagram_pausas.json e, se o Instagram recusar por bloqueio, pausa a conta igual ao postar_insta_auto.
+    try:
+        import postar_insta_auto as _pia
+        _pz = _pia.pausas()
+    except Exception as e:  # noqa: BLE001
+        log(f"pausas do Instagram ilegíveis ({type(e).__name__}: {e}) — por segurança não posto nada")
+        return
     erros = []
     for conta in contas:
+        if conta in _pz:
+            log(f"[{conta}] em pausa até {_pz[conta].get('ate_txt')}: {_pz[conta].get('motivo')} — pulada")
+            continue
         try:
             pasta = gerar(conta)
             if pasta and not a.so_gerar:
@@ -474,6 +486,16 @@ def main():
         except Exception as e:  # noqa: BLE001
             log(f"[{conta}] ERRO: {type(e).__name__}: {str(e)[:200]}")
             erros.append(f"{conta}: {str(e)[:80]}")
+            txt = str(e).lower()
+            for trecho, motivo, horas in _pia.BLOQUEIOS:
+                if str(trecho).lower() in txt:
+                    _pia.pausar(conta, motivo, horas)
+                    log(f"[{conta}] recusa de bloqueio — paro a rodada inteira (regra anti-ban: 1 recusa por volta)")
+                    erros.append("RODADA PARADA por recusa de bloqueio")
+                    break
+            else:
+                continue
+            break
     if erros and not a.so_gerar:
         try:
             sys.path.insert(0, r"D:\video-fila")

@@ -4,31 +4,31 @@
    "email": "emersonjosiel2029@gmail.com",
    "apelido": "emersonjosiel2029",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-02T07:35",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-02T12:22",
+   "erros_seguidos": 1,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 2120,
-    "erros": 416,
-    "seg_total": 90325.8
+    "ok": 2168,
+    "erros": 420,
+    "seg_total": 91893.8
    },
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
-   "voltou_em": "2026-12-02T07:02",
+   "voltou_em": "2026-12-02T10:31",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "emersonjosiel2030@gmail.com",
    "apelido": "emersonjosiel2030",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-02T06:42",
+   "ultimo_uso": "2026-12-02T11:25",
    "erros_seguidos": 0,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1541,
-    "erros": 390,
-    "seg_total": 71984.2
+    "ok": 1580,
+    "erros": 392,
+    "seg_total": 72210.6
    },
    "voltou_em": "2026-12-01T23:23",
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
@@ -99,16 +99,16 @@
    "email": "inovaremanhwaversethai@gmail.com",
    "apelido": "inovaremanhwaversethai",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-02T05:50",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-02T11:56",
+   "erros_seguidos": 1,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 1360,
-    "erros": 396,
+    "erros": 403,
     "seg_total": 51632.9
    },
-   "ultimo_erro": "passou de 580s (a VPS já desistiu)",
+   "ultimo_erro": "resposta vazia",
    "voltou_em": "2026-12-01T15:36",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
@@ -151,25 +151,26 @@
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "confirmar_volta": true,
    "espera_min": 180,
-   "sem_cota_ate": "2026-12-02T09:39",
+   "sem_cota_ate": "2026-12-02T12:43",
    "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "inovaremanhwaverseing@gmail.com",
    "apelido": "inovaremanhwaverseing",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-02T06:37",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-02T12:05",
+   "erros_seguidos": 1,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1223,
-    "erros": 375,
-    "seg_total": 48623.6
+    "ok": 1235,
+    "erros": 379,
+    "seg_total": 48688.9
    },
    "volta_exata": true,
-   "voltou_em": "2026-12-02T00:16",
+   "voltou_em": "2026-12-02T10:13",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "ultimo_erro": "HTTPSConnectionPool(host='gemini.google.com', port=443): Max retries exceeded with url: /app (Caused by SSLError(SSLEOFE"
+   "ultimo_erro": "passou de 580s (a VPS já desistiu)",
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "aulacomia@gmail.com",
@@ -418,7 +419,7 @@
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "confirmar_volta": true,
    "espera_min": 180,
-   "sem_cota_ate": "2026-12-01T21:01",
+   "sem_cota_ate": "2026-12-02T11:30",
    "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {

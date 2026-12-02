@@ -34,8 +34,8 @@
     ],
     "perfil_remoto": "jornalcomia",
     "pausada_antes_25nov": "12/11 08:54: MORTA — 0 views em 7 dias e todos os vídeos em 0 (leitura 2026-11-12T07:45); dona 11/11 autorizou",
-    "despausada": "25/11 22:30 dona: 'sim' — religar as mortas de 12/11 (IP compartilhado, exceção do TikTok)",
-    "pausada": "01/12: vigia_tiktok_ip — a boa filmenoturno do IP 1 caiu (186 vs normal 527.3)"
+    "despausada": "02/12 dona ('resolva tudo e deixe tudo postando'): vigia pausou por queda de conta boa que posta por casa (sem_proxy) ou esta deslogada - nao e sinal do IP compartilhado",
+    "pausada_antes_02dez": "01/12: vigia_tiktok_ip — a boa filmenoturno do IP 1 caiu (186 vs normal 527.3)"
    },
    "fabricadeautomacoesia": {
     "cofre": "fabricadeautomacoesia",
@@ -147,7 +147,8 @@
      "asus"
     ],
     "perfil_remoto": "emersonjosiel2029",
-    "pausada": "30/11: vigia_tiktok_ip — a boa doramanoturno do IP 7 caiu (67 vs normal 479.2)"
+    "pausada_antes_02dez": "30/11: vigia_tiktok_ip — a boa doramanoturno do IP 7 caiu (67 vs normal 479.2)",
+    "despausada": "02/12 dona ('resolva tudo e deixe tudo postando'): vigia pausou por queda de conta boa que posta por casa (sem_proxy) ou esta deslogada - nao e sinal do IP compartilhado"
    },
    "emersonjosiel2030": {
     "cofre": "emersonjosiel2030",
@@ -202,7 +203,8 @@
      "acer",
      "pc2",
      "desktop",
-     "sti"
+     "sti",
+     "asusx"
     ],
     "perfil_remoto": "inovaremanhwaverse2",
     "_proxy": "12/11 dona: postagem só pelo proxy (tirada a marca sem_proxy de 23/10)",
@@ -231,8 +233,8 @@
     ],
     "perfil_remoto": "entrevistacomia",
     "pausada_antes_25nov": "12/11 08:54: MORTA — 0 views em 7 dias e todos os vídeos em 0 (leitura 2026-11-12T07:45); dona 11/11 autorizou",
-    "despausada": "25/11 22:30 dona: 'sim' — religar as mortas de 12/11 (IP compartilhado, exceção do TikTok)",
-    "pausada": "01/12: vigia_tiktok_ip — a boa filmenoturno do IP 1 caiu (186 vs normal 527.3)"
+    "despausada": "02/12 dona ('resolva tudo e deixe tudo postando'): vigia pausou por queda de conta boa que posta por casa (sem_proxy) ou esta deslogada - nao e sinal do IP compartilhado",
+    "pausada_antes_02dez": "01/12: vigia_tiktok_ip — a boa filmenoturno do IP 1 caiu (186 vs normal 527.3)"
    },
    "3dfabricadeautomacoesia": {
     "porta": 9251,
@@ -271,7 +273,8 @@
      "veo"
     ],
     "_obs_arroba": "23/10: TikTok @alucinaai8 (lido na conta logada do Chrome do postador, porta 9222)",
-    "pausada": "21/11: vigia_tiktok_ip — a boa fabricadeautomacoesia do IP 3 caiu (2 vs normal 368.2)"
+    "pausada_antes_02dez": "21/11: vigia_tiktok_ip — a boa fabricadeautomacoesia do IP 3 caiu (2 vs normal 368.2)",
+    "despausada": "02/12 dona ('resolva tudo e deixe tudo postando'): vigia pausou por queda de conta boa que posta por casa (sem_proxy) ou esta deslogada - nao e sinal do IP compartilhado"
    },
    "doramanoturno": {
     "cofre": "maiteanajessicajesus",
@@ -288,7 +291,8 @@
      "sti",
      "acer",
      "hp",
-     "asus"
+     "asus",
+     "asusx"
     ],
     "perfil_remoto": "maiteanajessicajesus",
     "_sem_proxy": "12/11 dona: EXCEÇÃO — segue postando por casa por enquanto (das que mais crescem; trocar o IP de conta logada é sinal ruim)"
@@ -305,7 +309,8 @@
      "pc2",
      "desktop",
      "sti",
-     "acer"
+     "acer",
+     "asusx"
     ],
     "perfil_remoto": "gabriellyvitoriaisabelaaraujo",
     "_proxy": "12/11 dona: postagem só pelo proxy (tirada a marca sem_proxy de 23/10)"
@@ -323,7 +328,8 @@
      "x200ma",
      "pc2",
      "desktop",
-     "sti"
+     "sti",
+     "asusx"
     ],
     "perfil_remoto": "simonerebecaluizasilva",
     "_sem_proxy": "12/11 dona: EXCEÇÃO — segue postando por casa por enquanto (das que mais crescem; trocar o IP de conta logada é sinal ruim)"
@@ -389,7 +395,8 @@
      "asus"
     ],
     "perfil_remoto": "inovaremanhwaversehindi",
-    "pausada": "21/11: vigia_tiktok_ip — a boa fabricadeautomacoesia do IP 3 caiu (2 vs normal 368.2)"
+    "pausada_antes_02dez": "21/11: vigia_tiktok_ip — a boa fabricadeautomacoesia do IP 3 caiu (2 vs normal 368.2)",
+    "despausada": "02/12 dona ('resolva tudo e deixe tudo postando'): vigia pausou por queda de conta boa que posta por casa (sem_proxy) ou esta deslogada - nao e sinal do IP compartilhado"
    },
    "inovaremanhwaverserussian": {
     "cofre": "inovaremanhwaverserussian",
@@ -423,7 +430,8 @@
      "hp"
     ],
     "perfil_remoto": "inovaremanhwaversethai",
-    "pausada": "30/11: vigia_tiktok_ip — a boa doramanoturno do IP 7 caiu (67 vs normal 479.2)"
+    "pausada_antes_02dez": "30/11: vigia_tiktok_ip — a boa doramanoturno do IP 7 caiu (67 vs normal 479.2)",
+    "despausada": "02/12 dona ('resolva tudo e deixe tudo postando'): vigia pausou por queda de conta boa que posta por casa (sem_proxy) ou esta deslogada - nao e sinal do IP compartilhado"
    },
    "inovaremanhwaverse": {
     "cofre": "inovaremanhwaverse",
@@ -437,7 +445,9 @@
      "pc2",
      "desktop",
      "sti",
-     "hp"
+     "hp",
+     "itau",
+     "asusx"
     ],
     "perfil_remoto": "inovaremanhwaverse",
     "pausada_antes_25nov": "12/11 08:54: MORTA — 0 views em 7 dias e todos os vídeos em 0 (leitura 2026-11-12T07:45); dona 11/11 autorizou",
@@ -475,8 +485,8 @@
     ],
     "perfil_remoto": "inovaremanhwaverseesp",
     "pausada_antes_25nov": "12/11 08:54: MORTA — 0 views em 7 dias e todos os vídeos em 0 (leitura 2026-11-12T07:45); dona 11/11 autorizou",
-    "despausada": "25/11 22:30 dona: 'sim' — religar as mortas de 12/11 (IP compartilhado, exceção do TikTok)",
-    "pausada": "27/11: vigia_tiktok_ip — a boa fabricadeautomacoesia do IP 3 caiu (22 vs normal 368.2)"
+    "despausada": "02/12 dona ('resolva tudo e deixe tudo postando'): vigia pausou por queda de conta boa que posta por casa (sem_proxy) ou esta deslogada - nao e sinal do IP compartilhado",
+    "pausada_antes_02dez": "27/11: vigia_tiktok_ip — a boa fabricadeautomacoesia do IP 3 caiu (22 vs normal 368.2)"
    },
    "gameoftroneskingsroadbrasil": {
     "cofre": "gameoftroneskingsroadbrasil",
@@ -538,7 +548,8 @@
      "itau"
     ],
     "perfil_remoto": "e4487017",
-    "pausada": "30/11: vigia_tiktok_ip — a boa doramanoturno do IP 7 caiu (67 vs normal 479.2)"
+    "pausada_antes_02dez": "30/11: vigia_tiktok_ip — a boa doramanoturno do IP 7 caiu (67 vs normal 479.2)",
+    "despausada": "02/12 dona ('resolva tudo e deixe tudo postando'): vigia pausou por queda de conta boa que posta por casa (sem_proxy) ou esta deslogada - nao e sinal do IP compartilhado"
    },
    "inovarecap": {
     "cofre": "inovarecap",
@@ -590,8 +601,8 @@
     ],
     "perfil_remoto": "en1653964",
     "pausada_antes_25nov": "12/11 08:54: MORTA — 0 views em 7 dias e todos os vídeos em 0 (leitura 2026-11-12T07:45); dona 11/11 autorizou",
-    "despausada": "25/11 22:30 dona: 'sim' — religar as mortas de 12/11 (IP compartilhado, exceção do TikTok)",
-    "pausada": "01/12: vigia_tiktok_ip — a boa filmenoturno do IP 1 caiu (186 vs normal 527.3)"
+    "despausada": "02/12 dona ('resolva tudo e deixe tudo postando'): vigia pausou por queda de conta boa que posta por casa (sem_proxy) ou esta deslogada - nao e sinal do IP compartilhado",
+    "pausada_antes_02dez": "01/12: vigia_tiktok_ip — a boa filmenoturno do IP 1 caiu (186 vs normal 527.3)"
    },
    "vendeafiliados3": {
     "cofre": "vendeafiliados3",
@@ -675,7 +686,8 @@
      "desktop",
      "sti",
      "hp",
-     "asus"
+     "asus",
+     "asusx"
     ],
     "perfil_remoto": "revolutionemerson1",
     "postados_em": [
@@ -693,14 +705,16 @@
      "desktop",
      "sti",
      "hp",
-     "asus"
+     "asus",
+     "asusx"
     ],
     "perfil_remoto": "revolutionemerson2",
     "postados_em": [
      "Bicho Noturno"
     ],
     "_obs_postados_em": "04/11 23:50 dona ('por que não posta no TikTok o mesmo do Instagram?'): canal sem conta TikTok ligada -> esta conta (vazia)",
-    "pausada": "30/11: vigia_tiktok_ip — a boa doramanoturno do IP 7 caiu (67 vs normal 479.2)"
+    "pausada_antes_02dez": "30/11: vigia_tiktok_ip — a boa doramanoturno do IP 7 caiu (67 vs normal 479.2)",
+    "despausada": "02/12 dona ('resolva tudo e deixe tudo postando'): vigia pausou por queda de conta boa que posta por casa (sem_proxy) ou esta deslogada - nao e sinal do IP compartilhado"
    },
    "revolutionemerson3": {
     "cofre": "revolutionemerson3",
@@ -733,7 +747,8 @@
      "acer",
      "hp",
      "asus",
-     "asusx"
+     "asusx",
+     "itau"
     ],
     "perfil_remoto": "empressinovare"
    },
@@ -772,7 +787,8 @@
      "itau"
     ],
     "perfil_remoto": "inovaremultiatendimento",
-    "pausada": "21/11: vigia_tiktok_ip — a boa fabricadeautomacoesia do IP 3 caiu (2 vs normal 368.2)"
+    "pausada_antes_02dez": "21/11: vigia_tiktok_ip — a boa fabricadeautomacoesia do IP 3 caiu (2 vs normal 368.2)",
+    "despausada": "02/12 dona ('resolva tudo e deixe tudo postando'): vigia pausou por queda de conta boa que posta por casa (sem_proxy) ou esta deslogada - nao e sinal do IP compartilhado"
    },
    "emersonjosiel1995": {
     "cofre": "emersonjosiel1995",
@@ -844,7 +860,8 @@
      "Comédia Noturna"
     ],
     "_obs_comedia": "02/11 (dona: faça as pendentes): conta de humor -> recebe os Shorts do Comédia Noturna; sem Short novo = Veo de reserva como antes",
-    "pausada": "30/11: vigia_tiktok_ip — a boa doramanoturno do IP 7 caiu (67 vs normal 479.2)"
+    "pausada_antes_02dez": "30/11: vigia_tiktok_ip — a boa doramanoturno do IP 7 caiu (67 vs normal 479.2)",
+    "despausada": "02/12 dona ('resolva tudo e deixe tudo postando'): vigia pausou por queda de conta boa que posta por casa (sem_proxy) ou esta deslogada - nao e sinal do IP compartilhado"
    },
    "seebotsia": {
     "cofre": "seebotsia",
@@ -902,8 +919,8 @@
     ],
     "_obs_postados_em": "04/11 23:50 dona ('por que não posta no TikTok o mesmo do Instagram?'): canal sem conta TikTok ligada -> esta conta (vazia)",
     "pausada_antes_25nov": "12/11 08:54: MORTA — 0 views em 7 dias e todos os vídeos em 0 (leitura 2026-11-12T07:45); dona 11/11 autorizou",
-    "despausada": "25/11 22:30 dona: 'sim' — religar as mortas de 12/11 (IP compartilhado, exceção do TikTok)",
-    "pausada": "01/12: vigia_tiktok_ip — a boa filmenoturno do IP 1 caiu (186 vs normal 527.3)"
+    "despausada": "02/12 dona ('resolva tudo e deixe tudo postando'): vigia pausou por queda de conta boa que posta por casa (sem_proxy) ou esta deslogada - nao e sinal do IP compartilhado",
+    "pausada_antes_02dez": "01/12: vigia_tiktok_ip — a boa filmenoturno do IP 1 caiu (186 vs normal 527.3)"
    },
    "inovaremanhwabr": {
     "cofre": "inovaremanhwabr",
@@ -941,7 +958,8 @@
      "desktop",
      "sti",
      "hp",
-     "asus"
+     "asus",
+     "asusx"
     ],
     "perfil_remoto": "canalanimescomia",
     "pausada_antes_25nov": "12/11 08:54: MORTA — 0 views em 7 dias e todos os vídeos em 0 (leitura 2026-11-12T07:45); dona 11/11 autorizou",
@@ -975,7 +993,8 @@
      "itau"
     ],
     "perfil_remoto": "aulacomia",
-    "pausada": "30/11: vigia_tiktok_ip — a boa doramanoturno do IP 7 caiu (67 vs normal 479.2)"
+    "pausada_antes_02dez": "30/11: vigia_tiktok_ip — a boa doramanoturno do IP 7 caiu (67 vs normal 479.2)",
+    "despausada": "02/12 dona ('resolva tudo e deixe tudo postando'): vigia pausou por queda de conta boa que posta por casa (sem_proxy) ou esta deslogada - nao e sinal do IP compartilhado"
    },
    "comoseriasecomia": {
     "cofre": "comoseriasecomia",
@@ -1028,7 +1047,8 @@
      "itau"
     ],
     "perfil_remoto": "emersonjosiel0",
-    "pausada": "01/12: vigia_tiktok_ip — a boa filmenoturno do IP 1 caiu (186 vs normal 527.3)"
+    "pausada_antes_02dez": "01/12: vigia_tiktok_ip — a boa filmenoturno do IP 1 caiu (186 vs normal 527.3)",
+    "despausada": "02/12 dona ('resolva tudo e deixe tudo postando'): vigia pausou por queda de conta boa que posta por casa (sem_proxy) ou esta deslogada - nao e sinal do IP compartilhado"
    },
    "inovaremanhwaverseviet": {
     "cofre": "inovaremanhwaverseviet",
@@ -1067,7 +1087,8 @@
      "asus"
     ],
     "perfil_remoto": "inovaremanhwaverseind",
-    "pausada": "21/11: vigia_tiktok_ip — a boa fabricadeautomacoesia do IP 3 caiu (2 vs normal 368.2)"
+    "pausada_antes_02dez": "21/11: vigia_tiktok_ip — a boa fabricadeautomacoesia do IP 3 caiu (2 vs normal 368.2)",
+    "despausada": "02/12 dona ('resolva tudo e deixe tudo postando'): vigia pausou por queda de conta boa que posta por casa (sem_proxy) ou esta deslogada - nao e sinal do IP compartilhado"
    },
    "inovaremanhwaverseing": {
     "cofre": "inovaremanhwaverseing",

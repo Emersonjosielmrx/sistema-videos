@@ -1,0 +1,25 @@
+{
+ "conta": "canalhistoriacomia",
+ "marca": "História com IA",
+ "capa": "O que guardavam os faróis esquecidos?",
+ "slides": [
+  {
+   "titulo": "Guardiões da escuridão",
+   "texto": "Construídos em rochedos isolados, os primeiros faróis usavam fogueiras gigantescas para guiar navegantes perdidos através de tempestades implacáveis e águas rasas."
+  },
+  {
+   "titulo": "Sinais entre as brumas",
+   "texto": "Antes da tecnologia moderna, cada estrutura possuía um padrão único de luz e som para que os marinheiros identificassem sua localização exata no mapa."
+  },
+  {
+   "titulo": "Vidas em isolamento total",
+   "texto": "Os encarregados de manter as chamas acesas passavam meses sem contato humano, enfrentando a solidão extrema e a força avassaladora do oceano."
+  },
+  {
+   "titulo": "Lendas de desaparecimentos",
+   "texto": "Diversos registros históricos documentam torres encontradas completamente vazias, com refeições intocadas e diários de bordo interrompidos sem explicação evidente."
+  }
+ ],
+ "legenda": "Por séculos, essas estruturas enfrentaram o oceano para guiar os perdidos na escuridão. Qual desses detalhes mais chamou sua atenção?",
+ "gerado_em": "2026-12-02T08:43:40"
+}

@@ -183,7 +183,23 @@ def sincronizar(slug):
     from playwright.sync_api import sync_playwright
     email = _email(slug)
     chrome_conta._liberar_ram()
-    porta, proc = cofre.abrir(email, url="about:blank", visivel=False)
+    extra = []
+    e_mapa = _mapa().get(slug) or {}
+    if e_mapa.get("proxy_gratis_ip"):
+        if r"D:\postador-de-videos\bin" not in sys.path:
+            sys.path.append(r"D:\postador-de-videos\bin")
+        import proxy_tiktok
+        n_pg = int(e_mapa["proxy_gratis_ip"])
+        if not proxy_tiktok.garantir():
+            raise RuntimeError(f"{slug}: proxy_tiktok não subiu para IP grátis #{n_pg}")
+        porta_px = proxy_tiktok.porta(n_pg)
+        _, c_cofre = cofre.conta(email)
+        if cofre._cdp_vivo(c_cofre["porta"]) and not any(
+                f"--proxy-server=http://127.0.0.1:{porta_px}" in cmd for _, cmd in cofre._chrome_da_porta(c_cofre["porta"])):
+            cofre._fechar_porta(c_cofre["porta"])
+        extra = [f"--proxy-server=http://127.0.0.1:{porta_px}", "--proxy-bypass-list=<-loopback>",
+                 "--force-webrtc-ip-handling-policy=disable_non_proxied_udp"]
+    porta, proc = cofre.abrir(email, url="about:blank", visivel=False, extra=extra)
     br = None
     try:
         with sync_playwright() as pw:
@@ -238,7 +254,17 @@ class Studio:
         except ImportError:
             sys.path.append(r"D:\logins-google")
             import cofre as _cofre
-        px = _cofre.saida_kaggle(_email(self.slug))
+        e_mapa = _mapa().get(self.slug) or {}
+        if e_mapa.get("proxy_gratis_ip"):
+            if r"D:\postador-de-videos\bin" not in sys.path:
+                sys.path.append(r"D:\postador-de-videos\bin")
+            import proxy_tiktok
+            n_pg = int(e_mapa["proxy_gratis_ip"])
+            if not proxy_tiktok.garantir():
+                raise RuntimeError(f"{self.slug}: proxy_tiktok não subiu para IP grátis #{n_pg}")
+            px = f"http://127.0.0.1:{proxy_tiktok.porta(n_pg)}"
+        else:
+            px = _cofre.saida_kaggle(_email(self.slug))
         if px:
             self.s.proxies = {"http": px, "https": px}
         # 30/10: com domínio; o update(dict) criava cookies sem domínio e o Set-Cookie do Studio (.youtube.com) virava

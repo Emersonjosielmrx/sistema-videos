@@ -697,7 +697,8 @@
    "porta": 9833,
    "channel_id": "UC5a8hc96KXJ62xak5vGYosQ",
    "nota": "15/11: canal novo do projeto rede (adicionar_canal.py), só pelo navegador",
-   "_obs": "15/11: conta do Kaggle (2037) — o poster abre pelo MESMO IP fixo (rnprmtfo-16)"
+   "_obs": "02/12: migrado de rnprmtfo-16 para IP gratis Webshare #1 (198.23.243.226, porta 18201 via proxy_tiktok.py) por ordem da dona",
+   "proxy_gratis_ip": 1
   },
   "dentrodascoisas3d": {
    "usar": true,
@@ -715,7 +716,7 @@
    "_obs": "17/11: canal SÓ DE 3D na conta emersonjosielmrx (perfil cofre 'contapessoal'). Sai pela CASA (um IP só, igual ao 99Freelas que usa o mesmo perfil). Não rodar junto com o robô do 99Freelas (mesmo Chrome)."
   },
   "fatochocante": {
-   "usar": false,
+   "usar": true,
    "nome": "Fato Chocante",
    "handle": "@fatochocante-v4g",
    "creds": [
@@ -726,7 +727,7 @@
    "perfil_existe": false,
    "porta": 9838,
    "channel_id": "UCmGAAoh6XRGs0Vz2S2hvARQ",
-   "nota": "18/11: canal novo (conta nova phikhanh141173). usar=false até a dona aprovar a 1ª postagem. Chrome = cofre 9838. Conta nova: captcha/confirmação = parar e avisar. | 25/11 22:30 dona aprovou ('sim'): usar=true. Conta nova: captcha/confirmação = parar e avisar. | 25/11 23:15: 1ª tentativa = 'perfil do navegador não está logado' -> usar=false de novo até a dona logar (python D:\\logins-google\\cofre.py logar phikhanh141173)."
+   "nota": "18/11: canal novo (conta nova phikhanh141173). usar=false até a dona aprovar a 1ª postagem. Chrome = cofre 9838. Conta nova: captcha/confirmação = parar e avisar. | 25/11 22:30 dona aprovou ('sim'): usar=true. Conta nova: captcha/confirmação = parar e avisar. | 25/11 23:15: 1ª tentativa = 'perfil do navegador não está logado' -> usar=false de novo até a dona logar (python D:\\logins-google\\cofre.py logar phikhanh141173). | 02/12 08:5x dona: 'sim, ligar' (cofre vivo 07:20) -> usar=true. Captcha/confirmação = parar e avisar."
   },
   "codigobilhao3d": {
    "usar": true,

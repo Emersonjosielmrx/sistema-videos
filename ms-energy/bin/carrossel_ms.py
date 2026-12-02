@@ -414,6 +414,20 @@ def _textos_alternativos(meta):
     return alts
 
 
+def _fechar_limpo(porta):
+    """02/12: fecha o Chrome pelo CDP (Browser.close grava os cookies no disco) antes do cofre.fechar."""
+    try:
+        import json as _json
+        import urllib.request as _ur
+        import websocket as _ws
+        url = _json.loads(_ur.urlopen(f"http://127.0.0.1:{porta}/json/version", timeout=5).read())["webSocketDebuggerUrl"]
+        c = _ws.create_connection(url, timeout=10)
+        c.send(_json.dumps({"id": 1, "method": "Browser.close"}))
+        c.close()
+    except Exception:  # noqa: BLE001
+        pass
+
+
 def reel_pelo_navegador(conta, mp4, legenda):
     """01/12: checkpoint na API (OAuthException 190) desde 20/11 — fallback pelo Chrome do cofre, igual Advance/Globo
     fazem desde 06/11. O instagram_cdp_poster.py aceita múltiplas imagens separadas por "|" (linha 242-243). Devolve True/False."""
@@ -426,9 +440,13 @@ def reel_pelo_navegador(conta, mp4, legenda):
                             "--video", str(mp4), "--caption", legenda, "--port", str(porta)], capture_output=True, text=True,
                            encoding="utf-8", errors="replace", timeout=600, creationflags=0x08000000)
         log("navegador: " + " | ".join(l.strip() for l in (r.stdout or "").splitlines()[-3:]))
-        return r.returncode == 0 and "POSTADO" in (r.stdout or "")
+        if "Logado: False" in (r.stdout or "") or "NAO LOGADO" in (r.stdout or ""):
+            # 02/12: navegador deslogado = checkpoint (main grava a pausa e avisa a dona na hora)
+            raise RuntimeError("checkpoint: navegador do cofre deslogado - logar ig_msenergycap de novo")
+        return r.returncode == 0 and ("POSTADO" in (r.stdout or "") or "provavel sucesso" in (r.stdout or ""))
     finally:
         if proc is not None:
+            _fechar_limpo(porta)
             try:
                 cofre.fechar(proc, None, f"ig_{conta}")
             except Exception:  # noqa: BLE001

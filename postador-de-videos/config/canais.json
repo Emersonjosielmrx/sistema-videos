@@ -441,7 +441,7 @@
       "nome": "Fato Chocante",
       "handle": "@fatochocante-v4g",
       "channel_id": "UCmGAAoh6XRGs0Vz2S2hvARQ",
-      "navegador": false,
+      "navegador": true,
       "idioma": "pt",
       "fuso": "America/Sao_Paulo",
       "nicho": "fatos",

@@ -412,10 +412,24 @@ def _logar(perfil, nome, porta_extra=None):
                     deixar_aberto = True
                     return "codigo"
                 time.sleep(2)
+            if not _sessao(ctx):
+                _passo(pg, perfil, nome, "5b_antes_confirmar")
+                try:
+                    _pgt = " ".join(pg.inner_text("body", timeout=3000).split())[:250]
+                    _pu0 = "fechado" if pop.is_closed() else pop.url[:150]
+                    mr.log(f"tiktok {perfil} no {nome}: antes_confirmar | pg={pg.url[:120]} | pop={_pu0} | pg_txt={_pgt}")
+                except Exception as _e0:  # noqa: BLE001
+                    mr.log(f"tiktok {perfil} no {nome}: antes_confirmar erro {type(_e0).__name__}")
             ok = _confirmar(ctx, pg, perfil, nome)
             if ok:
                 _ligar(perfil, nome)
                 return f"logado {ok}"
+            try:  # 02/12: onde o popup do Google parou (asusx/itau ficavam em "Processando seu pedido")
+                _pu = "fechado" if pop.is_closed() else pop.url[:200]
+                _pt = "" if pop.is_closed() else " ".join(pop.inner_text("body", timeout=3000).split())[:200]
+                mr.log(f"tiktok {perfil} no {nome}: nao_logou | popup={_pu} | texto={_pt} | pagina={pg.url[:120]}")
+            except Exception as _e:  # noqa: BLE001
+                mr.log(f"tiktok {perfil} no {nome}: nao_logou | popup ilegivel ({type(_e).__name__})")
             _print(pg, perfil, nome)
             _passo(pg, perfil, nome, "6_nao_logou")
             return "nao_logou"

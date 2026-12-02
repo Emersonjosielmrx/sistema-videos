@@ -570,9 +570,9 @@ def _proxy_pronto(n):
     import urllib.request
     try:
         pac = urllib.request.urlopen(f"http://127.0.0.1:18200/{int(n)}.pac", timeout=8).read().decode("utf-8", "replace")
-        if f"PROXY 127.0.0.1:{18200 + int(n)}" not in pac:
+        if f"PROXY 127.0.0.1:{(18200 + int(n) if int(n) < 10 else 18210 + int(n))}" not in pac:  # 02/12: IP 10 = 18220 (18210 e do proxy_celular)
             return False
-        socket.create_connection(("127.0.0.1", 18200 + int(n)), timeout=8).close()
+        socket.create_connection(("127.0.0.1", (18200 + int(n) if int(n) < 10 else 18210 + int(n))), timeout=8).close()
         return True
     except Exception:  # noqa: BLE001
         return False

@@ -203,6 +203,28 @@ def _proxy_da_conta_kaggle(email):
             "--force-webrtc-ip-handling-policy=disable_non_proxied_udp"]
 
 
+def _proxy_gratis_flags(e):
+    """02/12 (dona: 'youtube deve usar apenas ips gratis'): canal migrado usa IP fixo Webshare gratis (proxy_tiktok.py)."""
+    n = (e or {}).get("proxy_gratis_ip")
+    if not n:
+        return [], None
+    n = int(n)
+    import proxy_tiktok
+    if not proxy_tiktok.garantir():
+        raise Falha("erro", f"proxy_tiktok não subiu para IP grátis #{n} — não abro pela casa")
+    porta_px = proxy_tiktok.porta(n)
+    log(f"  {e.get('email') or ''}: YouTube pelo IP grátis Webshare #{n} (127.0.0.1:{porta_px})")
+    return [f"--proxy-server=http://127.0.0.1:{porta_px}", "--proxy-bypass-list=<-loopback>",
+            "--force-webrtc-ip-handling-policy=disable_non_proxied_udp"], porta_px
+
+
+def _garantir_chrome_com_proxy(cf, porta, porta_px):
+    if cf._cdp_vivo(porta):
+        alvo = f"--proxy-server=http://127.0.0.1:{porta_px}"
+        if not any(alvo in cmd for _, cmd in cf._chrome_da_porta(porta)):
+            cf._fechar_porta(porta)
+
+
 def abrir_conta(e, url="about:blank", visivel=False):
     """Abre (ou entra no já aberto) o Chrome da conta do canal pelo cofre; atualiza e['porta'] com a porta real.
     Conta fora do cofre: usa perfil/porta antigos do mapa."""
@@ -213,7 +235,11 @@ def abrir_conta(e, url="about:blank", visivel=False):
         return abrir_chrome(e["perfil"], e["porta"], url, visivel)
     if not Path(c["pasta"]).exists():
         raise Falha("morto", f"conta {email} sem login no cofre (python D:\\logins-google\\cofre.py logar {c['apelido']})")
-    extra = _proxy_da_conta_kaggle(email)  # 12/11: conta do Kaggle com canal sai SÓ pelo IP fixo dela (o mesmo do Kaggle)
+    extra, porta_px = _proxy_gratis_flags(e)
+    if porta_px:
+        _garantir_chrome_com_proxy(cf, c["porta"], porta_px)
+    else:
+        extra = _proxy_da_conta_kaggle(email)  # 12/11: conta do Kaggle com canal sai SÓ pelo IP fixo dela (o mesmo do Kaggle)
     porta, proc = cf.abrir(email, url, visivel, extra=extra)
     e["porta"], e["perfil"] = porta, c["pasta"]
     return proc
@@ -1281,7 +1307,14 @@ def logar(slug):
         print(f"slug '{slug}' não está no mapa (rode --montar-mapa)")
         return
     if e.get("email"):  # login novo vai para o cofre (D:/logins-google/cofre/perfis/<conta>), servindo a todos os projetos
-        _cofre().logar(e["email"])
+        extra, porta_px = _proxy_gratis_flags(e)
+        if porta_px:
+            cf = _cofre()
+            email, c = cf.conta(e["email"])
+            _garantir_chrome_com_proxy(cf, c["porta"], porta_px)
+            cf.abrir(email, "https://accounts.google.com", visivel=True, extra=extra)
+        else:
+            _cofre().logar(e["email"])
     else:
         abrir_chrome(e["perfil"], e["porta"], "https://accounts.google.com", visivel=True)
     print(f"Chrome aberto (conta {e.get('email')}). Entre na conta e depois")
@@ -1312,17 +1345,28 @@ def _subir_http(slug, e, a, alvo, maiores_18):
     # (ponte do IP fixo). Sem trava de desligar: é a regra do CLAUDE.md.
     # (14/11 23h30) O HTTP agora sai pela ponte do IP fixo (gemini-argo/youtube_http.Studio._entrar usa
     # cofre.saida_kaggle). Aqui só confere que a ponte sobe; sem ponte = Chrome (que também recusa sem ponte).
-    try:
-        if _conta_no_kaggle(e.get("email") or ""):
-            sys.path.append(r"D:\logins-google") if r"D:\logins-google" not in sys.path else None
-            import cofre as _cofre
-            if not _cofre.saida_kaggle(e.get("email") or ""):
-                _log_http(f"{slug}: conta do Kaggle sem ponte do IP fixo — não sobe por HTTP")
+    if e.get("proxy_gratis_ip"):
+        try:
+            import proxy_tiktok
+            if not proxy_tiktok.garantir():
+                _log_http(f"{slug}: proxy_tiktok não subiu para IP grátis — não sobe por HTTP")
                 return None
-            _log_http(f"{slug}: conta do Kaggle — HTTP pelo IP fixo dela")
-    except Exception as ex:  # noqa: BLE001 — na dúvida, não sobe por HTTP
-        _log_http(f"{slug}: conta do Kaggle, ponte falhou ({type(ex).__name__}) — não sobe por HTTP")
-        return None
+            _log_http(f"{slug}: YouTube HTTP pelo IP grátis Webshare #{int(e['proxy_gratis_ip'])}")
+        except Exception as ex:  # noqa: BLE001
+            _log_http(f"{slug}: IP grátis falhou ({type(ex).__name__}) — não sobe por HTTP")
+            return None
+    else:
+        try:
+            if _conta_no_kaggle(e.get("email") or ""):
+                sys.path.append(r"D:\logins-google") if r"D:\logins-google" not in sys.path else None
+                import cofre as _cofre
+                if not _cofre.saida_kaggle(e.get("email") or ""):
+                    _log_http(f"{slug}: conta do Kaggle sem ponte do IP fixo — não sobe por HTTP")
+                    return None
+                _log_http(f"{slug}: conta do Kaggle — HTTP pelo IP fixo dela")
+        except Exception as ex:  # noqa: BLE001 — na dúvida, não sobe por HTTP
+            _log_http(f"{slug}: conta do Kaggle, ponte falhou ({type(ex).__name__}) — não sobe por HTTP")
+            return None
     motivos = [n for n, v in (("sem horário", not alvo), ("ensaio", a.ensaio), ("maiores de 18", maiores_18),
                               (f"privacy={a.privacy}", a.privacy != "public"),
                               ("desligado no mapa", not mapa.get("postar_http", True)), ("sem_http", e.get("sem_http"))) if v]

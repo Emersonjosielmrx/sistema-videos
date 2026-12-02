@@ -1,0 +1,25 @@
+{
+ "conta": "fakenews.ia4",
+ "marca": "Fato ou Fake",
+ "capa": "O mel estraga com o tempo?",
+ "slides": [
+  {
+   "titulo": "Validade eterna",
+   "texto": "O mel puro encontrado em tumbas antigas ainda estava próprio para consumo, pois sua composição química dificulta a proliferação de bactérias e fungos."
+  },
+  {
+   "titulo": "Pouca água",
+   "texto": "A quantidade mínima de água presente no mel cria um ambiente extremamente seco, impedindo que micro-organismos sobrevivam por lá."
+  },
+  {
+   "titulo": "Acidez natural",
+   "texto": "O alto nível de acidez do mel atua como uma barreira protetora adicional, mantendo o alimento preservado por longos períodos."
+  },
+  {
+   "titulo": "Açúcares densos",
+   "texto": "A concentração elevada de açúcares retira a água de qualquer microrganismo que tente se instalar, garantindo sua durabilidade incomparável."
+  }
+ ],
+ "legenda": "Você sabia que o mel tem essa capacidade incrível de conservação? Conta aqui nos comentários se imaginava isso.",
+ "gerado_em": "2026-12-02T08:28:05"
+}

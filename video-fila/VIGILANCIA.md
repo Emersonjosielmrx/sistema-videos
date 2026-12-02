@@ -1,25 +1,24 @@
-# Vigilância 24 h — 2026-12-02T08:00:57
+# Vigilância 24 h — 2026-12-02T12:01:09
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (11)
-- MS Energy Facebook: sem sucesso há 9999 h (limite 36 h)
+## Alarmes desta volta (14)
+- facebook: mesmo erro 10x em 6 h
+- facebook: mesmo erro 6x em 6 h
+- facebook: mesmo erro 6x em 6 h
+- Longos no YouTube: sem sucesso há 39 h (limite 36 h)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
-- celulares: mesmo erro 4x em 6 h
+- celulares: mesmo erro 5x em 6 h
+- celulares: 6 vídeos esperando conferência da troca da @
 - celulares: 3 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 02 06:10)
-- [ronda] TAREFAS COM ERRO: FacebookPaginas (0x1, 01 23:20)
 - [ronda] TAREFAS COM ERRO: LogarColab (0x41306, 30 16:15)
 - [ronda] TAREFAS COM ERRO: LongoHibrido_Noite (0xFFFFFFFF, 01 03:16)
 - [ronda] TAREFAS COM ERRO: PararQR_G20_tmp (0x1, 30 23:59)
-- [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
+- [ronda] TAREFAS COM ERRO: ShortsNoASUSX (0x1, 02 11:16)
 - [ronda] asusx: !! servicos falhos: bluetooth.service testes-mint.service
 
-## Casos abertos (110)
-- [duplicado] Carrossel MS Energy: sem sucesso há 97 h (limite 60 h) (-)
-- [duplicado] canal gamenoturno com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
-- [duplicado] canal mundoquenaoexiste com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
-- [duplicado] canal esportenoturno com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
+## Casos abertos (107)
 - [duplicado] tiktok: 0 posts até 00:50, normal ~12 (-)
 - [duplicado] Longos no YouTube: sem sucesso há 48 h (limite 36 h) (-)
 - [duplicado] Rede: reagendar pro horário nobre: sem sucesso há 36 h (limite 30 h) (-)
@@ -126,11 +125,9 @@
 - [consertar] Facebook Esporte Noturno: 0 Reels hoje (-)
 - [consertar] Facebook Inovare Manhwa BR: 0 Reels hoje (-)
 - [consertar] MS Energy Facebook: sem sucesso há 9999 h (limite 36 h) (-)
+- [consertar] Longos no YouTube: sem sucesso há 36 h (limite 36 h) (-)
 
 ## Últimos fechados
-- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): AbrirQuang_tmp — - / -
-- [falso] [ronda] sti: [sti] !! FORA — - / -
-- [falso] facebook: mesmo erro 6x em 6 h — - / -
 - [falso] [ronda] TAREFAS COM ERRO: LogarColab (0x41306, 30 16:15) — - / -
 - [falso] [ronda] FACEBOOK: !! travas mortas: fb_postando_mundosolar1995.lock — - / -
 - [falso] [ronda] TAREFAS COM ERRO: LogarColab (0x41306, 30 16:15) — - / -
@@ -143,6 +140,9 @@
 - [falso] Instagram (contas de vídeo): sem sucesso há 9999 h (limite 14 h) — - / -
 - [falso] facebook: mesmo erro 6x em 6 h — - / -
 - [falso] [ronda] TAREFAS COM ERRO: LogarColab (0x41306, 30 16:15) — - / -
+- [falso] facebook: mesmo erro 6x em 6 h — - / -
+- [falso] [ronda] TAREFAS COM ERRO: LogarColab (0x41306, 30 16:15) — - / -
+- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): CelularesProxyPonte — - / -
 
 ## Placar dos consertadores
 - **gemini-4-argon**: 52 casos, nota 6% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/23 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/2 (voltou 0), sem-sucesso-longos: 0/2 (voltou 0), sem-sucesso-msenergy: 0/3 (voltou 0), postagem-celulares: 0/2 (voltou 0), ronda-tarefa: 0/6 (voltou 0), ronda-producao-de-video: 0/1 (voltou 0), sem-sucesso-cortes: 0/1 (voltou 0)

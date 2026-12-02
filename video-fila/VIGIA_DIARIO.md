@@ -770,3 +770,8 @@ et::ERR_TIMED_OUT / ERR_TUNNEL_CONNECTION_FAILED), enquanto o postador geral con
 - Causa provável: Pequena lentidão ou bloqueio transitório no loop de checagem do alimentador do recap longo.
 - CONSERTO PROPOSTO: nenhum (alimentador já reiniciado e operando normalmente; modo só aviso ativo).
 - Estado: NADA A FAZER
+## 20261202_1015 � Recap longo pausado por falta de contas livres/verificadas (401 / 7 de 7 GPUs) e rotinas do parceiro normais
+- Motivo / O que achei (trecho de log): `anime_health_monitor.log` indica que o recap longo est� pausado devido � falta de contas livres/verificadas (401 / 7 de 7 GPUs sem conta), enquanto `capar_shorts.log` e `parceiro_postar.log` operam normalmente (com aviso intermitente de proxy do Groq).
+- Causa prov�vel: Limite de cota di�ria do YouTube nas contas associadas �s GPUs / excedimento de requisi��es nas contas ativas (erro 401).
+- CONSERTO PROPOSTO: Nenhum (Modo s� aviso ativo; o sistema aguarda a reavalia��o de cota e o reabastecimento manual das contas pela dona, conforme rotina padr�o).
+- Estado: NADA A FAZER

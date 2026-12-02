@@ -2042,3 +2042,7 @@
 - 2026-12-02 00:32 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): Instagram (contas de vídeo): sem sucesso há 9999 h (limite 14 h) EVIDÊNCIA: D:\po → [20261202_001057_26dd.md](20261202_001057_26dd.md)
 - 2026-12-02 03:52 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): facebook: mesmo erro 6x em 6 h EVIDÊNCIA: logs\facebook_20261202.log: upload não  → [20261202_035100_edc1.md](20261202_035100_edc1.md)
 - 2026-12-02 03:56 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: LogarColab (0x41306, 30 16:15) EVIDÊNCIA: Achado pela R → [20261202_035100_e385.md](20261202_035100_e385.md)
+- 2026-12-02 09:03 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): Longos no YouTube: sem sucesso há 36 h (limite 36 h) EVIDÊNCIA: D:\recapd-ambient → [20261202_090045_9d0d.md](20261202_090045_9d0d.md)
+- 2026-12-02 09:53 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: LogarColab (0x41306, 30 16:15) EVIDÊNCIA: Achado pela R → [20261202_095056_a01d.md](20261202_095056_a01d.md)
+- 2026-12-02 09:56 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): facebook: mesmo erro 6x em 6 h EVIDÊNCIA: logs\facebook_20261202.log: upload não  → [20261202_095056_1de0.md](20261202_095056_1de0.md)
+- 2026-12-02 10:35 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): Celul → [20261202_103101_331c.md](20261202_103101_331c.md)

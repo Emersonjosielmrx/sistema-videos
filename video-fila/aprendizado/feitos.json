@@ -4448,5 +4448,10 @@
   "em": "2026-12-01T19:59:12",
   "achados": 3,
   "erros": ""
+ },
+ "_mF9yERJv5c_Demon_Boy_is_Sent_to_Earth_To_Find_Allie": {
+  "em": "2026-12-02T11:17:23",
+  "achados": 3,
+  "erros": "claude-sonnet: HTTPError HTTP Error 503: Service Unavailable"
  }
 }

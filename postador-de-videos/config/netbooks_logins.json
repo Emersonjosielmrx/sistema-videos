@@ -620,10 +620,12 @@
       "youtube": false
     },
     "itau": {
-      "google": true
+      "google": true,
+      "tiktok": true
     },
     "asusx": {
-      "google": true
+      "google": true,
+      "tiktok": true
     }
   },
   "inovaremanhwabr": {
@@ -1023,7 +1025,8 @@
       "tiktok": true
     },
     "asusx": {
-      "google": true
+      "google": true,
+      "tiktok": true
     },
     "itau": {
       "google": true
@@ -1306,7 +1309,8 @@
     },
     "asusx": {
       "google": true,
-      "youtube": true
+      "youtube": true,
+      "tiktok": true
     },
     "itau": {
       "google": true,
@@ -1353,7 +1357,8 @@
       "tiktok": true
     },
     "asusx": {
-      "google": true
+      "google": true,
+      "tiktok": true
     },
     "itau": {
       "google": true
@@ -1398,7 +1403,8 @@
       "google": true
     },
     "asusx": {
-      "google": true
+      "google": true,
+      "tiktok": true
     }
   },
   "murilodoctor192": {
@@ -1636,7 +1642,8 @@
       "tiktok": true
     },
     "asusx": {
-      "google": true
+      "google": true,
+      "tiktok": true
     },
     "itau": {
       "google": true
@@ -2261,7 +2268,8 @@
       "tiktok": true
     },
     "asusx": {
-      "google": true
+      "google": true,
+      "tiktok": true
     },
     "itau": {
       "google": true
@@ -2296,7 +2304,8 @@
     },
     "asusx": {
       "google": true,
-      "youtube": true
+      "youtube": true,
+      "tiktok": true
     },
     "itau": {
       "google": true,
@@ -2531,7 +2540,8 @@
       "tiktok": true
     },
     "itau": {
-      "google": true
+      "google": true,
+      "tiktok": true
     }
   },
   "ig__lucrocomia_": {

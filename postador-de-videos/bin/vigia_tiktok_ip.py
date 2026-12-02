@@ -78,6 +78,9 @@ def main(ensaio=False):
     linhas, quedas = [], []
     for conta, ip in boas.items():
         cofre = (contas.get(conta) or {}).get("cofre")
+        if (contas.get(conta) or {}).get("sem_proxy"):  # 02/12: posta por casa, nao usa o IP Webshare
+            linhas.append(f"IP {ip:2d} {conta}: sem_proxy (posta por casa) - queda dela nao vem do IP, nao julga")
+            continue
         if conta not in est["base"]:  # linha de base: média dos DIAS_BASE dias antes de virar compartilhado
             gs = [g for g in (ganho(conta, INICIO - timedelta(days=i), cofre) for i in range(1, DIAS_BASE + 1)) if g is not None]
             est["base"][conta] = round(sum(gs) / len(gs), 1) if gs else None

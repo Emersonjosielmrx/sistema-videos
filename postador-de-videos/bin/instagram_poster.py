@@ -233,6 +233,12 @@ def postar_reel(conta, video_url, caption="", share_to_feed=True, thumb_offset=N
         "creation_id": container_id,
         "access_token": token,
     })
+    if "error" in pub_resp and pub_resp.get("status") == 0:
+        # 02/12: a resposta do publish caiu (rede) — confere se o Reel saiu, para não repostar o mesmo vídeo
+        time.sleep(10)
+        st = graph_get(container_id, {"fields": "status_code", "access_token": token})
+        if st.get("status_code") == "PUBLISHED":
+            return True, f"publicado (confirmado pelo container)! media_id=container_{container_id}"
     if "error" in pub_resp:
         err = pub_resp["error"]
         if isinstance(err, dict):

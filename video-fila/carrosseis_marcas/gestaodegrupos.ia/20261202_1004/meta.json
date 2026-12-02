@@ -1,0 +1,25 @@
+{
+ "conta": "gestaodegrupos.ia",
+ "marca": "Gestão de Grupos IA",
+ "capa": "Como manter seu grupo sempre organizado?",
+ "slides": [
+  {
+   "titulo": "Mensagens acumuladas sem resposta",
+   "texto": "Novos membros entram sem orientação e dúvidas comuns se perdem no fluxo de mensagens, sobrecarregando quem cuida da comunidade todos os dias."
+  },
+  {
+   "titulo": "Moderação e boas-vindas automáticas",
+   "texto": "Receba novos participantes na hora com instruções claras e mantenha as regras ativas sem precisar monitorar a tela a todo instante."
+  },
+  {
+   "titulo": "Resumos claros e organizados",
+   "texto": "Acompanhe os principais tópicos conversados com atas objetivas e resumos de links, facilitando o entendimento sem precisar ler centenas de mensagens."
+  },
+  {
+   "titulo": "Assistente presente apenas quando chamado",
+   "texto": "Um assistente inteligente que responde dúvidas pontuais sob demanda com instruções personalizadas, deixando a conversa dos membros fluir com naturalidade."
+  }
+ ],
+ "legenda": "Cuidar de grupos ativos no dia a dia exige atenção constante para não perder conversas importantes.\nA automação certa ajuda a acolher membros, resumir conversas e manter tudo em ordem.\nSalve este post para estruturar a organização da sua comunidade.",
+ "gerado_em": "2026-12-02T10:15:47"
+}

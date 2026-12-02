@@ -332,6 +332,20 @@ def postar_instagram(video_path, caption):
     return False, output.strip()[-200:] if output else f"exit={r.returncode}"
 
 
+def _fechar_limpo(porta):
+    """02/12: fecha o Chrome pelo CDP (Browser.close grava os cookies no disco) antes do cofre.fechar."""
+    try:
+        import json as _json
+        import urllib.request as _ur
+        import websocket as _ws
+        url = _json.loads(_ur.urlopen(f"http://127.0.0.1:{porta}/json/version", timeout=5).read())["webSocketDebuggerUrl"]
+        c = _ws.create_connection(url, timeout=10)
+        c.send(_json.dumps({"id": 1, "method": "Browser.close"}))
+        c.close()
+    except Exception:  # noqa: BLE001
+        pass
+
+
 def _reel_pelo_navegador(video_path, caption):
     """01/12: fallback pelo Chrome do cofre quando o token da API cai em checkpoint/190."""
     import subprocess
@@ -347,11 +361,14 @@ def _reel_pelo_navegador(video_path, caption):
         )
         out = (r.stdout or "") + (r.stderr or "")
         resumo = " | ".join(l.strip() for l in out.splitlines()[-3:])
-        if r.returncode == 0 and "POSTADO" in out:
+        if r.returncode == 0 and ("POSTADO" in out or "provavel sucesso" in out):
             return True, f"publicado via navegador ({resumo})"
+        if "Logado: False" in out or "NAO LOGADO" in out:
+            return False, "DESLOGADO: navegador do cofre sem login (ig_msenergycap)"
         return False, f"navegador falhou: {resumo[-200:]}"
     finally:
         if proc is not None:
+            _fechar_limpo(porta)
             try:
                 cofre.fechar(proc, None, f"ig_{INSTA_CONTA}")
             except Exception:  # noqa: BLE001
@@ -646,6 +663,11 @@ def main():
                 if "too many actions" in msg.lower():
                     print("  ⚠ Rate limit de feed — pulando feeds restantes nesta rodada")
                     fazer_insta_feed_ok = False
+                if msg.startswith("DESLOGADO"):
+                    # 02/12: deslogado = para a fila (antes tentava video atras de video por ~1 h)
+                    print("  ! Instagram deslogado - paro o Instagram nesta rodada", flush=True)
+                    fazer_insta_feed_ok = False
+                    fazer_insta_stories_ok = False
 
         # Instagram Stories
         if fazer_insta and fazer_insta_stories_ok and not pular_stories_nav and not log[nome].get("stories"):
@@ -660,8 +682,9 @@ def main():
             else:
                 print(f"ERRO — {msg[:120]}")
                 total["erros"] += 1
-                if "too many actions" in msg.lower():
-                    print("  ⚠ Rate limit de stories — pulando stories restantes nesta rodada")
+                if "too many actions" in msg.lower() or "ig_user_id" in msg:
+                    # 02/12: "ig_user_id" = token da API morto -> nao insiste nos outros videos
+                    print("  ⚠ Stories indisponivel — pulando stories restantes nesta rodada")
                     fazer_insta_stories_ok = False
 
         # Facebook
