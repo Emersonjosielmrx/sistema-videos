@@ -160,7 +160,7 @@ def main():
     if not vivo:
         contas_disp = set()
         cands_atras = [k for k in atrasadas if k in seguidas]
-        cands_atras.sort(key=lambda k: (P.hoje_na_pagina(reg, k), k))
+        cands_atras.sort(key=lambda k: (P.hoje_na_pagina(reg, k), sum(1 for q in (reg.get("erros", {}).get(k) or {}) if q.startswith(hoje)), k))
         for k in cands_atras:
             conta_k = cfg["paginas"][k].get("conta")
             if conta_k in contas_disp:

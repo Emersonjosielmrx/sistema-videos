@@ -47,11 +47,22 @@ def log(msg):
         f.write(line + "\n")
 
 
-def conta_ok(conta):
+def conta_estado(conta):
+    """'ok' | 'rede' (timeout/erro de rede) | 'invalido' (sem credencial ou token recusado pela API)."""
+    if not conta:
+        return "invalido"
     tok = (conta.get("data") or {}).get("accessToken") or ""
     r = ig.graph_get("me" if tok.startswith("IGAA") else str(conta["data"].get("instagramBusinessAccountId")),
                      {"fields": "username", "access_token": tok})
-    return isinstance(r, dict) and bool(r.get("username"))
+    if isinstance(r, dict) and r.get("username"):
+        return "ok"
+    if isinstance(r, dict) and r.get("status") == 0:
+        return "rede"
+    return "invalido"
+
+
+def conta_ok(conta):
+    return conta_estado(conta) == "ok"
 
 
 def cofre_logado(nome):
@@ -440,14 +451,19 @@ def main():
         conta = creds.get(nome)
         # 23/10 (revisão): conta logada só nos notebooks ("maquina") também posta pelo navegador
         navegador = bool(r.get("cofre") or r.get("maquina"))
-        if not navegador and (not conta or not conta_ok(conta)) and cofre_logado(nome):
-            log(f"{nome}: token da API vencido — posto pelo navegador (perfil {cofre_logado(nome)} logado)")
-            r = {**r, "cofre": cofre_logado(nome)}
-            navegador = True
-        if not navegador and (not conta or not conta_ok(conta)):
-            log(f"{nome}: login do Instagram vencido ou credencial ausente - pulada")
-            paradas[nome] = "login do Instagram vencido ou credencial ausente (renovar a credencial no n8n)"
-            continue
+        if not navegador:
+            est_api = conta_estado(conta)
+            if est_api == "rede":
+                log(f"{nome}: rede/API do Instagram indisponível agora — fica para a próxima rodada")
+                continue
+            if est_api != "ok" and cofre_logado(nome):
+                log(f"{nome}: token da API vencido — posto pelo navegador (perfil {cofre_logado(nome)} logado)")
+                r = {**r, "cofre": cofre_logado(nome)}
+                navegador = True
+            elif est_api != "ok":
+                log(f"{nome}: login do Instagram vencido ou credencial ausente - pulada")
+                paradas[nome] = "login do Instagram vencido ou credencial ausente (renovar a credencial no n8n)"
+                continue
         while resta and fila:
             v = fila.pop(0)
             try:

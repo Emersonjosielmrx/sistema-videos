@@ -4308,5 +4308,15 @@
   "descricao": "Card de pergunta com borda vermelha e sombra no estilo 'pergunta de seguidor'",
   "origem": "aplicado pela sessão: Card flutuante com borda vermelha e sombra no estilo pergunta de seguidor/cliente na Cena 0",
   "em": "2026-12-01T17:02:03"
+ },
+ {
+  "descricao": "Close-up com bokeh suave de luzes/chamas desfocadas na lateral",
+  "origem": "aplicado pela sessão: Overlay de luzes/bokeh de sol nas cenas de energia solar",
+  "em": "2026-12-02T01:17:40"
+ },
+ {
+  "descricao": "Alternância rápida entre câmera subjetiva (POV) de fuga noturna e closes dramáticos de personagens com olhos marcantes e texturas cinematográficas de alta qualidade em Unreal Engine 5",
+  "origem": "reprovado pela sessão: anuncio solar comercial",
+  "em": "2026-12-02T01:20:13"
  }
 ]

@@ -7525,5 +7525,38 @@
    "cenareact": 2.0,
    "animenoturno": 0.0
   }
+ },
+ "veo:humor_de_ia_20261201_235908": {
+  "canais": "3314229756",
+  "notas": {
+   "fiodameada": 4.0,
+   "fatochocante": 3.0,
+   "cenareact": 2.0,
+   "historiasemframes": 1.0,
+   "animenoturno": 0.0,
+   "inovaremanhwabr": 0.0
+  }
+ },
+ "veo:transformacao_20261201_232638": {
+  "canais": "3314229756",
+  "notas": {
+   "fatochocante": 3.0,
+   "fiodameada": 2.0,
+   "historiasemframes": 1.0,
+   "cenareact": 1.0,
+   "animenoturno": 0.0,
+   "inovaremanhwabr": 0.0
+  }
+ },
+ "veo:motivacao_ia_20261201_231010": {
+  "canais": "3314229756",
+  "notas": {
+   "historiasemframes": 5.0,
+   "assistiainvestimentos": 4.0,
+   "bilionarionoturno": 3.0,
+   "empresariointeligenteia": 3.0,
+   "vendasqueescalam": 2.0,
+   "clinicalucrativaia": 2.0
+  }
  }
 }

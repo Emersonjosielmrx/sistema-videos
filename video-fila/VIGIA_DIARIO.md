@@ -740,3 +740,8 @@ et::ERR_TIMED_OUT / ERR_TUNNEL_CONNECTION_FAILED), enquanto o postador geral con
 - Causa provável: PC2 desligado ou com daemon inativo, aliado a intermitência temporária de rede/proxy nas requisições do postador e do monitor.
 - CONSERTO PROPOSTO: nenhum (falha transiente de rede combinada com PC2 offline que exige verificação física/manual do segundo computador).
 - Estado: NADA A FAZER
+## 20261202_0256 — recap longo: alimentador/PC2 pendente e avisos de worker
+- Motivo / O que achei (trecho de log): nime_health_monitor.log e limentar_pc2.log indicam verificações contínuas do alimentador e que o worker do PC2 não responde (100.125.7.77:8772 / 192.168.18.7:8771). O Wise Memory Optimizer (PID 6340) está ativo e rodando.
+- Causa provável: PC2 desligado ou daemon de renderização/alimentação inacessível na rede local/Tailscale.
+- CONSERTO PROPOSTO: nenhum (Modo só aviso ativo — o vigia não pode religar PCs remotos, alterar configurações nem interferir na infraestrutura).
+- Estado: NADA A FAZER

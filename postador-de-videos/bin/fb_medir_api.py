@@ -49,6 +49,10 @@ def medir(so=()):
                             timeout=30).json()
                 lst = s.get(f"{A.G}/{p['asset_id']}/video_reels", params={"fields": "id", "limit": 100,
                                                                              "access_token": tok}, timeout=30).json()
+                if "error" in pag or "error" in lst:
+                    err = pag.get("error") or lst.get("error") or {}
+                    print(f"[{p['nome']}] API erro: {err.get('code')}/{err.get('error_subcode')}: {str(err.get('message', err))[:100]}", flush=True)
+                    continue
                 reels, fontes = [], set()
                 for v in lst.get("data", []):
                     n, f = _views_reel(s, v["id"], tok)

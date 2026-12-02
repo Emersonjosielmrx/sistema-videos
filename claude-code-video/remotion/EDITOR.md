@@ -173,8 +173,7 @@ verde genérico de balão). Português do Brasil sem erro.
    Pegue pelo menos 1 quadro no meio de cada cena + o cartão final (frames = segundos*30).
    MOVIMENTO: de cada cena gere também um quadro a 20% e outro a 80% dela e compare os dois. Se estão quase iguais,
    a cena está PARADA (o sistema mede isso depois: menos de 4% de mudança reprova). Cartão final incluído.
-4. Corrija o que um editor exigente reprovaria: texto cortado/ilegível, coisa sobreposta quebrada, área vazia sem
-   graça, animação que não bate com a fala, erro de português, elemento fora da zona segura.
+4. Corrija o que um editor exigente reprovaria: cena parada ou estagnada com menos de 5% de variação visual entre 20% e 80% (obrigatório: aplique push-in dinâmico de câmera/container cobrindo a cena com scale 1.0 → >= 1.14 ou pan >= 45 px durante toda a sustentação dos cards e imagens), texto cortado/ilegível, coisa sobreposta quebrada, área vazia sem graça, animação que não bate com a fala, erro de português, elemento fora da zona segura.
 5. Repita até ficar no nível de agência (no máximo 4 rodadas de quadros).
 NÃO renderize o vídeo inteiro (o sistema faz isso depois). Se o `still` der erro de compilação, conserte e tente de
 novo.

@@ -127,6 +127,15 @@ def _base_url(token):
     return GRAPH_FB_URL
 
 
+def _http_err(e):
+    body = e.read().decode("utf-8", "replace")
+    try:
+        err = json.loads(body) if body.startswith("{") else body
+    except ValueError:
+        err = body
+    return {"error": err, "status": e.code}
+
+
 def graph_post(path, params, method="POST"):
     """Faz requisição à Graph API (detecta IG vs FB pelo token)."""
     base = _base_url(params.get("access_token", ""))
@@ -137,8 +146,9 @@ def graph_post(path, params, method="POST"):
         with urllib.request.urlopen(req, timeout=30) as resp:
             return json.loads(resp.read().decode())
     except urllib.error.HTTPError as e:
-        body = e.read().decode()
-        return {"error": json.loads(body) if body.startswith("{") else body, "status": e.code}
+        return _http_err(e)
+    except (urllib.error.URLError, TimeoutError, OSError) as e:
+        return {"error": str(e), "status": 0}
 
 
 def graph_get(path, params):
@@ -147,12 +157,18 @@ def graph_get(path, params):
     qs = urllib.parse.urlencode(params)
     url = f"{base}/{path}?{qs}"
     req = urllib.request.Request(url)
-    try:
-        with urllib.request.urlopen(req, timeout=30) as resp:
-            return json.loads(resp.read().decode())
-    except urllib.error.HTTPError as e:
-        body = e.read().decode()
-        return {"error": json.loads(body) if body.startswith("{") else body, "status": e.code}
+    last_err = None
+    for tent in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                return json.loads(resp.read().decode())
+        except urllib.error.HTTPError as e:
+            return _http_err(e)
+        except (urllib.error.URLError, TimeoutError, OSError) as e:
+            last_err = e
+            if tent < 2:
+                time.sleep(3)
+    return {"error": str(last_err), "status": 0}
 
 
 def postar_reel(conta, video_url, caption="", share_to_feed=True, thumb_offset=None, publicar=True):

@@ -1,8 +1,8 @@
-# Regras aprendidas — CORTES (atualizado 01/12 23:19; a sessão da linha aplica no pipeline)
-1. Posicionar legendas e textos estritamente na zona segura vertical (y 150-1580), com margem lateral mínima de 60px e respiro de pelo menos 20px acima de y=1580.
-2. Garantir gancho inicial magnético forte nos primeiros 1.5-2s com pergunta chocante, curiosidade ou destaque visual de alto impacto introduzindo o conflito principal.
-3. Manter movimento visual ativo acima de 40% por cena com zoom dinâmico contínuo (ken burns), pan, jump cuts, transições frequentes a cada ~5 segundos ou b-rolls.
-4. Sincronizar perfeitamente cada palavra exibida com a narração em 1ª pessoa do protagonista, ajustando timing, espaçamento e agrupamento natural sem sobreposição.
+# Regras aprendidas — CORTES (atualizado 02/12 03:17; a sessão da linha aplica no pipeline)
+1. Posicionar legendas, tarjas e elementos estritamente na zona segura vertical (y 150-1580), com margem lateral mínima de 60px e respiro de 20px acima de y=1580.
+2. Garantir gancho inicial magnético forte nos primeiros 1.5-2s com pergunta chocante, curiosidade ou destaque visual de alto impacto.
+3. Manter movimento visual ativo acima de 25% por cena com zoom dinâmico contínuo (ken burns), pan, jump cuts ou b-rolls dinâmicos a cada ~5 segundos.
+4. Sincronizar perfeitamente cada palavra exibida com a narração em 1ª pessoa do protagonista, ajustando timing e espaçamento sem sobreposição.
 5. Remover textos estáticos redundantes, tarjas poluídas, caixas de alerta iniciais cortadas, elementos borrados, resíduos gráficos e pixels corrompidos.
 6. Garantir limpeza completa de resíduos visuais e falhas em tarjas brancas ou fundos, cobrindo legendas nativas integralmente sem invadir rostos ou y<150.
 7. Garantir alinhamento rigoroso e altura ideal de tarjas e legendas, cobrindo integralmente legendas residuais sem cortar partes da cabeça ou queixo.
@@ -21,6 +21,6 @@
 20. Elevar os elementos de chamada para ação (Subscribe/Follow) para a zona segura acima de y=1500, longe dos botões nativos de Reels e TikTok.
 21. Garantir revisão rigorosa de ortografia, gramática correta e grafia coesa em todas as palavras e tarjas, evitando aglutinação e números por letras.
 22. Garantir renderização limpa do texto palavra-a-palavra sem truncamentos, sílabas cortadas ou fontes menores que 32px.
-23. Evitar hifenização desnecessária em nomes compostos ou exibi-los sem hífens excessivos para não quebrar a leitura natural palavra-a-palavra.
-24. Posicionar legendas e palavras de forma dinâmica na zona segura inferior e evitar obstruir os olhos, testa, nariz ou boca dos personagens.
-25. Garantir alta variação visual, destaque cromático em palavras-chave finais e espaçamento adequado entre tarjas e legendas para evitar sobreposição.
+23. Garantir fundo escuro/sólido ou contorno de alto contraste em legendas sobrepostas a grades, fundos complexos ou marcas d'água da fonte para evitar poluição visual.
+24. Posicionar legendas e elementos gráficos em áreas limpas da tela, evitando cobrir rostos, olhos, logos fixos ou elementos interativos essenciais.
+25. Garantir alta variação visual, destaque cromático em palavras-chave finais e espaçamento adequado entre tarjas e legendas para evitar sobreposição e conflito com textos originais da fonte.

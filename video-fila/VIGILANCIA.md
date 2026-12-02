@@ -1,34 +1,23 @@
-# Vigilância 24 h — 2026-12-01T23:50:45
+# Vigilância 24 h — 2026-12-02T04:01:05
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (21)
-- facebook: mesmo erro 9x em 6 h
+## Alarmes desta volta (13)
+- facebook: mesmo erro 10x em 6 h
 - facebook: mesmo erro 6x em 6 h
 - facebook: mesmo erro 6x em 6 h
-- Facebook Anime Noturno: 0 Reels hoje
-- Facebook Assist-IA Investimentos: 0 Reels hoje
-- Facebook Curiosidades Noturnas: 0 Reels hoje
-- Facebook Dorama Noturno: 0 Reels hoje
-- Facebook Filme Noturno: 0 Reels hoje
-- Facebook Esporte Noturno: 0 Reels hoje
-- Facebook Cartucho React: 0 Reels hoje
-- Facebook Inovare Manhwa BR: 0 Reels hoje
-- Facebook Tech Noturno: 0 Reels hoje
 - MS Energy Facebook: sem sucesso há 9999 h (limite 36 h)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
-- celulares: mesmo erro 17x em 6 h
+- celulares: mesmo erro 9x em 6 h
+- celulares: 3 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: FacebookPaginas (0x1, 01 23:20)
 - [ronda] TAREFAS COM ERRO: LogarColab (0x41306, 30 16:15)
 - [ronda] TAREFAS COM ERRO: LongoHibrido_Noite (0xFFFFFFFF, 01 03:16)
 - [ronda] TAREFAS COM ERRO: PararQR_G20_tmp (0x1, 30 23:59)
-- [ronda] FACEBOOK: !! travas mortas: fb_postando_mundosolar1995.lock
+- [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 - [ronda] asusx: !! servicos falhos: bluetooth.service testes-mint.service
 
-## Casos abertos (116)
-- [duplicado] canal cartuchoreact com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
-- [duplicado] canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
-- [duplicado] canal bichonoturno com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
+## Casos abertos (110)
 - [duplicado] Carrossel MS Energy: sem sucesso há 97 h (limite 60 h) (-)
 - [duplicado] canal gamenoturno com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
 - [duplicado] canal mundoquenaoexiste com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
@@ -58,20 +47,17 @@
 - [duplicado] canal cartuchoreact com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
 - [duplicado] canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
 - [revisar] canal bichonoturno com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (gemini-4-argon)
-- [consertar] Carrossel MS Energy: sem sucesso há 109 h (limite 60 h) (gemini/gemini-4-hydrogen)
-- [consertar] canal mundoquenaoexiste com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (gemini/gemini-4-hydrogen)
 - [revisar] _parceiro_20261125.log: mesmo erro 5x (gemini-4-argon)
-- [consertar] celulares: 2 celulares fora do adb (gemini/gemini-4-hydrogen)
-- [consertar] canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (gemini/gemini-4-hydrogen)
+- [consertar] celulares: 2 celulares fora do adb (gemini-4-argon)
+- [consertar] canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (gemini-4-argon)
 - [revisar] [ronda] TAREFAS COM ERRO: DriveChaveRenovar (0x1, 26 04:20) (gemini-4-argon)
-- [consertar] [ronda] TAREFAS COM ERRO: ColetarViewsLongos (0x41306, 26 13:11) (gemini/gemini-4-hydrogen)
-- [consertar] [ronda] TAREFAS COM ERRO: VigiaVideos (0x1, 26 13:15) (gemini/gemini-4-hydrogen)
-- [consertar] [ronda] TAREFAS COM ERRO: ComentariosProducao (0x1, 26 12:52) (gemini/gemini-4-hydrogen)
-- [consertar] [ronda] PRODUCAO DE VIDEO: !! QUARENTENA EM USO (voltar com quarentena.py --voltar): D:\trader_binance\trader_binance\deploy\exportar_historico.py (gemini/gemini-4-hydrogen)
-- [consertar] Shorts no PC2: sem sucesso há 24 h (limite 24 h) (gemini/gemini-4-hydrogen)
-- [consertar] [ronda] TAREFAS COM ERRO: ComentariosProducao (0x8007042B, 26 16:52) (gemini/gemini-4-hydrogen)
-- [consertar] [ronda] TAREFAS COM ERRO: DriveChaveConferir (0x41306, 26 17:54) (gemini/gemini-4-hydrogen)
-- [consertar] [ronda] TAREFAS COM ERRO: ManhwaReact-Rede (0x8007042B, 26 17:17) (gemini/gemini-4-hydrogen)
+- [consertar] [ronda] TAREFAS COM ERRO: ColetarViewsLongos (0x41306, 26 13:11) (gemini-4-argon)
+- [consertar] [ronda] TAREFAS COM ERRO: VigiaVideos (0x1, 26 13:15) (gemini-4-argon)
+- [consertar] [ronda] PRODUCAO DE VIDEO: !! QUARENTENA EM USO (voltar com quarentena.py --voltar): D:\trader_binance\trader_binance\deploy\exportar_historico.py (gemini-4-argon)
+- [consertar] Shorts no PC2: sem sucesso há 24 h (limite 24 h) (gemini-4-argon)
+- [consertar] [ronda] TAREFAS COM ERRO: ComentariosProducao (0x8007042B, 26 16:52) (gemini-4-argon)
+- [consertar] [ronda] TAREFAS COM ERRO: DriveChaveConferir (0x41306, 26 17:54) (gemini-4-argon)
+- [consertar] [ronda] TAREFAS COM ERRO: ManhwaReact-Rede (0x8007042B, 26 17:17) (gemini-4-argon)
 - [consertar] [ronda] TAREFAS COM ERRO: MSEnergy_PostarInsta (0x1, 26 16:40) (-)
 - [consertar] [ronda] TAREFAS COM ERRO: SalvarGithub (0xFFFFFFFF, 26 16:00) (-)
 - [consertar] [ronda] TAREFAS COM ERRO: Solares_Estoque (0x8007042B, 26 17:16) (-)
@@ -144,13 +130,6 @@
 - [consertar] MS Energy Facebook: sem sucesso há 9999 h (limite 36 h) (-)
 
 ## Últimos fechados
-- [falso] TikTok: sem sucesso há 9999 h (limite 8 h) — - / -
-- [falso] [ronda] TAREFAS COM ERRO: PlantaoTelegram (0x1, 01 03:19) — - / -
-- [falso] facebook: mesmo erro 6x em 6 h — - / -
-- [falso] [ronda] TAREFAS COM ERRO: LogarColab (0x41306, 30 16:15) — - / -
-- [falso] [ronda] TAREFAS COM ERRO: LongoHibrido_Noite (0xFFFFFFFF, 01 03:16) — - / -
-- [falso] facebook: mesmo erro 6x em 6 h — - / -
-- [falso] [ronda] TAREFAS COM ERRO: LogarColab (0x41306, 30 16:15) — - / -
 - [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): AbrirQuang_tmp — - / -
 - [falso] [ronda] sti: [sti] !! FORA — - / -
 - [falso] facebook: mesmo erro 6x em 6 h — - / -
@@ -159,9 +138,16 @@
 - [falso] [ronda] TAREFAS COM ERRO: LogarColab (0x41306, 30 16:15) — - / -
 - [falso] facebook: mesmo erro 6x em 6 h — - / -
 - [falso] Facebook Cartucho React: 0 Reels hoje — - / -
+- [dona] Carrossel MS Energy: sem sucesso há 109 h (limite 60 h) — gemini-4-argon / -
+- [sem_mudanca] [ronda] TAREFAS COM ERRO: ComentariosProducao (0x1, 26 12:52) — gemini-4-argon / -
+- [dona] canal mundoquenaoexiste com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) — gemini-4-argon / -
+- [falso] TikTok: sem sucesso há 9999 h (limite 8 h) — - / -
+- [falso] Instagram (contas de vídeo): sem sucesso há 9999 h (limite 14 h) — - / -
+- [falso] facebook: mesmo erro 6x em 6 h — - / -
+- [falso] [ronda] TAREFAS COM ERRO: LogarColab (0x41306, 30 16:15) — - / -
 
 ## Placar dos consertadores
-- **gemini-4-argon**: 41 casos, nota 7% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/21 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/2 (voltou 0), sem-sucesso-longos: 0/2 (voltou 0), sem-sucesso-msenergy: 0/2 (voltou 0), postagem-celulares: 0/1 (voltou 0), ronda-tarefa: 0/1 (voltou 0)
+- **gemini-4-argon**: 52 casos, nota 6% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/23 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/2 (voltou 0), sem-sucesso-longos: 0/2 (voltou 0), sem-sucesso-msenergy: 0/3 (voltou 0), postagem-celulares: 0/2 (voltou 0), ronda-tarefa: 0/6 (voltou 0), ronda-producao-de-video: 0/1 (voltou 0), sem-sucesso-cortes: 0/1 (voltou 0)
 - **gemini/gemini-4-hydrogen**: 1 casos, nota 0% — postagem-tiktok: 0/1 (voltou 0)
 - **cw/claude-sonnet-5-5**: 32 casos, nota 6% — capa-longo: 2/27 (voltou 0), postagem-tiktok: 0/1 (voltou 0), qualidade-longo: 0/4 (voltou 0)
 - **kr/claude-sonnet-4.5**: 2 casos, nota 100% — capa-longo: 1/1 (voltou 0), solar-montagem: 1/1 (voltou 0)

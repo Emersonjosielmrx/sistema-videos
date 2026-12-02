@@ -1,6 +1,6 @@
 # Aprendizado com os parceiros — PARA IMPLEMENTAR (refeito a cada rodada; não editar à mão)
 
-Atualizado 01/12/2026 19:59. Gerado por D:\video-fila\aprendizado.py.
+Atualizado 02/12/2026 01:20. Gerado por D:\video-fila\aprendizado.py.
 
 OBRIGATÓRIO (dona 01/11): ninguém implanta isto sozinho — o chat que for melhorar vídeo analisa estes itens
 ANTES de editar e marca cada um. Passo a passo: D:\video-fila\aprendizado\LEIA_ANTES_DE_MELHORAR.md
@@ -14,21 +14,9 @@ com backup) ou descartar com motivo. Depois:
 Candidato = o dono não respondeu em 24 h e a nota era >= 7: é sugestão, não ordem. Cuidado com o que já existe
 na produção, com humor/visual que derruba monetização e com marca do parceiro (não copiar marca).
 
-## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (2)
+## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (0)
 
-### 1. [visual] Close-up com bokeh suave de luzes/chamas desfocadas na lateral
-- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
-- como aplicar: Adicionar overlay/máscara de bokeh circular desfocado nos cantos durante closes dramáticos de personagens nos shorts.
-- por que é novo: Nosso acervo foca em recortes rápidos e transições dinâmicas/elétricas, sem esse tratamento de profundidade de campo cinematográfica (bokeh dourado circular) que eleva a estética em momentos de revelação de personagem.
-- exemplos: https://www.youtube.com/watch?v=6pbhGtHRTwA seg 3560.0 (trecho a8acc905.mp4)
-- ids: a8acc905
-
-### 2. [visual] Alternância rápida entre câmera subjetiva (POV) de fuga noturna e closes dramáticos de personagens com olhos marcantes e texturas cinematográficas de alta qualidade em Unreal Engine 5
-- visto em 1 vídeo(s) · nota máx. 9 · modelos: gemini
-- como aplicar: Usar sequências narrativas com prompts focados em dark fantasy cinematográfico mantendo a mesma paleta de cores e proporção de tela (letterbox).
-- por que é novo: Nosso acervo possui cenas aleatórias, mas este vídeo mantém uma narrativa visual coesa de dark fantasy realista em formato 2.35:1 com progressão dramática exata.
-- exemplos: https://www.youtube.com/watch?v=6pbhGtHRTwA seg 324.1 (trecho 4b8a78ce.mp4)
-- ids: 4b8a78ce
+(nenhum)
 
 ## B. Candidatos (sem resposta em 24 h): 538 grupo(s), os 40 mais fortes
 

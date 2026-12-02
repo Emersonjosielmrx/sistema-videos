@@ -67,25 +67,33 @@ def livre(conta):
         return False
 
 
-def _ponte_ok(porta):
+def _ponte_ok(porta, tentativas=2, timeout=15):
     op = urllib.request.build_opener(urllib.request.ProxyHandler({"http": f"http://127.0.0.1:{porta}"}))
-    for _ in range(2):
+    for i in range(tentativas):
         try:
-            return op.open("http://api.ipify.org", timeout=20).status == 200
+            return op.open("http://api.ipify.org", timeout=timeout).status == 200
         except Exception:  # noqa: BLE001
-            time.sleep(3)
+            if i < tentativas - 1:
+                time.sleep(2)
     return False
 
 
-def _dono_da_porta(porta):
+def _donos_da_porta(porta):
     # 24/11: netstat sai em cp850/cp1252; com PYTHONUTF8=1 o text=True quebrava (stdout=None) e a ponte não religava
+    # 02/12: devolve TODOS os PIDs ouvindo na porta (SO_REUSEADDR deixava 2 pontes presas na mesma porta)
     out = subprocess.run(["netstat", "-ano"], capture_output=True, timeout=30, creationflags=SEM_JANELA).stdout
     out = (out or b"").decode("latin-1", errors="ignore")
+    pids = []
     for linha in out.splitlines():
         p = linha.split()
-        if len(p) >= 5 and p[1] == f"127.0.0.1:{porta}" and p[3] == "LISTENING":
-            return p[4]
-    return None
+        if len(p) >= 5 and p[1] == f"127.0.0.1:{porta}" and p[3] == "LISTENING" and p[4] not in pids:
+            pids.append(p[4])
+    return pids
+
+
+def _dono_da_porta(porta):
+    pids = _donos_da_porta(porta)
+    return pids[0] if pids else None
 
 
 def ponte(conta, saida):
@@ -94,16 +102,17 @@ def ponte(conta, saida):
         return True  # casa (msenergypara) não usa ponte
     n = int(str(saida).split("-")[1])
     porta = 18500 + n
-    if _ponte_ok(porta):
+    pids = _donos_da_porta(porta)
+    if len(pids) <= 1 and _ponte_ok(porta):
         return True
-    pid = _dono_da_porta(porta)
-    if pid:
-        subprocess.run(["taskkill", "/PID", pid, "/F"], capture_output=True, creationflags=SEM_JANELA)
+    for pid in pids:
+        subprocess.run(["taskkill", "/PID", pid, "/T", "/F"], capture_output=True, creationflags=SEM_JANELA)
+    if pids:
         time.sleep(2)
-    subprocess.Popen([PYW, PONTE, str(n), str(porta)], creationflags=SEM_JANELA, close_fds=True)
-    for _ in range(10):
+    subprocess.Popen([PYW, PONTE, str(n), str(porta)], stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, creationflags=SEM_JANELA | 0x00000008, close_fds=True)
+    for _ in range(4):
         time.sleep(2)
-        if _ponte_ok(porta):
+        if _ponte_ok(porta, tentativas=1, timeout=10):
             print(f"[saude] {conta}: ponte {saida} (porta {porta}) estava caída — religada", flush=True)
             _avisar(f"Facebook: a ponte {saida} da conta {conta} tinha caído e foi religada sozinha.", importante=False)
             return True
