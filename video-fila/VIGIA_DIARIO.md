@@ -719,3 +719,24 @@ et::ERR_TIMED_OUT / ERR_TUNNEL_CONNECTION_FAILED), enquanto o postador geral con
 - Causa provável: PC2 ou daemon de renderização/alimentação offline ou inacessível, e instabilidade transiente de rede no postador.
 - CONSERTO PROPOSTO: nenhum (Modo só aviso ativo — sem intervenção remota ou reinicialização de processos).
 - Estado: PRECISA REVISÃO
+## 20261201_2115 � recap longo: 7 de 7 GPUs sem conta e contas verificadas em 21 de 90
+- Motivo / O que achei: `anime_health_monitor.log` / `anime_ocioso.log` indicam que o recap longo est� pausado porque todas as 7 GPUs est�o sem conta livre ou verificada, com um total de 21 contas verificadas de 90.
+- Causa prov�vel: Esgotamento de cota di�ria do YouTube / falta de contas verificadas dispon�veis para o lote atual de recaps longos.
+- CONSERTO PROPOSTO: Nenhum (Modo s� aviso ativo; aguardar renova��o de cota e verifica��o de novas contas pelo operador).
+- Estado: NADA A FAZER
+## 20261201_2155 — Vendas que Escalam: falha de timeout no YouTube Studio (net::ERR_TIMED_OUT)
+- Motivo / O que achei (trecho de log): `[2026-12-01 21:51:46] Vendas que Escalam: não subiu sem-obra-f100d1_cap1_20261124 (erro: Error: Page.goto: net::ERR_TIMED_OUT at https://studio.youtube.com/channel/UCdKG9omHV8Nf_DpKk-M_AMg/videos/upload?d=ud&hl=pt-BR)`
+- Causa provável: Lentidão pontual na rede ou no carregamento da página de upload do YouTube Studio pelo Playwright durante o envio do canal Vendas que Escalam.
+- CONSERTO PROPOSTO: Nenhum (Modo só aviso ativo — a rotina automática tentará novamente na próxima rodada do parceiro).
+- Estado: NADA A FAZER
+
+## 20261201_2224 � Vigia: Disco D com 7.99 GB livres (quase cheio, limite 8 GB)
+- Motivo / O que achei (trecho de log): Disco D: com 7.99 GB livres (abaixo do limiar de 8 GB), conforme monitoramento cont�nuo.
+- Causa prov�vel: Ac�mulo de arquivos em pastas de produ��o, workspace e caches ao longo da opera��o.
+- CONSERTO PROPOSTO: Nenhum (Modo s� aviso ativo � nenhuma limpeza ou apagamento de arquivo de produ��o ou cache � permitido pelas regras r�gidas do vigia).
+- Estado: PRECISA REVIS�O
+## 20261201_2235 — recap longo: status da VPS ilegível e PC2 inacessível / timeout transiente
+- Motivo / O que achei (trecho de log): anime_health_monitor.log relata 'worker PC2 NÃO responde em [('100.125.7.77', 8772), ('192.168.18.7', 8771)]' e parceiro_postar.log apresenta erros de timeout (ERR_TIMED_OUT) e proxy Webshare na comunicação com o YouTube Studio.
+- Causa provável: PC2 desligado ou com daemon inativo, aliado a intermitência temporária de rede/proxy nas requisições do postador e do monitor.
+- CONSERTO PROPOSTO: nenhum (falha transiente de rede combinada com PC2 offline que exige verificação física/manual do segundo computador).
+- Estado: NADA A FAZER

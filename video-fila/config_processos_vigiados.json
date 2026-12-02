@@ -86,6 +86,35 @@
    "max_h": 60,
    "projeto": "claude-code-video",
    "_por_que": "01/12: trava gerar.lock com PID reusado parou a produção de 27/11 a 01/12 e ninguém viu"
+  },
+  {
+   "nome": "MS Energy Reels Instagram",
+   "log": "D:\\ms-energy\\videos\\cron_postar_insta.log",
+   "sucesso": "IG Feed:\\s+[1-9]",
+   "max_h": 30,
+   "projeto": "msenergy",
+   "_por_que": "01/12: ficou 11 dias parado (20/11-01/12) sem o vigia acusar"
+  },
+  {
+   "nome": "MS Energy TikTok",
+   "log": "D:\\ms-energy\\videos\\cron_postar_tiktok.log",
+   "sucesso": "TikTok:\\s+[1-9]",
+   "max_h": 30,
+   "projeto": "msenergy"
+  },
+  {
+   "nome": "MS Energy Facebook",
+   "log": "D:\\ms-energy\\videos\\cron_postar_fb.log",
+   "sucesso": "Facebook:\\s+[1-9]",
+   "max_h": 36,
+   "projeto": "msenergy"
+  },
+  {
+   "nome": "MS Energy Geração Diária",
+   "log": "D:\\ms-energy\\logs\\gerar_diario.log",
+   "sucesso": "Short aprovado:",
+   "max_h": 36,
+   "projeto": "msenergy"
   }
  ]
 }

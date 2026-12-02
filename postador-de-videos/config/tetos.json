@@ -1069,7 +1069,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-11-15T05:08:39",
     "ultimo_sinal": {
-     "em": "2026-12-01T17:21:37",
+     "em": "2026-12-01T21:18:05",
      "tipo": "saude_morto",
      "maquina": "acer"
     },
@@ -2059,9 +2059,9 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-29T22:09:34",
     "ultimo_sinal": {
-     "em": "2026-11-24T15:27:08",
+     "em": "2026-12-01T20:17:52",
      "tipo": "saude_morto",
-     "maquina": "desktop"
+     "maquina": "sti"
     },
     "historico": [
      {
@@ -4443,7 +4443,7 @@
    "desde": "2026-10-29T22:09:34",
    "ultimo_degrau": "2026-10-29T22:09:34",
    "ultimo_sinal": {
-    "em": "2026-12-01T17:21:37",
+    "em": "2026-12-01T21:18:05",
     "tipo": "saude_morto",
     "conta": "filmescomia00"
    },

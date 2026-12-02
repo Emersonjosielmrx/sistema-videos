@@ -1,42 +1,103 @@
-RONDA AUTOMATICA 01/12 18:29 (PC1)
+RONDA AUTOMATICA 01/12 22:21 (PC1)
 ########## PC1
-RONDA PC1 01/12 18:30
-[MAQUINA] D livre 8,5 GB | C livre 13,6 GB | RAM livre 7,2 GB | commit 15,9 GB | CPU 100%
+RONDA PC1 01/12 22:21
+[MAQUINA] D livre 8,1 GB | C livre 13,5 GB | RAM livre 5,9 GB | commit 19,4 GB | CPU 100%
 [POSTAGEM] ligada
+[TAREFAS COM ERRO] 8
+  - FacebookVigia (0x1, 01 22:20)
+  - LogarColab (0x41306, 30 16:15)
+  - LogarColab7 (0x41306, 30 21:08)
+  - LongoHibrido_Noite (0xFFFFFFFF, 01 03:16)
+  - MSEnergy_VigiaClientes (0x1, 01 22:15)
+  - PararQR_G20_tmp (0x1, 30 23:59)
+  - Produto_Videos (0x41306, 01 13:41)
+  - ShortsNoSTI (0x1, 01 22:16)
+[LACOS] todos vivos
+[PONTES KAGGLE/COLAB] 64 portas abertas
+[CELULARES adb] 9 conectados (esperado 5: A2 G20 A3 S20 S20U): 100.103.218.7:5555 100.117.134.73:5555 100.75.139.24:5555 100.87.168.9:5555 192.168.18.177:5555 192.168.18.230:42137 192.168.18.50:5555 adb-RCV48LBYB6PJS4DA-vM53W7._adb-tls-connect._tcp adb-RQCN3001ZXF-i7w3Hc._adb-tls-connect._tcp
+[ALARMES DO VIGIA] (relatorio de 0 min atras)
+  - facebook: mesmo erro 8x em 6 h
+  - facebook: mesmo erro 6x em 6 h
+  - facebook: mesmo erro 6x em 6 h
+  - Facebook Anime Noturno: 0 Reels hoje
+  - Facebook Assist-IA Investimentos: 0 Reels hoje
+  - Facebook Curiosidades Noturnas: 0 Reels hoje
+  - Facebook Dorama Noturno: 0 Reels hoje
+  - Facebook Filme Noturno: 0 Reels hoje
+  - Facebook Esporte Noturno: 0 Reels hoje
+  - Facebook Cartucho React: 0 Reels hoje
+  - Facebook Fio da Meada: mesmo erro 3x em 6 h
+  - Facebook Inovare Manhwa BR: 0 Reels hoje
+  - Facebook Tech Noturno: 0 Reels hoje
+  - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
+  - celulares: mesmo erro 9x em 6 h
+  - [ronda] TAREFAS COM ERRO: FacebookPaginas (0x1, 01 21:20)
+  - [ronda] TAREFAS COM ERRO: LogarColab (0x41306, 30 16:15)
+  - [ronda] TAREFAS COM ERRO: LongoHibrido_Noite (0xFFFFFFFF, 01 03:16)
+  - [ronda] TAREFAS COM ERRO: PararQR_G20_tmp (0x1, 30 23:59)
+  - [ronda] asusx: !! servicos falhos: bluetooth.service testes-mint.service
+[RELATORIOS] todos frescos
+[ANUNCIOS REMOTION] ultimo: globosolarenergiag_20261201_202108 (0,0 h atras)
+[LOGS COM TRACEBACK no fim do log (mexidos na ultima hora)] instagram_20261201.log (1), aprendizado.log (3), vigia_clientes.log (6)
+[FACEBOOK] pontes: 18558 !! CAIDA, 18569 ok / travas de PID morto: 0 / bloqueios 368 em 2h: 0
+[CELULARES] posts PRONTO hoje: 9 / ultimo: 01/12 22:07:17 20261127_1230_G20_el2056: PRONTO 
+[SUPERVISOR] Shorts parceiro AGENDADO hoje: 79 / TikTok OK hoje: 66
+[INSTAGRAM] OK hoje: 13 / falhas de link publico (uguu/litterbox): 2 / ultimo OK: 21:20
+[KIT 3D] !! parado: fila de temas vazia (temas.json) - a dona precisa acrescentar temas
+[TAREFAS ATRASADAS] nenhuma
+[INVENTARIO] 269 tarefas / novas: 0 / sumiram: 0
+[HANDOFFS 24h no PC1] 
+[VIEWS 24h x 24h antes] 42 canais medidos | coleta de 1 h atras | subiram: ManhwaReact 437->1833, Bicho Noturno 1173->2900, Manhwa Noturno 1103->2945
+  !! VIEWS DESABARARAM: Game Noturno 1025->86 (ganho do dia anterior -> ultimas 24 h)
+[KAGGLE] GPUs curto 0/46 | longo 0/11 | reserva na meta 1/22 | balanco de 0.2 h atras | canais sem estoque: 3
+  !! NENHUMA GPU do Kaggle rodando
+[ESTADO] arquivos .json de controle conferidos em 15 pastas | vazios/quebrados: 0
+[CATALOGO] 41 projetos (ativo 32, parado 4, parcial 4, teste 1) | 220 tarefas com dono | 24 avulsas | sem dono: 11 | avisos: 11
+  !! AVISO catalogo: TAREFA SEM DONO no catalogo (ligada): AbrirQuang_tmp
+  !! AVISO catalogo: TAREFA SEM DONO no catalogo (ligada): AplicarNobre28nov
+  !! AVISO catalogo: TAREFA SEM DONO no catalogo (ligada): ColabVoz_fabricadeautomacoes0
+  !! AVISO catalogo: TAREFA SEM DONO no catalogo (ligada): ColabVoz_filmescomia1
+  !! AVISO catalogo: TAREFA SEM DONO no catalogo (ligada): LogarColab7
+  !! AVISO catalogo: TAREFA SEM DONO no catalogo (ligada): LongoHibrido_Noite
+  !! AVISO catalogo: TAREFA SEM DONO no catalogo (desligada): MusicasRVC
+  !! AVISO catalogo: TAREFA SEM DONO no catalogo (ligada): PararQR_G20_tmp
+  !! AVISO catalogo: TAREFA SEM DONO no catalogo (ligada): RefazerVel80_27_29
+  !! AVISO catalogo: TAREFA SEM DONO no catalogo (ligada): RepostarP29_Itau
+  !! AVISO catalogo: TAREFA SEM DONO no catalogo (ligada): RepostarVel80_27_29
+[PRODUCAO DE VIDEO] (do catalogo) ok: parceiro 1h, anuncios 0h, empresas 0h, produtos 6h, ia-midia 0h, manhwa-react 2h, celulares 3h
 !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 ########## NOTEBOOKS
-[asusx] disco 21% | carga 0.01 | ram livre 9443 MB | ligado desde 2026-11-28 00:59:58
+[asusx] disco 21% | carga 0.43 | ram livre 9963 MB | ligado desde 2026-11-28 00:59:58
   !! servicos falhos: bluetooth.service testes-mint.service 
-  temperatura max 46 C
-[hp] disco 42% | carga 0.47 | ram livre 6022 MB | ligado desde 2026-11-25 23:08:54
-  temperatura max 55 C
-[sti] disco 83% | carga 0.09 | ram livre 6702 MB | ligado desde 2026-11-27 23:48:32
+  temperatura max 44 C
+[hp] disco 42% | carga 0.33 | ram livre 6030 MB | ligado desde 2026-11-25 23:08:54
+  temperatura max 54 C
+[sti] disco 83% | carga 0.10 | ram livre 6614 MB | ligado desde 2026-11-27 23:48:32
   temperatura max 49 C
-[x200ma] disco 18% | carga 0.02 | ram livre 1227 MB | ligado desde 2026-11-25 20:10:43
-  temperatura max 50 C
-[itau] disco 21% | carga 2.41 | ram livre 9803 MB | ligado desde 2026-11-27 22:10:50
-  temperatura max 93 C
-  !! TEMPERATURA ACIMA DE 90 C (93 C)
-[asus] disco 9% | carga 0.01 | ram livre 1008 MB | ligado desde 2026-11-27 12:12:25
-  temperatura max 80 C
+[x200ma] disco 18% | carga 0.11 | ram livre 1247 MB | ligado desde 2026-11-25 20:10:43
+  temperatura max 49 C
+[itau] disco 21% | carga 0.62 | ram livre 9905 MB | ligado desde 2026-11-27 22:10:50
+  temperatura max 65 C
+[asus] disco 9% | carga 0.02 | ram livre 1011 MB | ligado desde 2026-11-27 12:12:25
+  temperatura max 75 C
 ########## VPS
-[hermes-prod] disco 53% | ram livre 5235 MB
+[hermes-prod] disco 53% | ram livre 5192 MB
   !! backup_v2.log: [backup] ERRO: container infra_postgres não encontrado
-[hermes-staging] disco 36% | ram livre 16738 MB
-  !! container parou recente: evo3_evolution.1.1goo80n0f5nalppfehxr0b4sf Exited (137) 38 minutes ago
-  !! container parou recente: evo3_evolution.1.8vpfxn379nu9imtyfd00s2pt5 Exited (137) 7 hours ago
-  !! container parou recente: evo3_evolution.1.0n03n3ms8rr3e9azv3d03tsb6 Exited (137) 13 hours ago
-  !! container parou recente: evo3_evolution.1.huvg0nkruhq1kod4aliif99tq Exited (137) 19 hours ago
-[hermes-bloqueio] disco 85% | ram livre 6379 MB
+[hermes-staging] disco 36% | ram livre 16725 MB
+  !! container parou recente: evo3_evolution.1.1goo80n0f5nalppfehxr0b4sf Exited (137) 4 hours ago
+  !! container parou recente: evo3_evolution.1.8vpfxn379nu9imtyfd00s2pt5 Exited (137) 10 hours ago
+  !! container parou recente: evo3_evolution.1.0n03n3ms8rr3e9azv3d03tsb6 Exited (137) 16 hours ago
+  !! container parou recente: evo3_evolution.1.huvg0nkruhq1kod4aliif99tq Exited (137) 22 hours ago
+[hermes-bloqueio] disco 85% | ram livre 5966 MB
   !! servico falho: systemd-networkd-wait-online.service
-  !! container parou recente: redroid Exited (137) 3 hours ago
+  !! container parou recente: redroid Exited (137) 28 minutes ago
   !! VPS hermes-bloqueio DISCO ACIMA DE 85% (85%)
 ########## CELULARES
-[s20] ok | bateria 91% DISCHARGING | 35.2 C
-[s20ultra] ok | bateria 67% CHARGING | 38.6 C
+[s20] ok | bateria 42% CHARGING | 37.5 C
+[s20ultra] ok | bateria 51% CHARGING | 34.8 C
 [a2] !! sem ssh
-[a3] ok | bateria 97% DISCHARGING | 38.0 C
-[g20] ok | bateria 97% CHARGING | 36.6 C
+[a3] ok | bateria 79% DISCHARGING | 35.0 C
+[g20] ok | bateria 100% FULL | 34.8 C
 ########## OMARCHY (creditos das IAs, vigias, chats - gravado pela Omarchy)
 [IA 1min] 1min 17/19 (atualizado ha 2 min)
 [IA Antigravity] Opus 5.5 2/4 (atualizado ha 68 min)
@@ -99,4 +160,4 @@ RONDA PC1 01/12 18:30
    dona: oi
    chat: Oi! Como posso ajudar?
 (omarchy.txt gravado 28/11 13:47)
-  !! parte da Omarchy velha ha 4620 min (Omarchy desligada ou timer ronda-omarchy parado)
+  !! parte da Omarchy velha ha 4838 min (Omarchy desligada ou timer ronda-omarchy parado)

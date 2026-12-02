@@ -1,30 +1,31 @@
-# Vigilância 24 h — 2026-12-01T19:50:40
+# Vigilância 24 h — 2026-12-01T23:50:45
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (17)
-- facebook: mesmo erro 8x em 6 h
+## Alarmes desta volta (21)
+- facebook: mesmo erro 9x em 6 h
 - facebook: mesmo erro 6x em 6 h
 - facebook: mesmo erro 6x em 6 h
-- Facebook Fio da Meada: mesmo erro 3x em 6 h
-- Vídeos Claude Code (gerar.py - Advance/Globo/MS e produtos): sem sucesso há 121 h (limite 60 h)
+- Facebook Anime Noturno: 0 Reels hoje
+- Facebook Assist-IA Investimentos: 0 Reels hoje
+- Facebook Curiosidades Noturnas: 0 Reels hoje
+- Facebook Dorama Noturno: 0 Reels hoje
+- Facebook Filme Noturno: 0 Reels hoje
+- Facebook Esporte Noturno: 0 Reels hoje
+- Facebook Cartucho React: 0 Reels hoje
+- Facebook Inovare Manhwa BR: 0 Reels hoje
+- Facebook Tech Noturno: 0 Reels hoje
+- MS Energy Facebook: sem sucesso há 9999 h (limite 36 h)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
-- [ronda] TAREFAS COM ERRO: ColetarViewsLongos (0x41306, 01 19:11)
-- [ronda] TAREFAS COM ERRO: DriveChaveConferir (0x1, 01 18:54)
-- [ronda] TAREFAS COM ERRO: FacebookPaginas (0x1, 01 19:20)
-- [ronda] TAREFAS COM ERRO: JoaoLucasVirjaoDrive (0x1, 01 19:19)
+- celulares: mesmo erro 17x em 6 h
+- [ronda] TAREFAS COM ERRO: FacebookPaginas (0x1, 01 23:20)
 - [ronda] TAREFAS COM ERRO: LogarColab (0x41306, 30 16:15)
 - [ronda] TAREFAS COM ERRO: LongoHibrido_Noite (0xFFFFFFFF, 01 03:16)
 - [ronda] TAREFAS COM ERRO: PararQR_G20_tmp (0x1, 30 23:59)
-- [ronda] TAREFAS COM ERRO: VigiaTreinoVoz (0x1, 01 19:18)
-- [ronda] TAREFAS COM ERRO: VigiaVideos (0x1, 01 19:15)
 - [ronda] FACEBOOK: !! travas mortas: fb_postando_mundosolar1995.lock
 - [ronda] asusx: !! servicos falhos: bluetooth.service testes-mint.service
 
-## Casos abertos (111)
-- [duplicado] canal animescomia com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
-- [duplicado] canal dicasfinanceirasdaia com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
-- [duplicado] celulares: nenhum post OK há 3 h+ (5 ok de 14 hoje, 1 na fila) (-)
+## Casos abertos (116)
 - [duplicado] canal cartuchoreact com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
 - [duplicado] canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
 - [duplicado] canal bichonoturno com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
@@ -132,12 +133,17 @@
 - [consertar] Facebook Fio da Meada: mesmo erro 3x em 6 h (-)
 - [consertar] [ronda] TAREFAS COM ERRO: ReservaShortsDrive (0x41306, 01 14:06) (-)
 - [consertar] facebook: mesmo erro 5x em 6 h (-)
-- [vigia_rodando] Facebook Fio da Meada: mesmo erro 3x em 6 h (-)
+- [consertar] Facebook Fio da Meada: mesmo erro 3x em 6 h (-)
+- [consertar] celulares: mesmo erro 4x em 6 h (-)
+- [consertar] Facebook Assist-IA Investimentos: 0 Reels hoje (-)
+- [consertar] Facebook Curiosidades Noturnas: 0 Reels hoje (-)
+- [consertar] Facebook Dorama Noturno: 0 Reels hoje (-)
+- [consertar] Facebook Filme Noturno: 0 Reels hoje (-)
+- [consertar] Facebook Esporte Noturno: 0 Reels hoje (-)
+- [consertar] Facebook Inovare Manhwa BR: 0 Reels hoje (-)
+- [consertar] MS Energy Facebook: sem sucesso há 9999 h (limite 36 h) (-)
 
 ## Últimos fechados
-- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): LongoHibrido_Noite — - / -
-- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: LongoHibrido_Etapa1 — - / -
-- [falso] Instagram (contas de vídeo): sem sucesso há 9999 h (limite 14 h) — - / -
 - [falso] TikTok: sem sucesso há 9999 h (limite 8 h) — - / -
 - [falso] [ronda] TAREFAS COM ERRO: PlantaoTelegram (0x1, 01 03:19) — - / -
 - [falso] facebook: mesmo erro 6x em 6 h — - / -
@@ -150,6 +156,9 @@
 - [falso] facebook: mesmo erro 6x em 6 h — - / -
 - [falso] [ronda] TAREFAS COM ERRO: LogarColab (0x41306, 30 16:15) — - / -
 - [falso] [ronda] FACEBOOK: !! travas mortas: fb_postando_mundosolar1995.lock — - / -
+- [falso] [ronda] TAREFAS COM ERRO: LogarColab (0x41306, 30 16:15) — - / -
+- [falso] facebook: mesmo erro 6x em 6 h — - / -
+- [falso] Facebook Cartucho React: 0 Reels hoje — - / -
 
 ## Placar dos consertadores
 - **gemini-4-argon**: 41 casos, nota 7% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/21 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/2 (voltou 0), sem-sucesso-longos: 0/2 (voltou 0), sem-sucesso-msenergy: 0/2 (voltou 0), postagem-celulares: 0/1 (voltou 0), ronda-tarefa: 0/1 (voltou 0)

@@ -3,34 +3,34 @@
   {
    "email": "emersonjosiel2029@gmail.com",
    "apelido": "emersonjosiel2029",
-   "bloqueada": true,
-   "ultimo_uso": "2026-12-01T19:28",
-   "erros_seguidos": 3,
-   "volta_exata": false,
+   "bloqueada": false,
+   "ultimo_uso": "2026-12-02T00:02",
+   "erros_seguidos": 0,
+   "volta_exata": true,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1981,
-    "erros": 409,
-    "seg_total": 87243.4
+    "ok": 2043,
+    "erros": 411,
+    "seg_total": 88164.3
    },
-   "ultimo_erro": "resposta vazia",
-   "voltou_em": "2026-12-01T19:05",
+   "ultimo_erro": "passou de 580s (a VPS já desistiu)",
+   "voltou_em": "2026-12-01T22:25",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "emersonjosiel2030@gmail.com",
    "apelido": "emersonjosiel2030",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-01T19:55",
+   "ultimo_uso": "2026-12-01T23:23",
    "erros_seguidos": 0,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1468,
-    "erros": 383,
-    "seg_total": 71380.9
+    "ok": 1539,
+    "erros": 384,
+    "seg_total": 71850.9
    },
-   "voltou_em": "2026-12-01T16:37",
+   "voltou_em": "2026-12-01T23:23",
    "ultimo_erro": "resposta vazia",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
@@ -97,14 +97,14 @@
   {
    "email": "inovaremanhwaversethai@gmail.com",
    "apelido": "inovaremanhwaversethai",
-   "bloqueada": true,
-   "ultimo_uso": "2026-12-01T19:33",
-   "erros_seguidos": 3,
+   "bloqueada": false,
+   "ultimo_uso": "2026-12-01T23:05",
+   "erros_seguidos": 0,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 1360,
-    "erros": 390,
+    "erros": 393,
     "seg_total": 51632.9
    },
    "ultimo_erro": "resposta vazia",
@@ -150,24 +150,27 @@
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "confirmar_volta": true,
    "espera_min": 180,
-   "sem_cota_ate": "2026-12-01T22:55"
+   "sem_cota_ate": "2026-12-02T01:56"
   },
   {
    "email": "inovaremanhwaverseing@gmail.com",
    "apelido": "inovaremanhwaverseing",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-01T19:23",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-01T22:52",
+   "erros_seguidos": 1,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1221,
-    "erros": 371,
-    "seg_total": 48584.1
+    "ok": 1222,
+    "erros": 372,
+    "seg_total": 48588.3
    },
    "volta_exata": true,
    "voltou_em": "2026-11-29T17:11",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "ultimo_erro": "resposta vazia"
+   "ultimo_erro": "resposta vazia",
+   "confirmar_volta": true,
+   "espera_min": 14,
+   "sem_cota_ate": "2026-12-02T00:09"
   },
   {
    "email": "aulacomia@gmail.com",
@@ -229,9 +232,9 @@
   {
    "email": "filmescomia1@gmail.com",
    "apelido": "filmescomia1",
-   "bloqueada": true,
+   "bloqueada": false,
    "ultimo_uso": "2026-12-01T19:48",
-   "erros_seguidos": 5,
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 450,
@@ -244,7 +247,8 @@
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "confirmar_volta": true,
    "espera_min": 180,
-   "sem_cota_ate": "2026-12-01T22:57"
+   "sem_cota_ate": "2026-12-01T22:57",
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "msenergypara@gmail.com",
@@ -415,7 +419,8 @@
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "confirmar_volta": true,
    "espera_min": 180,
-   "sem_cota_ate": "2026-12-01T21:01"
+   "sem_cota_ate": "2026-12-01T21:01",
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "empressinovare@gmail.com",
@@ -510,7 +515,8 @@
    "voltou_em": "2026-11-16T05:02",
    "confirmar_volta": true,
    "espera_min": 180,
-   "sem_cota_ate": "2026-12-01T20:59"
+   "sem_cota_ate": "2026-12-01T20:59",
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "emersonjosiel2031@gmail.com",
