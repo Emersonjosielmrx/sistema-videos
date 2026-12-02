@@ -6555,7 +6555,7 @@
     "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\animes recap\\shorts\\sem-obra-862a1c_cap1_20261113\\video.mp4",
     "status": "aprovado",
     "tamanho": 14166865,
-    "em": "2026-12-02T02:47:13-03:00",
+    "em": "2026-12-02T07:46:52-03:00",
     "nota": "parceiro @kaijinre: análise do vídeo pronto ok; dono liberou a produção em 16/10"
   },
   "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\animes recap\\shorts\\bonnie-and-clyde_cap1_20261128\\video.mp4": {
@@ -7211,10 +7211,10 @@
   },
   "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\veo\\limpos\\fatos_bizarros_20261201_201840.mp4": {
     "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\veo\\limpos\\fatos_bizarros_20261201_201840.mp4",
-    "status": "aprovado",
+    "status": "rejeitado",
     "tamanho": 6932022,
-    "em": "2026-12-01T21:31:33-03:00",
-    "nota": "Veo limpo (bin/limpar_veo.py): pedido do dono 15/10, InventoReact/ManhwaReact"
+    "em": "2026-12-02T04:41:50-03:00",
+    "nota": "saiu primeiro no tiktok (doramanoturno): nunca sobe no YouTube (reserva_veo, dono 18/10)"
   },
   "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\animes recap\\shorts\\sem-obra-1ec85b_cap1_20261116\\video.mp4": {
     "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\animes recap\\shorts\\sem-obra-1ec85b_cap1_20261116\\video.mp4",
@@ -7225,10 +7225,10 @@
   },
   "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\veo\\limpos\\robos_desastrad_20261201_205755.mp4": {
     "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\veo\\limpos\\robos_desastrad_20261201_205755.mp4",
-    "status": "aprovado",
+    "status": "rejeitado",
     "tamanho": 5762019,
-    "em": "2026-12-01T21:35:46-03:00",
-    "nota": "Veo limpo (bin/limpar_veo.py): pedido do dono 15/10, InventoReact/ManhwaReact"
+    "em": "2026-12-02T04:44:50-03:00",
+    "nota": "saiu primeiro no tiktok (inovarecap): nunca sobe no YouTube (reserva_veo, dono 18/10)"
   },
   "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\animes recap\\shorts\\sem-obra-674173_cap1_20261120\\video.mp4": {
     "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\animes recap\\shorts\\sem-obra-674173_cap1_20261120\\video.mp4",
@@ -7260,17 +7260,17 @@
   },
   "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\veo\\limpos\\corpo_humano_20261201_221115.mp4": {
     "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\veo\\limpos\\corpo_humano_20261201_221115.mp4",
-    "status": "aprovado",
+    "status": "rejeitado",
     "tamanho": 4855375,
-    "em": "2026-12-01T22:27:39-03:00",
-    "nota": "Veo limpo (bin/limpar_veo.py): pedido do dono 15/10, InventoReact/ManhwaReact"
+    "em": "2026-12-02T06:49:36-03:00",
+    "nota": "saiu primeiro no tiktok (emersonjosiel1995): nunca sobe no YouTube (reserva_veo, dono 18/10)"
   },
   "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\veo\\limpos\\robos_desastrad_20261201_212027.mp4": {
     "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\veo\\limpos\\robos_desastrad_20261201_212027.mp4",
-    "status": "aprovado",
+    "status": "rejeitado",
     "tamanho": 4501525,
-    "em": "2026-12-01T22:31:49-03:00",
-    "nota": "Veo limpo (bin/limpar_veo.py): pedido do dono 15/10, InventoReact/ManhwaReact"
+    "em": "2026-12-02T07:42:35-03:00",
+    "nota": "saiu primeiro no tiktok (fabiovideoseducativos): nunca sobe no YouTube (reserva_veo, dono 18/10)"
   },
   "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\veo\\limpos\\stand-up_ia_20261201_215119.mp4": {
     "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\veo\\limpos\\stand-up_ia_20261201_215119.mp4",
@@ -7283,7 +7283,7 @@
     "arquivo": "D:\\sistema\\1-VIDEO\\1-producao\\manhwa-react\\manhwa-react\\work\\rede_marca\\veo_corpo_humano_20261201_221115__fatochocante.mp4",
     "status": "aprovado",
     "tamanho": 4837038,
-    "em": "2026-12-02T03:17:32-03:00",
+    "em": "2026-12-02T06:39:52-03:00",
     "nota": "herdada de D:\\hipercool-materiais\\veo\\limpos\\corpo_humano_20261201_221115.mp4"
   },
   "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\animes recap\\shorts\\sem-obra-99a375_cap1_20261119\\video.mp4": {
@@ -7332,7 +7332,7 @@
     "arquivo": "D:\\sistema\\1-VIDEO\\1-producao\\manhwa-react\\manhwa-react\\work\\rede_marca\\veo_corpo_humano_20261201_222832__fatochocante.mp4",
     "status": "aprovado",
     "tamanho": 5288583,
-    "em": "2026-12-02T02:17:31-03:00",
+    "em": "2026-12-02T07:24:11-03:00",
     "nota": "herdada de D:\\hipercool-materiais\\veo\\limpos\\corpo_humano_20261201_222832.mp4"
   },
   "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\animes recap\\shorts\\sem-obra-cce9d1_cap1_20261116\\video.mp4": {
@@ -7675,7 +7675,7 @@
     "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\animes recap\\shorts\\sem-obra-58e810_cap1_20261121\\video.mp4",
     "status": "aprovado",
     "tamanho": 25023427,
-    "em": "2026-12-02T03:37:56-03:00",
+    "em": "2026-12-02T07:18:04-03:00",
     "nota": "parceiro @kaijinre: análise do vídeo pronto ok; dono liberou a produção em 16/10"
   },
   "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\animes recap\\shorts\\sem-obra-52ed83_cap1_20261118\\video.mp4": {
@@ -7704,6 +7704,160 @@
     "status": "aprovado",
     "tamanho": 25522963,
     "em": "2026-12-02T03:48:36-03:00",
+    "nota": "parceiro @kaijinre: análise do vídeo pronto ok; dono liberou a produção em 16/10"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\animes recap\\shorts\\sem-obra-07186e_cap1_20261112\\video.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\animes recap\\shorts\\sem-obra-07186e_cap1_20261112\\video.mp4",
+    "status": "aprovado",
+    "tamanho": 13886313,
+    "em": "2026-12-02T04:17:36-03:00",
+    "nota": "parceiro @kaijinre: análise do vídeo pronto ok; dono liberou a produção em 16/10"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\animes recap\\shorts\\my-lovely-angel_cap1_20261119\\video.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\animes recap\\shorts\\my-lovely-angel_cap1_20261119\\video.mp4",
+    "status": "aprovado",
+    "tamanho": 44243180,
+    "em": "2026-12-02T06:21:26-03:00",
+    "nota": "parceiro @kaijinre: análise do vídeo pronto ok; dono liberou a produção em 16/10"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\veo\\limpos\\recordes_mundia_20261202_040433.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\veo\\limpos\\recordes_mundia_20261202_040433.mp4",
+    "status": "aprovado",
+    "tamanho": 6325949,
+    "em": "2026-12-02T04:20:53-03:00",
+    "nota": "Veo limpo (bin/limpar_veo.py): pedido do dono 15/10, InventoReact/ManhwaReact"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\animes recap\\shorts\\sem-obra-6f6545_cap1_20261127\\video.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\animes recap\\shorts\\sem-obra-6f6545_cap1_20261127\\video.mp4",
+    "status": "aprovado",
+    "tamanho": 19362536,
+    "em": "2026-12-02T07:17:57-03:00",
+    "nota": "parceiro @kaijinre: análise do vídeo pronto ok; dono liberou a produção em 16/10"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\animes recap\\shorts\\sem-obra-f174bb_cap1_20261119\\video.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\animes recap\\shorts\\sem-obra-f174bb_cap1_20261119\\video.mp4",
+    "status": "aprovado",
+    "tamanho": 42188835,
+    "em": "2026-12-02T04:33:38-03:00",
+    "nota": "parceiro @kaijinre: análise do vídeo pronto ok; dono liberou a produção em 16/10"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\veo\\limpos\\super_slow_ia_20261202_034114.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\veo\\limpos\\super_slow_ia_20261202_034114.mp4",
+    "status": "aprovado",
+    "tamanho": 8571283,
+    "em": "2026-12-02T04:38:57-03:00",
+    "nota": "Veo limpo (bin/limpar_veo.py): pedido do dono 15/10, InventoReact/ManhwaReact"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\animes recap\\shorts\\billie-e-sabrina_cap1_20261118\\video.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\animes recap\\shorts\\billie-e-sabrina_cap1_20261118\\video.mp4",
+    "status": "aprovado",
+    "tamanho": 16184268,
+    "em": "2026-12-02T04:42:03-03:00",
+    "nota": "parceiro @kaijinre: análise do vídeo pronto ok; dono liberou a produção em 16/10"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\animes recap\\shorts\\sem-obra-2dfc4b_cap1_20261120\\video.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\animes recap\\shorts\\sem-obra-2dfc4b_cap1_20261120\\video.mp4",
+    "status": "aprovado",
+    "tamanho": 11497159,
+    "em": "2026-12-02T04:52:28-03:00",
+    "nota": "parceiro @kaijinre: análise do vídeo pronto ok; dono liberou a produção em 16/10"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\animes recap\\shorts\\sem-obra-3fbfa7_cap1_20261113\\video.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\animes recap\\shorts\\sem-obra-3fbfa7_cap1_20261113\\video.mp4",
+    "status": "aprovado",
+    "tamanho": 25634367,
+    "em": "2026-12-02T04:54:40-03:00",
+    "nota": "parceiro @kaijinre: análise do vídeo pronto ok; dono liberou a produção em 16/10"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\animes recap\\shorts\\sem-obra-d5701c_cap1_20261111\\video.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\animes recap\\shorts\\sem-obra-d5701c_cap1_20261111\\video.mp4",
+    "status": "aprovado",
+    "tamanho": 20940835,
+    "em": "2026-12-02T05:28:52-03:00",
+    "nota": "parceiro @kaijinre: análise do vídeo pronto ok; dono liberou a produção em 16/10"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\animes recap\\shorts\\sem-obra-861f52_cap1_20261128\\video.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\animes recap\\shorts\\sem-obra-861f52_cap1_20261128\\video.mp4",
+    "status": "aprovado",
+    "tamanho": 14334515,
+    "em": "2026-12-02T05:00:19-03:00",
+    "nota": "parceiro @kaijinre: análise do vídeo pronto ok; dono liberou a produção em 16/10"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\animes recap\\shorts\\sem-obra-cb617f_cap1_20261117\\video.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\animes recap\\shorts\\sem-obra-cb617f_cap1_20261117\\video.mp4",
+    "status": "aprovado",
+    "tamanho": 17958034,
+    "em": "2026-12-02T05:03:47-03:00",
+    "nota": "parceiro @kaijinre: análise do vídeo pronto ok; dono liberou a produção em 16/10"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\animes recap\\shorts\\sem-obra-62b052_cap1_20261120\\video.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\animes recap\\shorts\\sem-obra-62b052_cap1_20261120\\video.mp4",
+    "status": "aprovado",
+    "tamanho": 29662682,
+    "em": "2026-12-02T05:05:07-03:00",
+    "nota": "parceiro @kaijinre: análise do vídeo pronto ok; dono liberou a produção em 16/10"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\animes recap\\shorts\\o-item-que-salvou-o-rei-mago_cap1_20261124\\video.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\animes recap\\shorts\\o-item-que-salvou-o-rei-mago_cap1_20261124\\video.mp4",
+    "status": "aprovado",
+    "tamanho": 20565562,
+    "em": "2026-12-02T05:06:56-03:00",
+    "nota": "parceiro @kaijinre: análise do vídeo pronto ok; dono liberou a produção em 16/10"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\veo\\limpos\\noticias_de_ia_20261117_135856.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\veo\\limpos\\noticias_de_ia_20261117_135856.mp4",
+    "status": "rejeitado",
+    "tamanho": 11612104,
+    "em": "2026-12-02T05:55:12-03:00",
+    "nota": "saiu primeiro no instagram (iapro.mentoria): nunca sobe no YouTube (reserva_veo, dono 18/10)"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\animes recap\\shorts\\one-piece-2_cap1_20261124\\video.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\animes recap\\shorts\\one-piece-2_cap1_20261124\\video.mp4",
+    "status": "aprovado",
+    "tamanho": 18054230,
+    "em": "2026-12-02T05:55:49-03:00",
+    "nota": "parceiro @kaijinre: análise do vídeo pronto ok; dono liberou a produção em 16/10"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\veo\\limpos\\segredos_do_oce_20261202_053752.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\veo\\limpos\\segredos_do_oce_20261202_053752.mp4",
+    "status": "aprovado",
+    "tamanho": 6871389,
+    "em": "2026-12-02T06:36:31-03:00",
+    "nota": "Veo limpo (bin/limpar_veo.py): pedido do dono 15/10, InventoReact/ManhwaReact"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\animes recap\\shorts\\sem-obra-d7ed9c_cap1_20261201\\video.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\animes recap\\shorts\\sem-obra-d7ed9c_cap1_20261201\\video.mp4",
+    "status": "aprovado",
+    "tamanho": 25677709,
+    "em": "2026-12-02T06:46:03-03:00",
+    "nota": "parceiro @kaijinre: análise do vídeo pronto ok; dono liberou a produção em 16/10"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\animes recap\\shorts\\bleach_cap1_20261123\\video.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\animes recap\\shorts\\bleach_cap1_20261123\\video.mp4",
+    "status": "aprovado",
+    "tamanho": 15857812,
+    "em": "2026-12-02T06:59:26-03:00",
+    "nota": "parceiro @kaijinre: análise do vídeo pronto ok; dono liberou a produção em 16/10"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\veo\\limpos\\recordes_mundia_20261202_064743.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\veo\\limpos\\recordes_mundia_20261202_064743.mp4",
+    "status": "aprovado",
+    "tamanho": 6670281,
+    "em": "2026-12-02T07:22:10-03:00",
+    "nota": "Veo limpo (bin/limpar_veo.py): pedido do dono 15/10, InventoReact/ManhwaReact"
+  },
+  "d:\\sistema\\1-video\\1-producao\\manhwa-react\\manhwa-react\\work\\rede_marca\\veo_recordes_mundia_20261202_064743__fatochocante.mp4": {
+    "arquivo": "D:\\sistema\\1-VIDEO\\1-producao\\manhwa-react\\manhwa-react\\work\\rede_marca\\veo_recordes_mundia_20261202_064743__fatochocante.mp4",
+    "status": "aprovado",
+    "tamanho": 6637554,
+    "em": "2026-12-02T07:25:50-03:00",
+    "nota": "herdada de D:\\hipercool-materiais\\veo\\limpos\\recordes_mundia_20261202_064743.mp4"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\animes recap\\shorts\\the-disastrous-life-of-saiki-k_cap1_20261124\\video.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\animes recap\\shorts\\the-disastrous-life-of-saiki-k_cap1_20261124\\video.mp4",
+    "status": "aprovado",
+    "tamanho": 36307474,
+    "em": "2026-12-02T07:54:13-03:00",
     "nota": "parceiro @kaijinre: análise do vídeo pronto ok; dono liberou a produção em 16/10"
   }
 }

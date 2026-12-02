@@ -1,37 +1,37 @@
 {
- "_quando": "2026-12-01T05:40",
+ "_quando": "2026-12-02T05:40",
  "_como": "média de log2(razão ajustada), 3 neutros; inteligencia_ajustada.py",
  "vozes": {
   "dino_da_silva_sauro_familia_dinossauro": [
-   -0.464,
+   -0.465,
    45
   ],
   "solemsun": [
-   -0.382,
+   -0.378,
    42
   ],
   "guugou": [
-   0.179,
-   38
+   0.205,
+   40
   ],
   "asuka_langley_evangelion": [
    0.264,
    3
   ],
   "jubertim": [
-   -0.265,
+   -0.249,
    50
   ],
   "iki": [
-   0.126,
-   36
+   0.117,
+   37
   ],
   "capitao_nascimento": [
    -0.489,
    9
   ],
   "walter_white_breaking_bad": [
-   -0.264,
+   -0.368,
    20
   ],
   "jessie_toy_story": [
@@ -39,23 +39,23 @@
    7
   ],
   "pie": [
-   0.181,
-   40
+   0.187,
+   41
   ],
   "kay_o_valorant": [
    0.185,
    2
   ],
   "d_va_overwatch": [
-   -0.558,
+   -0.559,
    8
   ],
   "cintilante_she_ra_flavia_saddy": [
-   0.022,
-   32
+   0.065,
+   33
   ],
   "mulher_maravilha": [
-   0.03,
+   0.061,
    14
   ],
   "marilia_mendonca": [
@@ -79,7 +79,7 @@
    2
   ],
   "ivete_sangalo": [
-   -0.466,
+   -0.448,
    19
   ],
   "mc_melody_brazilian_singer_v2_500": [
@@ -87,35 +87,35 @@
    15
   ],
   "ei_nerd": [
-   0.271,
-   34
+   0.268,
+   35
   ],
   "akali_lol": [
    -0.25,
    5
   ],
   "porao": [
-   0.044,
+   0.043,
    52
   ],
   "thomas_shelby_peaky_blinders": [
-   0.027,
+   0.042,
    25
   ],
   "jett_valorant": [
-   1.121,
+   1.117,
    11
   ],
   "pica_pau": [
-   -0.049,
-   60
+   -0.018,
+   61
   ],
   "seu_madruga": [
-   -0.247,
+   -0.225,
    16
   ],
   "woody": [
-   -0.268,
+   -0.271,
    13
   ],
   "sett_lol": [
@@ -123,63 +123,63 @@
    2
   ],
   "doinsuka": [
-   -0.371,
-   47
+   -0.366,
+   49
   ],
   "apostolo_valdemiro_santiago": [
-   -0.635,
+   -0.621,
    13
   ],
   "dinho_mamonas_assassinas": [
-   -0.234,
+   -0.221,
    12
   ],
   "baby_familia_dinossauro": [
-   0.03,
+   0.075,
    2
   ],
   "harry_potter": [
-   0.351,
+   0.362,
    19
   ],
   "kratos_god_of_war_2018": [
-   0.288,
+   0.337,
    7
   ],
   "mangaticos": [
-   -0.123,
+   -0.11,
    35
   ],
   "fatos_desconhecidos": [
-   -0.043,
+   -0.056,
    94
   ],
   "chico_selton": [
-   -1.309,
+   -1.31,
    13
   ],
   "moana": [
-   -0.031,
+   -0.024,
    64
   ],
   "ludmilla": [
-   -0.679,
+   -0.647,
    16
   ],
   "puss_in_boots_gato_de_botas_portuguese_d": [
-   -0.135,
+   -0.139,
    8
   ],
   "drezin": [
-   0.146,
-   50
+   0.19,
+   51
   ],
   "mike": [
-   0.088,
-   40
+   0.084,
+   41
   ],
   "chapolin_colorado": [
-   -0.939,
+   -0.927,
    54
   ],
   "buzz_lightyear": [
@@ -187,12 +187,12 @@
    5
   ],
   "solem8037": [
-   -0.229,
+   -0.226,
    49
   ],
   "alex_madagascar": [
-   -0.327,
-   12
+   -0.494,
+   13
   ],
   "husk_hazbin_hotel": [
    0.143,
@@ -203,7 +203,7 @@
    14
   ],
   "patolino": [
-   -0.002,
+   0.018,
    52
   ],
   "hanako_san_yo_kai_watch": [
@@ -215,15 +215,15 @@
    2
   ],
   "chamber_valorant": [
-   -0.113,
-   58
+   -0.149,
+   60
   ],
   "luiz_carlos_persy": [
-   0.092,
-   124
+   0.086,
+   125
   ],
   "verosika_helluva_boss_fandub": [
-   -0.449,
+   -0.45,
    9
   ],
   "ashley_graham_re4_remake": [
@@ -231,7 +231,7 @@
    15
   ],
   "ashe_overwatch": [
-   0.228,
+   0.223,
    5
   ],
   "ilulu_kobayashi_san_dragon_maid": [
@@ -239,15 +239,15 @@
    12
   ],
   "mattz": [
-   -0.126,
+   -0.128,
    46
   ],
   "homem_de_ferro_tony_stark": [
-   0.117,
+   0.125,
    18
   ],
   "naruto": [
-   0.321,
+   0.319,
    18
   ],
   "lula_molusco": [
@@ -255,7 +255,7 @@
    2
   ],
   "ijax": [
-   -0.013,
+   0.01,
    40
   ],
   "omelhormanhwa": [
@@ -267,35 +267,35 @@
    5
   ],
   "kkvirjao": [
-   -0.037,
+   -0.019,
    32
   ],
   "bills": [
-   0.248,
-   3
+   0.212,
+   4
   ],
   "braum_lol": [
    -0.283,
    2
   ],
   "gru_hassum": [
-   -0.57,
+   -0.572,
    4
   ],
   "pato_donald": [
-   0.273,
-   5
+   0.542,
+   6
   ],
   "momo": [
-   -0.005,
-   35
+   0.028,
+   36
   ],
   "professor_girafales": [
-   -0.867,
-   2
+   -1.286,
+   4
   ],
   "mei_overwatch": [
-   0.611,
+   0.639,
    15
   ],
   "seu_sirigueijo_peter_griffin": [
@@ -303,7 +303,7 @@
    3
   ],
   "quico": [
-   0.774,
+   0.825,
    3
   ],
   "trunks_crianca": [
@@ -311,11 +311,11 @@
    2
   ],
   "mestre_kame": [
-   -0.468,
+   -0.474,
    4
   ],
   "cell": [
-   0.563,
+   0.56,
    5
   ],
   "chaves_chapolin": [
@@ -331,7 +331,7 @@
    7
   ],
   "cid_moreira": [
-   0.856,
+   0.822,
    24
   ],
   "saitama": [
@@ -343,11 +343,11 @@
    4
   ],
   "optimus_prime": [
-   -0.292,
+   -0.26,
    4
   ],
   "sukuna": [
-   -0.926,
+   -0.943,
    2
   ],
   "barba_branca": [
@@ -355,28 +355,28 @@
    5
   ],
   "pedro_bial": [
-   0.029,
-   32
+   0.039,
+   38
   ],
   "faustao": [
-   -0.243,
+   -0.248,
    5
   ],
   "julius": [
-   1.089,
-   19
+   0.911,
+   21
   ],
   "sonic_manolo_rey": [
-   0.31,
+   0.361,
    16
   ],
   "sam_winchester": [
-   0.168,
-   26
+   0.089,
+   31
   ],
   "pato_donald_galvan": [
-   -0.53,
-   3
+   -0.272,
+   4
   ]
  }
 }

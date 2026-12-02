@@ -1,0 +1,25 @@
+{
+ "conta": "advance_novoestrela",
+ "marca": "Advance Solar",
+ "capa": "Como o sol de Castanhal vira economia?",
+ "slides": [
+  {
+   "titulo": "Captação da luz solar",
+   "texto": "Os painéis instalados no telhado recebem a radiação do sol ao longo do dia e a transformam em energia elétrica contínua para o seu imóvel."
+  },
+  {
+   "titulo": "Conversão para uso",
+   "texto": "O inversor solar transforma essa corrente contínua na energia alternada que alimenta suas lâmpadas, eletrodomésticos e equipamentos sem complicações."
+  },
+  {
+   "titulo": "Integração com a rede",
+   "texto": "A energia produzida é usada na hora. Se houver sobra, ela é enviada para a rede elétrica local, gerando créditos para abatimento."
+  },
+  {
+   "titulo": "Uso dos créditos",
+   "texto": "Nos momentos sem sol, você consome a energia da rede e utiliza os créditos acumulados para diminuir o valor da sua fatura."
+  }
+ ],
+ "legenda": "Entender como a energia solar funciona é o primeiro passo para aproveitar o sol da nossa região.\nFale com a equipe da Advance Solar e tire suas dúvidas sobre essa tecnologia para a sua casa ou empresa.",
+ "gerado_em": "2026-12-02T07:24:54"
+}

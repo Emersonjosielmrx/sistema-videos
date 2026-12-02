@@ -1,0 +1,25 @@
+{
+ "conta": "msenergysolar.pa",
+ "marca": "MS Energy",
+ "capa": "Como o calor do Pará afeta o painel?",
+ "slides": [
+  {
+   "titulo": "Luz e temperatura são diferentes",
+   "texto": "Os painéis solares precisam de luz para gerar energia, não de calor. A radiação solar intensa é o fator essencial para a produção eficiente de eletricidade."
+  },
+  {
+   "titulo": "Efeito da temperatura extrema",
+   "texto": "Quando a temperatura da placa fica muito elevada, a eficiência dos componentes internos diminui levemente, um comportamento físico padrão dos equipamentos eletrônicos."
+  },
+  {
+   "titulo": "Vento ajuda na ventilação",
+   "texto": "A instalação correta mantém um espaço entre o telhado e os painéis. Essa circulação de ar ajuda a resfriar o sistema e manter o rendimento estável."
+  },
+  {
+   "titulo": "Tecnologia adaptada ao clima",
+   "texto": "Os equipamentos modernos são projetados para suportar o clima tropical, garantindo alta durabilidade e geração contínua mesmo em dias quentes no Pará."
+  }
+ ],
+ "legenda": "Você sabia que a luz do sol é o que realmente importa para a sua geração de energia?\nEntender como o seu sistema funciona ajuda a valorizar cada dia de sol no Pará.",
+ "gerado_em": "2026-12-02T07:20:58"
+}

@@ -622,3 +622,10 @@ efazer_caps.log mostra histórico recente de processamento de capítulos. Nenhum
 - O que fiz: Nenhum código alterado (Modo Só Aviso). Apenas verificação dos logs e registro no diário.
 - CONSERTO PROPOSTO: nenhum
 - Estado: NADA A FAZER
+
+## 20261202_0715 — Ronda de rotina e verificação da fila automática (Modo Só Aviso)
+- Motivo: Ronda de rotina do vigia para verificar se a fila está andando de verdade, checar travamentos e relatar o estado da produção.
+- O que achei (com trecho de log): O arquivo ila_postagem.log e o ila_ciclo.log registram execução contínua e normal dos ciclos. A mensagem "fila de capítulos terminada — adicione a próxima obra em config/fila.json" indica que os capítulos da obra atual foram concluídos, mantendo a estabilidade operacional sem travamentos ou falhas críticas.
+- O que fiz: Nenhum código alterado (Modo Só Aviso). Apenas leitura e verificação dos logs e registro no diário.
+- CONSERTO PROPOSTO: Nenhum (comportamento normal de conclusão de fila de capítulos aguardando nova obra ou acompanhamento padrão).
+- Estado: NADA A FAZER

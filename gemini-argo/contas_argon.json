@@ -4,35 +4,36 @@
    "email": "emersonjosiel2029@gmail.com",
    "apelido": "emersonjosiel2029",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-02T01:11",
+   "ultimo_uso": "2026-12-02T07:35",
    "erros_seguidos": 0,
-   "volta_exata": true,
+   "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 2109,
-    "erros": 411,
-    "seg_total": 89937.4
+    "ok": 2120,
+    "erros": 416,
+    "seg_total": 90325.8
    },
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
-   "voltou_em": "2026-12-01T22:25",
+   "voltou_em": "2026-12-02T07:02",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "emersonjosiel2030@gmail.com",
    "apelido": "emersonjosiel2030",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-02T02:16",
+   "ultimo_uso": "2026-12-02T06:42",
    "erros_seguidos": 0,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 1541,
-    "erros": 384,
+    "erros": 390,
     "seg_total": 71984.2
    },
    "voltou_em": "2026-12-01T23:23",
-   "ultimo_erro": "resposta vazia",
-   "cookies_novos_em": "<SEGREDO_REMOVIDO>"
+   "ultimo_erro": "passou de 580s (a VPS já desistiu)",
+   "cookies_novos_em": "<SEGREDO_REMOVIDO>",
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "comoseriasecomia@gmail.com",
@@ -98,16 +99,16 @@
    "email": "inovaremanhwaversethai@gmail.com",
    "apelido": "inovaremanhwaversethai",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-01T23:05",
+   "ultimo_uso": "2026-12-02T05:50",
    "erros_seguidos": 0,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 1360,
-    "erros": 393,
+    "erros": 396,
     "seg_total": 51632.9
    },
-   "ultimo_erro": "resposta vazia",
+   "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "voltou_em": "2026-12-01T15:36",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
@@ -136,39 +137,39 @@
    "email": "inovaremanhwabr@gmail.com",
    "apelido": "inovaremanhwabr",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-01T13:38",
-   "erros_seguidos": 2,
+   "ultimo_uso": "2026-12-02T06:16",
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 1277,
-    "erros": 341,
+    "erros": 344,
     "seg_total": 45731.9
    },
-   "ultimo_erro": "('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remot",
+   "ultimo_erro": "passou de 580s (a VPS já desistiu): corto para não gastar cota",
    "volta_exata": false,
    "voltou_em": "2026-11-28T20:33",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "confirmar_volta": true,
    "espera_min": 180,
-   "sem_cota_ate": "2026-12-02T05:52",
+   "sem_cota_ate": "2026-12-02T09:39",
    "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "inovaremanhwaverseing@gmail.com",
    "apelido": "inovaremanhwaverseing",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-02T00:16",
+   "ultimo_uso": "2026-12-02T06:37",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 1223,
-    "erros": 372,
+    "erros": 375,
     "seg_total": 48623.6
    },
    "volta_exata": true,
    "voltou_em": "2026-12-02T00:16",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "ultimo_erro": "resposta vazia"
+   "ultimo_erro": "HTTPSConnectionPool(host='gemini.google.com', port=443): Max retries exceeded with url: /app (Caused by SSLError(SSLEOFE"
   },
   {
    "email": "aulacomia@gmail.com",
@@ -513,7 +514,8 @@
    "voltou_em": "2026-11-16T05:02",
    "confirmar_volta": true,
    "espera_min": 180,
-   "sem_cota_ate": "2026-12-02T05:12"
+   "sem_cota_ate": "2026-12-02T05:12",
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "emersonjosiel2031@gmail.com",
@@ -537,12 +539,12 @@
    "email": "entrevistacomia@gmail.com",
    "apelido": "entrevistacomia",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-01T06:53",
-   "erros_seguidos": 2,
+   "ultimo_uso": "2026-12-02T06:58",
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 30,
-    "erros": 133,
+    "erros": 134,
     "seg_total": 1313.3
    },
    "ultimo_erro": "entrevistacomia: ressincronização pelo cofre falhou (conta deslogada?)",

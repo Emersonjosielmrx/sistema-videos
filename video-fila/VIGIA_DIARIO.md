@@ -745,3 +745,28 @@ et::ERR_TIMED_OUT / ERR_TUNNEL_CONNECTION_FAILED), enquanto o postador geral con
 - Causa provável: PC2 desligado ou daemon de renderização/alimentação inacessível na rede local/Tailscale.
 - CONSERTO PROPOSTO: nenhum (Modo só aviso ativo — o vigia não pode religar PCs remotos, alterar configurações nem interferir na infraestrutura).
 - Estado: NADA A FAZER
+## 20261202_0415 � Recap longo pausado por falta de contas e timeout/proxy no PC2/yt-dlp
+- Motivo / O que achei (trecho de log): anime_ocioso e parceiro_postar mostram recap longo pausado (contas esgotadas/401, timeout scp/HTTP 408 no worker PC2 e bloqueio proxy/yt-dlp), enquanto o parceiro_diario e rotinas curtas operam normalmente.
+- Causa prov�vel: Limite de cota di�ria do YouTube nas contas das GPUs e timeout/laten�a de rede no envio da fonte ao worker PC2.
+- CONSERTO PROPOSTO: Nenhum (modo apenas aviso; verificar limites de cota e estabilidade de rede/proxy do PC2).
+- Estado: NADA A FAZER
+## 20261202_0441 � parceiro-postar: timeout transiente no YouTube Studio (Filme Noturno) e status da VPS ileg�vel
+- Motivo / O que achei (trecho de log): `[2026-12-02 04:23:13] Filme Noturno: n�o subiu my-lovely-angel_cap1_20261119 (erro: Error: Page.goto: net::ERR_TIMED_OUT at https://studio.youtube.com/channel/UCfP-zfZaA-n6lK7CyQl197g/videos/upload?d=ud&hl=pt-BR)` e timeout na consulta de status da VPS.
+- Causa prov�vel: Lentid�o pontual na rede ou no carregamento da p�gina de upload do YouTube Studio pelo Playwright durante o envio do canal Filme Noturno, combinada com oscila��o na consulta � VPS.
+- CONSERTO PROPOSTO: nenhum (falha transiente de rede e carregamento de p�gina do YouTube Studio; resolve-se automaticamente nas pr�ximas execu��es do agendador).
+- Estado: NADA A FAZER
+## 20261202_0455 — parceiro-postar: agendamento com sucesso de ForjaReact e Fio da Meada, e aviso de cota diária
+- Motivo / O que achei (trecho de log): [2026-12-02 04:52:04] ForjaReact: AGENDADO https://youtu.be/133yl6IhOHI -> 06/12 21:45 lá | A PLATAFORMA FALHOU no SHOW mas a CANTORA não DEIXA a cena ficar fra e [2026-12-02 04:55:13] Fio da Meada: AGENDADO https://youtu.be/kedD27gPbfk -> 05/12 22:00 lá | ELE ESCONDIA ALGO no ESCURO do QUARTO e a CIDADE inteira ficou chocada (com aviso de cota do dia 0 na sequência).
+- Causa provável: Funcionamento normal das postagens e agendamentos do parceiro diário, com respeitador de cotas configuradas para evitar excessos.
+- CONSERTO PROPOSTO: nenhum (sistema operando normalmente sem erros bloqueantes).
+- Estado: OK
+## 20261202_0615 — Vigia: Disco D com 7.98 GB livres (abaixo do limite de 8 GB)
+- Motivo / O que achei (trecho de log): Unidade D: com 7.98 GB livres (abaixo do limite mínimo de 8 GB estabelecido para a produção), conforme monitoramento do espaço em disco.
+- Causa provável: Acúmulo de arquivos temporários, logs, workspaces e mídias geradas pelos projetos ao longo do funcionamento contínuo.
+- CONSERTO PROPOSTO: Nenhum (Modo só aviso ativo — a limpeza de arquivos de produção, workspaces ou cache é estritamente proibida pelas regras rígidas do vigia; o sistema de limpeza automática gerenciará o espaço quando necessário).
+- Estado: NADA A FAZER
+## 20261202_0657 — Recap longo: alimentador travado (48 min sem dar a volta) — reiniciado
+- Motivo / O que achei (trecho de log): anime_health_monitor.log relatou que o alimentador do recap longo estava travado (48 minutos sem dar a volta), sendo reiniciado automaticamente.
+- Causa provável: Pequena lentidão ou bloqueio transitório no loop de checagem do alimentador do recap longo.
+- CONSERTO PROPOSTO: nenhum (alimentador já reiniciado e operando normalmente; modo só aviso ativo).
+- Estado: NADA A FAZER

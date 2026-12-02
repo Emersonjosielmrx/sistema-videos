@@ -1,48 +1,45 @@
-RONDA AUTOMATICA 02/12 03:20 (PC1)
+RONDA AUTOMATICA 02/12 07:20 (PC1)
 ########## PC1
-RONDA PC1 02/12 03:20
-[MAQUINA] D livre 7,9 GB | C livre 12,6 GB | RAM livre 8,5 GB | commit 16,8 GB | CPU 100%
+RONDA PC1 02/12 07:20
+[MAQUINA] D livre 9,5 GB | C livre 13,5 GB | RAM livre 9,3 GB | commit 12,5 GB | CPU 100%
 [POSTAGEM] ligada
 [TAREFAS COM ERRO] 8
+  - BuscarFontesCampeas (0x1, 02 06:10)
   - FacebookPaginas (0x1, 01 23:20)
   - LogarColab (0x41306, 30 16:15)
   - LogarColab7 (0x41306, 30 21:08)
   - LongoHibrido_Noite (0xFFFFFFFF, 01 03:16)
-  - MSEnergy_VigiaClientes (0x1, 02 03:15)
+  - MSEnergy_VigiaClientes (0x1, 02 07:15)
   - PararQR_G20_tmp (0x1, 30 23:59)
-  - Produto_Videos (0x41306, 01 13:41)
-  - ShortsNoSTI (0x1, 02 03:16)
+  - ShortsNoSTI (0x1, 02 07:16)
 [LACOS] todos vivos
 [PONTES KAGGLE/COLAB] 64 portas abertas
 [CELULARES adb] 6 conectados (esperado 5: A2 G20 A3 S20 S20U): 100.75.139.24:5555 100.87.168.9:5555 192.168.18.177:5555 192.168.18.230:42137 192.168.18.50:5555 adb-RCV48LBYB6PJS4DA-vM53W7._adb-tls-connect._tcp
-[ALARMES DO VIGIA] (relatorio de 9 min atras)
-  - facebook: mesmo erro 10x em 6 h
-  - facebook: mesmo erro 6x em 6 h
-  - facebook: mesmo erro 6x em 6 h
+[ALARMES DO VIGIA] (relatorio de -1 min atras)
   - MS Energy Facebook: sem sucesso há 9999 h (limite 36 h)
   - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
-  - celulares: mesmo erro 12x em 6 h
   - celulares: 3 celulares fora do adb
+  - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 02 06:10)
   - [ronda] TAREFAS COM ERRO: FacebookPaginas (0x1, 01 23:20)
   - [ronda] TAREFAS COM ERRO: LogarColab (0x41306, 30 16:15)
   - [ronda] TAREFAS COM ERRO: LongoHibrido_Noite (0xFFFFFFFF, 01 03:16)
   - [ronda] TAREFAS COM ERRO: PararQR_G20_tmp (0x1, 30 23:59)
-  - [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
+  - [ronda] KIT 3D: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
   - [ronda] asusx: !! servicos falhos: bluetooth.service testes-mint.service
-[RELATORIOS VELHOS] Estado fila Facebook (7 h)
+[RELATORIOS VELHOS] Estado fila Facebook (11 h)
 [ANUNCIOS REMOTION] ultimo: msenergycap_20261202_002112 (0,0 h atras)
-[LOGS COM TRACEBACK no fim do log (mexidos na ultima hora)] instagram_20261202.log (1), aprendizado.log (3), vigia_clientes.log (6)
+[LOGS COM TRACEBACK no fim do log (mexidos na ultima hora)] aprendizado.log (3), vigia.log (1), vigia_clientes.log (6)
 [FACEBOOK] pontes: 18558 ok, 18569 ok / travas de PID morto: 0 / bloqueios 368 em 2h: 0
 [CELULARES] posts PRONTO hoje: 4 / ultimo: 02/12 01:00:55 20261201_1230_S20_el2043: PRONTO 
-[SUPERVISOR] Shorts parceiro AGENDADO hoje: 39 / TikTok OK hoje: 20
-[INSTAGRAM] OK hoje: 8 / falhas de link publico (uguu/litterbox): 1 / ultimo OK: 02:10
+[SUPERVISOR] Shorts parceiro AGENDADO hoje: 64 / TikTok OK hoje: 35
+[INSTAGRAM] OK hoje: 16 / falhas de link publico (uguu/litterbox): 1 / ultimo OK: 07:13
 [KIT 3D] !! parado: fila de temas vazia (temas.json) - a dona precisa acrescentar temas
 [TAREFAS ATRASADAS] nenhuma
 [INVENTARIO] 269 tarefas / novas: 0 / sumiram: 0
 [HANDOFFS 24h no PC1] 
-[VIEWS 24h x 24h antes] 42 canais medidos | coleta de 0 h atras | subiram: ManhwaReact 437->1833, Bicho Noturno 1173->2900, Manhwa Noturno 1103->2945, Mistérios Noturnos 2280->6311, inovare manhwa br 1735->6047, Clínica Lucrativa IA 460->936
+[VIEWS 24h x 24h antes] 42 canais medidos | coleta de 1 h atras | subiram: ManhwaReact 437->1833, Bicho Noturno 1173->2900, Manhwa Noturno 1103->2945, inovare manhwa br 1735->6047, Anime Noturno 769->1900
   !! VIEWS DESABARARAM: Game Noturno 1025->86 (ganho do dia anterior -> ultimas 24 h)
-[KAGGLE] GPUs curto 0/46 | longo 0/11 | reserva na meta 2/22 | balanco de 0.2 h atras | canais sem estoque: 3
+[KAGGLE] GPUs curto 0/46 | longo 0/11 | reserva na meta 1/22 | balanco de 0.2 h atras | canais sem estoque: 3
   !! NENHUMA GPU do Kaggle rodando
 [ESTADO] arquivos .json de controle conferidos em 15 pastas | vazios/quebrados: 0
 [CATALOGO] 41 projetos (ativo 32, parado 4, parcial 4, teste 1) | 220 tarefas com dono | 24 avulsas | sem dono: 11 | avisos: 11
@@ -57,40 +54,40 @@ RONDA PC1 02/12 03:20
   !! AVISO catalogo: TAREFA SEM DONO no catalogo (ligada): RefazerVel80_27_29
   !! AVISO catalogo: TAREFA SEM DONO no catalogo (ligada): RepostarP29_Itau
   !! AVISO catalogo: TAREFA SEM DONO no catalogo (ligada): RepostarVel80_27_29
-[PRODUCAO DE VIDEO] (do catalogo) ok: parceiro 0h, anuncios 2h, empresas 0h, produtos 11h, ia-midia 3h, manhwa-react 3h, celulares 1h
+[PRODUCAO DE VIDEO] (do catalogo) ok: parceiro 0h, anuncios 6h, empresas 4h, produtos 0h, ia-midia 1h, manhwa-react 0h, celulares 5h
 !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 ########## NOTEBOOKS
-[asusx] disco 21% | carga 0.00 | ram livre 9938 MB | ligado desde 2026-11-28 00:59:58
+[asusx] disco 21% | carga 0.31 | ram livre 9953 MB | ligado desde 2026-11-28 00:59:58
   !! servicos falhos: bluetooth.service testes-mint.service 
   temperatura max 42 C
-[hp] disco 42% | carga 0.80 | ram livre 6015 MB | ligado desde 2026-11-25 23:08:54
+[hp] disco 42% | carga 0.48 | ram livre 5878 MB | ligado desde 2026-11-25 23:08:54
   temperatura max 53 C
-[sti] disco 83% | carga 0.00 | ram livre 6503 MB | ligado desde 2026-11-27 23:48:32
-  temperatura max 49 C
-[x200ma] disco 18% | carga 0.06 | ram livre 1240 MB | ligado desde 2026-11-25 20:10:43
-  temperatura max 49 C
-[itau] disco 22% | carga 0.00 | ram livre 10404 MB | ligado desde 2026-11-27 22:10:50
-  temperatura max 53 C
-[asus] disco 9% | carga 0.00 | ram livre 1014 MB | ligado desde 2026-11-27 12:12:25
+[sti] disco 83% | carga 0.12 | ram livre 6602 MB | ligado desde 2026-11-27 23:48:32
+  temperatura max 47 C
+[x200ma] disco 18% | carga 0.13 | ram livre 1237 MB | ligado desde 2026-11-25 20:10:43
+  temperatura max 48 C
+[itau] disco 22% | carga 1.74 | ram livre 9855 MB | ligado desde 2026-11-27 22:10:50
+  temperatura max 68 C
+[asus] disco 9% | carga 0.00 | ram livre 1011 MB | ligado desde 2026-11-27 12:12:25
   temperatura max 76 C
 ########## VPS
-[hermes-prod] disco 53% | ram livre 5201 MB
+[hermes-prod] disco 53% | ram livre 5225 MB
   !! backup_v2.log: [backup] ERRO: container infra_postgres não encontrado
-[hermes-staging] disco 36% | ram livre 16761 MB
-  !! container parou recente: evo3_evolution.1.2bpljbb875c2sgo8s9vn0bx4d Exited (137) 3 hours ago
-  !! container parou recente: evo3_evolution.1.1goo80n0f5nalppfehxr0b4sf Exited (137) 9 hours ago
-  !! container parou recente: evo3_evolution.1.8vpfxn379nu9imtyfd00s2pt5 Exited (137) 15 hours ago
-  !! container parou recente: evo3_evolution.1.0n03n3ms8rr3e9azv3d03tsb6 Exited (137) 21 hours ago
-[hermes-bloqueio] disco 86% | ram livre 6021 MB
+[hermes-staging] disco 36% | ram livre 16727 MB
+  !! container parou recente: evo3_evolution.1.jol4etlgfyxg96soe5x622wu2 Exited (137) About an hour ago
+  !! container parou recente: evo3_evolution.1.2bpljbb875c2sgo8s9vn0bx4d Exited (137) 7 hours ago
+  !! container parou recente: evo3_evolution.1.1goo80n0f5nalppfehxr0b4sf Exited (137) 13 hours ago
+  !! container parou recente: evo3_evolution.1.8vpfxn379nu9imtyfd00s2pt5 Exited (137) 19 hours ago
+[hermes-bloqueio] disco 85% | ram livre 6256 MB
   !! servico falho: systemd-networkd-wait-online.service
-  !! container parou recente: redroid Exited (137) 6 hours ago
-  !! VPS hermes-bloqueio DISCO ACIMA DE 85% (86%)
+  !! container parou recente: redroid Exited (137) 3 hours ago
+  !! VPS hermes-bloqueio DISCO ACIMA DE 85% (85%)
 ########## CELULARES
 [s20] !! sem ssh
-[s20ultra] ok | bateria 27% CHARGING | 35.3 C
+[s20ultra] ok | bateria 12% CHARGING | 34.7 C
 [a2] !! sem ssh
-[a3] ok | bateria 84% DISCHARGING | 30.0 C
-[g20] ok | bateria 99% CHARGING | 33.5 C
+[a3] ok | bateria 76% DISCHARGING | 33.0 C
+[g20] ok | bateria 97% CHARGING | 33.3 C
 ########## OMARCHY (creditos das IAs, vigias, chats - gravado pela Omarchy)
 [IA 1min] 1min 17/19 (atualizado ha 2 min)
 [IA Antigravity] Opus 5.5 2/4 (atualizado ha 68 min)
@@ -153,4 +150,4 @@ RONDA PC1 02/12 03:20
    dona: oi
    chat: Oi! Como posso ajudar?
 (omarchy.txt gravado 28/11 13:47)
-  !! parte da Omarchy velha ha 5143 min (Omarchy desligada ou timer ronda-omarchy parado)
+  !! parte da Omarchy velha ha 5381 min (Omarchy desligada ou timer ronda-omarchy parado)

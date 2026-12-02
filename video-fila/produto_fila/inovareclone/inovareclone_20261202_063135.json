@@ -1,0 +1,126 @@
+{
+ "conta": "inovareclone",
+ "produto": "avatar_ia",
+ "marca": "Inovare Clone",
+ "titulo": "Avatar IA com fala em português e naturalidade",
+ "legenda": "Comunicação natural e presença ativa para o seu negócio sem complicações.\nTenha seu próprio avatar com IA nas redes sociais.\nSaiba mais no link no perfil.\n\n👉 Chame no direct • link no perfil",
+ "roteiro": {
+  "gancho_tela": "Vídeos com sotaque estranho?",
+  "pergunta_cliente": "IA para gravar vídeos fala em português direito?",
+  "blocos": [
+   {
+    "rotulo": "O receio",
+    "fala": "Eu achava que ferramenta digital soaria robotizada e afastaria meus clientes locais.",
+    "visual": "imagem",
+    "cenario_en": "a modern and tidy Brazilian office, well lit, natural daylight, professional desk",
+    "destaques": [
+     "soaria robotizada",
+     "clientes locais"
+    ],
+    "prompt_en": "a modern and tidy Brazilian office, well lit, natural daylight, professional desk, no people in focus",
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovareclone_20261202_063722_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "A tecnologia reproduz sua própria comunicação, entregando fala em português e posturas automáticas.",
+    "visual": "conversa",
+    "cenario_en": "",
+    "destaques": [],
+    "prompt_en": "",
+    "conversa": [
+     {
+      "de": "cliente",
+      "texto": "Vocês gravam os vídeos em português?"
+     },
+     {
+      "de": "empresa",
+      "texto": "Sim, a fala em português e as posturas automáticas ficam cem por cento suas."
+     },
+     {
+      "de": "cliente",
+      "texto": "Perfeito, parece bem natural."
+     }
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Hoje meu avatar com IA posta todo dia com clareza e credibilidade.",
+    "visual": "apresentador",
+    "cenario_en": "a modern and tidy Brazilian office, well lit, natural daylight, professional desk",
+    "destaques": [
+     "posta todo dia",
+     "clareza e credibilidade"
+    ],
+    "prompt_en": "",
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovareclone_20261202_063722_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovareclone_20261202_063722_1.png"
+   }
+  ],
+  "legenda": "Comunicação natural e presença ativa para o seu negócio sem complicações.\nTenha seu próprio avatar com IA nas redes sociais.\nSaiba mais no link no perfil.",
+  "titulo": "Avatar IA com fala em português e naturalidade",
+  "modelo_roteiro": "antigravity/gemini-3.8-flash-tiered (Argon falhou)",
+  "pauta_id": "voz_portugues",
+  "pauta_tipo": "objecao",
+  "tempo_roteiro_s": 342,
+  "tentativas_roteiro": 4
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "fatos_desconhecidos",
+ "efeito_transicao": "glitch",
+ "trilha": "calm_chill.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\inovareclone_20261202_063135\\dono_3.mp4",
+ "duracao_s": 28.5,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-02T07:12:03",
+ "variante": "dono_abre_fecha",
+ "cenas_dono_feitas": [
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [],
+ "veo_extra_feitos": [],
+ "veo_total": 1,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.99,
+   "fala": "IA para gravar vídeos fala em português direito?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.99,
+   "fim": 11.13,
+   "fala": "Eu achava que ferramenta digital soaria robotizada e afastaria meus clientes locais.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 2,
+   "ini": 11.13,
+   "fim": 18.44,
+   "fala": "A tecnologia reproduz sua própria comunicação, entregando fala em português e posturas automáticas.",
+   "tipo": "conversa"
+  },
+  {
+   "n": 3,
+   "ini": 18.44,
+   "fim": 24.55,
+   "fala": "Hoje meu avatar com IA posta todo dia com clareza e credibilidade.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 24.55,
+   "fim": 28.5,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ]
+}

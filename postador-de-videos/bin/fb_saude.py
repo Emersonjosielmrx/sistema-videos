@@ -67,14 +67,13 @@ def livre(conta):
         return False
 
 
-def _ponte_ok(porta, tentativas=2, timeout=15):
+def _ponte_ok(porta):
     op = urllib.request.build_opener(urllib.request.ProxyHandler({"http": f"http://127.0.0.1:{porta}"}))
-    for i in range(tentativas):
+    for _ in range(2):
         try:
-            return op.open("http://api.ipify.org", timeout=timeout).status == 200
+            return op.open("http://api.ipify.org", timeout=20).status == 200
         except Exception:  # noqa: BLE001
-            if i < tentativas - 1:
-                time.sleep(2)
+            time.sleep(3)
     return False
 
 
@@ -105,14 +104,17 @@ def ponte(conta, saida):
     pids = _donos_da_porta(porta)
     if len(pids) <= 1 and _ponte_ok(porta):
         return True
+    if len(pids) > 1 and not livre(conta) and _ponte_ok(porta):
+        print(f"[saude] {conta}: {len(pids)} pontes na porta {porta} com rodada no ar — limpo quando ficar livre", flush=True)
+        return True
     for pid in pids:
         subprocess.run(["taskkill", "/PID", pid, "/T", "/F"], capture_output=True, creationflags=SEM_JANELA)
     if pids:
         time.sleep(2)
     subprocess.Popen([PYW, PONTE, str(n), str(porta)], stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, creationflags=SEM_JANELA | 0x00000008, close_fds=True)
-    for _ in range(4):
+    for _ in range(10):
         time.sleep(2)
-        if _ponte_ok(porta, tentativas=1, timeout=10):
+        if _ponte_ok(porta):
             print(f"[saude] {conta}: ponte {saida} (porta {porta}) estava caída — religada", flush=True)
             _avisar(f"Facebook: a ponte {saida} da conta {conta} tinha caído e foi religada sozinha.", importante=False)
             return True

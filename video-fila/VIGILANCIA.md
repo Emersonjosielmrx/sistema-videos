@@ -1,15 +1,13 @@
-# Vigilância 24 h — 2026-12-02T04:01:05
+# Vigilância 24 h — 2026-12-02T08:00:57
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (13)
-- facebook: mesmo erro 10x em 6 h
-- facebook: mesmo erro 6x em 6 h
-- facebook: mesmo erro 6x em 6 h
+## Alarmes desta volta (11)
 - MS Energy Facebook: sem sucesso há 9999 h (limite 36 h)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
-- celulares: mesmo erro 9x em 6 h
+- celulares: mesmo erro 4x em 6 h
 - celulares: 3 celulares fora do adb
+- [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 02 06:10)
 - [ronda] TAREFAS COM ERRO: FacebookPaginas (0x1, 01 23:20)
 - [ronda] TAREFAS COM ERRO: LogarColab (0x41306, 30 16:15)
 - [ronda] TAREFAS COM ERRO: LongoHibrido_Noite (0xFFFFFFFF, 01 03:16)
