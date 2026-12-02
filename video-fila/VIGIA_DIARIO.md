@@ -792,3 +792,9 @@ et::ERR_TIMED_OUT / ERR_TUNNEL_CONNECTION_FAILED), enquanto o postador geral con
 - Causa provável: Lentidão momentânea no loop do alimentador longo e acúmulo normal de dados no disco D: da produção.
 - CONSERTO PROPOSTO: nenhum (alimentador já reiniciado pelo próprio monitor; modo só aviso ativo proíbe limpeza de disco e alterações manuais).
 - Estado: NADA A FAZER
+
+## 20261202_1618 — Recap longo pausado (sem contas/GPU) e worker PC2 sem resposta
+- Motivo / O que achei (trecho de log): anime_health_monitor.log relata worker PC2 NÃO responde em [('100.125.7.77', 8772), ('192.168.18.7', 8771)] e recap longo pausado por falta de contas livres/verificadas (21 de 90), além de timeout no YouTube Studio para parceiro.
+- Causa provável: Limite de cota/contas do YouTube associadas às GPUs e PC2 offline/inativo.
+- CONSERTO PROPOSTO: Nenhum (modo só aviso; aguardar verificação de contas pela dona e religação do PC2 se aplicável).
+- Estado: NADA A FAZER

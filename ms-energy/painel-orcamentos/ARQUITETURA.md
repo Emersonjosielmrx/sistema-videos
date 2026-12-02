@@ -109,7 +109,19 @@ Do Omarchy o caminho é Omarchy → `scp` para o PC1 → `"C:\Program Files\Git\
   em “WhatsApp dos vendedores” (`?vendedor=ID`).
 - 27/11: a linha da Advance estava **desconectada** (`logged_out`) no Hermes — o Luiz precisa reconectar pelo QR.
 
-## 10. Histórico
+## 10. Correções de 02/12 (reclamação do Luiz)
+- **Causa achada no banco:** os campos de dinheiro eram `type=number` e liam "2.000" como 2 → centrais gravadas a R$ 2,00
+  (MS2612-0001 Angélica, MS2612-0002 Leonardo) e o "Aumentar o valor" com ponto era recusado. Agora `lerValor()` aceita
+  "2.000", "2.000,50", "R$ 2000".
+- **Ar-condicionado:** entra pelo valor EXATO que o vendedor digita (sem os 10%). Material solar segue com o acréscimo oculto.
+- **Valor a mais** (`dados.valor_mais`): quantia exata somada ao total, sem acréscimo; substitui o "valor final" para o vendedor.
+- **Vendedor não vê preço de item** (catálogo chega com preço 0, resumo sem solar/itens/desconto); só o total. O PDF já não
+  mostrava preço por item.
+- **Registro de atividade** (tabela `atividade`, tela admin "Registro de atividade"): orçamentos criados/editados com o que foi
+  digitado, erros de tela e de gravação, e o botão "Reclamar ou sugerir" do vendedor.
+- Celular: o modo completo ficava com ~930 px de largura e o "Avançar" saía da tela → CSS do `@media (max-width:900px)`.
+- Cópias `.bak_02dez` de app.py, motor.py, web/app.js, web/index.html e web/app.css na VPS.
+## 11. Histórico
 - 27/11/2026 — v3: ar-condicionado com preço do vendedor (+10% oculto) e “Meu WhatsApp” (FluxIA + Hermes).
 - 27/11/2026 — v2: acréscimo oculto, travas do vendedor, margem 10% no financiamento, Orçamento fácil.
 - 27/11/2026 — versão 1 publicada e conferida (login, cálculo, orçamento, PDF 10–11 páginas em ~3 s, link público,

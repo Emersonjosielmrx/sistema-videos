@@ -65,6 +65,8 @@ def iniciar_banco():
             visualizacoes INTEGER DEFAULT 0, ultima_visualizacao TEXT, fechado_em TEXT, motivo_perda TEXT DEFAULT '',
             proximo_contato TEXT DEFAULT '');
         CREATE TABLE IF NOT EXISTS eventos(id INTEGER PRIMARY KEY, orc_id INTEGER, uid INTEGER, tipo TEXT, texto TEXT, quando TEXT);
+        CREATE TABLE IF NOT EXISTS atividade(id INTEGER PRIMARY KEY, uid INTEGER, acao TEXT, texto TEXT, dados TEXT, quando TEXT);
+        CREATE INDEX IF NOT EXISTS ix_atv_uid ON atividade(uid);
         CREATE TABLE IF NOT EXISTS config(chave TEXT PRIMARY KEY, valor TEXT);
         CREATE INDEX IF NOT EXISTS ix_orc_vend ON orcamentos(vendedor_id);
         CREATE INDEX IF NOT EXISTS ix_orc_status ON orcamentos(status);
@@ -149,10 +151,8 @@ def cfg_para(u, c):
     for lista in ("extras", "baterias"):
         for x in cfg[lista]:
             if lista == "extras" and e_ar(x):
-                x["preco"] = 0
                 x["preco_livre"] = True
-            else:
-                x["preco"] = motor.com_fator(x.get("preco"), f)
+            x["preco"] = 0  # dona 02/12: vendedor não vê preço de item, só o total
     cfg["pagamento"]["financiamento"].pop("margem_pct", None)
     return cfg
 
@@ -169,7 +169,7 @@ def travar_dados_vendedor(dados, cfg, fator, fator_ar=1.10):
             except (TypeError, ValueError):
                 pv = 0.0
             e["preco_vendedor"] = pv
-            e["preco"] = round(pv * fator_ar, 2)
+            e["preco"] = round(pv, 2)  # dona 02/12: o valor do ar é o que o vendedor digita, sem acréscimo
             e["no_valor"] = True
             continue
         if cat:  # item do catálogo: preço nunca abaixo do catálogo (com o acréscimo dele)
@@ -208,6 +208,26 @@ def proximo_num(c):
     n = int(r["valor"]) + 1 if r else 1
     c.execute("INSERT INTO config(chave,valor) VALUES(?,?) ON CONFLICT(chave) DO UPDATE SET valor=excluded.valor", (chave, str(n)))
     return f"MS{hoje:%y%m}-{n:04d}"
+
+
+def atividade(uid, acao, texto="", dados=None):
+    """Registro do que cada usuário faz (orçamentos, valores digitados, erros, reclamações). Só o admin lê."""
+    try:
+        with db() as c:
+            c.execute("INSERT INTO atividade(uid,acao,texto,dados,quando) VALUES(?,?,?,?,?)",
+                      (uid, acao, str(texto)[:2000], json.dumps(dados, ensure_ascii=False)[:20000] if dados is not None else "", agora()))
+    except Exception as e:  # noqa: BLE001
+        print("[atividade] falhou:", e, flush=True)
+
+
+def resumo_dados(d):
+    """Linha curta com o que o vendedor preencheu (para o registro)."""
+    ex = ", ".join(f"{e.get('qtd', 1)}x {e.get('id')}" + (f" a R$ {motor.brl(float(e['preco_vendedor']))}" if e.get("preco_vendedor") else "")
+                   for e in d.get("extras") or [])
+    return (f"{d.get('cliente_nome') or 'sem nome'} · {d.get('consumo') or d.get('conta_rs') or '?'} "
+            f"{'kWh' if d.get('consumo') else 'R$ de conta'} · {d.get('tipo', 'ongrid')}"
+            + (f" · valor a mais R$ {motor.brl(float(d['valor_mais']))}" if d.get("valor_mais") else "")
+            + (f" · itens: {ex}" if ex else ""))
 
 
 def evento(c, orc_id, uid, tipo, texto=""):
@@ -456,13 +476,23 @@ def preparar(u, dados, c, dono=None):
     return dados, f, dono, cfg
 
 
+def limpar_resumo(u, r):
+    """Vendedor só vê o total (dona 02/12): tira solar/itens/sugerido/desconto do que vai para a tela."""
+    if u["papel"] == "admin":
+        return r
+    r = dict(r)
+    for k in ("preco_solar", "preco_extras", "desconto_pct"):
+        r.pop(k, None)
+    return r
+
+
 @app.post("/api/calcular")
 async def calcular(request: Request, u=Depends(usuario_atual)):
     b = await request.json()
     try:
         with db() as c:
             dados, f, _, cfg = preparar(u, b.get("dados") or {}, c)
-        return motor.resumo(dados, cfg, f)
+        return limpar_resumo(u, motor.resumo(dados, cfg, f))
     except Exception as e:  # noqa: BLE001
         raise HTTPException(400, f"Não consegui calcular: {e}")
 
@@ -506,8 +536,10 @@ def gravar_orc(c, oid, dados, u, novo=False):
     if u["papel"] != "admin":
         for e in dados.get("extras") or []:
             if e_ar(motor.achar(cfg["extras"], e.get("id"))) and not e.get("preco_vendedor"):
+                atividade(u["id"], "erro", "Tentou salvar sem o preço do ar-condicionado", dados)
                 raise HTTPException(400, "Informe o preço de cada ar-condicionado.")
     if u["papel"] != "admin" and d["valor"] < d["preco_sugerido"] - 0.01:
+        atividade(u["id"], "erro", f"Tentou valor abaixo do mínimo (R$ {motor.brl(d['valor'])} < R$ {motor.brl(d['preco_sugerido'])})", dados)
         raise HTTPException(400, f"O valor não pode ficar abaixo de R$ {motor.brl(d['preco_sugerido'])}. "
                                  "Você pode aumentar o valor ou acrescentar itens, mas não baixar.")
     res = motor.resumo(dados, cfg, f)
@@ -525,12 +557,14 @@ def gravar_orc(c, oid, dados, u, novo=False):
         cur = c.execute(f"INSERT INTO orcamentos({cols}) VALUES({','.join('?' * len(campos))})", tuple(campos.values()))
         oid = cur.lastrowid
         evento(c, oid, u["id"], "criado", f"Orçamento {campos['num']} criado · R$ {motor.brl(res['valor'])}")
+        atividade(u["id"], "orcamento_criado", f"{campos['num']} · R$ {motor.brl(res['valor'])} · {resumo_dados(dados)}", dados)
     else:
         if u["papel"] == "admin" and dados.get("vendedor_id"):
             campos["vendedor_id"] = int(dados["vendedor_id"])
         sets = ",".join(f"{k}=?" for k in campos)
         c.execute(f"UPDATE orcamentos SET {sets} WHERE id=?", (*campos.values(), oid))
         evento(c, oid, u["id"], "editado", f"Atualizado · R$ {motor.brl(res['valor'])}")
+        atividade(u["id"], "orcamento_editado", f"#{oid} · R$ {motor.brl(res['valor'])} · {resumo_dados(dados)}", dados)
     return oid
 
 
@@ -1082,6 +1116,31 @@ async def wa_robo_conversa(conv_id: int, request: Request, u=Depends(usuario_atu
     b = await request.json()
     f = await fluxo_do(dono)
     return await fluxia(dono, "POST", f"/api/client/flows/{f['id']}/conversations/{conv_id}/ai", {"on": bool(b.get("ligado"))})
+
+
+# ============================================================================ registro de atividade
+@app.post("/api/atividade")
+async def atividade_tela(request: Request, u=Depends(usuario_atual)):
+    """A tela manda o que o vendedor fez (abriu, gerou PDF, valores digitados, erros que viu, reclamações)."""
+    b = await request.json()
+    acao = str(b.get("acao") or "tela")[:40]
+    atividade(u["id"], acao, b.get("texto") or "", b.get("dados"))
+    if acao == "reclamacao":
+        print(f"[reclamacao] {u['usuario']}: {str(b.get('texto'))[:300]}", flush=True)
+    return {"ok": True}
+
+
+@app.get("/api/atividade")
+async def atividade_ler(request: Request, u=Depends(so_admin)):
+    q = request.query_params
+    sql, par = "SELECT a.*, coalesce(u.nome,'?') nome FROM atividade a LEFT JOIN usuarios u ON u.id=a.uid WHERE 1=1", []
+    if q.get("vendedor"):
+        sql += " AND a.uid=?"; par.append(int(q["vendedor"]))
+    if q.get("acao"):
+        sql += " AND a.acao=?"; par.append(q["acao"])
+    sql += " ORDER BY a.id DESC LIMIT ?"; par.append(min(int(q.get("limite") or 300), 2000))
+    with db() as c:
+        return [dict(r) for r in c.execute(sql, par)]
 
 
 # ============================================================================ estáticos / SPA

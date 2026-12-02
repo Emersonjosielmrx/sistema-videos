@@ -524,7 +524,121 @@ def med_ronda(agora):
     return out
 
 
-MEDIDORES = (med_postagem, med_facebook, med_sem_sucesso, med_solar_perdido, med_desktop_parado, med_reserva_zero, med_erro_producao, med_qa_shorts,
+
+# 02/12 dona: "que o vigia acompanhe tudo pra garantir que tudo que fizemos continue de pé"
+SOLAR_LOGINS = {  # perfil do cofre -> (site, cookie que prova o login)
+    "ig_msenergycap": ("instagram", "sessionid"), "ig_solar_nova": ("instagram", "sessionid"),
+    "ig_globosolarenergiag": ("instagram", "sessionid"), "msenergypara": ("facebook", "c_user"),
+}
+SOLAR_TAREFAS = ("MSEnergy_PostarInsta", "MSEnergy_Carrossel", "MSEnergy_PostarTikTok", "MSEnergy_PostarFB",
+                 "AdvanceSolar_Reel", "AdvanceSolar_Carrossel", "GloboSolar_Reel", "GloboSolar_Carrossel",
+                 "ClaudeCodeVideo", "VigilanciaSistema")
+SOLAR_MARCAS = [  # correçao feita -> texto que tem que continuar no arquivo
+    (r"D:\ms-energy\bin\carrossel_ms.py", "_fechar_limpo", "carrossel MS fecha o Chrome pelo CDP (grava o login)"),
+    (r"D:\postador-de-videos\bin\postar_ms_energy.py", "_fechar_limpo", "Reel MS fecha o Chrome pelo CDP"),
+    (r"D:\postador-de-videos\bin\postar_ms_energy.py", "DESLOGADO", "Reel MS para a fila quando deslogado"),
+    (r"D:\claude-code-video\gerar.py", "psutil.Process(pid)", "trava do gerar.py confere se o PID é mesmo dele"),
+    (r"D:\video-fila\avisos.py", "checkpoint", "aviso de checkpoint sai na hora"),
+    (r"D:\video-fila\config_processos_vigiados.json", "MS Energy Reels Instagram", "vigia dos posts da MS"),
+]
+
+
+def _cookie_ok(perfil, site, nome):
+    """True/False = tem/nao tem o cookie de sessao; None = nao deu pra ler (Chrome aberto segurando o arquivo)."""
+    import sqlite3
+    import tempfile
+    src = Path(rf"D:\logins-google\cofre\perfis\{perfil}\Default\Network\Cookies")
+    if not src.exists():
+        return None
+    tmp = Path(tempfile.gettempdir()) / f"vig_ck_{perfil}.db"
+    try:
+        shutil_copy = __import__("shutil").copy2
+        shutil_copy(src, tmp)
+        con = sqlite3.connect(str(tmp))
+        try:
+            n = con.execute("SELECT count(*) FROM cookies WHERE host_key LIKE ? AND name=?",
+                            (f"%{site}%", nome)).fetchone()[0]
+        finally:
+            con.close()
+        return n > 0
+    except Exception:  # noqa: BLE001
+        return None
+    finally:
+        tmp.unlink(missing_ok=True)
+
+
+def _tarefas_estado(nomes):
+    lista = ",".join(f"'{n}'" for n in nomes)
+    ps = (f"@({lista}) | ForEach-Object {{ $t = Get-ScheduledTask -TaskName $_ -ErrorAction SilentlyContinue; "
+          "if ($t) { $i = $t | Get-ScheduledTaskInfo; '{0}|{1}|{2}|{3}' -f $t.TaskName, $t.State, $i.LastTaskResult, "
+          "$i.LastRunTime.ToString('s') } else { '{0}|SUMIU||' -f $_ } }")
+    r = subprocess.run(["powershell", "-NoProfile", "-Command", ps], capture_output=True, text=True, timeout=120,
+                       encoding="utf-8", errors="replace", creationflags=0x08000000)
+    return [l.split("|") for l in (r.stdout or "").splitlines() if l.count("|") == 3]
+
+
+def med_saude_solar(agora):
+    out, dona = [], []
+    if os.environ.get("VIGIA_SAUDE_SOLAR", "1") == "0":
+        return out
+    # 1) login das contas (só lê o cookie no disco)
+    for perfil, (site, nome) in SOLAR_LOGINS.items():
+        if _cookie_ok(perfil, site, nome) is False:
+            dona.append(f"conta {perfil} DESLOGADA no {site} (sem o cookie de login no cofre). A postagem dela vai "
+                        f"falhar até logar de novo no Chrome do cofre.")
+    # 2) pausa de checkpoint e conta deslogada no log da última rodada
+    if Path(r"D:\ms-energy\logs\checkpoint_ig.json").exists():
+        dona.append("conta @msenergycap: o Instagram pediu verificaçao (checkpoint_ig.json) - carrossel da MS pausado. "
+                    "Confirmar a identidade e apagar D:\\ms-energy\\logs\\checkpoint_ig.json.")
+    for log_, marca in ((r"D:\ms-energy\videos\cron_postar_insta.log", "DESLOGADO"),
+                        (r"D:\ms-energy\logs\carrossel.log", "Logado: False"),
+                        (r"D:\ms-energy\videos\cron_postar_fb.log", "deslogada")):
+        try:
+            cauda = Path(log_).read_text(encoding="utf-8", errors="ignore").splitlines()[-60:]
+        except OSError:
+            continue
+        ini = max((i for i, l in enumerate(cauda) if l.startswith("[") and "===" in l), default=0)
+        if any(marca in l for l in cauda[ini:]):
+            dona.append(f"conta da MS Energy deslogada na última rodada ({Path(log_).name}: '{marca}'). Logar de novo.")
+    # 3) tarefas agendadas
+    for nome, estado, res, quando in _tarefas_estado(SOLAR_TAREFAS):
+        if estado in ("Disabled", "SUMIU"):
+            out.append({"chave": f"saude:tarefa:{nome}", "categoria": "saude-solar", "projeto": "msenergy",
+                        "titulo": f"tarefa {nome} {'DESLIGADA' if estado == 'Disabled' else 'SUMIU'}",
+                        "evidencia": f"Get-ScheduledTask {nome}: {estado}", "urgente": True})
+        elif res not in ("0", "267009", "267011", "") and estado != "Running":
+            out.append({"chave": f"saude:tarefa_erro:{nome}", "categoria": "saude-solar", "projeto": "msenergy",
+                        "titulo": f"tarefa {nome} terminou com erro {res}",
+                        "evidencia": f"última rodada {quando}, LastTaskResult={res}"})
+    # 4) trava do gerar.py presa por processo que nao é ele
+    trava = Path(r"D:\claude-code-video\estado\gerar.lock")
+    if trava.exists() and (agora.timestamp() - trava.stat().st_mtime) > 3 * 3600:
+        try:
+            import psutil
+            pid = int(trava.read_text().strip() or 0)
+            vivo = pid and any("gerar.py" in x for x in psutil.Process(pid).cmdline())
+        except Exception:  # noqa: BLE001
+            vivo = False
+        if not vivo:
+            out.append({"chave": "<SEGREDO_REMOVIDO>", "categoria": "saude-solar", "projeto": "claude-code-video",
+                        "titulo": "gerar.lock preso há mais de 3 h por processo que nao é o gerar.py",
+                        "evidencia": f"{trava} = {trava.read_text().strip()}", "urgente": True})
+    # 5) as correçoes continuam no código
+    for arq, marca, o_que in SOLAR_MARCAS:
+        try:
+            if marca not in Path(arq).read_text(encoding="utf-8", errors="ignore"):
+                out.append({"chave": f"saude:regressao:{Path(arq).name}:{marca}", "categoria": "saude-solar",
+                            "projeto": "msenergy", "titulo": f"correçao DESFEITA: {o_que}",
+                            "evidencia": f"{arq} nao tem mais '{marca}' (alguém sobrescreveu?)", "urgente": True})
+        except OSError:
+            pass
+    # pendência de conta = só a dona resolve: direto pro Telegram (o portao segura repetido por 12 h), sem caso de IA
+    for t in dona:
+        _avisar("🔐 PRECISA DE VOCÊ - " + t)
+    return out
+
+
+MEDIDORES = (med_saude_solar, med_postagem, med_facebook, med_sem_sucesso, med_solar_perdido, med_desktop_parado, med_reserva_zero, med_erro_producao, med_qa_shorts,
              med_capas_longos, med_qa_longos, med_celulares, med_ronda)
 
 
@@ -873,6 +987,14 @@ def main(simular=False):
     if d["dia"].get("data") != agora.date().isoformat():
         d["dia"] = {"data": agora.date().isoformat()}
     abrir_casos(d, achados, agora)
+
+    # 02/12: caso "precisa da dona" que continua acontecendo = lembra a cada 24 h (antes avisava 1x e calava)
+    vivos = {a["chave"] for a in achados}
+    for caso in d["casos"].values():
+        if caso.get("etapa") == "dona" and caso.get("chave") in vivos and caso.get("fim") and \
+                (agora - datetime.fromisoformat(caso["fim"])).total_seconds() > 24 * 3600:
+            _avisar(f"⏰ LEMBRETE (ainda sem solução): {caso['titulo']} - precisa de você")
+            caso["fim"] = agora.isoformat(timespec="seconds")
     for caso in sorted(d["casos"].values(), key=lambda c: c["aberto"]):
         if caso["etapa"] in FECHADAS:
             continue

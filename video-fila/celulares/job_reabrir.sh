@@ -6,7 +6,9 @@
 termux-wake-lock 2>/dev/null
 pgrep -x crond >/dev/null || crond
 pgrep -x sshd >/dev/null || sshd
-if ! ifconfig 2>/dev/null | grep -q "inet 100\."; then
+# 02/12: o chip TIM da IP 100.68.x (CGNAT), que tambem comeca com 100. -> o teste antigo achava que o Tailscale
+# estava ligado e nunca religava (S20 ficou 14 h fora no chip). Agora olha so a interface tun do Tailscale.
+if ! ifconfig 2>/dev/null | grep -A1 "^tun" | grep -q "inet 100\."; then
   # 02/12: religa a VPN sem abrir a tela (o app aberto por cima do YouTube derrubava o post)
   am broadcast --user 0 -a com.tailscale.ipn.CONNECT_VPN -n com.tailscale.ipn/.IPNReceiver >/dev/null 2>&1
 fi

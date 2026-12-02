@@ -405,8 +405,8 @@
       "t": 1794851913.7994268
     },
     "itau": {
-      "resultado": "nao_logou",
-      "t": 1796215947.0382578
+      "resultado": "logado @inovaremanhwavers2",
+      "t": 1796251741.8175738
     },
     "asusx": {
       "resultado": "nao_logou",
@@ -476,7 +476,7 @@
     },
     "itau": {
       "resultado": "nao_logou",
-      "t": 1796215067.3972876
+      "t": 1796249198.7708251
     }
   },
   "inovaremanhwabr": {
@@ -506,11 +506,11 @@
     },
     "asusx": {
       "resultado": "nao_logou",
-      "t": 1796212800.49633
+      "t": 1796249430.194838
     },
     "itau": {
-      "resultado": "nao_logou",
-      "t": 1796215230.2124264
+      "resultado": "logado @inovaremanhwabr4",
+      "t": 1796249678.3061152
     }
   },
   "maiteanajessicajesus": {
@@ -548,7 +548,7 @@
     },
     "itau": {
       "resultado": "nao_logou",
-      "t": 1796214032.5540967
+      "t": 1796247827.4100554
     }
   },
   "filmescomia1": {
@@ -867,12 +867,12 @@
       "t": 1796211734.8631904
     },
     "itau": {
-      "resultado": "nao_logou",
-      "t": 1796213875.5438714
+      "resultado": "erro: TimeoutError: Locator.scroll_into_view_if_needed: Timeout 30000ms exceeded.\nCall log:\n  - waiting for get_by_text(",
+      "t": 1796247602.989669
     },
     "hp": {
       "resultado": "nao_logou",
-      "t": 1796220024.6326094
+      "t": 1796242902.7897573
     }
   },
   "emersonjosiel0": {
@@ -931,12 +931,12 @@
       "t": 1796211986.6975923
     },
     "itau": {
-      "resultado": "nao_logou",
-      "t": 1796214226.2881129
+      "resultado": "logado @user6683121267961",
+      "t": 1796248002.5575116
     },
     "hp": {
-      "resultado": "nao_logou",
-      "t": 1796220179.6578557
+      "resultado": "logado @user6683121267961",
+      "t": 1796243042.8761587
     }
   },
   "simonerebecaluizasilva": {
@@ -962,11 +962,11 @@
     },
     "itau": {
       "resultado": "nao_logou",
-      "t": 1796214377.1961682
+      "t": 1796248435.4119842
     },
     "hp": {
       "resultado": "nao_logou",
-      "t": 1796220344.9986084
+      "t": 1796243249.3513405
     }
   },
   "revolutionemerson1": {
@@ -999,8 +999,8 @@
       "t": 1796212186.706273
     },
     "itau": {
-      "resultado": "nao_logou",
-      "t": 1796214529.1372707
+      "resultado": "logado @revolutionemerson",
+      "t": 1796248772.3888938
     }
   },
   "revolutionemerson2": {
@@ -1029,8 +1029,8 @@
       "t": 1794795663.337358
     },
     "itau": {
-      "resultado": "nao_logou",
-      "t": 1796214679.12657
+      "resultado": "logado @revolutionemerso9",
+      "t": 1796248894.842456
     },
     "asusx": {
       "resultado": "logado @revolutionemerso9",
@@ -1273,16 +1273,16 @@
       "t": 1794796156.0313492
     },
     "hp": {
-      "resultado": "nao_logou",
-      "t": 1796220526.4689655
+      "resultado": "logado @revolutionemerso8",
+      "t": 1796243374.0610914
     },
     "itau": {
-      "resultado": "nao_logou",
-      "t": 1796214826.3732004
+      "resultado": "logado @revolutionemerso8",
+      "t": 1796249008.9559052
     },
     "asusx": {
-      "resultado": "nao_logou",
-      "t": 1796212500.9717686
+      "resultado": "logado @revolutionemerso8",
+      "t": 1796250029.7359815
     }
   },
   "emersonjosiel2029": {
@@ -1319,8 +1319,8 @@
       "t": 1796212970.1689627
     },
     "itau": {
-      "resultado": "nao_logou",
-      "t": 1796213122.1382833
+      "resultado": "logado @emerson2029452",
+      "t": 1796250200.21742
     }
   },
   "emersonjosiel2026": {
@@ -1357,8 +1357,8 @@
       "t": 1796213284.099619
     },
     "itau": {
-      "resultado": "nao_logou",
-      "t": 1796213437.1396692
+      "resultado": "logado @emerson202686",
+      "t": 1796250352.131124
     }
   },
   "fabiovideoseducativos": {
@@ -1456,7 +1456,7 @@
     },
     "hp": {
       "resultado": "nao_logou",
-      "t": 1796219868.4665055
+      "t": 1796242696.0684366
     }
   },
   "inovaremanhwaverserussian": {
@@ -1689,8 +1689,8 @@
       "t": 1796213600.8603158
     },
     "itau": {
-      "resultado": "nao_logou",
-      "t": 1796215403.2182484
+      "resultado": "logado @emerson203184",
+      "t": 1796250488.8128195
     }
   },
   "inovaremanhwaversefrench": {
@@ -1723,8 +1723,8 @@
       "t": 1796215558.4942746
     },
     "itau": {
-      "resultado": "nao_logou",
-      "t": 1796215742.0465815
+      "resultado": "logado @inovare.frech",
+      "t": 1796250788.257001
     }
   },
   "inovaremanhwaverseind": {
@@ -1758,7 +1758,7 @@
     },
     "itau": {
       "resultado": "nao_logou",
-      "t": 1796216663.4226167
+      "t": 1796252226.0965307
     }
   },
   "emersonjosiel2033": {

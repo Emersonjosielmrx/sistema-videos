@@ -102,6 +102,24 @@ def candidatos(chave, pag, cat, reg):
     return out
 
 
+def _avisar_token(conta, msg):
+    """Token da API recusado (190 = sessão invalidada): avisa a dona 1x por conta por dia pelo avisos.py (a palavra
+    'sessao invalidada' cai em HUMANO_RX = sai na hora). A postagem segue pelo Chrome."""
+    marca = REG.parent / f"fb_aviso_token_{conta}.txt"
+    hoje = datetime.now().strftime("%Y-%m-%d")
+    try:
+        if marca.exists() and marca.read_text(encoding="utf-8").strip() == hoje:
+            return
+        marca.write_text(hoje, encoding="utf-8")
+        sys.path.insert(0, r"D:\video-fila")
+        import avisos
+        avisos.enviar(f"Facebook {conta}: sessao invalidada na API ({msg[:60]}). Postagem cai no navegador. "
+                      f"Refazer o token: fb_token_assistido.py abrir {conta} (e olhar se tem checkpoint).",
+                      "facebook_paginas", importante=True)
+    except Exception:  # noqa: BLE001
+        pass
+
+
 def hoje_na_pagina(reg, chave):
     h = datetime.now().strftime("%Y-%m-%d")
     return sum(1 for x in reg.get("postados", {}).get(chave, []) if x["quando"].startswith(h))
@@ -143,6 +161,8 @@ def postar_um(chave, pag, cfg, cat, reg, preview=False):
                     if not ok and any(x in msg for x in ("190/", "200/", "10/", "sem token", "start:", "OAuth")):
                         print(f"   API recusou ({msg[:80]}); tento pelo Chrome", flush=True)
                         ok, via = None, "chrome"
+                        if "190/" in msg:  # 02/12: token invalidado ficou 1 dia só no log (emersonjosiel02 01/12)
+                            _avisar_token(conta, msg)
             except Exception as e:  # noqa: BLE001
                 print(f"   API falhou ({str(e).splitlines()[0][:80] if str(e) else type(e).__name__}); tento pelo Chrome", flush=True)
                 ok, via = None, "chrome"

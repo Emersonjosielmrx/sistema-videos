@@ -183,7 +183,8 @@ FICHAS = BASE / "avisos_fichas"
 ERRO_RX = re.compile(r"\berr[oa]\b|\bERRO\b|falh|rc=\d|não conseguiu|nao conseguiu|travad|parou|caiu|"
                      r"exception|traceback|🔴|❌", re.I)
 HUMANO_RX = re.compile(r"\blogin\b|deslogad|logar|senha|c[óo]digo (de seguran|por e-?mail|sms)|\bSMS\b|"
-                       r"contesta|suspens|verifica[çc][ãa]o de idade|recurso|banid", re.I)
+                       r"contesta|suspens|verifica[çc][ãa]o|checkpoint|confirm(ar|e) (a )?identidade|sess[ãa]o (foi )?invalidad|"
+                       r"recurso|banid", re.I)  # 02/12: checkpoint da MS ficou 11 dias no resumo
 HUMANO_ORIGENS = {"pendencias_humanas", "contas com problema", "nsn", "instagram login", "tiktok notebooks",
                   "checar_canais", "instagram auto"}
 EMOJI_TIPO = [(re.compile(r"SAIU A SÉRIE QUE VOCÊ ACOMPANHA", re.I), "🔥 SÉRIE QUE VOCÊ ACOMPANHA"),

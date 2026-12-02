@@ -1,0 +1,116 @@
+{
+ "conta": "inovareclone",
+ "produto": "avatar_ia",
+ "marca": "Inovare Clone",
+ "titulo": "Como funcionam os gestos e a postura do avatar IA",
+ "legenda": "Manter a consistência nas redes sociais ficou mais simples com a tecnologia certa.\n\nLink no perfil\n\n👉 Chame no direct • link no perfil",
+ "roteiro": {
+  "gancho_tela": "Gestos do avatar",
+  "pergunta_cliente": "Como funcionam os gestos e a postura do avatar?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Eu travava na hora de gravar vídeos e meu perfil ficava parado na correria do dia a dia.",
+    "visual": "imagem",
+    "prompt_en": "a clean and modern office with soft warm lighting, tidy wooden desk, professional business owner standing, no people in focus",
+    "cenario_en": "a clean and modern office with soft warm lighting, tidy wooden desk, professional business owner standing",
+    "destaques": [
+     "perfil ficava parado"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovareclone_20261202_135536_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "O sistema cria posturas automáticas no seu avatar com IA para acompanhar o ritmo da mensagem transmitida.",
+    "visual": "veo",
+    "prompt_en": "a professional business owner speaking naturally in a bright modern office, cinematic lighting, realistic, no text",
+    "cenario_en": "",
+    "destaques": [
+     "posturas automáticas",
+     "acompanhar o ritmo"
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Agora mantenho presença constante nas redes sociais enquanto continuo focado nos atendimentos da minha empresa.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "a clean and modern office with soft warm lighting, tidy wooden desk, professional business owner standing",
+    "destaques": [
+     "presença constante",
+     "focado nos atendimentos"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovareclone_20261202_135536_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovareclone_20261202_135536_1.png"
+   }
+  ],
+  "legenda": "Manter a consistência nas redes sociais ficou mais simples com a tecnologia certa.\n\nLink no perfil",
+  "titulo": "Como funcionam os gestos e a postura do avatar IA",
+  "modelo_roteiro": "antigravity/gemini-3.8-flash-tiered (Argon falhou)",
+  "pauta_id": "geracao_posturas",
+  "pauta_tipo": "como_funciona",
+  "tempo_roteiro_s": 244,
+  "tentativas_roteiro": 1
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "moana",
+ "efeito_transicao": "glitch",
+ "trilha": "Beyond - Patrick Patrikios.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\inovareclone_20261202_135132\\dono_3.mp4",
+ "duracao_s": 30.02,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-02T16:44:49",
+ "variante": "quatro_veo",
+ "cenas_dono_feitas": [
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [],
+ "veo_extra_feitos": [
+  "cartao"
+ ],
+ "veo_total": 2,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.03,
+   "fala": "Como funcionam os gestos e a postura do avatar?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.03,
+   "fim": 10.17,
+   "fala": "Eu travava na hora de gravar vídeos e meu perfil ficava parado na correria do dia a dia.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 2,
+   "ini": 10.17,
+   "fim": 18.4,
+   "fala": "O sistema cria posturas automáticas no seu avatar com IA para acompanhar o ritmo da mensagem transmitida.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 3,
+   "ini": 18.4,
+   "fim": 26.08,
+   "fala": "Agora mantenho presença constante nas redes sociais enquanto continuo focado nos atendimentos da minha empresa.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 26.08,
+   "fim": 30.02,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+REPROVADO (não vai pra fila) — Inovare Sites (inovaresites) — 02/12 18:19
+Título: Landing page pronta e vídeo demo para o seu negócio
+Formato: dono_mesma_foto | dono nas cenas [1, 3] | Veo comercial [] | voz pt-BR-FranciscaNeural
+Nota do júri: None 
+Trava: ["quadro 55%: O texto no cabeçalho da simulação do chat no topo está cortado à direita, aparecendo 'Comunicação' incompleto ('Comunica"]
+Original: D:\video-fila\produto_fila\_revisar\inovaresites_20261202_174755.mp4
+
+Opinião? Escreva no OPINIOES.txt desta pasta (o nome do vídeo + o que achou).

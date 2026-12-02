@@ -298,7 +298,8 @@
       "tiktok": true
     },
     "itau": {
-      "google": true
+      "google": true,
+      "tiktok": true
     },
     "asusx": {
       "google": true
@@ -394,7 +395,8 @@
       "google": true
     },
     "itau": {
-      "google": true
+      "google": true,
+      "tiktok": true
     }
   },
   "inovaremanhwaverseita": {
@@ -673,7 +675,8 @@
     },
     "itau": {
       "google": true,
-      "youtube": true
+      "youtube": true,
+      "tiktok": true
     }
   },
   "mentoriaiapro": {
@@ -1363,7 +1366,8 @@
       "tiktok": true
     },
     "itau": {
-      "google": true
+      "google": true,
+      "tiktok": true
     }
   },
   "revolutionemerson2": {
@@ -1402,7 +1406,8 @@
       "tiktok": true
     },
     "itau": {
-      "google": true
+      "google": true,
+      "tiktok": true
     },
     "asusx": {
       "google": true,
@@ -1556,7 +1561,8 @@
     },
     "hp": {
       "youtube": false,
-      "google": true
+      "google": true,
+      "tiktok": true
     },
     "asus": {
       "google": true,
@@ -1564,10 +1570,12 @@
       "tiktok": true
     },
     "itau": {
-      "google": true
+      "google": true,
+      "tiktok": true
     },
     "asusx": {
-      "google": true
+      "google": true,
+      "tiktok": true
     }
   },
   "emersonjosiel2029": {
@@ -1613,7 +1621,8 @@
     },
     "itau": {
       "google": true,
-      "youtube": true
+      "youtube": true,
+      "tiktok": true
     }
   },
   "inovaremanhwaverse2": {
@@ -2312,11 +2321,13 @@
     },
     "itau": {
       "google": true,
-      "youtube": true
+      "youtube": true,
+      "tiktok": true
     },
     "hp": {
       "google": true,
-      "youtube": true
+      "youtube": true,
+      "tiktok": true
     }
   },
   "emersonjosiel2026": {
@@ -2359,7 +2370,8 @@
       "google": true
     },
     "itau": {
-      "google": true
+      "google": true,
+      "tiktok": true
     }
   },
   "emersonjosiel2031": {
@@ -2407,7 +2419,8 @@
     },
     "itau": {
       "google": true,
-      "youtube": true
+      "youtube": true,
+      "tiktok": true
     }
   },
   "emersonjosiel0": {

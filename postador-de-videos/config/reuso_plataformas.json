@@ -103,7 +103,8 @@
           "sti",
           "desktop",
           "hp",
-          "asus"
+          "asus",
+          "itau"
         ],
         "perfil_remoto": "emersonjosiel2026"
       },
@@ -144,7 +145,8 @@
           "desktop",
           "sti",
           "hp",
-          "asus"
+          "asus",
+          "itau"
         ],
         "perfil_remoto": "emersonjosiel2029",
         "pausada_antes_02dez": "30/11: vigia_tiktok_ip — a boa doramanoturno do IP 7 caiu (67 vs normal 479.2)",
@@ -312,7 +314,9 @@
           "desktop",
           "sti",
           "acer",
-          "asusx"
+          "asusx",
+          "hp",
+          "itau"
         ],
         "perfil_remoto": "gabriellyvitoriaisabelaaraujo",
         "_proxy": "12/11 dona: postagem só pelo proxy (tirada a marca sem_proxy de 23/10)"
@@ -376,7 +380,8 @@
           "desktop",
           "sti",
           "hp",
-          "asus"
+          "asus",
+          "itau"
         ],
         "perfil_remoto": "emersonjosiel2031",
         "pausada_antes_25nov": "12/11 08:54: MORTA — 0 views em 7 dias e todos os vídeos em 0 (leitura 2026-11-12T07:45); dona 11/11 autorizou",
@@ -395,7 +400,8 @@
           "desktop",
           "sti",
           "hp",
-          "asus"
+          "asus",
+          "itau"
         ],
         "perfil_remoto": "inovaremanhwaversehindi",
         "pausada_antes_02dez": "21/11: vigia_tiktok_ip — a boa fabricadeautomacoesia do IP 3 caiu (2 vs normal 368.2)",
@@ -467,7 +473,8 @@
           "desktop",
           "sti",
           "hp",
-          "asus"
+          "asus",
+          "itau"
         ],
         "perfil_remoto": "inovaremanhwaversefrench",
         "pausada_antes_25nov": "12/11 08:54: MORTA — 0 views em 7 dias e todos os vídeos em 0 (leitura 2026-11-12T07:45); dona 11/11 autorizou",
@@ -690,7 +697,8 @@
           "sti",
           "hp",
           "asus",
-          "asusx"
+          "asusx",
+          "itau"
         ],
         "perfil_remoto": "revolutionemerson1",
         "postados_em": [
@@ -709,7 +717,8 @@
           "sti",
           "hp",
           "asus",
-          "asusx"
+          "asusx",
+          "itau"
         ],
         "perfil_remoto": "revolutionemerson2",
         "postados_em": [
@@ -728,7 +737,10 @@
           "pc2",
           "desktop",
           "sti",
-          "asus"
+          "asus",
+          "hp",
+          "itau",
+          "asusx"
         ],
         "perfil_remoto": "revolutionemerson3",
         "postados_em": [
@@ -941,7 +953,8 @@
           "pc2",
           "sti",
           "desktop",
-          "hp"
+          "hp",
+          "itau"
         ],
         "perfil_remoto": "inovaremanhwabr"
       },

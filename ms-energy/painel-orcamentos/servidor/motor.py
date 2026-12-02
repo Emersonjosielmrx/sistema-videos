@@ -306,7 +306,12 @@ def dimensionar(d, cfg, fator=1.0):
     d["extras"] = itens
     d["preco_solar"] = base
     d["preco_extras"] = extras_total
-    d["preco_sugerido"] = base + extras_total
+    # "valor a mais": quantia EXATA que o vendedor soma ao total (sem acréscimo nenhum) — dona 02/12
+    try:
+        d["valor_mais"] = max(0.0, float(d.get("valor_mais") or 0))
+    except (TypeError, ValueError):
+        d["valor_mais"] = 0.0
+    d["preco_sugerido"] = base + extras_total + d["valor_mais"]
     if d.get("valor_manual") and d.get("valor"):
         d["valor"] = float(d["valor"])
     else:

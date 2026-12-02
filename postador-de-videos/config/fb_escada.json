@@ -1,6 +1,6 @@
 {
  "anime_noturno": {
-  "degrau": 0,
+  "degrau": 1,
   "segurar_ate": "2026-11-27T12:08:05",
   "mudou_em": "2026-12-02T14:16:57",
   "historico": [
@@ -19,8 +19,7 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ],
-  "_degrau_antes_02dez": 1
+  ]
  },
  "assistia": {
   "degrau": 0,
@@ -37,11 +36,10 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ],
-  "_degrau_antes_02dez": 0
+  ]
  },
  "curiosidades": {
-  "degrau": 0,
+  "degrau": 2,
   "bonus_dia": "2026-11-24",
   "segurar_ate": "2026-11-27T12:08:05",
   "mudou_em": "2026-12-02T14:16:57",
@@ -56,11 +54,10 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ],
-  "_degrau_antes_02dez": 2
+  ]
  },
  "dorama": {
-  "degrau": 0,
+  "degrau": 2,
   "segurar_ate": "2026-11-27T12:08:05",
   "mudou_em": "2026-12-02T14:16:57",
   "historico": [
@@ -74,11 +71,10 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ],
-  "_degrau_antes_02dez": 2
+  ]
  },
  "filmes": {
-  "degrau": 0,
+  "degrau": 2,
   "segurar_ate": "2026-11-27T12:08:05",
   "mudou_em": "2026-12-02T14:16:57",
   "historico": [
@@ -92,8 +88,7 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ],
-  "_degrau_antes_02dez": 2
+  ]
  },
  "bicho_noturno": {
   "degrau": 2,
@@ -109,7 +104,8 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ]
+  ],
+  "viral_desde": "2026-12-02T16:39:56"
  },
  "misterios_noturnos": {
   "degrau": 1,
@@ -120,7 +116,8 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ]
+  ],
+  "viral_desde": "2026-12-02T16:21:51"
  },
  "inventoreact": {
   "degrau": 2,
@@ -156,7 +153,7 @@
   "viral_desde": "2026-12-02T14:01:10"
  },
  "esporte_noturno": {
-  "degrau": 0,
+  "degrau": 1,
   "segurar_ate": "2026-11-27T12:08:05",
   "mudou_em": "2026-12-02T14:16:57",
   "historico": [
@@ -165,11 +162,10 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ],
-  "_degrau_antes_02dez": 1
+  ]
  },
  "cartucho_react": {
-  "degrau": 0,
+  "degrau": 1,
   "segurar_ate": "2026-11-27T12:08:05",
   "mudou_em": "2026-12-02T14:16:57",
   "historico": [
@@ -178,8 +174,7 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ],
-  "_degrau_antes_02dez": 1
+  ]
  },
  "fio_da_meada": {
   "degrau": 1,
@@ -190,7 +185,8 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ]
+  ],
+  "viral_desde": "2026-12-02T16:21:51"
  },
  "inovare_manhwa_br": {
   "bonus_dia": "2026-11-24",
@@ -208,8 +204,7 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ],
-  "_degrau_antes_02dez": 0
+  ]
  },
  "forja_react": {
   "bonus_dia": "2026-11-24",
@@ -235,7 +230,7 @@
   ]
  },
  "tech_noturno": {
-  "degrau": 0,
+  "degrau": 2,
   "segurar_ate": "2026-11-27T12:08:05",
   "mudou_em": "2026-12-02T14:16:57",
   "historico": [
@@ -249,8 +244,7 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ],
-  "_degrau_antes_02dez": 2
+  ]
  },
  "manhwa_hindi": {
   "degrau": 1,

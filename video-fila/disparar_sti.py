@@ -437,10 +437,11 @@ def _esportes_fish_prontos(pdi):
 
 
 def _escolher_esportes(pdi, anime_discover, c, ocioso):
-    """02/12 (dona: 'faça vídeos de esportes'): enquanto houver < ESPORTES_MIN (10) Shorts Fish de esportes prontos,
-    prioriza fontes de esportes (futtres/score90) pro Esporte Noturno antes da pilha geral."""
+    """02/12 (dona: 'faça vídeos de esportes'): enquanto houver < ESPORTES_MIN (10) Shorts Fish de esportes prontos
+    (até ESPORTES_ATE, padrão 2026-12-03), prioriza fontes de esportes (futtres/score90) pro Esporte Noturno."""
     alvo_min = int(os.environ.get("ESPORTES_MIN", "10"))
-    if alvo_min <= 0:
+    ate = os.environ.get("ESPORTES_ATE", "2026-12-03")
+    if alvo_min <= 0 or (ate and datetime.now().strftime("%Y-%m-%d") > ate):
         return None
     n_esp = _esportes_fish_prontos(pdi)
     if n_esp >= alvo_min:
@@ -458,7 +459,12 @@ def _escolher_esportes(pdi, anime_discover, c, ocioso):
               and f.get("nome") in ("futtres", "score90")]
     fontes.sort(key=lambda f: -float(f.get("peso", 1) or 1))
     for f in fontes:
-        for cand in anime_discover.discover_canal(f["url"]):
+        try:
+            cands = anime_discover.discover_canal(f["url"])
+        except Exception as e:  # noqa: BLE001
+            log(f"[!] esportes discover {f['nome']}: {type(e).__name__}: {str(e)[:100]}")
+            continue
+        for cand in cands:
             if cand["id"] not in usados and ocioso._reservar(cand["id"]):
                 log(f"STI prioriza esportes ({n_esp}/{alvo_min}): {cand['id']} ({f['nome']}) pra {alvo['nome']}")
                 return alvo, (f["url"], "esportes", f["nome"]), cand

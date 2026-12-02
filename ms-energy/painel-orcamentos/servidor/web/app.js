@@ -15,6 +15,15 @@ const brl = (v, c = 2) => (Number(v) || 0).toLocaleString('pt-BR', { minimumFrac
 const rs = (v, c = 2) => 'R$ ' + brl(v, c);
 const rsCurto = v => { v = Number(v) || 0; if (Math.abs(v) >= 1e6) return 'R$ ' + brl(v / 1e6, 1) + ' mi'; if (Math.abs(v) >= 1e4) return 'R$ ' + brl(v / 1e3, 1) + ' mil'; return rs(v, 0); };
 const num = (v, c = 0) => brl(v, c);
+// "2.000" / "2.000,50" / "R$ 2000" / "2000.5" -> número (o campo type=number lia "2.000" como 2)
+function lerValor(t) {
+  let x = String(t ?? '').replace(/[^\d.,-]/g, '');
+  if (!x) return 0;
+  if (x.includes(',')) x = x.replace(/\./g, '').replace(',', '.');
+  else if (/^\d{1,3}(\.\d{3})+$/.test(x)) x = x.replace(/\./g, '');
+  const n = parseFloat(x); return isFinite(n) ? n : 0;
+}
+function log(acao, texto, dados) { try { api('POST', '/api/atividade', { acao, texto, dados }).catch(() => { }); } catch (e) { /* nada */ } }
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const dataBR = s => { if (!s) return ''; const [d, h] = String(s).split(' '); const [a, m, di] = d.split('-'); return `${di}/${m}/${a}` + (h ? ' ' + h.slice(0, 5) : ''); };
 const hojeISO = () => new Date().toISOString().slice(0, 10);
@@ -48,7 +57,7 @@ async function api(metodo, url, corpo, bruto) {
   return j;
 }
 function toast(msg, tipo = 'ok') { const t = document.createElement('div'); t.className = 'toast ' + tipo; t.innerHTML = msg; $('#toasts').appendChild(t); setTimeout(() => t.remove(), tipo === 'erro' ? 6000 : 3500); }
-function erro(e) { toast(esc(e.message || e), 'erro'); }
+function erro(e) { const m = String(e.message || e); toast(esc(m), 'erro'); if (S.eu && !/Entre de novo|Sessão expirada/.test(m)) log('erro_tela', m + ' · ' + location.hash); }
 function modal(html, cls = '') {
   fecharModal(); const f = document.createElement('div'); f.className = 'fundo'; f.id = 'fundo';
   f.innerHTML = `<div class="modal ${cls}">${html}</div>`; f.addEventListener('mousedown', e => { if (e.target === f) fecharModal(); });
@@ -115,9 +124,9 @@ function render() {
   const rota = (location.hash || '#/painel').slice(2).split('/');
   montarCasca(rota[0]);
   const alvo = $('#conteudo');
-  const mapa = { painel: telaPainel, facil: telaFacil, whatsapp: telaWhatsapp, novo: () => telaEditor(null), orcamento: () => telaEditor(rota[1]), orcamentos: telaLista, clientes: telaClientes, simulador: telaSimulador, catalogo: telaCatalogo, empresa: telaEmpresa, vendedores: telaVendedores, conta: telaConta };
+  const mapa = { painel: telaPainel, facil: telaFacil, whatsapp: telaWhatsapp, registro: telaRegistro, novo: () => telaEditor(null), orcamento: () => telaEditor(rota[1]), orcamentos: telaLista, clientes: telaClientes, simulador: telaSimulador, catalogo: telaCatalogo, empresa: telaEmpresa, vendedores: telaVendedores, conta: telaConta };
   const f = mapa[rota[0]] || telaPainel;
-  if (['catalogo', 'empresa', 'vendedores'].includes(rota[0]) && S.eu.papel !== 'admin') { location.hash = '#/painel'; return; }
+  if (['catalogo', 'empresa', 'vendedores', 'registro'].includes(rota[0]) && S.eu.papel !== 'admin') { location.hash = '#/painel'; return; }
   alvo.innerHTML = '<div class="vazio"><i data-lucide="loader"></i><div>Carregando…</div></div>'; icones();
   Promise.resolve(f(alvo)).catch(erro);
   $('.app')?.classList.remove('mob-aberto');
@@ -173,16 +182,18 @@ function montarCasca(rota) {
       ${item('clientes', 'users', 'Clientes')}
       ${item('simulador', 'calculator', 'Simulador rápido')}
       ${S.eu.tem_whatsapp || adm ? item('whatsapp', 'message-circle', adm ? 'WhatsApp dos vendedores' : 'Meu WhatsApp') : ''}
-      ${adm ? `<div class="sec">Administração</div>${item('catalogo', 'package', 'Catálogo e preços')}${item('vendedores', 'user-cog', 'Vendedores')}${item('empresa', 'building-2', 'Dados da empresa')}` : ''}
+      ${adm ? `<div class="sec">Administração</div>${item('registro', 'scroll-text', 'Registro de atividade')}${item('catalogo', 'package', 'Catálogo e preços')}${item('vendedores', 'user-cog', 'Vendedores')}${item('empresa', 'building-2', 'Dados da empresa')}` : ''}
     </nav>
     <a href="#/conta" class="quem" title="Minha conta"><div class="ava" style="background:${corDe(S.eu.id, S.eu.cor)}">${iniciais(S.eu.nome)}</div><div style="min-width:0"><b>${esc(S.eu.nome)}</b><small>${adm ? 'Administrador' : 'Vendedor(a)'}</small></div></a>
     <div class="rod-lat">
+      ${adm ? '' : '<button id="btRecl" title="Reclamar ou sugerir"><i data-lucide="message-square-warning"></i></button>'}
       <button id="btTema" title="Tema claro/escuro"><i data-lucide="${document.documentElement.dataset.tema === 'claro' ? 'moon' : 'sun'}"></i></button>
       <button onclick="location.hash='#/conta'" title="Minha conta"><i data-lucide="user"></i></button>
       <button id="btSair" title="Sair"><i data-lucide="log-out"></i></button>
       <button id="btRecolher" title="Recolher menu" class="esconde-mob"><i data-lucide="chevrons-left"></i></button>
     </div>`;
   icones();
+  $('#btRecl') && ($('#btRecl').onclick = reclamar);
   $('#btTema').onclick = () => { const t = document.documentElement.dataset.tema === 'claro' ? '' : 'claro'; document.documentElement.dataset.tema = t; localStorage.setItem('orc_tema', t); montarCasca(rota); };
   $('#btSair').onclick = async () => { await api('POST', '/api/logout').catch(() => { }); S.eu = null; location.hash = ''; render(); };
   $('#btRecolher').onclick = () => { const a = $('.app'); a.classList.toggle('recolhido'); localStorage.setItem('orc_recolhido', a.classList.contains('recolhido') ? '1' : '0'); };
@@ -366,7 +377,7 @@ function desenharPasso() {
       ${d.tipo === 'hibrido' ? `<div class="card brilho" style="margin-top:14px"><h3><i data-lucide="battery-charging" style="color:var(--verde)"></i>Baterias (cada uma vira um valor separado na proposta)</h3>
         <p class="mut" style="margin-top:-6px">A proposta mostra o valor <b>sem bateria</b> e um valor <b>com cada bateria</b> marcada, cada um com a sua página de pagamento.</p>
         <div class="grade" style="gap:10px">${c.baterias.map(b => { const sel = d.baterias.find(x => x.id === b.id); return `<div class="item-ex ${sel ? 'on' : ''}"><i data-lucide="battery-full" style="color:var(--verde)"></i><div class="esp"><b>${esc(b.nome)}</b><small>${esc(b.desc)}</small></div>
-          ${sel && S.eu.papel === 'admin' ? `<div class="inp-pre" style="width:150px"><span>R$</span><input class="inp" type="number" value="${sel.preco ?? b.preco}" data-bat-preco="${b.id}"></div>` : `<b>${rs(b.preco, 0)}</b>`}
+          ${sel && S.eu.papel === 'admin' ? `<div class="inp-pre" style="width:150px"><span>R$</span><input class="inp" type="number" value="${sel.preco ?? b.preco}" data-bat-preco="${b.id}"></div>` : (S.eu.papel === 'admin' ? `<b>${rs(b.preco, 0)}</b>` : '')}
           <label class="chave"><input type="checkbox" data-bat="${b.id}" ${sel ? 'checked' : ''}><i></i></label></div>`; }).join('')}</div></div>` : ''}`;
   }
   if (p === 'itens') {
@@ -374,8 +385,8 @@ function desenharPasso() {
       <p class="mut" style="margin-top:-6px">Ar-condicionado, poste, carregador… O valor de cada item já entra no orçamento.</p>
       <div class="grade" style="gap:10px">${c.extras.map(x => { const sel = d.extras.find(e => e.id === x.id); return `<div class="item-ex ${sel ? 'on' : ''}"><div class="esp"><b>${esc(x.nome)}</b><small>${esc(x.desc)}</small></div>
         ${sel && S.eu.papel === 'admin' ? `<div class="inp-pre" style="width:130px"><span>R$</span><input class="inp" type="number" value="${sel.preco ?? x.preco}" data-ex-preco="${x.id}"></div>`
-          : sel && x.preco_livre ? `<div class="inp-pre" style="width:150px"><span>R$</span><input class="inp" type="number" min="0" placeholder="seu preço" value="${sel.preco_vendedor || ''}" data-ex-pv="${x.id}"></div>`
-          : `<b style="white-space:nowrap">${x.preco_livre ? '<small class="mut">você põe o preço</small>' : rs(x.preco, 0)}</b>`}
+          : sel && x.preco_livre ? `<div class="inp-pre" style="width:150px"><span>R$</span><input class="inp" type="text" inputmode="decimal" placeholder="seu preço" value="${sel.preco_vendedor ? brl(sel.preco_vendedor) : ''}" data-ex-pv="${x.id}"></div>`
+          : `<b style="white-space:nowrap">${x.preco_livre ? '<small class="mut">você põe o preço</small>' : (S.eu.papel === 'admin' ? rs(x.preco, 0) : '')}</b>`}
         <div class="qtd"><button data-ex-menos="${x.id}">−</button><span>${sel ? sel.qtd : 0}</span><button data-ex-mais="${x.id}">+</button></div></div>`; }).join('')}
       ${d.extras.filter(e => !c.extras.find(x => x.id === e.id)).map((e, i) => `<div class="item-ex on"><div class="esp"><b>${esc(e.nome)}</b><small>${esc(e.desc || 'Item livre')}</small></div><b>${rs(e.preco, 0)} × ${e.qtd}</b><button class="bt fan peq" data-livre-rm="${esc(e.id)}"><i data-lucide="trash-2"></i></button></div>`).join('')}
       </div>
@@ -388,9 +399,12 @@ function desenharPasso() {
     h = `<div class="card brilho"><h3><i data-lucide="badge-dollar-sign" style="color:var(--verde)"></i>Preço da proposta</h3>
       <div id="precoInfo"></div>
       <div class="linha" style="margin-top:12px">
-        <div class="campo"><label class="flex">${adm ? 'Valor final (sem bateria)' : 'Valor do orçamento'} <span class="esp"></span>${chave('valor_manual', 'data-redesenha="1"')} <small class="mut">${adm ? 'mudar' : 'aumentar'}</small></label>
+        ${adm ? `<div class="campo"><label class="flex">Valor final (sem bateria) <span class="esp"></span>${chave('valor_manual', 'data-redesenha="1"')} <small class="mut">mudar</small></label>
           <div class="inp-pre"><span>R$</span><input class="inp" type="number" step="100" data-k="valor" ${d.valor_manual ? '' : 'disabled'} value="${esc(d.valor || '')}" placeholder="preço sugerido"></div>
-          <span class="dica">${adm ? 'Valor livre para o administrador' : 'Você pode aumentar o valor, mas não baixar'}</span></div>
+          <span class="dica">Valor livre para o administrador</span></div>` : ''}
+        <div class="campo"><label>Valor a mais</label>
+          <div class="inp-pre"><span>R$</span><input class="inp" type="text" inputmode="decimal" id="inpMais" value="${d.valor_mais ? brl(d.valor_mais) : ''}" placeholder="0,00"></div>
+          <span class="dica">Somado exatamente assim ao total do orçamento</span></div>
         ${campo('validade_dias', 'Validade da proposta', 'number', { suf: 'dias', attr: 'min="1"' })}
         <div class="campo" ${adm ? '' : 'style="display:none"'}><label>Mostrar o desconto riscado</label><div class="flex" style="height:44px">${chave('mostrar_desconto')}<small class="mut">“de R$ X por R$ Y”</small></div></div>
       </div></div>
@@ -427,7 +441,8 @@ function desenharPasso() {
     else if (e) { e.qtd += mais ? 1 : -1; if (e.qtd <= 0) E.dados.extras = E.dados.extras.filter(y => y.id !== id); }
     desenharPasso(); calcularDeb();
   });
-  $$('[data-ex-pv]', corpo).forEach(el => el.oninput = () => { const e = E.dados.extras.find(x => x.id === el.dataset.exPv); if (e) e.preco_vendedor = Number(el.value) || 0; calcularDeb(); });
+  $('#inpMais', corpo) && ($('#inpMais', corpo).oninput = e => { E.dados.valor_mais = lerValor(e.target.value); calcularDeb(); });
+  $$('[data-ex-pv]', corpo).forEach(el => el.oninput = () => { const e = E.dados.extras.find(x => x.id === el.dataset.exPv); if (e) e.preco_vendedor = lerValor(el.value); calcularDeb(); });
   $$('[data-ex-preco]', corpo).forEach(el => el.oninput = () => { const e = E.dados.extras.find(x => x.id === el.dataset.exPreco); if (e) e.preco = Number(el.value); calcularDeb(); });
   $$('[data-cortesia]', corpo).forEach(el => el.onchange = () => { const e = E.dados.extras.find(x => x.id === el.dataset.cortesia); if (e) e.no_valor = !el.checked; desenharPasso(); calcularDeb(); });
   $$('[data-livre-rm]', corpo).forEach(el => el.onclick = () => { E.dados.extras = E.dados.extras.filter(x => x.id !== el.dataset.livreRm); desenharPasso(); calcularDeb(); });
@@ -466,7 +481,7 @@ function atualizarInfos() {
   const ci = $('#consumoInfo'); if (ci) ci.innerHTML = r ? `<div class="aviso ok"><i data-lucide="check-circle-2"></i><div>Consumo considerado: <b>${num(r.consumo)} kWh/mês</b> → sistema de <b>${r.kwp_txt} kWp</b> (${r.n_paineis} painéis de ${r.w_painel} W) gerando cerca de <b>${num(r.ger_media)} kWh/mês</b>.</div></div>` : '<div class="aviso"><i data-lucide="info"></i>Preencha o consumo para dimensionar o sistema.</div>';
   const pi = $('#precoInfo'); if (pi && r) {
     if (S.eu.papel === 'admin') pi.innerHTML = `<div class="rz" style="grid-template-columns:repeat(auto-fit,minmax(140px,1fr))"><div><small>Solar (sugerido)</small><b>${rs(r.preco_solar, 0)}</b></div><div><small>Itens extras</small><b>${rs(r.preco_extras, 0)}</b></div><div><small>Preço sugerido</small><b>${rs(r.preco_sugerido, 0)}</b></div><div><small>Desconto</small><b style="color:${r.desconto_pct > 0 ? 'var(--amarelo)' : 'inherit'}">${brl(r.desconto_pct, 1)}%</b></div></div>`;
-    else pi.innerHTML = `<div class="rz" style="grid-template-columns:1fr"><div><small>Valor do orçamento</small><b style="font-size:22px;color:var(--verde)">${rs(r.valor)}</b></div></div>${r.valor < r.preco_sugerido - .01 ? '<div class="aviso erro" style="margin-top:10px"><i data-lucide="alert-triangle"></i>O valor não pode ficar abaixo de ' + rs(r.preco_sugerido) + '.</div>' : ''}`;
+    else pi.innerHTML = `<div class="rz" style="grid-template-columns:1fr"><div><small>Valor total do orçamento</small><b style="font-size:22px;color:var(--verde)">${rs(r.valor)}</b></div></div>`;
   }
   const fi = $('#finInfo'); if (fi && r) {
     const fins = c.financeiras.filter(f => E.dados.financeiras_ids.includes(f.id));
@@ -746,6 +761,34 @@ function formVendedor(v) {
   };
 }
 
+// ------------------------------------------------------------------ reclamação / sugestão do vendedor
+function reclamar() {
+  const f = modal(`<h3><i data-lucide="message-square-warning"></i>Reclamar ou sugerir</h3>
+    <p class="mut">Achou algo errado, caro ou difícil? Escreva aqui. O administrador recebe.</p>
+    <textarea class="inp" id="reclTxt" placeholder="Ex.: o valor não mudou quando coloquei o ar-condicionado"></textarea>
+    <div class="acoes"><button class="bt" onclick="fecharModal()">Cancelar</button><button class="bt pri" id="reclOk"><i data-lucide="send"></i>Enviar</button></div>`);
+  $('#reclOk', f).onclick = async () => {
+    const t = $('#reclTxt').value.trim(); if (!t) return toast('Escreva a mensagem', 'erro');
+    try { await api('POST', '/api/atividade', { acao: 'reclamacao', texto: t, dados: { tela: location.hash, orcamento: E?.orc?.num || null } }); fecharModal(); toast('Enviado. Obrigado!'); } catch (e) { erro(e); }
+  };
+}
+
+// ------------------------------------------------------------------ registro de atividade (admin)
+async function telaRegistro(alvo) {
+  const fv = S.filtroReg || { vendedor: '', acao: '' };
+  const qs = new URLSearchParams(Object.entries(fv).filter(([, v]) => v)).toString();
+  const l = await api('GET', '/api/atividade?' + qs);
+  const ROT = { reclamacao: ['Reclamação', '#f87171'], erro: ['Erro ao salvar', 'var(--amarelo)'], erro_tela: ['Erro na tela', 'var(--amarelo)'], orcamento_criado: ['Orçamento criado', 'var(--verde)'], orcamento_editado: ['Orçamento editado', 'var(--azul)'], valor_a_mais: ['Valor a mais', 'var(--roxo)'] };
+  alvo.innerHTML = topo('Registro de atividade', 'scroll-text', `<select class="inp" id="rgV" style="width:auto"><option value="">Todos</option>${S.vendedores.map(v => `<option value="${v.id}" ${String(v.id) === fv.vendedor ? 'selected' : ''}>${esc(v.nome)}</option>`).join('')}</select>
+    <select class="inp" id="rgA" style="width:auto"><option value="">Tudo</option>${Object.entries(ROT).map(([k, [t]]) => `<option value="${k}" ${k === fv.acao ? 'selected' : ''}>${t}</option>`).join('')}</select>`) +
+    `<div class="tbl-wrap card" style="padding:0"><table class="t"><thead><tr><th>Quando</th><th>Quem</th><th>O quê</th><th>Detalhe</th></tr></thead><tbody>
+    ${l.map(a => { const r = ROT[a.acao] || [a.acao, 'var(--mut)']; return `<tr><td><small>${dataBR(a.quando)}</small></td><td>${esc(a.nome)}</td><td><span class="pilula" style="color:${r[1]}">${r[0]}</span></td><td style="white-space:normal">${esc(a.texto)}${a.dados ? `<details><summary class="mut" style="cursor:pointer;font-size:12px">dados</summary><pre style="white-space:pre-wrap;font-size:11px;max-height:240px;overflow:auto">${esc(a.dados)}</pre></details>` : ''}</td></tr>`; }).join('') || '<tr><td colspan="4" class="vazio">Nada registrado ainda.</td></tr>'}
+    </tbody></table></div>`;
+  icones();
+  $('#rgV').onchange = e => { S.filtroReg = { ...fv, vendedor: e.target.value }; telaRegistro(alvo); };
+  $('#rgA').onchange = e => { S.filtroReg = { ...fv, acao: e.target.value }; telaRegistro(alvo); };
+}
+
 // ------------------------------------------------------------------ minha conta
 async function telaConta(alvo) {
   const u = S.eu;
@@ -802,11 +845,11 @@ function perguntar() {
   fMsg(p.p);
   const voltar = F.i ? '<button class="bt fan peq" id="fVoltar"><i data-lucide="undo-2"></i>Voltar</button>' : '';
   if (p.tipo === 'texto' || p.tipo === 'numero') {
-    r.innerHTML = `<form class="chat-form" id="fForm">${p.pre ? `<div class="inp-pre" style="flex:1"><span>${p.pre}</span>` : p.suf ? '<div class="inp-suf" style="flex:1">' : '<div style="flex:1">'}<input class="inp" id="fIn" ${p.tipo === 'numero' ? 'type="number" inputmode="decimal" min="0" step="any"' : 'type="text"'} placeholder="${esc(p.ph || '')}" autocomplete="off">${p.suf ? `<span>${p.suf}</span>` : ''}</div>
+    r.innerHTML = `<form class="chat-form" id="fForm">${p.pre ? `<div class="inp-pre" style="flex:1"><span>${p.pre}</span>` : p.suf ? '<div class="inp-suf" style="flex:1">' : '<div style="flex:1">'}<input class="inp" id="fIn" ${p.tipo === 'numero' ? 'type="text" inputmode="decimal"' : 'type="text"'} placeholder="${esc(p.ph || '')}" autocomplete="off">${p.suf ? `<span>${p.suf}</span>` : ''}</div>
       <button class="bt pri"><i data-lucide="send"></i></button></form><div class="flex" style="margin-top:8px">${voltar}<span class="esp"></span>${p.pular ? '<button class="bt fan peq" id="fPular">Pular</button>' : ''}</div>`;
     const inp = $('#fIn'); if (p.masc) inp.oninput = () => inp.value = p.masc(inp.value);
     setTimeout(() => inp.focus(), 60);
-    $('#fForm').onsubmit = e => { e.preventDefault(); const v = inp.value.trim(); if (p.obrig && (!v || (p.tipo === 'numero' && !(Number(v) > 0)))) { inp.classList.add('erro'); return toast('Preciso dessa resposta para continuar', 'erro'); } responder(p, v, p.tipo === 'numero' ? (p.pre ? rs(v) : num(v) + ' ' + (p.suf || '')) : v); };
+    $('#fForm').onsubmit = e => { e.preventDefault(); let v = inp.value.trim(); if (p.tipo === 'numero') v = v ? String(lerValor(v)) : ''; if (p.obrig && (!v || (p.tipo === 'numero' && !(Number(v) > 0)))) { inp.classList.add('erro'); return toast('Preciso dessa resposta para continuar', 'erro'); } responder(p, v, p.tipo === 'numero' ? (p.pre ? rs(v) : num(v) + ' ' + (p.suf || '')) : v); };
     if (p.pular) $('#fPular').onclick = () => responder(p, '', '<i>pulou</i>');
   } else if (p.tipo === 'botoes') {
     r.innerHTML = `<div class="qbts">${p.ops.map(([v, t]) => `<button class="qbt" data-v="${v}">${t}</button>`).join('')}</div><div class="flex" style="margin-top:8px">${voltar}</div>`;
@@ -851,16 +894,16 @@ async function finalFacil() {
       ${res.parcela_min ? `<p class="mut" style="margin:10px 0 0;font-size:12.5px">Financiado a partir de <b>${rs(res.parcela_min)}/mês</b> — apenas simulação, pode subir na aprovação.</p>` : ''}
     </div>`);
   r.innerHTML = `<div class="flex wrap"><button class="bt pri" id="fGerar" style="flex:1;padding:14px"><i data-lucide="file-check-2"></i>Gerar a proposta</button>
-    <button class="bt" id="fMais"><i data-lucide="trending-up"></i>Aumentar o valor</button><button class="bt" id="fAjustar"><i data-lucide="sliders-horizontal"></i>Ajustar detalhes</button></div>
+    <button class="bt" id="fMais"><i data-lucide="plus-circle"></i>Valor a mais</button><button class="bt" id="fAjustar"><i data-lucide="sliders-horizontal"></i>Ajustar detalhes</button></div>
     <div class="flex" style="margin-top:8px"><button class="bt fan peq" id="fVoltar"><i data-lucide="undo-2"></i>Voltar</button></div>`;
   icones();
   $('#fVoltar').onclick = voltarFacil;
   $('#fAjustar').onclick = () => { sessionStorage.setItem('orc_sim', JSON.stringify(F.dados)); location.hash = '#/novo'; };
   $('#fMais').onclick = () => {
-    const f = modal(`<h3><i data-lucide="trending-up"></i>Aumentar o valor</h3><p class="mut">Hoje: <b>${rs(res.valor)}</b>. Digite o novo valor (só pode ser maior).</p>
-      <div class="inp-pre"><span>R$</span><input class="inp" id="fNovo" type="number" value="${res.valor}" step="100" style="font-size:20px;font-weight:800"></div>
-      <div class="acoes"><button class="bt" onclick="fecharModal()">Cancelar</button><button class="bt pri" id="fOkV">Usar este valor</button></div>`);
-    $('#fOkV', f).onclick = () => { const v = Number($('#fNovo').value); if (!(v >= res.valor)) return toast('O valor não pode ser menor que ' + rs(res.valor), 'erro'); F.dados.valor_manual = true; F.dados.valor = v; fecharModal(); fMsg('Aumentar o valor para ' + rs(v), 'eu'); finalFacil(); };
+    const f = modal(`<h3><i data-lucide="plus-circle"></i>Valor a mais</h3><p class="mut">Quanto quer somar ao orçamento? O valor entra <b>exatamente</b> como você digitar.</p>
+      <div class="inp-pre"><span>R$</span><input class="inp" id="fNovo" type="text" inputmode="decimal" value="${F.dados.valor_mais ? brl(F.dados.valor_mais) : ''}" placeholder="Ex.: 2.000" style="font-size:20px;font-weight:800"></div>
+      <div class="acoes"><button class="bt" onclick="fecharModal()">Cancelar</button><button class="bt pri" id="fOkV">Somar ao orçamento</button></div>`);
+    $('#fOkV', f).onclick = () => { const v = lerValor($('#fNovo').value); if (!(v >= 0)) return toast('Valor inválido', 'erro'); F.dados.valor_mais = v; F.dados.valor_manual = false; fecharModal(); fMsg('Somar ' + rs(v) + ' ao orçamento', 'eu'); log('valor_a_mais', 'Somou ' + rs(v) + ' (fácil) · ' + (F.dados.cliente_nome || '')); finalFacil(); };
   };
   $('#fGerar').onclick = async () => {
     const b = $('#fGerar'); b.disabled = true; b.textContent = 'Gerando…';

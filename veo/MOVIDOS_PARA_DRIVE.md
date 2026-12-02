@@ -3419,3 +3419,52 @@ Não mexido: `assets\overlays\elemental`, `mascote_mov`, `memes_img`, `_download
   - recordes_mundia_20261130_070601_intro.mp4
   - recordes_mundia_20261130_070601_prop.mp4
   - recordes_mundia_20261130_070601_punch.mp4
+
+## 2026-12-02 17:10 — 228 MB movidos
+
+- **D:\veo\beta\pos_producao\tmp\_montar_final** -> `manhwa-drive:veo_backups/render_tmp` (228 MB) — 45 arquivos:
+  - aulas_ia_20261201_065600_final.mp4
+  - aulas_ia_20261201_065600_imp.mp4
+  - aulas_ia_20261201_065600_intro.mp4
+  - aulas_ia_20261201_065600_prop.mp4
+  - aulas_ia_20261201_065600_punch.mp4
+  - cerebro_digital_20261201_204700_final.mp4
+  - cerebro_digital_20261201_204700_imp.mp4
+  - cerebro_digital_20261201_204700_intro.mp4
+  - cerebro_digital_20261201_204700_prop.mp4
+  - cerebro_digital_20261201_204700_punch.mp4
+  - curiosidades_ia_20261201_054847_final.mp4
+  - curiosidades_ia_20261201_054847_imp.mp4
+  - curiosidades_ia_20261201_054847_intro.mp4
+  - curiosidades_ia_20261201_054847_prop.mp4
+  - curiosidades_ia_20261201_054847_punch.mp4
+  - dicas_financeir_20261201_072703_final.mp4
+  - dicas_financeir_20261201_072703_imp.mp4
+  - dicas_financeir_20261201_072703_intro.mp4
+  - dicas_financeir_20261201_072703_prop.mp4
+  - dicas_financeir_20261201_072703_punch.mp4
+  - dicas_fitness_20261201_071424_final.mp4
+  - dicas_fitness_20261201_071424_imp.mp4
+  - dicas_fitness_20261201_071424_intro.mp4
+  - dicas_fitness_20261201_071424_prop.mp4
+  - dicas_fitness_20261201_071424_punch.mp4
+  - e_se..._20261201_195857_final.mp4
+  - e_se..._20261201_195857_imp.mp4
+  - e_se..._20261201_195857_intro.mp4
+  - e_se..._20261201_195857_prop.mp4
+  - e_se..._20261201_195857_punch.mp4
+  - super_slow_ia_20261201_041226_final.mp4
+  - super_slow_ia_20261201_041226_imp.mp4
+  - super_slow_ia_20261201_041226_intro.mp4
+  - super_slow_ia_20261201_041226_prop.mp4
+  - super_slow_ia_20261201_041226_punch.mp4
+  - transformacao_20261201_033813_final.mp4
+  - transformacao_20261201_033813_imp.mp4
+  - transformacao_20261201_033813_intro.mp4
+  - transformacao_20261201_033813_prop.mp4
+  - transformacao_20261201_033813_punch.mp4
+  - transformacao_20261201_073758_final.mp4
+  - transformacao_20261201_073758_imp.mp4
+  - transformacao_20261201_073758_intro.mp4
+  - transformacao_20261201_073758_prop.mp4
+  - transformacao_20261201_073758_punch.mp4
