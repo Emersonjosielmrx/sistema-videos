@@ -5,7 +5,7 @@
 | A | **comentarios** — Vídeos de comentários | ativo | 2/2 | — | 0 | — |
 | A | **controlador** — Controlador geral de vídeos (dispara produção nas máquinas) | ativo | 4/4 | — | 0 | — |
 | A | **cortes** — Cortes (último vídeo, agente de cortes) | parcial | 1/3 | — | 0 | — |
-| A | **empresas** — Reels/carrossel das empresas (MS Energy, Globo, Advance, Açaí, marcas) | ativo | 14/17 | parado > 12 h | 5 | — |
+| A | **empresas** — Reels/carrossel das empresas (MS Energy, Globo, Advance, Açaí, marcas) | ativo | 13/17 | parado > 12 h | 5 | — |
 | A | **fabrica-poses** — Fábrica de poses | parcial | 1/1 | — | 0 | — |
 | A | **hipercool** — Hipercool (produção antiga) | parcial | 3/7 | — | 0 | — |
 | A | **historias** — Histórias em Frames | parado | 0/1 | — | 0 | — |
@@ -19,7 +19,7 @@
 | A | **serie20h** — Série de 20 h em partes de 30 min (XTTS 88 + RVC) | ativo | 0/0 | — | 0 | Vozes de personagens para vídeos |
 | A | **virjao** — Projeto João Lucas Virjão (elementos/transições estilo Virjão/Momo) | ativo | 1/1 | — | 0 | Transições de som e imagem para vídeos |
 | A | **vozes** — Vozes (Fish, voz clonada, narradores, XTTS) | ativo | 4/6 | — | 0 | Vozes de personagens para vídeos |
-| B | **celulares** — Postagem pelos celulares (canal_pronto) | ativo | 6/8 | parado > 8 h | 1 | Erro Couldn't connect no WhatsApp |
+| B | **celulares** — Postagem pelos celulares (canal_pronto) | ativo | 7/9 | parado > 8 h | 1 | Erro Couldn't connect no WhatsApp |
 | B | **facebook** — Facebook páginas (monetização) | ativo | 6/6 | — | 1 | Facebook monetização com Google |
 | B | **instagram** — Instagram (contas de vídeo) | ativo | 2/2 | — | 1 | — |
 | B | **tiktok** — TikTok | ativo | 3/3 | — | 1 | — |

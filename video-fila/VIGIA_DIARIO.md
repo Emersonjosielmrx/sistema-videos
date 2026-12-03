@@ -809,3 +809,14 @@ et::ERR_TIMED_OUT / ERR_TUNNEL_CONNECTION_FAILED), enquanto o postador geral con
 - Causa provável: Oscilação momentânea de rede ou lentidão pontual no carregamento da página de upload do YouTube Studio pelo Playwright durante a postagem do canal Bilionário Noturno.
 - CONSERTO PROPOSTO: Nenhum (falha transiente de rede/Studio); aguardar próxima execução do postador.
 - Estado: NADA A FAZER
+## 20261203_0417 � vigia geral: alimentador normal e timeout transiente no proxy/YouTube studio
+- Motivo / O que achei (trecho de log): anime_health_monitor.log relata worker online e logs com pequenos erros transientes de timeout no YouTube Studio e proxy Webshare (Groq ProxyError), sem impacto cr�tico na opera��o geral. parceiro_postar executou com c�digo 0.
+- Causa prov�vel: Instabilidade tempor�ria de rede ou proxy na comunica��o com o YouTube Studio / Groq.
+- CONSERTO PROPOSTO: nenhum (falha transiente resolvida automaticamente pelos loops de monitoramento).
+- Estado: NADA A FAZER
+
+## 20261203_0517 — vigia geral: worker online, proxy Groq com falha transiente e rotinas normais
+- Motivo / O que achei (trecho de log): anime_health_monitor.log relata worker online em 100.125.7.77:8772, cron registrado e avisos transientes de proxy Webshare no Groq (ProxyError), sem impacto crítico na operação geral. parceiro_postar executando normalmente.
+- Causa provável: Instabilidade temporária de rede ou proxy na comunicação com o Groq / YouTube Studio.
+- CONSERTO PROPOSTO: nenhum (falha transiente resolvida automaticamente pelos loops de monitoramento).
+- Estado: NADA A FAZER

@@ -1,6 +1,6 @@
 # Aprendizado com os parceiros — PARA IMPLEMENTAR (refeito a cada rodada; não editar à mão)
 
-Atualizado 02/12/2026 11:17. Gerado por D:\video-fila\aprendizado.py.
+Atualizado 03/12/2026 07:57. Gerado por D:\video-fila\aprendizado.py.
 
 OBRIGATÓRIO (dona 01/11): ninguém implanta isto sozinho — o chat que for melhorar vídeo analisa estes itens
 ANTES de editar e marca cada um. Passo a passo: D:\video-fila\aprendizado\LEIA_ANTES_DE_MELHORAR.md
@@ -14,7 +14,7 @@ com backup) ou descartar com motivo. Depois:
 Candidato = o dono não respondeu em 24 h e a nota era >= 7: é sugestão, não ordem. Cuidado com o que já existe
 na produção, com humor/visual que derruba monetização e com marca do parceiro (não copiar marca).
 
-## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (3)
+## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (4)
 
 ### 1. [visual] Inversão espelhada (flip horizontal) e efeito de reflexo/vidro de cafeteria com texto invertido.
 - visto em 1 vídeo(s) · nota máx. 7 · modelos: gemini
@@ -36,6 +36,13 @@ na produção, com humor/visual que derruba monetização e com marca do parceir
 - por que é novo: Foco em características oculares marcantes e distintas para gerar curiosidade visual imediata.
 - exemplos: https://www.youtube.com/watch?v= seg 3200.0 (trecho c60b9b03.mp4)
 - ids: c60b9b03
+
+### 4. [efeito] Transição de cena estilizada com queima de corda e formato de mão
+- visto em 1 vídeo(s) · nota máx. 9 · modelos: gemini
+- como aplicar: Criar um asset de transição em vídeo alpha com fios/cordas pegando fogo revelando o formato da mão ou da tela
+- por que é novo: Usa um efeito físico de queima sobre uma silhueta de mão em cordas que não temos no acervo de dividers/máscaras
+- exemplos: https://www.youtube.com/watch?v=nTV6dA73WV0 seg 639.0 (trecho c1e3acc5.mp4)
+- ids: c1e3acc5
 
 ## B. Candidatos (sem resposta em 24 h): 538 grupo(s), os 40 mais fortes
 

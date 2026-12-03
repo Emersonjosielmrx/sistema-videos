@@ -2092,3 +2092,4 @@
 - 2026-12-03 03:34 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: PainelExterno (0x1, 03 03:19) EVIDÊNCIA: Achado pela RO → [20261203_033126_4840.md](20261203_033126_4840.md)
 - 2026-12-03 03:43 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): celulares: guarda com problema: A2_proxy EVIDÊNCIA: A2_proxy: 'error: closed' ->  → [20261203_034132_6315.md](20261203_034132_6315.md)
 - 2026-12-03 04:03 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): facebook: mesmo erro 6x em 6 h EVIDÊNCIA: logs\facebook_20261203.log: upload não  → [20261203_040128_eafa.md](20261203_040128_eafa.md)
+- 2026-12-03 05:02 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): instagram: 0 posts até 05:00, normal ~6 EVIDÊNCIA: ledger/logs de instagram: hoje → [20261203_050125_4946.md](20261203_050125_4946.md)

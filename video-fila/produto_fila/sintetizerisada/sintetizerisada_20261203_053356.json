@@ -1,0 +1,136 @@
+{
+ "conta": "sintetizerisada",
+ "produto": "agenda_ia",
+ "marca": "Agenda IA",
+ "titulo": "Agendamentos automáticos 24h para seu negócio",
+ "legenda": "Atenda seus clientes a qualquer hora sem precisar de uma recepção cara. Organização total na sua agenda.\n\nSaiba mais no link no perfil\n\n👉 Chame no direct • link no perfil\n\n#agendamentoonline #clinica #salaodebeleza #barbearia #inteligenciaartificial",
+ "roteiro": {
+  "gancho_tela": "Cliente fora do horário",
+  "pergunta_cliente": "Como não perder cliente que chama fora do horário comercial?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Eu perdia clientes que mandavam mensagem no sábado à noite e só viam resposta na segunda.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "standing behind a clean and tidy reception desk in a modern Brazilian beauty salon, bright natural light, professional look",
+    "destaques": [
+     "perdia clientes",
+     "sábado à noite"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_sintetizerisada_20261203_054344_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "A Agenda IA trabalha vinte e quatro horas, agenda, confirma e reagenda sozinha direto no WhatsApp.",
+    "visual": "veo",
+    "prompt_en": "a clean and modern small business reception in Brazil, smartphone on the counter showing automated messages, warm and professional lighting, cinematic, slow pan",
+    "cenario_en": "",
+    "destaques": [
+     "direto no WhatsApp"
+    ],
+    "conversa": [
+     {
+      "de": "cliente",
+      "texto": "Boa noite! Tem horário para corte amanhã cedo?"
+     },
+     {
+      "de": "empresa",
+      "texto": "Olá! Temos vaga às nove horas. Posso confirmar?"
+     },
+     {
+      "de": "cliente",
+      "texto": "Por favor, pode confirmar."
+     },
+     {
+      "de": "empresa",
+      "texto": "Agendado com sucesso! Te aguardo amanhã."
+     }
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Zero duplo agendamento e minha recepção automatizada a partir de cento e noventa e nove reais.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "standing in a bright and well lit modern clinic office, clean desk, professional and confident look",
+    "destaques": [
+     "Zero duplo agendamento"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_sintetizerisada_20261203_054344_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_sintetizerisada_20261203_054344_1.png"
+   }
+  ],
+  "legenda": "Atenda seus clientes a qualquer hora sem precisar de uma recepção cara. Organização total na sua agenda.\n\nSaiba mais no link no perfil",
+  "titulo": "Agendamentos automáticos 24h para seu negócio",
+  "modelo_roteiro": "antigravity/gemini-3.8-flash-tiered (Argon falhou)",
+  "pauta_id": "dor_fim_semana_perdido",
+  "pauta_tipo": "dor",
+  "tempo_roteiro_s": 584,
+  "tentativas_roteiro": 4
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "moana",
+ "efeito_transicao": "glitch",
+ "trilha": "Beyond - Patrick Patrikios.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\sintetizerisada_20261203_053356\\dono_3.mp4",
+ "duracao_s": 32.41,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-03T06:55:48",
+ "variante": "quatro_veo",
+ "cenas_dono_feitas": [
+  1,
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [
+  2
+ ],
+ "veo_extra_feitos": [
+  "cartao"
+ ],
+ "veo_total": 4,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.65,
+   "fala": "Como não perder cliente que chama fora do horário comercial?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.65,
+   "fim": 12.33,
+   "fala": "Eu perdia clientes que mandavam mensagem no sábado à noite e só viam resposta na segunda.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 12.33,
+   "fim": 20.75,
+   "fala": "A Agenda IA trabalha vinte e quatro horas, agenda, confirma e reagenda sozinha direto no WhatsApp.",
+   "tipo": "veo"
+  },
+  {
+   "n": 3,
+   "ini": 20.75,
+   "fim": 28.42,
+   "fala": "Zero duplo agendamento e minha recepção automatizada a partir de cento e noventa e nove reais.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 28.42,
+   "fim": 32.41,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ]
+}

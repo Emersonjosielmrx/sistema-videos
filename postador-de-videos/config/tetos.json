@@ -379,9 +379,9 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-29T22:09:34",
     "ultimo_sinal": {
-     "em": "2026-11-24T07:29:45",
-     "tipo": "sessao_expirada",
-     "maquina": "pc1"
+     "em": "2026-12-03T03:43:54",
+     "tipo": "unusual_activity",
+     "maquina": "sti"
     },
     "historico": [
      {
@@ -589,9 +589,9 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-29T22:09:34",
     "ultimo_sinal": {
-     "em": "2026-11-24T15:27:08",
+     "em": "2026-12-03T05:20:29",
      "tipo": "saude_morto",
-     "maquina": "desktop"
+     "maquina": "sti"
     },
     "historico": [
      {
@@ -729,9 +729,9 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-29T22:09:34",
     "ultimo_sinal": {
-     "em": "2026-11-13T06:17:55",
+     "em": "2026-12-03T04:24:12",
      "tipo": "saude_morto",
-     "maquina": "acer"
+     "maquina": "sti"
     },
     "historico": [
      {
@@ -1069,7 +1069,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-11-15T05:08:39",
     "ultimo_sinal": {
-     "em": "2026-12-03T00:25:35",
+     "em": "2026-12-03T05:19:52",
      "tipo": "saude_morto",
      "maquina": "acer"
     },
@@ -1129,9 +1129,9 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-31T11:07:58",
     "ultimo_sinal": {
-     "em": "2026-11-21T18:26:06",
-     "tipo": "sessao_expirada",
-     "maquina": "pc1"
+     "em": "2026-12-03T04:54:31",
+     "tipo": "unusual_activity",
+     "maquina": "pc2"
     },
     "historico": [
      {
@@ -2059,9 +2059,9 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-29T22:09:34",
     "ultimo_sinal": {
-     "em": "2026-12-01T20:17:52",
+     "em": "2026-12-03T04:26:24",
      "tipo": "saude_morto",
-     "maquina": "sti"
+     "maquina": "pc2"
     },
     "historico": [
      {
@@ -2454,7 +2454,7 @@
     "desde": "2026-10-30T01:07:56",
     "ultimo_degrau": "2026-11-03T11:08:53",
     "ultimo_sinal": {
-     "em": "2026-12-03T02:25:25",
+     "em": "2026-12-03T05:22:27",
      "tipo": "saude_morto",
      "maquina": "pc2"
     },
@@ -2559,7 +2559,7 @@
     "desde": "2026-10-30T10:07:57",
     "ultimo_degrau": "2026-11-05T13:08:06",
     "ultimo_sinal": {
-     "em": "2026-12-03T01:21:32",
+     "em": "2026-12-03T06:20:05",
      "tipo": "saude_morto",
      "maquina": "acer"
     },
@@ -2960,13 +2960,13 @@
     "base": 90,
     "nivel": 2,
     "teto": 120,
-    "estado": "subindo",
+    "estado": "segurando",
     "desde": "2026-11-20T08:07:58",
     "ultimo_degrau": "2026-12-02T21:07:59",
     "ultimo_sinal": {
-     "em": "2026-11-21T16:29:52",
+     "em": "2026-12-03T05:18:35",
      "tipo": "saude_morto",
-     "maquina": "pc2"
+     "maquina": "x200ma"
     },
     "historico": [
      {
@@ -2987,6 +2987,11 @@
      {
       "em": "2026-12-02T21:07:59",
       "o_que": "24 h sem sinal: sobe 1 degrau (105 → 120)",
+      "teto": 120
+     },
+     {
+      "em": "2026-12-03T06:08:00",
+      "o_que": "sinal de login/recusa: segurando (não sobe nesta janela)",
       "teto": 120
      }
     ]
@@ -4453,9 +4458,9 @@
    "desde": "2026-10-29T22:09:34",
    "ultimo_degrau": "2026-10-29T22:09:34",
    "ultimo_sinal": {
-    "em": "2026-12-03T02:25:25",
+    "em": "2026-12-03T06:20:05",
     "tipo": "saude_morto",
-    "conta": "emersonjosiel1995"
+    "conta": "emersonjosiel2030"
    },
    "historico": [
     {

@@ -3,14 +3,21 @@
     "por": "veo",
     "ate": 1795719404.5842538
   },
-  "itau": {
-    "por": "short no itau",
-    "ate": 1796282807.278549,
-    "desde": 1796281307.278553
+  "hp": {
+    "por": "veo",
+    "ate": 1796297480.151815
   },
-  "sti": {
-    "por": "short no STI",
-    "ate": 1796282538.183574,
-    "desde": 1796281038.1835787
+  "acer": {
+    "por": "veo",
+    "ate": 1796297480.151815
+  },
+  "x200ma": {
+    "por": "veo",
+    "ate": 1796297480.151815
+  },
+  "itau": {
+    "por": "login tiktok inovaremanhwaverseind",
+    "ate": 1796296645.9789855,
+    "desde": 1796295745.9789877
   }
 }

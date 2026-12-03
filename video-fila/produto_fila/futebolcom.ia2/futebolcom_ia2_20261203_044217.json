@@ -1,0 +1,128 @@
+{
+ "conta": "futebolcom.ia2",
+ "produto": "cardapio_digital",
+ "marca": "Cardápio Digital",
+ "titulo": "Substitua a lista de texto pelo cardápio digital",
+ "legenda": "Substitua os textos longos por um cardápio digital com fotos direto no WhatsApp. Link no perfil.\n\n👉 Chame no direct • link no perfil\n\n#cardapiodigital #delivery #restaurante #lanchonete #gestaoderestaurante",
+ "roteiro": {
+  "gancho_tela": "Cardápio com fotos no WhatsApp",
+  "pergunta_cliente": "Consigo substituir aquela lista enorme de texto pelo cardápio com fotos?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Antes eu enviava blocos gigantescos de texto pelo WhatsApp e o cliente demorava para entender.",
+    "visual": "apresentador",
+    "cenario_en": "standing behind a clean and tidy counter of a small Brazilian restaurant, bright natural light, professional look",
+    "destaques": [
+     "blocos gigantescos de texto",
+     "demorava para entender"
+    ],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261203_044807_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "Agora envio o cardápio digital com fotos para o cliente escolher direto pelo celular com facilidade.",
+    "visual": "veo",
+    "prompt_en": "a customer looking at digital menu photos on a smartphone at a clean Brazilian restaurant table, warm light, cinematic",
+    "destaques": [
+     "cardápio digital com fotos",
+     "escolher direto pelo celular"
+    ],
+    "conversa": [
+     {
+      "de": "cliente",
+      "texto": "Boa noite, tem cardápio com fotos?"
+     },
+     {
+      "de": "empresa",
+      "texto": "Boa noite! Veja nosso cardápio digital direto no link."
+     },
+     {
+      "de": "cliente",
+      "texto": "Já escolhi, vou mandar o pedido aqui."
+     }
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "O atendimento ficou organizado e o pedido chega pronto para a nossa cozinha preparar.",
+    "visual": "apresentador",
+    "cenario_en": "standing behind a clean and tidy counter of a small Brazilian restaurant, bright natural light, professional look",
+    "destaques": [
+     "pedido chega pronto"
+    ],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261203_044807_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261203_044807_1.png"
+   }
+  ],
+  "legenda": "Substitua os textos longos por um cardápio digital com fotos direto no WhatsApp. Link no perfil.",
+  "titulo": "Substitua a lista de texto pelo cardápio digital",
+  "modelo_roteiro": "antigravity/gemini-3.8-flash-tiered (Argon falhou)",
+  "pauta_id": "cardapio_em_texto",
+  "pauta_tipo": "antes_depois",
+  "tempo_roteiro_s": 348,
+  "tentativas_roteiro": 2
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "moana",
+ "efeito_transicao": "fogo",
+ "trilha": "calm_chill.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\futebolcom.ia2_20261203_044217\\dono_3.mp4",
+ "duracao_s": 30.25,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-03T05:22:57",
+ "variante": "quatro_veo",
+ "cenas_dono_feitas": [
+  1,
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [
+  2
+ ],
+ "veo_extra_feitos": [
+  "cartao"
+ ],
+ "veo_total": 4,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 5.42,
+   "fala": "Consigo substituir aquela lista enorme de texto pelo cardápio com fotos?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 5.42,
+   "fim": 12.35,
+   "fala": "Antes eu enviava blocos gigantescos de texto pelo WhatsApp e o cliente demorava para entender.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 12.35,
+   "fim": 19.16,
+   "fala": "Agora envio o cardápio digital com fotos para o cliente escolher direto pelo celular com facilidade.",
+   "tipo": "veo"
+  },
+  {
+   "n": 3,
+   "ini": 19.16,
+   "fim": 26.4,
+   "fala": "O atendimento ficou organizado e o pedido chega pronto para a nossa cozinha preparar.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 26.4,
+   "fim": 30.25,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ]
+}
