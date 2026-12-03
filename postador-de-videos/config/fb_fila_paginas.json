@@ -2,7 +2,7 @@
  "_leia": "Fila das Páginas a criar (dona 20/11/2026: 'uma Página pra cada TikTok, uma a cada X horas como o Instagram, procedimento completo'). 53 = 58 TikToks de reuso_plataformas.json menos os 5 que já têm Página (curiosidadesnoturnas, doramanoturno, filmenoturno, emersonjosiel649=Anime Noturno, emersonjosiel2033=Assist-IA). fb_criar_fila.py pega a 1ª 'pendente' da conta da vez e faz tudo (arte, criar, id, foto, capa, config, 1º Reel). 'postados_em' = canais do YouTube; 'temas_veo' = página de reserva Veo (só versão limpa). 'tags' = 1ª hashtag aceita (vazio = sem filtro). Contas: emersonjosiel02 (perfil novo, Webshare rnprmtfo-58) e msenergypara (perfil 10+ anos, casa) — revezam. Na msenergypara só entra conteúdo neutro (nunca solar/produto de outra empresa).",
  "intervalo_h": 3,
  "max_dia_por_conta": {
-  "emersonjosiel02": 3,
+  "emersonjosiel02": 0,
   "mundosolar1995": 3,
   "inovare_rastreio": 2
  },

@@ -568,7 +568,7 @@ def _prioridade(its, fila, alvo_fila, c=None):
         # fica sem post); (2) acima do piso, quem RENDE mais produz primeiro até os 30 dias; (3) canal fraco (mediana <
         # FRACO_VIEWS) fica só no piso (não disputa a produção extra). PARCEIRO_FOCO_MELHORES=0 volta aos 30 dias pra todos.
         piso_dias = float(os.environ.get("PARCEIRO_PISO_DIAS", "7"))
-        fraco_v = float(os.environ.get("PARCEIRO_FRACO_VIEWS", "15"))
+        fraco_v = float(os.environ.get("PARCEIRO_FRACO_VIEWS", "100"))
 
         def _dias_estoque(d):
             gasto = max(1.0, float(d.get("por_dia") or 2), float(ritmo_real().get(d["canal"], 0) or 0))
@@ -676,7 +676,7 @@ def alvo_por_rendimento(d, rend, base):
     # 17/11 noite (foco nos melhores): canal fraco (mediana < PARCEIRO_FRACO_VIEWS) só tem estoque do piso (7 dias),
     # não 30 — senão ele fica eternamente "faltando" e puxa a produção extra. PARCEIRO_FOCO_MELHORES=0 desliga.
     if (os.environ.get("PARCEIRO_FOCO_MELHORES", "1") != "0" and r is not None
-            and r < float(os.environ.get("PARCEIRO_FRACO_VIEWS", "15"))):
+            and r < float(os.environ.get("PARCEIRO_FRACO_VIEWS", "100"))):
         dias = min(dias, float(os.environ.get("PARCEIRO_PISO_DIAS", "7")))
         gasto = min(gasto, float(os.environ.get("PARCEIRO_FRACO_POR_DIA", "2")))
     return max(base if r is None else 3, int(round(gasto * dias)))

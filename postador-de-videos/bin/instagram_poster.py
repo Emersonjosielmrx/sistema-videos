@@ -82,6 +82,23 @@ def _upload_uguu(video_path):
     return None
 
 
+def _upload_catbox(video_path):
+    """03/12: uguu.se saiu do ar (DNS nao resolve) e o litterbox deu 500 no mp4 a manha toda -> 5 contas da API sem
+    postar. catbox.moe (mesmo dono do litterbox, hospedagem sem prazo) entrega video/mp4 direto (testado 03/12 13:20)."""
+    import subprocess
+    r = subprocess.run([
+        "curl.exe", "-s",
+        "-F", "reqtype=fileupload",
+        "-F", f"fileToUpload=@{video_path}",
+        "https://catbox.moe/user/api.php"
+    ], capture_output=True, text=True, timeout=_tempo_upload(video_path))
+    if r.returncode == 0:
+        url = r.stdout.strip()
+        if url.startswith("https://"):
+            return url
+    return None
+
+
 def _upload_tmpfiles(video_path):
     import subprocess
     r = subprocess.run([
@@ -107,7 +124,7 @@ def upload_video_publico(video_path):
     # 02/11: tmpfiles fora (o link dele é página HTML, o Instagram recusava o reel); 2 voltas nos que servem o mp4
     from postar_ms_energy import _e_video
     for volta in (1, 2):
-        for name, fn in [("litterbox", _upload_litterbox), ("uguu.se", _upload_uguu)]:
+        for name, fn in [("litterbox", _upload_litterbox), ("catbox", _upload_catbox), ("uguu.se", _upload_uguu)]:
             try:
                 url = fn(video_path)
                 if url and _e_video(url):

@@ -427,5 +427,18 @@
     "tentativas": 1
    }
   }
+ },
+ "CI5Y_HT-Egg": {
+  "canal": "novo_fatochocante",
+  "titulo": "NINGUÉM CONSEGUE ver essa IMAGEM sem travar o cérebro 🧠 #shorts #ilusao",
+  "publish_at": "2026-12-03T17:00:00.000Z",
+  "extras": {
+   "comentario": {
+    "texto": "Você travou ou conseguiu processar a imagem de primeira? A ou B?",
+    "status": "pendente: comentário postado; fixar libera depois da verificação do canal",
+    "em": "2026-12-03T14:25:12",
+    "tentativas": 1
+   }
+  }
  }
 }

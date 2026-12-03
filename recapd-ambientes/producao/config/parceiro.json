@@ -1350,6 +1350,402 @@
    "cobertura": "auto",
    "pausada": true,
    "_obs": "17/11 dona: parceiro novo pra um canal de NOTÍCIAS DE IA. Ela comenta e aparece: usar SÓ a parte de CIMA (onde ela não aparece) e narrar de novo. tipo 'noticias_ia' não é nicho de nenhum canal ainda = não roda até a dona escolher o canal (Tech Noturno hoje é dorama) e o recorte do topo ser medido/testado (falta: chave de recorte no parceiro_marca)."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCU6JLYuerEUb7VrDd4zLihg/shorts",
+   "tipo": "esportes",
+   "nome": "SportsHD",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 30,346,801 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCFz1irDsvD3_8H-hzk-Fytg/shorts",
+   "tipo": "esportes",
+   "nome": "SKILLER",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 19,997,300 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UC_7VLH9fj6SYFR5zKbpE9TA/shorts",
+   "tipo": "esportes",
+   "nome": "JMFootball",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 7,776,543 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCzm99bvx3Lv02AsgXBHQrag/shorts",
+   "tipo": "esportes",
+   "nome": "NecbY Football",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 7,102,033 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCB04J5gKUWHqXdNO9vQosPQ/shorts",
+   "tipo": "esportes",
+   "nome": "FUT MIL GRAU",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 4,304,763 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UC9fpupvlwJ00h9ClPklDL5w/shorts",
+   "tipo": "esportes",
+   "nome": "nfdtm",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 3,332,786 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCd2yI6zqnCZGW1IkgkEwF3w/shorts",
+   "tipo": "esportes",
+   "nome": "Josfran da Mota Thomaz",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 3,294,868 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UC7oiSNQLq7o-NpYP-SEY_NQ/shorts",
+   "tipo": "esportes",
+   "nome": "Lorenzo F7",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 2,614,147 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCgG3I-BtqXDfLu4Yp_67Isg/shorts",
+   "tipo": "esportes",
+   "nome": "Magic of Football ᴴᴰ",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 2,461,181 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCYX8_K7NpL4DmrzpuKot2-w/shorts",
+   "tipo": "esportes",
+   "nome": "Memórias da Seleção Brasileira",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 2,239,640 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCYvdK0Qe8VhUA-DsoHF5jYg/shorts",
+   "tipo": "esportes",
+   "nome": "WAGNER VIEIRA",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 1,169,766 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCIEMKIFNTB8wcVgApSfuDSQ/shorts",
+   "tipo": "esportes",
+   "nome": "Victorando fut",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 1,074,052 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCVtSqTs5yyNySSVP5S5869w/shorts",
+   "tipo": "esportes",
+   "nome": "Yo Amo El Fútbol",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 991,592 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCYzaCHvXyXkvaTS75avmipA/shorts",
+   "tipo": "esportes",
+   "nome": "Tempo de futebol",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 957,110 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCx9EmOVzXVFViNl5klwrrGg/shorts",
+   "tipo": "esportes",
+   "nome": "RLRM9HD",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 741,327 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UC_OvvTIFvYDZ9dZD9pXiKwA/shorts",
+   "tipo": "esportes",
+   "nome": "Futebol 24 Horas Muito Mais",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 676,819 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCfHSo2aFJlqEufPW_jC7Pwg/shorts",
+   "tipo": "esportes",
+   "nome": "DN Sports",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 563,111 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UC806iW96tgR1L4M3UgNbY6Q/shorts",
+   "tipo": "esportes",
+   "nome": "Black RJ - Futebol BR",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 185,689 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCEnW_BDjcpo6pO1YSxJQRng/shorts",
+   "tipo": "pesca",
+   "nome": "LINHARES DA PESCA",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 17,642,883 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UC4Pz3RijFEiMK8NZoAjiY4Q/shorts",
+   "tipo": "pesca",
+   "nome": "Programa Rancho do Pescador",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 4,333,910 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UC-6NoX7qEhMACQi0tmOGGAg/shorts",
+   "tipo": "pesca",
+   "nome": "Dicas de Pescador, Aprenda Como Pescar",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 4,222,608 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCuwhAaxQ2-ghNZR3iz0dxiQ/shorts",
+   "tipo": "pesca",
+   "nome": "Felipe Páker - Pescador Criativo",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 1,491,677 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UC9D84hhtMmLMimFHMEyRmFA/shorts",
+   "tipo": "pesca",
+   "nome": "Pesca e Prosa",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 1,152,415 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UClAElJbkETE2IMFrumZP2kQ/shorts",
+   "tipo": "pesca",
+   "nome": "Like Pesca e Detectorismo",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 792,148 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCRp4MDqjj0FY6DASHT6j-sQ/shorts",
+   "tipo": "pesca",
+   "nome": "O Verdadeiro Amazonas",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 657,222 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCXglEO0i7XFi2MOria_V0hQ/shorts",
+   "tipo": "pesca",
+   "nome": "Gil Trindade. Vida Selvagem na Amazônia",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 581,008 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UChspleHgCqocjehlmUPRkzw/shorts",
+   "tipo": "pesca",
+   "nome": "Pesca Insana - Guilherme Moro",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 382,950 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCIWt9lZS9b5gMYKq8Pgf4Zw/shorts",
+   "tipo": "pesca",
+   "nome": "ZANINI PESCADOR",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 40,706 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UChSFiT7e0VqqhNPgg05ItfQ/shorts",
+   "tipo": "pesca",
+   "nome": "Zé Filho Carvalho Pesca Sub🏹🐟",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 40,052 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCjK3AMof3iN2CJkQg7HgvAg/shorts",
+   "tipo": "pesca",
+   "nome": "Traíras em Ação",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 24,985 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCD0eqvEM64CAoJ3EuyEeuAg/shorts",
+   "tipo": "pesca",
+   "nome": "O Especialista de Robalo",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 22,455 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCweM7v-JLBKSOBAR6roCkIA/shorts",
+   "tipo": "pesca",
+   "nome": "Claudivan Araujo - Pescaria Esportiva",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 11,849 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCWGrWJThEK0RWIu-eovxksQ/shorts",
+   "tipo": "esportes",
+   "nome": "Music King VS",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 garimpo_trends (dona: 'melhores fontes, trends, já põe pra produzir'): 1 Shorts achados, soma 25,536,859 views, maior 25,536,859. peso 1 até ter mediana real."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCGFNp4Pialo9wjT9Bo8wECA/shorts",
+   "tipo": "esportes",
+   "nome": "FutParódias",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 garimpo_trends (dona: 'melhores fontes, trends, já põe pra produzir'): 2 Shorts achados, soma 10,097,352 views, maior 6,715,009. peso 1 até ter mediana real."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCzdkZv6--BWsUQ9rKUtQ1TQ/shorts",
+   "tipo": "esportes",
+   "nome": "Norwich City Football Club",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 garimpo_trends (dona: 'melhores fontes, trends, já põe pra produzir'): 1 Shorts achados, soma 3,012,825 views, maior 3,012,825. peso 1 até ter mediana real."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCjVd6vTuoAYLFYvX5TSK1aA/shorts",
+   "tipo": "esportes",
+   "nome": "GOAL",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 garimpo_trends (dona: 'melhores fontes, trends, já põe pra produzir'): 1 Shorts achados, soma 1,956,929 views, maior 1,956,929. peso 1 até ter mediana real."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCUOZvgB9Q8AgZjjLYcLWztQ/shorts",
+   "tipo": "esportes",
+   "nome": "SEC Shorts",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 garimpo_trends (dona: 'melhores fontes, trends, já põe pra produzir'): 3 Shorts achados, soma 1,831,863 views, maior 847,825. peso 1 até ter mediana real."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UC5TEzlwwVOZ8HqX2vxGrXzg/shorts",
+   "tipo": "esportes",
+   "nome": "Vigia do Futebol",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 garimpo_trends (dona: 'melhores fontes, trends, já põe pra produzir'): 1 Shorts achados, soma 1,351,814 views, maior 1,351,814. peso 1 até ter mediana real."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCHEK60wkcTqiUGpWXxhFLEw/shorts",
+   "tipo": "esportes",
+   "nome": "studios2mcm",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 garimpo_trends (dona: 'melhores fontes, trends, já põe pra produzir'): 1 Shorts achados, soma 1,082,988 views, maior 1,082,988. peso 1 até ter mediana real."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCZiYbVptd3PVPf4f6eR6UaQ/shorts",
+   "tipo": "esportes",
+   "nome": "CazéTV",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 garimpo_trends (dona: 'melhores fontes, trends, já põe pra produzir'): 2 Shorts achados, soma 625,903 views, maior 398,582. peso 1 até ter mediana real."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCJZgTXvCPaVTaJ88aC1VoFQ/shorts",
+   "tipo": "fatos",
+   "nome": "kuri",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 garimpo_trends (dona: 'melhores fontes, trends, já põe pra produzir'): 1 Shorts achados, soma 2,779,623 views, maior 2,779,623. peso 1 até ter mediana real.",
+   "nichos": [
+    "curiosidades",
+    "misterios"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCl1JkreuGp1P7iU3pYU7r9Q/shorts",
+   "tipo": "dorama",
+   "nome": "Jason the Cartoon Fan",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 garimpo_trends (dona: 'melhores fontes, trends, já põe pra produzir'): 1 Shorts achados, soma 1,288,922 views, maior 1,288,922. peso 1 até ter mediana real."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCksh7_-jpzMzJ7JvMNXEepw/shorts",
+   "tipo": "dorama",
+   "nome": "Lovely videos  ❤",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 garimpo_trends (dona: 'melhores fontes, trends, já põe pra produzir'): 1 Shorts achados, soma 1,150,730 views, maior 1,150,730. peso 1 até ter mediana real."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCixai4QoJrS4XnftCOn_JMw/shorts",
+   "tipo": "dorama",
+   "nome": "caelunovareth",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 garimpo_trends (dona: 'melhores fontes, trends, já põe pra produzir'): 2 Shorts achados, soma 538,761 views, maior 320,028. peso 1 até ter mediana real."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCKh-zd1sJnLqRxBZIPxQPLA/shorts",
+   "tipo": "dorama",
+   "nome": "Lovebreak_Insights",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 garimpo_trends (dona: 'melhores fontes, trends, já põe pra produzir'): 2 Shorts achados, soma 475,203 views, maior 313,259. peso 1 até ter mediana real."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCw5hHXW7hOu91fnrCfaqfSw/shorts",
+   "tipo": "dorama",
+   "nome": "Lovely_Bites-Insights",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 garimpo_trends (dona: 'melhores fontes, trends, já põe pra produzir'): 2 Shorts achados, soma 249,032 views, maior 220,014. peso 1 até ter mediana real."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCq-Fj5jknLsUf-MWSy4_brA/shorts",
+   "tipo": "jogos",
+   "nome": "T-Series",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 garimpo_trends (dona: 'melhores fontes, trends, já põe pra produzir'): 1 Shorts achados, soma 413,673,385 views, maior 413,673,385. peso 1 até ter mediana real."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UC1sELGmy5jp5fQUugmuYlXQ/shorts",
+   "tipo": "jogos",
+   "nome": "Minecraft",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 garimpo_trends (dona: 'melhores fontes, trends, já põe pra produzir'): 2 Shorts achados, soma 208,271,814 views, maior 180,784,785. peso 1 até ter mediana real."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCYBP_TtboAYP28U3ZVNM9Ig/shorts",
+   "tipo": "jogos",
+   "nome": "pamtri",
+   "cobertura": "auto",
+   "peso": 1,
+   "_obs": "03/12 garimpo_trends (dona: 'melhores fontes, trends, já põe pra produzir'): 1 Shorts achados, soma 57,210,657 views, maior 57,210,657. peso 1 até ter mediana real."
   }
  ],
  "_fontes_obs": "18/10: rodízio entre nichos (dono: 'todos os tipos de vídeo, não só manhwa'). Tipos: manhwa, anime, dorama, filme_sem_voz, fatos, esportes. Cobertura 'auto' = detecção de legenda por visão; 'kaijinre' = molde específico.",

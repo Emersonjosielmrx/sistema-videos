@@ -30,7 +30,7 @@
     },
     "itau": {
       "resultado": "nao_logou",
-      "t": 1796293487.3866415
+      "t": 1796315958.833829
     }
   },
   "filmescomia00": {
@@ -702,11 +702,11 @@
     },
     "asusx": {
       "resultado": "codigo_noite",
-      "t": 1796294050.7631464
+      "t": 1796316527.1851296
     },
     "itau": {
-      "resultado": "nao_logou",
-      "t": 1796294338.8187282
+      "resultado": "codigo_noite",
+      "t": 1796317424.825939
     }
   },
   "en1653964": {
@@ -719,8 +719,8 @@
       "t": 1792871316.4634748
     },
     "pc2": {
-      "resultado": "nao_logou",
-      "t": 1796294590.8077707
+      "resultado": "logado @emerson20332",
+      "t": 1796318030.1887908
     },
     "sti": {
       "resultado": "logado @emersonn598",
@@ -1063,8 +1063,8 @@
       "t": 1796262864.3155913
     },
     "itau": {
-      "resultado": "nao_logou",
-      "t": 1796297271.0391712
+      "resultado": "logado @inovaremanhwavers6",
+      "t": 1796319563.790704
     }
   },
   "inovaremanhwaverseviet": {
@@ -1244,11 +1244,11 @@
     },
     "asusx": {
       "resultado": "nao_logou",
-      "t": 1796296172.656875
+      "t": 1796318325.1849117
     },
     "itau": {
       "resultado": "nao_logou",
-      "t": 1796296363.6514318
+      "t": 1796318502.829775
     }
   },
   "revolutionemerson3": {

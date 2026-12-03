@@ -1,4 +1,4 @@
-# Regras aprendidas — CORTES (atualizado 03/12 10:48; a sessão da linha aplica no pipeline)
+# Regras aprendidas — CORTES (atualizado 03/12 15:48; a sessão da linha aplica no pipeline)
 1. Posicionar legendas, tarjas e elementos estritamente na zona segura vertical (y 150-1580), com margem lateral mínima de 60px e respiro de 20px acima de y=1580.
 2. Garantir gancho inicial magnético forte nos primeiros 1.5-2s formulando uma pergunta clara, direta e de alta retenção, evitando exibir palavras soltas e desconexas.
 3. Manter movimento visual ativo acima de 20-30% por cena com zoom dinâmico contínuo (ken burns acentuado), pan, jump cuts ou b-rolls dinâmicos a cada ~5 segundos.
@@ -13,11 +13,11 @@
 12. Garantir cor de legenda padrão (letras brancas/amarelas com borda/sombra preta grossa) em todas as palavras, mantendo 100% de coerência temática com o nicho do vídeo e proibindo termos desconexos ou ruídos.
 13. Garantir sincronização estrita de tarjas e nomes com os ingredientes, textos, produtos, temas do título e imagens reais exibidas no quadro, preenchendo ou removendo tarjas vazias ou estouradas.
 14. Garantir fluidez perfeita e emenda contínua da frase final aberta (terminando em tom de suspense, com pausa dramática exata) diretamente na primeira frase para manter o loop de retenção perfeito.
-15. Garantir estrita correspondência temática entre o fundo exibido e o enredo narrado, garantindo que os cenários reflitam a obra.
+15. Garantir estrita correspondência temática entre o fundo exibido e o enredo narrado, garantindo que os cenários reflitam a obra e evitando imagens desconexas (como estúdios de telejornal em histórias de praia).
 16. Dividir blocos de legendas longas e distribuí-las sequencialmente no tempo, evitando espalhar múltiplas palavras secundárias fragmentadas na mesma região.
 17. Elevar os elementos de chamada para ação (Subscribe/Follow) e legendas inferiores para a zona segura acima de y=1500, isolados ou em quadro dedicado, longe de legendas e botões nativos.
 18. Garantir revisão rigorosa de ortografia (sem erros de digitação em textos e tarjas), concordância estrita de gênero e número, gramática correta e grafia coesa sem aglutinação, espaçamento incorreto entre letras ou números por letras.
 19. Garantir renderização limpa do texto palavra-a-palavra sem truncamentos, sílabas cortadas, sobreposições caóticas ou fontes menores que 32px.
 20. Garantir espaçamento vertical (padding uniforme) e respiro adequado entre tarjas de localização superiores e as primeiras linhas de legenda, removendo selos redundantes que poluam a zona superior.
-21. Cobrir completamente legendas nativas de players ou textos estáticos de prints com tarjas limpas e opacas, posicionando-as sem desalinhamentos e garantindo respiro adequado para evitar conflitos visuais.
+21. Cobrir completamente legendas nativas de players ou textos estáticos de prints com tarjas limpas, finas e opacas, posicionadas estritamente dentro da zona inferior segura (sem invadir rodapés além de y=1580).
 22. Substituir prints estáticos de posts ou texto por clipes em movimento ou aplicar zoom/pan dinâmico agressivo para manter a retenção e o dinamismo do recap.

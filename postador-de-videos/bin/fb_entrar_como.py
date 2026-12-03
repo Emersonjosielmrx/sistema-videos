@@ -45,11 +45,17 @@ def entrar_como(pg, nome):
     time.sleep(8)
     pg.locator('[aria-label="Seu perfil"]').first.click()
     time.sleep(3)
-    atual = _vis(pg.get_by_text(nome, exact=True))
-    ver = _vis(pg.get_by_text("Ver todos os perfis", exact=False))
-    if ver:
-        ver.click(); time.sleep(3)
+    # 03/12: o menu já mostra os perfis mais usados; clicar em "Ver todos os perfis" ANTES abria um diálogo por cima e
+    # o clique no nome caía na camada dele ("subtree intercepts pointer events") - nenhuma Página nova desde 25/11.
+    # Agora: nome no menu = clica direto; senao abre "Ver todos" e procura o nome DENTRO do diálogo.
     alvo = _vis(pg.get_by_text(nome, exact=True))
+    if not alvo:
+        ver = _vis(pg.get_by_text("Ver todos os perfis", exact=False))
+        if ver:
+            ver.click(); time.sleep(3)
+        dlg = pg.get_by_role("dialog")
+        alvo = _vis(dlg.last.get_by_text(nome, exact=True)) if dlg.count() else None
+        alvo = alvo or _vis(pg.get_by_text(nome, exact=True))
     if not alvo:
         pg.screenshot(path=str(LOG / "fb_entrar_como_falhou.png"))
         raise RuntimeError(f"perfil '{nome}' não está no menu")
@@ -63,7 +69,10 @@ def entrar_como(pg, nome):
     pg.goto("https://www.facebook.com/", wait_until="domcontentloaded", timeout=90000)
     time.sleep(6)
     txt = pg.inner_text("body")
-    ok = f"No que você está pensando, {nome}?" in txt or _vis(pg.locator(f'[aria-label="{nome}"]')) is not None
+    # 03/12: no perfil pessoal o Facebook mostra só o 1º nome ("No que você está pensando, Mund?" para "Mund Solar II")
+    primeiro = nome.split()[0]
+    ok = (f"No que você está pensando, {nome}?" in txt or f"No que você está pensando, {primeiro}?" in txt
+          or _vis(pg.locator(f'[aria-label="{nome}"]')) is not None)
     return ok
 
 

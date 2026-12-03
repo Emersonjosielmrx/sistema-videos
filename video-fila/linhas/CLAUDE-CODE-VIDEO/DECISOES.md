@@ -1,5 +1,6 @@
 # CLAUDE-CODE-VIDEO — DECISÕES (mais nova em cima)
 
+- 03/12 14:18 [melhorador] ficou: Efeitos sonoros nas palavras de impacto — 1ª versão 6.33 → 7.88
 - 02/12 21:30 [melhorador] APLICADO: Efeitos sonoros nas palavras de impacto (remotion/EDITOR.md) — hipótese: Aumenta o engajamento e a imersão do espectador no anúncio através de foley sincronizado.; base 1ª versão 6.33; julga em 2 vídeo(s) de anuncio; desfazer: copiar 20261202_213025_EDITOR.md de volta. Modelos: {'analista': 'agy/gemini-3.8-flash-high', 'propositor': 'agy/gemini-3.8-flash-high', 'critico': 'agy/gemini-3.8-flash-high'}
 - 02/12 20:59 [melhorador] ficou: correcao_movimento_sustentacao_passo4 — 1ª versão 5.67 → 6.5
 - 02/12 00:16 [melhorador] APLICADO: correcao_movimento_sustentacao_passo4 (remotion/EDITOR.md) — hipótese: Obriga no passo 4 da checagem visual a correção mandatória de qualquer cena estagnada (< 5% de diferença entre os quadros a 20% e 80%), aplicando push-in dinâmico no container/câmera cobrindo cards e imagens durante a sustentação, eliminando o defeito de estagnação abaixo de 4% sem reintroduzir o jitter do experimento desfeito.; base 1ª versão 5.67; julga em 2 vídeo(s) de anuncio; desfazer: copiar 20261202_001643_EDITOR.md de volta. Modelos: {'analista': 'agy/gemini-3.8-flash-high', 'propositor': 'agy/gemini-3.8-flash-high', 'critico': 'agy/gemini-3.8-flash-high'}
