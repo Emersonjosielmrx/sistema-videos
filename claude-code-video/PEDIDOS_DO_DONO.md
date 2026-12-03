@@ -14,7 +14,7 @@ pedido aberto, mesmo sem vídeo novo.
      referência continua em D:\historias-em-frames\bin\ (e cópia no Drive em
      manhwa-drive:videos-backup/historias-em-frames/arquivo_20261111/). Um por vez, na ordem (maior impacto em views
      primeiro). Detalhes de cada um: D:\video-fila\linhas\CLAUDE-CODE-VIDEO\ESTADO.md, seção "Ainda falta trazer". -->
-- [ ] Efeitos sonoros curtos nas palavras de impacto da narração (dinheiro, choque, clique, virada), sincronizados com o tempo da palavra. Referência: historias-em-frames\bin\fx_audio_final.py, fx_foley.py e config\gatilhos_palavras.json. Volume baixo, no máximo 1 a cada 3 s.
+- [x] Efeitos sonoros curtos nas palavras de impacto da narração (dinheiro, choque, clique, virada), sincronizados com o tempo da palavra. Referência: historias-em-frames\bin\fx_audio_final.py, fx_foley.py e config\gatilhos_palavras.json. Volume baixo, no máximo 1 a cada 3 s.  → 02/12 21:30 aplicado: Efeitos sonoros nas palavras de impacto (julgado nos próximos vídeos)
 - [ ] Capa (thumbnail) gerada para cada Reel, com pose escolhida de um catálogo e texto grande legível, e conferida por visão antes de usar. Referência: capa_ia_historias.py, config\POSES_HISTORIAS.py, visao_capa.py.
 - [ ] Narração que acelera um pouco rumo ao clímax e corta pausas mortas maiores que 0,07 s. Referência: narracao_curva.py.
 - [x] Trilha que sobe de intensidade no gancho e no clímax e desce na resolução, em vez do ducking fixo. Referência: music_escalation.py.  → 14/11 01:30 aplicado: trilha_intensidade_dinamica (julgado nos próximos vídeos)

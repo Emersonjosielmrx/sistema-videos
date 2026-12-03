@@ -1,33 +1,23 @@
-# Vigilância 24 h — 2026-12-02T20:01:47
+# Vigilância 24 h — 2026-12-02T23:51:25
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (18)
-- facebook: mesmo erro 10x em 6 h
+## Alarmes desta volta (13)
 - facebook: mesmo erro 6x em 6 h
 - facebook: mesmo erro 6x em 6 h
-- Longos no YouTube: sem sucesso há 47 h (limite 36 h)
+- Longos no YouTube: sem sucesso há 51 h (limite 36 h)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
-- celulares: mesmo erro 4x em 6 h
 - celulares: 6 vídeos esperando conferência da troca da @
-- celulares: 3 celulares fora do adb
+- celulares: 4 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 02 06:10)
-- [ronda] TAREFAS COM ERRO: DriveChaveConferir (0x1, 02 18:54)
-- [ronda] TAREFAS COM ERRO: LogarColab7 (0x41306, 30 21:08)
 - [ronda] TAREFAS COM ERRO: LongoHibrido_Noite (0xFFFFFFFF, 01 03:16)
-- [ronda] TAREFAS COM ERRO: PainelExterno (0x1, 02 19:19)
+- [ronda] TAREFAS COM ERRO: PainelExterno (0x1, 02 23:19)
 - [ronda] TAREFAS COM ERRO: PararQR_G20_tmp (0x1, 30 23:59)
-- [ronda] TAREFAS COM ERRO: PlantaoTelegram (0x1, 02 19:19)
-- [ronda] TAREFAS COM ERRO: ShortsNoITAU (0x1, 02 19:11)
-- [ronda] MAQUINAS: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
+- [ronda] TAREFAS COM ERRO: ShortsNoASUSX (0x1, 02 23:16)
+- [ronda] O QUE ESTA SEGURADO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 - [ronda] asusx: !! servicos falhos: bluetooth.service testes-mint.service
 
-## Casos abertos (103)
-- [duplicado] canal dicasfinanceirasdaia com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
-- [duplicado] celulares: 2 celulares fora do adb (-)
-- [duplicado] canal cartuchoreact com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
-- [duplicado] canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
-- [duplicado] canal bichonoturno com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
+## Casos abertos (101)
 - [duplicado] Carrossel MS Energy: sem sucesso há 103 h (limite 60 h) (-)
 - [duplicado] canal gamenoturno com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
 - [duplicado] canal mundoquenaoexiste com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
@@ -126,12 +116,11 @@
 - [consertar] Longos no YouTube: sem sucesso há 36 h (limite 36 h) (-)
 - [consertar] celulares: mesmo erro 4x em 6 h (-)
 - [consertar] [ronda] TAREFAS COM ERRO: PlantaoTelegram (0x1, 02 18:19) (-)
+- [consertar] [ronda] TAREFAS COM ERRO: RedeLimpeza (0x41306, 02 20:18) (-)
+- [consertar] celulares: guarda do garantir_noite parada ha 42 min (-)
+- [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): JacquelineVeoUmaVez (-)
 
 ## Últimos fechados
-- [sem_mudanca] [ronda] TAREFAS COM ERRO: ComentariosProducao (0x1, 26 12:52) — gemini-4-argon / -
-- [dona] canal mundoquenaoexiste com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) — gemini-4-argon / -
-- [falso] TikTok: sem sucesso há 9999 h (limite 8 h) — - / -
-- [falso] Instagram (contas de vídeo): sem sucesso há 9999 h (limite 14 h) — - / -
 - [falso] facebook: mesmo erro 6x em 6 h — - / -
 - [falso] [ronda] TAREFAS COM ERRO: LogarColab (0x41306, 30 16:15) — - / -
 - [falso] facebook: mesmo erro 6x em 6 h — - / -
@@ -143,6 +132,10 @@
 - [falso] facebook: mesmo erro 6x em 6 h — - / -
 - [falso] [ronda] TAREFAS COM ERRO: LogarColab7 (0x41306, 30 21:08) — - / -
 - [falso] [ronda] TAREFAS COM ERRO: PainelExterno (0x1, 02 19:19) — - / -
+- [falso] celulares: guarda com problema: ponte_portas — - / -
+- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): JacquelineVozUmaVez — - / -
+- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): MoverCelPostadosDrive_02dez — - / -
+- [falso] facebook: mesmo erro 6x em 6 h — - / -
 
 ## Placar dos consertadores
 - **gemini-4-argon**: 52 casos, nota 6% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/23 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/2 (voltou 0), sem-sucesso-longos: 0/2 (voltou 0), sem-sucesso-msenergy: 0/3 (voltou 0), postagem-celulares: 0/2 (voltou 0), ronda-tarefa: 0/6 (voltou 0), ronda-producao-de-video: 0/1 (voltou 0), sem-sucesso-cortes: 0/1 (voltou 0)

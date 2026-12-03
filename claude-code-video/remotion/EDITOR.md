@@ -61,6 +61,7 @@ um vídeo que deu certo. Leve a ESTRUTURA (gancho, ritmo dos cortes, como o text
 persiste) para o nosso conteúdo; NUNCA o texto, a marca ou as imagens dele. No plano.md, 1 linha: o que você levou.
 
 ## O que entregar
+Insira efeitos sonoros curtos e sincronizados (dinheiro, clique, choque) nas palavras de impacto da narração utilizando `<Audio src={staticFile('fx_<tipo>.mp3')} />` no tempo exato da palavra (respeitando volume baixo e limite de 1 a cada 3 s).
 Escreva `src/videos/<ID>/Video.tsx` exportando `export const Raiz` com
 `<Composition id="Main" component={...} fps={30} width={1080} height={1920} durationInFrames={Math.ceil(duracao_s*30)} />`.
 O `index.ts` ao lado já existe (não mexa). Pode criar mais arquivos .tsx na MESMA pasta. Não mexa fora dela.

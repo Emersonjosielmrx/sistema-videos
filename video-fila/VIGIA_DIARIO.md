@@ -798,3 +798,14 @@ et::ERR_TIMED_OUT / ERR_TUNNEL_CONNECTION_FAILED), enquanto o postador geral con
 - Causa provável: Limite de cota/contas do YouTube associadas às GPUs e PC2 offline/inativo.
 - CONSERTO PROPOSTO: Nenhum (modo só aviso; aguardar verificação de contas pela dona e religação do PC2 se aplicável).
 - Estado: NADA A FAZER
+## 20261202_2136 � recap longo: status da VPS ileg�vel e timeout transiente de rede/proxy
+- Motivo / O que achei (trecho de log): anime_health_monitor.log relata verifica��o normal do worker (online em 100.125.7.77:8772) com erros transientes de timeout na rede/proxy (URLError / ProxyError no Groq / YouTube Studio Page.goto net::ERR_TIMED_OUT).
+- Causa prov�vel: Instabilidade tempor�ria de rede, conectividade com a VPS ou proxy Webshare nas requisi��es do postador e monitor.
+- CONSERTO PROPOSTO: nenhum (falha transiente resolvida automaticamente pela rotina ou aguardando reavalia��o de rede/proxy).
+- Estado: NADA A FAZER
+
+## 20261202_2255 — Bilionário Noturno: falha de timeout (net::ERR_TIMED_OUT) no YouTube Studio
+- Motivo / O que achei (trecho de log): [2026-12-02 22:50:19] Bilionário Noturno: não subiu sem-obra-862a1c_cap1_20261113 (erro: Error: Page.goto: net::ERR_TIMED_OUT at https://studio.youtube.com/channel/UC5a8hc96KXJ62xak5vGYosQ/videos/upload?d=ud&hl=pt-BR)
+- Causa provável: Oscilação momentânea de rede ou lentidão pontual no carregamento da página de upload do YouTube Studio pelo Playwright durante a postagem do canal Bilionário Noturno.
+- CONSERTO PROPOSTO: Nenhum (falha transiente de rede/Studio); aguardar próxima execução do postador.
+- Estado: NADA A FAZER

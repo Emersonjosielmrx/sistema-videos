@@ -7,8 +7,8 @@
    "tipo": "manhwa",
    "nome": "kaijinre",
    "cobertura": "kaijinre",
-   "peso": 0.1,
-   "_peso_obs": "05/11 analise_shorts_foco: mediana Studio -> peso 0.1 (era 1). Desfazer: apagar peso."
+   "peso": 0.2,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 5 views em 76 Shorts (21 dias, 48h+) -> peso 0.2 (era 0.1). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@king_chan01/shorts",
@@ -96,31 +96,33 @@
    "url": "https://www.youtube.com/channel/UCDP44AK1qd0xpAuArni_nbQ/shorts",
    "tipo": "dorama",
    "nome": "d_UCDP44A",
-   "cobertura": "auto"
+   "cobertura": "auto",
+   "peso": 1.3,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 202 views em 18 Shorts (21 dias, 48h+) -> peso 1.3 (era 1). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/channel/UCSJ6_grRhGTfH8FZWy9ofew/shorts",
    "tipo": "dorama",
    "nome": "d_UCSJ6_g",
    "cobertura": "auto",
-   "peso": 0.4,
-   "_peso_obs": "05/11 analise_shorts_foco: mediana Studio -> peso 0.4 (era 1). Desfazer: apagar peso."
+   "peso": 0.2,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 0 views em 4 Shorts (21 dias, 48h+) -> peso 0.2 (era 0.4). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/channel/UC8SqOfxuoCHNn2V2irOXFsQ/shorts",
    "tipo": "dorama",
    "nome": "d_UC8SqOf",
    "cobertura": "auto",
-   "peso": 0.4,
-   "_peso_obs": "05/11 analise_shorts_foco: mediana Studio -> peso 0.4 (era 1). Desfazer: apagar peso."
+   "peso": 1.3,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 299 views em 6 Shorts (21 dias, 48h+) -> peso 1.3 (era 0.4). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/channel/UCrQEaKmguE65TOO4EedWHzA/shorts",
    "tipo": "dorama",
    "nome": "d_UCrQEaK",
    "cobertura": "auto",
-   "peso": 0.4,
-   "_peso_obs": "05/11 analise_shorts_foco: mediana Studio -> peso 0.4 (era 1). Desfazer: apagar peso."
+   "peso": 1,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 140 views em 7 Shorts (21 dias, 48h+) -> peso 1 (era 0.4). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/channel/UCJ4ZMyMwgcHYgpJogOJrYiQ/shorts",
@@ -157,29 +159,33 @@
    "tipo": "anime",
    "nome": "animax_97",
    "cobertura": "auto",
-   "peso": 2,
-   "_peso_obs": "05/11 foco: mediana >1000 views no Studio (analise_shorts_foco) -> peso 2 (2x mais vez). Desfazer: apagar peso."
+   "peso": 0.5,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 16 views em 14 Shorts (21 dias, 48h+) -> peso 0.5 (era 2). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@jresumos/shorts",
    "tipo": "dorama",
    "nome": "jresumos",
    "cobertura": "auto",
-   "peso": 0.4,
-   "_peso_obs": "05/11 analise_shorts_foco: mediana Studio -> peso 0.4 (era 0.4). Desfazer: apagar peso."
+   "peso": 1.3,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 448 views em 9 Shorts (21 dias, 48h+) -> peso 1.3 (era 0.4). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@andreu.edit1/shorts",
    "tipo": "filme_sem_voz",
    "nome": "andreu_edit1",
-   "cobertura": "auto"
+   "cobertura": "auto",
+   "peso": 0.2,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 1 views em 6 Shorts (21 dias, 48h+) -> peso 0.2 (era 1). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/channel/UCRKSO0AInMtfM7rDgurjyyw/shorts",
    "tipo": "filme_sem_voz",
    "nome": "f_UCRKSO0",
    "cobertura": "auto",
-   "_obs": "lista do dono 17/10 (tipo filme); 18/10 entrou no nicho do Filme Noturno — dry-run ok"
+   "_obs": "lista do dono 17/10 (tipo filme); 18/10 entrou no nicho do Filme Noturno — dry-run ok",
+   "peso": 0.2,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 4 views em 12 Shorts (21 dias, 48h+) -> peso 0.2 (era 1). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@inusifatos/shorts",
@@ -197,8 +203,8 @@
    "nichos": [
     "curiosidades"
    ],
-   "peso": 2,
-   "_peso_obs": "05/11 foco: mediana >1000 views no Studio (analise_shorts_foco) -> peso 2 (2x mais vez). Desfazer: apagar peso."
+   "peso": 1.3,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 307 views em 11 Shorts (21 dias, 48h+) -> peso 1.3 (era 2). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@carlosmerchanat/shorts",
@@ -214,7 +220,9 @@
    "nichos": [
     "curiosidades",
     "misterios"
-   ]
+   ],
+   "peso": 3,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 1879 views em 15 Shorts (21 dias, 48h+) -> peso 3 (era 1). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@thalisshortsbr/shorts",
@@ -232,8 +240,8 @@
    "tipo": "esportes",
    "nome": "futtres",
    "cobertura": "auto",
-   "peso": 2,
-   "_peso_obs": "05/11 foco: mediana >1000 views no Studio (analise_shorts_foco) -> peso 2 (2x mais vez). Desfazer: apagar peso."
+   "peso": 2.5,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 1072 views em 23 Shorts (21 dias, 48h+) -> peso 2.5 (era 2). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@fabioindaia2006/shorts",
@@ -261,7 +269,9 @@
    "url": "https://www.youtube.com/@animedemais/shorts",
    "tipo": "anime",
    "nome": "animedemais",
-   "cobertura": "auto"
+   "cobertura": "auto",
+   "peso": 1.3,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 283 views em 10 Shorts (21 dias, 48h+) -> peso 1.3 (era 1). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@ddedits5/shorts",
@@ -279,13 +289,17 @@
    "url": "https://www.youtube.com/@delsitoshorts/shorts",
    "tipo": "anime",
    "nome": "delsitoshorts",
-   "cobertura": "auto"
+   "cobertura": "auto",
+   "peso": 3,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 1656 views em 4 Shorts (21 dias, 48h+) -> peso 3 (era 1). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@narradramaa/shorts",
    "tipo": "dorama",
    "nome": "narradramaa",
-   "cobertura": "auto"
+   "cobertura": "auto",
+   "peso": 2,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 962 views em 9 Shorts (21 dias, 48h+) -> peso 2 (era 1). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@zetafilmes-kr/shorts",
@@ -297,7 +311,9 @@
    "url": "https://www.youtube.com/@ultravoxfilmes01/shorts",
    "tipo": "filme_sem_voz",
    "nome": "ultravoxfilmes01",
-   "cobertura": "auto"
+   "cobertura": "auto",
+   "peso": 0.5,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 30 views em 6 Shorts (21 dias, 48h+) -> peso 0.5 (era 1). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@gplottwist09/shorts",
@@ -323,13 +339,17 @@
    "url": "https://www.youtube.com/@viral.cut.t/shorts",
    "tipo": "filme_sem_voz",
    "nome": "viral_cut_t",
-   "cobertura": "auto"
+   "cobertura": "auto",
+   "peso": 2,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 823 views em 5 Shorts (21 dias, 48h+) -> peso 2 (era 1). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@eduardoflix/shorts",
    "tipo": "filme_sem_voz",
    "nome": "eduardoflix",
-   "cobertura": "auto"
+   "cobertura": "auto",
+   "peso": 0.2,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 2 views em 5 Shorts (21 dias, 48h+) -> peso 0.2 (era 1). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@sobanalisee/shorts",
@@ -339,8 +359,8 @@
    "nichos": [
     "curiosidades"
    ],
-   "peso": 2,
-   "_peso_obs": "05/11 foco: mediana >1000 views no Studio (analise_shorts_foco) -> peso 2 (2x mais vez). Desfazer: apagar peso."
+   "peso": 0.2,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 1 views em 5 Shorts (21 dias, 48h+) -> peso 0.2 (era 2). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@papodebixo/shorts",
@@ -379,8 +399,8 @@
    "nichos": [
     "curiosidades"
    ],
-   "peso": 2,
-   "_peso_obs": "05/11 foco: mediana >1000 views no Studio (analise_shorts_foco) -> peso 2 (2x mais vez). Desfazer: apagar peso."
+   "peso": 0.2,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 0 views em 5 Shorts (21 dias, 48h+) -> peso 0.2 (era 2). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@shortsadabr/shorts",
@@ -390,8 +410,8 @@
    "nichos": [
     "curiosidades"
    ],
-   "peso": 3,
-   "_peso_obs": "05/11 analise_shorts_foco: mediana Studio -> peso 3 (era 1). Desfazer: apagar peso."
+   "peso": 0.2,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 2 views em 12 Shorts (21 dias, 48h+) -> peso 0.2 (era 3). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@avidamaravilha/shorts",
@@ -410,8 +430,8 @@
    "nichos": [
     "curiosidades"
    ],
-   "peso": 3,
-   "_peso_obs": "05/11 analise_shorts_foco: mediana Studio -> peso 3 (era 1). Desfazer: apagar peso."
+   "peso": 1.3,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 475 views em 6 Shorts (21 dias, 48h+) -> peso 1.3 (era 3). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@coralxoficial/shorts",
@@ -421,7 +441,9 @@
    "nichos": [
     "animais",
     "curiosidades"
-   ]
+   ],
+   "peso": 0.5,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 28 views em 4 Shorts (21 dias, 48h+) -> peso 0.5 (era 1). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@digofatos/shorts",
@@ -478,8 +500,8 @@
     "historia_mitologia",
     "misterios"
    ],
-   "peso": 3,
-   "_peso_obs": "05/11 analise_shorts_foco: mediana Studio -> peso 3 (era 1). Desfazer: apagar peso."
+   "peso": 1.3,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 464 views em 24 Shorts (21 dias, 48h+) -> peso 1.3 (era 3). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@grananerd-k3r/shorts",
@@ -496,21 +518,25 @@
    "cobertura": "auto",
    "nichos": [
     "animais"
-   ]
+   ],
+   "peso": 2,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 914 views em 129 Shorts (21 dias, 48h+) -> peso 2 (era 1). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@cidademaresiarp/shorts",
    "tipo": "jogos",
    "nome": "cidademaresiarp",
    "cobertura": "auto",
-   "peso": 0.4,
-   "_peso_obs": "05/11 analise_shorts_foco: mediana Studio -> peso 0.4 (era 0.5). Desfazer: apagar peso."
+   "peso": 1,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 56 views em 7 Shorts (21 dias, 48h+) -> peso 1 (era 0.4). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/channel/UCfNljj-_RGszVHd-QYsKgtg/shorts",
    "tipo": "filme_sem_voz",
    "nome": "cineverso",
-   "cobertura": "auto"
+   "cobertura": "auto",
+   "peso": 0.5,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 26 views em 4 Shorts (21 dias, 48h+) -> peso 0.5 (era 1). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@danielarecapsbr/shorts",
@@ -525,8 +551,8 @@
    "nome": "carecanomultiverso",
    "cobertura": "auto",
    "_obs": "lista da dona 28/10",
-   "peso": 0.1,
-   "_peso_obs": "05/11 analise_shorts_foco: mediana Studio -> peso 0.1 (era 1). Desfazer: apagar peso."
+   "peso": 2,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 515 views em 9 Shorts (21 dias, 48h+) -> peso 2 (era 0.1). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@levisaosensei/shorts",
@@ -547,7 +573,9 @@
    "tipo": "anime",
    "nome": "xackal777",
    "cobertura": "auto",
-   "_obs": "lista da dona 28/10"
+   "_obs": "lista da dona 28/10",
+   "peso": 0.2,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 10 views em 4 Shorts (21 dias, 48h+) -> peso 0.2 (era 1). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@topanimes2373/shorts",
@@ -555,15 +583,17 @@
    "nome": "topanimes2373",
    "cobertura": "auto",
    "_obs": "lista da dona 28/10",
-   "peso": 3,
-   "_peso_obs": "05/11 analise_shorts_foco: mediana Studio -> peso 3 (era 1). Desfazer: apagar peso."
+   "peso": 1,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 106 views em 5 Shorts (21 dias, 48h+) -> peso 1 (era 3). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@ryukmovies/shorts",
    "tipo": "anime",
    "nome": "ryukmovies",
    "cobertura": "auto",
-   "_obs": "lista da dona 28/10"
+   "_obs": "lista da dona 28/10",
+   "peso": 0.5,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 47 views em 4 Shorts (21 dias, 48h+) -> peso 0.5 (era 1). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@animeeditsvnx/shorts",
@@ -605,7 +635,9 @@
    "tipo": "filme_sem_voz",
    "nome": "guilhermesouza-i5x",
    "cobertura": "auto",
-   "_obs": "lista da dona 28/10"
+   "_obs": "lista da dona 28/10",
+   "peso": 0.5,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 16 views em 6 Shorts (21 dias, 48h+) -> peso 0.5 (era 1). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@pontocuriosoytt/shorts",
@@ -613,8 +645,8 @@
    "nome": "pontocuriosoytt",
    "cobertura": "auto",
    "_obs": "lista da dona 28/10",
-   "peso": 0.1,
-   "_peso_obs": "05/11 analise_shorts_foco: mediana Studio -> peso 0.1 (era 1). Desfazer: apagar peso."
+   "peso": 0.2,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 1 views em 9 Shorts (21 dias, 48h+) -> peso 0.2 (era 0.1). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@kaiquebelgames/shorts",
@@ -624,7 +656,9 @@
    "_obs": "lista da dona 28/10",
    "nichos": [
     "curiosidades"
-   ]
+   ],
+   "peso": 1.3,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 222 views em 6 Shorts (21 dias, 48h+) -> peso 1.3 (era 1). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@nucleotech_ofc/shorts",
@@ -635,7 +669,9 @@
    "nichos": [
     "curiosidades",
     "tecnologia"
-   ]
+   ],
+   "peso": 2,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 843 views em 9 Shorts (21 dias, 48h+) -> peso 2 (era 1). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@conspiracoessecretas/shorts",
@@ -657,7 +693,9 @@
    "nichos": [
     "curiosidades",
     "tecnologia"
-   ]
+   ],
+   "peso": 2.5,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 1046 views em 26 Shorts (21 dias, 48h+) -> peso 2.5 (era 1). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@neithkpop/shorts",
@@ -686,8 +724,8 @@
    "nome": "fatosdesconhecidos",
    "cobertura": "auto",
    "_obs": "09/11 dona: autorizado (CANAIS_DARK_PARA_CONTATO.md)",
-   "peso": 3,
-   "_peso_obs": "09/11 dona: prioridade aos parceiros novos maiores (1 mi+ inscritos). Desfazer: apagar peso"
+   "peso": 1,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 141 views em 5 Shorts (21 dias, 48h+) -> peso 1 (era 3). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@tinocandotv/shorts",
@@ -713,8 +751,8 @@
    "nome": "spotniks",
    "cobertura": "auto",
    "_obs": "09/11 dona: autorizado (CANAIS_DARK_PARA_CONTATO.md)",
-   "peso": 2,
-   "_peso_obs": "09/11 dona: prioridade aos parceiros novos maiores (1 mi+ inscritos). Desfazer: apagar peso"
+   "peso": 0.2,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 12 views em 6 Shorts (21 dias, 48h+) -> peso 0.2 (era 2). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@Batimaanimes/shorts",
@@ -794,8 +832,8 @@
    "nome": "SOLUCIONANDOFILMES",
    "cobertura": "auto",
    "_obs": "09/11 dona: autorizado (CANAIS_DARK_PARA_CONTATO.md)",
-   "peso": 2,
-   "_peso_obs": "09/11 dona: prioridade aos parceiros novos maiores (1 mi+ inscritos). Desfazer: apagar peso"
+   "peso": 0.5,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 27 views em 7 Shorts (21 dias, 48h+) -> peso 0.5 (era 2). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@DrakeZando/shorts",
@@ -1002,8 +1040,8 @@
    "nome": "coldfusion",
    "cobertura": "auto",
    "_obs": "09/11 dona: autorizado (CANAIS_DARK_PARA_CONTATO.md)",
-   "peso": 2,
-   "_peso_obs": "09/11 dona: prioridade aos parceiros novos maiores (1 mi+ inscritos). Desfazer: apagar peso"
+   "peso": 1,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 82 views em 4 Shorts (21 dias, 48h+) -> peso 1 (era 2). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@nukestop5/shorts",
@@ -1029,8 +1067,8 @@
    "nome": "kpophmkshorts",
    "cobertura": "auto",
    "_obs": "09/11 dona: autorizado (CANAIS_DARK_PARA_CONTATO.md)",
-   "peso": 2.5,
-   "_peso_obs": "09/11 dona: prioridade aos parceiros novos maiores (1 mi+ inscritos). Desfazer: apagar peso"
+   "peso": 1,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 133 views em 4 Shorts (21 dias, 48h+) -> peso 1 (era 2.5). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@top5s/shorts",
@@ -1056,8 +1094,8 @@
    "nome": "magnatesmedia",
    "cobertura": "auto",
    "_obs": "09/11 dona: autorizado (CANAIS_DARK_PARA_CONTATO.md)",
-   "peso": 2,
-   "_peso_obs": "09/11 dona: prioridade aos parceiros novos maiores (1 mi+ inscritos). Desfazer: apagar peso"
+   "peso": 0.2,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 2 views em 12 Shorts (21 dias, 48h+) -> peso 0.2 (era 2). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@howmoneyworks/shorts",
@@ -1065,8 +1103,8 @@
    "nome": "howmoneyworks",
    "cobertura": "auto",
    "_obs": "09/11 dona: autorizado (CANAIS_DARK_PARA_CONTATO.md)",
-   "peso": 2,
-   "_peso_obs": "09/11 dona: prioridade aos parceiros novos maiores (1 mi+ inscritos). Desfazer: apagar peso"
+   "peso": 0.5,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 48 views em 13 Shorts (21 dias, 48h+) -> peso 0.5 (era 2). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@storyrecapped/shorts",
@@ -1074,8 +1112,8 @@
    "nome": "storyrecapped",
    "cobertura": "auto",
    "_obs": "09/11 dona: autorizado (CANAIS_DARK_PARA_CONTATO.md)",
-   "peso": 2,
-   "_peso_obs": "09/11 dona: prioridade aos parceiros novos maiores (1 mi+ inscritos). Desfazer: apagar peso"
+   "peso": 0.2,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 9 views em 4 Shorts (21 dias, 48h+) -> peso 0.2 (era 2). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@bingecentral/shorts",
@@ -1114,68 +1152,75 @@
    "tipo": "negocios",
    "nome": "Ecommerce na Prática",
    "cobertura": "auto",
-   "peso": 2,
+   "peso": 0.2,
    "_obs": "12/11 dona: parceiro AUTORIZADO p/ os canais novos (público com dinheiro)",
    "nichos": [
     "imobiliario"
-   ]
+   ],
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 10 views em 35 Shorts (21 dias, 48h+) -> peso 0.2 (era 2). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@Elementar/shorts",
    "tipo": "negocios",
    "nome": "Elementar",
    "cobertura": "auto",
-   "peso": 2,
+   "peso": 0.2,
    "_obs": "12/11 dona: parceiro AUTORIZADO p/ os canais novos (público com dinheiro)",
    "nichos": [
     "imobiliario"
-   ]
+   ],
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 1 views em 17 Shorts (21 dias, 48h+) -> peso 0.2 (era 2). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@sebrae/shorts",
    "tipo": "negocios",
    "nome": "Sebrae",
    "cobertura": "auto",
-   "peso": 2,
+   "peso": 0.2,
    "_obs": "12/11 dona: parceiro AUTORIZADO p/ os canais novos (público com dinheiro)",
    "nichos": [
     "imobiliario"
-   ]
+   ],
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 2 views em 37 Shorts (21 dias, 48h+) -> peso 0.2 (era 2). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@tuasaude/shorts",
    "tipo": "saude",
    "nome": "Tua Saúde",
    "cobertura": "auto",
-   "peso": 2,
-   "_obs": "12/11 dona: parceiro AUTORIZADO p/ os canais novos (público com dinheiro)"
+   "peso": 0.5,
+   "_obs": "12/11 dona: parceiro AUTORIZADO p/ os canais novos (público com dinheiro)",
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 26 views em 17 Shorts (21 dias, 48h+) -> peso 0.5 (era 2). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@OlaCiencia/shorts",
    "tipo": "saude",
    "nome": "Olá, Ciência!",
    "cobertura": "auto",
-   "peso": 2,
-   "_obs": "12/11 dona: parceiro AUTORIZADO p/ os canais novos (público com dinheiro)"
+   "peso": 0.2,
+   "_obs": "12/11 dona: parceiro AUTORIZADO p/ os canais novos (público com dinheiro)",
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 10 views em 17 Shorts (21 dias, 48h+) -> peso 0.2 (era 2). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@MinutoDaTerra/shorts",
    "tipo": "saude",
    "nome": "Minuto da Terra",
    "cobertura": "auto",
-   "peso": 2,
-   "_obs": "12/11 dona: parceiro AUTORIZADO p/ os canais novos (público com dinheiro)"
+   "peso": 0.2,
+   "_obs": "12/11 dona: parceiro AUTORIZADO p/ os canais novos (público com dinheiro)",
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 10 views em 18 Shorts (21 dias, 48h+) -> peso 0.2 (era 2). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@ProfessorBaroni/shorts",
    "tipo": "imobiliario",
    "nome": "Professor Baroni",
    "cobertura": "auto",
-   "peso": 2,
+   "peso": 0.5,
    "_obs": "12/11 dona: parceiro AUTORIZADO p/ os canais novos (público com dinheiro)",
    "nichos": [
     "imobiliario"
-   ]
+   ],
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 32 views em 36 Shorts (21 dias, 48h+) -> peso 0.5 (era 2). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@mostrandojustica/shorts",
@@ -1190,8 +1235,9 @@
    "tipo": "juridico",
    "nome": "Blog Abri Minha Empresa",
    "cobertura": "auto",
-   "peso": 1,
-   "_obs": "13/11 dona: parceiro AUTORIZADO p/ o Lei e Lucro (contabil, 372 mil; dono não aparece: não (animação/voz em off))"
+   "peso": 0.2,
+   "_obs": "13/11 dona: parceiro AUTORIZADO p/ o Lei e Lucro (contabil, 372 mil; dono não aparece: não (animação/voz em off))",
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 2 views em 11 Shorts (21 dias, 48h+) -> peso 0.2 (era 1). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@canaldaeconet/shorts",
@@ -1206,8 +1252,9 @@
    "tipo": "juridico",
    "nome": "Migalhas",
    "cobertura": "auto",
-   "peso": 1,
-   "_obs": "13/11 dona: parceiro AUTORIZADO p/ o Lei e Lucro (direito, 268 mil; dono não aparece: não (cortes de tribunais))"
+   "peso": 0.2,
+   "_obs": "13/11 dona: parceiro AUTORIZADO p/ o Lei e Lucro (direito, 268 mil; dono não aparece: não (cortes de tribunais))",
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 5 views em 5 Shorts (21 dias, 48h+) -> peso 0.2 (era 1). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@direitodesenhado/shorts",
@@ -1285,7 +1332,9 @@
    "tipo": "manhwa",
    "nome": "nexhwaoficial",
    "cobertura": "auto",
-   "_obs": "15/11 dona: parceiro novo"
+   "_obs": "15/11 dona: parceiro novo",
+   "peso": 1.3,
+   "_peso_obs": "03/12 pesos_fontes.py: mediana 323 views em 12 Shorts (21 dias, 48h+) -> peso 1.3 (era 1). Desfazer: parceiro.json.bak_03dez_pesos"
   },
   {
    "url": "https://www.youtube.com/@odaniels00/shorts",
@@ -1402,7 +1451,10 @@
    "ativo": true,
    "_horarios_05nov": "05/11 dona (\"analise tudo que podemos melhorar\"): Studio 1038 Shorts -> 20-23h: 33-40% >=1k (12-13h: 22%, 16-17h: 6%). Cada canal com os horários que renderam NELE. Backup parceiro.json.bak_20261105_foco.",
    "_obs_nobre": "13/11: 20:10 -> 21:05 — horário nobre (21-22 h rende ~100x nos canais fracos, mesmo canal/mesma mídia; analise_sinais_shorts.py)",
-   "_obs_nobre2": "13/11: 1 só horário nobre por dia (2º post da noite nunca rendeu: 0 de 10); 22:40->15:10"
+   "_obs_nobre2": "13/11: 1 só horário nobre por dia (2º post da noite nunca rendeu: 0 de 10); 22:40->15:10",
+   "nichos_foco": {
+    "anime": 1214.0
+   }
   },
   {
    "canal": "novo_manhwareact_ia",
@@ -1500,7 +1552,7 @@
    "_horarios_05nov": "05/11 dona (\"analise tudo que podemos melhorar\"): Studio 1038 Shorts -> 20-23h: 33-40% >=1k (12-13h: 22%, 16-17h: 6%). Cada canal com os horários que renderam NELE. Backup parceiro.json.bak_20261105_foco.",
    "nichos_foco": {
     "anime": 1150.0,
-    "filme_sem_voz": 991.5,
+    "filme_sem_voz": 986.0,
     "dorama": 782.0
    },
    "_obs_nobre": "13/11: 20:10 -> 21:35 — horário nobre (21-22 h rende ~100x nos canais fracos, mesmo canal/mesma mídia; analise_sinais_shorts.py)",
@@ -1805,7 +1857,7 @@
     "esportes": 1072.0,
     "pesca": 1000.0,
     "dorama": 601.0,
-    "fatos": 157.0
+    "fatos": 170.0
    }
   },
   {
@@ -1828,7 +1880,7 @@
    "_obs_nobre": "13/11: 23:10 -> 21:25 — horário nobre (21-22 h rende ~100x nos canais fracos, mesmo canal/mesma mídia; analise_sinais_shorts.py)",
    "nichos_foco": {
     "esportes": 1078.0,
-    "dorama": 372.0,
+    "dorama": 396.5,
     "fatos": 118.0
    },
    "nicho_antes": "tecnologia",
@@ -1896,7 +1948,7 @@
    "nicho_fixo": false,
    "_obs_nobre": "13/11: + 21:27 — horário nobre (21-22 h rende ~100x nos canais fracos, mesmo canal/mesma mídia; analise_sinais_shorts.py)",
    "nichos_foco": {
-    "imobiliario": 31.5
+    "imobiliario": 28.0
    },
    "_fatos_teste_30nov": "30/11: testar fatos (1.28x) em canal restrito de nicho 0.27x"
   },
@@ -2135,5 +2187,5 @@
  "tipo_fonte": "manhwa",
  "_linguas_obs": "17/10 13:25: línguas pausadas (ainda saem com o borrão antigo e roubam render do teste dos 12 canais pt)",
  "_reserva_obs": "02/11 dona: TODO projeto mantém reserva de 1 SEMANA (7 dias x por_dia) — se a produção parar 1 semana, os canais seguem postando. fila_alvo pt = 7 x por_dia (antes 6-9). Doc: hipercool docs/MELHORIAS_PARA_TODOS_OS_PROJETOS.md (Novidades 02/11).",
- "_nichos_foco_obs": "02/12 05:41 analise_shorts_foco.py --aplicar: tipo com mediana >= 100 views NO canal (Studio). Recalcular: rodar de novo."
+ "_nichos_foco_obs": "02/12 23:08 analise_shorts_foco.py --aplicar: tipo com mediana >= 100 views NO canal (Studio). Recalcular: rodar de novo."
 }

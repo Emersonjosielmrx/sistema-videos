@@ -483,6 +483,22 @@ def med_celulares(agora):
                  "fora: " + ", ".join(fora) + " — reconectar com `adb connect <ip>:5555` (nunca kill-server)")
     except Exception:  # noqa: BLE001
         pass
+    # 6) 02/12: guarda do garantir_noite (ponte de proxy, proxy de cada celular, modo aviao, A2 enxuto, lacos,
+    #    cadeado). Ela conserta sozinha; aqui so acusa se a guarda parou ou se algo continua ruim.
+    try:
+        g = _j.loads((cp / "_guarda_celulares.json").read_text("utf-8"))
+        idade = (agora - datetime.fromisoformat(g["quando"])).total_seconds() / 60
+        if idade > 75:  # CelularesEncher roda de 30 em 30 min
+            caso("guarda_parada", f"celulares: guarda do garantir_noite parada ha {idade:.0f} min",
+                 "canal_pronto\\_guarda_celulares.json velho; tarefa CelularesEncher roda garantir_noite.py", urgente=True)
+        ruins = [k for k in g.get("ruins", []) if not k.endswith("_adb")]  # adb fora ja tem o medidor 5
+        if ruins:
+            caso("guarda_ruim", f"celulares: guarda com problema: {', '.join(ruins)[:120]}",
+                 "; ".join(f"{k}: {g['itens'][k]['detalhe']}" for k in ruins))
+    except FileNotFoundError:
+        pass
+    except Exception as e:  # noqa: BLE001
+        caso("guarda_ilegivel", "celulares: _guarda_celulares.json ilegivel", str(e))
     return out
 
 

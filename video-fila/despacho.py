@@ -153,7 +153,7 @@ def remotion(raiz, vid, public, saida, args=(), timeout=1800, rotulo=""):
                   f"cp -r jobs/{job}/src/lib src/lib && mkdir -p src/videos && "
                   f"cp -r jobs/{job}/src/videos/{shlex.quote(vid)} src/videos/ && "
                   f"nice -n 5 npx remotion render src/videos/{shlex.quote(vid)}/index.ts Main jobs/{job}/out.mp4 "
-                  f"--public-dir=jobs/{job}/public --browser-executable=/usr/bin/chromium {extra} "
+                  f"--public-dir=jobs/{job}/public $([ -x /usr/bin/chromium ] && echo --browser-executable=/usr/bin/chromium) {extra} "  # 02/12: Mint sem chromium usa o chrome-headless-shell do proprio Remotion
                   f"> jobs/{job}/render.log 2>&1; rc=$?; tail -c 1500 jobs/{job}/render.log >&2; exit $rc")
         p = subprocess.Popen([celulares.SSH, "-o", "BatchMode=yes", "-o", "ConnectTimeout=15", "-o",
                               "ServerAliveInterval=15", "-o", "ServerAliveCountMax=8", celulares._rota(h), remoto],

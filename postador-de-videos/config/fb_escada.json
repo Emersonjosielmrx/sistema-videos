@@ -104,8 +104,7 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ],
-  "viral_desde": "2026-12-02T16:39:56"
+  ]
  },
  "misterios_noturnos": {
   "degrau": 1,
@@ -116,8 +115,7 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ],
-  "viral_desde": "2026-12-02T16:21:51"
+  ]
  },
  "inventoreact": {
   "degrau": 2,
@@ -149,8 +147,7 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ],
-  "viral_desde": "2026-12-02T14:01:10"
+  ]
  },
  "esporte_noturno": {
   "degrau": 1,
@@ -185,8 +182,7 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ],
-  "viral_desde": "2026-12-02T16:21:51"
+  ]
  },
  "inovare_manhwa_br": {
   "bonus_dia": "2026-11-24",
@@ -255,7 +251,8 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ]
+  ],
+  "viral_desde": "2026-12-02T20:48:21"
  },
  "manhwa_thai": {
   "degrau": 1,
