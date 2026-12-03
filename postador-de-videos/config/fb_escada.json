@@ -251,15 +251,19 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ],
-  "viral_desde": "2026-12-02T20:48:21"
+  ]
  },
  "manhwa_thai": {
-  "degrau": 1,
-  "mudou_em": "2026-11-30T14:31:01",
+  "degrau": 2,
+  "mudou_em": "2026-12-03T08:30:51",
   "historico": [
    {
     "quando": "2026-11-30T14:31:01",
+    "delta": 1,
+    "motivo": "encheu o teto, sem bloqueio"
+   },
+   {
+    "quando": "2026-12-03T08:30:51",
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }

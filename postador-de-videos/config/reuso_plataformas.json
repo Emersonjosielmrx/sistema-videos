@@ -86,7 +86,8 @@
         ],
         "perfil_remoto": "canalhistoriacomia",
         "pausada_antes_25nov": "12/11 08:54: MORTA — 0 views em 7 dias e todos os vídeos em 0 (leitura 2026-11-12T07:45); dona 11/11 autorizou",
-        "despausada": "25/11 22:30 dona: 'sim' — religar as mortas de 12/11 (IP compartilhado, exceção do TikTok)"
+        "despausada": "25/11 22:30 dona: 'sim' — religar as mortas de 12/11 (IP compartilhado, exceção do TikTok)",
+        "pausada": "03/12: vigia_tiktok_ip — a boa emersonjosiel649 do IP 4 caiu (0 vs normal 483.5)"
       },
       "emersonjosiel2026": {
         "cofre": "emersonjosiel2026",
@@ -213,7 +214,8 @@
           "desktop",
           "sti",
           "asusx",
-          "itau"
+          "itau",
+          "hp"
         ],
         "perfil_remoto": "inovaremanhwaverse2",
         "_proxy": "12/11 dona: postagem só pelo proxy (tirada a marca sem_proxy de 23/10)",
@@ -342,7 +344,8 @@
           "desktop",
           "sti",
           "asusx",
-          "itau"
+          "itau",
+          "hp"
         ],
         "perfil_remoto": "simonerebecaluizasilva",
         "_sem_proxy": "12/11 dona: EXCEÇÃO — segue postando por casa por enquanto (das que mais crescem; trocar o IP de conta logada é sinal ruim)"
@@ -393,7 +396,8 @@
         ],
         "perfil_remoto": "emersonjosiel2031",
         "pausada_antes_25nov": "12/11 08:54: MORTA — 0 views em 7 dias e todos os vídeos em 0 (leitura 2026-11-12T07:45); dona 11/11 autorizou",
-        "despausada": "25/11 22:30 dona: 'sim' — religar as mortas de 12/11 (IP compartilhado, exceção do TikTok)"
+        "despausada": "25/11 22:30 dona: 'sim' — religar as mortas de 12/11 (IP compartilhado, exceção do TikTok)",
+        "pausada": "03/12: vigia_tiktok_ip — a boa emersonjosiel649 do IP 4 caiu (0 vs normal 483.5)"
       },
       "inovaremanhwaversehindi": {
         "cofre": "inovaremanhwaversehindi",
@@ -429,7 +433,9 @@
           "acer",
           "sti",
           "hp",
-          "asus"
+          "asus",
+          "asusx",
+          "itau"
         ],
         "perfil_remoto": "inovaremanhwaverserussian"
       },
@@ -525,7 +531,8 @@
         ],
         "perfil_remoto": "gameoftroneskingsroadbrasil",
         "pausada_antes_25nov": "12/11 08:54: MORTA — 0 views em 7 dias e todos os vídeos em 0 (leitura 2026-11-12T07:45); dona 11/11 autorizou",
-        "despausada": "25/11 22:30 dona: 'sim' — religar as mortas de 12/11 (IP compartilhado, exceção do TikTok)"
+        "despausada": "25/11 22:30 dona: 'sim' — religar as mortas de 12/11 (IP compartilhado, exceção do TikTok)",
+        "pausada": "03/12: vigia_tiktok_ip — a boa emersonjosiel649 do IP 4 caiu (0 vs normal 483.5)"
       },
       "filmescomia1": {
         "cofre": "filmescomia1",
@@ -677,7 +684,8 @@
         ],
         "perfil_remoto": "emersongencshin",
         "pausada_antes_25nov": "12/11 08:54: MORTA — 0 views em 7 dias e todos os vídeos em 0 (leitura 2026-11-12T07:45); dona 11/11 autorizou",
-        "despausada": "25/11 22:30 dona: 'sim' — religar as mortas de 12/11 (IP compartilhado, exceção do TikTok)"
+        "despausada": "25/11 22:30 dona: 'sim' — religar as mortas de 12/11 (IP compartilhado, exceção do TikTok)",
+        "pausada": "03/12: vigia_tiktok_ip — a boa emersonjosiel649 do IP 4 caiu (0 vs normal 483.5)"
       },
       "solarmundo195": {
         "cofre": "solarmundo195",
@@ -830,7 +838,8 @@
           "itau",
           "hp"
         ],
-        "perfil_remoto": "emersonjosiel1995"
+        "perfil_remoto": "emersonjosiel1995",
+        "pausada": "03/12: vigia_tiktok_ip — a boa emersonjosiel649 do IP 4 caiu (0 vs normal 483.5)"
       },
       "fabricadeautomacoes0": {
         "cofre": "fabricadeautomacoes0",
@@ -1124,7 +1133,8 @@
           "sti",
           "hp",
           "asus",
-          "asusx"
+          "asusx",
+          "itau"
         ],
         "perfil_remoto": "inovaremanhwaverseind",
         "pausada_antes_02dez": "21/11: vigia_tiktok_ip — a boa fabricadeautomacoesia do IP 3 caiu (2 vs normal 368.2)",
@@ -1140,9 +1150,11 @@
           "desktop",
           "sti",
           "hp",
-          "asusx"
+          "asusx",
+          "itau"
         ],
-        "perfil_remoto": "inovaremanhwaverseing"
+        "perfil_remoto": "inovaremanhwaverseing",
+        "pausada": "03/12: vigia_tiktok_ip — a boa emersonjosiel649 do IP 4 caiu (0 vs normal 483.5)"
       }
     },
     "veo_comercial": {

@@ -1,29 +1,27 @@
-# Vigilância 24 h — 2026-12-03T08:01:25
+# Vigilância 24 h — 2026-12-03T11:51:28
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (13)
-- instagram: 0 posts até 08:00, normal ~8
-- Longos no YouTube: sem sucesso há 59 h (limite 36 h)
-- Instagram (contas de vídeo): sem sucesso há 9999 h (limite 14 h)
+## Alarmes desta volta (17)
+- instagram: 3 posts até 11:50, normal ~8
+- facebook: mesmo erro 10x em 6 h
+- facebook: mesmo erro 6x em 6 h
+- facebook: mesmo erro 6x em 6 h
+- Longos no YouTube: sem sucesso há 63 h (limite 36 h)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
+- celulares: nenhum post OK há 3 h+ (5 ok de 25 hoje, 49 na fila)
+- celulares: mesmo erro 4x em 6 h
+- celulares: mesmo erro 4x em 6 h
 - celulares: 6 vídeos esperando conferência da troca da @
 - celulares: 4 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 03 06:10)
-- [ronda] TAREFAS COM ERRO: ShortsNoASUSX (0x1, 03 07:16)
-- [ronda] TAREFAS COM ERRO: ShortsNoITAU (0x1, 03 07:11)
-- [ronda] PRODUCAO DE VIDEO: !! anuncios sem nenhum mp4
+- [ronda] TAREFAS COM ERRO: ParceiroRvcHibrido (0x1, 03 11:05)
+- [ronda] TAREFAS COM ERRO: ShortsNoASUSX (0x1, 03 11:16)
 - [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 - [ronda] asusx: !! servicos falhos: bluetooth.service testes-mint.service
 - [ronda] hp: !! servicos falhos: systemd-coredump@6-1643212-0.service
 
-## Casos abertos (98)
-- [duplicado] canal animescomia com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
-- [duplicado] canal dicasfinanceirasdaia com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
-- [duplicado] celulares: 3 celulares fora do adb (-)
-- [duplicado] canal cartuchoreact com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
-- [duplicado] canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
-- [revisar] canal bichonoturno com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (gemini-4-argon)
+## Casos abertos (95)
 - [revisar] _parceiro_20261125.log: mesmo erro 5x (gemini-4-argon)
 - [revisar] [ronda] TAREFAS COM ERRO: DriveChaveRenovar (0x1, 26 04:20) (gemini-4-argon)
 - [consertar] [ronda] TAREFAS COM ERRO: ColetarViewsLongos (0x41306, 26 13:11) (gemini-4-argon)
@@ -116,12 +114,11 @@
 - [consertar] [ronda] hp: !! servicos falhos: systemd-coredump@6-1643212-0.service (-)
 - [consertar] [ronda] TAREFAS COM ERRO: GarimpoNicho_03dez (0x1, 03 00:11) (-)
 - [consertar] celulares: guarda com problema: A2_proxy (-)
+- [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): JacquelineVozParcial (-)
+- [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): ClaudeAbrirFB1995 (-)
+- [consertar] [ronda] TAREFAS COM ERRO: ParceiroRvcHibrido (0x41306, 03 10:05) (-)
 
 ## Últimos fechados
-- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): ClaudeAbrirFB02 — - / -
-- [falso] facebook: mesmo erro 6x em 6 h — - / -
-- [falso] [ronda] TAREFAS COM ERRO: LogarColab7 (0x41306, 30 21:08) — - / -
-- [falso] [ronda] TAREFAS COM ERRO: PainelExterno (0x1, 02 19:19) — - / -
 - [falso] celulares: guarda com problema: ponte_portas — - / -
 - [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): JacquelineVozUmaVez — - / -
 - [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): MoverCelPostadosDrive_02dez — - / -
@@ -133,6 +130,10 @@
 - [falso] [ronda] TAREFAS COM ERRO: PainelExterno (0x1, 03 03:19) — - / -
 - [falso] facebook: mesmo erro 6x em 6 h — - / -
 - [falso] instagram: 0 posts até 05:00, normal ~6 — - / -
+- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: JacquelineVozParcial — - / -
+- [falso] facebook: mesmo erro 6x em 6 h — - / -
+- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: JacquelineVozUmaVez — - / -
+- [falso] instagram: 0 posts até 11:00, normal ~8 — - / -
 
 ## Placar dos consertadores
 - **gemini-4-argon**: 64 casos, nota 5% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/24 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/2 (voltou 0), sem-sucesso-longos: 0/2 (voltou 0), sem-sucesso-msenergy: 0/3 (voltou 0), postagem-celulares: 0/3 (voltou 0), ronda-tarefa: 0/14 (voltou 0), ronda-producao-de-video: 0/2 (voltou 0), sem-sucesso-cortes: 0/2 (voltou 0)

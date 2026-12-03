@@ -53,7 +53,7 @@ LOG = BASE / "logs" / "despacho.log"
 # celulares (s20, s20ultra, g20): só ffmpeg do Termux (Remotion não roda).
 CAPAZ = {
     "asusx": {"ffmpeg", "remotion", "python"},   # Omarchy, i5-4200U, 11 GB — Remotion instalado 24/11
-    "itau": {"ffmpeg", "remotion", "python"},     # Omarchy, i5-2520M, 11 GB — Remotion instalado 24/11
+    "itau": {"ffmpeg", "python"},  # 03/12: formatado 25-26/11, sem Remotion (era: + "remotion")     # Omarchy, i5-2520M, 11 GB — Remotion instalado 24/11
     "sti": {"ffmpeg", "python"},                  # Mint, i5, 16 GB — ffmpeg ~/bin, sem node
     "desktop": {"ffmpeg", "python"},              # Windows, i7, node — Remotion possível depois
     "pc2": {"ffmpeg", "python"},                  # Windows, render do hipercool — Remotion possível depois

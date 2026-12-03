@@ -84,7 +84,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-11-03T07:08:15",
     "ultimo_sinal": {
-     "em": "2026-12-02T19:26:24",
+     "em": "2026-12-03T08:31:50",
      "tipo": "saude_morto",
      "maquina": "pc2"
     },
@@ -2454,9 +2454,9 @@
     "desde": "2026-10-30T01:07:56",
     "ultimo_degrau": "2026-11-03T11:08:53",
     "ultimo_sinal": {
-     "em": "2026-12-03T05:22:27",
+     "em": "2026-12-02T12:19:35",
      "tipo": "saude_morto",
-     "maquina": "pc2"
+     "maquina": "sti"
     },
     "historico": [
      {
@@ -4458,9 +4458,9 @@
    "desde": "2026-10-29T22:09:34",
    "ultimo_degrau": "2026-10-29T22:09:34",
    "ultimo_sinal": {
-    "em": "2026-12-03T06:20:05",
+    "em": "2026-12-03T05:20:29",
     "tipo": "saude_morto",
-    "conta": "emersonjosiel2030"
+    "conta": "emersonjosiel2032"
    },
    "historico": [
     {

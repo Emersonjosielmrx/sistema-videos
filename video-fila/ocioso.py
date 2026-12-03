@@ -494,18 +494,7 @@ def _escolher_pc2(pdi, anime_discover, c):
             log("parceiro: filas cheias — PC2 sem Short pra fazer")
             return None
         _LINGUAS_DA_VEZ = ",".join(ling)
-        # 03/12 (dona: "mais vídeos do que dá mais visualização em cada canal e menos do que dá menos"): com as filas
-        # cheias a sobra ia pro canal de MENOR fila relativa - sempre um fraco (alvo pequeno): na noite de 02/12 Anime
-        # Noturno (mediana 48) levou 40 Shorts, Clínica (10) 30, Empresário (4) 12, e os campeões 3-4 cada. Agora a
-        # sobra vai pro canal que mais RENDE (desempate: fila relativa); canal abaixo de PARCEIRO_FRACO_VIEWS fica fora.
-        # SOBRA_POR_RENDIMENTO=0 volta ao antigo.
-        if os.environ.get("SOBRA_POR_RENDIMENTO", "1") != "0":
-            _fraco = float(os.environ.get("PARCEIRO_FRACO_VIEWS", "15"))
-            _bons = [d for d in pts if (rend.get(d["canal"]) or 0) >= _fraco] or pts
-            falta = [max(_bons, key=lambda d: ((rend.get(d["canal"]) or 0),
-                                                -fila[d["canal"]] / max(1, _alvo(d))))]
-        else:
-            falta = [min(pts, key=lambda d: fila[d["canal"]] / max(1, _alvo(d)))]
+        falta = [min(pts, key=lambda d: fila[d["canal"]] / max(1, _alvo(d)))]
         log(f"parceiro: filas pt cheias — Short pra {falta[0]['nome']} + versões em {_LINGUAS_DA_VEZ} (línguas com "
             "fila curta)")
     usados = _ler_feitos("_feitos_short.txt") | _ler_feitos("_feitos_short_attempted.txt") | _reservados()

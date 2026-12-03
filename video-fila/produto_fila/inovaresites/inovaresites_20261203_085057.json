@@ -1,0 +1,119 @@
+{
+ "conta": "inovaresites",
+ "produto": "landing_page",
+ "marca": "Inovare Sites",
+ "titulo": "Pacote completo com landing page pronta e vídeo demo",
+ "legenda": "Tenha uma página pronta com vídeo de demonstração para apresentar seu produto e transformar visitas em clientes. Link no perfil.\n\n👉 Chame no direct • link no perfil",
+ "roteiro": {
+  "gancho_tela": "Visitante indo embora?",
+  "pergunta_cliente": "O que vem incluído nessa solução para o meu negócio?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Visitantes entram na página, não entendem o produto e vão embora sem comprar.",
+    "visual": "apresentador",
+    "cenario_en": "tidy, well lit modern office background",
+    "destaques": [
+     "não entendem o produto",
+     "vão embora sem comprar"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261203_085530_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "Você recebe uma landing page pronta, vídeo de demonstração e comunicação alinhada.",
+    "visual": "apresentador",
+    "cenario_en": "tidy, well lit modern office background",
+    "destaques": [
+     "landing page pronta",
+     "vídeo de demonstração"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261203_085530_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261203_085530_1.png"
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Tudo organizado para apresentar o seu produto e transformar visita em cliente.",
+    "visual": "apresentador",
+    "cenario_en": "tidy, well lit modern office background",
+    "destaques": [
+     "apresentar o seu produto",
+     "transformar visita em cliente"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261203_085530_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261203_085530_1.png"
+   }
+  ],
+  "legenda": "Tenha uma página pronta com vídeo de demonstração para apresentar seu produto e transformar visitas em clientes. Link no perfil.",
+  "titulo": "Pacote completo com landing page pronta e vídeo demo",
+  "modelo_roteiro": "antigravity/gemini-3.8-flash-tiered (Argon falhou)",
+  "pauta_id": "etapas_da_solucao",
+  "pauta_tipo": "como_funciona",
+  "tempo_roteiro_s": 272,
+  "tentativas_roteiro": 1
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "moana",
+ "efeito_transicao": "fogo",
+ "trilha": "Beyond - Patrick Patrikios.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\inovaresites_20261203_085057\\dono_3.mp4",
+ "duracao_s": 30.99,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-03T10:00:59",
+ "variante": "dono_tres_veo_final",
+ "cenas_dono_feitas": [
+  1,
+  2,
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [],
+ "veo_extra_feitos": [
+  "cartao"
+ ],
+ "veo_total": 4,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.03,
+   "fala": "O que vem incluído nessa solução para o meu negócio?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.03,
+   "fim": 11.7,
+   "fala": "Visitantes entram na página, não entendem o produto e vão embora sem comprar.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 11.7,
+   "fim": 19.36,
+   "fala": "Você recebe uma landing page pronta, vídeo de demonstração e comunicação alinhada.",
+   "tipo": "dono"
+  },
+  {
+   "n": 3,
+   "ini": 19.36,
+   "fim": 27.04,
+   "fala": "Tudo organizado para apresentar o seu produto e transformar visita em cliente.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 27.04,
+   "fim": 30.99,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ]
+}
