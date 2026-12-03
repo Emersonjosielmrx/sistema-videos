@@ -1,13 +1,13 @@
-# Regras aprendidas (atualizado 02/12 20:59, depois de msenergycap_20261202_160106)
+# Regras aprendidas (atualizado 03/12 03:41, depois de msenergycap_20261203_012113)
 1. Restrinja 100% do conteudo visual e textual aos fatos autorizados no briefing: proiba inventar porcentagens, precos, condicoes de pagamento, garantias, prazos ou beneficios ausentes da narracao.
-2. Respeite rigorosamente a Safe Zone (1080x1920) entre y=150 e y=1580 com margem lateral minima de 60 px (x=60 a 1020): nenhum card, botao ou legenda pode ultrapassar y=1580 nem invadir a coluna de botoes do Reels (x <= 880 em y > 1200).
+2. Respeite rigorosamente a Safe Zone (1080x1920) mantendo margem de seguranca de pelo menos 120 px nas bordas superior e inferior (y entre 120 e 1800) e minima de 60 px nas laterais (x=60 a 1020), proibindo textos ou elementos colados nas extremidades.
 3. Adote piso tipografico inegociavel de >= 32 px para absolutamente todo texto (inclusive @handles, subtitulos, textos auxiliares de CTA e badges), >= 34 px em cards e >= 48 px em titulos.
 4. Assegure contraste >= 4.5:1 em todo texto, subtitulo, card e @handle desde o frame 0.0s: proiba texto escuro sobre fundo escuro, texto claro em fundo claro e caixas com opacidade inferior a 85%.
 5. Estruture textos cineticos e cards de destaque em unidades sintaticas e pensamentos completos da fala: proiba fragmentacoes confusas, quebras no meio de oracoes ou termos isolados, sincronizando entrada e saida com a locucao.
 6. Prenda a atencao nos primeiros 2.0s com gancho visual vivo combinando camera em movimento dinamico (zoom/pan >= 5%), elementos contextuais e apresentador ativo, proibindo planos parados por > 1.5s.
 7. Garanta movimento continuo >= 4.0% em 100% do video com camera dinamica (zoom/pan 1.05 a 1.15) e microanimacoes a cada 1.0s a 1.5s: proiba qualquer cena, card, b-roll ou apresentador congelado por > 1.5s.
 8. Construa mockups e elementos de tela com motion design organico (rotacao 3D sutil 3° a 8°, zoom contínuo 1.05 a 1.12 e scroll interno) e renove-os ativamente a cada 1.0s a 1.5s, proibindo molduras ou cards estaticos.
-9. Renove completamente a composicao visual e o layout a cada corte de narração: proiba herdar fundos estaticos, manter o mesmo cabecalho superior entre cenas consecutivas ou trocar apenas uma foto menor.
+9. Renove completamente a composicao visual, as imagens e o layout a cada corte ou transicao de narração: proiba herdar fundos estaticos, repetir a mesma foto em cenas consecutivas ou manter o mesmo cabecalho superior.
 10. Alinhe 100% dos recursos visuais (b-rolls, equipamentos, mockups e cards) ao assunto especifico da fala do momento: proiba exibir imagens tecnicas ou instalacao durante falas sobre financiamiento ou atendimento comercial.
 11. Construa o cartao final nos ultimos 2.0s a 3.0s como foco exclusivo da tela com movimento ativo (> 5%): encerre a legenda antes do CTA, elimine apresentador concorrendo, aplique pulsacao de urgencia no botao e exiba @handle legivel (>= 32 px).
 12. Posicione a legenda karaoke centralizada estritamente na faixa y=1320 a y=1580 (base nunca acima de y=1580) sobre box opaco (>= 85%), mantendo respiro >= 40 px de cards e encerrando-a antes do cartao final.

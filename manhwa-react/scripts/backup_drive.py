@@ -399,6 +399,16 @@ TRAVA = RAIZ / "logs" / "backup_drive.lock"
 
 
 def _vivo(pid):
+    # 02/12: o pid 14536 da trava de 30/11 foi reusado pelo Windows num cmd.exe e 93 rodadas foram puladas (D: encheu).
+    # Agora so vale se o processo for mesmo um python rodando backup_drive.py.
+    try:
+        import psutil
+        pr = psutil.Process(int(pid))
+        return "backup_drive" in " ".join(pr.cmdline() or [])
+    except ImportError:
+        pass
+    except Exception:  # noqa: BLE001  (pid morto / sem acesso = nao esta rodando)
+        return False
     # 29/10: pid morto = "INFORMAÇÕES: nenhuma tarefa..." em cp850; lido como utf-8 quebrava (stdout None, TypeError)
     r = subprocess.run(["tasklist", "/FI", f"PID eq {pid}", "/NH"], capture_output=True, text=True,
                        encoding="cp850", errors="replace", creationflags=_SEM_JANELA)

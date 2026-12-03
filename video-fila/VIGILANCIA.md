@@ -1,30 +1,23 @@
-# Vigilância 24 h — 2026-12-02T23:51:25
+# Vigilância 24 h — 2026-12-03T03:51:21
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
 ## Alarmes desta volta (13)
 - facebook: mesmo erro 6x em 6 h
 - facebook: mesmo erro 6x em 6 h
-- Longos no YouTube: sem sucesso há 51 h (limite 36 h)
+- Longos no YouTube: sem sucesso há 55 h (limite 36 h)
+- Instagram (contas de vídeo): sem sucesso há 9999 h (limite 14 h)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - celulares: 6 vídeos esperando conferência da troca da @
 - celulares: 4 celulares fora do adb
+- celulares: guarda com problema: A2_proxy
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 02 06:10)
-- [ronda] TAREFAS COM ERRO: LongoHibrido_Noite (0xFFFFFFFF, 01 03:16)
-- [ronda] TAREFAS COM ERRO: PainelExterno (0x1, 02 23:19)
-- [ronda] TAREFAS COM ERRO: PararQR_G20_tmp (0x1, 30 23:59)
-- [ronda] TAREFAS COM ERRO: ShortsNoASUSX (0x1, 02 23:16)
-- [ronda] O QUE ESTA SEGURADO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
+- [ronda] TAREFAS COM ERRO: PainelExterno (0x1, 03 03:19)
+- [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 - [ronda] asusx: !! servicos falhos: bluetooth.service testes-mint.service
+- [ronda] hp: !! servicos falhos: systemd-coredump@6-1643212-0.service
 
-## Casos abertos (101)
-- [duplicado] Carrossel MS Energy: sem sucesso há 103 h (limite 60 h) (-)
-- [duplicado] canal gamenoturno com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
-- [duplicado] canal mundoquenaoexiste com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
-- [duplicado] canal esportenoturno com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
-- [duplicado] tiktok: 5 posts até 06:50, normal ~51 (-)
-- [duplicado] Rede: reagendar pro horário nobre: sem sucesso há 42 h (limite 30 h) (-)
-- [duplicado] canal inventoreact com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
+## Casos abertos (99)
 - [duplicado] _parceiro_20261125.log: mesmo erro 5x (-)
 - [duplicado] canal animescomia com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
 - [duplicado] canal dicasfinanceirasdaia com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
@@ -33,8 +26,6 @@
 - [duplicado] canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
 - [revisar] canal bichonoturno com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (gemini-4-argon)
 - [revisar] _parceiro_20261125.log: mesmo erro 5x (gemini-4-argon)
-- [consertar] celulares: 2 celulares fora do adb (gemini-4-argon)
-- [consertar] canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (gemini-4-argon)
 - [revisar] [ronda] TAREFAS COM ERRO: DriveChaveRenovar (0x1, 26 04:20) (gemini-4-argon)
 - [consertar] [ronda] TAREFAS COM ERRO: ColetarViewsLongos (0x41306, 26 13:11) (gemini-4-argon)
 - [consertar] [ronda] TAREFAS COM ERRO: VigiaVideos (0x1, 26 13:15) (gemini-4-argon)
@@ -43,9 +34,9 @@
 - [consertar] [ronda] TAREFAS COM ERRO: ComentariosProducao (0x8007042B, 26 16:52) (gemini-4-argon)
 - [consertar] [ronda] TAREFAS COM ERRO: DriveChaveConferir (0x41306, 26 17:54) (gemini-4-argon)
 - [consertar] [ronda] TAREFAS COM ERRO: ManhwaReact-Rede (0x8007042B, 26 17:17) (gemini-4-argon)
-- [consertar] [ronda] TAREFAS COM ERRO: MSEnergy_PostarInsta (0x1, 26 16:40) (-)
-- [consertar] [ronda] TAREFAS COM ERRO: SalvarGithub (0xFFFFFFFF, 26 16:00) (-)
-- [consertar] [ronda] TAREFAS COM ERRO: Solares_Estoque (0x8007042B, 26 17:16) (-)
+- [consertar] [ronda] TAREFAS COM ERRO: MSEnergy_PostarInsta (0x1, 26 16:40) (gemini-4-argon)
+- [consertar] [ronda] TAREFAS COM ERRO: SalvarGithub (0xFFFFFFFF, 26 16:00) (gemini-4-argon)
+- [consertar] [ronda] TAREFAS COM ERRO: Solares_Estoque (0x8007042B, 26 17:16) (gemini-4-argon)
 - [consertar] [ronda] TAREFAS COM ERRO: UsoMaquinas (0x41306, 26 18:05) (-)
 - [consertar] [ronda] TAREFAS COM ERRO: Veo_Limpeza_Drive (0x8007042B, 26 17:10) (-)
 - [consertar] [ronda] TAREFAS COM ERRO: ClinePonte (0x1, 26 18:15) (-)
@@ -119,13 +110,15 @@
 - [consertar] [ronda] TAREFAS COM ERRO: RedeLimpeza (0x41306, 02 20:18) (-)
 - [consertar] celulares: guarda do garantir_noite parada ha 42 min (-)
 - [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): JacquelineVeoUmaVez (-)
+- [consertar] Instagram (contas de vídeo): sem sucesso há 9999 h (limite 14 h) (-)
+- [consertar] canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
+- [consertar] celulares: 3 celulares fora do adb (-)
+- [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): GarimpoNicho_03dez (-)
+- [consertar] [ronda] hp: !! servicos falhos: systemd-coredump@6-1643212-0.service (-)
+- [consertar] [ronda] TAREFAS COM ERRO: GarimpoNicho_03dez (0x1, 03 00:11) (-)
+- [consertar] celulares: guarda com problema: A2_proxy (-)
 
 ## Últimos fechados
-- [falso] facebook: mesmo erro 6x em 6 h — - / -
-- [falso] [ronda] TAREFAS COM ERRO: LogarColab (0x41306, 30 16:15) — - / -
-- [falso] facebook: mesmo erro 6x em 6 h — - / -
-- [falso] [ronda] TAREFAS COM ERRO: LogarColab (0x41306, 30 16:15) — - / -
-- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): CelularesProxyPonte — - / -
 - [falso] [ronda] TAREFAS COM ERRO: PlantaoTelegram (0x1, 02 12:23) — - / -
 - [falso] [ronda] TAREFAS COM ERRO: RedeLimpeza (0x1, 02 12:18) — - / -
 - [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): ClaudeAbrirFB02 — - / -
@@ -136,9 +129,14 @@
 - [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): JacquelineVozUmaVez — - / -
 - [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): MoverCelPostadosDrive_02dez — - / -
 - [falso] facebook: mesmo erro 6x em 6 h — - / -
+- [dona] celulares: 2 celulares fora do adb — gemini-4-argon / -
+- [dona] canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) — gemini-4-argon / -
+- [falso] TikTok: sem sucesso há 9999 h (limite 8 h) — - / -
+- [falso] [ronda] TAREFAS COM ERRO: ControladorVideos (0x1, 03 01:20) — - / -
+- [falso] [ronda] TAREFAS COM ERRO: PainelExterno (0x1, 03 03:19) — - / -
 
 ## Placar dos consertadores
-- **gemini-4-argon**: 52 casos, nota 6% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/23 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/2 (voltou 0), sem-sucesso-longos: 0/2 (voltou 0), sem-sucesso-msenergy: 0/3 (voltou 0), postagem-celulares: 0/2 (voltou 0), ronda-tarefa: 0/6 (voltou 0), ronda-producao-de-video: 0/1 (voltou 0), sem-sucesso-cortes: 0/1 (voltou 0)
+- **gemini-4-argon**: 64 casos, nota 5% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/24 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/2 (voltou 0), sem-sucesso-longos: 0/2 (voltou 0), sem-sucesso-msenergy: 0/3 (voltou 0), postagem-celulares: 0/3 (voltou 0), ronda-tarefa: 0/14 (voltou 0), ronda-producao-de-video: 0/2 (voltou 0), sem-sucesso-cortes: 0/2 (voltou 0)
 - **gemini/gemini-4-hydrogen**: 1 casos, nota 0% — postagem-tiktok: 0/1 (voltou 0)
 - **cw/claude-sonnet-5-5**: 32 casos, nota 6% — capa-longo: 2/27 (voltou 0), postagem-tiktok: 0/1 (voltou 0), qualidade-longo: 0/4 (voltou 0)
 - **kr/claude-sonnet-4.5**: 2 casos, nota 100% — capa-longo: 1/1 (voltou 0), solar-montagem: 1/1 (voltou 0)
