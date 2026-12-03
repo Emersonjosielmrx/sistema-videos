@@ -1,4 +1,4 @@
-# Os nossos Shorts medidos — 03/12 15:38
+# Os nossos Shorts medidos — 03/12 19:33
 
 Gerado por `medir_nossos.py` (sem IA). Medidos 760: elegíveis 299, não elegíveis 427, sem dado 34. Elegível = o feed deu o lote de teste (Fable ER_01).
 

@@ -2117,3 +2117,6 @@
 - 2026-12-03 15:37 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: ClaudeLogin1995Casa EVIDÊNCIA: → [20261203_153137_d738.md](20261203_153137_d738.md)
 - 2026-12-03 15:38 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): Garim → [20261203_153137_9a7c.md](20261203_153137_9a7c.md)
 - 2026-12-03 15:40 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): Claud → [20261203_153137_783f.md](20261203_153137_783f.md)
+- 2026-12-03 16:12 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): facebook: mesmo erro 6x em 6 h EVIDÊNCIA: logs\facebook_20261203.log: upload não  → [20261203_161142_ff79.md](20261203_161142_ff79.md)
+- 2026-12-03 16:32 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: ClaudeTesteEntrar EVIDÊNCIA: A → [20261203_163129_a361.md](20261203_163129_a361.md)
+- 2026-12-03 18:33 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] asusx: !! servicos falhos: bluetooth.service systemd-coredump@0-3015264-0 → [20261203_183145_40bc.md](20261203_183145_40bc.md)

@@ -3468,3 +3468,47 @@ Não mexido: `assets\overlays\elemental`, `mascote_mov`, `memes_img`, `_download
   - transformacao_20261201_073758_intro.mp4
   - transformacao_20261201_073758_prop.mp4
   - transformacao_20261201_073758_punch.mp4
+
+## 2026-12-03 17:11 — 189 MB movidos
+
+- **D:\veo\beta\pos_producao\tmp\_montar_final** -> `manhwa-drive:veo_backups/render_tmp` (189 MB) — 40 arquivos:
+  - dicas_financeir_20261202_165153_final.mp4
+  - dicas_financeir_20261202_165153_imp.mp4
+  - dicas_financeir_20261202_165153_intro.mp4
+  - dicas_financeir_20261202_165153_prop.mp4
+  - dicas_financeir_20261202_165153_punch.mp4
+  - fofos_e_absurdo_20261202_182000_final.mp4
+  - fofos_e_absurdo_20261202_182000_imp.mp4
+  - fofos_e_absurdo_20261202_182000_intro.mp4
+  - fofos_e_absurdo_20261202_182000_prop.mp4
+  - fofos_e_absurdo_20261202_182000_punch.mp4
+  - humor_de_ia_20261201_235908_final.mp4
+  - humor_de_ia_20261201_235908_imp.mp4
+  - humor_de_ia_20261201_235908_intro.mp4
+  - humor_de_ia_20261201_235908_prop.mp4
+  - humor_de_ia_20261201_235908_punch.mp4
+  - ilusoes_de_otic_20261202_162509_final.mp4
+  - ilusoes_de_otic_20261202_162509_imp.mp4
+  - ilusoes_de_otic_20261202_162509_intro.mp4
+  - ilusoes_de_otic_20261202_162509_prop.mp4
+  - ilusoes_de_otic_20261202_162509_punch.mp4
+  - noticias_de_ia_20261202_123034_final.mp4
+  - noticias_de_ia_20261202_123034_imp.mp4
+  - noticias_de_ia_20261202_123034_intro.mp4
+  - noticias_de_ia_20261202_123034_prop.mp4
+  - noticias_de_ia_20261202_123034_punch.mp4
+  - recenas_ia_20261202_212604_final.mp4
+  - recenas_ia_20261202_212604_imp.mp4
+  - recenas_ia_20261202_212604_intro.mp4
+  - recenas_ia_20261202_212604_prop.mp4
+  - recenas_ia_20261202_212604_punch.mp4
+  - segredos_do_oce_20261202_104913_final.mp4
+  - segredos_do_oce_20261202_104913_imp.mp4
+  - segredos_do_oce_20261202_104913_intro.mp4
+  - segredos_do_oce_20261202_104913_prop.mp4
+  - segredos_do_oce_20261202_104913_punch.mp4
+  - super_slow_ia_20261117_095909_final.mp4
+  - super_slow_ia_20261117_095909_imp.mp4
+  - super_slow_ia_20261117_095909_intro.mp4
+  - super_slow_ia_20261117_095909_prop.mp4
+  - super_slow_ia_20261117_095909_punch.mp4

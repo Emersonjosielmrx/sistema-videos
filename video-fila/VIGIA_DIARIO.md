@@ -830,3 +830,14 @@ et::ERR_TIMED_OUT / ERR_TUNNEL_CONNECTION_FAILED), enquanto o postador geral con
 - Causa provável: Limite de cota diária do YouTube nas contas associadas às GPUs / PC2 offline ou daemon inativo / instabilidade transiente de proxy.
 - CONSERTO PROPOSTO: Nenhum (modo só aviso; aguardar liberação de cotas e verificar conectividade do PC2).
 - Estado: NADA A FAZER
+
+## 20261203_1736 — vigia geral: recap longo pausado por falta de contas e worker PC2 online
+- Motivo / O que achei (trecho de log): anime_health_monitor.log relata worker PC2 online em 100.125.7.77:8772, mas recap longo pausado por falta de contas livres/verificadas (contas verificadas: 18 de 90 / 7 de 7 GPUs sem conta). Avisos transientes de proxy Webshare no Groq (ProxyError) e timeout HTTP 408 no worker de vídeos longos.
+- Causa provável: Limite de cota diária do YouTube nas contas associadas às GPUs / instabilidade temporária no proxy Webshare ou requisições ao worker.
+- CONSERTO PROPOSTO: nenhum (modo só aviso; aguardar reavaliação de cota e reinício natural dos loops).
+- Estado: NADA A FAZER
+
+## 20261203_1836 — Falha transiente de timeout no YouTube Studio (Bilionário Noturno)
+- Motivo / O que achei (trecho de log): [2026-12-03 18:21:58] Bilionário Noturno: não subiu sem-obra-8fcd0d_cap1_20261113 (erro: Error: Page.goto: net::ERR_TIMED_OUT at https://studio.youtube.com/channel/UC5a8hc96KXJ62xak5vGYosQ/videos/upload?d=ud&hl=pt-BR) | Causa provável: Oscilação momentânea de rede ou lentidão pontual no carregamento da página de upload do YouTube Studio pelo Playwright durante a postagem do canal.
+- CONSERTO PROPOSTO: Nenhum (falha transiente de rede/Studio, o script tentará novamente na próxima execução automática).
+- Estado: NADA A FAZER

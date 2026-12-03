@@ -559,9 +559,9 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-30T23:07:57",
     "ultimo_sinal": {
-     "em": "2026-11-25T13:20:09",
+     "em": "2026-12-03T16:23:36",
      "tipo": "saude_morto",
-     "maquina": "desktop"
+     "maquina": "sti"
     },
     "historico": [
      {
@@ -1069,7 +1069,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-11-15T05:08:39",
     "ultimo_sinal": {
-     "em": "2026-12-03T05:19:52",
+     "em": "2026-12-03T18:18:09",
      "tipo": "saude_morto",
      "maquina": "acer"
     },
@@ -1254,7 +1254,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-11-06T02:07:56",
     "ultimo_sinal": {
-     "em": "2026-11-28T13:19:29",
+     "em": "2026-12-03T15:23:24",
      "tipo": "saude_morto",
      "maquina": "sti"
     },
@@ -4458,9 +4458,9 @@
    "desde": "2026-10-29T22:09:34",
    "ultimo_degrau": "2026-10-29T22:09:34",
    "ultimo_sinal": {
-    "em": "2026-12-03T14:34:24",
-    "tipo": "sessao_expirada",
-    "conta": "solarmundo195"
+    "em": "2026-12-03T18:18:09",
+    "tipo": "saude_morto",
+    "conta": "filmescomia00"
    },
    "historico": [
     {

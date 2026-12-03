@@ -1,0 +1,120 @@
+{
+ "conta": "sintetizerisada",
+ "produto": "agenda_ia",
+ "marca": "Agenda IA",
+ "titulo": "Como reagendar horários automaticamente no WhatsApp sem conflito",
+ "legenda": "Organize sua agenda e evite conflitos de horários de forma automática no WhatsApp. Link no perfil para conhecer. 📱✨\n\n👉 Chame no direct • link no perfil\n\n#agendamentoonline #clinica #salaodebeleza #barbearia #inteligenciaartificial",
+ "roteiro": {
+  "gancho_tela": "Troca de horário",
+  "pergunta_cliente": "Se a pessoa quiser mudar o dia, ela faz isso direto pela conversa?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Cliente pedindo para mudar o horário de última hora sempre bagunçava minha escala do dia.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "tidy, well lit modern hair salon reception counter, professional Brazilian business owner, confident look",
+    "destaques": [
+     "mudar o horário",
+     "bagunçava minha escala"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_sintetizerisada_20261203_151103_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "Pelo próprio WhatsApp, o cliente escolhe outra data e a inteligência artificial reorganiza tudo sozinha.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "tidy, well lit modern hair salon reception counter, professional Brazilian business owner, confident look",
+    "destaques": [
+     "pelo próprio WhatsApp",
+     "reorganiza tudo sozinha"
+    ],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_sintetizerisada_20261203_151103_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_sintetizerisada_20261203_151103_1.png"
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Minha grade fica sempre certa e eu atendo com tranquilidade, sem dor de cabeça.",
+    "visual": "imagem",
+    "prompt_en": "tidy, well lit modern hair salon reception counter, professional Brazilian business owner, confident look, no people in focus",
+    "cenario_en": "tidy, well lit modern hair salon reception counter, professional Brazilian business owner, confident look",
+    "destaques": [
+     "grade fica sempre certa",
+     "sem dor de cabeça"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_sintetizerisada_20261203_151103_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_sintetizerisada_20261203_151103_1.png"
+   }
+  ],
+  "legenda": "Organize sua agenda e evite conflitos de horários de forma automática no WhatsApp. Link no perfil para conhecer. 📱✨",
+  "titulo": "Como reagendar horários automaticamente no WhatsApp sem conflito",
+  "modelo_roteiro": "antigravity/gemini-3.8-flash-tiered (Argon falhou)",
+  "pauta_id": "duvida_remarcacao_direta",
+  "pauta_tipo": "pergunta_frequente",
+  "tempo_roteiro_s": 221,
+  "tentativas_roteiro": 4
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "pica_pau",
+ "efeito_transicao": "glitch",
+ "trilha": "Beyond - Patrick Patrikios.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\sintetizerisada_20261203_150718\\dono_2.mp4",
+ "duracao_s": 29.94,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-03T16:40:41",
+ "variante": "dono_tres_veo_final",
+ "cenas_dono_feitas": [
+  1,
+  2
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [],
+ "veo_extra_feitos": [
+  "cartao"
+ ],
+ "veo_total": 3,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 5.35,
+   "fala": "Se a pessoa quiser mudar o dia, ela faz isso direto pela conversa?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 5.35,
+   "fim": 12.38,
+   "fala": "Cliente pedindo para mudar o horário de última hora sempre bagunçava minha escala do dia.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 12.38,
+   "fim": 20.05,
+   "fala": "Pelo próprio WhatsApp, o cliente escolhe outra data e a inteligência artificial reorganiza tudo sozinha.",
+   "tipo": "dono"
+  },
+  {
+   "n": 3,
+   "ini": 20.05,
+   "fim": 25.95,
+   "fala": "Minha grade fica sempre certa e eu atendo com tranquilidade, sem dor de cabeça.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 4,
+   "ini": 25.95,
+   "fim": 29.94,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ]
+}
