@@ -1,0 +1,136 @@
+{
+ "conta": "sintetizerisada",
+ "produto": "agenda_ia",
+ "marca": "Agenda IA",
+ "titulo": "Como preencher horários cancelados no WhatsApp",
+ "legenda": "Fique sem buracos na agenda e recupere horários perdidos com atendimento automático no WhatsApp. Saiba mais no link no perfil. 🗓️✨\n\n👉 Chame no direct • link no perfil\n\n#agendamentoonline #clinica #salaodebeleza #barbearia #inteligenciaartificial",
+ "roteiro": {
+  "gancho_tela": "Cliente desmarca em cima da hora?",
+  "pergunta_cliente": "O que fazer quando o cliente desmarca em cima da hora?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Cliente cancela em cima da hora e deixa um buraco na sua receita.",
+    "visual": "imagem",
+    "cenario_en": "a clean and well lit modern hair salon reception desk, tidy, professional, soft daylight, cinematic",
+    "destaques": [
+     "buraco na sua receita"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_sintetizerisada_20261204_145512_2.png",
+    "prompt_en": "a clean and well lit modern hair salon reception desk, tidy, professional, soft daylight, cinematic, no people in focus"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "A inteligência artificial reagenda e preenche o horário sozinha, direto no WhatsApp.",
+    "visual": "veo",
+    "prompt_en": "a busy Brazilian hair salon front desk at noon, professional lighting, warm atmosphere, cinematic composition",
+    "cenario_en": "",
+    "destaques": [
+     "reagenda e preenche",
+     "direto no WhatsApp"
+    ],
+    "conversa": [
+     {
+      "de": "cliente",
+      "texto": "Preciso desmarcar meu horário de hoje."
+     },
+     {
+      "de": "empresa",
+      "texto": "Sem problemas! Encontrei outro horário livre na quinta-feira às 14h, posso confirmar?"
+     },
+     {
+      "de": "cliente",
+      "texto": "Pode sim, obrigado!"
+     },
+     {
+      "de": "empresa",
+      "texto": "Horário confirmado com sucesso. Até breve!"
+     }
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Tudo acontece sem conflito e sem duplo agendamento para o meu negócio.",
+    "visual": "apresentador",
+    "cenario_en": "a clean and well lit modern beauty clinic reception, tidy, professional, soft daylight, cinematic",
+    "destaques": [
+     "sem conflito",
+     "sem duplo agendamento"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_sintetizerisada_20261204_145512_2.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_sintetizerisada_20261204_145512_2.png"
+   }
+  ],
+  "legenda": "Fique sem buracos na agenda e recupere horários perdidos com atendimento automático no WhatsApp. Saiba mais no link no perfil. 🗓️✨",
+  "titulo": "Como preencher horários cancelados no WhatsApp",
+  "modelo_roteiro": "antigravity/gemini-3.8-flash-tiered (Argon falhou)",
+  "pauta_id": "dor_cliente_vago_sumiu",
+  "pauta_tipo": "dor",
+  "tempo_roteiro_s": 496,
+  "tentativas_roteiro": 4
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "moana",
+ "efeito_transicao": "glitch",
+ "trilha": "Beyond - Patrick Patrikios.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\sintetizerisada_20261204_144611\\dono_3.mp4",
+ "duracao_s": 25.44,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-04T15:55:09",
+ "variante": "cinco_veo",
+ "cenas_dono_feitas": [
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [
+  2
+ ],
+ "veo_extra_feitos": [
+  "abertura",
+  "cartao"
+ ],
+ "veo_total": 4,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.22,
+   "fala": "O que fazer quando o cliente desmarca em cima da hora?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.22,
+   "fim": 9.35,
+   "fala": "Cliente cancela em cima da hora e deixa um buraco na sua receita.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 2,
+   "ini": 9.35,
+   "fim": 15.64,
+   "fala": "A inteligência artificial reagenda e preenche o horário sozinha, direto no WhatsApp.",
+   "tipo": "veo"
+  },
+  {
+   "n": 3,
+   "ini": 15.64,
+   "fim": 21.45,
+   "fala": "Tudo acontece sem conflito e sem duplo agendamento para o meu negócio.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 21.45,
+   "fim": 25.44,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ]
+}

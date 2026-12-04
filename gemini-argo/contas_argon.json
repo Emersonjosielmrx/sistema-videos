@@ -4,38 +4,35 @@
    "email": "emersonjosiel2029@gmail.com",
    "apelido": "emersonjosiel2029",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-04T16:06",
+   "ultimo_uso": "2026-12-04T19:34",
    "erros_seguidos": 0,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 2716,
+    "ok": 2776,
     "erros": 527,
-    "seg_total": 106339.1
+    "seg_total": 107130.8
    },
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
-   "voltou_em": "2026-12-04T16:06",
+   "voltou_em": "2026-12-04T18:19",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "emersonjosiel2030@gmail.com",
    "apelido": "emersonjosiel2030",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-04T15:51",
+   "ultimo_uso": "2026-12-04T18:36",
    "erros_seguidos": 0,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1707,
+    "ok": 1717,
     "erros": 471,
-    "seg_total": 75724.9
+    "seg_total": 76025.2
    },
-   "voltou_em": "2026-12-04T09:39",
+   "voltou_em": "2026-12-04T18:36",
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
-   "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true,
-   "espera_min": 14,
-   "sem_cota_ate": "2026-12-04T16:13"
+   "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "comoseriasecomia@gmail.com",

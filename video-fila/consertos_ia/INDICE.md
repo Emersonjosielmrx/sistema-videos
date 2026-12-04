@@ -2160,3 +2160,7 @@
 - 2026-12-04 15:41 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: JacquelineVeoCards (0x8007042B, 04 14:28) EVIDÊNCIA: Ac → [20261204_153126_5523.md](20261204_153126_5523.md)
 - 2026-12-04 15:43 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): Jacqu → [20261204_153126_4c35.md](20261204_153126_4c35.md)
 - 2026-12-04 15:44 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: PainelClientes_Coletar (0x8007042B, 04 15:02) EVIDÊNCIA → [20261204_153126_0ff0.md](20261204_153126_0ff0.md)
+- 2026-12-04 16:33 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): Abrir → [20261204_163133_ae6d.md](20261204_163133_ae6d.md)
+- 2026-12-04 16:37 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: PainelExterno (0x1, 04 16:19) EVIDÊNCIA: Achado pela RO → [20261204_163133_2dc6.md](20261204_163133_2dc6.md)
+- 2026-12-04 16:42 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: JacquelineVeoCards (0x1, 04 16:14) EVIDÊNCIA: Achado pe → [20261204_163133_174e.md](20261204_163133_174e.md)
+- 2026-12-04 17:33 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 37 h (limite 30 h) EVIDÊNCIA → [20261204_173126_400f.md](20261204_173126_400f.md)

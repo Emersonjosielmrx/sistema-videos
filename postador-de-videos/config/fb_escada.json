@@ -147,8 +147,7 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ],
-  "viral_desde": "2026-12-04T11:23:57"
+  ]
  },
  "comedia_noturna": {
   "degrau": 2,
@@ -199,8 +198,7 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ],
-  "viral_desde": "2026-12-04T15:26:27"
+  ]
  },
  "inovare_manhwa_br": {
   "bonus_dia": "2026-11-24",
@@ -251,8 +249,7 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ],
-  "viral_desde": "2026-12-04T15:00:52"
+  ]
  },
  "tech_noturno": {
   "degrau": 2,
@@ -308,6 +305,9 @@
   "degrau": 0
  },
  "alucina_ai": {
+  "degrau": 0
+ },
+ "mentoria_ia": {
   "degrau": 0
  }
 }

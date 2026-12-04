@@ -3512,3 +3512,87 @@ Não mexido: `assets\overlays\elemental`, `mascote_mov`, `memes_img`, `_download
   - super_slow_ia_20261117_095909_intro.mp4
   - super_slow_ia_20261117_095909_prop.mp4
   - super_slow_ia_20261117_095909_punch.mp4
+
+## 2026-12-04 17:11 — 403 MB movidos
+
+- **D:\veo\beta\pos_producao\tmp\_montar_final** -> `manhwa-drive:veo_backups/render_tmp` (403 MB) — 80 arquivos:
+  - alienigenas_20261203_190847_final.mp4
+  - alienigenas_20261203_190847_imp.mp4
+  - alienigenas_20261203_190847_intro.mp4
+  - alienigenas_20261203_190847_prop.mp4
+  - alienigenas_20261203_190847_punch.mp4
+  - aulas_ia_20261203_220031_final.mp4
+  - aulas_ia_20261203_220031_imp.mp4
+  - aulas_ia_20261203_220031_intro.mp4
+  - aulas_ia_20261203_220031_prop.mp4
+  - aulas_ia_20261203_220031_punch.mp4
+  - cassetadas_ia_20261203_055609_final.mp4
+  - cassetadas_ia_20261203_055609_imp.mp4
+  - cassetadas_ia_20261203_055609_intro.mp4
+  - cassetadas_ia_20261203_055609_prop.mp4
+  - cassetadas_ia_20261203_055609_punch.mp4
+  - cassetadas_ia_20261203_165919_final.mp4
+  - cassetadas_ia_20261203_165919_imp.mp4
+  - cassetadas_ia_20261203_165919_intro.mp4
+  - cassetadas_ia_20261203_165919_prop.mp4
+  - cassetadas_ia_20261203_165919_punch.mp4
+  - cassetadas_ia_20261203_195656_final.mp4
+  - cassetadas_ia_20261203_195656_imp.mp4
+  - cassetadas_ia_20261203_195656_intro.mp4
+  - cassetadas_ia_20261203_195656_prop.mp4
+  - cassetadas_ia_20261203_195656_punch.mp4
+  - cerebro_digital_20261204_050040_final.mp4
+  - cerebro_digital_20261204_050040_imp.mp4
+  - cerebro_digital_20261204_050040_intro.mp4
+  - cerebro_digital_20261204_050040_prop.mp4
+  - cerebro_digital_20261204_050040_punch.mp4
+  - mitos_vs_verdad_20261203_202738_final.mp4
+  - mitos_vs_verdad_20261203_202738_imp.mp4
+  - mitos_vs_verdad_20261203_202738_intro.mp4
+  - mitos_vs_verdad_20261203_202738_prop.mp4
+  - mitos_vs_verdad_20261203_202738_punch.mp4
+  - mitos_vs_verdad_20261204_051801_final.mp4
+  - mitos_vs_verdad_20261204_051801_imp.mp4
+  - mitos_vs_verdad_20261204_051801_intro.mp4
+  - mitos_vs_verdad_20261204_051801_prop.mp4
+  - mitos_vs_verdad_20261204_051801_punch.mp4
+  - noticias_de_ia_20261204_062338_final.mp4
+  - noticias_de_ia_20261204_062338_imp.mp4
+  - noticias_de_ia_20261204_062338_intro.mp4
+  - noticias_de_ia_20261204_062338_prop.mp4
+  - noticias_de_ia_20261204_062338_punch.mp4
+  - recenas_ia_20261203_104749_final.mp4
+  - recenas_ia_20261203_104749_imp.mp4
+  - recenas_ia_20261203_104749_intro.mp4
+  - recenas_ia_20261203_104749_prop.mp4
+  - recenas_ia_20261203_104749_punch.mp4
+  - recenas_ia_20261203_153747_final.mp4
+  - recenas_ia_20261203_153747_imp.mp4
+  - recenas_ia_20261203_153747_intro.mp4
+  - recenas_ia_20261203_153747_prop.mp4
+  - recenas_ia_20261203_153747_punch.mp4
+  - robos_desastrad_20261202_233723_final.mp4
+  - robos_desastrad_20261202_233723_imp.mp4
+  - robos_desastrad_20261202_233723_intro.mp4
+  - robos_desastrad_20261202_233723_prop.mp4
+  - robos_desastrad_20261202_233723_punch.mp4
+  - segredos_do_oce_20261204_034543_final.mp4
+  - segredos_do_oce_20261204_034543_imp.mp4
+  - segredos_do_oce_20261204_034543_intro.mp4
+  - segredos_do_oce_20261204_034543_prop.mp4
+  - segredos_do_oce_20261204_034543_punch.mp4
+  - super_slow_ia_20261117_151736_final.mp4
+  - super_slow_ia_20261117_151736_imp.mp4
+  - super_slow_ia_20261117_151736_intro.mp4
+  - super_slow_ia_20261117_151736_prop.mp4
+  - super_slow_ia_20261117_151736_punch.mp4
+  - transformacao_20261117_210743_final.mp4
+  - transformacao_20261117_210743_imp.mp4
+  - transformacao_20261117_210743_intro.mp4
+  - transformacao_20261117_210743_prop.mp4
+  - transformacao_20261117_210743_punch.mp4
+  - transformacao_20261203_065531_final.mp4
+  - transformacao_20261203_065531_imp.mp4
+  - transformacao_20261203_065531_intro.mp4
+  - transformacao_20261203_065531_prop.mp4
+  - transformacao_20261203_065531_punch.mp4

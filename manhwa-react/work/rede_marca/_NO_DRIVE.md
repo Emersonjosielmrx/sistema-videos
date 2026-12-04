@@ -204,3 +204,5 @@ Trazer de volta um arquivo: `D:\tools\rclone.exe copyto "<no Drive>" "<esta past
 | 2026-12-03 16:44 | veo_ilusoes_de_otic_20261202_221134__fatochocante.png | 0.0 | `manhwa-drive:videos-backup/manhwa-react/_copias_rede/veo_ilusoes_de_otic_20261202_221134__fatochocante.png` | backup_drive.py |
 | 2026-12-04 11:16 | veo_recordes_mundia_20261203_175637__fatochocante.mp4 | 5.0 | `manhwa-drive:videos-backup/manhwa-react/_copias_rede/veo_recordes_mundia_20261203_175637__fatochocante.mp4` | backup_drive.py |
 | 2026-12-04 11:16 | veo_recordes_mundia_20261203_175637__fatochocante.png | 0.0 | `manhwa-drive:videos-backup/manhwa-react/_copias_rede/veo_recordes_mundia_20261203_175637__fatochocante.png` | backup_drive.py |
+| 2026-12-04 17:17 | veo_ilusoes_de_otic_20261204_042249__fatochocante.mp4 | 7.0 | `manhwa-drive:videos-backup/manhwa-react/_copias_rede/veo_ilusoes_de_otic_20261204_042249__fatochocante.mp4` | backup_drive.py |
+| 2026-12-04 17:17 | veo_ilusoes_de_otic_20261204_042249__fatochocante.png | 0.0 | `manhwa-drive:videos-backup/manhwa-react/_copias_rede/veo_ilusoes_de_otic_20261204_042249__fatochocante.png` | backup_drive.py |

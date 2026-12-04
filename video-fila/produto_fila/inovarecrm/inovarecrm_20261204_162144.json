@@ -1,0 +1,141 @@
+{
+ "conta": "inovarecrm",
+ "produto": "crm_chatwoot",
+ "marca": "Inovare CRM",
+ "titulo": "CRM comercial e suporte na mesma interface com Chatwoot",
+ "legenda": "Vendas e suporte não precisam viver em ferramentas separadas.\nCom um CRM personalizado a partir do Chatwoot e com IA, você reúne atendimento, tickets e histórico de cada cliente em um só lugar. 💼\nConheça a solução no link no perfil.\n\n👉 Chame no direct • link no perfil",
+ "roteiro": {
+  "gancho_tela": "CRM e suporte juntos?",
+  "pergunta_cliente": "Cansado de alternar entre duas telas para atender o mesmo cliente?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Antes eu abria uma ferramenta para vender e outra só para acompanhar o suporte do cliente.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "standing in a modern, tidy, well lit Brazilian small business office",
+    "real_tema": "União entre CRM comercial e helpdesk",
+    "destaques": [
+     "uma ferramenta para vender",
+     "acompanhar o suporte"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261204_162353_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "O CRM Chatwoot IA une o comercial e o helpdesk na mesma tela, usando inteligência artificial para organizar atendimento e tickets.",
+    "visual": "veo",
+    "prompt_en": "a tidy small Brazilian office desk with a professional working on a laptop from a side angle, warm natural light, cinematic, no readable screen text",
+    "cenario_en": "",
+    "real_tema": "União entre CRM comercial e helpdesk",
+    "destaques": [
+     "une o comercial",
+     "na mesma tela"
+    ],
+    "conversa": [
+     {
+      "de": "cliente",
+      "texto": "Oi, fechei o pedido ontem e preciso de ajuda com o acesso."
+     },
+     {
+      "de": "empresa",
+      "texto": "Olá! Já localizei seu histórico comercial aqui e abri um ticket de suporte."
+     },
+     {
+      "de": "cliente",
+      "texto": "Que prático, não precisei explicar tudo de novo."
+     },
+     {
+      "de": "empresa",
+      "texto": "Nosso time já está com seu chamado e acompanha por aqui mesmo."
+     }
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Hoje acompanho vendas, chamados e histórico na mesma interface, sem perder tempo trocando de aba.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "sitting at a clean, tidy, well lit desk in a modern Brazilian office",
+    "real_tema": "União entre CRM comercial e helpdesk",
+    "destaques": [
+     "vendas, chamados e histórico",
+     "na mesma interface"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261204_162353_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261204_162353_1.png"
+   }
+  ],
+  "legenda": "Vendas e suporte não precisam viver em ferramentas separadas.\nCom um CRM personalizado a partir do Chatwoot e com IA, você reúne atendimento, tickets e histórico de cada cliente em um só lugar. 💼\nConheça a solução no link no perfil.",
+  "titulo": "CRM comercial e suporte na mesma interface com Chatwoot",
+  "modelo_roteiro": "gemini-4-argon",
+  "pauta_id": "faq_integracao_helpdesk",
+  "pauta_tipo": "pergunta_frequente",
+  "tempo_roteiro_s": 128,
+  "tentativas_roteiro": 1
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "fatos_desconhecidos",
+ "efeito_transicao": "glitch",
+ "trilha": "calm_chill.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\inovarecrm_20261204_162144\\dono_3.mp4",
+ "duracao_s": 34.98,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-04T16:49:51",
+ "variante": "quatro_veo",
+ "cenas_dono_feitas": [
+  1,
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [
+  2
+ ],
+ "veo_extra_feitos": [
+  "cartao"
+ ],
+ "veo_total": 4,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 5.08,
+   "fala": "Cansado de alternar entre duas telas para atender o mesmo cliente?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 5.08,
+   "fim": 12.45,
+   "fala": "Antes eu abria uma ferramenta para vender e outra só para acompanhar o suporte do cliente.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 12.45,
+   "fim": 23.2,
+   "fala": "O CRM Chatwoot IA une o comercial e o helpdesk na mesma tela, usando inteligência artificial para organizar atendimento e tickets.",
+   "tipo": "veo"
+  },
+  {
+   "n": 3,
+   "ini": 23.2,
+   "fim": 31.04,
+   "fala": "Hoje acompanho vendas, chamados e histórico na mesma interface, sem perder tempo trocando de aba.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 31.04,
+   "fim": 34.98,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ]
+}
