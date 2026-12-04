@@ -91,8 +91,8 @@
   ]
  },
  "bicho_noturno": {
-  "degrau": 2,
-  "mudou_em": "2026-11-30T14:31:01",
+  "degrau": 3,
+  "mudou_em": "2026-12-04T08:30:49",
   "historico": [
    {
     "quando": "2026-11-27T08:30:56",
@@ -101,25 +101,35 @@
    },
    {
     "quando": "2026-11-30T14:31:01",
+    "delta": 1,
+    "motivo": "encheu o teto, sem bloqueio"
+   },
+   {
+    "quando": "2026-12-04T08:30:49",
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
   ]
  },
  "misterios_noturnos": {
-  "degrau": 1,
-  "mudou_em": "2026-11-28T20:01:54",
+  "degrau": 2,
+  "mudou_em": "2026-12-04T08:30:49",
   "historico": [
    {
     "quando": "2026-11-28T20:01:54",
+    "delta": 1,
+    "motivo": "encheu o teto, sem bloqueio"
+   },
+   {
+    "quando": "2026-12-04T08:30:49",
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
   ]
  },
  "inventoreact": {
-  "degrau": 2,
-  "mudou_em": "2026-11-30T14:31:01",
+  "degrau": 3,
+  "mudou_em": "2026-12-04T08:30:49",
   "historico": [
    {
     "quando": "2026-11-27T08:30:56",
@@ -130,8 +140,14 @@
     "quando": "2026-11-30T14:31:01",
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
+   },
+   {
+    "quando": "2026-12-04T08:30:49",
+    "delta": 1,
+    "motivo": "encheu o teto, sem bloqueio"
    }
-  ]
+  ],
+  "viral_desde": "2026-12-04T11:23:57"
  },
  "comedia_noturna": {
   "degrau": 2,
@@ -204,22 +220,32 @@
  },
  "forja_react": {
   "bonus_dia": "2026-11-24",
-  "degrau": 1,
-  "mudou_em": "2026-11-27T08:30:56",
+  "degrau": 2,
+  "mudou_em": "2026-12-04T08:30:49",
   "historico": [
    {
     "quando": "2026-11-27T08:30:56",
+    "delta": 1,
+    "motivo": "encheu o teto, sem bloqueio"
+   },
+   {
+    "quando": "2026-12-04T08:30:49",
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
   ]
  },
  "mundo_que_nao_existe": {
-  "degrau": 1,
-  "mudou_em": "2026-11-30T14:31:01",
+  "degrau": 2,
+  "mudou_em": "2026-12-04T08:30:49",
   "historico": [
    {
     "quando": "2026-11-30T14:31:01",
+    "delta": 1,
+    "motivo": "encheu o teto, sem bloqueio"
+   },
+   {
+    "quando": "2026-12-04T08:30:49",
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
@@ -268,5 +294,17 @@
     "motivo": "encheu o teto, sem bloqueio"
    }
   ]
+ },
+ "manhwa_ind": {
+  "degrau": 0
+ },
+ "jornal_ia": {
+  "degrau": 0
+ },
+ "entrevista_ia": {
+  "degrau": 0
+ },
+ "alucina_ai": {
+  "degrau": 0
  }
 }

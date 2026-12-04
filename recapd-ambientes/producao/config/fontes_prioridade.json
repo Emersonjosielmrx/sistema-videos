@@ -2,30 +2,6 @@
  "_leia": "09/11 dona: 'prioridade aos vídeos que dão mais visualizações, independente do canal' + autorização dos canais novos (8 escolhidos pela dona 09/11 21h30 (lista colada), pesquisa de 09/11, conferida na página). O alimentador (cliente.py alimentar) pega DESTA lista primeiro, do mais visto pro menos, 1 por vez; vídeo já feito/enviado é pulado; lista vazia = só o canal normal. FONTES_PRIORIDADE=0 desliga. tipo: anime | manhwa.",
  "videos": [
   {
-   "id": "0b_cVhZNvDY",
-   "canal": "Stark Recap",
-   "views": 158811,
-   "min": 106,
-   "titulo": "COMPLETED | My Wife Stayed Silent for 3 Years… Until Her Ex Came Back | MANHWA RECAP",
-   "tipo": "manhwa",
-   "canal_destino": "novo_ia_agora_h3n",
-   "tema": "ex_arrependida",
-   "garimpado": "2026-12-04",
-   "parecido": true
-  },
-  {
-   "id": "rJbZukHF7OI",
-   "canal": "Blitz Recap",
-   "views": 171182,
-   "min": 96,
-   "titulo": "He Gets $100 Million Every Day… Then Buys a BMW and Shocks the College Goddess! | Manhwa Recap",
-   "tipo": "manhwa",
-   "canal_destino": "novo_ia_agora_h3n",
-   "tema": "sistema_dinheiro",
-   "garimpado": "2026-12-04",
-   "parecido": true
-  },
-  {
    "id": "CbaMzXxHKWw",
    "canal": "Manhwa Fresh",
    "views": 594577,
@@ -34,18 +10,6 @@
    "tipo": "manhwa",
    "canal_destino": "novo_codigo_inteligente_n7j",
    "tema": "jardineiro_academia",
-   "garimpado": "2026-12-04",
-   "parecido": true
-  },
-  {
-   "id": "JCfu53ndOK0",
-   "canal": "RixioRecaps ",
-   "views": 153735,
-   "min": 81,
-   "titulo": "I Was Reborn Into a Rich Family… But My 7 Sisters Made My Life a Nightmare! 💸 | Manhwa Recap",
-   "tipo": "manhwa",
-   "canal_destino": "novo_codigo_inteligente_n7j",
-   "tema": "renasce_rico_forte",
    "garimpado": "2026-12-04",
    "parecido": true
   },
@@ -142,6 +106,18 @@
    "canal_destino": "novo_codigo_inteligente_n7j",
    "tema": "medieval_tecnologia",
    "garimpado": "2026-11-12",
+   "parecido": true
+  },
+  {
+   "id": "rJbZukHF7OI",
+   "canal": "Blitz Recap",
+   "views": 171182,
+   "min": 96,
+   "titulo": "He Gets $100 Million Every Day… Then Buys a BMW and Shocks the College Goddess! | Manhwa Recap",
+   "tipo": "manhwa",
+   "canal_destino": "novo_ia_agora_h3n",
+   "tema": "sistema_dinheiro",
+   "garimpado": "2026-12-04",
    "parecido": true
   },
   {
@@ -352,6 +328,18 @@
    "canal_destino": "novo_codigo_inteligente_n7j",
    "tema": "loot_box_sistema",
    "garimpado": "2026-11-18",
+   "parecido": true
+  },
+  {
+   "id": "0b_cVhZNvDY",
+   "canal": "Stark Recap",
+   "views": 158811,
+   "min": 106,
+   "titulo": "COMPLETED | My Wife Stayed Silent for 3 Years… Until Her Ex Came Back | MANHWA RECAP",
+   "tipo": "manhwa",
+   "canal_destino": "novo_ia_agora_h3n",
+   "tema": "ex_arrependida",
+   "garimpado": "2026-12-04",
    "parecido": true
   },
   {
@@ -830,6 +818,18 @@
    "garimpado": "2026-11-28"
   },
   {
+   "id": "JCfu53ndOK0",
+   "canal": "RixioRecaps ",
+   "views": 153735,
+   "min": 81,
+   "titulo": "I Was Reborn Into a Rich Family… But My 7 Sisters Made My Life a Nightmare! 💸 | Manhwa Recap",
+   "tipo": "manhwa",
+   "canal_destino": "novo_codigo_inteligente_n7j",
+   "tema": "renasce_rico_forte",
+   "garimpado": "2026-12-04",
+   "parecido": true
+  },
+  {
    "id": "mHfOAgXA3yE",
    "canal": "Tobs Manhwa",
    "views": 1146926,
@@ -1201,6 +1201,24 @@
    "tema": "renasce_rico_forte",
    "garimpado": "2026-11-17",
    "parecido": true
+  },
+  {
+   "id": "iUUPPuPPtQQ",
+   "tipo": "manhwa",
+   "canal": "Manhwa Narrative",
+   "views": 901526,
+   "min": 74,
+   "titulo": "Reborn in a Medieval World He Uses Future Knowledge to Industrialize & Build an Empire Manhwa Recap",
+   "garimpado": "2026-12-04"
+  },
+  {
+   "id": "DZY2iBYcbIw",
+   "tipo": "anime",
+   "canal": "AntiClimsx",
+   "views": 605398,
+   "min": 65,
+   "titulo": "Useless Boy Was Sacrificed For Being The Fire God, Reincarnated As Water Magician | Anime Recap",
+   "garimpado": "2026-12-04"
   },
   {
    "id": "IY4rvSIpjoA",
@@ -1711,6 +1729,42 @@
    "garimpado": "2026-11-28"
   },
   {
+   "id": "xUqMzLPn7VA",
+   "tipo": "manhwa",
+   "canal": "Tobs Manhwa",
+   "views": 720969,
+   "min": 168,
+   "titulo": "When a Genius Awakens a OP-Skill And Min-Maxes All Dungeons! | Manhwa Recap",
+   "garimpado": "2026-12-04"
+  },
+  {
+   "id": "RKd6TEnHg6g",
+   "tipo": "manhwa",
+   "canal": "Manhwa Teller",
+   "views": 581243,
+   "min": 93,
+   "titulo": "He Becomes a Lvl 1 Skeleton with an Infinite Evolution System! - Manhwa Recap",
+   "garimpado": "2026-12-04"
+  },
+  {
+   "id": "W-A7m3HkTxo",
+   "tipo": "manhwa",
+   "canal": "Anime Recap",
+   "views": 328060,
+   "min": 56,
+   "titulo": "Everyone Struggled to Survive the Apocalypse—But I Had Unlimited Supplies!#anime #Manga #animerecap",
+   "garimpado": "2026-12-04"
+  },
+  {
+   "id": "2utOr89stCw",
+   "tipo": "manhwa",
+   "canal": "Tobs Manhwa",
+   "views": 317109,
+   "min": 155,
+   "titulo": "16y/o One-Man-Army Mage Is Back As GENIUS Of a FAILING Kingdom! - Manhwa Recap",
+   "garimpado": "2026-12-04"
+  },
+  {
    "id": "PReloN5HWSI",
    "tipo": "manhwa",
    "canal": "@Manhwa_Fresh",
@@ -1758,60 +1812,6 @@
    "min": 62,
    "titulo": "(6) He got into the Medieval Age - SÉRIE da dona",
    "serie": "medieval"
-  },
-  {
-   "id": "iUUPPuPPtQQ",
-   "tipo": "manhwa",
-   "canal": "Manhwa Narrative",
-   "views": 901526,
-   "min": 74,
-   "titulo": "Reborn in a Medieval World He Uses Future Knowledge to Industrialize & Build an Empire Manhwa Recap",
-   "garimpado": "2026-12-04"
-  },
-  {
-   "id": "xUqMzLPn7VA",
-   "tipo": "manhwa",
-   "canal": "Tobs Manhwa",
-   "views": 720969,
-   "min": 168,
-   "titulo": "When a Genius Awakens a OP-Skill And Min-Maxes All Dungeons! | Manhwa Recap",
-   "garimpado": "2026-12-04"
-  },
-  {
-   "id": "DZY2iBYcbIw",
-   "tipo": "anime",
-   "canal": "AntiClimsx",
-   "views": 605398,
-   "min": 65,
-   "titulo": "Useless Boy Was Sacrificed For Being The Fire God, Reincarnated As Water Magician | Anime Recap",
-   "garimpado": "2026-12-04"
-  },
-  {
-   "id": "RKd6TEnHg6g",
-   "tipo": "manhwa",
-   "canal": "Manhwa Teller",
-   "views": 581243,
-   "min": 93,
-   "titulo": "He Becomes a Lvl 1 Skeleton with an Infinite Evolution System! - Manhwa Recap",
-   "garimpado": "2026-12-04"
-  },
-  {
-   "id": "W-A7m3HkTxo",
-   "tipo": "manhwa",
-   "canal": "Anime Recap",
-   "views": 328060,
-   "min": 56,
-   "titulo": "Everyone Struggled to Survive the Apocalypse—But I Had Unlimited Supplies!#anime #Manga #animerecap",
-   "garimpado": "2026-12-04"
-  },
-  {
-   "id": "2utOr89stCw",
-   "tipo": "manhwa",
-   "canal": "Tobs Manhwa",
-   "views": 317109,
-   "min": 155,
-   "titulo": "16y/o One-Man-Army Mage Is Back As GENIUS Of a FAILING Kingdom! - Manhwa Recap",
-   "garimpado": "2026-12-04"
   }
  ],
  "_leia_medieval": "10/11 dona: a série 'He got into the Medieval Age' interessa a ela — completar o COMEÇO (partes 4, 6, 8 faltavam; 1-2, 3, 5, 7 já postadas) antes de continuação. Avisar com ênfase quando postar. | 13/11 23h dona: \"pode parar de focar no Medieval Age, já temos muitos por hora pra eu ir assistindo; foco nos mais vistos\" -> série foi pro FIM da lista; a (16-17) já está no Kaggle e segue normal.",

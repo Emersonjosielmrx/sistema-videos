@@ -437,7 +437,16 @@ def main():
         # profissional do produto (bin/produto); o Veo de reserva só completa o que ainda sobrar
         try:
             n_emp = sum(1 for v in fila if v.get("projeto") == "empresa")
-            fila[n_emp:n_emp] = produto_fila.itens(nome, resta - n_emp, log)
+            # 04/12 (chat central aprovou, pedido da dona "mais do que dá mais view"): no máximo 1 vídeo de produto por
+            # conta por dia (produto: média <1 view; veo/limpo: ~50). O resto da vaga fica para o Veo limpo de reserva
+            # (reserva_veo.completar logo abaixo). INSTA_PRODUTO_DIA=<n> muda o teto; INSTA_PRODUTO_DIA=-1 desliga.
+            _max_prod = int(os.environ.get("INSTA_PRODUTO_DIA", "1"))
+            _vagas_prod = resta - n_emp
+            if _max_prod >= 0:
+                _ja_prod = sum(1 for _p in posted if _p.get("account") == nome and _p.get("tipo") == "produto"
+                               and str(_p.get("timestamp", "")).startswith(datetime.now().strftime("%Y-%m-%d")))
+                _vagas_prod = max(0, min(_vagas_prod, _max_prod - _ja_prod))
+            fila[n_emp:n_emp] = produto_fila.itens(nome, _vagas_prod, log) if _vagas_prod > 0 else []
         except Exception as e:  # noqa: BLE001
             log(f"  [{nome}] fila de produto: {type(e).__name__}: {str(e)[:160]}")
         if time.time() - t_conta > 60:

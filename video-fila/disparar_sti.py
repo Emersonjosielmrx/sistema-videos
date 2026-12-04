@@ -440,7 +440,7 @@ def _escolher_esportes(pdi, anime_discover, c, ocioso):
     """02/12 (dona: 'faça vídeos de esportes'): enquanto houver < ESPORTES_MIN (10) Shorts Fish de esportes prontos
     (até ESPORTES_ATE, padrão 2026-12-03), prioriza fontes de esportes (futtres/score90) pro Esporte Noturno."""
     alvo_min = int(os.environ.get("ESPORTES_MIN", "10"))
-    ate = os.environ.get("ESPORTES_ATE", "2026-12-03")
+    ate = os.environ.get("ESPORTES_ATE", "2026-12-10")
     if alvo_min <= 0 or (ate and datetime.now().strftime("%Y-%m-%d") > ate):
         return None
     n_esp = _esportes_fish_prontos(pdi)
@@ -456,7 +456,7 @@ def _escolher_esportes(pdi, anime_discover, c, ocioso):
     except (OSError, ValueError, AttributeError, TypeError):
         pass
     fontes = [f for f in (c.get("fontes") or []) if f.get("tipo") == "esportes" and not f.get("pausada")
-              and f.get("nome") in ("futtres", "score90")]
+              ]  # 04/12: todas as fontes de esportes ativas (antes so futtres/score90); peso ordena
     fontes.sort(key=lambda f: -float(f.get("peso", 1) or 1))
     for f in fontes:
         try:

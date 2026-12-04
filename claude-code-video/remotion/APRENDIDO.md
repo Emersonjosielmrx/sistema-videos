@@ -1,15 +1,15 @@
-# Regras aprendidas (atualizado 04/12 04:46, depois de msenergycap_20261204_004321)
+# Regras aprendidas (atualizado 04/12 11:51, depois de advance_novoestrela_20261204_050129)
 1. Restrinja 100% do conteudo visual e textual aos fatos autorizados no briefing: proiba inventar porcentagens, precos, condicoes, garantias ou beneficios ausentes da narracao.
-2. Respeite rigorosamente a Safe Zone (1080x1920) mantendo margem de seguranca de pelo menos 120 px nas bordas superior e inferior (y entre 120 e 1800) e minima de 60 px nas laterais (x=60 a 1020).
-3. Adote piso tipografico inegociavel de >= 32 px para absolutamente todo texto (inclusive @handles, subtitulos, textos auxiliares de CTA e badges), >= 34 px em cards e >= 48 px em titulos.
+2. Respeite rigorosamente a Safe Zone mantendo margem de seguranca de pelo menos 150 px a 180 px nas bordas superior e inferior (y entre 150 e 1580) e minima de 60 px nas laterais, garantindo que nenhum titulo, gancho visual ou elemento inicial colida com a interface nativa do Instagram.
+3. Adote piso tipografico inegociavel de >= 32 px para absolutamente todo texto (inclusive @handles, subtitulos, textos auxiliares de CTA e badges), >= 34 px em cards e >= 48 px em titulos, proibindo textos densos ou multiplos pontos em tamanho reduzido.
 4. Assegure contraste >= 4.5:1 em todo texto, subtitulo, card e @handle desde o frame 0.0s: proiba texto escuro sobre fundo escuro, texto claro em fundo claro e caixas com opacidade inferior a 85%.
 5. Estruture textos cineticos e cards de destaque em unidades sintaticas e pensamentos completos da fala, proibindo quebras artificiais, fracionamentos confusos ou divergencias entre o texto exibido e o audio.
 6. Prenda a atencao nos primeiros 2.0s com gancho visual vivo combinando camera em movimento dinamico (zoom/pan >= 5%), elementos contextuais e apresentador ativo, proibindo planos parados por > 1.5s ou quebras truncadas no inicio.
 7. Garanta movimento continuo e ativo >= 4.0% de mudanca visual em 100% do video com camera dinamica (zoom/pan 1.05 a 1.15) e microanimacoes/entradas fluidas a cada 1.0s a 1.5s em todos os cards e elementos graficos.
 8. Construa mockups e elementos de tela com motion design organico (rotacao 3D sutil 3° a 8°, zoom continuo 1.05 a 1.12 e scroll interno) e renove-os ativamente a cada 1.0s a 1.5s.
-9. Renove completamente a composicao visual, as imagens e o layout a cada corte ou transicao de narração: proiba herdar fundos estaticos, reutilizar a mesma foto consecutivamente ou manter o apresentador rigido na mesma pose.
+9. Renove completamente a composicao visual, as imagens e o layout a cada corte ou transicao de narração, proibindo fundos totalmente pretos ou transicoes secas entre quadros, e nunca reutilize a mesma foto consecutivamente.
 10. Alinhe 100% dos recursos visuais (b-rolls, equipamentos, mockups e cards) ao assunto especifico da fala do momento: proiba exibir imagens tecnicas ou instalacao durante falas comerciais e evite conflito visual com o apresentador.
-11. Construa o cartao final nos ultimos 2.0s a 3.0s como foco exclusivo da tela com movimento ativo (> 5%): encerre a legenda antes do CTA, elimine apresentador concorrendo e exiba @handle legivel (>= 32 px).
+11. Construa o cartao final e o CTA nos ultimos segundos como foco exclusivo e limpo da tela com movimento ativo (> 5%): elimine poluição visual gerada por elementos informativos concorrentes, encerre a legenda antes e exiba @handle legivel (>= 32 px).
 12. Posicione a legenda karaoke centralizada estritamente na faixa y=1320 a y=1580 (base nunca acima de y=1580) sobre box opaco (>= 85%), mantendo respiro >= 40 px de cards e encerrando-a antes do cartao final.
 13. Transcreva rigorosamente 100% das palavras faladas mantendo sempre 1 palavra em destaque colorido ativo ate o ultimo quadro da fala: proiba pular termos, criar palavras isoladas incorretas ou deixar legendas congeladas sem palavra ativa.
 14. Distribua a legenda em blocos harmonicos de 2 a 4 palavras por linha: proiba palavras orfas, preposicoes/artigos/conjuncoes isolados ('DE', 'E', 'COM', 'PARA') e mantenha marcas e verbos do CTA indivisiveis.

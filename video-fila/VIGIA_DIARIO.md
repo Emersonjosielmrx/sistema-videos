@@ -874,3 +874,13 @@ et::ERR_TIMED_OUT / ERR_TUNNEL_CONNECTION_FAILED), enquanto o postador geral con
 - Causa provável: Limite de cota diária / controle padrão de contas verificadas e oscilação transitória de proxy Webshare.
 - CONSERTO PROPOSTO: Nenhum necessário no código; aguardar renovação de cota e verificação de contas.
 - Estado: NADA A FAZER
+## 20261204_1135 � status da VPS ileg�vel e falhas pontuais de proxy
+- Motivo / O que achei (trecho de log): anime_health_monitor.log relata oscila��o moment�nea de conex�o (URLError / ConnectionError / ProxyError no groq) e falha moment�nea de resposta do worker PC2, com retomada autom�tica e postagens operando normalmente.
+- Causa prov�vel: Oscila��o tempor�ria de rede ou lentid�o pontual no acesso � VPS / proxy webshare.
+- CONSERTO PROPOSTO: nenhum (falha transiente resolvida automaticamente pelos mecanismos de retry e rotina de monitoramento).
+- Estado: NADA A FAZER
+## 20261204_1155 � Alerta de espa�o em disco D: (7.40 GB livres) e aviso de proxy do Groq no parceiro
+- Motivo / O que achei: Unidade D: com 7.40 GB livres (abaixo do limite de 8 GB), e log de parceiro_postar.log indicando aviso tempor�rio de proxy Webshare/Groq (ProxyError) com teste agendado.
+- Causa prov�vel: Uso normal de m�dias e workspaces no disco D:, e instabilidade intermitente na rota de proxy do Groq.
+- CONSERTO PROPOSTO: Nenhum (Modo s� aviso ativo; espa�o em disco e rotina de proxy possuem tratamento/retentativa autom�tica no sistema).
+- Estado: NADA A FAZER
