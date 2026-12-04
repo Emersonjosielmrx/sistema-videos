@@ -1,40 +1,35 @@
-# Vigilância 24 h — 2026-12-03T19:51:25
+# Vigilância 24 h — 2026-12-04T07:51:32
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (17)
-- facebook: mesmo erro 10x em 6 h
-- facebook: mesmo erro 6x em 6 h
-- facebook: mesmo erro 6x em 6 h
-- Longos no YouTube: sem sucesso há 71 h (limite 36 h)
+## Alarmes desta volta (20)
+- tarefa ClaudeCodeVideo terminou com erro 1
+- instagram: 0 posts até 07:50, normal ~8
+- Longos no YouTube: sem sucesso há 83 h (limite 36 h)
+- Instagram (contas de vídeo): sem sucesso há 9999 h (limite 14 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
-- celulares: mesmo erro 16x em 6 h
-- celulares: mesmo erro 14x em 6 h
+- celulares: mesmo erro 6x em 6 h
 - celulares: 6 vídeos esperando conferência da troca da @
-- celulares: 2 celulares fora do adb
-- [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 03 06:10)
-- [ronda] TAREFAS COM ERRO: ColetarViewsLongos (0x41306, 03 19:11)
-- [ronda] TAREFAS COM ERRO: ShortsNoASUSX (0x1, 03 19:16)
+- celulares: 4 celulares fora do adb
+- [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 04 06:10)
+- [ronda] TAREFAS COM ERRO: ClaudeChrome1995 (0x1, 03 18:13)
+- [ronda] TAREFAS COM ERRO: DriveChaveConferir (0x1, 04 06:54)
+- [ronda] TAREFAS COM ERRO: DriveChaveRenovar (0x1, 04 04:20)
+- [ronda] TAREFAS COM ERRO: ParceiroRvcHibrido (0x1, 04 07:05)
+- [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 04 01:30)
+- [ronda] TAREFAS COM ERRO: SalvarGithub (0x1, 04 04:00)
 - [ronda] PRODUCAO DE VIDEO: !! anuncios sem nenhum mp4
 - [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 - [ronda] asusx: !! servicos falhos: bluetooth.service systemd-coredump@0-3015264-0.service testes-mint.service
 - [ronda] hp: !! servicos falhos: systemd-coredump@6-1643212-0.service
 
 ## Casos abertos (102)
-- [revisar] [ronda] TAREFAS COM ERRO: DriveChaveRenovar (0x1, 26 04:20) (gemini-4-argon)
-- [consertar] [ronda] TAREFAS COM ERRO: ColetarViewsLongos (0x41306, 26 13:11) (gemini-4-argon)
-- [consertar] [ronda] TAREFAS COM ERRO: VigiaVideos (0x1, 26 13:15) (gemini-4-argon)
-- [consertar] [ronda] PRODUCAO DE VIDEO: !! QUARENTENA EM USO (voltar com quarentena.py --voltar): D:\trader_binance\trader_binance\deploy\exportar_historico.py (gemini-4-argon)
-- [consertar] Shorts no PC2: sem sucesso há 24 h (limite 24 h) (gemini-4-argon)
-- [consertar] [ronda] TAREFAS COM ERRO: ComentariosProducao (0x8007042B, 26 16:52) (gemini-4-argon)
-- [consertar] [ronda] TAREFAS COM ERRO: DriveChaveConferir (0x41306, 26 17:54) (gemini-4-argon)
-- [consertar] [ronda] TAREFAS COM ERRO: ManhwaReact-Rede (0x8007042B, 26 17:17) (gemini-4-argon)
 - [consertar] [ronda] TAREFAS COM ERRO: MSEnergy_PostarInsta (0x1, 26 16:40) (gemini-4-argon)
 - [consertar] [ronda] TAREFAS COM ERRO: SalvarGithub (0xFFFFFFFF, 26 16:00) (gemini-4-argon)
 - [consertar] [ronda] TAREFAS COM ERRO: Solares_Estoque (0x8007042B, 26 17:16) (gemini-4-argon)
-- [consertar] [ronda] TAREFAS COM ERRO: UsoMaquinas (0x41306, 26 18:05) (-)
-- [consertar] [ronda] TAREFAS COM ERRO: Veo_Limpeza_Drive (0x8007042B, 26 17:10) (-)
+- [consertar] [ronda] TAREFAS COM ERRO: UsoMaquinas (0x41306, 26 18:05) (gemini-4-argon)
+- [consertar] [ronda] TAREFAS COM ERRO: Veo_Limpeza_Drive (0x8007042B, 26 17:10) (gemini-4-argon)
 - [consertar] [ronda] TAREFAS COM ERRO: ClinePonte (0x1, 26 18:15) (-)
 - [consertar] [ronda] TAREFAS COM ERRO: HipercoolPC2 (0x1, 26 19:18) (-)
 - [consertar] [ronda] TAREFAS COM ERRO: HipercoolPostagem (0x1, 26 20:06) (-)
@@ -124,26 +119,34 @@
 - [consertar] [ronda] TAREFAS COM ERRO: ClaudeChrome1995 (0x1, 03 14:13) (-)
 - [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: ClaudeLogin1995 (-)
 - [consertar] [ronda] asusx: !! servicos falhos: bluetooth.service systemd-coredump@0-3015264-0.service testes-mint.service (-)
+- [consertar] canal fatochocante com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
+- [consertar] Facebook Inovare Manhwa Hindi: 0 Reels hoje (-)
+- [consertar] tarefa ClaudeCodeVideo terminou com erro 1 (-)
+- [consertar] [ronda] TAREFAS COM ERRO: BackupDriveVideos (0x1, 04 00:40) (-)
+- [consertar] [ronda] TAREFAS COM ERRO: DriveChaveConferir (0x1, 04 01:54) (-)
+- [consertar] [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 04 01:30) (-)
+- [consertar] facebook: mesmo erro 6x em 6 h (-)
+- [consertar] [ronda] TAREFAS COM ERRO: DriveChaveRenovar (0x1, 04 04:20) (-)
 
 ## Últimos fechados
-- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: JacquelineVozParcial — - / -
-- [falso] facebook: mesmo erro 6x em 6 h — - / -
-- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: JacquelineVozUmaVez — - / -
-- [falso] instagram: 0 posts até 11:00, normal ~8 — - / -
-- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: ClaudeAbrirFB1995 — - / -
-- [falso] [ronda] TAREFAS COM ERRO: ClaudeLogin1995Casa (0x1, 03 13:49) — - / -
-- [falso] [ronda] TAREFAS COM ERRO: PainelExterno (0x1, 03 14:19) — - / -
-- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): ClaudeChrome1995 — - / -
-- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): ClaudeLogin1995Casa — - / -
-- [falso] tarefa MSEnergy_PostarInsta SUMIU — - / -
-- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): ClaudeTesteEntrar — - / -
 - [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): GarimpoTrends_03dez — - / -
 - [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: ClaudeLogin1995Casa — - / -
 - [falso] facebook: mesmo erro 6x em 6 h — - / -
 - [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: ClaudeTesteEntrar — - / -
+- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): JacquelineVozFinal — - / -
+- [falso] facebook: mesmo erro 6x em 6 h — - / -
+- [dona] [ronda] PRODUCAO DE VIDEO: !! QUARENTENA EM USO (voltar com quarentena.py --voltar): D:\trader_binance\trader_binance\deploy\exportar_historico.py — gemini-4-argon / -
+- [dona] Shorts no PC2: sem sucesso há 24 h (limite 24 h) — gemini-4-argon / -
+- [dona] [ronda] TAREFAS COM ERRO: ComentariosProducao (0x8007042B, 26 16:52) — gemini-4-argon / -
+- [dona] [ronda] TAREFAS COM ERRO: DriveChaveConferir (0x41306, 26 17:54) — gemini-4-argon / -
+- [dona] [ronda] TAREFAS COM ERRO: ManhwaReact-Rede (0x8007042B, 26 17:17) — gemini-4-argon / -
+- [falso] TikTok: sem sucesso há 9999 h (limite 8 h) — - / -
+- [falso] [ronda] TAREFAS COM ERRO: VigiaVideos (0x1, 04 00:15) — - / -
+- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): RefazHibrido_03dez — - / -
+- [falso] instagram: 0 posts até 05:00, normal ~6 — - / -
 
 ## Placar dos consertadores
-- **gemini-4-argon**: 64 casos, nota 5% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/24 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/2 (voltou 0), sem-sucesso-longos: 0/2 (voltou 0), sem-sucesso-msenergy: 0/3 (voltou 0), postagem-celulares: 0/3 (voltou 0), ronda-tarefa: 0/14 (voltou 0), ronda-producao-de-video: 0/2 (voltou 0), sem-sucesso-cortes: 0/2 (voltou 0)
+- **gemini-4-argon**: 76 casos, nota 4% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/24 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/2 (voltou 0), sem-sucesso-longos: 0/2 (voltou 0), sem-sucesso-msenergy: 0/3 (voltou 0), postagem-celulares: 0/3 (voltou 0), ronda-tarefa: 0/24 (voltou 0), ronda-producao-de-video: 0/3 (voltou 0), sem-sucesso-cortes: 0/3 (voltou 0)
 - **gemini/gemini-4-hydrogen**: 1 casos, nota 0% — postagem-tiktok: 0/1 (voltou 0)
 - **cw/claude-sonnet-5-5**: 32 casos, nota 6% — capa-longo: 2/27 (voltou 0), postagem-tiktok: 0/1 (voltou 0), qualidade-longo: 0/4 (voltou 0)
 - **kr/claude-sonnet-4.5**: 2 casos, nota 100% — capa-longo: 1/1 (voltou 0), solar-montagem: 1/1 (voltou 0)

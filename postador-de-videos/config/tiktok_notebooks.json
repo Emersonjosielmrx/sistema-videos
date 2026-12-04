@@ -702,11 +702,11 @@
     },
     "asusx": {
       "resultado": "codigo_noite",
-      "t": 1796316527.1851296
+      "t": 1796339364.0687792
     },
     "itau": {
       "resultado": "codigo_noite",
-      "t": 1796317424.825939
+      "t": 1796340278.657741
     }
   },
   "en1653964": {
@@ -1244,11 +1244,11 @@
     },
     "asusx": {
       "resultado": "nao_logou",
-      "t": 1796318325.1849117
+      "t": 1796341218.6647599
     },
     "itau": {
-      "resultado": "nao_logou",
-      "t": 1796318502.829775
+      "resultado": "codigo_noite",
+      "t": 1796342267.4002244
     }
   },
   "revolutionemerson3": {

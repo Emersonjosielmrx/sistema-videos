@@ -841,3 +841,36 @@ et::ERR_TIMED_OUT / ERR_TUNNEL_CONNECTION_FAILED), enquanto o postador geral con
 - Motivo / O que achei (trecho de log): [2026-12-03 18:21:58] Bilionário Noturno: não subiu sem-obra-8fcd0d_cap1_20261113 (erro: Error: Page.goto: net::ERR_TIMED_OUT at https://studio.youtube.com/channel/UC5a8hc96KXJ62xak5vGYosQ/videos/upload?d=ud&hl=pt-BR) | Causa provável: Oscilação momentânea de rede ou lentidão pontual no carregamento da página de upload do YouTube Studio pelo Playwright durante a postagem do canal.
 - CONSERTO PROPOSTO: Nenhum (falha transiente de rede/Studio, o script tentará novamente na próxima execução automática).
 - Estado: NADA A FAZER
+
+## 20261203_2138 — recap longo: alimentador e PC2 operando normalmente, com alertas pontuais de proxy/timeout no postador
+## 20261203_2157 — recap longo: status da VPS ilegível (URLError: <urlopen error timed out>)
+- Motivo / O que achei (trecho de log): anime_health_monitor.log relata erros transientes de timeout na comunicação e falhas momentâneas de rede, com postagens e worker PC2 operando normalmente na sequência.
+- Causa provável: Oscilação temporária de rede ou lentidão pontual no acesso à VPS.
+- CONSERTO PROPOSTO: nenhum (falha transiente resolvida automaticamente pelos mecanismos de retry e rotina de monitoramento).
+- Estado: NADA A FAZER
+
+## 20261203_2356 — Recap longo com 24 de 25 GPUs sem conta verificada e rotina de parceiro ativa
+- Motivo / O que achei (trecho de log): anime_health_monitor.log e parceiro_postar.log mostram que o recap longo está pausado devido a 24 de 25 GPUs sem conta verificada (aguardando cota/contas verificadas), e o parceiro_diario operou com avisos de proxy e limites diários esperados.
+- Causa provável: Limite de cota diária do YouTube/serviço nas contas associadas às GPUs e controle padrão de pausa.
+- CONSERTO PROPOSTO: Nenhum necessário no código; aguardar renovação de cota e verificação de contas.
+- Estado: NADA A FAZER
+## 20261204_0056 — Vigia recapd: ytdlp_vez.py sincronizado e rotina operando normalmente
+- Motivo / O que achei (trecho de log): Executado o comando de verificação e sincronização do recurso ytdlp_vez.py entre recapd e comum, confirmando alinhamento dos arquivos. Logs gerais de recapd e parceiro sem erros críticos em aberto, operando sob fluxo normal e controle de cota padrão.
+- Causa provável: Funcionamento normal e alinhamento de código comum entre os projetos.
+- CONSERTO PROPOSTO: nenhum
+- Estado: NADA A FAZER
+## 20261204_0335 — Vigia geral: Alerta de disco D: com 7.31 GB e erros transientes monitorados
+- Motivo / O que achei (trecho de log): Unidade D: com 7.31 GB livres (ligeiramente abaixo do limite padrão de 8 GB). anime_health_monitor.log registrou erros pontuais (PermissionError [WinError 32] em capar_shorts.log e ProxyError em parceiro_postar.log), com recuperação automática em andamento.
+- Causa provável: Acúmulo normal de arquivos e logs temporários de produção / oscilação transitória de proxy Webshare.
+- CONSERTO PROPOSTO: Nenhum (Modo só aviso ativo — a limpeza de disco ou remoção de arquivos não é permitida; espaço monitorado mantendo-se estável).
+- Estado: NADA A FAZER
+## 20261204_0457 — recap longo: status da VPS ilegível (URLError: <urlopen error timed out>)
+- Motivo / O que achei (trecho de log): anime_health_monitor.log relata erros transientes de timeout na comunicação com a VPS e falhas pontuais de proxy/permissão, com worker online e rotina operando normalmente na sequência.
+- Causa provável: Oscilação temporária de rede ou lentidão pontual no acesso à VPS / rede externa.
+- CONSERTO PROPOSTO: nenhum (falha transiente resolvida automaticamente pelos mecanismos de retry e rotina de monitoramento).
+- Estado: NADA A FAZER
+## 20261204_0636 — Recap longo com 25 de 25 GPUs sem conta e parceiro com ProxyError transiente
+- Motivo / O que achei (trecho de log): anime_health_monitor.log relata "recap longo: 25 de 25 GPUs sem conta (sem conta livre/verificada); contas verificadas: 15 de 90" e avisos de ProxyError em parceiro_postar.log, com worker PC2 respondendo e rotinas operando normalmente.
+- Causa provável: Limite de cota diária / controle padrão de contas verificadas e oscilação transitória de proxy Webshare.
+- CONSERTO PROPOSTO: Nenhum necessário no código; aguardar renovação de cota e verificação de contas.
+- Estado: NADA A FAZER

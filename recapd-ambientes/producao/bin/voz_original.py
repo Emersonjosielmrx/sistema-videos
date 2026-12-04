@@ -275,9 +275,12 @@ def montar_base(video, memes, pasta):
         nonlocal enc
         if saida.exists() and saida.stat().st_size > 1000:
             return
-        pre = (["-ss", f"{ini:.3f}", "-to", f"{fim_:.3f}"] if ini is not None else [])
+        # 03/12: "-ss -to" ANTES do -i deixava o VÍDEO mais longo que o áudio (60 s -> 79 s; a base do longo de 37 min
+        # saiu com 75 min). -ss antes do -i (rápido) e a DURAÇÃO com -t depois do -i (exato).
+        pre = (["-ss", f"{ini:.3f}"] if ini is not None else [])
+        pos = (["-t", f"{fim_ - ini:.3f}"] if ini is not None else [])
         for _ in range(2):
-            cmd = ["ffmpeg", "-y", "-v", "error", *pre, "-i", str(entrada), "-filter_complex", f"[0:v]{vf}[v]",
+            cmd = ["ffmpeg", "-y", "-v", "error", *pre, "-i", str(entrada), *pos, "-filter_complex", f"[0:v]{vf}[v]",
                    "-map", "[v]", "-map", "0:a:0", *enc, "-g", "60", *comum, str(saida)]
             r = subprocess.run(cmd, capture_output=True, text=True, timeout=3 * 3600)
             if r.returncode == 0 and saida.exists():

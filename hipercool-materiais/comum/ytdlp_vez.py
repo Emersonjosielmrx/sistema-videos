@@ -113,7 +113,7 @@ def proxy_url():
     sem o IP pago rnprmtfo - cadeado: pago e so do Kaggle). YTDLP_GITHUB_PRIMEIRO=0 volta a ordem antiga."""
     # 28/11 dona ("ponha todas pra trabalhar ao maximo"): GitHub primeiro derrubou 47/47 downloads do PC2 (12 h sem
     # Short). Padrao agora = Webshare GRATIS primeiro, GitHub de reserva. YTDLP_GITHUB_PRIMEIRO=1 volta.
-    if os.environ.get("YTDLP_GITHUB_PRIMEIRO", "0") != "0":
+    if os.environ.get("YTDLP_GITHUB_PRIMEIRO", "1") != "0":  # 04/12 dona: os ~100 IPs grátis primeiro (Webshare 69/87 sem banda; teste: grátis 2/4 x Webshare 0/4). Só consulta pequena passa aqui.
         px_gratis = _gratis_url()
         if px_gratis:
             return px_gratis

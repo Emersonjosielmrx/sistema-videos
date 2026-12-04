@@ -1,66 +1,55 @@
 # Fontes NOVAS de esportes e pesca para a dona autorizar
 
-Garimpo de 03/12 03:24 (chat central, noite): busca no YouTube por termos dos 2 nichos que mais
+Garimpo de 04/12 00:03 (chat central, noite): busca no YouTube por termos dos 2 nichos que mais
 rendem nos nossos canais (esportes mediana 1.048 views, pesca 1.000). Ordenado pela soma de views dos Shorts achados do
 canal. 'rosto?' = título/nome sugere pessoa aparecendo (conferir antes). NADA foi adicionado ao parceiro.json:
 precisa da autorização da dona (regra 12/11). Para autorizar: dizer ao chat quais entram.
 
-## esportes (25)
+## esportes (20)
 
 | Canal | Shorts achados | Soma views | Melhor Short | rosto? |
 |---|---:|---:|---|---|
-| [SportsHD](https://www.youtube.com/channel/UCU6JLYuerEUb7VrDd4zLihg) | 3 | 30,346,801 | [+25 CHEEKY and Smart Plays In Football History](https://www.youtube.com/watch?v=1WsJpQnV68E) (18,378,607) |  |
-| [SKILLER](https://www.youtube.com/channel/UCFz1irDsvD3_8H-hzk-Fytg) | 1 | 19,997,300 | [100+ CRAZY HUMILIATING SKILLS IN FOOTBALL! #4](https://www.youtube.com/watch?v=o-ENxJD-SdA) (19,997,300) |  |
-| [Futebol Nacional](https://www.youtube.com/channel/UCRpuxdZGkUpiqPfsrqe1xoQ) | 10 | 10,809,475 | [Most HUMILIANTING Skills in Football](https://www.youtube.com/watch?v=C8HUbFKkeRc) (3,292,548) | sim |
-| [JMFootball ](https://www.youtube.com/channel/UC_7VLH9fj6SYFR5zKbpE9TA) | 3 | 7,776,543 | [Ronaldo Fenômeno | Dribles Jamais Visto no Futebol | HD](https://www.youtube.com/watch?v=c7fRpMgzzGc) (2,698,228) |  |
-| [NecbY Football](https://www.youtube.com/channel/UCzm99bvx3Lv02AsgXBHQrag) | 2 | 7,102,033 | [Lamine Yamal - Top 10 Goals](https://www.youtube.com/watch?v=FY8ASN1VV-8) (4,044,282) |  |
-| [TNT Sports Brasil](https://www.youtube.com/channel/UCs-6sCz2LJm1PrWQN4ErsPw) | 4 | 5,184,359 | [MERECIAM SER EXPULSOS! VEJA ALGUMAS DAS FALTAS MAIS FORTES DA CHAMPION](https://www.youtube.com/watch?v=q_fupSxvCh4) (3,630,318) |  |
-| [FUT MIL GRAU](https://www.youtube.com/channel/UCB04J5gKUWHqXdNO9vQosPQ) | 1 | 4,304,763 | [MOMENTOS RAROS E ENGRAÇADOS DO FUTEBOL FEMININO #1](https://www.youtube.com/watch?v=_j5zR9FmzCc) (4,304,763) |  |
-| [Goleiro De Capacete](https://www.youtube.com/channel/UCxnsgtkUiHxeHM2z2mMlGiA) | 2 | 3,360,883 | [RECREATING THE HARDEST GOALKEEPER SAVES IN FOOTBALL!](https://www.youtube.com/watch?v=mv71VXeN8Lc) (2,204,163) | sim |
-| [nfdtm](https://www.youtube.com/channel/UC9fpupvlwJ00h9ClPklDL5w) | 1 | 3,332,786 | [Os lances mais engraçados do futebol](https://www.youtube.com/watch?v=-hdfiTQR8Go) (3,332,786) |  |
-| [Josfran da Mota Thomaz](https://www.youtube.com/channel/UCd2yI6zqnCZGW1IkgkEwF3w) | 1 | 3,294,868 | [O Gol mais bonito da história do Futebol!](https://www.youtube.com/watch?v=sKPNz726xNw) (3,294,868) |  |
-| [Lorenzo F7](https://www.youtube.com/channel/UC7oiSNQLq7o-NpYP-SEY_NQ) | 5 | 2,614,147 | [The Art of Dribbling 2026 ᴴᴰ](https://www.youtube.com/watch?v=m-orzhNCs-o) (1,209,123) |  |
-| [Maestria Esportes](https://www.youtube.com/channel/UCL3oY4Ch7gLBnJcjQF_h4GA) | 2 | 2,473,350 | [Ronaldo Phenomenon Legendary Skills](https://www.youtube.com/watch?v=Tn9SYAMf-ns) (2,001,998) | sim |
-| [Magic of Football ᴴᴰ](https://www.youtube.com/channel/UCgG3I-BtqXDfLu4Yp_67Isg) | 3 | 2,461,181 | [1000 SUPER SAVES BY WORLD CLASS GOALKEEPERS](https://www.youtube.com/watch?v=4pcWZSBWaw0) (1,022,588) |  |
-| [Andromeda Memes](https://www.youtube.com/channel/UCoY7eY40PxWbAFZeLnGRlaQ) | 1 | 2,333,862 | [Tente não Rir - Nível HARD / Antero e Amigão - Top 10 momentos engraça](https://www.youtube.com/watch?v=sPmRz_ZPbP8) (2,333,862) | sim |
-| [Memórias da Seleção Brasileira](https://www.youtube.com/channel/UCYX8_K7NpL4DmrzpuKot2-w) | 1 | 2,239,640 | [Incrível gol de Roberto Carlos pela Seleção](https://www.youtube.com/watch?v=ItZwYNWUONw) (2,239,640) |  |
-| [WAGNER VIEIRA](https://www.youtube.com/channel/UCYvdK0Qe8VhUA-DsoHF5jYg) | 1 | 1,169,766 | [Rene Higuita - defesa histórica](https://www.youtube.com/watch?v=gsB8El3z0OE) (1,169,766) |  |
-| [Victorando fut](https://www.youtube.com/channel/UCIEMKIFNTB8wcVgApSfuDSQ) | 1 | 1,074,052 | [17 Defesas IMPOSSÍVEIS que Mudaram a HISTÓRIA do FUTEBOL ...](https://www.youtube.com/watch?v=Ck7Jf1_kKPk) (1,074,052) |  |
-| [Yo Amo El Fútbol](https://www.youtube.com/channel/UCVtSqTs5yyNySSVP5S5869w) | 1 | 991,592 | [Most Humiliating Skills](https://www.youtube.com/watch?v=WH7BNwLEOXE) (991,592) |  |
-| [Tempo de futebol](https://www.youtube.com/channel/UCYzaCHvXyXkvaTS75avmipA) | 3 | 957,110 | [WHEN THE UNBELIEVABLE HAPPENS: THE MOMENTS THAT TOOK EVERYONE BY SURPR](https://www.youtube.com/watch?v=qU7cXAtdOmM) (554,709) |  |
-| [ReezyIV](https://www.youtube.com/channel/UCXfhyW0f163x1FAT7D9-TRg) | 1 | 796,009 | [Gol De Neymar Que Ganhou o Premio Puskas 2011 - Santos FC x Flamengo C](https://www.youtube.com/watch?v=moKF34zcSsI) (796,009) | sim |
-| [RLRM9HD](https://www.youtube.com/channel/UCx9EmOVzXVFViNl5klwrrGg) | 1 | 741,327 | [BEST FOOTBALL EDITS - FAILS, GOALS & SKILLS (#43) Football TikTok Comp](https://www.youtube.com/watch?v=Ij04KaNyUGI) (741,327) |  |
-| [Futebol 24 Horas Muito Mais ](https://www.youtube.com/channel/UC_OvvTIFvYDZ9dZD9pXiKwA) | 3 | 676,819 | [GOLS DE GOLEIROS INESQUECÍVEIS](https://www.youtube.com/watch?v=aTUbIzDFYPA) (348,243) |  |
-| [DN Sports](https://www.youtube.com/channel/UCfHSo2aFJlqEufPW_jC7Pwg) | 1 | 563,111 | [Os Dribles Mais Humilhantes da História do Futebol](https://www.youtube.com/watch?v=jZfZhfl1hqM) (563,111) |  |
-| [Black RJ - Futebol BR](https://www.youtube.com/channel/UC806iW96tgR1L4M3UgNbY6Q) | 2 | 185,689 | [Dener: When Dribbling Was More Important Than Scoring 🎩⚽](https://www.youtube.com/watch?v=gGyyUyJOmyE) (166,164) |  |
-| [UOL Esporte](https://www.youtube.com/channel/UC3KHYFWeB0WimMBfm3NEahQ) | 2 | 76,215 | [INACREDITÁVEL! SANABRIA, DO INTER, IMPEDE GOL DO PRÓPRIO TIME CONTRA O](https://www.youtube.com/watch?v=jB3kAQBhuW4) (51,976) |  |
+| [Real Madrid Albania](https://www.youtube.com/channel/UC67uywJ2PNhw6yf6bx6PzmQ) | 1 | 81,551,864 | [10 Times HULK Proves That He's Not A Human HD](https://www.youtube.com/watch?v=HYZzzAlV19w) (81,551,864) | sim |
+| [Maestria Esportes](https://www.youtube.com/channel/UCL3oY4Ch7gLBnJcjQF_h4GA) | 2 | 27,913,206 | [9 Times Roberto Carlos SHOCKED the WORLD!](https://www.youtube.com/watch?v=nN0imPq_8u0) (25,911,053) | sim |
+| [Futebol Nacional](https://www.youtube.com/channel/UCRpuxdZGkUpiqPfsrqe1xoQ) | 11 | 11,705,173 | [Most HUMILIANTING Skills in Football](https://www.youtube.com/watch?v=C8HUbFKkeRc) (3,293,426) | sim |
+| [MNcompsJR2](https://www.youtube.com/channel/UCLvJkCj_8SwxznfICwTM04w) | 1 | 6,774,689 | [Impossible Kylian Mbappé Moments](https://www.youtube.com/watch?v=_T7z287ofn8) (6,774,689) |  |
+| [ELEVEN™](https://www.youtube.com/channel/UChvkQi1wsBiZo0MTN1cEOiQ) | 1 | 4,863,066 | [Genius Moments By Lamine Yamal](https://www.youtube.com/watch?v=urwICKA3_Vc) (4,863,066) |  |
+| [Zinedine Zidane 10](https://www.youtube.com/channel/UC2VVsuIjERqHitHZwZHlqIQ) | 1 | 4,233,725 | [Maradona The Most Creative and "GOAT" Plays](https://www.youtube.com/watch?v=kVBFXwIKhug) (4,233,725) |  |
+| [Alessandro Ap](https://www.youtube.com/channel/UCSlGgcxw4LlAP6ev0rhfBtw) | 1 | 3,277,591 | [Dedé humilha Vagner Love Vasco vs Flamengo 1x2 VASCO](https://www.youtube.com/watch?v=CAR2qpTeK-Y) (3,277,591) | sim |
+| [Major League Soccer](https://www.youtube.com/channel/UCSZbXT5TLLW_i-5W8FZpFsg) | 1 | 3,233,625 | [Messi MAGICAL FREE KICK GOLAZO!](https://www.youtube.com/watch?v=8Fv5_LWQgfc) (3,233,625) | sim |
+| [old fut](https://www.youtube.com/channel/UCo8tg7EVJhT0Nm1j6HHDcvA) | 1 | 3,056,895 | [GOL ANTOLÓGICO DE NEYMAR - Barcelona x Villarreal (08/11/2015)](https://www.youtube.com/watch?v=RYP_gLQ7Imw) (3,056,895) |  |
+| [Andromeda Memes](https://www.youtube.com/channel/UCoY7eY40PxWbAFZeLnGRlaQ) | 1 | 2,334,721 | [Tente não Rir - Nível HARD / Antero e Amigão - Top 10 momentos engraça](https://www.youtube.com/watch?v=sPmRz_ZPbP8) (2,334,721) | sim |
+| [TNT Sports Brasil](https://www.youtube.com/channel/UCs-6sCz2LJm1PrWQN4ErsPw) | 1 | 991,587 | [This play is one of the most BIZARRE you've ever seen in soccer!](https://www.youtube.com/watch?v=KLqw31G16Lg) (991,587) |  |
+| [Chute Rasteiro](https://www.youtube.com/channel/UCIRJh0XDR-pXaQZ0hKyY6jA) | 1 | 897,789 | [MOMENTS WHEN IMMATURITY TOOK OVER SOCCER! (PART 4)](https://www.youtube.com/watch?v=EY7yrdGXrkU) (897,789) | sim |
+| [ESPN Brasil](https://www.youtube.com/channel/UCw5-xj3AKqEizC7MvHaIPqA) | 1 | 876,541 | [SZOBOSZLAI faz GOLAÇO ANTOLÓGICO de falta, e LIVERPOOL vence ARSENAL e](https://www.youtube.com/watch?v=dApoBImYPE8) (876,541) |  |
+| [ReezyIV](https://www.youtube.com/channel/UCXfhyW0f163x1FAT7D9-TRg) | 1 | 796,507 | [Gol De Neymar Que Ganhou o Premio Puskas 2011 - Santos FC x Flamengo C](https://www.youtube.com/watch?v=moKF34zcSsI) (796,507) | sim |
+| [varzapp](https://www.youtube.com/channel/UCZdkqSG07syOEOouuXAPl2A) | 2 | 310,117 | [O FAMOSO GOLEIRO "ZAGUEIRO" que não perde viagem!](https://www.youtube.com/watch?v=OrCGHjNVJuM) (289,395) |  |
+| [UOL Esporte](https://www.youtube.com/channel/UC3KHYFWeB0WimMBfm3NEahQ) | 5 | 226,682 | [CRUZEIRO EMPATA COM GOLAÇO DE FALTA DE MATHEUS PEREIRA! CAMISA 10 ACER](https://www.youtube.com/watch?v=Ef_l0QP02MM) (61,411) |  |
+| [Cortes do Futebol Brasileiro](https://www.youtube.com/channel/UCGdVHlYkYstsYJa1yF13tWQ) | 3 | 182,231 | [LOGO VOCÊ, HULK? INACREDITÁVEL ESSE LANCE AÍ...](https://www.youtube.com/watch?v=5Dl3DJstXCg) (116,883) |  |
+| [Blazer Fut](https://www.youtube.com/channel/UCOLoDgKijkeWXvpLomzcfwg) | 2 | 3,240 | [GOLS MAIS BONITOS DA SEMANA #11 #shorts #futebol #gol](https://www.youtube.com/watch?v=fPteTADdbDQ) (1,620) | sim |
+| [ATLANTA SPORTS](https://www.youtube.com/channel/UCJFAEkwij6mbED9wz4FN9Ng) | 4 | 86 | [10 CURIOSIDADES SOBRE O SANTOS FUTEBOL CLUBE](https://www.youtube.com/watch?v=9iugzwCh7iY) (23) |  |
+| [dermival Shorts](https://www.youtube.com/channel/UCNSxu8MAVu00bYj9KLP_jgw) | 2 | 18 | [os dribles mais humilhantes do futebol #shorts](https://www.youtube.com/watch?v=N0dT2qlPFbk) (11) |  |
 
-## pesca (25)
+## pesca (19)
 
 | Canal | Shorts achados | Soma views | Melhor Short | rosto? |
 |---|---:|---:|---|---|
-| [Fabio Fregona - BACA](https://www.youtube.com/channel/UCFayRsJDx15WyMzZtll6EPQ) | 9 | 27,776,798 | [PERDOE O DESESPERO E A GRITARIA!!! BAIXE O VOLUME E SE PREPARE PRA SUA](https://www.youtube.com/watch?v=m-rLOKyPgkc) (11,228,812) | sim |
-| [LINHARES DA PESCA](https://www.youtube.com/channel/UCEnW_BDjcpo6pO1YSxJQRng) | 1 | 17,642,883 | [Fishing with a net catching a giant 200kg pirarucu.](https://www.youtube.com/watch?v=1pHcqxCu738) (17,642,883) |  |
-| [Programa Rancho do Pescador](https://www.youtube.com/channel/UC4Pz3RijFEiMK8NZoAjiY4Q) | 1 | 4,333,910 | [Peixe Pirarucu gigante, mais de 2 metros](https://www.youtube.com/watch?v=tIMxdeTggwY) (4,333,910) |  |
-| [Ramon Rian 🎣](https://www.youtube.com/channel/UCGe_yasRRpF_hGfxQgrOz-g) | 2 | 4,289,405 | [DIY faça você a isca LURE METAL VIBRATION - pesca muito](https://www.youtube.com/watch?v=xkBtA2hqQYo) (3,960,114) | sim |
-| [Dicas de Pescador, Aprenda Como Pescar](https://www.youtube.com/channel/UC-6NoX7qEhMACQi0tmOGGAg) | 1 | 4,222,608 | [TRAÍRA FISHING, LEARN HOW TO FISH FOR TRAÍRAS.](https://www.youtube.com/watch?v=SlL9_Rmt27U) (4,222,608) |  |
-| [Capitão Adventure](https://www.youtube.com/channel/UCVd1LCmMityuf7f_OPvmiwg) | 4 | 4,101,095 | [Action Explosion in Fishing: Facing Giants and Fish Jumping on the Boa](https://www.youtube.com/watch?v=gNTH_CkwHrk) (3,135,959) | sim |
-| [Felipe Páker - Pescador Criativo](https://www.youtube.com/channel/UCuwhAaxQ2-ghNZR3iz0dxiQ) | 2 | 1,491,677 | [The legend of the monster trairão became reality right before my eyes ](https://www.youtube.com/watch?v=K3P-GLLYVUQ) (745,842) |  |
-| [Animal Planet Brasil](https://www.youtube.com/channel/UCmMm-p51c14XJ1p294faCmA) | 1 | 1,393,425 | [Pesca de atum em águas perigosas | Na Linha da Pesca | Animal Planet B](https://www.youtube.com/watch?v=p2fslgjZzxU) (1,393,425) | sim |
-| [Pesca e Prosa](https://www.youtube.com/channel/UC9D84hhtMmLMimFHMEyRmFA) | 2 | 1,152,415 | [🔥This Dough was REVEALED by a BIOLOGIST and is VERY SUCCESSFUL in FISH](https://www.youtube.com/watch?v=ouFupjSLz5E) (766,189) |  |
-| [Like Pesca e Detectorismo ](https://www.youtube.com/channel/UClAElJbkETE2IMFrumZP2kQ) | 2 | 792,148 | [HOME-USED ARTIFICIAL BAIT + TEST + A LOT OF RINGER Top D+](https://www.youtube.com/watch?v=PJqdmfaoZdA) (604,364) |  |
-| [Balanço Geral](https://www.youtube.com/channel/UCqZN-NqgP7bhbctbyThSVUA) | 1 | 768,048 | [Unexpected catch: tilapias found in a stream on Avenida Ricardo Jafet,](https://www.youtube.com/watch?v=ZxI9tte7B7w) (768,048) | sim |
-| [O Verdadeiro Amazonas](https://www.youtube.com/channel/UCRp4MDqjj0FY6DASHT6j-sQ) | 1 | 657,222 | [UNBELIEVABLE! 😱 I caught a GIANT ARARUCU in the DEEP AMAZON!](https://www.youtube.com/watch?v=Qtjj5LAVpvs) (657,222) |  |
-| [Gil Trindade. Vida Selvagem na Amazônia](https://www.youtube.com/channel/UCXglEO0i7XFi2MOria_V0hQ) | 1 | 581,008 | [Não ACREDITEI QUANDO VI, PIRARUCU SELVAGEM O GIGANTE ARREBENTOU TUDO, ](https://www.youtube.com/watch?v=XZNfDKbwkCw) (581,008) |  |
-| [Pesca Insana - Guilherme Moro](https://www.youtube.com/channel/UChspleHgCqocjehlmUPRkzw) | 2 | 382,950 | [Use this MICRO LURE on the BEACH and CATCH LOTS OF FISH!!! Quick and E](https://www.youtube.com/watch?v=EwATNq_aiJQ) (266,070) |  |
-| [faustino da roça](https://www.youtube.com/channel/UCNQO121UqVNGiRwyGkHvyuQ) | 2 | 291,999 | [fishing for giant wild tiger peacock bass the biggest I've ever seen](https://www.youtube.com/watch?v=QEj43ePhhj0) (146,076) | sim |
-| [Universo Fishing](https://www.youtube.com/channel/UCo9D69U8e-8CaEuVlvuFMsg) | 2 | 74,820 | [😱SCARY FISH! THIS IS THE RIVER OF GIANTS!!!](https://www.youtube.com/watch?v=NqBccqjj-_U) (37,410) | sim |
-| [ZANINI PESCADOR](https://www.youtube.com/channel/UCIWt9lZS9b5gMYKq8Pgf4Zw) | 2 | 40,706 | [BILLINGS DAM, GIANT FISH, ROOT FISHING and FRITO on the edge of the ba](https://www.youtube.com/watch?v=enk4iAyYQRk) (34,494) |  |
-| [Zé Filho Carvalho Pesca Sub🏹🐟](https://www.youtube.com/channel/UChSFiT7e0VqqhNPgg05ItfQ) | 3 | 40,052 | [Fishing for Giant Pirarucu: The Prehistoric Monsters #fishing #spearfi](https://www.youtube.com/watch?v=Oe1p1Sook9s) (23,340) |  |
-| [Traíras em Ação](https://www.youtube.com/channel/UCjK3AMof3iN2CJkQg7HgvAg) | 2 | 24,985 | [TRAIRA FISHING - A SOFT BAIT THAT CAN SURPRISE YOU - SOFT TUBE - BAIT ](https://www.youtube.com/watch?v=qPZyhWUZsMk) (23,302) |  |
-| [O Especialista de Robalo ](https://www.youtube.com/channel/UCD0eqvEM64CAoJ3EuyEeuAg) | 3 | 22,455 | [🔥 DO THIS and catch lots of SNOOK from the bank | Snook Fishing](https://www.youtube.com/watch?v=q7zxk2Bn794) (14,289) |  |
-| [Natanael Pescador raiz ](https://www.youtube.com/channel/UC-32GOgTz_pt56Ju5GcJjVA) | 2 | 20,254 | [GILL NET FISHING AND TONS OF FISH on the Solimões River plus that fire](https://www.youtube.com/watch?v=oiJiBhj1jRA) (13,936) | sim |
-| [Mosquito Pesca](https://www.youtube.com/channel/UC9ugBA914OGpwGS-GWWVROA) | 4 | 17,770 | [É INCRÍVEL A FORÇA QUE TEM ESSE PEIXE!! PESCARIA NO RIO FEIO!](https://www.youtube.com/watch?v=Zldf9SvuG18) (5,726) | sim |
-| [Claudivan Araujo - Pescaria Esportiva](https://www.youtube.com/channel/UCweM7v-JLBKSOBAR6roCkIA) | 2 | 11,849 | [PESCARIA DE TUCUNARÉ... SÓ FOI ENCONTRA A ISCA CERTA PEGUEI MUITO PEIX](https://www.youtube.com/watch?v=lDkx4rrKDHY) (9,656) |  |
-| [Yamaha Náutica](https://www.youtube.com/channel/UC2PRxq-yGUN5QCmEyH5l4Ew) | 2 | 11,249 | [O SUCESSO da sua PESCA de ROBALO pode depender de um detalhe! - #DicaY](https://www.youtube.com/watch?v=tAntEVTbGUc) (8,870) | sim |
-| [Iron Fish](https://www.youtube.com/channel/UC8S7MY2UtWEaQw3-YIPIvsg) | 3 | 4,882 | [BOARD FISHING ON THE CEARÁ RIVER IN FORTALEZA-CE, BIG FISH IN THE RIVE](https://www.youtube.com/watch?v=z_UFHwBBygA) (2,516) | sim |
+| [Fabio Fregona - BACA](https://www.youtube.com/channel/UCFayRsJDx15WyMzZtll6EPQ) | 8 | 20,707,830 | [PERDOE O DESESPERO E A GRITARIA!!! BAIXE O VOLUME E SE PREPARE PRA SUA](https://www.youtube.com/watch?v=m-rLOKyPgkc) (11,231,607) | sim |
+| [Ramon Rian 🎣](https://www.youtube.com/channel/UCGe_yasRRpF_hGfxQgrOz-g) | 1 | 3,960,223 | [DIY faça você a isca LURE METAL VIBRATION - pesca muito](https://www.youtube.com/watch?v=xkBtA2hqQYo) (3,960,223) |  |
+| [Capitão Adventure](https://www.youtube.com/channel/UCVd1LCmMityuf7f_OPvmiwg) | 1 | 3,135,998 | [Action Explosion in Fishing: Facing Giants and Fish Jumping on the Boa](https://www.youtube.com/watch?v=gNTH_CkwHrk) (3,135,998) | sim |
+| [Anderson Guedes](https://www.youtube.com/channel/UCOQWdCxYUShpCLJd9__fbuA) | 1 | 2,089,674 | [GIANT COVERED THE KAYAK, EVEN SEEING IT I CAN'T BELIEVE IT! Arapaima f](https://www.youtube.com/watch?v=BC3mgyFJjFU) (2,089,674) | sim |
+| [AQUI PÉGA FIOTIM - O CANAL DO PESCADOR](https://www.youtube.com/channel/UCcDpTI4RoImSx9kU2PIar9w) | 1 | 1,809,818 | [BAITS FOR TRAÍRA AND HOW TO FISH TRAÍRA. #traira #trairafishing #fishi](https://www.youtube.com/watch?v=BtGTSpuqCEg) (1,809,818) |  |
+| [CARLOS VIRÍSSIMO](https://www.youtube.com/channel/UC2ulfC_L7yuOd2Pu1sYP-bg) | 1 | 861,140 | [ACAMPADO NO LAGO DO ANZOL -  DESPESCA DO PIRARUCU - VÍDEO 23](https://www.youtube.com/watch?v=L-e9_QZwUT0) (861,140) |  |
+| [joabson pescador](https://www.youtube.com/channel/UCtMyGpKTg_52OMXcBAj1L0g) | 1 | 859,362 | [This is not a fish, it's a monster, if you're crazy, fishing in the ra](https://www.youtube.com/watch?v=g59hNQ1esdc) (859,362) |  |
+| [Rudy na pesca](https://www.youtube.com/channel/UCAdFdW31XeyB37zhnlbMisg) | 1 | 852,350 | [THIS BAIT is BETTER than WORMS!](https://www.youtube.com/watch?v=-cHKaGhgPX4) (852,350) |  |
+| [DIEGO PESCADOR AMADOR](https://www.youtube.com/channel/UCx-6o9qIoYyGIlP5-JAbhEg) | 1 | 763,337 | [GIANT MORAY - WOULD YOU HAVE THE COURAGE TO CATCH THIS FISH? 😦](https://www.youtube.com/watch?v=Khb6psTDSmo) (763,337) |  |
+| [Mellquisedeque Allmeida](https://www.youtube.com/channel/UCIpy0XryDgieCkKC5Y9MxzA) | 2 | 640,068 | [Pegando mussum, um peixe que parece uma cobra](https://www.youtube.com/watch?v=u1u3MPwp2Aw) (577,046) | sim |
+| [RADAR GOIÂNIA NEWS 24HR](https://www.youtube.com/channel/UC_Zpq25IVVjCzl07pHXWCyg) | 2 | 500,434 | [MERO GIGANTE / Olha a briga e a força que o  peixe FAZ 🎣🐟](https://www.youtube.com/watch?v=Xe3KXbzz8iI) (250,217) |  |
+| [Pesca rural caipira](https://www.youtube.com/channel/UCZOVJiSnIuPZpQ3g_6uua3g) | 2 | 449,543 | [How to make cooked dough for fishing tilapia and other fish](https://www.youtube.com/watch?v=jtEnc_V8Dfk) (273,276) |  |
+| [CONEXÃO PESCA ARTESANAL](https://www.youtube.com/channel/UCaOSzgEu65GgjLpw-Skl2-Q) | 3 | 341,898 | [COM MENOS DE UM MINUTO, UM PEIXE GIGANTE NA TARRAFA 😱🐟](https://www.youtube.com/watch?v=XVLEqTK-JdM) (179,623) |  |
+| [Naidio Pescador ](https://www.youtube.com/channel/UCQ7cobgBRpcwNOmHM0F3u_w) | 2 | 88,110 | [WE'VE NEVER SEEN SO MANY FISH, IT WAS ONE AFTER ANOTHER AND ALL GIANT](https://www.youtube.com/watch?v=iwBs-4TNl8E) (44,055) | sim |
+| [Pesca e Frito ](https://www.youtube.com/channel/UCP8vNSSbHhZO5Hf9QMUWTTw) | 2 | 41,052 | [I caught this GIANT Tilapia in BILLINGS - Bait from the DAM itself](https://www.youtube.com/watch?v=-QYtThO4tiQ) (23,522) |  |
+| [Velber Zanelato](https://www.youtube.com/channel/UCA79l9JcdtMU5kGYjzmjR7A) | 2 | 12,364 | [🚨 ACHEI O PONTO SECRETO DAS TRAÍRAS | onde arremessa tem peixe 🔥](https://www.youtube.com/watch?v=cF-Fk4qghMA) (8,478) | sim |
+| [Yamaha Náutica](https://www.youtube.com/channel/UC2PRxq-yGUN5QCmEyH5l4Ew) | 2 | 11,252 | [O SUCESSO da sua PESCA de ROBALO pode depender de um detalhe! - #DicaY](https://www.youtube.com/watch?v=tAntEVTbGUc) (8,870) | sim |
+| [PICOMANO PESCA E AVENTURAS](https://www.youtube.com/channel/UC4zWU6E8yp9_wKlAzCM_xgQ) | 3 | 8,371 | [A isca boa pra pegar traíra](https://www.youtube.com/watch?v=LEarWPj8wZw) (3,466) |  |
+| [Wagner Acqua Fish](https://www.youtube.com/channel/UCd1S1UahdKhjwrQA-khHkPQ) | 2 | 1,231 | [HUNTING FOR GIANT SNOOK SPOTS #FISHING](https://www.youtube.com/watch?v=k_cklIj-R_4) (799) | sim |

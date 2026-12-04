@@ -27,7 +27,7 @@ export KOKORO_NUVEM="${KOKORO_NUVEM:-1}"
 CPUS="${STI_CPUS:-0,2}"
 export OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 FFMPEG_THREADS=2
 nice -n 15 taskset -c "$CPUS" timeout 7200 "$HOME/hipercool-materiais/python/venv_vozes/bin/python" -X utf8 anime_auto.py \
-    --modo short --fonte "$FONTE" --engine local --limit 1 --top 5 --id "$ID" > "$LOG" 2>&1
+    --modo short --fonte "$FONTE" --engine local --limit 1 --top 5 --id="$ID" > "$LOG" 2>&1
 RC=$?
 echo "$RC" > "$BASE/logs/sti_short_$ID.fim"
 exit $RC

@@ -1,47 +1,47 @@
 {
  "contas": 29,
- "prontas": 4,
- "cookies_mortos": 24,
- "sem_cota": 1,
- "bloqueadas": 0,
- "aguardando_oi": 12,
- "proxima_volta": "2026-12-03T20:19",
+ "prontas": 0,
+ "cookies_mortos": 23,
+ "sem_cota": 0,
+ "bloqueadas": 7,
+ "aguardando_oi": 10,
+ "proxima_volta": null,
  "ultimas_voltas": [
   [
-   "2026-12-03T19:36",
+   "2026-12-04T07:09",
+   "emersongencshin"
+  ],
+  [
+   "2026-12-04T02:55",
    "inovaremanhwaversethai"
   ],
   [
-   "2026-12-03T18:08",
-   "inovaremanhwaverseing"
+   "2026-12-04T02:55",
+   "empressinovare"
   ],
   [
-   "2026-12-03T17:39",
-   "emersonjosiel2029"
-  ],
-  [
-   "2026-12-03T10:47",
+   "2026-12-04T00:56",
    "inovaremanhwabr"
   ],
   [
-   "2026-12-03T06:17",
+   "2026-12-04T00:14",
    "emersonjosiel2030"
+  ],
+  [
+   "2026-12-03T21:48",
+   "emersonjosiel2029"
+  ],
+  [
+   "2026-12-03T20:54",
+   "inovaremanhwaverseing"
   ],
   [
    "2026-12-03T04:37",
    "en1653964"
-  ],
-  [
-   "2026-12-02T16:40",
-   "emersongencshin"
-  ],
-  [
-   "2026-12-01T15:08",
-   "mentoriaiapro"
   ]
  ],
- "em": "2026-12-03T20:08:22",
- "duracao_s": 620,
+ "em": "2026-12-04T08:05:51",
+ "duracao_s": 469,
  "conferidas": 4,
  "mortas_vistas": [
   "comoseriasecomia",
@@ -60,7 +60,6 @@
   "fabricadeautomacoes0",
   "inovarecap",
   "emersongenc",
-  "emersongencshin",
   "empressinovare",
   "fabiovideoseducativos",
   "gameoftroneskingsroadbrasil",

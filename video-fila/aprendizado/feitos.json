@@ -4463,5 +4463,20 @@
   "em": "2026-12-03T09:17:01",
   "achados": 0,
   "erros": "claude-sonnet: HTTPError HTTP Error 503: Service Unavailable"
+ },
+ "EuGNXYhUV_Y_Full___The_Apocalypse_Arrives__They_All": {
+  "em": "2026-12-03T20:39:45",
+  "achados": 1,
+  "erros": "claude-sonnet: HTTPError HTTP Error 503: Service Unavailable"
+ },
+ "F4szP1PPx-U_Fall_Anime_2026_In_A_Nutshell": {
+  "em": "2026-12-03T21:59:43",
+  "achados": 2,
+  "erros": "claude-sonnet: HTTPError HTTP Error 503: Service Unavailable"
+ },
+ "IqKAserXj3k_এন_ম____Suzume__2022__Anime_Explain_In_B": {
+  "em": "2026-12-04T05:58:29",
+  "achados": 0,
+  "erros": "claude-sonnet: HTTPError HTTP Error 503: Service Unavailable"
  }
 }

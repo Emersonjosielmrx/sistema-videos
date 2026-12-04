@@ -459,3 +459,15 @@ Medido: 1.645 Shorts de parceiro PRONTOS; 377 presos em 17 canais travados pelo 
 
 - 03/12 15:54 (aba YOUTUBE, decisão do central): kit3d-producao tools\diario.py não soma falha ao tema quando produzir.py falha porque a máquina não respondeu (exit 255/timeout/refused/no route/resolve); loga 'desktop fora - tema não queimado'. bak: diario.py.bak_03dez + D:\tmp
 - 03/12 18:15 (chat central): 7 fontes do garimpo_trends PAUSADAS por serem oficiais/clube/liga/gravadora/marca (Norwich, GOAL, CazéTV, SEC Shorts, T-Series, Minecraft, Music King VS). bak: parceiro.json.bak_03dez_oficiais (+ D:\tmp).
+- 03/12 23:13 (aba estoque/qualidade): sti_short.sh (.bak_03dez) passa --id="$ID" (ID do YouTube que comeca com '-', ex. -in3tQ5W94M, era lido como opcao: 'expected one argument'). O disparar_sti._instalar leva o .sh pros notebooks no proximo disparo.
+- 03/12 23:15 (aba Views, noite): bilionarionoturno travado em contas_travadas.json (tipo identidade, até 04/12) — 91 tentativas no dia caindo no login do Google (perfil deslogado). .bak em D:\tmp\baks_views\ (os .bak_* dentro de config/bin estão sumindo). Volta: apagar a linha.
+- 03/12 00:07 (dona: 'melhores fontes, trends, já põe pra produzir'): garimpo_trends.py +9 fontes em parceiro.json (Shorts mais vistos do mês e de sempre por nicho; sem rosto/emissora). bak: parceiro.json.bak_03dez_trends (+ D:\tmp).
+
+## 03/12 23h - Voz real (RVC) no clone da MS e da Globo
+`D:\ms-energy\bin\voz_rvc_clone.py` chamado por `gerar_short_veo.py` (FASE 3); conversÃ£o remota na asusx
+(`~/noite_rvc/converter_clipe.py`). Falha = segue com a voz do Veo. Flag `MS_VOZ_RVC=0` desliga. Detalhes em
+`D:\ms-energy\CLAUDE.md` (seÃ§Ã£o "Voz real no clone").
+- 03/12 23:55 (chat central, noite, dona autorizou longos RVC): voz_original.montar_base cortava com -ss/-to antes do -i e o vídeo saía mais longo que o áudio (base do longo híbrido 37 min -> 75 min, barrada 01/12). Agora -ss antes e -t depois do -i (teste: 60,0 s exatos). bak: voz_original.py.bak_03dez_corte (+ D:\tmp).
+- 04/12 00:30 (dona: 'use os ~100 IPs grátis, não o Webshare'): ytdlp_vez.proxy_url - consultas PEQUENAS do yt-dlp (busca/lista/legenda/metadado) agora tentam o pool grátis (proxies_gratis.py) primeiro; Webshare de reserva. Download grande não muda. YTDLP_GITHUB_PRIMEIRO=0 volta. bak: ytdlp_vez.py.bak_04dez_pool (+ D:\tmp).
+- 04/12 01:45 (aba SAUDE): sti_short_falhou.json zerado (.bak_03dez) — as 3 falhas seguidas do STI eram 2 fontes sem fala (Whisper texto curto/vazio) + 1 queda 503 da IA, nao defeito da maquina. disparar_sti.py nao tem vencimento da pausa (o ocioso.py do PC2 vence em 2 h): proposta para o chat central.
+- 04/12 05:22 (aba estoque/qualidade): disparar_sti asusx preso 50 min (PID 17432/25384 desde 04:26, segurando ytdlp_vez_pequenas.lock, sem filho e sem rede) encerrado com taskkill; nenhum arquivo mudado. Se repetir: procurar chamada de rede sem timeout na escolha/discover.

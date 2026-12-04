@@ -369,6 +369,66 @@
    ],
    "tags": [],
    "por_dia": 3
+  },
+  "manhwa_ind": {
+   "conta": "mundosolar1995",
+   "id": "61596818776753",
+   "asset_id": "1386034894602929",
+   "nome": "Inovare Manga Indonesia",
+   "_criada": "2026-12-03T16:14 fb_criar_fila (TikTok inovaremanhwaverseind)",
+   "postados_em": [
+    "YouTube inovaremanhwaverseind",
+    "inovaremanhwaverseind",
+    "Inovare Manga ind"
+   ],
+   "tags": [],
+   "por_dia": 3
+  },
+  "jornal_ia": {
+   "conta": "mundosolar1995",
+   "id": "61597037227181",
+   "asset_id": "1508054562385412",
+   "nome": "Jornal com IA",
+   "_criada": "2026-12-03T21:00 fb_criar_fila (TikTok jornalcomia)",
+   "postados_em": [],
+   "tags": [],
+   "por_dia": 3,
+   "temas_veo": [
+    "noticias_de_ia",
+    "tech_news"
+   ]
+  },
+  "entrevista_ia": {
+   "conta": "mundosolar1995",
+   "id": "61597395680728",
+   "asset_id": "1481489485047889",
+   "nome": "Entrevista com IA",
+   "_criada": "2026-12-04T01:15 fb_criar_fila (TikTok entrevistacomia)",
+   "postados_em": [],
+   "tags": [],
+   "por_dia": 3,
+   "temas_veo": [
+    "stand-up",
+    "humor_de_ia",
+    "cassetadas_ia"
+   ]
+  },
+  "alucina_ai": {
+   "conta": "mundosolar1995",
+   "id": "61597335774669",
+   "asset_id": "1455114837693846",
+   "nome": "Alucina AI",
+   "_criada": "2026-12-04T04:42 fb_criar_fila (TikTok canalalucinaai)",
+   "postados_em": [],
+   "tags": [],
+   "por_dia": 3,
+   "temas_veo": [
+    "surreal",
+    "morphing",
+    "ilusoes",
+    "ilusoes_de_otic",
+    "alucinaai"
+   ]
   }
  }
 }

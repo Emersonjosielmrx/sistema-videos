@@ -142,5 +142,13 @@
   "desde": "2026-11-19T18:23",
   "print": "D:\\postador-de-videos\\logs\\yt_web\\20261119_182318_inscritos_falhou.png",
   "trecho": "Painel do canal Pular navegação Pergunte ao Studio Criar Seu canal Dentro das Coisas 3D Painel Conteúdo Insights Comunidade Legendas Detecção de conteúdo Ganhos Personalização Biblioteca de áudio Configurações Enviar feedback Painel do canal Quer ver as métricas do seu último vídeo? Para começar, en"
+ },
+ "bilionarionoturno": {
+  "nome": "Bilionário Noturno",
+  "tipo": "identidade",
+  "ate": "2026-12-05",
+  "desde": "2026-12-03T23:15",
+  "print": "",
+  "trecho": "03/12 (aba Views, noite): 91 tentativas no dia caindo em accounts.google.com/v3/signin (perfil deslogado). Trava até 04/12 para não insistir; a dona reloga o perfil e apaga esta linha."
  }
 }

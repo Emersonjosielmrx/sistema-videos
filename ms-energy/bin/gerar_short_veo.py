@@ -415,6 +415,19 @@ def gerar_short_veo(output_dir=None, tipo=TIPO_CRIATIVO, log=print):
         log("  [STOP] todas as tentativas esgotadas")
         return None
 
+    # 03/12 (dona): clone da MS = voz real dela, clone da Globo = voz real do dono (RVC na asusx, voz_rvc_clone.py).
+    # Falhou = segue com a voz do Veo. Desligar: MS_VOZ_RVC=0. O clipe original fica (marca/reaproveito usam ele).
+    clip_montar = clip
+    if roteiro.get("clone_bases") and os.environ.get("MS_VOZ_RVC", "1") != "0":
+        try:
+            import voz_rvc_clone
+            _novo = voz_rvc_clone.converter(clip, _empresa_atual(), log)
+            if _novo:
+                clip_montar = _novo
+                roteiro["voz_rvc"] = voz_rvc_clone.voz_da_empresa(_empresa_atual())
+        except Exception as e:  # noqa: BLE001
+            log(f"  [VOZ RVC] erro ({type(e).__name__}: {str(e)[:120]}) - fica a voz do Veo")
+
     log("\n  [FASE 3] Montagem (frase no topo + legenda + cartão da marca)...")
     stem = f"ms_energy_solar_{timestamp}"
     output_path = output_dir / f"{stem}.mp4"
@@ -423,14 +436,14 @@ def gerar_short_veo(output_dir=None, tipo=TIPO_CRIATIVO, log=print):
         foto_fundo = roteiro_ms.escolher_foto()
         fundo = roteiro_ms.quadro_916(foto_fundo[0], float((foto_fundo[1].get("visao") or {}).get("foco_x") or 0.5)) \
             if foto_fundo else None
-    ok_m, info = montagem_ms.montar(clip, roteiro, qa["palavras"], output_path, foto_fundo=fundo, log=log)
+    ok_m, info = montagem_ms.montar(clip_montar, roteiro, qa["palavras"], output_path, foto_fundo=fundo, log=log)
     if not ok_m:
         # 23/10 00:12: ffmpeg "Cannot allocate memory" num pico de memoria do PC jogou fora um clipe que ja tinha
         # gastado credito do Veo -> espera a memoria aliviar e tenta mais 1x
         import time as _t
         log("  [MONTAGEM] falhou — espero 90 s e tento de novo (pico de memória?)")
         _t.sleep(90)
-        ok_m, info = montagem_ms.montar(clip, roteiro, qa["palavras"], output_path, foto_fundo=fundo, log=log)
+        ok_m, info = montagem_ms.montar(clip_montar, roteiro, qa["palavras"], output_path, foto_fundo=fundo, log=log)
     _marca_pendente(clip).unlink(missing_ok=True)
     if not ok_m:
         log("  [STOP] montagem falhou — nada vai para a fila")

@@ -15,7 +15,7 @@ pedido aberto, mesmo sem vídeo novo.
      manhwa-drive:videos-backup/historias-em-frames/arquivo_20261111/). Um por vez, na ordem (maior impacto em views
      primeiro). Detalhes de cada um: D:\video-fila\linhas\CLAUDE-CODE-VIDEO\ESTADO.md, seção "Ainda falta trazer". -->
 - [x] Efeitos sonoros curtos nas palavras de impacto da narração (dinheiro, choque, clique, virada), sincronizados com o tempo da palavra. Referência: historias-em-frames\bin\fx_audio_final.py, fx_foley.py e config\gatilhos_palavras.json. Volume baixo, no máximo 1 a cada 3 s.  → 02/12 21:30 aplicado: Efeitos sonoros nas palavras de impacto (julgado nos próximos vídeos)
-- [ ] Capa (thumbnail) gerada para cada Reel, com pose escolhida de um catálogo e texto grande legível, e conferida por visão antes de usar. Referência: capa_ia_historias.py, config\POSES_HISTORIAS.py, visao_capa.py.
+- [x] Capa (thumbnail) gerada para cada Reel, com pose escolhida de um catálogo e texto grande legível, e conferida por visão antes de usar. Referência: capa_ia_historias.py, config\POSES_HISTORIAS.py, visao_capa.py.  → 03/12 23:24 virou ideia de código (IDEIAS_CODIGO.md), espera o seu ok
 - [ ] Narração que acelera um pouco rumo ao clímax e corta pausas mortas maiores que 0,07 s. Referência: narracao_curva.py.
 - [x] Trilha que sobe de intensidade no gancho e no clímax e desce na resolução, em vez do ducking fixo. Referência: music_escalation.py.  → 14/11 01:30 aplicado: trilha_intensidade_dinamica (julgado nos próximos vídeos)
 - [ ] Memes visuais de 1 s ligados à emoção da cena (só no modo entretenimento, nunca em anúncio de cliente). Catálogo pronto em D:\hipercool-videos\config\memes_catalogo.json; lógica em historias memes_catalogo.py.

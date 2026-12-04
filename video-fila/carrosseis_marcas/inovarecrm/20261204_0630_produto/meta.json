@@ -1,0 +1,22 @@
+{
+ "conta": "inovarecrm",
+ "marca": "Inovare CRM",
+ "capa": "O sistema guarda o histórico completo de cada contato que fala conosco?",
+ "origem": "roteiro do vídeo de produto",
+ "slides": [
+  {
+   "titulo": "O problema",
+   "texto": "Eu perdia o fio da meada com conversas soltas no chat e sem dados organizados."
+  },
+  {
+   "titulo": "Como funciona",
+   "texto": "Agora usamos um CRM personalizado a partir do Chatwoot com atendimento, tickets e histórico em um só lugar."
+  },
+  {
+   "titulo": "O resultado",
+   "texto": "Com atendimento e tickets integrados, encontro tudo o que preciso para negociar com segurança."
+  }
+ ],
+ "legenda": "Organize o atendimento e os tickets da sua empresa em um só lugar. Link no perfil\n\n👉 Chame no direct • link no perfil",
+ "gerado_em": "2026-12-04T06:30:53"
+}

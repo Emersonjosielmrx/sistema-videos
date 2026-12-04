@@ -50,3 +50,15 @@ Shorts de propaganda da **MS Energy**, empresa REAL de energia solar no Pará (P
 
 ## Horarios (02/12/2026, dona: maximo de posts)
 Instagram MS: Reel 08:40, 11:40, 14:40, 17:40, 20:40 (`MSEnergy_PostarInsta`) e carrossel 10:10, 13:10, 16:10, 19:10, 22:10 (`MSEnergy_Carrossel`) = 10 posts/dia, 1 a cada ~90 min. Sem token da API (OAuthException 190): Reel e carrossel saem pelo Chrome do cofre `ig_msenergycap`; Stories nao saem ate renovar o token. XML antigos: `D:\tmp\bak_tarefas_ms_20261202`.
+## Voz real no clone (03/12/2026 23h, dona: "vÃ¡ usando na MS a melhor versÃ£o; o da Globo pode usar quando sair")
+- `bin\voz_rvc_clone.py` troca a voz do clipe do CLONE Veo pela voz real (RVC): MS Energy = `emerson_ms` (dona,
+  vÃ­deos 11-14 do Drive), Globo Solar = `dono_globo` (dono, trechos 07 e 17). Advance = sem troca.
+- Ligado em `gerar_short_veo.py` antes da FASE 3 (sÃ³ quando `roteiro["clone_bases"]`); a montagem usa o clipe
+  convertido, o clipe original fica (marca/reaproveito). Bak: `gerar_short_veo.py.bak-20261203-vozrvc`.
+- A conversÃ£o roda na **asusx** (`~/noite_rvc/converter_clipe.py`: separa a voz -> RVC -> vÃ­deo sÃ³ com a voz nova,
+  sem o fundo do Veo, que a dona achou pior). ~3-4 min por clipe. Modelos: asusx `~/noite_rvc/modelos/<voz>/`,
+  cÃ³pia em `D:\hipercool-materiais\models\rvc\vozes\<voz>\`.
+- Falhou (asusx desligada, erro) = log `[VOZ RVC] ... fica a voz do Veo` e o Reel sai normal. Desligar: `MS_VOZ_RVC=0`.
+- Qualidade: modelo de rascunho (2,2 min de fala, 20 Ã©pocas em CPU). A dona achou "aceitÃ¡vel, nÃ£o natural".
+  Melhorar = ela escolher a melhor fonte em `E:\claude-central\noite-20261202\amostras\fontes_ms\` (a/b/c) e/ou
+  mandar ~10 min de Ã¡udio limpo; retreinar com mais Ã©pocas.
