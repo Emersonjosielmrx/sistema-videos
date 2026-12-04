@@ -884,3 +884,14 @@ et::ERR_TIMED_OUT / ERR_TUNNEL_CONNECTION_FAILED), enquanto o postador geral con
 - Causa prov�vel: Uso normal de m�dias e workspaces no disco D:, e instabilidade intermitente na rota de proxy do Groq.
 - CONSERTO PROPOSTO: Nenhum (Modo s� aviso ativo; espa�o em disco e rotina de proxy possuem tratamento/retentativa autom�tica no sistema).
 - Estado: NADA A FAZER
+## 20261204_1255 — Recap longo com 24 de 25 GPUs sem conta e contas verificadas 16 de 90
+- Motivo / O que achei (trecho de log): anime_health_monitor.log relata "recap longo: 24 de 25 GPUs sem conta (sem conta livre/verificada); contas verificadas: 16 de 90" e rotinas operando normalmente.
+- Causa provável: Limite de cota diária do YouTube/serviço nas contas associadas às GPUs e controle padrão de pausa.
+- CONSERTO PROPOSTO: Nenhum necessário no código; aguardar renovação de cota e verificação de contas.
+- Estado: NADA A FAZER
+
+## 20261204_1458 — Recap longo: alimentador no PC1 / worker PC2 e ProxyError no Groq
+- Motivo / O que achei (trecho de log): anime_health_monitor.log relatou aviso de que o worker PC2 não estava respondendo em algumas portas e aviso transiente de ProxyError no Groq (`parceiro_postar.log`).
+- Causa provável: Oscilação momentânea de rede/Tailscale no PC2 ou instabilidade intermitente na rota de proxy do Groq.
+- CONSERTO PROPOSTO: Nenhum (Modo só aviso ativo; as checagens e retentativas automáticas gerenciam falhas transientes de rede e proxies).
+- Estado: NADA A FAZER

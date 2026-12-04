@@ -109,7 +109,8 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ]
+  ],
+  "viral_desde": "2026-12-04T15:06:10"
  },
  "misterios_noturnos": {
   "degrau": 2,
@@ -198,7 +199,8 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ]
+  ],
+  "viral_desde": "2026-12-04T15:26:27"
  },
  "inovare_manhwa_br": {
   "bonus_dia": "2026-11-24",
@@ -249,7 +251,8 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ]
+  ],
+  "viral_desde": "2026-12-04T15:00:52"
  },
  "tech_noturno": {
   "degrau": 2,

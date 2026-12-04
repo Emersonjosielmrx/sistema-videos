@@ -78,7 +78,7 @@ Pacotes instalados: remotion, @remotion/transitions, @remotion/shapes, @remotion
   Selo pequeno "Simulação" em telas de conversa.
 - ZERO SLIDES, EMOJIS OU TOPICOS EMPILHADOS: proibido layout corporativo de slide de PowerPoint com caixas de tópicos empilhados, tópicos numerados ou checklists com emojis (nada de ✅, ❌, 📌, 👉 em listas). Proibido o molde repetitivo de pílula/badge no topo com blocos escuros empilhados em cascata (0% desse padrão corporativo no vídeo). Proibido agrupar tópicos centralizados na tela ou empilhar caixas: estritamente no máximo 1 card/bloco por cena (ocupando até 35% da área útil e deixando >= 65% da filmagem real visível com movimento contínuo obrigatório push-in scale 1.0 → >= 1.12 ou pan >= 40 px). Em vez de slides com tópicos e blocos empilhados, use motion design dinâmico nativo de Reels: apresente estritamente 1 elemento visual ou palavra-chave forte por vez sincronizado com a narração (entra em 0,2 a 0,3 s com impacto e transiciona em 1,5 a 2,5 s).
 - NENHUMA cena só com foto + legenda: toda cena tem pelo menos um elemento gráfico vivo (tela, card, ícone,
-  checklist, texto forte animado). 26/10: "Você foca na cozinha" saiu só com a foto e ficou vazia.
+  checklist, texto forte animado dotado de drift de escala 1.0 → 1.05 ou deslocamento residual contínuo de 15 a 30 px). 26/10: "Você foca na cozinha" saiu só com a foto e ficou vazia.
 - Transições com intenção (wipe, slide, zoom-through, máscara) entre as cenas.
 - (28/10) Transições de RASGO com efeito: `import {rasgo, RaioImpacto} from '../../lib/transicoes'` +
   `import {TransitionSeries, linearTiming} from '@remotion/transitions'`. Envolva as cenas em `<TransitionSeries>` e

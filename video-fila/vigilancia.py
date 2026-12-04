@@ -476,7 +476,7 @@ def med_celulares(agora):
         r = _sp.run([r"D:\tools\platform-tools\adb.exe", "devices"], capture_output=True, text=True, timeout=30,
                     creationflags=0x08000000)
         ok = {l.split()[0] for l in (r.stdout or "").splitlines() if l.endswith("\tdevice")}
-        fora = [s for s in ("100.92.36.34:5555", "100.75.139.24:5555", "100.87.168.9:5555", "100.117.134.73:5555",
+        fora = [s for s in ("192.168.18.50:5555", "100.75.139.24:5555", "100.87.168.9:5555", "100.117.134.73:5555",
                             "100.103.218.7:5555") if s not in ok]
         if len(fora) >= 2:
             caso("adb_fora", f"celulares: {len(fora)} celulares fora do adb",

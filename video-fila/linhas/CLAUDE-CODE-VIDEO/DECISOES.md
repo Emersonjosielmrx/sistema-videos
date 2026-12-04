@@ -1,5 +1,6 @@
 # CLAUDE-CODE-VIDEO — DECISÕES (mais nova em cima)
 
+- 04/12 12:34 [melhorador] APLICADO: movimento_continuo_elementos_e_camadas (remotion/EDITOR.md) — hipótese: Garante que elementos gráficos e textos secundários de sustentação nunca fiquem estáticos por mais de 1,0 s, elevando o movimento médio global acima de 4% exigido pelos verificadores.; base 1ª versão 7.5; julga em 2 vídeo(s) de anuncio; desfazer: copiar 20261204_123445_EDITOR.md de volta. Modelos: {'analista': 'agy/gemini-3.8-flash-high', 'propositor': 'agy/gemini-3.8-flash-high', 'critico': 'agy/gemini-3.8-flash-high'}
 - 03/12 14:18 [melhorador] ficou: Efeitos sonoros nas palavras de impacto — 1ª versão 6.33 → 7.88
 - 02/12 21:30 [melhorador] APLICADO: Efeitos sonoros nas palavras de impacto (remotion/EDITOR.md) — hipótese: Aumenta o engajamento e a imersão do espectador no anúncio através de foley sincronizado.; base 1ª versão 6.33; julga em 2 vídeo(s) de anuncio; desfazer: copiar 20261202_213025_EDITOR.md de volta. Modelos: {'analista': 'agy/gemini-3.8-flash-high', 'propositor': 'agy/gemini-3.8-flash-high', 'critico': 'agy/gemini-3.8-flash-high'}
 - 02/12 20:59 [melhorador] ficou: correcao_movimento_sustentacao_passo4 — 1ª versão 5.67 → 6.5
