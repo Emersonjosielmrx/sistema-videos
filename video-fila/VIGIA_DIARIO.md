@@ -964,3 +964,8 @@ STATUS: OK
 - Causa provável: Oscilação momentânea de rede / Tailscale entre as máquinas.
 - CONSERTO PROPOSTO: nenhum (falha transiente resolvida automaticamente pela reconexão).
 - Estado: NADA A FAZER
+## 20261205_1619 — vigia geral: PC2 temporariamente sem resposta no health monitor e canais parceiros operando com restrições transientes
+- Motivo / O que achei (trecho de log): anime_health_monitor.log registrou "B) worker PC2 NAO responde em [('100.125.7.77', 8772), ('192.168.18.7', 8771)]" e parceiro_postar.log indicou "Bilionário Noturno: não subiu sem-obra-8fcd0d_cap1_20261113 (erro: Error: Page.goto: net::ERR_TUNNEL_CONNECTION_FAILED)". Espaço em disco D: em 5.25 GB.
+- Causa provável: Instabilidade momentânea de rede/túnel ao acessar o YouTube Studio no Playwright para o canal Bilionário Noturno e oscilação na resposta do worker PC2.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso ativo; aguardar nova tentativa automática do postador e do monitor).
+- Estado: NADA A FAZER

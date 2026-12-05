@@ -1,1 +1,263 @@
-{"cenas":[],"final_frames":105,"total":105,"palavras":[]}
+{
+ "cenas": [
+  {
+   "selo": "TRABALHO RURAL",
+   "titulo": "Rural precisa de carteira assinada?",
+   "cor_titulo": "#2BB3B1",
+   "frames": 134
+  },
+  {
+   "titulo": "Não precisa!",
+   "pilulas": [
+    "SEGURADA ESPECIAL"
+   ],
+   "frames": 167
+  },
+  {
+   "titulo": "Documentos que ajudam",
+   "pilulas": [
+    "NOTAS",
+    "CADASTRO",
+    "DECLARAÇÕES"
+   ],
+   "frames": 271
+  }
+ ],
+ "final_frames": 105,
+ "total": 677,
+ "palavras": [
+  {
+   "p": "Você",
+   "ini": 0.0,
+   "fim": 0.262,
+   "novoBloco": true
+  },
+  {
+   "p": "sabia",
+   "ini": 0.284,
+   "fim": 0.598
+  },
+  {
+   "p": "que",
+   "ini": 0.625,
+   "fim": 0.835
+  },
+  {
+   "p": "a",
+   "ini": 0.853,
+   "fim": 0.957
+  },
+  {
+   "p": "trabalhadora",
+   "ini": 0.967,
+   "fim": 1.647
+  },
+  {
+   "p": "rural",
+   "ini": 1.706,
+   "fim": 2.02
+  },
+  {
+   "p": "não",
+   "ini": 2.047,
+   "fim": 2.256
+  },
+  {
+   "p": "precisa",
+   "ini": 2.274,
+   "fim": 2.693
+  },
+  {
+   "p": "de",
+   "ini": 2.729,
+   "fim": 2.886
+  },
+  {
+   "p": "carteira",
+   "ini": 2.9,
+   "fim": 3.37
+  },
+  {
+   "p": "assinada?",
+   "ini": 3.411,
+   "fim": 3.935
+  },
+  {
+   "p": "Isso",
+   "ini": 4.44,
+   "fim": 4.74,
+   "novoBloco": true
+  },
+  {
+   "p": "mesmo!",
+   "ini": 4.74,
+   "fim": 5.2
+  },
+  {
+   "p": "A",
+   "ini": 5.7,
+   "fim": 5.8
+  },
+  {
+   "p": "segurada",
+   "ini": 5.8,
+   "fim": 6.32
+  },
+  {
+   "p": "especial",
+   "ini": 6.32,
+   "fim": 6.9
+  },
+  {
+   "p": "comprova",
+   "ini": 6.9,
+   "fim": 7.46
+  },
+  {
+   "p": "o",
+   "ini": 7.46,
+   "fim": 7.52
+  },
+  {
+   "p": "trabalho",
+   "ini": 7.52,
+   "fim": 7.78
+  },
+  {
+   "p": "no",
+   "ini": 7.78,
+   "fim": 8.14
+  },
+  {
+   "p": "campo",
+   "ini": 8.14,
+   "fim": 8.44
+  },
+  {
+   "p": "com",
+   "ini": 8.44,
+   "fim": 8.74
+  },
+  {
+   "p": "outros",
+   "ini": 8.74,
+   "fim": 9.04
+  },
+  {
+   "p": "documentos",
+   "ini": 9.04,
+   "fim": 9.38
+  },
+  {
+   "p": "Notas",
+   "ini": 10.02,
+   "fim": 10.383,
+   "novoBloco": true
+  },
+  {
+   "p": "de",
+   "ini": 10.415,
+   "fim": 10.596
+  },
+  {
+   "p": "venda,",
+   "ini": 10.612,
+   "fim": 11.036
+  },
+  {
+   "p": "cadastro",
+   "ini": 11.072,
+   "fim": 11.617
+  },
+  {
+   "p": "rural",
+   "ini": 11.665,
+   "fim": 12.028
+  },
+  {
+   "p": "e",
+   "ini": 12.059,
+   "fim": 12.18
+  },
+  {
+   "p": "declarações",
+   "ini": 12.191,
+   "fim": 12.917
+  },
+  {
+   "p": "ajudam",
+   "ini": 12.98,
+   "fim": 13.404
+  },
+  {
+   "p": "muito.",
+   "ini": 13.441,
+   "fim": 13.864
+  },
+  {
+   "p": "Quer",
+   "ini": 13.901,
+   "fim": 14.204
+  },
+  {
+   "p": "saber",
+   "ini": 14.23,
+   "fim": 14.593
+  },
+  {
+   "p": "quais",
+   "ini": 14.625,
+   "fim": 14.988
+  },
+  {
+   "p": "servem",
+   "ini": 15.019,
+   "fim": 15.443
+  },
+  {
+   "p": "pra",
+   "ini": 15.48,
+   "fim": 15.722
+  },
+  {
+   "p": "você?",
+   "ini": 15.743,
+   "fim": 16.106
+  },
+  {
+   "p": "Me",
+   "ini": 16.138,
+   "fim": 16.319
+  },
+  {
+   "p": "procure",
+   "ini": 16.335,
+   "fim": 16.819
+  },
+  {
+   "p": "que",
+   "ini": 16.861,
+   "fim": 17.103
+  },
+  {
+   "p": "eu",
+   "ini": 17.124,
+   "fim": 17.306
+  },
+  {
+   "p": "vou",
+   "ini": 17.322,
+   "fim": 17.564
+  },
+  {
+   "p": "te",
+   "ini": 17.585,
+   "fim": 17.766
+  },
+  {
+   "p": "auxiliar!",
+   "ini": 17.782,
+   "fim": 18.387
+  }
+ ]
+}

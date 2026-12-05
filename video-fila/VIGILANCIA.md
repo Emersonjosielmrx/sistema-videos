@@ -1,43 +1,37 @@
-# Vigilância 24 h — 2026-12-05T16:02:51
+# Vigilância 24 h — 2026-12-05T20:02:09
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (33)
+## Alarmes desta volta (27)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
-- tiktok: mesmo erro 24x em 6 h
-- tiktok: mesmo erro 12x em 6 h
-- tiktok: mesmo erro 12x em 6 h
+- tiktok: mesmo erro 22x em 6 h
+- tiktok: mesmo erro 11x em 6 h
+- tiktok: mesmo erro 11x em 6 h
 - facebook: mesmo erro 10x em 6 h
 - facebook: mesmo erro 6x em 6 h
 - facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 30 h (limite 30 h)
-- Longos no YouTube: sem sucesso há 115 h (limite 36 h)
-- TikTok: sem sucesso há 9 h (limite 8 h)
+- Carrossel Advance Solar: sem sucesso há 34 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 32 h (limite 30 h)
+- Longos no YouTube: sem sucesso há 119 h (limite 36 h)
+- TikTok: sem sucesso há 13 h (limite 8 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - celulares: nenhum post OK há 3 h+ (6 ok de 66 hoje, 28 na fila)
-- celulares: mesmo erro 5x em 6 h
-- celulares: mesmo erro 4x em 6 h
 - celulares: 6 vídeos esperando conferência da troca da @
 - celulares: 3 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: AbrirAdvance_tmp (0x1, 05 15:06)
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 05 06:10)
-- [ronda] TAREFAS COM ERRO: ClaudeChrome1995 (0x1, 03 18:13)
-- [ronda] TAREFAS COM ERRO: DriveChaveConferir (0x1, 05 14:54)
-- [ronda] TAREFAS COM ERRO: JacquelineXttsRender (0x41306, 05 13:55)
-- [ronda] TAREFAS COM ERRO: JacquelineXttsRvc (0x1, 05 12:36)
-- [ronda] TAREFAS COM ERRO: PrioridadeVSCode (0x41306, 05 15:22)
 - [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 05 01:30)
 - [ronda] TAREFAS COM ERRO: RecapCentralCasaLiberar (0x1, 04 21:05)
-- [ronda] TAREFAS COM ERRO: ShortsNoASUSX (0x1, 05 15:26)
-- [ronda] TAREFAS COM ERRO: VigiaChats (0x41306, 05 15:25)
-- [ronda] TAREFAS COM ERRO: VigiaTreinoVoz (0x1, 05 15:18)
-- [ronda] TAREFAS COM ERRO: VigiaVideos (0x1, 05 15:15)
-- [ronda] INSTAGRAM: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
+- [ronda] TAREFAS COM ERRO: ShortsNoASUSX (0x1, 05 19:16)
+- [ronda] TAREFAS COM ERRO: ShortsNoITAU (0x1, 05 19:11)
+- [ronda] PRODUCAO DE VIDEO: !! anuncios sem nenhum mp4
+- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 63 h (limite 30 h)
+- [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 - [ronda] hp: !! servicos falhos: systemd-coredump@6-1643212-0.service systemd-coredump@7-2067396-0.service
 
-## Casos abertos (110)
+## Casos abertos (113)
 - [consertar] [ronda] TAREFAS COM ERRO: FacebookCriarPaginas (0x41306, 27 01:05) (-)
 - [consertar] [ronda] PRODUCAO DE VIDEO: !! anuncios sem nenhum mp4 (-)
 - [consertar] [ronda] TAREFAS COM ERRO: NSN_ManterCookies (0xFFFFFFFF, 27 03:11) (-)
@@ -147,12 +141,13 @@
 - [consertar] [ronda] TAREFAS COM ERRO: ColetarViewsLongos (0x41306, 05 13:11) (-)
 - [consertar] TikTok: sem sucesso há 8 h (limite 8 h) (-)
 - [consertar] [ronda] TAREFAS COM ERRO: JacquelineXttsRender (0x41306, 05 13:55) (-)
-- [vigia_rodando] Carrossel Advance Solar: sem sucesso há 30 h (limite 30 h) (-)
+- [consertar] Carrossel Advance Solar: sem sucesso há 30 h (limite 30 h) (-)
+- [consertar] [ronda] TAREFAS COM ERRO: RecapCentralCasa (0x41306, 05 16:27) (-)
+- [consertar] [ronda] TAREFAS COM ERRO: UsoMaquinas (0x41306, 05 16:25) (-)
+- [consertar] Reel Advance Solar: sem sucesso há 30 h (limite 30 h) (-)
 
 ## Últimos fechados
-- [sem_mudanca] Facebook Tech Noturno: 0 Reels hoje — cw/claude-sonnet-5-5 / -
 - [sem_mudanca] [ronda] TAREFAS COM ERRO: ArquivarDrive (0x41306, 26 21:30) — cw/claude-sonnet-5-5 / -
-- [sem_mudanca] [ronda] TAREFAS COM ERRO: HipercoolPC2 (0x1, 26 19:18) — cw/claude-sonnet-5-5 / -
 - [sem_mudanca] [ronda] TAREFAS COM ERRO: HipercoolPostagem (0x1, 26 20:06) — cw/claude-sonnet-5-5 / -
 - [sem_mudanca] [ronda] TAREFAS COM ERRO: MSEnergy_PostarFB (0x1, 26 20:05) — cw/claude-sonnet-5-5 / -
 - [sem_mudanca] [ronda] PRODUCAO DE VIDEO: !! parceiro parado ha 31 h (limite 30 h) — cw/claude-sonnet-5-5 / -
@@ -165,6 +160,8 @@
 - [falso] [ronda] TAREFAS COM ERRO: AbrirAdvance_tmp (0x1, 05 15:06) — - / -
 - [falso] [ronda] TAREFAS COM ERRO: PrioridadeVSCode (0x41306, 05 15:22) — - / -
 - [falso] [ronda] TAREFAS COM ERRO: VigiaChats (0x41306, 05 15:25) — - / -
+- [falso] [ronda] TAREFAS COM ERRO: VigiaMemoria (0x41306, 05 16:23) — - / -
+- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): VigiaDesbloqueioPS4 — - / -
 
 ## Placar dos consertadores
 - **gemini-4-argon**: 76 casos, nota 4% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/24 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/2 (voltou 0), sem-sucesso-longos: 0/2 (voltou 0), sem-sucesso-msenergy: 0/3 (voltou 0), postagem-celulares: 0/3 (voltou 0), ronda-tarefa: 0/24 (voltou 0), ronda-producao-de-video: 0/3 (voltou 0), sem-sucesso-cortes: 0/3 (voltou 0)

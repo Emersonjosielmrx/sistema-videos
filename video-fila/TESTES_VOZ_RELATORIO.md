@@ -1,8 +1,8 @@
-# Teste gradual de formatos e vozes — 05/12 15:35
+# Teste gradual de formatos e vozes — 05/12 18:36
 
 Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: recapd `bin\anime_testes.py`, config `config\testes_voz.json` (ligado=True, 15% dos Shorts com clone + 15% pros promovidos).
 
-**Controle (solo):** 983.5 de 1936 Shorts medidos passaram da mediana do canal (taxa 0.51). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
+**Controle (solo):** 985.0 de 1944 Shorts medidos passaram da mediana do canal (taxa 0.51). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
 
 | Item | Estado | Produzidos | Refeitos solo | Segurados | Postados | Medidos 48 h | Vitórias | Taxa | Views (mediana) | Continuaram (mediana) | Áudio ok/ruim | Falhas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -51,7 +51,7 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | voz:harry_potter | testando | 2 | 0 | 0 | 2 | 1 | 0.0/1 | 0.33 | 4 | - | 2/0 | 0 |
 | voz:jessie_toy_story | testando | 2 | 0 | 0 | 1 | 1 | 0.0/1 | 0.33 | 0 | - | 2/0 | 0 |
 | voz:mei_overwatch | testando | 1 | 0 | 0 | 1 | 1 | 0.0/1 | 0.33 | 0 | - | 1/0 | 0 |
-| voz:mulher_maravilha | testando | 2 | 0 | 0 | 2 | 1 | 1.0/1 | 0.67 | 1003 | 32% (1) | 2/0 | 0 |
+| voz:mulher_maravilha | testando | 2 | 0 | 0 | 2 | 1 | 1.0/1 | 0.67 | 1003 | 32% (2) | 2/0 | 0 |
 | voz:professor_girafales | testando | 1 | 0 | 0 | 1 | 1 | 0.0/1 | 0.33 | 3 | - | 1/0 | 0 |
 | voz:seu_sirigueijo_peter_griffin | testando | 1 | 0 | 0 | 1 | 1 | 0.0/1 | 0.33 | 4 | - | 1/0 | 0 |
 | voz:trunks_crianca | testando | 1 | 0 | 0 | 1 | 1 | 0.0/1 | 0.33 | 0 | - | 1/0 | 0 |

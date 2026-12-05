@@ -2198,3 +2198,8 @@
 - 2026-12-05 15:46 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: VigiaChats (0x41306, 05 15:25) EVIDÊNCIA: Achado pela R → [20261205_154122_b225.md](20261205_154122_b225.md)
 - 2026-12-05 15:48 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: JacquelineXttsRender (0x41306, 05 13:55) EVIDÊNCIA: Ach → [20261205_154122_94a3.md](20261205_154122_94a3.md)
 - 2026-12-05 16:06 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): Carrossel Advance Solar: sem sucesso há 30 h (limite 30 h) EVIDÊNCIA: D:\ms-energ → [20261205_160251_aa1f.md](20261205_160251_aa1f.md)
+- 2026-12-05 16:42 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: UsoMaquinas (0x41306, 05 16:25) EVIDÊNCIA: Achado pela  → [20261205_164123_e8ca.md](20261205_164123_e8ca.md)
+- 2026-12-05 16:44 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: RecapCentralCasa (0x41306, 05 16:27) EVIDÊNCIA: Achado  → [20261205_164123_8e77.md](20261205_164123_8e77.md)
+- 2026-12-05 16:46 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: VigiaMemoria (0x41306, 05 16:23) EVIDÊNCIA: Achado pela → [20261205_164123_026b.md](20261205_164123_026b.md)
+- 2026-12-05 17:44 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): Vigia → [20261205_174122_10c9.md](20261205_174122_10c9.md)
+- 2026-12-05 18:04 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): Reel Advance Solar: sem sucesso há 30 h (limite 30 h) EVIDÊNCIA: D:\ms-energy\log → [20261205_180134_810f.md](20261205_180134_810f.md)

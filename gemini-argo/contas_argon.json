@@ -4,16 +4,16 @@
    "email": "emersonjosiel2029@gmail.com",
    "apelido": "emersonjosiel2029",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-05T16:04",
+   "ultimo_uso": "2026-12-05T19:19",
    "erros_seguidos": 0,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 2914,
-    "erros": 528,
-    "seg_total": 109032.7
+    "ok": 2950,
+    "erros": 529,
+    "seg_total": 109244.7
    },
-   "ultimo_erro": "HTTPSConnectionPool(host='gemini.google.com', port=443): Max retries exceeded with url: /app (Caused by SSLError(SSLEOFE",
+   "ultimo_erro": "resposta vazia",
    "voltou_em": "2026-12-05T16:04",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
@@ -21,14 +21,14 @@
    "email": "emersonjosiel2030@gmail.com",
    "apelido": "emersonjosiel2030",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-05T15:40",
+   "ultimo_uso": "2026-12-05T19:06",
    "erros_seguidos": 0,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1757,
+    "ok": 1759,
     "erros": 471,
-    "seg_total": 76620.6
+    "seg_total": 76630.8
    },
    "voltou_em": "2026-12-04T18:36",
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
@@ -247,13 +247,13 @@
   {
    "email": "msenergypara@gmail.com",
    "apelido": "msenergypara",
-   "bloqueada": false,
-   "ultimo_uso": "2026-12-05T13:34",
-   "erros_seguidos": 2,
+   "bloqueada": true,
+   "ultimo_uso": "2026-12-05T19:54",
+   "erros_seguidos": 3,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 248,
-    "erros": 795,
+    "erros": 796,
     "seg_total": 7809.0
    },
    "volta_exata": false,
@@ -269,13 +269,13 @@
    "email": "murilodoctor192@gmail.com",
    "apelido": "murilodoctor192",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-05T13:32",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-05T19:52",
+   "erros_seguidos": 1,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "volta_exata": false,
    "stats": {
     "ok": 17,
-    "erros": 43,
+    "erros": 44,
     "seg_total": 508.1
    },
    "ultimo_erro": "murilodoctor192: ressincronização pelo cofre falhou (conta deslogada?)",
@@ -288,12 +288,12 @@
    "email": "emersonjosiel1995@gmail.com",
    "apelido": "emersonjosiel1995",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-05T14:08",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-12-05T20:11",
+   "erros_seguidos": 2,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 477,
-    "erros": 240,
+    "erros": 241,
     "seg_total": 15323.8
    },
    "volta_exata": false,
@@ -528,12 +528,12 @@
    "email": "entrevistacomia@gmail.com",
    "apelido": "entrevistacomia",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-05T13:30",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-12-05T19:50",
+   "erros_seguidos": 2,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 30,
-    "erros": 138,
+    "erros": 139,
     "seg_total": 1313.3
    },
    "ultimo_erro": "entrevistacomia: ressincronização pelo cofre falhou (conta deslogada?)",

@@ -1,1 +1,246 @@
-{"cenas":[],"final_frames":105,"total":105,"palavras":[]}
+{
+ "cenas": [
+  {
+   "selo": "SALÁRIO-MATERNIDADE",
+   "titulo": "MEI tem salário-maternidade?",
+   "cor_titulo": "#2BB3B1",
+   "frames": 118
+  },
+  {
+   "titulo": "Tem sim!",
+   "pilulas": [
+    "DAS EM DIA"
+   ],
+   "frames": 169
+  },
+  {
+   "titulo": "Sem meses em atraso",
+   "pilulas": [
+    "CONFIRA ANTES"
+   ],
+   "frames": 207
+  }
+ ],
+ "final_frames": 105,
+ "total": 599,
+ "palavras": [
+  {
+   "p": "Você",
+   "ini": 0.0,
+   "fim": 0.258,
+   "novoBloco": true
+  },
+  {
+   "p": "que",
+   "ini": 0.28,
+   "fim": 0.487
+  },
+  {
+   "p": "é",
+   "ini": 0.505,
+   "fim": 0.608
+  },
+  {
+   "p": "MEI",
+   "ini": 0.617,
+   "fim": 0.823
+  },
+  {
+   "p": "sabia",
+   "ini": 0.841,
+   "fim": 1.15
+  },
+  {
+   "p": "que",
+   "ini": 1.177,
+   "fim": 1.384
+  },
+  {
+   "p": "tem",
+   "ini": 1.402,
+   "fim": 1.608
+  },
+  {
+   "p": "direito",
+   "ini": 1.626,
+   "fim": 2.039
+  },
+  {
+   "p": "ao",
+   "ini": 2.074,
+   "fim": 2.229
+  },
+  {
+   "p": "salário-maternidade?",
+   "ini": 2.243,
+   "fim": 3.326
+  },
+  {
+   "p": "Isso",
+   "ini": 3.92,
+   "fim": 4.32,
+   "novoBloco": true
+  },
+  {
+   "p": "mesmo!",
+   "ini": 4.32,
+   "fim": 4.82
+  },
+  {
+   "p": "Se",
+   "ini": 5.22,
+   "fim": 5.38
+  },
+  {
+   "p": "você",
+   "ini": 5.38,
+   "fim": 5.6
+  },
+  {
+   "p": "paga",
+   "ini": 5.6,
+   "fim": 6.08
+  },
+  {
+   "p": "o",
+   "ini": 6.08,
+   "fim": 6.22
+  },
+  {
+   "p": "DAS",
+   "ini": 6.22,
+   "fim": 6.44
+  },
+  {
+   "p": "em",
+   "ini": 6.44,
+   "fim": 6.8
+  },
+  {
+   "p": "dia,",
+   "ini": 7.14,
+   "fim": 7.48
+  },
+  {
+   "p": "pode",
+   "ini": 7.48,
+   "fim": 7.9
+  },
+  {
+   "p": "receber",
+   "ini": 7.9,
+   "fim": 8.1
+  },
+  {
+   "p": "o",
+   "ini": 8.1,
+   "fim": 8.54
+  },
+  {
+   "p": "salário-maternidade",
+   "ini": 8.54,
+   "fim": 9.16
+  },
+  {
+   "p": "Só",
+   "ini": 9.56,
+   "fim": 9.68,
+   "novoBloco": true
+  },
+  {
+   "p": "confira",
+   "ini": 9.68,
+   "fim": 10.18
+  },
+  {
+   "p": "antes",
+   "ini": 10.18,
+   "fim": 10.54
+  },
+  {
+   "p": "se",
+   "ini": 10.54,
+   "fim": 10.7
+  },
+  {
+   "p": "não",
+   "ini": 10.7,
+   "fim": 10.8
+  },
+  {
+   "p": "tem",
+   "ini": 10.8,
+   "fim": 10.98
+  },
+  {
+   "p": "nenhum",
+   "ini": 10.98,
+   "fim": 11.26
+  },
+  {
+   "p": "mês",
+   "ini": 11.26,
+   "fim": 11.6
+  },
+  {
+   "p": "em",
+   "ini": 11.6,
+   "fim": 11.78
+  },
+  {
+   "p": "atraso.",
+   "ini": 11.78,
+   "fim": 11.98
+  },
+  {
+   "p": "Ficou",
+   "ini": 12.34,
+   "fim": 12.68
+  },
+  {
+   "p": "com",
+   "ini": 12.68,
+   "fim": 12.9
+  },
+  {
+   "p": "dúvida?",
+   "ini": 12.9,
+   "fim": 13.44
+  },
+  {
+   "p": "Me",
+   "ini": 13.76,
+   "fim": 13.92
+  },
+  {
+   "p": "procure",
+   "ini": 13.92,
+   "fim": 14.4
+  },
+  {
+   "p": "que",
+   "ini": 14.4,
+   "fim": 14.78
+  },
+  {
+   "p": "eu",
+   "ini": 14.78,
+   "fim": 15.0
+  },
+  {
+   "p": "vou",
+   "ini": 15.0,
+   "fim": 15.28
+  },
+  {
+   "p": "te",
+   "ini": 15.28,
+   "fim": 15.44
+  },
+  {
+   "p": "auxiliar!",
+   "ini": 15.44,
+   "fim": 16.0
+  }
+ ]
+}

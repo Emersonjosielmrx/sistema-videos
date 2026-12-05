@@ -2108,7 +2108,8 @@
   "ArquivarDrive",
   "ReligarPontes",
   "RedeLimpeza",
-  "MudarNoBoot"
+  "MudarNoBoot",
+  "VigiaDesbloqueioPS4"
  ],
  "sistema_re": "^(HP |IObit|MicrosoftEdge|GoogleUpdater|GoogleChrome|RunPlatform|Wise |OneDrive|Opera|S-1-5-|USER_ESRV|AtualizarChrome)"
 }

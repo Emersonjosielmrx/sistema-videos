@@ -3596,3 +3596,80 @@ Não mexido: `assets\overlays\elemental`, `mascote_mov`, `memes_img`, `_download
   - transformacao_20261203_065531_intro.mp4
   - transformacao_20261203_065531_prop.mp4
   - transformacao_20261203_065531_punch.mp4
+
+## 2026-12-05 17:19 — 374 MB movidos
+
+- **D:\veo\beta\pos_producao\tmp\_montar_final** -> `manhwa-drive:veo_backups/render_tmp` (374 MB) — 73 arquivos:
+  - aulas_ia_20261204_200908_final.mp4
+  - aulas_ia_20261204_200908_imp.mp4
+  - aulas_ia_20261204_200908_intro.mp4
+  - aulas_ia_20261204_200908_prop.mp4
+  - aulas_ia_20261204_200908_punch.mp4
+  - cassetadas_ia_20261118_041601_final.mp4
+  - cassetadas_ia_20261118_041601_imp.mp4
+  - cassetadas_ia_20261118_041601_intro.mp4
+  - cassetadas_ia_20261118_041601_prop.mp4
+  - cassetadas_ia_20261118_041601_punch.mp4
+  - cassetadas_ia_20261204_122309_final.mp4
+  - cassetadas_ia_20261204_122309_imp.mp4
+  - cassetadas_ia_20261204_122309_intro.mp4
+  - cassetadas_ia_20261204_122309_prop.mp4
+  - cassetadas_ia_20261204_122309_punch.mp4
+  - curiosidades_ia_20261205_061818_final.mp4
+  - curiosidades_ia_20261205_061818_imp.mp4
+  - curiosidades_ia_20261205_061818_intro.mp4
+  - curiosidades_ia_20261205_061818_prop.mp4
+  - curiosidades_ia_20261205_061818_punch.mp4
+  - danca_e_musica__20261204_125719_final.mp4
+  - danca_e_musica__20261204_125719_imp.mp4
+  - danca_e_musica__20261204_125719_intro.mp4
+  - danca_e_musica__20261204_125719_prop.mp4
+  - danca_e_musica__20261204_125719_punch.mp4
+  - dicas_fitness_20261117_223237_final.mp4
+  - dicas_fitness_20261117_223237_imp.mp4
+  - dicas_fitness_20261117_223237_intro.mp4
+  - dicas_fitness_20261117_223237_prop.mp4
+  - dicas_fitness_20261117_223237_punch.mp4
+  - fatos_bizarros_20261204_101642_final.mp4
+  - fatos_bizarros_20261204_101642_imp.mp4
+  - fatos_bizarros_20261204_101642_intro.mp4
+  - fatos_bizarros_20261204_101642_prop.mp4
+  - fatos_bizarros_20261204_101642_punch.mp4
+  - humor_de_ia_20261118_033353_final.mp4
+  - humor_de_ia_20261118_033353_imp.mp4
+  - humor_de_ia_20261118_033353_intro.mp4
+  - humor_de_ia_20261118_033353_prop.mp4
+  - humor_de_ia_20261118_033353_punch.mp4
+  - mitos_vs_verdad_20261204_192653_final.mp4
+  - mitos_vs_verdad_20261204_192653_imp.mp4
+  - mitos_vs_verdad_20261204_192653_intro.mp4
+  - mitos_vs_verdad_20261204_192653_prop.mp4
+  - mitos_vs_verdad_20261204_192653_punch.mp4
+  - recenas_ia_20261118_030607_final.mp4
+  - recenas_ia_20261118_030607_imp.mp4
+  - recenas_ia_20261118_030607_intro.mp4
+  - recenas_ia_20261118_030607_prop.mp4
+  - recenas_ia_20261118_030607_punch.mp4
+  - recenas_ia_20261204_164341_final.mp4
+  - recenas_ia_20261204_164341_imp.mp4
+  - recenas_ia_20261204_164341_prop.mp4
+  - robos_desastrad_20261204_180044_final.mp4
+  - robos_desastrad_20261204_180044_imp.mp4
+  - robos_desastrad_20261204_180044_intro.mp4
+  - robos_desastrad_20261204_180044_prop.mp4
+  - robos_desastrad_20261204_180044_punch.mp4
+  - segredos_do_oce_20261205_035618_final.mp4
+  - segredos_do_oce_20261205_035618_imp.mp4
+  - segredos_do_oce_20261205_035618_intro.mp4
+  - segredos_do_oce_20261205_035618_prop.mp4
+  - segredos_do_oce_20261205_035618_punch.mp4
+  - super_slow_ia_20261117_231104_final.mp4
+  - super_slow_ia_20261117_231104_imp.mp4
+  - super_slow_ia_20261117_231104_intro.mp4
+  - super_slow_ia_20261117_231104_prop.mp4
+  - super_slow_ia_20261117_231104_punch.mp4
+  - super_slow_ia_20261204_084656_final.mp4
+  - super_slow_ia_20261204_084656_imp.mp4
+  - super_slow_ia_20261204_084656_intro.mp4
+  - super_slow_ia_20261204_084656_prop.mp4
+  - super_slow_ia_20261204_084656_punch.mp4
