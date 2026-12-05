@@ -424,7 +424,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-11-02T10:08:04",
     "ultimo_sinal": {
-     "em": "2026-12-01T01:22:29",
+     "em": "2026-12-05T05:22:28",
      "tipo": "saude_morto",
      "maquina": "sti"
     },
@@ -1074,7 +1074,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-11-15T05:08:39",
     "ultimo_sinal": {
-     "em": "2026-12-04T22:20:04",
+     "em": "2026-12-05T06:24:31",
      "tipo": "saude_morto",
      "maquina": "acer"
     },
@@ -2459,7 +2459,7 @@
     "desde": "2026-10-30T01:07:56",
     "ultimo_degrau": "2026-11-03T11:08:53",
     "ultimo_sinal": {
-     "em": "2026-12-05T01:24:22",
+     "em": "2026-12-05T03:24:21",
      "tipo": "saude_morto",
      "maquina": "pc2"
     },
@@ -2564,7 +2564,7 @@
     "desde": "2026-10-30T10:07:57",
     "ultimo_degrau": "2026-11-05T13:08:06",
     "ultimo_sinal": {
-     "em": "2026-12-04T18:22:27",
+     "em": "2026-12-05T04:21:13",
      "tipo": "saude_morto",
      "maquina": "acer"
     },
@@ -4472,9 +4472,9 @@
    "desde": "2026-10-29T22:09:34",
    "ultimo_degrau": "2026-10-29T22:09:34",
    "ultimo_sinal": {
-    "em": "2026-12-04T22:24:54",
+    "em": "2026-12-05T06:24:31",
     "tipo": "saude_morto",
-    "conta": "empressinovare"
+    "conta": "filmescomia00"
    },
    "historico": [
     {

@@ -1,0 +1,118 @@
+{
+ "conta": "futebolcom.ia2",
+ "produto": "cardapio_digital",
+ "marca": "Cardápio Digital",
+ "titulo": "Como receber pedidos no WhatsApp sem perder nada",
+ "legenda": "Organize seus pedidos pelo WhatsApp com fotos no celular e inteligência artificial.\n\nLink no perfil.\n\n👉 Chame no direct • link no perfil\n\n#cardapiodigital #delivery #restaurante #lanchonete #gestaoderestaurante",
+ "roteiro": {
+  "gancho_tela": "Pedidos perdidos?",
+  "pergunta_cliente": "O pedido finalizado realmente cai direto na conversa do meu WhatsApp?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Eu achava que os pedidos iam se perder em outro sistema complicado.",
+    "visual": "imagem",
+    "cenario_en": "standing behind a clean and tidy wooden counter of a modern Brazilian cafe, bright light, professional, tidy, well lit",
+    "destaques": [
+     "pedidos iam se perder",
+     "sistema complicado"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261202_045010_2.png",
+    "prompt_en": "standing behind a clean and tidy wooden counter of a modern Brazilian cafe, bright light, professional, tidy, well lit, no people in focus"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "O cardápio digital direciona o pedido finalizado diretamente para o seu WhatsApp.",
+    "visual": "apresentador",
+    "cenario_en": "standing behind a clean and tidy wooden counter of a modern Brazilian cafe, bright light, professional, tidy, well lit",
+    "destaques": [
+     "cardápio digital direciona"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261202_045010_2.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261202_045010_2.png"
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Agora tudo chega organizado na nossa conversa e a cozinha prepara com tranquilidade.",
+    "visual": "imagem",
+    "cenario_en": "standing behind a clean and tidy wooden counter of a modern Brazilian cafe, bright light, professional, tidy, well lit",
+    "destaques": [
+     "tudo chega organizado",
+     "prepara com tranquilidade"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261202_045010_2.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261202_045010_2.png",
+    "prompt_en": "standing behind a clean and tidy wooden counter of a modern Brazilian cafe, bright light, professional, tidy, well lit, no people in focus"
+   }
+  ],
+  "legenda": "Organize seus pedidos pelo WhatsApp com fotos no celular e inteligência artificial.\n\nLink no perfil.",
+  "titulo": "Como receber pedidos no WhatsApp sem perder nada",
+  "modelo_roteiro": "antigravity/gemini-3.8-flash-tiered (Argon falhou)",
+  "pauta_id": "medo_perder_pedidos",
+  "pauta_tipo": "objecao",
+  "tempo_roteiro_s": 69,
+  "tentativas_roteiro": 1
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "fatos_desconhecidos",
+ "efeito_transicao": "eletrico",
+ "trilha": "Beyond - Patrick Patrikios.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\futebolcom.ia2_20261205_044512\\dono_2.mp4",
+ "duracao_s": 27.3,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-05T05:34:00",
+ "variante": "dono_tres_veo_final",
+ "cenas_dono_feitas": [
+  2
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [],
+ "veo_extra_feitos": [
+  "cartao"
+ ],
+ "veo_total": 2,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 5.28,
+   "fala": "O pedido finalizado realmente cai direto na conversa do meu WhatsApp?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 5.28,
+   "fim": 10.1,
+   "fala": "Eu achava que os pedidos iam se perder em outro sistema complicado.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 2,
+   "ini": 10.1,
+   "fim": 17.58,
+   "fala": "O cardápio digital direciona o pedido finalizado diretamente para o seu WhatsApp.",
+   "tipo": "dono"
+  },
+  {
+   "n": 3,
+   "ini": 17.58,
+   "fim": 23.45,
+   "fala": "Agora tudo chega organizado na nossa conversa e a cozinha prepara com tranquilidade.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 4,
+   "ini": 23.45,
+   "fim": 27.3,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ]
+}

@@ -926,3 +926,18 @@ STATUS: OK
 - O que fez (backup): Feito backup em D:\video-fila\vigia_backups\20261205_0235\ e atualizado claude_client.py e cortes_juri.py.
 - Estado: RESOLVIDO
 
+## 20261205_0635 — Disco D: com 4.08 GB livres (abaixo do limite de 8 GB)
+- Motivo / O que achei: Checagem ao vivo do disco D: confirmou 4.08 GB livres de 166.01 GB totais (~2.45% livre), enquanto o Wise Memory Optimizer está ativo (PID 6340).
+- Causa provável: Acúmulo normal de arquivos de produção, workspaces e render nas pastas compartilhadas.
+- CONSERTO PROPOSTO: nenhum (Modo Só Aviso: estritamente proibido apagar arquivos de workspace/materiais ou fazer limpeza de disco).
+- Estado: NADA A FAZER
+## 20261205_0656 — Bilionário Noturno: timeout no YouTube Studio ao carregar upload (`net::ERR_TIMED_OUT`)
+- Motivo / O que achei (`parceiro_postar.log`): `[2026-12-05 06:46:41] Bilionário Noturno: não subiu sem-obra-8fcd0d_cap1_20261113 (erro: Error: Page.goto: net::ERR_TIMED_OUT at https://studio.youtube.com/channel/UC5a8hc96KXJ62xak5vGYosQ/videos/upload?d=ud&hl=pt-BR)`
+- Causa provável: Lentidão momentânea de rede ou instabilidade no carregamento da página do YouTube Studio pelo Playwright/Puppeteer no canal Bilionário Noturno.
+- CONSERTO PROPOSTO: Nenhum (modo só aviso; aguardar nova tentativa automática do agendador do parceiro).
+- Estado: NADA A FAZER
+## 20261205_0716 — recap longo: 25 de 25 GPUs sem conta e 13 contas verificadas de 90
+- Motivo / O que achei (trecho de log): anime_health_monitor.log / anime_ocioso.log indicam que o recap longo está pausado porque todas as 25 GPUs estão sem conta livre ou verificada, com um total de 13 contas verificadas de 90.
+- Causa provável: Esgotamento temporário das cotas das contas livres/verificadas disponíveis nas plataformas de geração para o lote atual de recaps longos.
+- CONSERTO PROPOSTO: Nenhum (Modo só aviso ativo; aguardar renovação de cotas ou liberação automática de novas contas pelo sistema).
+- Estado: NADA A FAZER

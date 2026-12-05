@@ -1,4 +1,4 @@
-# Regras aprendidas — CORTES (atualizado 05/12 03:47; a sessão da linha aplica no pipeline)
+# Regras aprendidas — CORTES (atualizado 05/12 05:19; a sessão da linha aplica no pipeline)
 1. Posicionar legendas, tarjas e elementos estritamente na zona segura vertical (y 150-1580), com margem lateral mínima de 60px e respiro de 20px acima de y=1580.
 2. Garantir gancho inicial magnético forte nos primeiros 1.5-2 segundos com pergunta aberta marcante, choque direto ou dor imediata em 1ª pessoa, evitando aberturas abstratas.
 3. Manter movimento visual ativo acima de 15-20% por cena com zoom dinâmico contínuo, pan, jump cuts ou b-rolls, elevando cenas abaixo de 8% de movimento.
@@ -21,4 +21,6 @@
 20. Ajustar o timing, o agrupamento e o tamanho das palavras na legenda para que formem blocos coesos e unidades de sentido fluidas desde o início, evitando termos isolados cortados ou leitura rápida demais.
 21. Posicionar tarjas superiores, alertas, legendas e elementos gráficos livres de sobreposição sobre rostos ou áreas faciais principais, mantendo margens seguras e centralização.
 22. Garantir que todos os títulos superiores, tarjas e palavras em destaque caibam inteiros na zona segura horizontal e vertical sem cortes nas bordas.
-23. Acelerar o surgimento dos elementos ou avançar o corte inicial para evitar frames quase vazios no início das cenas.
+23. Aplicar zoom-in ou pan dinâmico imediato nas cenas iniciais e de transição para eliminar qualquer sensação de imagem estática ou travada.
+24. Reposicionar avatares, marcas d'água e elementos gráficos secundários abaixo de y=150 e distantes das bordas, garantindo que nunca sobreponham áreas centrais de ação, legendas ou elementos de UI.
+25. Ajustar a espessura e opacidade das sombras e bordas pretas ao redor das legendas para garantir legibilidade instantânea sobre qualquer fundo claro ou gramados.

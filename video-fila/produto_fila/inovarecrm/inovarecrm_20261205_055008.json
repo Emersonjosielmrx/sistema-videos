@@ -1,0 +1,116 @@
+{
+ "conta": "inovarecrm",
+ "produto": "crm_chatwoot",
+ "marca": "Inovare CRM",
+ "titulo": "Saiba qual atendente resolveu o chamado do seu cliente",
+ "legenda": "Tenha controle total do suporte da sua empresa com tickets organizados por atendente. Saiba exatamente quem resolveu cada chamado com facilidade.\n\nLink no perfil\n\n👉 Chame no direct • link no perfil",
+ "roteiro": {
+  "gancho_tela": "Quem atendeu o chamado?",
+  "pergunta_cliente": "Tem como saber qual atendente ficou responsável pelo chamado do cliente?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "O cliente cobra status de um problema e ninguém sabe quem atendeu na hora.",
+    "visual": "apresentador",
+    "cenario_en": "a clean and well lit modern Brazilian office with a professional desk",
+    "destaques": [
+     "ninguém sabe quem atendeu"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261205_055039_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "Organizamos o atendimento com a gestão de tickets por atendente em um só lugar.",
+    "visual": "apresentador",
+    "cenario_en": "a clean and well lit modern Brazilian office with a professional desk",
+    "destaques": [
+     "gestão de tickets",
+     "um só lugar"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261205_055039_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261205_055039_1.png"
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Agora cada chamado tem um responsável claro e o cliente recebe a resposta certa.",
+    "visual": "imagem",
+    "cenario_en": "a clean and well lit modern Brazilian office with a professional desk",
+    "destaques": [
+     "responsável claro",
+     "resposta certa"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261205_055039_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261205_055039_1.png",
+    "prompt_en": "a clean and well lit modern Brazilian office with a professional desk, no people in focus"
+   }
+  ],
+  "legenda": "Tenha controle total do suporte da sua empresa com tickets organizados por atendente. Saiba exatamente quem resolveu cada chamado com facilidade.\n\nLink no perfil",
+  "titulo": "Saiba qual atendente resolveu o chamado do seu cliente",
+  "modelo_roteiro": "antigravity/gemini-3.8-flash-tiered (Argon falhou)",
+  "pauta_id": "cliente_cobrando_retorno",
+  "pauta_tipo": "dor",
+  "tempo_roteiro_s": 29,
+  "tentativas_roteiro": 1
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "pica_pau",
+ "efeito_transicao": "eletrico",
+ "trilha": "calm_chill.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\inovarecrm_20261205_055008\\dono_2.mp4",
+ "duracao_s": 28.6,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-05T06:32:28",
+ "variante": "dono_tres",
+ "cenas_dono_feitas": [
+  1,
+  2
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [],
+ "veo_extra_feitos": [],
+ "veo_total": 2,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 5.2,
+   "fala": "Tem como saber qual atendente ficou responsável pelo chamado do cliente?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 5.2,
+   "fim": 11.96,
+   "fala": "O cliente cobra status de um problema e ninguém sabe quem atendeu na hora.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 11.96,
+   "fim": 18.73,
+   "fala": "Organizamos o atendimento com a gestão de tickets por atendente em um só lugar.",
+   "tipo": "dono"
+  },
+  {
+   "n": 3,
+   "ini": 18.73,
+   "fim": 24.66,
+   "fala": "Agora cada chamado tem um responsável claro e o cliente recebe a resposta certa.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 4,
+   "ini": 24.66,
+   "fim": 28.6,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "conta": "inovarecrm",
+ "marca": "Inovare CRM",
+ "capa": "Tem como saber qual atendente ficou responsável pelo chamado do cliente?",
+ "origem": "roteiro do vídeo de produto",
+ "slides": [
+  {
+   "titulo": "O problema",
+   "texto": "O cliente cobra status de um problema e ninguém sabe quem atendeu na hora."
+  },
+  {
+   "titulo": "Como funciona",
+   "texto": "Organizamos o atendimento com a gestão de tickets por atendente em um só lugar."
+  },
+  {
+   "titulo": "O resultado",
+   "texto": "Agora cada chamado tem um responsável claro e o cliente recebe a resposta certa."
+  }
+ ],
+ "legenda": "Tenha controle total do suporte da sua empresa com tickets organizados por atendente. Saiba exatamente quem resolveu cada chamado com facilidade.\n\nLink no perfil\n\n👉 Chame no direct • link no perfil",
+ "gerado_em": "2026-12-05T06:46:44"
+}

@@ -1,4 +1,4 @@
-# 🔥 O que está em alta no nosso nicho — 04/12 06:42
+# 🔥 O que está em alta no nosso nicho — 05/12 06:40
 
 Fonte: last30days (YouTube + Reddit, últimos 30 dias), rodado no notebook asusx. Use os TÍTULOS como modelo de fórmula e os TRECHOS como modelo de gancho de abertura (não copiar texto).
 

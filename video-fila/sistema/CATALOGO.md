@@ -5,7 +5,7 @@
 | A | **comentarios** — Vídeos de comentários | ativo | 2/2 | — | 0 | — |
 | A | **controlador** — Controlador geral de vídeos (dispara produção nas máquinas) | ativo | 4/4 | — | 0 | — |
 | A | **cortes** — Cortes (último vídeo, agente de cortes) | parcial | 1/3 | — | 0 | — |
-| A | **empresas** — Reels/carrossel das empresas (MS Energy, Globo, Advance, Açaí, marcas) | ativo | 13/17 | parado > 12 h | 5 | — |
+| A | **empresas** — Reels/carrossel das empresas (MS Energy, Globo, Advance, Açaí, marcas) | ativo | 11/17 | parado > 12 h | 5 | — |
 | A | **fabrica-poses** — Fábrica de poses | parcial | 1/1 | — | 0 | — |
 | A | **hipercool** — Hipercool (produção antiga) | parcial | 3/7 | — | 0 | — |
 | A | **historias** — Histórias em Frames | parado | 0/1 | — | 0 | — |
