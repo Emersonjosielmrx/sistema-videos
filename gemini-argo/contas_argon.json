@@ -4,31 +4,31 @@
    "email": "emersonjosiel2029@gmail.com",
    "apelido": "emersonjosiel2029",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-05T08:07",
+   "ultimo_uso": "2026-12-05T12:02",
    "erros_seguidos": 0,
-   "volta_exata": true,
+   "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 2879,
-    "erros": 527,
-    "seg_total": 108250.7
+    "ok": 2902,
+    "erros": 528,
+    "seg_total": 108888.4
    },
-   "ultimo_erro": "passou de 580s (a VPS já desistiu)",
-   "voltou_em": "2026-12-05T06:25",
+   "ultimo_erro": "HTTPSConnectionPool(host='gemini.google.com', port=443): Max retries exceeded with url: /app (Caused by SSLError(SSLEOFE",
+   "voltou_em": "2026-12-05T09:50",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "emersonjosiel2030@gmail.com",
    "apelido": "emersonjosiel2030",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-05T07:09",
+   "ultimo_uso": "2026-12-05T11:33",
    "erros_seguidos": 0,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1745,
+    "ok": 1756,
     "erros": 471,
-    "seg_total": 76305.2
+    "seg_total": 76616.7
    },
    "voltou_em": "2026-12-04T18:36",
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
@@ -227,12 +227,12 @@
    "email": "filmescomia1@gmail.com",
    "apelido": "filmescomia1",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-04T03:55",
-   "erros_seguidos": 2,
+   "ultimo_uso": "2026-12-05T09:59",
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 450,
-    "erros": 251,
+    "erros": 252,
     "seg_total": 19723.0
    },
    "volta_exata": false,

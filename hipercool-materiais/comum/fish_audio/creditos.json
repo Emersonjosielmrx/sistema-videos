@@ -76,8 +76,8 @@
  "filmescomia1@gmail.com": {
   "restantes": 6980,
   "total": 8000,
-  "logado": true,
-  "erro": null,
+  "logado": false,
+  "erro": "sessão vencida",
   "gasto_desde_leitura": 0,
   "lido_em": "2026-11-26T16:24"
  },
@@ -356,8 +356,8 @@
  "emersonjosiel2035@gmail.com": {
   "restantes": 7082,
   "total": 8000,
-  "logado": true,
-  "erro": null,
+  "logado": false,
+  "erro": "sessão vencida",
   "gasto_desde_leitura": 0,
   "lido_em": "2026-11-26T16:01"
  },

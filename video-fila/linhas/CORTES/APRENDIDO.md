@@ -1,6 +1,6 @@
-# Regras aprendidas — CORTES (atualizado 05/12 05:19; a sessão da linha aplica no pipeline)
+# Regras aprendidas — CORTES (atualizado 05/12 08:51; a sessão da linha aplica no pipeline)
 1. Posicionar legendas, tarjas e elementos estritamente na zona segura vertical (y 150-1580), com margem lateral mínima de 60px e respiro de 20px acima de y=1580.
-2. Garantir gancho inicial magnético forte nos primeiros 1.5-2 segundos com pergunta aberta marcante, choque direto ou dor imediata em 1ª pessoa, evitando aberturas abstratas.
+2. Garantir gancho inicial magnético forte nos primeiros 1.5-2 segundos com pergunta aberta marcante, choque direto ou dor imediata em 1ª pessoa, evitando aberturas genéricas ou abstratas.
 3. Manter movimento visual ativo acima de 15-20% por cena com zoom dinâmico contínuo, pan, jump cuts ou b-rolls, elevando cenas abaixo de 8% de movimento.
 4. Sincronizar rigorosamente cada palavra exibida com a narração em 1ª pessoa, posicionando-as estritamente na zona segura sem tocar na barra de progresso ou interfaces.
 5. Remover textos estáticos redundantes, tarjas poluídas, caixas de chat invasivas, elementos borrados, resíduos gráficos e textos de debug ou instruções visuais nos primeiros segundos.
@@ -15,7 +15,7 @@
 14. Garantir estrita correspondência temática e alta dinâmica entre o fundo exibido e o enredo narrado, acompanhando o verbo ou objeto da ação sem descasamento de expectativa.
 15. Dividir blocos de legendas longas e distribuí-las sequencialmente no tempo, evitando espalhar múltiplas palavras secundárias ou termos flutuantes isolados.
 16. Elevar elementos de chamada para ação, créditos e tarjas de aviso para a zona superior segura (acima de y=150) ou áreas dedicadas livres, sem invadir o limite superior ou sobrepor botões/textos da tela final.
-17. Garantir revisão rigorosa de ortografia sem acentos gráficos incorretos, concordância estrita, grafia coesa sem aglutinação e correção exata de termos.
+17. Garantir revisão rigorosa de ortografia, pontuação correta e segmentação impecável das palavras para evitar cortes incorretos ou termos truncados.
 18. Cobrir completamente legendas nativas de players ou textos estáticos com tarjas limpas, opacas e dimensionadas dentro da zona segura horizontal (margem de 60px) abaixo de y=1580, evitando exibir artefatos cortados parciais.
 19. Garantir transições e correspondência exata de cor, iluminação e tom entre a última cena e a primeira cena para maximizar o match do loop infinito.
 20. Ajustar o timing, o agrupamento e o tamanho das palavras na legenda para que formem blocos coesos e unidades de sentido fluidas desde o início, evitando termos isolados cortados ou leitura rápida demais.
@@ -23,4 +23,4 @@
 22. Garantir que todos os títulos superiores, tarjas e palavras em destaque caibam inteiros na zona segura horizontal e vertical sem cortes nas bordas.
 23. Aplicar zoom-in ou pan dinâmico imediato nas cenas iniciais e de transição para eliminar qualquer sensação de imagem estática ou travada.
 24. Reposicionar avatares, marcas d'água e elementos gráficos secundários abaixo de y=150 e distantes das bordas, garantindo que nunca sobreponham áreas centrais de ação, legendas ou elementos de UI.
-25. Ajustar a espessura e opacidade das sombras e bordas pretas ao redor das legendas para garantir legibilidade instantânea sobre qualquer fundo claro ou gramados.
+25. Ajustar o alinhamento estrito e a limpeza visual das legendas e adesivos centrais e inferiores, eliminando sobreposições com legendas anteriores, artefatos de transição ou duplicações excessivas de textos.

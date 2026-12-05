@@ -2185,3 +2185,6 @@
 - 2026-12-05 00:22 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): TikTok: sem sucesso há 9999 h (limite 8 h) EVIDÊNCIA: D:\postador-de-videos\logs\ → [20261205_001119_2cac.md](20261205_001119_2cac.md)
 - 2026-12-05 05:03 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): instagram: 0 posts até 05:00, normal ~6 EVIDÊNCIA: ledger/logs de instagram: hoje → [20261205_050157_a480.md](20261205_050157_a480.md)
 - 2026-12-05 06:35 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: VigiaVideos (0x1, 05 06:15) EVIDÊNCIA: Achado pela ROND → [20261205_063126_3119.md](20261205_063126_3119.md)
+- 2026-12-05 11:02 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): instagram: 0 posts até 11:00, normal ~8 EVIDÊNCIA: ledger/logs de instagram: hoje → [20261205_110137_5009.md](20261205_110137_5009.md)
+- 2026-12-05 11:33 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] sti: !! DISCO ACIMA DE 85% (85%) EVIDÊNCIA: Achado pela RONDA GERAL (D:\v → [20261205_113117_fd89.md](20261205_113117_fd89.md)
+- 2026-12-05 11:36 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): Jacqu → [20261205_113117_01b2.md](20261205_113117_01b2.md)

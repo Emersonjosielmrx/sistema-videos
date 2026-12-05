@@ -1,6 +1,6 @@
 # Aprendizado com os parceiros — PARA IMPLEMENTAR (refeito a cada rodada; não editar à mão)
 
-Atualizado 05/12/2026 07:20. Gerado por D:\video-fila\aprendizado.py.
+Atualizado 05/12/2026 10:36. Gerado por D:\video-fila\aprendizado.py.
 
 OBRIGATÓRIO (dona 01/11): ninguém implanta isto sozinho — o chat que for melhorar vídeo analisa estes itens
 ANTES de editar e marca cada um. Passo a passo: D:\video-fila\aprendizado\LEIA_ANTES_DE_MELHORAR.md
@@ -14,7 +14,7 @@ com backup) ou descartar com motivo. Depois:
 Candidato = o dono não respondeu em 24 h e a nota era >= 7: é sugestão, não ordem. Cuidado com o que já existe
 na produção, com humor/visual que derruba monetização e com marca do parceiro (não copiar marca).
 
-## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (7)
+## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (9)
 
 ### 1. [visual] Inversão espelhada (flip horizontal) e efeito de reflexo/vidro de cafeteria com texto invertido.
 - visto em 1 vídeo(s) · nota máx. 7 · modelos: gemini
@@ -64,6 +64,20 @@ na produção, com humor/visual que derruba monetização e com marca do parceir
 - por que é novo: Estilo visual de tags textuais ao estilo 'RPG/visual novel' apontando características absurdas dos personagens caídos no chão.
 - exemplos: https://www.youtube.com/watch?v=F4szP1PPx-U seg 408.6 (trecho 5205cfc9.mp4)
 - ids: 5205cfc9
+
+### 8. [visual] Uso de avatares de anime circulares no canto superior esquerdo acompanhados do rótulo do gênero (ex: 'shonen', 'seinen', 'slice of life') para categorizar visualmente cada seção do vídeo.
+- visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
+- como aplicar: Criar overlays circulares com ícones ou recortes de personagens associados a categorias específicas e posicionar no canto superior esquerdo junto ao nome do tema.
+- por que é novo: Apesar de termos elementos gráficos, não utilizamos miniaturas circulares temáticas com rótulos tipografados no canto superior esquerdo para introduzir categorias de forma consistente em cada corte.
+- exemplos: https://www.youtube.com/watch?v=B7GxB0bq7h0 seg 0.0 (trecho be5f5c8b.mp4)
+- ids: be5f5c8b
+
+### 9. [visual] Desenhos esquemáticos estilo stickman desenhados à mão integrados com memes, recortes de cenas e legendas escritas em fonte infantil/informal (estilo lousa ou rascunho).
+- visto em 1 vídeo(s) · nota máx. 9 · modelos: gemini
+- como aplicar: Desenvolver assets de stickmen com traços imperfeitos e setas vermelhas apontando para os personagens para explicar piadas visuais de forma irônica.
+- por que é novo: Mistura humor de bonecos palito desenhados com setas vermelhas rabiscadas diretamente sobre a tela, o que dá uma estética de meme de internet orgânico e autêntico que não usamos sistematicamente.
+- exemplos: https://www.youtube.com/watch?v=B7GxB0bq7h0 seg 36.0 (trecho 3bb71ca7.mp4)
+- ids: 3bb71ca7
 
 ## B. Candidatos (sem resposta em 24 h): 538 grupo(s), os 40 mais fortes
 

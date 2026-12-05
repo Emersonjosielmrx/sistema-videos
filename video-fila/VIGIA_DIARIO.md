@@ -941,3 +941,15 @@ STATUS: OK
 - Causa provável: Esgotamento temporário das cotas das contas livres/verificadas disponíveis nas plataformas de geração para o lote atual de recaps longos.
 - CONSERTO PROPOSTO: Nenhum (Modo só aviso ativo; aguardar renovação de cotas ou liberação automática de novas contas pelo sistema).
 - Estado: NADA A FAZER
+
+## 20261205_0815 — recap longo: status da VPS ilegível (URLError: timeout) / PC2 temporariamente sem resposta
+- Motivo / O que achei (trecho de log): anime_health_monitor.log relata falhas transientes de rede (URLError/timeout) e verificação do worker do PC2 sem resposta momentânea, mas as postagens e produção seguem operando normalmente (30 recaps nas últimas 12h).
+- Causa provável: Instabilidade temporária de rede ou latência na consulta externa.
+- CONSERTO PROPOSTO: nenhum (falha transiente resolvida automaticamente pelos loops de monitoramento).
+- Estado: NADA A FAZER
+
+## 20261205_1156 — Disco D com 4.41 GB livres, WiseMemoryOptimzer ativo, crons de continue configurados
+- Motivo / O que achei: Disco D com 4.41 GB livres (abaixo do limite de 8 GB). Processo WiseMemoryOptimzer ativo (PID 6340). Crons de continue configurados (6 crons).
+- Causa provável: Uso normal de arquivos e cache em disco D.
+- CONSERTO PROPOSTO: Nenhum (Modo só aviso / verificação de rotina e otimizador ativo).
+- Estado: NADA A FAZER
