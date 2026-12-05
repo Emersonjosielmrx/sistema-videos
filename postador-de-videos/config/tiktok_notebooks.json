@@ -702,11 +702,11 @@
     },
     "asusx": {
       "resultado": "codigo_noite",
-      "t": 1796407583.6791282
+      "t": 1796430214.761216
     },
     "itau": {
       "resultado": "codigo_noite",
-      "t": 1796408122.0081291
+      "t": 1796431446.784401
     }
   },
   "en1653964": {
@@ -1243,12 +1243,12 @@
       "t": 1794845054.0018172
     },
     "asusx": {
-      "resultado": "nao_logou",
-      "t": 1796408359.6588135
+      "resultado": "logado @emerson.cunha52",
+      "t": 1796431657.1733623
     },
     "itau": {
       "resultado": "nao_logou",
-      "t": 1796408542.2680979
+      "t": 1796431851.426432
     }
   },
   "revolutionemerson3": {

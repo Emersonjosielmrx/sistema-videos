@@ -901,3 +901,6 @@ STATUS: OK
 - Causa provável: Instabilidade temporária de rede ou proxy na conexão com serviços externos (VPS / Telegram).
 - CONSERTO PROPOSTO: nenhum (falha transiente de rede resolvida automaticamente pelas tentativas subsequentes do sistema).
 - Estado: NADA A FAZER
+
+## 20261204_2335 — Assist-IA Investimentos: sem-obra-401899_cap1_20261204 barrado contra envio em dobro
+- Motivo / O que achei (trecho de log): [2026-12-04 23:24:19] Assist-IA Investimentos: sem-obra-401899_cap1_20261204 barrado contra envio em dobro (envio anterior desta pasta falhou DEPOIS do botão final em 2026-12-04T21:48 (pode já estar no canal) — confira no Studio)\n- Causa provável: A tentativa anterior falhou com TargetClosedError: Page.wait_for_timeout: Page crashed (print: None) logo após clicar no botão final, ativando a proteção contra envios em dobro do script de postagem.\n- CONSERTO PROPOSTO: Verificar manualmente no YouTube Studio do canal Assist-IA Investimentos se o vídeo sem-obra-401899_cap1_20261204 foi efetivamente publicado/agendado. Se não estiver lá, remover a marcação de envio duplicado no ledger/pasta e rodar a postagem manualmente com D:\veo\venv\Scripts\python.exe bin\parceiro_diario.py postar.\n- Estado: PRECISA REVISÃO

@@ -109,8 +109,7 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ],
-  "viral_desde": "2026-12-04T15:06:10"
+  ]
  },
  "misterios_noturnos": {
   "degrau": 2,
@@ -233,7 +232,8 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ]
+  ],
+  "viral_desde": "2026-12-04T22:25:25"
  },
  "mundo_que_nao_existe": {
   "degrau": 2,
