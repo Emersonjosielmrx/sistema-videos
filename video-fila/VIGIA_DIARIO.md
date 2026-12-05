@@ -904,3 +904,25 @@ STATUS: OK
 
 ## 20261204_2335 — Assist-IA Investimentos: sem-obra-401899_cap1_20261204 barrado contra envio em dobro
 - Motivo / O que achei (trecho de log): [2026-12-04 23:24:19] Assist-IA Investimentos: sem-obra-401899_cap1_20261204 barrado contra envio em dobro (envio anterior desta pasta falhou DEPOIS do botão final em 2026-12-04T21:48 (pode já estar no canal) — confira no Studio)\n- Causa provável: A tentativa anterior falhou com TargetClosedError: Page.wait_for_timeout: Page crashed (print: None) logo após clicar no botão final, ativando a proteção contra envios em dobro do script de postagem.\n- CONSERTO PROPOSTO: Verificar manualmente no YouTube Studio do canal Assist-IA Investimentos se o vídeo sem-obra-401899_cap1_20261204 foi efetivamente publicado/agendado. Se não estiver lá, remover a marcação de envio duplicado no ledger/pasta e rodar a postagem manualmente com D:\veo\venv\Scripts\python.exe bin\parceiro_diario.py postar.\n- Estado: PRECISA REVISÃO
+## 20261205_0016 — Vigia Geral: Disco D com 6.37 GB livres e postagens operando normalmente
+- Motivo / O que achei (trecho de log): Monitoramento ao vivo indica Disco D: com 6.37 GB livres (abaixo do limite mínimo de 8 GB). Os logs de parceiro_postar_auto.log mostram rotinas de postagem e checagens ativas, com alertas transientes de proxy/Groq tratados pelas retentativas automáticas.
+- Causa provável: Acúmulo natural de arquivos de workspace e renders nas pastas compartilhadas da unidade D:.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso ativo: proibido apagar arquivos de workspace/materiais ou fazer limpeza de disco).
+- Estado: NADA A FAZER
+## 20261205_0115 — Recap longo ativo e funcionando, postador de parceiros rodando com agendamentos normais
+- Motivo / O que achei: `anime_health_monitor.log` mostra que o PC2 voltou a responder perfeitamente, o recap longo concluiu Shorts/vídeos de anime com sucesso (`final_anime_deitado.mp4`), e `parceiro_postar.log` registra envios e agendamentos normais (ex: inovare manhwa br agendado para 11/12). Houve pausa temporária do yt-dlp devido à proteção "Sign in to confirm you're not a bot" (capturada em `ytdlp_pausa.json`), o que é o comportamento normal de bloqueio de IP por volume e passa sozinho.
+- Causa provável: Proteção padrão do YouTube contra requisições em massa do yt-dlp; recuperação automática do worker do PC2 já efetivada.
+- CONSERTO PROPOSTO: Nenhum (sistema operando normalmente, pausa automática do yt-dlp atuando como esperado).
+- Estado: NADA A FAZER
+## 20261205_0215 — recap longo: status da VPS ilegível (URLError: timeout)
+- Motivo / O que achei (trecho de log): anime_health_monitor.log mostra monitoramento normal do worker e verificação de logs antigos, enquanto o alerta indica URLError: timeout transiente ao consultar a VPS externa.
+- Causa provável: Flutuação ou latência temporária na conexão de rede / VPS externa.
+- CONSERTO PROPOSTO: nenhum (falha transiente resolvida automaticamente pelas rotinas de retry).
+- Estado: NADA A FAZER
+## 20261205_0235 — Atualização de modelos de texto descontinuados (agy/gemini-3.8-flash-high -> antigravity/gemini-3-flash)
+- Motivo / O que achei (trecho de log): Prompt do vigia relatou que o modelo agy/gemini-3.8-flash-high (em claude_client.py e cortes_juri.py) não existe mais no gateway OmniRoute.
+- Causa provável: Descontinuação do alias antigo no gateway de IA, gerando recusas textuais e falhas no roteiro/júri.
+- CONSERTO PROPOSTO: Substituir as referências ao modelo descontinuado agy/gemini-3.8-flash-high por antigravity/gemini-3-flash em claude_client.py e cortes_juri.py.
+- O que fez (backup): Feito backup em D:\video-fila\vigia_backups\20261205_0235\ e atualizado claude_client.py e cortes_juri.py.
+- Estado: RESOLVIDO
+

@@ -2459,7 +2459,7 @@
     "desde": "2026-10-30T01:07:56",
     "ultimo_degrau": "2026-11-03T11:08:53",
     "ultimo_sinal": {
-     "em": "2026-12-04T22:24:54",
+     "em": "2026-12-05T01:24:22",
      "tipo": "saude_morto",
      "maquina": "pc2"
     },
@@ -3005,7 +3005,7 @@
     "base": 90,
     "nivel": 6,
     "teto": 180,
-    "estado": "segurando",
+    "estado": "subindo",
     "desde": "2026-11-20T13:08:06",
     "ultimo_degrau": "2026-11-26T18:09:38",
     "ultimo_sinal": {

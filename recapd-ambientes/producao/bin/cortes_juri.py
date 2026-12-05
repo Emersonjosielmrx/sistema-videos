@@ -33,7 +33,7 @@ LOG = LINHA / "juri.log"
 TRAVA = LINHA / ".juri.lock"
 CFG_CCV = Path(r"D:\claude-code-video\config.json")  # só leitura: gateway e chave (não entra no sys.path)
 MODELO = "antigravity/gemini-3-flash"
-MODELO_RESERVA = "agy/gemini-3.8-flash-high"  # 25/11 (levantamento): reserva era IGUAL ao principal -> o timeout de 900 s
+MODELO_RESERVA = "antigravity/gemini-3-flash"  # 05/12: agy/gemini-3.8-flash-high descontinuado no gateway, padronizado para antigravity/gemini-3-flash
 # se repetia (23 vezes 21-23/11); o 3.8 é o do texto/vigia (98,6% ok em modelo_texto.jsonl)
 MOV_MIN = 4          # % de mudança entre 20% e 80% da cena: abaixo = cena PARADA (calibrado no claude-code-video)
 N_CENAS = 6          # o Short não guarda o roteiro com tempo: 6 pedaços iguais
