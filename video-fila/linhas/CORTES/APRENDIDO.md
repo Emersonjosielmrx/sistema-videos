@@ -1,4 +1,4 @@
-# Regras aprendidas — CORTES (atualizado 05/12 08:51; a sessão da linha aplica no pipeline)
+# Regras aprendidas — CORTES (atualizado 05/12 12:59; a sessão da linha aplica no pipeline)
 1. Posicionar legendas, tarjas e elementos estritamente na zona segura vertical (y 150-1580), com margem lateral mínima de 60px e respiro de 20px acima de y=1580.
 2. Garantir gancho inicial magnético forte nos primeiros 1.5-2 segundos com pergunta aberta marcante, choque direto ou dor imediata em 1ª pessoa, evitando aberturas genéricas ou abstratas.
 3. Manter movimento visual ativo acima de 15-20% por cena com zoom dinâmico contínuo, pan, jump cuts ou b-rolls, elevando cenas abaixo de 8% de movimento.
@@ -9,7 +9,7 @@
 8. Adicionar efeitos de escala (pulse) na palavra principal, transições dinâmicas e elementos visuais ou sonoros no terço médio e alta tensão.
 9. Garantir preenchimento vertical 9:16 completo ajustando brilho, contraste e crop de painéis ou vídeos de fundo para corrigir trechos escuros ou estourados.
 10. Garantir alta opacidade nas tarjas, texto de alto contraste com contorno/stroke forte ou vinheta escura no fundo e ajuste adequado de tamanho e posicionamento.
-11. Garantir cor de legenda padrão (letras brancas/amarelas com borda/sombra preta grossa) em todas as palavras, unificando estilizações sem destacar letras isoladas ou usar fundos de balão desnecessários.
+11. Garantir cor de legenda padrão (letras brancas/amarelas com borda/sombra preta grossa e fundo translúcido opcional) em todas as palavras, destacando termos iniciais do gancho com contraste forte.
 12. Garantir sincronização estrita de tarjas e nomes com os ingredientes, textos, produtos, temas do título e imagens reais exibidas no quadro sem ambiguidade.
 13. Garantir fluidez e emenda contínua da frase final aberta diretamente na primeira frase para manter o loop de retenção perfeito.
 14. Garantir estrita correspondência temática e alta dinâmica entre o fundo exibido e o enredo narrado, acompanhando o verbo ou objeto da ação sem descasamento de expectativa.
@@ -23,4 +23,4 @@
 22. Garantir que todos os títulos superiores, tarjas e palavras em destaque caibam inteiros na zona segura horizontal e vertical sem cortes nas bordas.
 23. Aplicar zoom-in ou pan dinâmico imediato nas cenas iniciais e de transição para eliminar qualquer sensação de imagem estática ou travada.
 24. Reposicionar avatares, marcas d'água e elementos gráficos secundários abaixo de y=150 e distantes das bordas, garantindo que nunca sobreponham áreas centrais de ação, legendas ou elementos de UI.
-25. Ajustar o alinhamento estrito e a limpeza visual das legendas e adesivos centrais e inferiores, eliminando sobreposições com legendas anteriores, artefatos de transição ou duplicações excessivas de textos.
+25. Cortar ou escurecer os segundos finais do vídeo de fundo e ajustar levemente o espaçamento vertical para evitar concorrência visual com interfaces nativas ou sobreposição com tarjas.

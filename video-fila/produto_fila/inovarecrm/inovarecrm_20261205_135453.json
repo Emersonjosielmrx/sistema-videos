@@ -1,0 +1,126 @@
+{
+ "conta": "inovarecrm",
+ "produto": "crm_chatwoot",
+ "marca": "Inovare CRM",
+ "titulo": "A diferença do CRM Chatwoot IA",
+ "legenda": "Entenda como um atendimento organizado com inteligência artificial transforma a rotina da sua empresa. Link no perfil\n\n👉 Chame no direct • link no perfil",
+ "roteiro": {
+  "gancho_tela": "Diferença do Chatwoot com IA",
+  "pergunta_cliente": "Qual é a diferença desse Chatwoot com IA para um sistema comum de mensagens?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Mensagens comuns espalham pedidos e suporte, gerando confusão e perda de dados importantes.",
+    "visual": "apresentador",
+    "cenario_en": "a clean and modern small business office, tidy and well lit, professional atmosphere",
+    "prompt_en": "",
+    "destaques": [
+     "espalham pedidos",
+     "perda de dados"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261205_135652_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "Unimos atendimento e helpdesk com inteligência artificial para organizar histórico e chamados do cliente.",
+    "visual": "conversa",
+    "prompt_en": "",
+    "cenario_en": "",
+    "destaques": [],
+    "conversa": [
+     {
+      "de": "cliente",
+      "texto": "Preciso de ajuda com meu pedido."
+     },
+     {
+      "de": "empresa",
+      "texto": "Localizei seu histórico. O chamado foi aberto e já estou verificando."
+     },
+     {
+      "de": "cliente",
+      "texto": "Muito rápido, obrigado."
+     }
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Tenho total controle da operação e atendo com muito mais segurança e agilidade.",
+    "visual": "imagem",
+    "cenario_en": "a clean and modern small business office, tidy and well lit, professional atmosphere",
+    "prompt_en": "a clean and modern small business office, tidy and well lit, professional atmosphere, no people in focus",
+    "destaques": [
+     "total controle",
+     "mais segurança"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261205_135652_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261205_135652_1.png"
+   }
+  ],
+  "legenda": "Entenda como um atendimento organizado com inteligência artificial transforma a rotina da sua empresa. Link no perfil",
+  "titulo": "A diferença do CRM Chatwoot IA",
+  "modelo_roteiro": "antigravity/gemini-3.8-flash-tiered (Argon falhou)",
+  "pauta_id": "faq_o_que_e_chatwoot_ia",
+  "pauta_tipo": "pergunta_frequente",
+  "tempo_roteiro_s": 111,
+  "tentativas_roteiro": 2
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "fatos_desconhecidos",
+ "efeito_transicao": "eletrico",
+ "trilha": "calm_chill.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\inovarecrm_20261205_135453\\dono_1.mp4",
+ "duracao_s": 31.23,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-05T15:21:39",
+ "variante": "dono_abre_fecha",
+ "cenas_dono_feitas": [
+  1
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [],
+ "veo_extra_feitos": [],
+ "veo_total": 1,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 6.48,
+   "fala": "Qual é a diferença desse Chatwoot com IA para um sistema comum de mensagens?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 6.48,
+   "fim": 14.31,
+   "fala": "Mensagens comuns espalham pedidos e suporte, gerando confusão e perda de dados importantes.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 14.31,
+   "fim": 21.53,
+   "fala": "Unimos atendimento e helpdesk com inteligência artificial para organizar histórico e chamados do cliente.",
+   "tipo": "conversa"
+  },
+  {
+   "n": 3,
+   "ini": 21.53,
+   "fim": 27.29,
+   "fala": "Tenho total controle da operação e atendo com muito mais segurança e agilidade.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 4,
+   "ini": 27.29,
+   "fim": 31.23,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ]
+}

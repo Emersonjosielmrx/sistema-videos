@@ -1,14 +1,14 @@
 {
  "contas": 29,
- "prontas": 5,
- "cookies_mortos": 24,
+ "prontas": 6,
+ "cookies_mortos": 23,
  "sem_cota": 0,
  "bloqueadas": 0,
  "aguardando_oi": 10,
  "proxima_volta": null,
  "ultimas_voltas": [
   [
-   "2026-12-05T09:50",
+   "2026-12-05T16:04",
    "emersonjosiel2029"
   ],
   [
@@ -40,14 +40,15 @@
    "en1653964"
   ]
  ],
- "em": "2026-12-05T12:10:37",
- "duracao_s": 456,
- "conferidas": 3,
+ "em": "2026-12-05T16:39:34",
+ "duracao_s": 980,
+ "conferidas": 4,
  "mortas_vistas": [
   "comoseriasecomia",
   "emersonjosiel2033",
   "inovaremanhwaverseesp",
   "solarmundo195",
+  "inovaremanhwabr",
   "aulacomia",
   "aulasrevolution",
   "inovaremultiatendimento",
@@ -61,7 +62,6 @@
   "inovarecap",
   "emersongenc",
   "emersongencshin",
-  "empressinovare",
   "fabiovideoseducativos",
   "gameoftroneskingsroadbrasil",
   "vendeafiliados3",
@@ -69,14 +69,15 @@
   "emersonjosiel2031",
   "entrevistacomia"
  ],
- "renovadas": [],
+ "renovadas": [
+  "inovaremanhwabr"
+ ],
  "falhas_renovar": [
   "comoseriasecomia",
   "emersonjosiel2033",
   "inovaremanhwaverseesp",
   "solarmundo195",
-  "aulacomia",
-  "aulasrevolution"
+  "aulacomia"
  ],
  "voltaram": [],
  "oi_sem_cota": []

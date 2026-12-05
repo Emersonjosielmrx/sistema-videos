@@ -953,3 +953,14 @@ STATUS: OK
 - Causa provável: Uso normal de arquivos e cache em disco D.
 - CONSERTO PROPOSTO: Nenhum (Modo só aviso / verificação de rotina e otimizador ativo).
 - Estado: NADA A FAZER
+## 20261205_1337 — Bilionário Noturno com falha de conexão no YouTube Studio e disco D com 2.96 GB
+- Motivo / O que achei (`parceiro_postar.log`): `[2026-12-05 13:22:08] Bilionário Noturno: não subiu sem-obra-8fcd0d_cap1_20261113 (erro: Error: Page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://studio.youtube.com/channel/UC5a8hc96KXJ62xak5vGYosQ/videos/upload?d=ud&hl=pt-BR)`. Disco D com 2.96 GB livres (< 8 GB). WiseMemoryOptimzer ativo (PID 6340).
+- Causa provável: Instabilidade temporária de rede/túnel ao carregar o YouTube Studio no Playwright para o Bilionário Noturno e alta ocupação em disco D.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso ativo; aguardar nova tentativa automática do postador e respeitar a regra de não apagar arquivos de workspace).
+- Estado: NADA A FAZER
+
+## 20261205_1536 — recap longo: status da VPS/PC2 testado, conexão OK e temporariamente restabelecida
+- Motivo / O que achei (trecho de log): anime_health_monitor.log relatou intermitência na resposta do worker PC2 (Tailscale IP 100.125.7.77:8772), com HTTP 408 Request Timeout e URLError transiente. Um teste direto via urllib confirmou que o worker PC2 responde normalmente (health OK, 6.5 GB livres).
+- Causa provável: Oscilação momentânea de rede / Tailscale entre as máquinas.
+- CONSERTO PROPOSTO: nenhum (falha transiente resolvida automaticamente pela reconexão).
+- Estado: NADA A FAZER
