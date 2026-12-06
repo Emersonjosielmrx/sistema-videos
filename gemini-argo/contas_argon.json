@@ -4,16 +4,16 @@
    "email": "emersonjosiel2029@gmail.com",
    "apelido": "emersonjosiel2029",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-06T00:34",
+   "ultimo_uso": "2026-12-06T04:20",
    "erros_seguidos": 0,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 2981,
-    "erros": 529,
-    "seg_total": 109469.6
+    "ok": 3070,
+    "erros": 531,
+    "seg_total": 110146.3
    },
-   "ultimo_erro": "resposta vazia",
+   "ultimo_erro": "HTTPSConnectionPool(host='gemini.google.com', port=443): Max retries exceeded with url: /app (Caused by SSLError(SSLEOFE",
    "voltou_em": "2026-12-05T16:04",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
@@ -21,19 +21,18 @@
    "email": "emersonjosiel2030@gmail.com",
    "apelido": "emersonjosiel2030",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-05T19:06",
+   "ultimo_uso": "2026-12-06T04:15",
    "erros_seguidos": 0,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1759,
-    "erros": 471,
-    "seg_total": 76630.8
+    "ok": 1762,
+    "erros": 472,
+    "seg_total": 76652.0
    },
    "voltou_em": "2026-12-04T18:36",
-   "ultimo_erro": "passou de 580s (a VPS já desistiu)",
-   "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "ultimo_erro": "HTTPSConnectionPool(host='gemini.google.com', port=443): Max retries exceeded with url: /app (Caused by SSLError(SSLEOFE",
+   "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "comoseriasecomia@gmail.com",
@@ -99,18 +98,19 @@
    "email": "inovaremanhwaversethai@gmail.com",
    "apelido": "inovaremanhwaversethai",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-05T22:14",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-12-06T03:14",
+   "erros_seguidos": 2,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 1390,
-    "erros": 512,
+    "erros": 513,
     "seg_total": 54072.6
    },
-   "ultimo_erro": "resposta vazia",
+   "ultimo_erro": "HTTPSConnectionPool(host='gemini.google.com', port=443): Max retries exceeded with url: /app (Caused by SSLError(SSLEOFE",
    "voltou_em": "2026-12-04T02:55",
-   "cookies_novos_em": "<SEGREDO_REMOVIDO>"
+   "cookies_novos_em": "<SEGREDO_REMOVIDO>",
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "solarmundo195@gmail.com",
@@ -137,13 +137,13 @@
    "email": "inovaremanhwabr@gmail.com",
    "apelido": "inovaremanhwabr",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-05T22:14",
+   "ultimo_uso": "2026-12-06T04:16",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1358,
+    "ok": 1360,
     "erros": 406,
-    "seg_total": 47319.8
+    "seg_total": 47403.1
    },
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "volta_exata": false,
@@ -228,16 +228,16 @@
    "email": "filmescomia1@gmail.com",
    "apelido": "filmescomia1",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-05T16:04",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-12-06T04:13",
+   "erros_seguidos": 2,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 450,
-    "erros": 253,
+    "erros": 254,
     "seg_total": 19723.0
    },
    "volta_exata": false,
-   "ultimo_erro": "HTTPSConnectionPool(host='gemini.google.com', port=443): Max retries exceeded with url: /app (Caused by SSLError(SSLEOFE",
+   "ultimo_erro": "filmescomia1: ressincronização pelo cofre falhou (conta deslogada?)",
    "voltou_em": "2026-11-16T22:39",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "confirmar_volta": true,
@@ -472,12 +472,12 @@
    "email": "vendeafiliados3@gmail.com",
    "apelido": "vendeafiliados3",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-05T02:07",
-   "erros_seguidos": 2,
+   "ultimo_uso": "2026-12-06T02:22",
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 67,
-    "erros": 145,
+    "erros": 146,
     "seg_total": 2673.4
    },
    "ultimo_erro": "vendeafiliados3: ressincronização pelo cofre falhou (conta deslogada?)",

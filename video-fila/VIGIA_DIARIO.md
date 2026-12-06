@@ -982,3 +982,26 @@ STATUS: OK
 - Causa provável: Mecanismo de segurança do postador detectou tentativa de reenvio da mesma pasta cujo upload anterior falhou após a conclusão do botão final, evitando postagem duplicada no YouTube Studio.
 - CONSERTO PROPOSTO: Nenhum (comportamento esperado de proteção contra envio em dobro; conferir manualmente no YouTube Studio se o vídeo já foi publicado/agendado).
 - Estado: NADA A FAZER
+
+## 20261206_0017 — recap longo e parceiro: Bilionário Noturno com ERR_TUNNEL_CONNECTION_FAILED, PC2 sem resposta no health monitor
+- Motivo / O que achei (parceiro_postar.log / anime_health_monitor.log): [2026-12-06 00:18:18] Bilionário Noturno: não subiu sem-obra-8fcd0d_cap1_20261113 (erro: Error: Page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://studio.youtube.com/channel/UC5a8hc96KXJ62xak5vGYosQ/videos/upload?d=ud&hl=pt-BR). anime_health_monitor.log relata worker PC2 sem resposta nos IPs de Tailscale.
+- Causa provável: Instabilidade transitória de rede / túnel no acesso ao YouTube Studio para o canal Bilionário Noturno e oscilação temporária na conectividade com o PC2.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso ativo; aguardar nova tentativa automática do postador e verificação do PC2).
+- Estado: NADA A FAZER
+## 20261206_0122 — Guarda do disco D (4.34 GB) e otimizador de memória ativo
+- Motivo / O que achei: D: com 4.34 GB livres, disparado backup_drive e cache do Chrome. WiseMemoryOptimizer ativo (PID 6340, ~9.9 MB). RAM livre ~7.89 GB.
+- Causa provável: Acúmulo de arquivos temporários e cache de navegador no disco D.
+- CONSERTO PROPOSTO: Nenhum (Modo só aviso ativo — aguardando liberação automática de espaço pelo backup/sistema).
+- Estado: NADA A FAZER
+## 20261206_0136 — recap longo: status da VPS ilegível (URLError: <urlopen error timed out>)
+- Motivo / O que achei (trecho de log): anime_health_monitor.log / parceiro_postar.log relatam falhas transientes de rede e verificação com timeout na consulta à VPS e status temporariamente ilegível, enquanto postadores e monitores seguem operando normalmente. WiseMemoryOptimizer ativo (PID 6340).
+- Causa provável: Instabilidade momentânea de rede ou timeout na consulta remota à VPS.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso ativo; falha transiente resolvida automaticamente pelos reententos do monitor).
+- Estado: NADA A FAZER
+## 20261206_0318 — recap longo: GPUs sem conta livre e espaço em disco D baixo
+- Motivo / O que achei (trecho de log): Recap longo com 25 de 25 GPUs sem conta verificada (contas verificadas: 11 de 90). Disco D com 3.9 GB livres (abaixo do mínimo de 8 GB). WiseMemoryOptimizer ativo (PID 6340).
+- Causa provável: Esgotamento temporário de contas verificadas no ciclo atual do gerador e acúmulo normal de arquivos/cache em D.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso ativo; o sistema aguarda renovação de cota e liberação automática de espaço).
+- Estado: NADA A FAZER
+
+STATUS: OK
