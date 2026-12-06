@@ -2231,3 +2231,5 @@
 - 2026-12-06 01:43 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: ParceiroKaijinre-Postagem (0x1, 06 01:15) EVIDÊNCIA: Ac → [20261206_013119_8d69.md](20261206_013119_8d69.md)
 - 2026-12-06 01:48 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: PrioridadeVSCode (0x41306, 06 01:12) EVIDÊNCIA: Achado  → [20261206_013119_16d0.md](20261206_013119_16d0.md)
 - 2026-12-06 03:56 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: AbrirAdvance_tmp (0x1, 05 15:06) EVIDÊNCIA: Achado pela → [20261206_035145_032d.md](20261206_035145_032d.md)
+- 2026-12-06 05:54 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): instagram: 0 posts até 05:50, normal ~6 EVIDÊNCIA: ledger/logs de instagram: hoje → [20261206_055131_0d9f.md](20261206_055131_0d9f.md)
+- 2026-12-06 07:34 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: PainelExterno (0x1, 06 07:19) EVIDÊNCIA: Achado pela RO → [20261206_073148_d20f.md](20261206_073148_d20f.md)

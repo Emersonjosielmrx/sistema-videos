@@ -1,6 +1,6 @@
 # Aprendizado com os parceiros — PARA IMPLEMENTAR (refeito a cada rodada; não editar à mão)
 
-Atualizado 05/12/2026 20:20. Gerado por D:\video-fila\aprendizado.py.
+Atualizado 06/12/2026 07:37. Gerado por D:\video-fila\aprendizado.py.
 
 OBRIGATÓRIO (dona 01/11): ninguém implanta isto sozinho — o chat que for melhorar vídeo analisa estes itens
 ANTES de editar e marca cada um. Passo a passo: D:\video-fila\aprendizado\LEIA_ANTES_DE_MELHORAR.md
@@ -14,84 +14,9 @@ com backup) ou descartar com motivo. Depois:
 Candidato = o dono não respondeu em 24 h e a nota era >= 7: é sugestão, não ordem. Cuidado com o que já existe
 na produção, com humor/visual que derruba monetização e com marca do parceiro (não copiar marca).
 
-## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (11)
+## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (0)
 
-### 1. [visual] Inversão espelhada (flip horizontal) e efeito de reflexo/vidro de cafeteria com texto invertido.
-- visto em 1 vídeo(s) · nota máx. 7 · modelos: gemini
-- como aplicar: Aplicar sobreposição PNG/overlay com texto desfocado e espelhado simulando letreiro de vidro em cenas de diálogo estáticas.
-- por que é novo: Cria um apelo visual diferenciado simulando uma gravação através de um vidro com letreiro invertido (estilo POV de dentro de estabelecimento).
-- exemplos: https://www.youtube.com/watch?v= seg 941.0 (trecho 2620a8f2.mp4)
-- ids: 2620a8f2
-
-### 2. [efeito] Correntes místicas/energéticas brilhantes envolvendo o pescoço do personagem.
-- visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
-- como aplicar: Usar overlays de correntes com blend mode 'Screen' ou 'Add' combinados com glow roxo/magenta em cenas dramáticas.
-- por que é novo: Adiciona elementos gráficos de energia brilhante interativa sobre o personagem para destacar momentos de tensão ou possessão/poder.
-- exemplos: https://www.youtube.com/watch?v= seg 1694.0 (trecho 8d7517c3.mp4)
-- ids: 8d7517c3
-
-### 3. [visual] Olhos heterocrômicos detalhados (um amarelo e um azul/ciano) com destaque marcante.
-- visto em 1 vídeo(s) · nota máx. 7 · modelos: gemini
-- como aplicar: Aplicar zoom rápido com ajuste de cor e brilho focado nos olhos em momentos de revelação de personagem.
-- por que é novo: Foco em características oculares marcantes e distintas para gerar curiosidade visual imediata.
-- exemplos: https://www.youtube.com/watch?v= seg 3200.0 (trecho c60b9b03.mp4)
-- ids: c60b9b03
-
-### 4. [efeito] Transição de cena estilizada com queima de corda e formato de mão
-- visto em 1 vídeo(s) · nota máx. 9 · modelos: gemini
-- como aplicar: Criar um asset de transição em vídeo alpha com fios/cordas pegando fogo revelando o formato da mão ou da tela
-- por que é novo: Usa um efeito físico de queima sobre uma silhueta de mão em cordas que não temos no acervo de dividers/máscaras
-- exemplos: https://www.youtube.com/watch?v=nTV6dA73WV0 seg 639.0 (trecho c1e3acc5.mp4)
-- ids: c1e3acc5
-
-### 5. [visual] Texto principal em vermelho com efeito 3D e gotas de sangue/líquido escorrendo
-- visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
-- como aplicar: Usar em títulos de introdução de vídeos de suspense ou suspense/ação usando gerador de texto com textura e sobreposição de gotas.
-- por que é novo: Estilo de fonte com textura escorrendo e efeito estilizado de terror/survival que diferencia do padrão.
-- exemplos: https://www.youtube.com/watch?v=EuGNXYhUV seg 94.6 (trecho 1a4efd50.mp4)
-- ids: 1a4efd50
-
-### 6. [visual] Inclusão de meme em vídeo real (carro com pessoa comendo hambúrguer com óculos espelhados) dentro de moldura retangular cortando cena de anime
-- visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
-- como aplicar: Inserir quadros flutuantes de vídeos reais de reações virais no meio de edições de animes/cenas estáticas para ilustrar piadas visuais.
-- por que é novo: Mistura direta de meme de vídeo live-action incorporado na tela no meio de cenas de animação, criando contraste cômico rápido.
-- exemplos: https://www.youtube.com/watch?v=F4szP1PPx-U seg 245.2 (trecho d565c1a8.mp4)
-- ids: d565c1a8
-
-### 7. [visual] Uso de marcadores de texto em caixas translúcidas em japonês sobre os personagens (ex: '怖い人' e 'クズ') com setas indicando ações cômicas
-- visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
-- como aplicar: Adicionar caixas de texto com rótulos irônicos colados aos personagens em cenas engraçadas para reforçar o tom de comédia.
-- por que é novo: Estilo visual de tags textuais ao estilo 'RPG/visual novel' apontando características absurdas dos personagens caídos no chão.
-- exemplos: https://www.youtube.com/watch?v=F4szP1PPx-U seg 408.6 (trecho 5205cfc9.mp4)
-- ids: 5205cfc9
-
-### 8. [visual] Uso de avatares de anime circulares no canto superior esquerdo acompanhados do rótulo do gênero (ex: 'shonen', 'seinen', 'slice of life') para categorizar visualmente cada seção do vídeo.
-- visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
-- como aplicar: Criar overlays circulares com ícones ou recortes de personagens associados a categorias específicas e posicionar no canto superior esquerdo junto ao nome do tema.
-- por que é novo: Apesar de termos elementos gráficos, não utilizamos miniaturas circulares temáticas com rótulos tipografados no canto superior esquerdo para introduzir categorias de forma consistente em cada corte.
-- exemplos: https://www.youtube.com/watch?v=B7GxB0bq7h0 seg 0.0 (trecho be5f5c8b.mp4)
-- ids: be5f5c8b
-
-### 9. [visual] Desenhos esquemáticos estilo stickman desenhados à mão integrados com memes, recortes de cenas e legendas escritas em fonte infantil/informal (estilo lousa ou rascunho).
-- visto em 1 vídeo(s) · nota máx. 9 · modelos: gemini
-- como aplicar: Desenvolver assets de stickmen com traços imperfeitos e setas vermelhas apontando para os personagens para explicar piadas visuais de forma irônica.
-- por que é novo: Mistura humor de bonecos palito desenhados com setas vermelhas rabiscadas diretamente sobre a tela, o que dá uma estética de meme de internet orgânico e autêntico que não usamos sistematicamente.
-- exemplos: https://www.youtube.com/watch?v=B7GxB0bq7h0 seg 36.0 (trecho 3bb71ca7.mp4)
-- ids: 3bb71ca7
-
-### 10. [jeito_de_falar] Transição de resumo do enredo para ensaio reflexivo/sociológico profundo
-- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
-- como aplicar: Em animes/séries com temas sociais fortes, criar ganchos de debate ('Isso me fez pensar em...') trazendo um dado ou reflexão do mundo real para engajar os comentários.
-- por que é novo: Nosso canal foca em cortes dinâmicos de resumo/reação com mascote e memes, sem a estrutura de 'parar a história para discutir um conceito sociológico real (ex: educacionismo) com estudos'.
-- exemplos: https://www.youtube.com/watch?v=WXQUg5W4kgE seg 1899.1 (trecho b7852b00.mp3)
-- ids: b7852b00
-
-### 11. [visual] Uso de recortes rápidos de anime (Cyberpunk Edgerunners) intercalados com narração reflexiva e ensaística em formato de podcast.
-- visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
-- como aplicar: Aplicar em vídeos de ensaio ou storytelling complexo, cortando trechos dinâmicos da obra visual nos momentos exatos descritos pelo locutor para reter a atenção.
-- por que é novo: Apesar de usarmos cenas de anime, este formato mescla a narrativa visual da história ponto a ponto com comentários de análise social profunda de forma fluida.
-- exemplos: https://www.youtube.com/watch?v=WXQUg5W4kgE seg 172.6 (trecho 204a4dab.mp4)
-- ids: 204a4dab
+(nenhum)
 
 ## B. Candidatos (sem resposta em 24 h): 538 grupo(s), os 40 mais fortes
 

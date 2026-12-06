@@ -1005,3 +1005,9 @@ STATUS: OK
 - Estado: NADA A FAZER
 
 STATUS: OK
+
+## 20261206_0736 — Vigia noturno: falha de túnel transitória no Bilionário Noturno e segurança anti-duplicidade no Assist-IA Investimentos
+- Motivo / O que achei: parceiro_postar.log registrou ERR_TUNNEL_CONNECTION_FAILED para Bilionário Noturno (sem-obra-11e5dd_cap1_20261113) e proteção anti-duplicidade para Assist-IA Investimentos (sem-obra-401899_cap1_20261204 cujo upload falhou após o botão final em 2026-12-04).
+- Causa provável: Instabilidade temporária de rede/proxy do navegador no YouTube Studio e travamento de segurança padrão para reenvio de pastas com falha pós-botão.
+- CONSERTO PROPOSTO: Nenhum (erros transitórios e mecanismos de segurança automáticos funcionando conforme esperado).
+- Estado: NADA A FAZER
