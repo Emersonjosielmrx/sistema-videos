@@ -1,12 +1,12 @@
-# Teste gradual de formatos e vozes — 05/12 18:36
+# Teste gradual de formatos e vozes — 05/12 21:37
 
 Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: recapd `bin\anime_testes.py`, config `config\testes_voz.json` (ligado=True, 15% dos Shorts com clone + 15% pros promovidos).
 
-**Controle (solo):** 985.0 de 1944 Shorts medidos passaram da mediana do canal (taxa 0.51). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
+**Controle (solo):** 989.0 de 1952 Shorts medidos passaram da mediana do canal (taxa 0.51). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
 
 | Item | Estado | Produzidos | Refeitos solo | Segurados | Postados | Medidos 48 h | Vitórias | Taxa | Views (mediana) | Continuaram (mediana) | Áudio ok/ruim | Falhas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| voz:cintilante_she_ra_flavia_saddy | testando | 60 | 0 | 0 | 48 | 33 | 23.0/40 | 0.57 | 10 | 48% (13) | 59/0 | 0 |
+| voz:cintilante_she_ra_flavia_saddy | testando | 60 | 0 | 0 | 48 | 34 | 23.0/41 | 0.56 | 10 | 48% (13) | 59/0 | 0 |
 | voz:moana | testando | 13 | 0 | 0 | 8 | 7 | 21.0/35 | 0.59 | 278 | 50% (6) | 13/0 | 0 |
 | voz:chapolin_colorado | testando | 9 | 0 | 0 | 7 | 5 | 12.0/26 | 0.46 | 3 | 53% (2) | 9/0 | 0 |
 | voz:chamber_valorant | promovido | 2 | 0 | 0 | 1 | 1 | 10.0/15 | 0.65 | 1091 | 36% (1) | 2/0 | 0 |

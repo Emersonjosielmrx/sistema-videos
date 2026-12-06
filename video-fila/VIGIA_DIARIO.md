@@ -969,3 +969,16 @@ STATUS: OK
 - Causa provável: Instabilidade momentânea de rede/túnel ao acessar o YouTube Studio no Playwright para o canal Bilionário Noturno e oscilação na resposta do worker PC2.
 - CONSERTO PROPOSTO: Nenhum (Modo Só Aviso ativo; aguardar nova tentativa automática do postador e do monitor).
 - Estado: NADA A FAZER
+
+## 20261205_2017 — Vigia monitorou o ambiente: disco D com 5.86 GB (abaixo de 8 GB), alimentador do recap longo e parceiro funcionando
+
+## 20261205_2138 — Bilionário Noturno: falha de túnel/rede ao carregar YouTube Studio (ERR_TUNNEL_CONNECTION_FAILED)
+- Motivo / O que achei (parceiro_postar.log): [2026-12-05 21:21:54] Bilionário Noturno: não subiu sem-obra-8fcd0d_cap1_20261113 (erro: Error: Page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://studio.youtube.com/channel/UC5a8hc96KXJ62xak5vGYosQ/videos/upload?d=ud&hl=pt-BR) com repetições ao longo da tarde/noite. Espaço em disco D: em 5.68 GB livres. WiseMemoryOptimizer ativo (PID 6340).
+- Causa provável: Instabilidade temporária de rede, túnel ou proxy do ambiente ao acessar o YouTube Studio pelo Playwright no canal Bilionário Noturno.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso - aguardar estabilização automática da rede/túnel ou intervenção manual se persistir).
+- Estado: NADA A FAZER
+## 20261205_2156 — Assist-IA Investimentos: sem-obra-401899 barrado contra envio em dobro (segurança anti-duplicidade)
+- Motivo / O que achei (parceiro_postar.log): [2026-12-05 21:37:09] Assist-IA Investimentos: sem-obra-401899_cap1_20261204 barrado contra envio em dobro (envio anterior desta pasta falhou DEPOIS do botão final em 2026-12-04T21:48 — pode já estar no canal — confira no Studio).
+- Causa provável: Mecanismo de segurança do postador detectou tentativa de reenvio da mesma pasta cujo upload anterior falhou após a conclusão do botão final, evitando postagem duplicada no YouTube Studio.
+- CONSERTO PROPOSTO: Nenhum (comportamento esperado de proteção contra envio em dobro; conferir manualmente no YouTube Studio se o vídeo já foi publicado/agendado).
+- Estado: NADA A FAZER

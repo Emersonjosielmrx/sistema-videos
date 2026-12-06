@@ -1,6 +1,6 @@
 # Aprendizado com os parceiros — PARA IMPLEMENTAR (refeito a cada rodada; não editar à mão)
 
-Atualizado 05/12/2026 17:38. Gerado por D:\video-fila\aprendizado.py.
+Atualizado 05/12/2026 20:20. Gerado por D:\video-fila\aprendizado.py.
 
 OBRIGATÓRIO (dona 01/11): ninguém implanta isto sozinho — o chat que for melhorar vídeo analisa estes itens
 ANTES de editar e marca cada um. Passo a passo: D:\video-fila\aprendizado\LEIA_ANTES_DE_MELHORAR.md
@@ -14,7 +14,7 @@ com backup) ou descartar com motivo. Depois:
 Candidato = o dono não respondeu em 24 h e a nota era >= 7: é sugestão, não ordem. Cuidado com o que já existe
 na produção, com humor/visual que derruba monetização e com marca do parceiro (não copiar marca).
 
-## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (9)
+## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (11)
 
 ### 1. [visual] Inversão espelhada (flip horizontal) e efeito de reflexo/vidro de cafeteria com texto invertido.
 - visto em 1 vídeo(s) · nota máx. 7 · modelos: gemini
@@ -78,6 +78,20 @@ na produção, com humor/visual que derruba monetização e com marca do parceir
 - por que é novo: Mistura humor de bonecos palito desenhados com setas vermelhas rabiscadas diretamente sobre a tela, o que dá uma estética de meme de internet orgânico e autêntico que não usamos sistematicamente.
 - exemplos: https://www.youtube.com/watch?v=B7GxB0bq7h0 seg 36.0 (trecho 3bb71ca7.mp4)
 - ids: 3bb71ca7
+
+### 10. [jeito_de_falar] Transição de resumo do enredo para ensaio reflexivo/sociológico profundo
+- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
+- como aplicar: Em animes/séries com temas sociais fortes, criar ganchos de debate ('Isso me fez pensar em...') trazendo um dado ou reflexão do mundo real para engajar os comentários.
+- por que é novo: Nosso canal foca em cortes dinâmicos de resumo/reação com mascote e memes, sem a estrutura de 'parar a história para discutir um conceito sociológico real (ex: educacionismo) com estudos'.
+- exemplos: https://www.youtube.com/watch?v=WXQUg5W4kgE seg 1899.1 (trecho b7852b00.mp3)
+- ids: b7852b00
+
+### 11. [visual] Uso de recortes rápidos de anime (Cyberpunk Edgerunners) intercalados com narração reflexiva e ensaística em formato de podcast.
+- visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
+- como aplicar: Aplicar em vídeos de ensaio ou storytelling complexo, cortando trechos dinâmicos da obra visual nos momentos exatos descritos pelo locutor para reter a atenção.
+- por que é novo: Apesar de usarmos cenas de anime, este formato mescla a narrativa visual da história ponto a ponto com comentários de análise social profunda de forma fluida.
+- exemplos: https://www.youtube.com/watch?v=WXQUg5W4kgE seg 172.6 (trecho 204a4dab.mp4)
+- ids: 204a4dab
 
 ## B. Candidatos (sem resposta em 24 h): 538 grupo(s), os 40 mais fortes
 

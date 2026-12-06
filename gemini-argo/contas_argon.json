@@ -4,14 +4,14 @@
    "email": "emersonjosiel2029@gmail.com",
    "apelido": "emersonjosiel2029",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-05T19:19",
+   "ultimo_uso": "2026-12-06T00:34",
    "erros_seguidos": 0,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 2950,
+    "ok": 2981,
     "erros": 529,
-    "seg_total": 109244.7
+    "seg_total": 109469.6
    },
    "ultimo_erro": "resposta vazia",
    "voltou_em": "2026-12-05T16:04",
@@ -32,7 +32,8 @@
    },
    "voltou_em": "2026-12-04T18:36",
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
-   "cookies_novos_em": "<SEGREDO_REMOVIDO>"
+   "cookies_novos_em": "<SEGREDO_REMOVIDO>",
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "comoseriasecomia@gmail.com",
@@ -98,13 +99,13 @@
    "email": "inovaremanhwaversethai@gmail.com",
    "apelido": "inovaremanhwaversethai",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-05T02:04",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-05T22:14",
+   "erros_seguidos": 1,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 1390,
-    "erros": 511,
+    "erros": 512,
     "seg_total": 54072.6
    },
    "ultimo_erro": "resposta vazia",
@@ -136,13 +137,13 @@
    "email": "inovaremanhwabr@gmail.com",
    "apelido": "inovaremanhwabr",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-04T16:03",
+   "ultimo_uso": "2026-12-05T22:14",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1357,
+    "ok": 1358,
     "erros": 406,
-    "seg_total": 47314.8
+    "seg_total": 47319.8
    },
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "volta_exata": false,
@@ -247,9 +248,9 @@
   {
    "email": "msenergypara@gmail.com",
    "apelido": "msenergypara",
-   "bloqueada": true,
+   "bloqueada": false,
    "ultimo_uso": "2026-12-05T19:54",
-   "erros_seguidos": 3,
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 248,
