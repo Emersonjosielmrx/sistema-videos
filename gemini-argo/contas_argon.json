@@ -4,34 +4,38 @@
    "email": "emersonjosiel2029@gmail.com",
    "apelido": "emersonjosiel2029",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-06T07:53",
+   "ultimo_uso": "2026-12-06T11:07",
    "erros_seguidos": 0,
-   "volta_exata": false,
+   "volta_exata": true,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 3187,
+    "ok": 3288,
     "erros": 536,
-    "seg_total": 112628.1
+    "seg_total": 114203.9
    },
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "voltou_em": "2026-12-05T16:04",
-   "cookies_novos_em": "<SEGREDO_REMOVIDO>"
+   "cookies_novos_em": "<SEGREDO_REMOVIDO>",
+   "confirmar_volta": true,
+   "espera_min": 14,
+   "sem_cota_ate": "2026-12-07T21:16",
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "emersonjosiel2030@gmail.com",
    "apelido": "emersonjosiel2030",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-06T07:01",
+   "ultimo_uso": "2026-12-06T12:09",
    "erros_seguidos": 0,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1767,
-    "erros": 477,
-    "seg_total": 76963.9
+    "ok": 1802,
+    "erros": 478,
+    "seg_total": 77158.3
    },
    "voltou_em": "2026-12-04T18:36",
-   "ultimo_erro": "passou de 580s (a VPS já desistiu)",
+   "ultimo_erro": "HTTPSConnectionPool(host='gemini.google.com', port=443): Max retries exceeded with url: /app (Caused by SSLError(SSLEOFE",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
   {
@@ -98,14 +102,14 @@
    "email": "inovaremanhwaversethai@gmail.com",
    "apelido": "inovaremanhwaversethai",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-06T07:23",
+   "ultimo_uso": "2026-12-06T11:55",
    "erros_seguidos": 1,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1395,
-    "erros": 516,
-    "seg_total": 54186.5
+    "ok": 1396,
+    "erros": 518,
+    "seg_total": 54411.3
    },
    "ultimo_erro": "resposta vazia",
    "voltou_em": "2026-12-04T02:55",
@@ -136,13 +140,13 @@
    "email": "inovaremanhwabr@gmail.com",
    "apelido": "inovaremanhwabr",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-06T05:35",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-12-06T11:12",
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1362,
+    "ok": 1363,
     "erros": 409,
-    "seg_total": 47470.9
+    "seg_total": 47492.6
    },
    "ultimo_erro": "HTTPSConnectionPool(host='gemini.google.com', port=443): Max retries exceeded with url: /app (Caused by SSLError(SSLEOFE",
    "volta_exata": false,
@@ -527,9 +531,9 @@
   {
    "email": "entrevistacomia@gmail.com",
    "apelido": "entrevistacomia",
-   "bloqueada": true,
+   "bloqueada": false,
    "ultimo_uso": "2026-12-06T07:55",
-   "erros_seguidos": 3,
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 30,

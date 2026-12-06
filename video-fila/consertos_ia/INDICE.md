@@ -2233,3 +2233,8 @@
 - 2026-12-06 03:56 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: AbrirAdvance_tmp (0x1, 05 15:06) EVIDÊNCIA: Achado pela → [20261206_035145_032d.md](20261206_035145_032d.md)
 - 2026-12-06 05:54 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): instagram: 0 posts até 05:50, normal ~6 EVIDÊNCIA: ledger/logs de instagram: hoje → [20261206_055131_0d9f.md](20261206_055131_0d9f.md)
 - 2026-12-06 07:34 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: PainelExterno (0x1, 06 07:19) EVIDÊNCIA: Achado pela RO → [20261206_073148_d20f.md](20261206_073148_d20f.md)
+- 2026-12-06 09:34 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: VigiaFlow (0x1, 06 09:20) EVIDÊNCIA: Achado pela RONDA  → [20261206_093124_d1b3.md](20261206_093124_d1b3.md)
+- 2026-12-06 09:56 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: AbrirAdvance_tmp (0x1, 05 15:06) EVIDÊNCIA: Achado pela → [20261206_095118_c164.md](20261206_095118_c164.md)
+- 2026-12-06 10:36 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: PrioridadeVSCode (0x41306, 06 10:12) EVIDÊNCIA: Achado  → [20261206_103120_e7ad.md](20261206_103120_e7ad.md)
+- 2026-12-06 10:41 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: VigiaChats (0x41306, 06 10:10) EVIDÊNCIA: Achado pela R → [20261206_103120_7dd1.md](20261206_103120_7dd1.md)
+- 2026-12-06 10:44 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: VigiaMemoria (0x41306, 06 10:13) EVIDÊNCIA: Achado pela → [20261206_103120_526a.md](20261206_103120_526a.md)

@@ -1,39 +1,38 @@
-# Vigilância 24 h — 2026-12-06T07:51:21
+# Vigilância 24 h — 2026-12-06T11:51:20
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (27)
+## Alarmes desta volta (28)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
-- tiktok: 0 posts até 07:50, normal ~43
-- instagram: 0 posts até 07:50, normal ~8
-- tiktok: mesmo erro 34x em 6 h
-- tiktok: mesmo erro 30x em 6 h
-- tiktok: mesmo erro 17x em 6 h
-- Carrossel Advance Solar: sem sucesso há 46 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 44 h (limite 30 h)
-- Longos no YouTube: sem sucesso há 131 h (limite 36 h)
-- Instagram (contas de vídeo): sem sucesso há 9999 h (limite 14 h)
-- TikTok: sem sucesso há 9999 h (limite 8 h)
+- tiktok: 3 posts até 11:50, normal ~52
+- tiktok: mesmo erro 40x em 6 h
+- tiktok: mesmo erro 28x em 6 h
+- tiktok: mesmo erro 14x em 6 h
+- facebook: mesmo erro 10x em 6 h
+- facebook: mesmo erro 6x em 6 h
+- facebook: mesmo erro 6x em 6 h
+- Carrossel Advance Solar: sem sucesso há 50 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 48 h (limite 30 h)
+- Longos no YouTube: sem sucesso há 135 h (limite 36 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
+- celulares: nenhum post OK há 3 h+ (3 ok de 4 hoje, 26 na fila)
 - celulares: 21 vídeos esperando conferência da troca da @
 - celulares: 4 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: AbrirAdvance_tmp (0x1, 05 15:06)
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 06 06:10)
 - [ronda] TAREFAS COM ERRO: DriveChaveRenovar (0x1, 06 04:20)
-- [ronda] TAREFAS COM ERRO: PainelExterno (0x1, 06 07:19)
-- [ronda] TAREFAS COM ERRO: PlantaoTelegram (0x1, 06 07:19)
+- [ronda] TAREFAS COM ERRO: EscadaCelulares (0x1, 06 11:10)
 - [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 06 01:30)
 - [ronda] TAREFAS COM ERRO: RecapCentralCasaLiberar (0x1, 04 21:05)
-- [ronda] TAREFAS COM ERRO: ShortsNoASUSX (0x1, 06 07:16)
-- [ronda] TAREFAS COM ERRO: ShortsNoITAU (0x1, 06 07:11)
-- [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
+- [ronda] TAREFAS COM ERRO: ShortsNoASUSX (0x1, 06 11:16)
+- [ronda] TAREFAS COM ERRO: ShortsNoITAU (0x1, 06 11:21)
+- [ronda] TAREFAS COM ERRO: VigiaVideos (0x1, 06 11:15)
+- [ronda] ESTADO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 - [ronda] hp: !! servicos falhos: systemd-coredump@6-1643212-0.service systemd-coredump@7-2067396-0.service
 
-## Casos abertos (120)
-- [consertar] [ronda] TAREFAS COM ERRO: FacebookCriarPaginas (0x41306, 27 01:05) (gemini-4-argon)
-- [consertar] [ronda] PRODUCAO DE VIDEO: !! anuncios sem nenhum mp4 (gemini-4-argon)
+## Casos abertos (119)
 - [consertar] [ronda] TAREFAS COM ERRO: NSN_ManterCookies (0xFFFFFFFF, 27 03:11) (gemini-4-argon)
 - [consertar] [ronda] TAREFAS COM ERRO: VigiaTreinoVoz (0x1, 27 02:48) (gemini-4-argon)
 - [consertar] tiktok: mesmo erro 5x em 6 h (gemini-4-argon)
@@ -152,12 +151,9 @@
 - [consertar] tiktok: 35 posts até 22:50, normal ~71 (-)
 - [consertar] [ronda] TAREFAS COM ERRO: EscadaCelulares (0x1, 06 01:10) (-)
 - [consertar] [ronda] TAREFAS COM ERRO: ParceiroKaijinre-Postagem (0x1, 06 01:15) (-)
+- [consertar] [ronda] TAREFAS COM ERRO: PrioridadeVSCode (0x41306, 06 10:12) (-)
 
 ## Últimos fechados
-- [falso] [ronda] TAREFAS COM ERRO: PrioridadeVSCode (0x41306, 05 15:22) — - / -
-- [falso] [ronda] TAREFAS COM ERRO: VigiaChats (0x41306, 05 15:25) — - / -
-- [falso] [ronda] TAREFAS COM ERRO: VigiaMemoria (0x41306, 05 16:23) — - / -
-- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): VigiaDesbloqueioPS4 — - / -
 - [falso] [ronda] TAREFAS COM ERRO: AbrirAdvance_tmp (0x1, 05 15:06) — - / -
 - [falso] [ronda] TAREFAS COM ERRO: LiberarRamVigia (0x41306, 05 22:16) — - / -
 - [falso] [ronda] hp: [hp] !! FORA — - / -
@@ -169,6 +165,10 @@
 - [falso] [ronda] TAREFAS COM ERRO: AbrirAdvance_tmp (0x1, 05 15:06) — - / -
 - [falso] instagram: 0 posts até 05:50, normal ~6 — - / -
 - [falso] [ronda] TAREFAS COM ERRO: PainelExterno (0x1, 06 07:19) — - / -
+- [falso] [ronda] TAREFAS COM ERRO: VigiaFlow (0x1, 06 09:20) — - / -
+- [falso] [ronda] TAREFAS COM ERRO: AbrirAdvance_tmp (0x1, 05 15:06) — - / -
+- [falso] [ronda] TAREFAS COM ERRO: VigiaChats (0x41306, 06 10:10) — - / -
+- [falso] [ronda] TAREFAS COM ERRO: VigiaMemoria (0x41306, 06 10:13) — - / -
 
 ## Placar dos consertadores
 - **gemini-4-argon**: 88 casos, nota 3% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/24 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/3 (voltou 0), sem-sucesso-longos: 0/2 (voltou 0), sem-sucesso-msenergy: 0/3 (voltou 0), postagem-celulares: 0/5 (voltou 0), ronda-tarefa: 0/31 (voltou 0), ronda-producao-de-video: 0/4 (voltou 0), sem-sucesso-cortes: 0/3 (voltou 0), ronda-asusx: 0/1 (voltou 0)

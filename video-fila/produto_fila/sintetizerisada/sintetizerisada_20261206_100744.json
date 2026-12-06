@@ -1,0 +1,142 @@
+{
+ "conta": "sintetizerisada",
+ "produto": "agenda_ia",
+ "marca": "Agenda IA",
+ "titulo": "Confirmação automática de presença no WhatsApp",
+ "legenda": "Confirmações automáticas direto no WhatsApp para manter seus horários preenchidos sem esforço manual. Conheça as soluções da Agenda IA no link do perfil.\n\n👉 Chame no direct • link no perfil\n\n#agendamentoonline #clinica #salaodebeleza #barbearia #inteligenciaartificial",
+ "roteiro": {
+  "gancho_tela": "Confirmação automática de horários",
+  "pergunta_cliente": "Esquecimentos de clientes deixavam horários vagos no seu dia?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Eu gastava horas cobrando presença de cada cliente para não ter cadeira vazia.",
+    "visual": "apresentador",
+    "cenario_en": "a modern and tidy Brazilian barbershop, clean mirrors, warm cinematic lighting",
+    "destaques": [
+     "gastava horas",
+     "cadeira vazia"
+    ],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_sintetizerisada_20261206_100916_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "O cliente recebe a mensagem no WhatsApp e a inteligência artificial valida o comparecimento sem você intervir.",
+    "visual": "veo",
+    "prompt_en": "cinematic shot of a stylish hair salon in Brazil, stylist working smoothly, warm interior lighting, side view",
+    "destaques": [
+     "recebe a mensagem",
+     "valida o comparecimento"
+    ],
+    "conversa": [
+     {
+      "de": "empresa",
+      "texto": "Olá! Confirmamos seu horário amanhã às 14h?"
+     },
+     {
+      "de": "cliente",
+      "texto": "Confirmado, estarei aí!"
+     },
+     {
+      "de": "empresa",
+      "texto": "Perfeito! Presença confirmada na sua agenda."
+     }
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Substituí tarefas manuais caras e mantenho minha recepção ativa dia e noite com economia.",
+    "visual": "apresentador",
+    "cenario_en": "a modern and tidy Brazilian barbershop, clean mirrors, warm cinematic lighting",
+    "destaques": [
+     "substituí tarefas",
+     "recepção ativa"
+    ],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_sintetizerisada_20261206_100916_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_sintetizerisada_20261206_100916_1.png"
+   }
+  ],
+  "legenda": "Confirmações automáticas direto no WhatsApp para manter seus horários preenchidos sem esforço manual. Conheça as soluções da Agenda IA no link do perfil.",
+  "titulo": "Confirmação automática de presença no WhatsApp",
+  "modelo_roteiro": "antigravity/gemini-3.8-flash-tiered (Argon falhou)",
+  "pauta_id": "passo_a_passo_confirmacao",
+  "pauta_tipo": "como_funciona",
+  "tempo_roteiro_s": 91,
+  "tentativas_roteiro": 4
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "fatos_desconhecidos",
+ "efeito_transicao": "fogo",
+ "trilha": "Beyond - Patrick Patrikios.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\sintetizerisada_20261206_100744\\dono_3.mp4",
+ "duracao_s": 31.13,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-06T10:55:49",
+ "variante": "cinco_veo",
+ "cenas_dono_feitas": [
+  1,
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [
+  2
+ ],
+ "veo_extra_feitos": [
+  "abertura",
+  "cartao"
+ ],
+ "veo_total": 5,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.82,
+   "fala": "Esquecimentos de clientes deixavam horários vagos no seu dia?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.82,
+   "fim": 11.63,
+   "fala": "Eu gastava horas cobrando presença de cada cliente para não ter cadeira vazia.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 11.63,
+   "fim": 19.31,
+   "fala": "O cliente recebe a mensagem no WhatsApp e a inteligência artificial valida o comparecimento sem você intervir.",
+   "tipo": "veo"
+  },
+  {
+   "n": 3,
+   "ini": 19.31,
+   "fim": 27.14,
+   "fala": "Substituí tarefas manuais caras e mantenho minha recepção ativa dia e noite com economia.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 27.14,
+   "fim": 31.13,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ],
+ "lapidar": {
+  "nota": 5.5,
+  "notas": {
+   "legibilidade": 7.0,
+   "movimento": 4.0,
+   "roteiro_marca": 6.0,
+   "diretor": 5.0
+  },
+  "graves": 4,
+  "reprovar": false,
+  "motivo": ""
+ }
+}

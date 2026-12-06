@@ -1,0 +1,7 @@
+Leia EDITOR.md (pasta atual) e siga à risca. Você vai editar o vídeo de ID `inovareclone_20261206_110718`.
+- Pasta pública (material + briefing.json): D:\sistema\1-VIDEO\2-postagem\youtube\postador-de-videos\remotion\trabalhos\inovareclone_20261206_110718\public
+- Seu código: src/videos/inovareclone_20261206_110718/Video.tsx  (index.ts já existe)
+- PROIBIDO abrir/ler/copiar outras pastas de src/videos/: crie a edição do zero.
+- Pasta para os quadros de conferência: D:\sistema\1-VIDEO\2-postagem\youtube\postador-de-videos\remotion\trabalhos\inovareclone_20261206_110718\quadros
+Produto: Avatar IA (Inovare Clone). Duração: 27.67 s.
+Faça um trabalho de agência: motion design de verdade, não slides.

@@ -1,11 +1,11 @@
 {
  "proxy_pid": 6920,
  "tunnel_pid": 6968,
- "em": "2026-12-06T08:06:42",
+ "em": "2026-12-06T12:06:49",
  "proxy_local": true,
  "tunnel": true,
  "ultimo": [
-  "VPS :20133 mudo -> reiniciado (agora 000)"
+  "VPS não respondeu ao ssh (túnel não conferido)"
  ],
- "vps_20133": false
+ "vps_20133": true
 }

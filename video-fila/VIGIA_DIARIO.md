@@ -1011,3 +1011,14 @@ STATUS: OK
 - Causa provável: Instabilidade temporária de rede/proxy do navegador no YouTube Studio e travamento de segurança padrão para reenvio de pastas com falha pós-botão.
 - CONSERTO PROPOSTO: Nenhum (erros transitórios e mecanismos de segurança automáticos funcionando conforme esperado).
 - Estado: NADA A FAZER
+
+## 20261206_0936 — recap longo: status da VPS ilegível (URLError: timeout) e disco D com 5.25 GB livres
+- Motivo / O que achei (trecho de log): parceiro_postar.log relata falhas transientes de proxy/rede (Groq ProxyError) e o monitor de saúde indica oscilação/timeout na consulta remota à VPS, enquanto o WiseMemoryOptimizer está ativo (PID 6340) e o disco D possui 5.25 GB livres (abaixo do limiar de 8 GB).
+- Causa provável: Flutuação temporária na conectividade de rede/proxy e acúmulo normal de arquivos/cache no disco D.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso ativo; falha transiente de rede resolvida automaticamente pelas tentativas do sistema e liberação de espaço sob responsabilidade das rotinas automáticas de backup).
+- Estado: NADA A FAZER
+## 20261206_0957 — Recap longo: alimentador precisa de atencao no PC1 e contas com limite/sem verificacao
+- Motivo / O que achei (trecho de log): anime_ocioso mostra proxies ativos e parceiro_postar indica que alguns canais aguardam cota/verificacao ou erro de conexao proxy (ERR_TUNNEL_CONNECTION_FAILED), enquanto o alimentador do recap longo no PC1 esta pendente de religacao.
+- Causa provável: Alimentador desligado no PC1 e esgotamento temporal/limite de contas de geracao/postagem.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso). Iniciar o alimentador no PC1 manualmente pelo operador e aguardar renovacao automatica das contas.
+- Estado: NADA A FAZER

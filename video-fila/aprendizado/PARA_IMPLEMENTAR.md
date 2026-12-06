@@ -1,6 +1,6 @@
 # Aprendizado com os parceiros — PARA IMPLEMENTAR (refeito a cada rodada; não editar à mão)
 
-Atualizado 06/12/2026 07:37. Gerado por D:\video-fila\aprendizado.py.
+Atualizado 06/12/2026 11:58. Gerado por D:\video-fila\aprendizado.py.
 
 OBRIGATÓRIO (dona 01/11): ninguém implanta isto sozinho — o chat que for melhorar vídeo analisa estes itens
 ANTES de editar e marca cada um. Passo a passo: D:\video-fila\aprendizado\LEIA_ANTES_DE_MELHORAR.md
@@ -14,9 +14,28 @@ com backup) ou descartar com motivo. Depois:
 Candidato = o dono não respondeu em 24 h e a nota era >= 7: é sugestão, não ordem. Cuidado com o que já existe
 na produção, com humor/visual que derruba monetização e com marca do parceiro (não copiar marca).
 
-## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (0)
+## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (3)
 
-(nenhum)
+### 1. [transição] Eyecatch/bumper de transição com moldura adesiva e personagens espiando pelo canto
+- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
+- como aplicar: Criar um asset de transição rápida estilo sticker/adesivo recortado com nossa mascote surgindo da borda esquerda para marcar mudanças de tema ou quebra de assunto no Shorts.
+- por que é novo: Não temos bumpers de transição em estilo 'sticker/adesivo' recortado com personagens espiando na borda lateral para viradas de bloco/tópicos.
+- exemplos: https://www.youtube.com/watch?v=pj41oa9VtoU seg 121.6 (trecho d49ea632.mp4)
+- ids: d49ea632
+
+### 2. [visual] Estilo de arte minimalista fofo estilo Chiikawa (traços simples, bochechas rosadas tracejadas verticais, olhos brilhantes ovais)
+- visto em 1 vídeo(s) · nota máx. 7 · modelos: gemini
+- como aplicar: Criar variações de stickers e cenas animadas curtas com traços minimalistas e bochechas tracejadas para momentos de fofura ou contraste cômico.
+- por que é novo: Apesar de termos mascotes e memes, não utilizamos uma estética de animação 2D minimalista kawaii estilo webmanga japonesa com traços finos marrons.
+- exemplos: https://www.youtube.com/watch?v=pj41oa9VtoU seg 0.0
+- ids: 1cc23883
+
+### 3. [trilha] Trilha sonora acústica relaxante e pitoresca (ukulele/violão suave com notas fofas e efeitos de campainha/notas musicais flutuantes)
+- visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
+- como aplicar: Adicionar trilhas do estilo lo-fi kawaii / acoustic slice-of-life para introduções ou vídeos de reflexão leve e humor cotidiano.
+- por que é novo: Nossa biblioteca atual foca em memes, batidas épicas ou calmas genéricas, mas falta uma trilha com o estilo de slice-of-life acolhedor e levemente melancólico japonês.
+- exemplos: https://www.youtube.com/watch?v=pj41oa9VtoU seg 0.0
+- ids: 656620b7
 
 ## B. Candidatos (sem resposta em 24 h): 538 grupo(s), os 40 mais fortes
 

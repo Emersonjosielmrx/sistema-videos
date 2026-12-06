@@ -1,0 +1,135 @@
+{
+ "conta": "futebolcom.ia2",
+ "produto": "cardapio_digital",
+ "marca": "Cardápio Digital",
+ "titulo": "Cardápio digital para pizzarias no WhatsApp",
+ "legenda": "Atender pedidos de pizza à noite pelo WhatsApp fica muito mais organizado quando o cliente escolhe tudo com calma. 🍕\nCom o cardápio digital com fotos e IA tirando dúvidas na hora, o pedido já chega certo para a sua cozinha.\nConheça como funciona no link no perfil.\n\n👉 Chame no direct • link no perfil\n\n#cardapiodigital #delivery #restaurante #lanchonete #gestaoderestaurante",
+ "roteiro": {
+  "gancho_tela": "Pedidos à noite na pizzaria",
+  "pergunta_cliente": "Sua pizzaria se perde com tantos pedidos à noite no WhatsApp?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "À noite, minha pizzaria travava respondendo mensagens sobre sabores e ingredientes pelo WhatsApp.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "standing behind a tidy, well lit Brazilian pizzeria counter in the evening",
+    "real_tema": "",
+    "destaques": [
+     "minha pizzaria travava",
+     "sabores e ingredientes"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261206_050249_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "No meu cardápio digital, o cliente vê fotos das pizzas e a IA responde na hora.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "standing in a clean, well lit Brazilian pizzeria dining area, tidy counter in background",
+    "real_tema": "",
+    "destaques": [
+     "fotos das pizzas",
+     "IA responde na hora"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261206_050249_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261206_050249_1.png"
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Assim, o pedido certo chega no meu WhatsApp e nossa equipe foca só em assar.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "standing near a tidy, well lit Brazilian pizzeria counter with a clean pizza box ready for delivery",
+    "real_tema": "",
+    "destaques": [
+     "pedido certo chega",
+     "foca só em assar"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261206_050249_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261206_050249_1.png"
+   }
+  ],
+  "legenda": "Atender pedidos de pizza à noite pelo WhatsApp fica muito mais organizado quando o cliente escolhe tudo com calma. 🍕\nCom o cardápio digital com fotos e IA tirando dúvidas na hora, o pedido já chega certo para a sua cozinha.\nConheça como funciona no link no perfil.",
+  "titulo": "Cardápio digital para pizzarias no WhatsApp",
+  "modelo_roteiro": "gemini-4-argon",
+  "pauta_id": "pizzaria_tamanhos",
+  "pauta_tipo": "caso_de_uso",
+  "tempo_roteiro_s": 286,
+  "tentativas_roteiro": 3
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "fatos_desconhecidos",
+ "efeito_transicao": "fogo",
+ "trilha": "calm_chill.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\futebolcom.ia2_20261206_045756\\dono_3.mp4",
+ "duracao_s": 29.96,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-06T06:06:20",
+ "variante": "dono_tres",
+ "cenas_dono_feitas": [
+  1,
+  2,
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [],
+ "veo_extra_feitos": [],
+ "veo_total": 3,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.89,
+   "fala": "Sua pizzaria se perde com tantos pedidos à noite no WhatsApp?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.89,
+   "fim": 12.73,
+   "fala": "À noite, minha pizzaria travava respondendo mensagens sobre sabores e ingredientes pelo WhatsApp.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 12.73,
+   "fim": 19.44,
+   "fala": "No meu cardápio digital, o cliente vê fotos das pizzas e a IA responde na hora.",
+   "tipo": "dono"
+  },
+  {
+   "n": 3,
+   "ini": 19.44,
+   "fim": 26.12,
+   "fala": "Assim, o pedido certo chega no meu WhatsApp e nossa equipe foca só em assar.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 26.12,
+   "fim": 29.96,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ],
+ "lapidar": {
+  "nota": 6.75,
+  "notas": {
+   "legibilidade": 8.0,
+   "movimento": 4.0,
+   "roteiro_marca": 10.0,
+   "diretor": 5.0
+  },
+  "graves": 5,
+  "reprovar": false,
+  "motivo": ""
+ }
+}

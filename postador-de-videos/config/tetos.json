@@ -734,7 +734,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-29T22:09:34",
     "ultimo_sinal": {
-     "em": "2026-12-03T04:24:12",
+     "em": "2026-12-06T10:27:03",
      "tipo": "saude_morto",
      "maquina": "sti"
     },
@@ -1074,7 +1074,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-11-15T05:08:39",
     "ultimo_sinal": {
-     "em": "2026-12-06T03:23:48",
+     "em": "2026-12-06T07:21:49",
      "tipo": "saude_morto",
      "maquina": "acer"
     },
@@ -4472,9 +4472,9 @@
    "desde": "2026-10-29T22:09:34",
    "ultimo_degrau": "2026-10-29T22:09:34",
    "ultimo_sinal": {
-    "em": "2026-12-06T05:20:09",
+    "em": "2026-12-06T10:27:03",
     "tipo": "saude_morto",
-    "conta": "comoseriasecomia"
+    "conta": "en1653964"
    },
    "historico": [
     {

@@ -1,26 +1,26 @@
-# Regras aprendidas (atualizado 05/12 01:32, depois de msenergycap_20261204_182103)
-1. 1. Restrinja 100% do conteúdo visual e textual aos fatos autorizados no briefing: proíba inventar porcentagens, preços, condições, garantias ou benefícios ausentes da narração.
-2. 2. Construa o gancho visual inicial nos primeiros 2.0s com energia e impacto máximo: utilize câmeras dinâmicas com zoom/pan (> 5%), apresentador em destaque de corpo inteiro/médio e elementos contextuais atrativos, proibindo textos confusos sobrepostos ou planos estáticos.
-3. 3. Respeite a Safe Zone: mantenha margem de segurança de pelo menos 150 px nas bordas superior/inferior (y=150 a 1580) e 60 px nas laterais, garantindo que nenhum elemento inicial colida com interfaces nativas ou com a base da caixa do apresentador.
-4. 4. Adote piso tipográfico inegociável de >= 32 px para todo texto, >= 34 px em cards e >= 48 px em títulos; proíba textos densos ou microtipografia.
-5. 5. Assegure contraste >= 4.5:1 em todo texto e elementos visuais desde o frame 0.0s; proíba texto escuro sobre fundo escuro ou claro em fundo claro.
-6. 6. Estruture textos cinéticos, títulos e cards em unidades sintáticas completas da fala, proibindo quebras artificiais ou divergências entre texto e áudio.
-7. 7. Garanta movimento contínuo e ativo (mudança visual >= 4.0% a cada 1.0s-1.5s) com câmera dinâmica e microanimações/entradas fluidas em todos os elementos, proibindo layouts estáticos.
-8. 8. Renove a composição visual, imagens e b-rolls a cada corte ou transição de narração, proibindo fundos totalmente pretos ou repetição consecutiva da mesma foto.
-9. 9. Alinhe 100% dos recursos visuais ao assunto específico da fala do momento; evite conflito visual com o apresentador.
-10. 10. Construa o cartão final e CTA nos últimos segundos como foco exclusivo com movimento ativo (> 5%), eliminando poluição visual e exibindo @handle legível (>= 32 px).
-11. 11. Posicione a legenda karaoke centralizada (y=1320 a 1580) sobre box opaco (>= 85%), mantendo respiro >= 40 px e encerrando-a antes do cartão final.
-12. 12. Transcreva 100% das palavras faladas com 1 palavra em destaque ativo até o último quadro da fala; proíba pular termos ou legendas congeladas.
-13. 13. Distribua a legenda em blocos de 2 a 4 palavras por linha; proíba palavras orfas ou preposições/artigos isolados.
-14. 14. Proíba quebras de linha incorretas em textos: jamais corte palavras ao meio ou deixe preposições isoladas no final da linha.
-15. 15. Proíba card, CTA, @handle, título ou legenda colidir/sobrepor o rosto, cabeça ou tronco do apresentador; garanta respiro mínimo de 40 px.
-16. 16. Recorte o apresentador com acabamento limpo apoiado na base inferior (y=1920) e margem lateral >= 60 px; elimine contorno duplo (ghosting) e borroes.
-17. 17. Exiba exclusivamente o apresentador oficial aprovado ou cenas reais do produto/serviço; proíba inserir pessoas desconhecidas ou modelos genéricos.
-18. 18. Evite cenas vazias ou mortas: após a saída de um card, mantenha a tela viva com novo recurso visual ou corte imediato, evitando intervalos > 0.5s com fundo escuro.
-19. 19. Anime elementos gráficos em 0.2s a 0.35s atingindo opacidade 100%; proíba transições lentas ou containers vazios esperando conteúdo por > 0.5s.
-20. 20. Limite a tela a no máximo 2 blocos simultâneos (título + card/mockup limpo), preservando >= 60% da área para filmagem/foto real.
-21. 21. Utilize exclusivamente a paleta de cores oficial da marca definida no briefing para fundos, cards e destaques, garantindo legibilidade máxima.
-22. 22. Proíba efeitos clichês desconexos do segmento (fogo, faíscas) e redundância textual: nunca repita o mesmo texto no título, card e legenda simultaneamente.
-23. 23. O texto na caixa vermelha superior, se presente, deve complementar a locução sem repeti-la ou cobrir elementos importantes da cena; sua permanência deve ser contextual à fala.
-24. 24. A exibição de elementos como 'A MANUTENÇÃO' deve estar estritamente alinhada com a locução, mesmo que a locução mencione outros itens adicionais.
-25. 25. Garanta que cards como 'ATENDIMENTO COMPLETO' tenham acabamento profissional, com desalinhamento visual e sobreposição de texto/caixas minimizados.
+# Regras aprendidas (atualizado 06/12 10:11, depois de advance_novoestrela_20261206_012103)
+1. Restrinja 100% do conteúdo visual e textual aos fatos autorizados no briefing: proíba inventar porcentagens, preços, condições, garantias ou alegações técnicas e superlativos ausentes da locução.
+2. Respeite rigorosamente a Safe Zone: mantenha textos, selos e elementos entre y=150 e y=1580, com margem lateral mínima de 60 px; proíba overflow horizontal, quebra de palavras ou letras cortadas nas bordas.
+3. Elimine silhuetas fantasmas, manchas de inpainting ou borrões de recorte no fundo: ao mover ou retirar o apresentador, exiba fundo limpo original; jamais cubra parcialmente borrões com cards deixando artefatos visíveis.
+4. Posicione a base do recorte do apresentador estritamente apoiada na margem inferior da tela (y=1920) ou com gradiente suave; proíba corte reto horizontal flutuando acima da borda inferior.
+5. Varie enquadramentos (plano médio, close-up, corpo inteiro) e fotos do apresentador entre cenas; proíba repetir o mesmo recorte congelado como adesivo fixo apenas alternando esquerda e direita.
+6. Construa o gancho inicial nos primeiros 2.0s com câmera dinâmica (zoom/pan > 5%), entrada de badges de contexto nos primeiros 0.5s e apresentador ativo; proíba abertura congelada em slide estático.
+7. Proíba cenas estáticas em b-rolls: aplique movimento contínuo de câmera (> 5%) combinado com grafismos ativos (linhas técnicas, callouts, HUD ou destaques animados) com mudança a cada 1.0s-1.5s.
+8. Assegure contraste mínimo de 4.5:1 desde o frame 0.0s: utilize caixas ou badges com fundo sólido ou opaco (>= 85%) para textos sobre fotos claras; proíba texto claro ou contorno amarelo vazado sobre céu ou fundo claro.
+9. Anime botões de CTA e cards com transição ágil (0.2s a 0.35s) e opacidade direta a 100%; proíba elementos iniciando apagados, desbotados, amarronzados ou com aspecto de botão desativado.
+10. Adote piso tipográfico inegociável de >= 32 px para qualquer texto ou badge, >= 34 px em cards e >= 48 px em títulos principais; proíba textos densos ou microtipografia ilegível.
+11. Estruture títulos, cards e textos cinéticos em unidades sintáticas completas com quebras inteligentes; proíba preposições ou artigos isolados no final da linha e palavras partidas.
+12. Posicione a legenda karaoke centralizada na faixa inferior (y=1320 a 1580) sobre box opaco (>= 85%), com respiro mínimo de 40 px de outros elementos e encerrando-a antes do cartão final.
+13. Transcreva 100% das palavras faladas em blocos de 2 a 4 palavras, mantendo exatamente 1 palavra em destaque ativo por frame até a conclusão da fala; proíba pular termos ou legendas congeladas.
+14. Mantenha respiro mínimo de 40 px em relação ao apresentador; proíba títulos, cards, badges, CTAs ou legendas colidirem ou sobreporem o rosto, cabeça ou tronco do apresentador.
+15. Finalize com cartão de CTA limpo em foco exclusivo nos últimos segundos (> 5% de movimento): separe nitidamente os canais de contato (WhatsApp para mensagens e @handle exclusivo para redes), proibindo associar '@' ao WhatsApp.
+16. Execute entradas e transições gráficas em 0.2s a 0.35s atingindo visibilidade total; proíba transições arrastadas (> 0.5s) ou containers vazios esperando conteúdo.
+17. Limite a tela a no máximo 2 blocos de informação simultâneos (título + 1 card/mockup limpo), preservando pelo menos 60% da área útil para imagem real ou b-roll ativo.
+18. Elimine telas vazias ou momentos mortos: após a saída de qualquer card ou elemento, renove a composição com corte imediato ou novo recurso visual em no máximo 0.5s, proibindo fundos escuros vazios.
+19. Renove a composição visual e os b-rolls a cada corte ou nova frase da narração; proíba repetir consecutivamente a mesma foto ou manter fundos pretos sem textura ou imagem.
+20. Sincronize 100% dos recursos visuais (fotos, b-rolls, ícones e títulos) com o assunto exato da fala no instante em que é dita; proíba recursos ilustrando temas defasados ou antecipados.
+21. Aplique estritamente as cores oficiais da marca definidas no briefing em fundos, destaques e cards, assegurando harmonia visual e proibindo gradientes aleatórios ou conflitantes.
+22. Elimine clichês visuais desconexos (fogo, faíscas) e redundância tripla: jamais exiba o mesmo texto simultaneamente no título fixo, no card central e na legenda karaoke.
+23. Posicione badges superiores e tarjas de contexto complementando a locução sem cobrir pontos focais da cena; sua exibição deve ser estritamente contextual à fala.
+24. Utilize exclusivamente o apresentador oficial aprovado e imagens reais do produto/serviço; garanta recorte limpo apoiado e sem contorno duplo, halos brancos ou rebarbas.
+25. Garanta acabamento profissional rigoroso em todos os cards: mantenha alinhamento geométrico perfeito, margens internas uniformes (>= 24 px) e proíba qualquer desalinhamento ou sobreposição acidental.
