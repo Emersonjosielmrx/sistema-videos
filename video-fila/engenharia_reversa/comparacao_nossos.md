@@ -1,22 +1,22 @@
-# Os nossos Shorts medidos — 06/12 11:43
+# Os nossos Shorts medidos — 06/12 15:56
 
-Gerado por `medir_nossos.py` (sem IA). Medidos 760: elegíveis 261, não elegíveis 455, sem dado 44. Elegível = o feed deu o lote de teste (Fable ER_01).
+Gerado por `medir_nossos.py` (sem IA). Medidos 760: elegíveis 261, não elegíveis 456, sem dado 43. Elegível = o feed deu o lote de teste (Fable ER_01).
 
 ## 1. O feed mostrou x não mostrou
 
 ### Geral
 
-| medida | elegível (n 261) | não elegível (n 455) |
+| medida | elegível (n 261) | não elegível (n 456) |
 |---|---|---|
-| dur | 39.60 | 46.30 |
-| cortes_s | 0.51 | 0.44 |
+| dur | 39.60 | 46.40 |
+| cortes_s | 0.51 | 0.45 |
 | cortes_2s | 1.00 | 1.00 |
-| primeiro_corte | 1.77 | 1.63 |
+| primeiro_corte | 1.77 | 1.61 |
 | maior_plano_s | 6.27 | 6.73 |
 | vol_2s | -16.40 | -16.60 |
 | vol_dif | 0.40 | 0.30 |
 | silencio_ini_s | 0.00 | 0.00 |
-| pct_media | 54.55 | 53.38 |
+| pct_media | 54.55 | 53.07 |
 
 ### Elegível (A) x não elegível (B) — no MESMO canal (23 canais)
 
@@ -70,5 +70,5 @@ Gerado por `medir_nossos.py` (sem IA). Medidos 760: elegíveis 261, não elegív
 | 20–30 s | 166 | 38% | 66.15 |
 | 30–45 s | 165 | 43% | 53.135000000000005 |
 | 45–60 s | 106 | 35% | 44.3 |
-| 60–90 s | 149 | 37% | 37.38 |
+| 60–90 s | 149 | 36% | 37.38 |
 | 90–999 s | 110 | 23% | 26.425 |

@@ -14,6 +14,34 @@ MAQ = "asusx"
 TEMPO_MAX_S = 20 * 60
 
 
+def _ssh(cmd, timeout):
+    """06/12: no pc1 o ssh devolve a resposta mas NAO fecha a conexao sozinho (teste: 'OI' + marca chegaram em 20 s e o
+    processo seguiu vivo). Lê a saída até a marca __FIM__ e encerra o ssh. Devolve (saida, codigo_de_saida)."""
+    import threading
+    p = subprocess.Popen(["ssh", "-o", "ConnectTimeout=20", MAQ, f"{cmd}; echo __FIM__ $?"], stdin=subprocess.DEVNULL,
+                         stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+    linhas, fim = [], {}
+
+    def ler():
+        for ln in iter(p.stdout.readline, b""):
+            s = ln.decode("utf-8", "replace").rstrip()
+            if s.startswith("__FIM__"):
+                fim["rc"] = int((s.split() + ["1"])[1]) if s.split()[1:] and s.split()[1].isdigit() else 1
+                return
+            linhas.append(s)
+
+    th = threading.Thread(target=ler, daemon=True)
+    th.start()
+    th.join(timeout)
+    try:
+        p.kill()
+    except Exception:  # noqa: BLE001
+        pass
+    if "rc" not in fim:
+        raise subprocess.TimeoutExpired(cmd, timeout)
+    return "\n".join(linhas), fim["rc"]
+
+
 def voz_da_empresa(empresa):
     e = (empresa or "").lower()
     if "advance" in e:
@@ -34,21 +62,19 @@ def converter(clip, empresa, log=print):
     remoto_ent, remoto_sai = f"noite_rvc/fila_conv/{nome}.mp4", f"noite_rvc/fila_conv/{nome}_out.mp4"
     t0 = time.time()
     try:
-        subprocess.run(["ssh", MAQ, "mkdir -p ~/noite_rvc/fila_conv"], check=True, timeout=60,
-                       capture_output=True)
+        _ssh("mkdir -p ~/noite_rvc/fila_conv", 60)
         subprocess.run(["scp", "-q", str(clip), f"{MAQ}:{remoto_ent}"], check=True, timeout=300, capture_output=True)
-        r = subprocess.run(["ssh", MAQ, f"~/hipercool-materiais/python/venv_vozes/bin/python ~/noite_rvc/converter_clipe.py"
-                            f" {voz} ~/{remoto_ent} ~/{remoto_sai}; rm -f ~/{remoto_ent}"],
-                           timeout=TEMPO_MAX_S, capture_output=True, text=True, encoding="utf-8", errors="replace")
-        if "CONVERTIDO_OK" not in (r.stdout or ""):
-            log(f"  [VOZ RVC] asusx não converteu ({(r.stderr or r.stdout or '')[-200:]}) - fica a voz do Veo")
+        saida_conv, _rc = _ssh(f"~/hipercool-materiais/python/venv_vozes/bin/python ~/noite_rvc/converter_clipe.py"
+                               f" {voz} ~/{remoto_ent} ~/{remoto_sai}; rm -f ~/{remoto_ent}", TEMPO_MAX_S)
+        if "CONVERTIDO_OK" not in saida_conv:
+            log(f"  [VOZ RVC] asusx não converteu ({saida_conv[-200:]}) - fica a voz do Veo")
             return None
         subprocess.run(["scp", "-q", f"{MAQ}:{remoto_sai}", str(saida)], check=True, timeout=300, capture_output=True)
-        subprocess.run(["ssh", MAQ, f"rm -f ~/{remoto_sai}"], timeout=60, capture_output=True)
+        _ssh(f"rm -f ~/{remoto_sai}", 60)
         if not saida.exists() or saida.stat().st_size < 50_000:
             log("  [VOZ RVC] arquivo convertido vazio - fica a voz do Veo")
             return None
-        tom = (r.stdout.strip().splitlines() or [""])[-1]
+        tom = next((x for x in reversed(saida_conv.splitlines()) if "CONVERTIDO_OK" in x), "")
         log(f"  [VOZ RVC] voz real '{voz}' aplicada em {time.time() - t0:.0f}s ({tom})")
         return saida
     except Exception as e:  # noqa: BLE001 - nunca derruba o Reel

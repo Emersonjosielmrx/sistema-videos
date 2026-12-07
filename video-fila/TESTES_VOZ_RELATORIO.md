@@ -1,14 +1,14 @@
-# Teste gradual de formatos e vozes — 06/12 09:36
+# Teste gradual de formatos e vozes — 06/12 15:55
 
 Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: recapd `bin\anime_testes.py`, config `config\testes_voz.json` (ligado=True, 15% dos Shorts com clone + 15% pros promovidos).
 
-**Controle (solo):** 1001.5 de 1974 Shorts medidos passaram da mediana do canal (taxa 0.51). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
+**Controle (solo):** 1002.5 de 1981 Shorts medidos passaram da mediana do canal (taxa 0.51). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
 
 | Item | Estado | Produzidos | Refeitos solo | Segurados | Postados | Medidos 48 h | Vitórias | Taxa | Views (mediana) | Continuaram (mediana) | Áudio ok/ruim | Falhas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | voz:cintilante_she_ra_flavia_saddy | testando | 60 | 0 | 0 | 48 | 34 | 23.0/41 | 0.56 | 10 | 48% (13) | 59/0 | 0 |
-| voz:moana | testando | 13 | 0 | 0 | 8 | 7 | 21.0/36 | 0.58 | 278 | 50% (6) | 13/0 | 0 |
-| voz:chapolin_colorado | testando | 9 | 0 | 0 | 7 | 5 | 12.0/26 | 0.46 | 3 | 53% (2) | 9/0 | 0 |
+| voz:moana | testando | 13 | 0 | 0 | 8 | 7 | 21.0/37 | 0.56 | 278 | 50% (6) | 13/0 | 0 |
+| voz:chapolin_colorado | testando | 9 | 0 | 0 | 7 | 5 | 12.5/27 | 0.47 | 3 | 53% (2) | 9/0 | 0 |
 | voz:chamber_valorant | promovido | 2 | 0 | 0 | 1 | 1 | 10.0/15 | 0.65 | 1091 | 36% (1) | 2/0 | 0 |
 | formato:chaves_chiquinha | testando | 24 | 0 | 0 | 14 | 10 | 5.5/13 | 0.43 | 53 | 47% (5) | 22/0 | 0 |
 | formato:joao_chico | testando | 7 | 0 | 0 | 4 | 4 | 3.5/7 | 0.50 | 13 | - | 4/0 | 0 |
@@ -35,8 +35,9 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | formato:transmissao | testando | 1 | 0 | 0 | 1 | 1 | 0.0/2 | 0.25 | 3 | - | 1/0 | 0 |
 | voz:cassidy_overwatch | testando | 3 | 0 | 0 | 3 | 2 | 1.0/2 | 0.50 | 10 | - | 3/0 | 0 |
 | voz:jett_valorant | testando | 2 | 0 | 0 | 2 | 2 | 1.0/2 | 0.50 | 1317 | 51% (1) | 2/0 | 0 |
-| voz:joao_grilo | testando | 4 | 0 | 0 | 4 | 3 | 2.0/2 | 0.75 | 1796 | 47% (3) | 4/0 | 0 |
+| voz:joao_grilo | testando | 4 | 0 | 0 | 4 | 3 | 2.0/2 | 0.75 | 1796 | 46% (3) | 4/0 | 0 |
 | voz:kratos_god_of_war_2018 | testando | 2 | 0 | 0 | 2 | 2 | 1.5/2 | 0.62 | 1537 | 53% (1) | 2/0 | 0 |
+| voz:mulher_maravilha | testando | 2 | 0 | 0 | 2 | 2 | 1.0/2 | 0.50 | 1003 | 32% (2) | 2/0 | 0 |
 | voz:pan_dbz | testando | 2 | 0 | 0 | 1 | 1 | 1.0/2 | 0.50 | 0 | - | 2/0 | 0 |
 | voz:puss_in_boots_gato_de_botas_portuguese_d | testando | 2 | 0 | 0 | 2 | 2 | 1.0/2 | 0.50 | 2007 | 47% (2) | 2/0 | 0 |
 | voz:ram | testando | 2 | 0 | 0 | 1 | 1 | 0.5/2 | 0.38 | 0 | - | 2/0 | 0 |
@@ -50,8 +51,8 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | voz:gru_hassum | testando | 1 | 0 | 0 | 1 | 1 | 0.0/1 | 0.33 | 2 | - | 1/0 | 0 |
 | voz:harry_potter | testando | 2 | 0 | 0 | 2 | 1 | 0.0/1 | 0.33 | 4 | - | 2/0 | 0 |
 | voz:jessie_toy_story | testando | 2 | 0 | 0 | 1 | 1 | 0.0/1 | 0.33 | 0 | - | 2/0 | 0 |
+| voz:magneto_santa_cruz | testando | 0 | 0 | 0 | 0 | 0 | 0.0/1 | 0.33 | - | - | 0/0 | 0 |
 | voz:mei_overwatch | testando | 1 | 0 | 0 | 1 | 1 | 0.0/1 | 0.33 | 0 | - | 1/0 | 0 |
-| voz:mulher_maravilha | testando | 2 | 0 | 0 | 2 | 1 | 1.0/1 | 0.67 | 1003 | 32% (2) | 2/0 | 0 |
 | voz:professor_girafales | testando | 1 | 0 | 0 | 1 | 1 | 0.0/1 | 0.33 | 3 | - | 1/0 | 0 |
 | voz:seu_sirigueijo_peter_griffin | testando | 1 | 0 | 0 | 1 | 1 | 0.0/1 | 0.33 | 4 | - | 1/0 | 0 |
 | voz:trunks_crianca | testando | 1 | 0 | 0 | 1 | 1 | 0.0/1 | 0.33 | 0 | - | 1/0 | 0 |
@@ -69,7 +70,6 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | voz:goten_gohan_crianca | testando | 2 | 0 | 0 | 0 | 0 | 0/0 | 0.50 | - | - | 2/0 | 0 |
 | voz:hanako_san_yo_kai_watch | testando | 1 | 0 | 0 | 1 | 0 | 0/0 | 0.50 | - | - | 1/0 | 0 |
 | voz:ilulu_kobayashi_san_dragon_maid | testando | 2 | 0 | 0 | 1 | 0 | 0/0 | 0.50 | - | - | 2/0 | 0 |
-| voz:magneto_santa_cruz | novo | 0 | 0 | 0 | 0 | 0 | 0/0 | 0.50 | - | - | 0/0 | 0 |
 | voz:muzan | testando | 1 | 0 | 0 | 0 | 0 | 0/0 | 0.50 | - | - | 1/0 | 0 |
 | voz:rem | testando | 1 | 0 | 0 | 1 | 0 | 0/0 | 0.50 | - | - | 1/0 | 0 |
 | voz:saitama | testando | 1 | 0 | 0 | 0 | 0 | 0/0 | 0.50 | - | - | 1/0 | 0 |

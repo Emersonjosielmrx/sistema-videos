@@ -62,3 +62,7 @@ Instagram MS: Reel 08:40, 11:40, 14:40, 17:40, 20:40 (`MSEnergy_PostarInsta`) e 
 - Qualidade: modelo de rascunho (2,2 min de fala, 20 Ã©pocas em CPU). A dona achou "aceitÃ¡vel, nÃ£o natural".
   Melhorar = ela escolher a melhor fonte em `E:\claude-central\noite-20261202\amostras\fontes_ms\` (a/b/c) e/ou
   mandar ~10 min de Ã¡udio limpo; retreinar com mais Ã©pocas.
+
+- 06/12: o ssh do pc1 entrega a resposta mas nao fecha a conexao (por isso falhava 5 de 7). voz_rvc_clone.py agora
+  usa _ssh(): le a saida ate a marca "__FIM__" e encerra o ssh. Teste real 13:22: voz aplicada em 193 s.
+  Bak: voz_rvc_clone.py.bak-20261206-marca. As 2 tentativas de 05/12 (retry, -n) foram desfeitas.

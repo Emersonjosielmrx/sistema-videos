@@ -3,7 +3,7 @@
  "intervalo_h": 3,
  "max_dia_por_conta": {
   "emersonjosiel02": 0,
-  "mundosolar1995": 3,
+  "mundosolar1995": 0,
   "inovare_rastreio": 2
  },
  "perfil_pessoal": {
@@ -760,5 +760,7 @@
   "inovare_rastreio": 4
  },
  "_ritmo": "20/11 11h dona: 'criar o máximo de Páginas'. Sem limite oficial (Meta não publica); relatos = aviso 'rápido demais' depois de 3-5 seguidas. Perfil 10+ anos 6/dia a cada 2 h; perfil novo 3/dia a cada 3 h. Aviso = conta parada 48 h.",
- "_msenergypara": "20/11 dona: 'MS Energy é comercial, não precisa de vídeo de entretenimento; os vídeos devem ser os mesmos do Instagram'. Perfil antigo fora da fila; Cena React e Histórias em Frames (criadas lá) pausadas."
+ "_msenergypara": "20/11 dona: 'MS Energy é comercial, não precisa de vídeo de entretenimento; os vídeos devem ser os mesmos do Instagram'. Perfil antigo fora da fila; Cena React e Histórias em Frames (criadas lá) pausadas.",
+ "_max_antes_api_bloqueada": 3,
+ "_m1_nota": "06/12 M1: criacao pausada na mundosolar1995 enquanto a API do app estiver bloqueada (o criador segurava o Chrome e a rodada caia em FB_SO_API sem post). Desfazer: devolver _max_antes_api_bloqueada."
 }

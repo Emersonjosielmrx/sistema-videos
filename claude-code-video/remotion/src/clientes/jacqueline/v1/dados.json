@@ -4,7 +4,7 @@
    "selo": "BPC / LOAS",
    "titulo": "Quem recebe LOAS pode ter carro?",
    "cor_titulo": "#2BB3B1",
-   "frames": 121
+   "frames": 136
   },
   {
    "titulo": "Carro sozinho não tira o direito",
@@ -12,296 +12,296 @@
     "RENDA",
     "FAMÍLIA"
    ],
-   "frames": 211
+   "frames": 209
   },
   {
    "titulo": "Carro de valor alto pode pesar",
    "pilulas": [
     "ANÁLISE"
    ],
-   "frames": 233
+   "frames": 230
   }
  ],
  "final_frames": 105,
- "total": 670,
+ "total": 680,
  "palavras": [
   {
    "p": "Você",
    "ini": 0.0,
-   "fim": 0.2,
+   "fim": 0.24,
    "novoBloco": true
   },
   {
    "p": "sabia",
-   "ini": 0.2,
-   "fim": 0.52
+   "ini": 0.24,
+   "fim": 0.68
   },
   {
    "p": "que",
-   "ini": 0.52,
-   "fim": 0.88
+   "ini": 0.68,
+   "fim": 1.0
   },
   {
    "p": "quem",
-   "ini": 0.88,
-   "fim": 1.1
+   "ini": 1.0,
+   "fim": 1.24
   },
   {
    "p": "recebe",
-   "ini": 1.1,
-   "fim": 1.5
+   "ini": 1.24,
+   "fim": 1.72
   },
   {
    "p": "o",
-   "ini": 1.5,
-   "fim": 1.62
+   "ini": 1.72,
+   "fim": 1.82
   },
   {
    "p": "LOAS",
-   "ini": 1.62,
-   "fim": 1.88
+   "ini": 1.82,
+   "fim": 2.1
   },
   {
    "p": "pode,",
-   "ini": 1.88,
-   "fim": 2.18
+   "ini": 2.1,
+   "fim": 2.46
   },
   {
    "p": "sim,",
-   "ini": 2.18,
-   "fim": 2.56
+   "ini": 2.46,
+   "fim": 2.86
   },
   {
    "p": "ter",
-   "ini": 2.56,
-   "fim": 3.08
+   "ini": 3.26,
+   "fim": 3.36
   },
   {
    "p": "um",
-   "ini": 3.08,
-   "fim": 3.22
+   "ini": 3.36,
+   "fim": 3.48
   },
   {
    "p": "carro?",
-   "ini": 3.22,
-   "fim": 3.52
+   "ini": 3.48,
+   "fim": 3.84
   },
   {
    "p": "Ter",
-   "ini": 4.02,
-   "fim": 4.6,
+   "ini": 4.51,
+   "fim": 4.95,
    "novoBloco": true
   },
   {
    "p": "carro",
-   "ini": 4.6,
-   "fim": 5.12
+   "ini": 4.95,
+   "fim": 4.95
   },
   {
    "p": "sozinho",
-   "ini": 5.12,
-   "fim": 5.38
+   "ini": 4.95,
+   "fim": 5.49
   },
   {
    "p": "não",
-   "ini": 5.38,
-   "fim": 5.76
+   "ini": 5.49,
+   "fim": 5.79
   },
   {
    "p": "tira",
-   "ini": 5.76,
-   "fim": 5.86
+   "ini": 5.79,
+   "fim": 6.11
   },
   {
    "p": "o",
-   "ini": 5.86,
-   "fim": 5.98
+   "ini": 6.11,
+   "fim": 6.25
   },
   {
    "p": "seu",
-   "ini": 5.98,
-   "fim": 6.78
+   "ini": 6.25,
+   "fim": 6.33
   },
   {
    "p": "benefício!",
-   "ini": 7.04,
-   "fim": 7.22
+   "ini": 6.33,
+   "fim": 6.99
   },
   {
    "p": "O",
-   "ini": 7.22,
-   "fim": 7.36
+   "ini": 7.15,
+   "fim": 7.43
   },
   {
    "p": "que",
-   "ini": 7.36,
-   "fim": 7.44
+   "ini": 7.43,
+   "fim": 7.57
   },
   {
    "p": "o",
-   "ini": 7.44,
-   "fim": 7.98
+   "ini": 7.57,
+   "fim": 7.71
   },
   {
    "p": "INSS",
-   "ini": 7.98,
-   "fim": 8.16
+   "ini": 7.71,
+   "fim": 8.29
   },
   {
    "p": "olha",
-   "ini": 8.16,
-   "fim": 8.42
+   "ini": 8.29,
+   "fim": 8.83
   },
   {
    "p": "mesmo",
-   "ini": 8.42,
-   "fim": 8.96
+   "ini": 8.83,
+   "fim": 9.21
   },
   {
    "p": "é",
-   "ini": 9.44,
-   "fim": 9.56
+   "ini": 9.21,
+   "fim": 9.65
   },
   {
    "p": "a",
-   "ini": 9.56,
-   "fim": 9.64
+   "ini": 9.65,
+   "fim": 9.75
   },
   {
    "p": "renda",
-   "ini": 9.64,
-   "fim": 10.04
+   "ini": 9.75,
+   "fim": 10.15
   },
   {
    "p": "da",
-   "ini": 10.04,
-   "fim": 10.12
+   "ini": 10.15,
+   "fim": 10.25
   },
   {
    "p": "sua",
-   "ini": 10.12,
-   "fim": 10.3
+   "ini": 10.25,
+   "fim": 10.41
   },
   {
    "p": "família",
-   "ini": 10.3,
-   "fim": 10.56
+   "ini": 10.41,
+   "fim": 10.79
   },
   {
    "p": "Agora,",
-   "ini": 11.04,
-   "fim": 11.44,
+   "ini": 11.5,
+   "fim": 11.86,
    "novoBloco": true
   },
   {
    "p": "se",
-   "ini": 11.6,
-   "fim": 11.7
-  },
-  {
-   "p": "o",
-   "ini": 11.7,
-   "fim": 11.82
-  },
-  {
-   "p": "carro",
-   "ini": 11.82,
-   "fim": 12.08
-  },
-  {
-   "p": "for",
-   "ini": 12.08,
+   "ini": 12.16,
    "fim": 12.34
   },
   {
-   "p": "de",
+   "p": "o",
    "ini": 12.34,
-   "fim": 12.48
+   "fim": 12.42
+  },
+  {
+   "p": "carro",
+   "ini": 12.42,
+   "fim": 12.64
+  },
+  {
+   "p": "for",
+   "ini": 12.64,
+   "fim": 12.86
+  },
+  {
+   "p": "de",
+   "ini": 12.86,
+   "fim": 13.02
   },
   {
    "p": "valor",
-   "ini": 12.48,
-   "fim": 12.72
-  },
-  {
-   "p": "alto,",
-   "ini": 12.72,
+   "ini": 13.02,
    "fim": 13.22
   },
   {
+   "p": "alto,",
+   "ini": 13.22,
+   "fim": 13.62
+  },
+  {
    "p": "isso",
-   "ini": 13.66,
-   "fim": 13.78
+   "ini": 13.92,
+   "fim": 14.0
   },
   {
    "p": "pode",
-   "ini": 13.78,
-   "fim": 14.06
+   "ini": 14.0,
+   "fim": 14.24
   },
   {
    "p": "pesar",
-   "ini": 14.06,
-   "fim": 14.4
+   "ini": 14.24,
+   "fim": 14.52
   },
   {
    "p": "na",
-   "ini": 14.4,
-   "fim": 14.66
+   "ini": 14.52,
+   "fim": 14.78
   },
   {
    "p": "análise.",
-   "ini": 14.66,
-   "fim": 15.1
+   "ini": 14.78,
+   "fim": 15.22
   },
   {
    "p": "Ficou",
-   "ini": 15.22,
-   "fim": 15.36
+   "ini": 15.46,
+   "fim": 15.62
   },
   {
    "p": "com",
-   "ini": 15.36,
-   "fim": 15.54
+   "ini": 15.62,
+   "fim": 15.78
   },
   {
    "p": "dúvida?",
-   "ini": 15.54,
-   "fim": 16.3
+   "ini": 15.78,
+   "fim": 16.4
   },
   {
    "p": "Me",
-   "ini": 16.62,
-   "fim": 16.78
+   "ini": 16.76,
+   "fim": 16.96
   },
   {
    "p": "procure",
-   "ini": 16.78,
-   "fim": 17.22
+   "ini": 16.96,
+   "fim": 17.2
   },
   {
    "p": "que",
-   "ini": 17.22,
-   "fim": 17.48
+   "ini": 17.2,
+   "fim": 17.54
   },
   {
    "p": "eu",
-   "ini": 17.48,
-   "fim": 17.62
+   "ini": 17.54,
+   "fim": 17.68
   },
   {
    "p": "vou",
-   "ini": 17.62,
-   "fim": 17.88
+   "ini": 17.68,
+   "fim": 17.76
   },
   {
    "p": "te",
-   "ini": 17.88,
-   "fim": 17.94
+   "ini": 17.76,
+   "fim": 17.9
   },
   {
    "p": "auxiliar!",
-   "ini": 17.94,
-   "fim": 18.36
+   "ini": 17.9,
+   "fim": 18.32
   }
  ]
 }

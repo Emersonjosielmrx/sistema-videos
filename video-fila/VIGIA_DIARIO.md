@@ -1022,3 +1022,9 @@ STATUS: OK
 - Causa provável: Alimentador desligado no PC1 e esgotamento temporal/limite de contas de geracao/postagem.
 - CONSERTO PROPOSTO: Nenhum (Modo Só Aviso). Iniciar o alimentador no PC1 manualmente pelo operador e aguardar renovacao automatica das contas.
 - Estado: NADA A FAZER
+
+## 20261206_1238 — Guarda do disco D (5.32 GB livres) e WiseMemoryOptimizer ativo
+- Motivo / O que achei (trecho de log): D: com 5.32 GB livres (abaixo de 8 GB). WiseMemoryOptimizer ativo (PID 6340, ~11 MB). Processos de navegador e fila dentro do esperado, backup_drive e cache já acionados pelo guardião.
+- Causa provável: Acúmulo natural de arquivos de trabalho, cache de navegador e geração de vídeos no disco D.
+- CONSERTO PROPOSTO: Nenhum (Modo só aviso ativo — aguardando liberação autônoma pelo sistema).
+- Estado: NADA A FAZER

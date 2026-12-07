@@ -4,14 +4,14 @@
    "selo": "TRABALHO RURAL",
    "titulo": "Rural precisa de carteira assinada?",
    "cor_titulo": "#2BB3B1",
-   "frames": 134
+   "frames": 135
   },
   {
    "titulo": "Não precisa!",
    "pilulas": [
     "SEGURADA ESPECIAL"
    ],
-   "frames": 167
+   "frames": 177
   },
   {
    "titulo": "Documentos que ajudam",
@@ -20,244 +20,244 @@
     "CADASTRO",
     "DECLARAÇÕES"
    ],
-   "frames": 271
+   "frames": 275
   }
  ],
  "final_frames": 105,
- "total": 677,
+ "total": 692,
  "palavras": [
   {
    "p": "Você",
    "ini": 0.0,
-   "fim": 0.262,
+   "fim": 0.24,
    "novoBloco": true
   },
   {
    "p": "sabia",
-   "ini": 0.284,
-   "fim": 0.598
+   "ini": 0.24,
+   "fim": 0.66
   },
   {
    "p": "que",
-   "ini": 0.625,
-   "fim": 0.835
+   "ini": 0.66,
+   "fim": 0.92
   },
   {
    "p": "a",
-   "ini": 0.853,
-   "fim": 0.957
+   "ini": 0.92,
+   "fim": 0.96
   },
   {
    "p": "trabalhadora",
-   "ini": 0.967,
-   "fim": 1.647
+   "ini": 0.96,
+   "fim": 1.58
   },
   {
    "p": "rural",
-   "ini": 1.706,
-   "fim": 2.02
+   "ini": 1.58,
+   "fim": 1.92
   },
   {
    "p": "não",
-   "ini": 2.047,
-   "fim": 2.256
+   "ini": 1.92,
+   "fim": 2.2
   },
   {
    "p": "precisa",
-   "ini": 2.274,
-   "fim": 2.693
+   "ini": 2.2,
+   "fim": 2.58
   },
   {
    "p": "de",
-   "ini": 2.729,
-   "fim": 2.886
+   "ini": 2.58,
+   "fim": 2.84
   },
   {
    "p": "carteira",
-   "ini": 2.9,
-   "fim": 3.37
+   "ini": 2.84,
+   "fim": 3.3
   },
   {
    "p": "assinada?",
-   "ini": 3.411,
-   "fim": 3.935
+   "ini": 3.3,
+   "fim": 3.88
   },
   {
    "p": "Isso",
-   "ini": 4.44,
-   "fim": 4.74,
+   "ini": 4.47,
+   "fim": 4.769,
    "novoBloco": true
   },
   {
    "p": "mesmo!",
-   "ini": 4.74,
-   "fim": 5.2
+   "ini": 4.795,
+   "fim": 5.214
   },
   {
    "p": "A",
-   "ini": 5.7,
-   "fim": 5.8
+   "ini": 5.251,
+   "fim": 5.37
   },
   {
    "p": "segurada",
-   "ini": 5.8,
-   "fim": 6.32
+   "ini": 5.381,
+   "fim": 5.92
   },
   {
    "p": "especial",
-   "ini": 6.32,
-   "fim": 6.9
+   "ini": 5.966,
+   "fim": 6.505
   },
   {
    "p": "comprova",
-   "ini": 6.9,
-   "fim": 7.46
+   "ini": 6.552,
+   "fim": 7.091
   },
   {
    "p": "o",
-   "ini": 7.46,
-   "fim": 7.52
+   "ini": 7.137,
+   "fim": 7.257
   },
   {
    "p": "trabalho",
-   "ini": 7.52,
-   "fim": 7.78
+   "ini": 7.268,
+   "fim": 7.806
   },
   {
    "p": "no",
-   "ini": 7.78,
-   "fim": 8.14
+   "ini": 7.853,
+   "fim": 8.033
   },
   {
    "p": "campo",
-   "ini": 8.14,
-   "fim": 8.44
+   "ini": 8.048,
+   "fim": 8.407
   },
   {
    "p": "com",
-   "ini": 8.44,
-   "fim": 8.74
+   "ini": 8.439,
+   "fim": 8.678
   },
   {
    "p": "outros",
-   "ini": 8.74,
-   "fim": 9.04
+   "ini": 8.699,
+   "fim": 9.118
   },
   {
    "p": "documentos",
-   "ini": 9.04,
-   "fim": 9.38
+   "ini": 9.154,
+   "fim": 9.813
   },
   {
    "p": "Notas",
-   "ini": 10.02,
-   "fim": 10.383,
+   "ini": 10.38,
+   "fim": 10.84,
    "novoBloco": true
   },
   {
    "p": "de",
-   "ini": 10.415,
-   "fim": 10.596
+   "ini": 10.84,
+   "fim": 10.96
   },
   {
    "p": "venda,",
-   "ini": 10.612,
-   "fim": 11.036
+   "ini": 10.96,
+   "fim": 11.34
   },
   {
    "p": "cadastro",
-   "ini": 11.072,
-   "fim": 11.617
+   "ini": 11.68,
+   "fim": 12.26
   },
   {
    "p": "rural",
-   "ini": 11.665,
-   "fim": 12.028
+   "ini": 12.26,
+   "fim": 12.58
   },
   {
    "p": "e",
-   "ini": 12.059,
-   "fim": 12.18
+   "ini": 12.58,
+   "fim": 12.84
   },
   {
    "p": "declarações",
-   "ini": 12.191,
-   "fim": 12.917
+   "ini": 12.84,
+   "fim": 13.56
   },
   {
    "p": "ajudam",
-   "ini": 12.98,
-   "fim": 13.404
+   "ini": 13.56,
+   "fim": 14.18
   },
   {
    "p": "muito.",
-   "ini": 13.441,
-   "fim": 13.864
+   "ini": 14.18,
+   "fim": 14.52
   },
   {
    "p": "Quer",
-   "ini": 13.901,
-   "fim": 14.204
+   "ini": 14.88,
+   "fim": 15.1
   },
   {
    "p": "saber",
-   "ini": 14.23,
-   "fim": 14.593
+   "ini": 15.1,
+   "fim": 15.58
   },
   {
    "p": "quais",
-   "ini": 14.625,
-   "fim": 14.988
+   "ini": 15.58,
+   "fim": 15.78
   },
   {
    "p": "servem",
-   "ini": 15.019,
-   "fim": 15.443
+   "ini": 15.78,
+   "fim": 16.26
   },
   {
    "p": "pra",
-   "ini": 15.48,
-   "fim": 15.722
+   "ini": 16.26,
+   "fim": 16.38
   },
   {
    "p": "você?",
-   "ini": 15.743,
-   "fim": 16.106
+   "ini": 16.38,
+   "fim": 16.74
   },
   {
    "p": "Me",
-   "ini": 16.138,
-   "fim": 16.319
+   "ini": 17.06,
+   "fim": 17.24
   },
   {
    "p": "procure",
-   "ini": 16.335,
-   "fim": 16.819
+   "ini": 17.24,
+   "fim": 17.54
   },
   {
    "p": "que",
-   "ini": 16.861,
-   "fim": 17.103
+   "ini": 17.54,
+   "fim": 17.82
   },
   {
    "p": "eu",
-   "ini": 17.124,
-   "fim": 17.306
+   "ini": 17.82,
+   "fim": 17.96
   },
   {
    "p": "vou",
-   "ini": 17.322,
-   "fim": 17.564
+   "ini": 17.96,
+   "fim": 18.06
   },
   {
    "p": "te",
-   "ini": 17.585,
-   "fim": 17.766
+   "ini": 18.06,
+   "fim": 18.18
   },
   {
    "p": "auxiliar!",
-   "ini": 17.782,
-   "fim": 18.387
+   "ini": 18.18,
+   "fim": 18.56
   }
  ]
 }
