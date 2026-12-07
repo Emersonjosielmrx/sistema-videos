@@ -68,7 +68,7 @@ def teto(chave, pag=None):
 
 # Igual ao YouTube (rampa_canais, dona 30/10): Reel decolando = segura a Página até esfriar (máx. VIRAL_MAX_H);
 # Página que parou de ganhar view = +1 vaga no dia. Usa as 2 últimas medições do fb_medir (de 6 em 6 h).
-VIRAL_X, VIRAL_MIN, VIRAL_MAX_H = 2.0, 300, 18
+VIRAL_X, VIRAL_MIN, VIRAL_MAX_H = 2.0, 1000, 18
 
 
 def _ganho(chave):

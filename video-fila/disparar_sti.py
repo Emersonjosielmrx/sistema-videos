@@ -124,7 +124,14 @@ def _vez_soltar():
 
 def _falhas():
     try:
-        return int(json.loads(FALHOU.read_text(encoding="utf-8")).get("seguidas", 0))
+        n = int(json.loads(FALHOU.read_text(encoding="utf-8")).get("seguidas", 0))
+        # 07/12 (aba SAUDE): a pausa de 3 falhas so saia zerando o arquivo a mao — STI/asusx/itau ficaram parados
+        # horas por fonte sem fala ou queda 503 da IA. Igual ao PC2 (ocioso._pc2_falhas): vence em 2 h e libera UMA
+        # tentativa; falhou de novo = pausa de novo. STI_PAUSA_H=0 volta ao antigo (so a mao).
+        horas = float(os.environ.get("STI_PAUSA_H", "2"))
+        if horas and n >= 3 and time.time() - FALHOU.stat().st_mtime > horas * 3600:
+            return 2
+        return n
     except (OSError, ValueError):
         return 0
 

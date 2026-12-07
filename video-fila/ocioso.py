@@ -200,7 +200,7 @@ def _fechar_short_pc2(est, trouxe):
         # 30/10 (D39): rede/gateway da IA fora também é máquina (01:23 "host inacessível" -> roteiro com 0 frases: o vídeo
         # era descartado à toa)
         r = _ssh(f'findstr /c:"download falhou" /c:"pool de proxies" /c:"TTS falhou" /c:"gateway timeout" '
-                 f'/c:"URLError" /c:"WinError 10065" /c:"WinError 10060" "{logpc2}"')
+                 f'/c:"URLError" /c:"WinError 10065" /c:"WinError 10060" /c:"HTTP 503" /c:"pre-dispatch filters" "{logpc2}"')
         maquina = bool((r.stdout or b"").strip())
         if maquina:
             tent = FEITOS / "_feitos_short_attempted.txt"

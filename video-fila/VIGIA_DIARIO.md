@@ -1076,3 +1076,18 @@ STATUS: OK
 - Causa provável: Esgotamento temporário das cotas das contas livres/verificadas disponíveis nas plataformas para o lote atual de recaps longos, aliado a falhas transientes de rede/proxy.
 - CONSERTO PROPOSTO: Nenhum (Modo Só Aviso ativo; aguardar renovação automática das cotas e ciclos normais das contas).
 - Estado: NADA A FAZER
+## 20261207_1457 — recap longo: status da VPS ilegível (URLError: timeout)
+- Motivo / O que achei (trecho de log): anime_health_monitor.log relata que o worker do PC2 não responde (`100.125.7.77:8772` / `192.168.18.7:8771`), além de erros transientes no capar_shorts.log (PermissionError WinError 32) e parceiro_postar.log (ProxyError WebShare/Groq).
+- Causa provável: Instabilidade temporária de rede / proxy ou PC2 temporariamente inalcançável/desligado.
+- CONSERTO PROPOSTO: Nenhum (Modo Sócio-Aviso ativo; verificar se o PC2 está ligado na rede e a estabilidade do proxy WebShare).
+- Estado: NADA A FAZER
+## 20261207_1637 — vigia geral: verificacao de rotina e saude do sistema
+- Motivo / O que achei (trecho de log): anime_health_monitor.log relata oscilacoes transientes de proxy/rede e o estado habitual de contas/GPUs dos recaps longos. Wise Memory Optimizer rodando corretamente.
+- Causa provável: Variações momentâneas de conectividade externa e consumo de cotas dentro do esperado para o ciclo de producao.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso ativo — nenhuma alteração ou intervenção necessária).
+- Estado: NADA A FAZER
+## 20261207_1720 — recap longo: alimentador (cliente.py alimentar) não está rodando no PC1
+- Motivo / O que achei: O log `alimentar_pc2.log` exibe continuamente `parceiro: filas cheias — PC2 sem Short pra fazer`, enquanto o `anime_health_monitor.log` relata `ALERTA: O segundo computador (PC2) não está respondendo, então os vídeos de anime não estão sendo feitos`.
+- Causa provável: O PC2 ou o daemon/cliente alimentador correspondente no PC1 está offline ou sem comunicação.
+- CONSERTO PROPOSTO: Nenhum (Modo só aviso ativo — nenhuma intervenção ou alteração de código realizada).
+- Estado: NADA A FAZER

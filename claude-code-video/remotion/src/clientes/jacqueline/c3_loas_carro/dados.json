@@ -1,0 +1,117 @@
+{
+ "cenas": [
+  {
+   "frames": 238,
+   "selo": "BPC / LOAS",
+   "titulo": "Quem recebe LOAS pode ter carro?",
+   "pilulas": [
+    "RENDA DA FAMÍLIA"
+   ]
+  }
+ ],
+ "final_frames": 105,
+ "total": 343,
+ "palavras": [
+  {
+   "p": "Quem",
+   "ini": 0.0,
+   "fim": 0.26,
+   "novoBloco": true
+  },
+  {
+   "p": "recebe",
+   "ini": 0.26,
+   "fim": 0.8
+  },
+  {
+   "p": "o",
+   "ini": 0.8,
+   "fim": 0.92
+  },
+  {
+   "p": "LOAS",
+   "ini": 0.92,
+   "fim": 1.36
+  },
+  {
+   "p": "pode",
+   "ini": 1.36,
+   "fim": 1.74
+  },
+  {
+   "p": "ter",
+   "ini": 1.74,
+   "fim": 2.02
+  },
+  {
+   "p": "carro,",
+   "ini": 2.02,
+   "fim": 2.36
+  },
+  {
+   "p": "sim!",
+   "ini": 2.36,
+   "fim": 2.74
+  },
+  {
+   "p": "O",
+   "ini": 3.2,
+   "fim": 3.26
+  },
+  {
+   "p": "que",
+   "ini": 3.26,
+   "fim": 3.42
+  },
+  {
+   "p": "o",
+   "ini": 3.42,
+   "fim": 3.5
+  },
+  {
+   "p": "INSS",
+   "ini": 3.5,
+   "fim": 4.02
+  },
+  {
+   "p": "olha",
+   "ini": 4.02,
+   "fim": 4.68
+  },
+  {
+   "p": "é",
+   "ini": 4.68,
+   "fim": 5.06
+  },
+  {
+   "p": "a",
+   "ini": 5.06,
+   "fim": 5.2
+  },
+  {
+   "p": "renda",
+   "ini": 5.2,
+   "fim": 5.82
+  },
+  {
+   "p": "da",
+   "ini": 5.82,
+   "fim": 5.92
+  },
+  {
+   "p": "família.",
+   "ini": 5.92,
+   "fim": 6.44
+  },
+  {
+   "p": "Me",
+   "ini": 6.82,
+   "fim": 7.0
+  },
+  {
+   "p": "procure!",
+   "ini": 7.0,
+   "fim": 7.38
+  }
+ ]
+}

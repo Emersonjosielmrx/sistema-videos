@@ -36,7 +36,13 @@ for c, p in procs.items():
         out, _ = p.communicate(timeout=3300)
     except subprocess.TimeoutExpired:
         subprocess.run(["taskkill", "/PID", str(p.pid), "/T", "/F"], capture_output=True)
-        out = "(rodada passou de 55 min — encerrada)"
+        # 07/12: antes a saída da rodada morta era jogada fora (o log só dizia "passou de 55 min" mesmo com Reels
+        # postados). Agora guarda o que já tinha saído e marca o corte no fim.
+        try:
+            resto, _ = p.communicate(timeout=20)
+        except Exception:  # noqa: BLE001
+            resto = ""
+        out = (resto or "") + "\n(rodada passou de 55 min — encerrada)"
     linhas = [l for l in out.splitlines() if not l.startswith("catalogo:")]
     print(f"--- {c} ---", flush=True)
     print("\n".join(linhas[-25:]), flush=True)

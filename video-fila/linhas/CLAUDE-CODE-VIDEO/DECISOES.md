@@ -1,5 +1,6 @@
 # CLAUDE-CODE-VIDEO — DECISÕES (mais nova em cima)
 
+- 07/12 12:06 [melhorador] APLICADO: transicoes_palavra_chave (remotion/EDITOR.md) — hipótese: Aplica transições temáticas baseadas nas palavras-chave emocionais do roteiro (fogo, água, raio, impacto, glitch) além dos rasgos, aumentando o movimento, a dinâmica e a variação visual entre as cenas conforme pedido da dona.; base 1ª versão 7.25; julga em 2 vídeo(s) de anuncio; desfazer: copiar 20261207_120657_EDITOR.md de volta. Modelos: {'analista': 'agy/gemini-3.8-flash-high', 'propositor': 'agy/gemini-3.8-flash-high', 'critico': 'agy/gemini-3.8-flash-high'}
 - 07/12 05:56 [melhorador] DESFEITO — NÃO REPROPOR: Fortalecer gancho visual inicial do vídeo — 1ª versão caiu 8.0 → 6.75
 - 05/12 02:47 [melhorador] APLICADO: Fortalecer gancho visual inicial do vídeo (remotion/EDITOR.md) — hipótese: Ajustar o gancho inicial para ser mais dinâmico e focado na dor do cliente, com elementos que prendam a atenção imediatamente, alinhado com as melhores práticas de retenção em vídeos curtos.; base 1ª versão 8.0; julga em 2 vídeo(s) de anuncio; desfazer: copiar 20261205_024712_EDITOR.md de volta. Modelos: {'analista': 'agy/gemini-3.8-flash-high', 'propositor': 'agy/gemini-3.8-flash-high', 'critico': 'agy/gemini-3.8-flash-high'}
 - 05/12 01:32 [melhorador] ficou: movimento_continuo_elementos_e_camadas — 1ª versão 7.5 → 7.88

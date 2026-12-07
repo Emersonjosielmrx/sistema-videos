@@ -1,9 +1,7 @@
-Último vídeo do Claude Code Video: MS Energy (msenergycap) — 07/12 05:56
-Título: Sua conta de luz alta no Pará tem solução
-Arquivo original: D:\sistema\1-VIDEO\1-producao\anuncios\claude-code-video\saida\msenergycap\msenergycap_20261207_022051.mp4
-Nota dos verificadores (melhor versão): 8.25
-  rodada 1: 7.5 {'legibilidade': 9.0, 'movimento': 7.0, 'roteiro_marca': 7.0, 'diretor': 7.0}
-  rodada 2: 8.25 {'legibilidade': 10.0, 'movimento': 7.0, 'roteiro_marca': 9.0, 'diretor': 7.0}
-  rodada 3: 8.25 {'legibilidade': 10.0, 'movimento': 6.0, 'roteiro_marca': 10.0, 'diretor': 7.0}
+Último vídeo do Claude Code Video: Globo Solar (globosolarenergiag) — 07/12 17:25
+Título: Energia solar em Concórdia do Pará: economize com o sol!
+Arquivo original: D:\sistema\1-VIDEO\1-producao\anuncios\claude-code-video\saida\globosolarenergiag\globosolarenergiag_20261207_090108.mp4
+Nota dos verificadores (melhor versão): 6.5
+  rodada 1: 6.5 {'legibilidade': 7.0, 'movimento': 4.0, 'roteiro_marca': 10.0, 'diretor': 5.0}
 
 Quer opinar? Escreva em SUA_OPINIAO.txt (abaixo da linha). O próximo vídeo já usa a sua opinião como regra mais forte que a dos verificadores.

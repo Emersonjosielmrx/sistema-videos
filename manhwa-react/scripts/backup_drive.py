@@ -275,6 +275,49 @@ def parceiro_reprovados(limite):
                 yield f, f"{DRIVE}/parceiro/nao-usados/{pj.parent.name}/{f.name}"
 
 
+AB_FEITOS = Path(r"D:\shorts_rvc_original\_ab_hibrido\_feitos")
+
+
+def ab_hibrido_feitos(limite):
+    """07/12 (dona: "os vídeos postados deveriam ir pro Drive... algo está acumulando"): _feitos do teste A/B
+    rvc_hibrido guarda CÓPIAS (1_nova_rvc.mp4 / 2_versao_hoje.mp4) de cada Short trocado; só o trocar_por_hibrido
+    escreve, ninguém lê, e crescia ~2 GB/semana. O vídeo que vale fica na pasta do Short. Sobe só o .mp4 parado há
+    mais de ESPERA; os textos ficam. BACKUP_AB_HIBRIDO=0 desliga."""
+    if os.environ.get("BACKUP_AB_HIBRIDO", "1") == "0" or not AB_FEITOS.is_dir():
+        return
+    for f in sorted(AB_FEITOS.glob("*/*.mp4")):
+        try:
+            if f.stat().st_mtime > limite:
+                continue
+        except OSError:
+            continue
+        yield f, f"{DRIVE}/parceiro/ab_hibrido/{f.parent.name}/{f.name}"
+
+
+RVC_CACHE = Path(r"D:\shorts_rvc_original\_cache_fontes")
+MIDIA_CACHE = MIDIA | {".wav", ".mkv", ".webm", ".m4a"}
+
+
+def rvc_cache_fontes(limite):
+    """07/12 (dona: "algo está acumulando"): cache de fontes do Short RVC (source + vozes separadas por vídeo do
+    YouTube). Nada tirava (+1,8 GB/semana) e nenhuma fonte foi reusada depois do 1º dia; se precisar de novo, o
+    processar_shorts_rvc baixa e separa de novo sozinho. Sobe a pasta parada há mais de ESPERA, sem .lock.
+    BACKUP_RVC_CACHE=0 desliga."""
+    if os.environ.get("BACKUP_RVC_CACHE", "1") == "0" or not RVC_CACHE.is_dir():
+        return
+    for d in sorted(RVC_CACHE.iterdir()):
+        try:
+            if not d.is_dir() or d.stat().st_mtime > limite or any(d.glob("*.lock")):
+                continue
+            arqs = [f for f in d.iterdir() if f.is_file() and f.suffix.lower() in MIDIA_CACHE]
+            if any(f.stat().st_mtime > limite for f in arqs):
+                continue
+        except OSError:
+            continue
+        for f in arqs:
+            yield f, f"{DRIVE}/parceiro/rvc_cache_fontes/{d.name}/{f.name}"
+
+
 def _textos(f):
     item = _item(f)
     return [t for t in f.parent.iterdir() if t.is_file() and t.suffix.lower() in TEXTO
@@ -450,6 +493,10 @@ def main():
     itens += [(f, a) for f, a in hipercool_estoque(agora, args.simular) if f not in ja]  # 23/10: estoque longe da vez
     ja = {f for f, _ in itens}
     itens += [(f, a) for f, a in parceiro_reprovados(limite.timestamp()) if f not in ja]  # 29/10: reprovado do parceiro
+    ja = {f for f, _ in itens}
+    itens += [(f, a) for f, a in ab_hibrido_feitos(limite.timestamp()) if f not in ja]  # 07/12: copias do A/B rvc_hibrido
+    ja = {f for f, _ in itens}
+    itens += [(f, a) for f, a in rvc_cache_fontes(limite.timestamp()) if f not in ja]  # 07/12: cache de fontes do RVC
     feitos = enviar(itens, args.simular)
     if feitos and not args.simular:
         for f, b, alvo in feitos:  # 25/10 (dona): documentado na pasta de onde saiu

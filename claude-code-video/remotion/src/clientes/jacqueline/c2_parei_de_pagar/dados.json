@@ -1,0 +1,92 @@
+{
+ "cenas": [
+  {
+   "frames": 238,
+   "selo": "APOSENTADORIA",
+   "titulo": "Parei de pagar. Perdi tudo?",
+   "pilulas": [
+    "CONTRIBUIÇÕES"
+   ]
+  }
+ ],
+ "final_frames": 105,
+ "total": 343,
+ "palavras": [
+  {
+   "p": "Parou",
+   "ini": 0.0,
+   "fim": 0.5,
+   "novoBloco": true
+  },
+  {
+   "p": "de",
+   "ini": 0.5,
+   "fim": 0.6
+  },
+  {
+   "p": "pagar",
+   "ini": 0.6,
+   "fim": 0.86
+  },
+  {
+   "p": "o",
+   "ini": 0.86,
+   "fim": 1.04
+  },
+  {
+   "p": "INSS?",
+   "ini": 1.04,
+   "fim": 1.94
+  },
+  {
+   "p": "Calma,",
+   "ini": 2.28,
+   "fim": 2.8
+  },
+  {
+   "p": "o",
+   "ini": 3.08,
+   "fim": 3.12
+  },
+  {
+   "p": "que",
+   "ini": 3.12,
+   "fim": 3.26
+  },
+  {
+   "p": "você",
+   "ini": 3.26,
+   "fim": 3.54
+  },
+  {
+   "p": "já",
+   "ini": 3.54,
+   "fim": 3.86
+  },
+  {
+   "p": "pagou",
+   "ini": 3.86,
+   "fim": 4.4
+  },
+  {
+   "p": "continua",
+   "ini": 4.4,
+   "fim": 5.38
+  },
+  {
+   "p": "contando!",
+   "ini": 5.38,
+   "fim": 6.1
+  },
+  {
+   "p": "Me",
+   "ini": 6.66,
+   "fim": 6.84
+  },
+  {
+   "p": "procure!",
+   "ini": 6.84,
+   "fim": 7.16
+  }
+ ]
+}

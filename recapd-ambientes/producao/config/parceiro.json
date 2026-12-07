@@ -1771,7 +1771,9 @@
    "nichos": [
     "curiosidades",
     "misterios"
-   ]
+   ],
+   "pausada": true,
+   "_pausada_obs": "07/12 aba Views: marca oficial (mesma regra das 7 pausadas em 03/12 18:15 — risco de bloqueio por direitos). Desfazer: parceiro.json.bak_07dez_oficiais2"
   },
   {
    "url": "https://www.youtube.com/channel/UC6DlKHO4DAHjB6fBqqI11cA/shorts",
@@ -1819,7 +1821,9 @@
    "nome": "Nickelodeon",
    "cobertura": "auto",
    "peso": 1,
-   "_obs": "03/12 garimpo_trends (dona: 'melhores fontes, trends, já põe pra produzir'): 1 Shorts achados, soma 34,180,383 views, maior 34,180,383. peso 1 até ter mediana real."
+   "_obs": "03/12 garimpo_trends (dona: 'melhores fontes, trends, já põe pra produzir'): 1 Shorts achados, soma 34,180,383 views, maior 34,180,383. peso 1 até ter mediana real.",
+   "pausada": true,
+   "_pausada_obs": "07/12 aba Views: marca oficial (mesma regra das 7 pausadas em 03/12 18:15 — risco de bloqueio por direitos). Desfazer: parceiro.json.bak_07dez_oficiais2"
   },
   {
    "url": "https://www.youtube.com/channel/UC64lZx7Jvo1HIdoU1wkO6Og/shorts",
@@ -1992,10 +1996,12 @@
    "nicho": "manhwa",
    "fuso": "America/Sao_Paulo",
    "horarios": [
-    "21:00",
-    "22:00",
-    "23:00",
-    "07:30"
+    "11:00",
+    "13:00",
+    "15:00",
+    "17:00",
+    "18:30",
+    "21:00"
    ],
    "horario": "13:00",
    "por_dia": 2,
@@ -2013,7 +2019,8 @@
     "19:20",
     "22:00"
    ],
-   "_obs_horario": "17/11 noite dona (focar nos melhores): horário nobre medido (21h = 8,9x o normal do canal, 22h = 2x, 7h = 1,65x; 12-20h <= 1x). 4 vagas 21:00-23:00 + 07:30. Antes em _horarios_antes_1711."
+   "_obs_horario": "17/11 noite dona (focar nos melhores): horário nobre medido (21h = 8,9x o normal do canal, 22h = 2x, 7h = 1,65x; 12-20h <= 1x). 4 vagas 21:00-23:00 + 07:30. Antes em _horarios_antes_1711.",
+   "_horarios_07dez": "07/12 chat central (dona: maximizar views): 4 horarios com 3 na faixa nobre travavam o canal em 4/dia (regra 1 nobre por dia) com teto 7; agora 6 horarios, 1 nobre. Antes: 21:00,22:00,23:00,07:30"
   },
   {
    "canal": "novo_universo_ia_d6s",

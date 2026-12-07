@@ -142,7 +142,10 @@ def postar_um(chave, pag, cfg, cat, reg, preview=False):
         try:
             mp4 = catalogo.baixar(v)
         except Exception as e:  # noqa: BLE001
-            print("   não baixou:", str(e)[:150]); continue
+            print("   não baixou:", str(e)[:150])
+            if "tamanho diferente" in str(e):  # 07/12: nao e rede - nunca confere; tira da fila desta Pagina
+                reg.setdefault("pulados", {})[v["caminho"]] = "tamanho no Drive diferente do catalogo"; _gravar(reg)
+            continue
         d = duracao(mp4)
         if d is None or d > DUR_MAX:
             reg.setdefault("pulados", {})[v["caminho"]] = f"duração {d}"; _gravar(reg)
@@ -169,8 +172,22 @@ def postar_um(chave, pag, cfg, cat, reg, preview=False):
         if ok is None and os.environ.get("FB_SO_API") == "1":
             catalogo.liberar(mp4)
             return False, "API indisponível e o Chrome está com a criação de Página — fica para a próxima rodada"
+        # 06/12: com a API fora, o Chrome recusa arquivo > 50 MB ("Cannot transfer files larger than 50Mb"): o mesmo
+        # vídeo grande voltava ao topo da fila toda rodada e travava a Página (Invento React/Comédia, 12 erros). Pula SÓ
+        # nesta rodada (não marca 'pulados': quando a API voltar ele sai). FB_CHROME_MAX_MB muda o limite.
+        if ok is None and Path(mp4).stat().st_size > float(os.environ.get("FB_CHROME_MAX_MB", "49")) * 1e6:
+            print(f"   {Path(mp4).stat().st_size / 1e6:.0f} MB: grande demais para o Chrome sem API - tento o próximo",
+                  flush=True)
+            catalogo.liberar(mp4)
+            continue
         if ok is not None:
             catalogo.liberar(mp4)
+        elif os.path.getsize(str(mp4)) > float(os.environ.get("FB_CHROME_MAX_MB", "48")) * 1e6:
+            # 07/12: o Chrome recusa arquivo > 50 MB ("Cannot transfer files larger than 50MB") e gastava 3 tentativas +
+            # minutos da rodada. Sem API, pula para o próximo vídeo (o grande fica na fila para quando a API voltar).
+            print(f"   pulo pelo Chrome: {os.path.getsize(str(mp4)) / 1e6:.0f} MB > limite do Chrome", flush=True)
+            catalogo.liberar(mp4)
+            continue
         else:
           porta, proc = fb_contas.abrir(conta)
           try:

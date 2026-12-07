@@ -935,8 +935,12 @@ def sec_facebook():
                 "|---|---:|---:|---:|---:|---:|", *linhas]
     # erros da rodada mais recente
     try:
-        rod = max((fb / "logs").glob("fb_rodada_*.log"), key=lambda p: p.stat().st_mtime)
-        erros = [l.strip() for l in rod.read_text(encoding="utf-8", errors="ignore").splitlines() if "ERRO" in l]
+        # 07/12: a rodada de hora em hora escreve em facebook_paginas.log (os fb_rodada_*.log pararam em 20/11)
+        rod = max([*(fb / "logs").glob("fb_rodada_*.log"), fb / "logs" / "facebook_paginas.log"],
+                  key=lambda p: p.stat().st_mtime if p.exists() else 0)
+        linhas_rod = rod.read_text(encoding="utf-8", errors="ignore").splitlines()
+        ini = max([i for i, l in enumerate(linhas_rod) if "rodada da hora" in l] or [0])
+        erros = [l.strip() for l in linhas_rod[ini:] if l.strip().startswith("ERRO")]
         if erros:
             out.append(f"- ⚠️ {len(erros)} erro(s) na última rodada ({rod.name}): {erros[-1][:140]}")
     except (OSError, ValueError):

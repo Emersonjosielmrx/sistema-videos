@@ -1,27 +1,31 @@
 {
  "contas": 29,
- "prontas": 0,
- "cookies_mortos": 27,
- "sem_cota": 5,
- "bloqueadas": 1,
- "aguardando_oi": 17,
- "proxima_volta": "2026-12-07T12:12",
+ "prontas": 3,
+ "cookies_mortos": 26,
+ "sem_cota": 3,
+ "bloqueadas": 0,
+ "aguardando_oi": 13,
+ "proxima_volta": "2026-12-07T21:16",
  "ultimas_voltas": [
   [
-   "2026-12-07T11:34",
+   "2026-12-07T18:28",
+   "fabiovideoseducativos"
+  ],
+  [
+   "2026-12-07T16:15",
+   "inovaremanhwaverseing"
+  ],
+  [
+   "2026-12-07T15:55",
    "inovaremanhwabr"
   ],
   [
-   "2026-12-07T10:58",
-   "inovaremanhwaverseing"
+   "2026-12-07T13:03",
+   "fabricadeautomacoes0"
   ],
   [
    "2026-12-07T06:52",
    "inovaremanhwaversethai"
-  ],
-  [
-   "2026-12-07T05:46",
-   "fabiovideoseducativos"
   ],
   [
    "2026-12-07T01:23",
@@ -34,15 +38,11 @@
   [
    "2026-12-04T07:09",
    "emersongencshin"
-  ],
-  [
-   "2026-12-04T02:55",
-   "empressinovare"
   ]
  ],
- "em": "2026-12-07T12:09:44",
- "duracao_s": 402,
- "conferidas": 1,
+ "em": "2026-12-07T20:01:56",
+ "duracao_s": 235,
+ "conferidas": 0,
  "mortas_vistas": [
   "emersonjosiel2029",
   "emersonjosiel2030",
@@ -65,7 +65,6 @@
   "emersongenc",
   "emersongencshin",
   "empressinovare",
-  "fabiovideoseducativos",
   "gameoftroneskingsroadbrasil",
   "vendeafiliados3",
   "en1653964",

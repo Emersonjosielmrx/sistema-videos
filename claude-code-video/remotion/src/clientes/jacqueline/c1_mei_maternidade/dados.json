@@ -1,0 +1,102 @@
+{
+ "cenas": [
+  {
+   "frames": 238,
+   "selo": "SALÁRIO-MATERNIDADE",
+   "titulo": "MEI tem direito?",
+   "pilulas": [
+    "DAS EM DIA"
+   ]
+  }
+ ],
+ "final_frames": 105,
+ "total": 343,
+ "palavras": [
+  {
+   "p": "Você",
+   "ini": 0.0,
+   "fim": 0.336,
+   "novoBloco": true
+  },
+  {
+   "p": "sabia",
+   "ini": 0.365,
+   "fim": 0.768
+  },
+  {
+   "p": "que",
+   "ini": 0.803,
+   "fim": 1.071
+  },
+  {
+   "p": "quem",
+   "ini": 1.095,
+   "fim": 1.431
+  },
+  {
+   "p": "é",
+   "ini": 1.46,
+   "fim": 1.594
+  },
+  {
+   "p": "MEI",
+   "ini": 1.606,
+   "fim": 1.874
+  },
+  {
+   "p": "tem",
+   "ini": 1.898,
+   "fim": 2.166
+  },
+  {
+   "p": "direito",
+   "ini": 2.19,
+   "fim": 2.727
+  },
+  {
+   "p": "ao",
+   "ini": 2.774,
+   "fim": 2.975
+  },
+  {
+   "p": "salário-maternidade?",
+   "ini": 2.993,
+   "fim": 4.403
+  },
+  {
+   "p": "Me",
+   "ini": 4.525,
+   "fim": 4.727
+  },
+  {
+   "p": "procure",
+   "ini": 4.744,
+   "fim": 5.282
+  },
+  {
+   "p": "que",
+   "ini": 5.328,
+   "fim": 5.597
+  },
+  {
+   "p": "eu",
+   "ini": 5.62,
+   "fim": 5.822
+  },
+  {
+   "p": "vou",
+   "ini": 5.839,
+   "fim": 6.108
+  },
+  {
+   "p": "te",
+   "ini": 6.131,
+   "fim": 6.333
+  },
+  {
+   "p": "auxiliar!",
+   "ini": 6.35,
+   "fim": 7.022
+  }
+ ]
+}

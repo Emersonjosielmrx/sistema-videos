@@ -1,0 +1,102 @@
+{
+ "cenas": [
+  {
+   "frames": 238,
+   "selo": "TRABALHADORA RURAL",
+   "titulo": "Precisa de carteira assinada?",
+   "pilulas": [
+    "OUTROS DOCUMENTOS"
+   ]
+  }
+ ],
+ "final_frames": 105,
+ "total": 343,
+ "palavras": [
+  {
+   "p": "Trabalhadora",
+   "ini": 0.0,
+   "fim": 0.842,
+   "novoBloco": true
+  },
+  {
+   "p": "rural",
+   "ini": 0.915,
+   "fim": 1.303
+  },
+  {
+   "p": "não",
+   "ini": 1.337,
+   "fim": 1.596
+  },
+  {
+   "p": "precisa",
+   "ini": 1.619,
+   "fim": 2.137
+  },
+  {
+   "p": "de",
+   "ini": 2.182,
+   "fim": 2.376
+  },
+  {
+   "p": "carteira",
+   "ini": 2.393,
+   "fim": 2.976
+  },
+  {
+   "p": "assinada",
+   "ini": 3.026,
+   "fim": 3.609
+  },
+  {
+   "p": "para",
+   "ini": 3.66,
+   "fim": 3.983
+  },
+  {
+   "p": "se",
+   "ini": 4.012,
+   "fim": 4.206
+  },
+  {
+   "p": "aposentar!",
+   "ini": 4.223,
+   "fim": 4.935
+  },
+  {
+   "p": "Me",
+   "ini": 4.997,
+   "fim": 5.191
+  },
+  {
+   "p": "procure",
+   "ini": 5.208,
+   "fim": 5.726
+  },
+  {
+   "p": "que",
+   "ini": 5.771,
+   "fim": 6.03
+  },
+  {
+   "p": "eu",
+   "ini": 6.052,
+   "fim": 6.247
+  },
+  {
+   "p": "vou",
+   "ini": 6.264,
+   "fim": 6.523
+  },
+  {
+   "p": "te",
+   "ini": 6.545,
+   "fim": 6.739
+  },
+  {
+   "p": "auxiliar!",
+   "ini": 6.756,
+   "fim": 7.404
+  }
+ ]
+}

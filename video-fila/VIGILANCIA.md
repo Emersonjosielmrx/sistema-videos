@@ -1,28 +1,23 @@
-# Vigilância 24 h — 2026-12-07T11:52:07
+# Vigilância 24 h — 2026-12-07T19:51:25
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (21)
+## Alarmes desta volta (16)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
-- tiktok: 7 posts até 11:50, normal ~46
-- instagram: 0 posts até 11:50, normal ~7
-- tiktok: mesmo erro 32x em 6 h
-- tiktok: mesmo erro 21x em 6 h
-- tiktok: mesmo erro 14x em 6 h
-- facebook: mesmo erro 10x em 6 h
+- tiktok: 10 posts até 19:50, normal ~55
+- tiktok: mesmo erro 36x em 6 h
+- tiktok: mesmo erro 19x em 6 h
+- tiktok: mesmo erro 12x em 6 h
 - facebook: mesmo erro 6x em 6 h
 - facebook: mesmo erro 6x em 6 h
-- Facebook Invento React: mesmo erro 3x em 6 h
-- Facebook Comédia Noturna: mesmo erro 3x em 6 h
-- Carrossel Advance Solar: sem sucesso há 74 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 72 h (limite 30 h)
-- Longos no YouTube: sem sucesso há 159 h (limite 36 h)
-- Instagram (contas de vídeo): sem sucesso há 9999 h (limite 14 h)
-- TikTok: sem sucesso há 9999 h (limite 8 h)
+- Carrossel Advance Solar: sem sucesso há 82 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 80 h (limite 30 h)
+- Longos no YouTube: sem sucesso há 167 h (limite 36 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
-- celulares: 26 vídeos esperando conferência da troca da @
+- celulares: nenhum post OK há 3 h+ (9 ok de 11 hoje, 43 na fila)
+- celulares: 6 vídeos esperando conferência da troca da @
 - celulares: 3 celulares fora do adb
 
 ## Casos abertos (126)

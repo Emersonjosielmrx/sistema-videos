@@ -1,0 +1,130 @@
+{
+ "conta": "inovareagenda",
+ "produto": "agenda_ia",
+ "marca": "Inovare Agenda",
+ "titulo": "Como diminuir as faltas de pacientes na clínica",
+ "legenda": "Chega de perder tempo confirmando consultas manualmente e lidando com horários vazios na clínica. O atendimento funciona vinte e quatro horas direto no WhatsApp. Link no perfil.\n\n👉 Chame no direct • link no perfil\n\n#agendamentoonline #clinica #salaodebeleza #barbearia #inteligenciaartificial",
+ "roteiro": {
+  "gancho_tela": "Agenda vazia por falta de confirmação",
+  "pergunta_cliente": "Vou conseguir diminuir os buracos na agenda por esquecimento dos clientes?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Na minha clínica, pacientes esqueciam o horário e a recepção perdia tempo ligando um por um.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "standing at a clean and tidy modern Brazilian medical clinic reception counter, bright light, professional, tidy, well lit",
+    "destaques": [
+     "esqueciam o horário",
+     "perdia tempo"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovareagenda_20261207_165455_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "A IA envia mensagem no WhatsApp, confirma a presença e faz o reagendamento sozinha quando necessário.",
+    "visual": "conversa",
+    "prompt_en": "",
+    "cenario_en": "",
+    "destaques": [],
+    "conversa": [
+     {
+      "de": "empresa",
+      "texto": "Olá! Confirmamos sua consulta para amanhã às 14h?"
+     },
+     {
+      "de": "cliente",
+      "texto": "Oi, preciso mudar para quarta-feira."
+     },
+     {
+      "de": "empresa",
+      "texto": "Sem problema. Tenho às 10h na quarta. Posso marcar?"
+     },
+     {
+      "de": "cliente",
+      "texto": "Sim, por favor."
+     }
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Agora os horários vazios são preenchidos sozinhos, vinte e quatro horas por dia, sem dor de cabeça.",
+    "visual": "veo",
+    "prompt_en": "a clean and modern Brazilian clinic reception desk with a professional booking tablet, warm lighting, cinematic, slow pan",
+    "cenario_en": "",
+    "destaques": [
+     "preenchidos sozinhos",
+     "vinte e quatro horas"
+    ],
+    "conversa": []
+   }
+  ],
+  "legenda": "Chega de perder tempo confirmando consultas manualmente e lidando com horários vazios na clínica. O atendimento funciona vinte e quatro horas direto no WhatsApp. Link no perfil.",
+  "titulo": "Como diminuir as faltas de pacientes na clínica",
+  "modelo_roteiro": "antigravity/gemini-3.8-flash-tiered (Argon falhou)",
+  "pauta_id": "clinica_sem_atraso",
+  "pauta_tipo": "antes_depois",
+  "tempo_roteiro_s": 101,
+  "tentativas_roteiro": 3
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "fatos_desconhecidos",
+ "efeito_transicao": "eletrico",
+ "trilha": "Beyond - Patrick Patrikios.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\inovareagenda_20261207_165311\\veo_3.mp4",
+ "duracao_s": 32.49,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-07T18:19:41",
+ "variante": "dono_e_cena_veo",
+ "cenas_dono_feitas": [
+  1
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [
+  3
+ ],
+ "veo_extra_feitos": [],
+ "veo_total": 2,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 5.4,
+   "fala": "Vou conseguir diminuir os buracos na agenda por esquecimento dos clientes?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 5.4,
+   "fim": 13.08,
+   "fala": "Na minha clínica, pacientes esqueciam o horário e a recepção perdia tempo ligando um por um.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 13.08,
+   "fim": 21.45,
+   "fala": "A IA envia mensagem no WhatsApp, confirma a presença e faz o reagendamento sozinha quando necessário.",
+   "tipo": "conversa"
+  },
+  {
+   "n": 3,
+   "ini": 21.45,
+   "fim": 28.55,
+   "fala": "Agora os horários vazios são preenchidos sozinhos, vinte e quatro horas por dia, sem dor de cabeça.",
+   "tipo": "veo"
+  },
+  {
+   "n": 4,
+   "ini": 28.55,
+   "fim": 32.49,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ]
+}

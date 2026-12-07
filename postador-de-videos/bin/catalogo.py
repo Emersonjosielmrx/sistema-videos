@@ -498,6 +498,12 @@ def baixar(v):
     prazo = int(min(600, 120 + 8 * (v.get("bytes") or 0) / 1e6))
     r = subprocess.run([RCLONE, "copyto", v["drive"], str(dst), "--retries", "2", "--timeout", "45s", "--contimeout", "20s"],
                        capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=prazo)
+    if not r.returncode and dst.exists() and dst.stat().st_size != v["bytes"]:
+        # 07/12: varios videos do catalogo com o MESMO nome apontam para UM arquivo do Drive (the-inheritor_cap2_*):
+        # baixa inteiro mas o tamanho nunca confere -> o chamador deixa de lado em vez de tentar toda rodada
+        tam = dst.stat().st_size
+        dst.unlink(missing_ok=True)
+        raise RuntimeError(f"tamanho diferente no Drive {v['drive']}: {tam} != {v['bytes']}")
     if r.returncode or not dst.exists() or dst.stat().st_size != v["bytes"]:
         dst.unlink(missing_ok=True)
         raise RuntimeError(f"nao baixou do Drive {v['drive']}: {(r.stderr or r.stdout).strip()[-300:]}")

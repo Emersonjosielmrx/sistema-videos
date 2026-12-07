@@ -214,3 +214,5 @@ Trazer de volta um arquivo: `D:\tools\rclone.exe copyto "<no Drive>" "<esta past
 | 2026-12-06 11:22 | veo_fatos_bizarros_20261205_063736__fatochocante.png | 0.0 | `manhwa-drive:videos-backup/manhwa-react/_copias_rede/veo_fatos_bizarros_20261205_063736__fatochocante.png` | backup_drive.py |
 | 2026-12-06 15:57 | veo_mitos_vs_verdad_20261204_192653__fatochocante.mp4 | 5.6 | `manhwa-drive:videos-backup/manhwa-react/_copias_rede/veo_mitos_vs_verdad_20261204_192653__fatochocante.mp4` | backup_drive.py |
 | 2026-12-06 15:57 | veo_mitos_vs_verdad_20261204_192653__fatochocante.png | 0.0 | `manhwa-drive:videos-backup/manhwa-react/_copias_rede/veo_mitos_vs_verdad_20261204_192653__fatochocante.png` | backup_drive.py |
+| 2026-12-07 18:43 | veo_fatos_bizarros_20261207_100205__fatochocante.mp4 | 5.1 | `manhwa-drive:videos-backup/manhwa-react/_copias_rede/veo_fatos_bizarros_20261207_100205__fatochocante.mp4` | backup_drive.py |
+| 2026-12-07 18:43 | veo_fatos_bizarros_20261207_100205__fatochocante.png | 0.0 | `manhwa-drive:videos-backup/manhwa-react/_copias_rede/veo_fatos_bizarros_20261207_100205__fatochocante.png` | backup_drive.py |

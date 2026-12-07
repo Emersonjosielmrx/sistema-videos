@@ -148,41 +148,35 @@
    "email": "inovaremanhwabr@gmail.com",
    "apelido": "inovaremanhwabr",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-07T12:06",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-12-07T18:43",
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1383,
-    "erros": 416,
-    "seg_total": 48563.6
+    "ok": 1422,
+    "erros": 419,
+    "seg_total": 49450.7
    },
-   "ultimo_erro": "passou de 580s (a VPS já desistiu): corto para não gastar cota",
+   "ultimo_erro": "HTTPSConnectionPool(host='gemini.google.com', port=443): Max retries exceeded with url: /app (Caused by SSLError(SSLEOFE",
    "volta_exata": false,
-   "voltou_em": "2026-12-07T11:34",
-   "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true,
-   "espera_min": 14,
-   "sem_cota_ate": "2026-12-07T12:12"
+   "voltou_em": "2026-12-07T15:55",
+   "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "inovaremanhwaverseing@gmail.com",
    "apelido": "inovaremanhwaverseing",
-   "bloqueada": true,
-   "ultimo_uso": "2026-12-07T12:09",
-   "erros_seguidos": 3,
+   "bloqueada": false,
+   "ultimo_uso": "2026-12-07T18:04",
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1345,
+    "ok": 1352,
     "erros": 461,
-    "seg_total": 51731.0
+    "seg_total": 51796.1
    },
    "volta_exata": false,
-   "voltou_em": "2026-12-07T10:58",
+   "voltou_em": "2026-12-07T16:15",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "ultimo_erro": "passou de 580s (a VPS já desistiu)",
-   "confirmar_volta": true,
-   "espera_min": 56,
-   "sem_cota_ate": "2026-12-07T13:01"
+   "ultimo_erro": "passou de 580s (a VPS já desistiu)"
   },
   {
    "email": "aulacomia@gmail.com",
@@ -245,12 +239,12 @@
    "email": "filmescomia1@gmail.com",
    "apelido": "filmescomia1",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-06T04:13",
-   "erros_seguidos": 2,
+   "ultimo_uso": "2026-12-07T16:35",
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 450,
-    "erros": 254,
+    "erros": 255,
     "seg_total": 19723.0
    },
    "volta_exata": false,
@@ -266,12 +260,12 @@
    "email": "msenergypara@gmail.com",
    "apelido": "msenergypara",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-07T02:24",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-07T14:42",
+   "erros_seguidos": 1,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 248,
-    "erros": 799,
+    "erros": 800,
     "seg_total": 7809.0
    },
    "volta_exata": false,
@@ -287,13 +281,13 @@
    "email": "murilodoctor192@gmail.com",
    "apelido": "murilodoctor192",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-07T08:35",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-12-07T14:40",
+   "erros_seguidos": 2,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "volta_exata": false,
    "stats": {
     "ok": 17,
-    "erros": 47,
+    "erros": 48,
     "seg_total": 508.1
    },
    "ultimo_erro": "murilodoctor192: ressincronização pelo cofre falhou (conta deslogada?)",
@@ -363,21 +357,18 @@
    "email": "fabricadeautomacoes0@gmail.com",
    "apelido": "fabricadeautomacoes0",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-07T05:44",
+   "ultimo_uso": "2026-12-07T13:03",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 351,
-    "erros": 214,
-    "seg_total": 10892.5
+    "ok": 352,
+    "erros": 216,
+    "seg_total": 10912.8
    },
    "volta_exata": false,
-   "voltou_em": "2026-12-01T01:20",
-   "ultimo_erro": "resposta vazia",
+   "voltou_em": "2026-12-07T13:03",
+   "ultimo_erro": "passou de 580s (a VPS já desistiu): corto para não gastar cota",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true,
-   "espera_min": 14,
-   "sem_cota_ate": "2026-12-07T06:38",
    "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
@@ -456,22 +447,18 @@
    "email": "fabiovideoseducativos@gmail.com",
    "apelido": "fabiovideoseducativos",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-07T05:46",
+   "ultimo_uso": "2026-12-07T18:28",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 175,
+    "ok": 176,
     "erros": 149,
-    "seg_total": 8954.0
+    "seg_total": 9028.7
    },
    "ultimo_erro": "resposta vazia",
    "volta_exata": false,
-   "voltou_em": "2026-12-07T05:46",
-   "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true,
-   "espera_min": 14,
-   "sem_cota_ate": "2026-12-07T06:17",
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "voltou_em": "2026-12-07T18:28",
+   "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "gameoftroneskingsroadbrasil@gmail.com",
