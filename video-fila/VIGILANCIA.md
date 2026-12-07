@@ -1,39 +1,24 @@
-# Vigilância 24 h — 2026-12-06T23:51:22
+# Vigilância 24 h — 2026-12-07T03:51:17
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (32)
+## Alarmes desta volta (17)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
-- tiktok: 10 posts até 23:50, normal ~70
-- tiktok: mesmo erro 33x em 6 h
-- tiktok: mesmo erro 24x em 6 h
-- tiktok: mesmo erro 13x em 6 h
+- tiktok: 4 posts até 03:50, normal ~23
+- tiktok: mesmo erro 29x em 6 h
+- tiktok: mesmo erro 10x em 6 h
+- tiktok: mesmo erro 7x em 6 h
 - facebook: mesmo erro 10x em 6 h
 - facebook: mesmo erro 6x em 6 h
 - facebook: mesmo erro 6x em 6 h
-- Facebook Anime Noturno: 0 Reels hoje
-- Facebook Assist-IA Investimentos: 0 Reels hoje
-- Facebook Curiosidades Noturnas: 0 Reels hoje
-- Facebook Dorama Noturno: 0 Reels hoje
-- Facebook Filme Noturno: 0 Reels hoje
-- Facebook Invento React: 0 Reels hoje
-- Facebook Invento React: mesmo erro 3x em 6 h
-- Facebook Comédia Noturna: 0 Reels hoje
-- Facebook Comédia Noturna: mesmo erro 3x em 6 h
-- Facebook Esporte Noturno: 0 Reels hoje
-- Facebook Cartucho React: 0 Reels hoje
-- Facebook Inovare Manhwa BR: 0 Reels hoje
-- Facebook Tech Noturno: 0 Reels hoje
-- Facebook Inovare Manhwa Hindi: 0 Reels hoje
-- Facebook Inovare Manhwa Thai: 0 Reels hoje
-- Carrossel Advance Solar: sem sucesso há 62 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 60 h (limite 30 h)
-- Longos no YouTube: sem sucesso há 147 h (limite 36 h)
-- TikTok: sem sucesso há 10 h (limite 8 h)
+- Carrossel Advance Solar: sem sucesso há 66 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 64 h (limite 30 h)
+- Longos no YouTube: sem sucesso há 151 h (limite 36 h)
+- Instagram (contas de vídeo): sem sucesso há 9999 h (limite 14 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
-- celulares: 21 vídeos esperando conferência da troca da @
+- celulares: 36 vídeos esperando conferência da troca da @
 - celulares: 3 celulares fora do adb
 
 ## Casos abertos (126)
@@ -42,13 +27,13 @@
 - [consertar] [ronda] TAREFAS COM ERRO: EngenhariaReversaFila (0x1, 27 15:00) (gemini-4-argon)
 - [consertar] [ronda] TAREFAS COM ERRO: EngenhariaReversaMedir (0x1, 27 14:56) (gemini-4-argon)
 - [consertar] [ronda] asusx: [asusx] !! FORA (gemini-4-argon)
-- [consertar] [ronda] TAREFAS COM ERRO: FacebookPaginas (0x1, 27 19:20) (-)
-- [consertar] [ronda] TAREFAS COM ERRO: AplicarNobre28nov (0x1, 28 10:05) (-)
-- [consertar] [ronda] MAQUINAS: !! ssh config diferente da lista unica: asusx: user emerson-asusx (deveria ser emerson) (-)
-- [consertar] [ronda] asusx: !! servicos falhos: bluetooth.service testes-mint.service (-)
-- [consertar] [ronda] sti: !! TEMPERATURA ACIMA DE 90 C (93 C) (-)
-- [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): MusicasRVC (-)
-- [consertar] [ronda] TAREFAS COM ERRO: SalvarGithub (0x1, 29 08:00) (-)
+- [consertar] [ronda] TAREFAS COM ERRO: FacebookPaginas (0x1, 27 19:20) (gemini-4-argon)
+- [consertar] [ronda] TAREFAS COM ERRO: AplicarNobre28nov (0x1, 28 10:05) (gemini-4-argon)
+- [consertar] [ronda] MAQUINAS: !! ssh config diferente da lista unica: asusx: user emerson-asusx (deveria ser emerson) (gemini-4-argon)
+- [consertar] [ronda] asusx: !! servicos falhos: bluetooth.service testes-mint.service (gemini-4-argon)
+- [consertar] [ronda] sti: !! TEMPERATURA ACIMA DE 90 C (93 C) (gemini-4-argon)
+- [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): MusicasRVC (gemini-4-argon)
+- [consertar] [ronda] TAREFAS COM ERRO: SalvarGithub (0x1, 29 08:00) (gemini-4-argon)
 - [consertar] [ronda] ESTADO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min) (-)
 - [consertar] Rede: reagendar pro horário nobre: sem sucesso há 30 h (limite 30 h) (-)
 - [consertar] Facebook Invento React: 0 Reels hoje (-)
@@ -182,7 +167,7 @@
 - [falso] [ronda] TAREFAS COM ERRO: PainelClientes_Coletar (0x1, 06 15:02) — - / -
 
 ## Placar dos consertadores
-- **gemini-4-argon**: 88 casos, nota 3% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/24 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/3 (voltou 0), sem-sucesso-longos: 0/2 (voltou 0), sem-sucesso-msenergy: 0/3 (voltou 0), postagem-celulares: 0/5 (voltou 0), ronda-tarefa: 0/31 (voltou 0), ronda-producao-de-video: 0/4 (voltou 0), sem-sucesso-cortes: 0/3 (voltou 0), ronda-asusx: 0/1 (voltou 0)
+- **gemini-4-argon**: 100 casos, nota 3% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/24 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/3 (voltou 0), sem-sucesso-longos: 0/2 (voltou 0), sem-sucesso-msenergy: 0/3 (voltou 0), postagem-celulares: 0/7 (voltou 0), ronda-tarefa: 0/37 (voltou 0), ronda-producao-de-video: 0/4 (voltou 0), sem-sucesso-cortes: 0/3 (voltou 0), ronda-asusx: 0/3 (voltou 0), ronda-maquinas: 0/1 (voltou 0), ronda-sti: 0/1 (voltou 0)
 - **gemini/gemini-4-hydrogen**: 1 casos, nota 0% — postagem-tiktok: 0/1 (voltou 0)
 - **cw/claude-sonnet-5-5**: 32 casos, nota 6% — capa-longo: 2/27 (voltou 0), postagem-tiktok: 0/1 (voltou 0), qualidade-longo: 0/4 (voltou 0)
 - **kr/claude-sonnet-4.5**: 2 casos, nota 100% — capa-longo: 1/1 (voltou 0), solar-montagem: 1/1 (voltou 0)

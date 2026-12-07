@@ -1039,3 +1039,24 @@ STATUS: OK
 - Causa provável: Mecanismo de segurança do postador detectou tentativa de reenvio da mesma pasta cujo upload anterior concluiu ou quase concluiu, exigindo verificação manual no YouTube Studio.
 - CONSERTO PROPOSTO: Nenhum (Modo só aviso). Verificar manualmente no YouTube Studio do canal Assist-IA Investimentos se o vídeo sem-obra-401899_cap1_20261204 já está postado/agendado; se sim, remover a pasta do workspace ou ajustar a flag de controle de envio.
 - Estado: NADA A FAZER
+## 20261207_0106 — recap longo: status da VPS ilegível (URLError: <urlopen error timed out>)
+- Motivo / O que achei (trecho de log): anime_health_monitor.log relata verificação com falha transiente de rede e timeout na consulta à VPS e status temporariamente ilegível (URLError: timeout), enquanto postadores, monitores e o WiseMemoryOptimizer (PID 33356) seguem operando normalmente.
+- Causa provável: Instabilidade momentânea de rede ou timeout na consulta remota à VPS.
+- CONSERTO PROPOSTO: Nenhum (Modo Sócio-Aviso / Modo Só Aviso ativo; falha transiente resolvida automaticamente pelas tentativas do sistema).
+- Estado: NADA A FAZER
+## 20261207_0117 — recap longo: alimentador travado (50 min sem dar a volta) — reiniciado
+- Motivo / O que achei (trecho de log): Alimentador do recap longo travado por ~50 min sem dar a volta — reiniciado automaticamente pelo sistema de vigilância.
+- Causa provável: Travamento transitório no ciclo do alimentador por concorrência de I/O ou espera de locks em JSON/API.
+- CONSERTO PROPOSTO: Nenhum (Modo só aviso ativo — travamento transitório já recuperado pelo reinício automático).
+- Estado: NADA A FAZER
+
+## 20261207_0257 — Bilionário Noturno: falha de conexão/túnel com YouTube Studio (ERR_TUNNEL_CONNECTION_FAILED)
+- Motivo / O que achei (trecho de log): [2026-12-07 02:49:46] Bilionário Noturno: não subiu sem-obra-11e5dd_cap1_20261113 (erro: Error: Page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://studio.youtube.com/channel/UC5a8hc96KXJ62xak5vGYosQ/videos/upload?d=ud&hl=pt-BR)
+- Causa provável: Instabilidade temporária de rede, DNS ou túnel de conexão ao carregar o painel do YouTube Studio.
+- CONSERTO PROPOSTO: Nenhum (Modo Sócio-Aviso / Modo Só Aviso ativo). Verificar conectividade e rede/túnel caso a falha persista nos próximos ciclos.
+- Estado: NADA A FAZER
+## 20261207_0317 — Recap longo: 24 de 25 GPUs sem conta e PC2 offline / parceiro pausado no PC2
+- Motivo / O que achei: anime_health_monitor.log indica que o trabalhador do PC2 não responde (`100.125.7.77:8772` / `192.168.18.7:8771`), além do aviso de 24 de 25 GPUs sem conta livre/verificada. Parcialmente afetado por falha de proxy no Groq (`ProxyError`) e PC2 pausado devido a falhas consecutivas de Shorts lá.
+- Causa provável: PC2 desligado ou com daemon parado, esgotamento temporário das cotas das contas de GPU / contas verificadas, e falha de proxy do WebShare.
+- CONSERTO PROPOSTO: Nenhum (Modo Sócio-Aviso ativo; verificar a disponibilidade física do PC2, a renovação das contas de GPU e a conexão do proxy WebShare).
+- Estado: NADA A FAZER

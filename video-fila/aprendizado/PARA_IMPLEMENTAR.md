@@ -1,6 +1,6 @@
 # Aprendizado com os parceiros — PARA IMPLEMENTAR (refeito a cada rodada; não editar à mão)
 
-Atualizado 06/12/2026 22:34. Gerado por D:\video-fila\aprendizado.py.
+Atualizado 07/12/2026 03:37. Gerado por D:\video-fila\aprendizado.py.
 
 OBRIGATÓRIO (dona 01/11): ninguém implanta isto sozinho — o chat que for melhorar vídeo analisa estes itens
 ANTES de editar e marca cada um. Passo a passo: D:\video-fila\aprendizado\LEIA_ANTES_DE_MELHORAR.md
@@ -14,9 +14,14 @@ com backup) ou descartar com motivo. Depois:
 Candidato = o dono não respondeu em 24 h e a nota era >= 7: é sugestão, não ordem. Cuidado com o que já existe
 na produção, com humor/visual que derruba monetização e com marca do parceiro (não copiar marca).
 
-## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (0)
+## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (1)
 
-(nenhum)
+### 1. [visual] Créditos e legendas em formato de interface de edição de vídeo (com linhas de corte/crosshair na tela)
+- visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
+- como aplicar: Adicionar uma sobreposição de crosshair/linhas de corte estilo Premiere/CapCut em vídeos de introdução ou créditos finais.
+- por que é novo: Usa marcações de enquadramento estilo software de edição profissional como elemento estético na tela.
+- exemplos: https://www.youtube.com/watch?v=FvFJiNwZCrM seg 1213.8 (trecho 265470ec.mp4)
+- ids: 265470ec
 
 ## B. Candidatos (sem resposta em 24 h): 520 grupo(s), os 40 mais fortes
 
