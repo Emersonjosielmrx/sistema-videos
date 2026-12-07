@@ -1,0 +1,127 @@
+{
+ "conta": "inovarecrm",
+ "produto": "crm_chatwoot",
+ "marca": "Inovare CRM",
+ "titulo": "CRM Chatwoot IA: atendimento integrado sem complicação",
+ "legenda": "Implantar IA no seu negócio não precisa ser complicado. Tenha atendimento, tickets e histórico em um só lugar. Link no perfil\n\n👉 Chame no direct • link no perfil",
+ "roteiro": {
+  "gancho_tela": "IA difícil de implantar?",
+  "pergunta_cliente": "Preciso entender de programação para usar a IA no atendimento?",
+  "blocos": [
+   {
+    "rotulo": "O receio",
+    "fala": "Eu achava que inteligência artificial exigia equipe técnica e muita programação para funcionar.",
+    "visual": "imagem",
+    "prompt_en": "a clean, well lit modern Brazilian office, owner talking directly to camera, professional look, tidy desk, no people in focus",
+    "cenario_en": "a clean, well lit modern Brazilian office, owner talking directly to camera, professional look, tidy desk",
+    "destaques": [
+     "exigia equipe técnica",
+     "muita programação"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261207_064226_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "Nosso CRM personalizado com inteligência artificial já vem integrado e pronto para o seu negócio.",
+    "visual": "conversa",
+    "prompt_en": "",
+    "cenario_en": "",
+    "destaques": [],
+    "conversa": [
+     {
+      "de": "cliente",
+      "texto": "Bom dia, qual o valor do serviço?"
+     },
+     {
+      "de": "empresa",
+      "texto": "Olá! Seguem os detalhes do atendimento."
+     },
+     {
+      "de": "cliente",
+      "texto": "Perfeito, podem gerar o meu ticket?"
+     },
+     {
+      "de": "empresa",
+      "texto": "Ticket gerado e histórico salvo com sucesso."
+     }
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Hoje minha equipe atende com tickets e histórico organizados sem escrever uma única linha de código.",
+    "visual": "imagem",
+    "prompt_en": "a clean, well lit modern Brazilian office, owner talking directly to camera, professional look, tidy desk, no people in focus",
+    "cenario_en": "a clean, well lit modern Brazilian office, owner talking directly to camera, professional look, tidy desk",
+    "destaques": [
+     "histórico organizados"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261207_064226_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261207_064226_1.png"
+   }
+  ],
+  "legenda": "Implantar IA no seu negócio não precisa ser complicado. Tenha atendimento, tickets e histórico em um só lugar. Link no perfil",
+  "titulo": "CRM Chatwoot IA: atendimento integrado sem complicação",
+  "modelo_roteiro": "antigravity/gemini-3.8-flash-tiered (Argon falhou)",
+  "pauta_id": "medo_complexidade_ia",
+  "pauta_tipo": "objecao",
+  "tempo_roteiro_s": 99,
+  "tentativas_roteiro": 3
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "fatos_desconhecidos",
+ "efeito_transicao": "fogo",
+ "trilha": "calm_chill.mp3",
+ "veo": null,
+ "duracao_s": 30.02,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo",
+ "gerado_em": "2026-12-07T07:25:49",
+ "variante": "dono_abre_fecha",
+ "cenas_dono_feitas": [],
+ "mesma_foto": false,
+ "veo_broll_feitos": [],
+ "veo_extra_feitos": [],
+ "veo_total": 0,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 5.73,
+   "fala": "Preciso entender de programação para usar a IA no atendimento?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 5.73,
+   "fim": 12.21,
+   "fala": "Eu achava que inteligência artificial exigia equipe técnica e muita programação para funcionar.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 2,
+   "ini": 12.21,
+   "fim": 19.26,
+   "fala": "Nosso CRM personalizado com inteligência artificial já vem integrado e pronto para o seu negócio.",
+   "tipo": "conversa"
+  },
+  {
+   "n": 3,
+   "ini": 19.26,
+   "fim": 26.07,
+   "fala": "Hoje minha equipe atende com tickets e histórico organizados sem escrever uma única linha de código.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 4,
+   "ini": 26.07,
+   "fim": 30.02,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ]
+}

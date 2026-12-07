@@ -2268,3 +2268,4 @@
 - 2026-12-07 00:07 | propor | terminou | CONSERTO PEDIDO PELA VIGILÂNCIA. PROBLEMA: [ronda] TAREFAS COM ERRO: AplicarNobre28nov (0x1, 28 10:05) EVIDÊNCIA: Achado → [20261207_000128_437e.md](20261207_000128_437e.md)
 - 2026-12-07 00:07 | propor | terminou | CONSERTO PEDIDO PELA VIGILÂNCIA. PROBLEMA: [ronda] asusx: !! servicos falhos: bluetooth.service testes-mint.service EVID → [20261207_000128_30ba.md](20261207_000128_30ba.md)
 - 2026-12-07 00:08 | propor | terminou | CONSERTO PEDIDO PELA VIGILÂNCIA. PROBLEMA: [ronda] TAREFAS COM ERRO: EngenhariaReversaFila (0x1, 27 15:00) EVIDÊNCIA: Ac → [20261207_000128_1dc8.md](20261207_000128_1dc8.md)
+- 2026-12-07 11:33 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): instagram: 0 posts até 11:30, normal ~5 EVIDÊNCIA: ledger/logs de instagram: hoje → [20261207_113121_5220.md](20261207_113121_5220.md)

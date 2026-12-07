@@ -1,5 +1,6 @@
 # CLAUDE-CODE-VIDEO — DECISÕES (mais nova em cima)
 
+- 07/12 05:56 [melhorador] DESFEITO — NÃO REPROPOR: Fortalecer gancho visual inicial do vídeo — 1ª versão caiu 8.0 → 6.75
 - 05/12 02:47 [melhorador] APLICADO: Fortalecer gancho visual inicial do vídeo (remotion/EDITOR.md) — hipótese: Ajustar o gancho inicial para ser mais dinâmico e focado na dor do cliente, com elementos que prendam a atenção imediatamente, alinhado com as melhores práticas de retenção em vídeos curtos.; base 1ª versão 8.0; julga em 2 vídeo(s) de anuncio; desfazer: copiar 20261205_024712_EDITOR.md de volta. Modelos: {'analista': 'agy/gemini-3.8-flash-high', 'propositor': 'agy/gemini-3.8-flash-high', 'critico': 'agy/gemini-3.8-flash-high'}
 - 05/12 01:32 [melhorador] ficou: movimento_continuo_elementos_e_camadas — 1ª versão 7.5 → 7.88
 - 04/12 12:34 [melhorador] APLICADO: movimento_continuo_elementos_e_camadas (remotion/EDITOR.md) — hipótese: Garante que elementos gráficos e textos secundários de sustentação nunca fiquem estáticos por mais de 1,0 s, elevando o movimento médio global acima de 4% exigido pelos verificadores.; base 1ª versão 7.5; julga em 2 vídeo(s) de anuncio; desfazer: copiar 20261204_123445_EDITOR.md de volta. Modelos: {'analista': 'agy/gemini-3.8-flash-high', 'propositor': 'agy/gemini-3.8-flash-high', 'critico': 'agy/gemini-3.8-flash-high'}

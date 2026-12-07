@@ -1060,3 +1060,19 @@ STATUS: OK
 - Causa provável: PC2 desligado ou com daemon parado, esgotamento temporário das cotas das contas de GPU / contas verificadas, e falha de proxy do WebShare.
 - CONSERTO PROPOSTO: Nenhum (Modo Sócio-Aviso ativo; verificar a disponibilidade física do PC2, a renovação das contas de GPU e a conexão do proxy WebShare).
 - Estado: NADA A FAZER
+## 20261207_0716 — recap longo: status da VPS ilegível (URLError: <urlopen error timed out>)
+- Motivo / O que achei (trecho de log): anime_health_monitor.log e parceiro_postar.log mostram verificação e postagem em andamento com falha transiente de rede (ERR_TUNNEL_CONNECTION_FAILED no Bilionário Noturno e ProxyError no Groq/WebShare), além de timeouts eventuais de consulta remota.
+- Causa provável: Instabilidade temporária de rede / proxy / túnel de conexão.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso). Nenhuma ação de código necessária; falha transiente de rede que se autocorrige.
+- Estado: NADA A FAZER
+## 20261207_0858 — Verificação do alimentador do recap longo e PC1
+- Motivo / O que achei (trecho de log): anime_health_monitor.log relata erros transientes de proxy (Groq/WebShare) e túnel de conexão, mas a produção e a pilha seguem ativas e regulares.
+- Causa provável: Instabilidade momentânea de rede e tÚnel de conexÃo remota.
+- CONSERTO PROPOSTO: Nenhum (Modo só aviso ativo — nenhuma intervenção ou alteração de código).
+- Estado: NADA A FAZER
+
+## 20261207_0936 — recap longo: 25 de 25 GPUs sem conta e 13 contas verificadas de 90
+- Motivo / O que achei (trecho de log): anime_health_monitor.log relata 24 a 25 GPUs sem conta livre/verificada (com 13 de 90 contas verificadas totais), além de falha transiente de proxy no Groq (ProxyError WebShare) e timeout no YouTube Studio (ERR_TIMED_OUT).
+- Causa provável: Esgotamento temporário das cotas das contas livres/verificadas disponíveis nas plataformas para o lote atual de recaps longos, aliado a falhas transientes de rede/proxy.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso ativo; aguardar renovação automática das cotas e ciclos normais das contas).
+- Estado: NADA A FAZER

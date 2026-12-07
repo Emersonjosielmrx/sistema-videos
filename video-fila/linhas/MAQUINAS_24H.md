@@ -1,5 +1,10 @@
 
 
+🖥️ Máquinas nas últimas 24 h (07/12 08:05) — plano: PC2, PC1 e desktop (câmera desligada) no máximo o tempo todo
+❌ PC2: trabalhando 28% do tempo (CPU média 35%, RAM 23%, ffmpeg em 20%), parado 61%; maior parada 68 min desde 17:15; horas quase paradas: 00, 08, 09, 10, 15, 16, 17, 18, 19, 20, 21, 22, 23h
+✅ PC1: trabalhando 98% do tempo (CPU média 97%, RAM 50%, ffmpeg em 80%), parado 0%; medidor só cobriu 50% do dia
+• DESKTOP: sem dados (ssh: connect to host 100.73.7.19 port 2223: Connection timed out)
+
 🖥️ Máquinas nas últimas 24 h (06/12 08:05) — plano: PC2, PC1 e desktop (câmera desligada) no máximo o tempo todo
 ❌ PC2: trabalhando 39% do tempo (CPU média 44%, RAM 25%, ffmpeg em 33%), parado 49%; maior parada 65 min desde 19:03; horas quase paradas: 08, 09, 10, 11, 12, 13, 14, 15, 19, 20h
 ✅ PC1: trabalhando 97% do tempo (CPU média 96%, RAM 60%, ffmpeg em 71%), parado 0%; medidor só cobriu 58% do dia

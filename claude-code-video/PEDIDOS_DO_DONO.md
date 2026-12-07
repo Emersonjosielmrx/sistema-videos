@@ -19,6 +19,6 @@ pedido aberto, mesmo sem vídeo novo.
 - [ ] Narração que acelera um pouco rumo ao clímax e corta pausas mortas maiores que 0,07 s. Referência: narracao_curva.py.
 - [x] Trilha que sobe de intensidade no gancho e no clímax e desce na resolução, em vez do ducking fixo. Referência: music_escalation.py.  → 14/11 01:30 aplicado: trilha_intensidade_dinamica (julgado nos próximos vídeos)
 - [ ] Memes visuais de 1 s ligados à emoção da cena (só no modo entretenimento, nunca em anúncio de cliente). Catálogo pronto em D:\hipercool-videos\config\memes_catalogo.json; lógica em historias memes_catalogo.py.
-- [ ] Transições por palavra-chave do roteiro (fogo, água, raio, impacto, glitch) além do rasgo que já existe. Referência: elemental_transitions.py e os overlays.
+- [x] Transições por palavra-chave do roteiro (fogo, água, raio, impacto, glitch) além do rasgo que já existe. Referência: elemental_transitions.py e os overlays.  → 07/12 12:06 aplicado: transicoes_palavra_chave (julgado nos próximos vídeos)
 - [ ] Pergunta de engajamento no meio do vídeo e um comentário para fixar, ligados ao tema. Referência: community_hooks.py.
 - [ ] Mesmo rosto do protagonista em todas as cenas do modo entretenimento (banco de personagens). Referência: character_bank.py.

@@ -4478,5 +4478,10 @@
   "descricao": "Notificação flutuante estilo SMS/Banco na parte superior com texto de transferência em moeda estrangeira ou valor exagerado",
   "origem": "reprovado pela sessão: Incompativel com o nicho de software/SaaS de Agendamento (Agenda IA/Inovare)",
   "em": "2026-12-06T22:34:37"
+ },
+ {
+  "descricao": "Créditos e legendas em formato de interface de edição de vídeo (com linhas de corte/crosshair na tela)",
+  "origem": "aplicado pela sessão: Usar crosshair/linhas de corte estilo editor de vídeo na tela",
+  "em": "2026-12-07T05:53:04"
  }
 ]

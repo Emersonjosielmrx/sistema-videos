@@ -182,9 +182,11 @@ def main():
         elif cr.get("descanso_ate") and cr["descanso_ate"] > agora.isoformat():
             acao = f"em descanso até {cr['descanso_ate'][:10]}"
         elif pct >= RECUPERADO and d["ganho"].get((agora - timedelta(days=2)).date().isoformat(), 0) / media >= RECUPERADO:
-            if cr.get("so_nobre") or cr.get("punido"):
+            # 07/12 (aba Views): liberar = tirar só o PUNIDO; o so_nobre fica (ver o bloco "liberar" abaixo)
+            _tira_nobre = os.environ.get("MEDICO_LIBERAR_TIRA_NOBRE") == "1"
+            if cr.get("punido") or (_tira_nobre and cr.get("so_nobre")):
                 dec = {"alavanca": "liberar", "motivo": f"{pct:.0%} da média 2 dias seguidos"}
-            acao = "recuperado — " + ("liberar (tira so_nobre/punido)" if dec else "nada")
+            acao = "recuperado — " + ("liberar (tira punido; mantém só nobre)" if dec else "nada")
         elif sit == "🔴 restrito" and frac_nobre < NOBRE_MIN and not cr.get("so_nobre") and not cr.get("sem_so_nobre") \
                 and "so_nobre" not in est["nao_funciona"]:
             dec = {"alavanca": "so_nobre", "motivo": f"{pct:.0%} da média e só {n_nob}/{n_tot} Shorts às 21-22 h"}
@@ -231,7 +233,11 @@ def main():
                 c["descanso_ate"] = (agora + timedelta(days=DESCANSO_DIAS)).isoformat(timespec="seconds")
                 c["descanso_feito"] = agora.date().isoformat()
             elif dec["alavanca"] == "liberar":
-                c.pop("so_nobre", None)
+                # 07/12 (aba Views, dona: maximizar views): liberar tira só o PUNIDO. O so_nobre fica: na Clínica, liberar
+                # em 01/12 tirou o nobre, a rampa pôs 6-8 envios/dia às 09:30-19:30 (0-9 views cada) e as views caíram
+                # 1.504 -> 30 em 6 dias; só o das 21:15 rendia (412-915). MEDICO_LIBERAR_TIRA_NOBRE=1 volta ao antigo.
+                if os.environ.get("MEDICO_LIBERAR_TIRA_NOBRE") == "1":
+                    c.pop("so_nobre", None)
                 c.pop("punido", None)
             c["medico"] = f"{dec['alavanca']} {dec['quando'][:16]}: {dec['motivo']}"
         if novas:

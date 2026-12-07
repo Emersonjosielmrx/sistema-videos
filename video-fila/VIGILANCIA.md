@@ -1,24 +1,28 @@
-# Vigilância 24 h — 2026-12-07T03:51:17
+# Vigilância 24 h — 2026-12-07T11:52:07
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (17)
+## Alarmes desta volta (21)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
-- tiktok: 4 posts até 03:50, normal ~23
-- tiktok: mesmo erro 29x em 6 h
-- tiktok: mesmo erro 10x em 6 h
-- tiktok: mesmo erro 7x em 6 h
+- tiktok: 7 posts até 11:50, normal ~46
+- instagram: 0 posts até 11:50, normal ~7
+- tiktok: mesmo erro 32x em 6 h
+- tiktok: mesmo erro 21x em 6 h
+- tiktok: mesmo erro 14x em 6 h
 - facebook: mesmo erro 10x em 6 h
 - facebook: mesmo erro 6x em 6 h
 - facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 66 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 64 h (limite 30 h)
-- Longos no YouTube: sem sucesso há 151 h (limite 36 h)
+- Facebook Invento React: mesmo erro 3x em 6 h
+- Facebook Comédia Noturna: mesmo erro 3x em 6 h
+- Carrossel Advance Solar: sem sucesso há 74 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 72 h (limite 30 h)
+- Longos no YouTube: sem sucesso há 159 h (limite 36 h)
 - Instagram (contas de vídeo): sem sucesso há 9999 h (limite 14 h)
+- TikTok: sem sucesso há 9999 h (limite 8 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
-- celulares: 36 vídeos esperando conferência da troca da @
+- celulares: 26 vídeos esperando conferência da troca da @
 - celulares: 3 celulares fora do adb
 
 ## Casos abertos (126)
@@ -150,7 +154,6 @@
 - [consertar] Facebook Comédia Noturna: 0 Reels hoje (-)
 
 ## Últimos fechados
-- [falso] [ronda] TAREFAS COM ERRO: VigiaChats (0x41306, 06 00:10) — - / -
 - [falso] [ronda] sti: [sti] !! FORA — - / -
 - [falso] [ronda] TAREFAS COM ERRO: VigiaMemoria (0x41306, 06 01:13) — - / -
 - [falso] [ronda] TAREFAS COM ERRO: PrioridadeVSCode (0x41306, 06 01:12) — - / -
@@ -165,6 +168,7 @@
 - [falso] [ronda] ESTADO: !! ESTADO QUEBRADO (pode travar o projeto; restaurar de .bak/.anterior): D:\video-fila\estado\vitrine_pendentes.json (0 byte) — - / -
 - [falso] [ronda] ESTADO: !! ESTADO QUEBRADO (pode travar o projeto; restaurar de .bak/.anterior): D:\recap_central_casa\estado.json (0 byte) — - / -
 - [falso] [ronda] TAREFAS COM ERRO: PainelClientes_Coletar (0x1, 06 15:02) — - / -
+- [falso] instagram: 0 posts até 11:30, normal ~5 — - / -
 
 ## Placar dos consertadores
 - **gemini-4-argon**: 100 casos, nota 3% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/24 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/3 (voltou 0), sem-sucesso-longos: 0/2 (voltou 0), sem-sucesso-msenergy: 0/3 (voltou 0), postagem-celulares: 0/7 (voltou 0), ronda-tarefa: 0/37 (voltou 0), ronda-producao-de-video: 0/4 (voltou 0), sem-sucesso-cortes: 0/3 (voltou 0), ronda-asusx: 0/3 (voltou 0), ronda-maquinas: 0/1 (voltou 0), ronda-sti: 0/1 (voltou 0)

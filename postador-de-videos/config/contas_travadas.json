@@ -146,9 +146,9 @@
  "bilionarionoturno": {
   "nome": "Bilionário Noturno",
   "tipo": "identidade",
-  "ate": "2026-12-05",
+  "ate": "2026-12-11",
   "desde": "2026-12-03T23:15",
   "print": "",
-  "trecho": "03/12 (aba Views, noite): 91 tentativas no dia caindo em accounts.google.com/v3/signin (perfil deslogado). Trava até 04/12 para não insistir; a dona reloga o perfil e apaga esta linha."
+  "trecho": "03/12 e 07/12 (aba Views): perfil deslogado — 91 tentativas em 03/12 caindo no login do Google; trava venceu 05/12 e voltou a insistir (59, 31 e 30/dia em 05-07/12). Trava até 11/12; a dona reloga e apaga esta linha."
  }
 }

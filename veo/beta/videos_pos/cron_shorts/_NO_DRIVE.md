@@ -426,3 +426,7 @@ Trazer de volta: `D:\tools\rclone.exe copyto "<no Drive>" "<esta pasta>\<arquivo
 | 2026-12-06 20:58 | transformacao_20261202_235001.mp4 | 8.3 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/transformacao_20261202_235001.mp4` |
 | 2026-12-06 20:58 | transformacao_20261203_065531.mp4 | 7.9 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/transformacao_20261203_065531.mp4` |
 | 2026-12-06 20:58 | transformacao_20261204_020254.mp4 | 9.5 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/transformacao_20261204_020254.mp4` |
+| 2026-12-07 05:19 | cassetadas_ia_20261205_211633.mp4 | 6.2 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/cassetadas_ia_20261205_211633.mp4` |
+| 2026-12-07 05:19 | cerebro_digital_20261205_230156.mp4 | 8.7 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/cerebro_digital_20261205_230156.mp4` |
+| 2026-12-07 05:19 | fatos_bizarros_20261206_032340.mp4 | 4.8 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/fatos_bizarros_20261206_032340.mp4` |
+| 2026-12-07 05:19 | noticias_de_ia_20261206_050647.mp4 | 8.6 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/noticias_de_ia_20261206_050647.mp4` |
