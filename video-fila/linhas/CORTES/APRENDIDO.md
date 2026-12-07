@@ -1,4 +1,4 @@
-# Regras aprendidas — CORTES (atualizado 06/12 13:06; a sessão da linha aplica no pipeline)
+# Regras aprendidas — CORTES (atualizado 06/12 21:55; a sessão da linha aplica no pipeline)
 1. Posicionar legendas, tarjas e elementos estritamente na zona segura vertical (y 150-1580), com margem lateral mínima de 60px e respiro de 20px acima de y=1580.
 2. Garantir gancho inicial magnético forte nos primeiros 1.5-2 segundos com palavra ou elemento de curiosidade extrema na tarja/legenda, com tema 100% alinhado ao enredo narrado, proibindo iniciar com termos genéricos isolados como 'RAPAZIADA'.
 3. Manter movimento visual ativo acima de 15-20% por cena com zoom dinâmico contínuo, pan, jump cuts ou b-rolls, elevando cenas abaixo de 4-8% e aplicando zoom agressivo imediato nas cenas iniciais.
@@ -19,8 +19,7 @@
 18. Cobrir completamente legendas nativas de players, textos estáticos, resíduos de interface e textos fantasmas ou duplicados com tarjas limpas, opacas e dimensionadas dentro da zona segura horizontal (margem de 60px) abaixo de y=1580, evitando tarjas borradas que cortem a leitura.
 19. Garantir transições e correspondência exata de cor, iluminação e tom entre a última cena e a primeira cena para maximizar o match do loop infinito.
 20. Ajustar o timing, o agrupamento e o tamanho das palavras na legenda para que formem blocos coesos e unidades de sentido fluidas desde o início, evitando termos isolados cortados ou leitura rápida demais.
-21. Garantir que todos os títulos superiores, tarjas e palavras em destaque cabem inteiros na zona segura horizontal e vertical sem cortes nas bordas, aplicando padding adequado e evitando colisão com blocos dinâmicos centrais ou botões de UI.
-22. Evitar camadas extras de textos estáticos, blocos flutuantes redundantes ou legendas fantasmas residuais sobrepostas à legenda palavra-a-palavra, mantendo o quadro limpo com uma única camada ativa por vez.
-23. Garantir o tamanho mínimo de 32px e contorno/stroke forte nas legendas palavra-a-palavra, posicionando-as centralizadas na zona segura (y 150-1550) sem caixas grandes de fundo que obstruam produtos ou elementos visuais importantes.
-24. Manter tarjas informativas superiores estritamente dentro da zona segura e padronizadas, utilizando-as apenas quando necessário para cobrir legendas queimadas da fonte sem cortar molduras ou gerar poluição visual.
-25. Proibir a exibição simultânea de legendas estáticas longas na parte inferior enquanto a palavra principal palavra-a-palavra está destacada no centro, eliminando qualquer sobreposição visual poluída.
+21. Evitar transições digitais bruscas, efeitos de glitch ou artefatos visuais na parte inferior, mantendo a área de legenda limpa e livre de interferências.
+22. Garantir que a legenda principal do primeiro quadro exiba a frase completa ou uma provocação imediata sem cortes de termos cruciais logo no 0.0s, acompanhada de imagem altamente dinâmica.
+23. Manter todas as legendas secundárias e tarjas estritamente acima da zona de risco de interface das plataformas (y <= 1580), preservando a legibilidade.
+24. Garantir ritmo dinâmico acelerado com alta taxa de corte e variação visual constante, evitando cenas estáticas prolongadas ou repetições instantâneas de palavras idênticas na legenda.

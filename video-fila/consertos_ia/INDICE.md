@@ -2254,3 +2254,6 @@
 - 2026-12-06 17:30 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: SentinelaContinue (0x1, 06 15:16) EVIDÊNCIA: Achado pel → [20261206_160125_0268.md](20261206_160125_0268.md)
 - 2026-12-06 17:42 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): tarefa GloboSolar_Carrossel terminou com erro 267014 EVIDÊNCIA: última rodada 202 → [20261206_162243_9d48.md](20261206_162243_9d48.md)
 - 2026-12-06 18:22 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): medidor med_saude_solar quebrou EVIDÊNCIA: TimeoutExpired: Command '['powershell' → [20261206_181434_27b7.md](20261206_181434_27b7.md)
+- 2026-12-06 21:25 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): tiktok: mesmo erro 32x em 6 h EVIDÊNCIA: logs\tiktok_20261206.log: abrir Chrome:  → [20261206_212227_8091.md](20261206_212227_8091.md)
+- 2026-12-06 22:10 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): Facebook Comédia Noturna: 0 Reels hoje EVIDÊNCIA: logs\facebook_paginas.json sem  → [20261206_220140_b0a6.md](20261206_220140_b0a6.md)
+- 2026-12-07 00:02 | propor | terminou | CONSERTO PEDIDO PELA VIGILÂNCIA. PROBLEMA: [ronda] TAREFAS COM ERRO: SalvarGithub (0x1, 29 08:00) EVIDÊNCIA: Achado pela → [20261207_000128_ffb1.md](20261207_000128_ffb1.md)

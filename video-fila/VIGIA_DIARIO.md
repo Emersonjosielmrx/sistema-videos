@@ -1028,3 +1028,14 @@ STATUS: OK
 - Causa provável: Acúmulo natural de arquivos de trabalho, cache de navegador e geração de vídeos no disco D.
 - CONSERTO PROPOSTO: Nenhum (Modo só aviso ativo — aguardando liberação autônoma pelo sistema).
 - Estado: NADA A FAZER
+## 20261206_2037 — Alerta de falha de túnel no YouTube Studio (Bilionário Noturno) e canal ForjaReact deslogado
+- Motivo / O que achei (trecho de log): `[2026-12-06 20:24:24] Bilionário Noturno: não subiu sem-obra-11e5dd_cap1_20261113 (erro: Error: Page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://studio.youtube.com/...); [2026-12-06 20:36:40] ForjaReact: não subiu sem-obra-a10d30_cap1_20261206 (morto: perfil do navegador não está logado (rode --logar))`
+- Causa provável: Instabilidade temporária de rede/túnel de conexão ao YouTube Studio e sessão expirada/deslogada no perfil do navegador do canal ForjaReact.
+- CONSERTO PROPOSTO: Nenhum (Modo Sócio-Aviso).
+- Estado: PRECISA REVISÃO
+
+## 20261206_2236 — Assist-IA Investimentos: sem-obra-401899 barrado contra envio em dobro
+- Motivo / O que achei: parceiro_postar.log registrou que a pasta sem-obra-401899_cap1_20261204 foi barrada contra envio em dobro, pois o upload anterior falhou após o botão final em 2026-12-04 devido a crash na página (TargetClosedError).
+- Causa provável: Mecanismo de segurança do postador detectou tentativa de reenvio da mesma pasta cujo upload anterior concluiu ou quase concluiu, exigindo verificação manual no YouTube Studio.
+- CONSERTO PROPOSTO: Nenhum (Modo só aviso). Verificar manualmente no YouTube Studio do canal Assist-IA Investimentos se o vídeo sem-obra-401899_cap1_20261204 já está postado/agendado; se sim, remover a pasta do workspace ou ajustar a flag de controle de envio.
+- Estado: NADA A FAZER

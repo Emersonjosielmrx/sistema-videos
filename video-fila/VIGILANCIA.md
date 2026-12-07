@@ -1,28 +1,42 @@
-# Vigilância 24 h — 2026-12-06T20:21:26
+# Vigilância 24 h — 2026-12-06T23:51:22
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (18)
+## Alarmes desta volta (32)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
-- tarefa GloboSolar_Carrossel terminou com erro 267014
-- tiktok: 8 posts até 20:20, normal ~61
-- tiktok: mesmo erro 34x em 6 h
+- tiktok: 10 posts até 23:50, normal ~70
+- tiktok: mesmo erro 33x em 6 h
 - tiktok: mesmo erro 24x em 6 h
-- tiktok: mesmo erro 12x em 6 h
+- tiktok: mesmo erro 13x em 6 h
+- facebook: mesmo erro 10x em 6 h
 - facebook: mesmo erro 6x em 6 h
 - facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 58 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 56 h (limite 30 h)
-- Longos no YouTube: sem sucesso há 143 h (limite 36 h)
+- Facebook Anime Noturno: 0 Reels hoje
+- Facebook Assist-IA Investimentos: 0 Reels hoje
+- Facebook Curiosidades Noturnas: 0 Reels hoje
+- Facebook Dorama Noturno: 0 Reels hoje
+- Facebook Filme Noturno: 0 Reels hoje
+- Facebook Invento React: 0 Reels hoje
+- Facebook Invento React: mesmo erro 3x em 6 h
+- Facebook Comédia Noturna: 0 Reels hoje
+- Facebook Comédia Noturna: mesmo erro 3x em 6 h
+- Facebook Esporte Noturno: 0 Reels hoje
+- Facebook Cartucho React: 0 Reels hoje
+- Facebook Inovare Manhwa BR: 0 Reels hoje
+- Facebook Tech Noturno: 0 Reels hoje
+- Facebook Inovare Manhwa Hindi: 0 Reels hoje
+- Facebook Inovare Manhwa Thai: 0 Reels hoje
+- Carrossel Advance Solar: sem sucesso há 62 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 60 h (limite 30 h)
+- Longos no YouTube: sem sucesso há 147 h (limite 36 h)
+- TikTok: sem sucesso há 10 h (limite 8 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
-- celulares: nenhum post OK há 3 h+ (3 ok de 4 hoje, 23 na fila)
 - celulares: 21 vídeos esperando conferência da troca da @
-- celulares: 4 celulares fora do adb
-- celulares: guarda do garantir_noite parada ha 316 min
+- celulares: 3 celulares fora do adb
 
-## Casos abertos (124)
+## Casos abertos (126)
 - [consertar] celulares: laço laco do noite_encher não está rodando (gemini-4-argon)
 - [consertar] celulares: laço laco_postar do noite_encher não está rodando (gemini-4-argon)
 - [consertar] [ronda] TAREFAS COM ERRO: EngenhariaReversaFila (0x1, 27 15:00) (gemini-4-argon)
@@ -147,6 +161,8 @@
 - [consertar] [ronda] PRODUCAO DE VIDEO: !! anuncios sem nenhum mp4 (-)
 - [consertar] tarefa GloboSolar_Carrossel terminou com erro 267014 (-)
 - [consertar] medidor med_saude_solar quebrou (-)
+- [consertar] tiktok: mesmo erro 32x em 6 h (-)
+- [consertar] Facebook Comédia Noturna: 0 Reels hoje (-)
 
 ## Últimos fechados
 - [falso] [ronda] TAREFAS COM ERRO: VigiaChats (0x41306, 06 00:10) — - / -

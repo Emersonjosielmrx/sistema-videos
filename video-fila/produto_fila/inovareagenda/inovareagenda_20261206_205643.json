@@ -1,0 +1,138 @@
+{
+ "conta": "inovareagenda",
+ "produto": "agenda_ia",
+ "marca": "Inovare Agenda",
+ "titulo": "Confirmação automática de consultas no WhatsApp",
+ "legenda": "Esquecer de confirmar consultas deixa horários vazios na clínica. Com a Agenda IA, o atendimento funciona 24 horas direto no WhatsApp, agendando, confirmando e reagendando sozinho. 📅\n\nVeja como aplicar no seu negócio pelo link no perfil. ✅\n\n👉 Chame no direct • link no perfil\n\n#agendamentoonline #clinica #salaodebeleza #barbearia #inteligenciaartificial",
+ "roteiro": {
+  "gancho_tela": "Confirmação automática no WhatsApp",
+  "pergunta_cliente": "Paciente falta na consulta porque ninguém lembrou de confirmar?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Na minha clínica, a recepção esquecia de confirmar a consulta e o paciente faltava.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "standing at the tidy, well lit reception desk of a modern Brazilian medical clinic",
+    "real_tema": "",
+    "destaques": [
+     "esquecia de confirmar",
+     "paciente faltava"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovareagenda_20261206_205914_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "Pelo WhatsApp, a Agenda IA envia a confirmação sozinha e ainda reagenda se o paciente precisar mudar o horário.",
+    "visual": "conversa",
+    "prompt_en": "",
+    "cenario_en": "",
+    "real_tema": "",
+    "destaques": [],
+    "conversa": [
+     {
+      "de": "empresa",
+      "texto": "Olá! Passando para confirmar sua consulta amanhã às 10h. Tudo certo?"
+     },
+     {
+      "de": "cliente",
+      "texto": "Oi! Preciso trocar para a parte da tarde, tem horário?"
+     },
+     {
+      "de": "empresa",
+      "texto": "Tenho às 15h ou às 16h30. Qual você prefere?"
+     },
+     {
+      "de": "cliente",
+      "texto": "Pode ser às 15h, por favor."
+     },
+     {
+      "de": "empresa",
+      "texto": "Perfeito! Horário reagendado e confirmado para amanhã às 15h."
+     }
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Hoje toda consulta é confirmada no WhatsApp, sem duplo agendamento e com atendimento vinte e quatro horas.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "standing in a tidy, well lit Brazilian medical consultation room, calm and professional",
+    "real_tema": "",
+    "destaques": [
+     "confirmada no WhatsApp",
+     "sem duplo agendamento"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovareagenda_20261206_205914_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovareagenda_20261206_205914_1.png"
+   }
+  ],
+  "legenda": "Esquecer de confirmar consultas deixa horários vazios na clínica. Com a Agenda IA, o atendimento funciona 24 horas direto no WhatsApp, agendando, confirmando e reagendando sozinho. 📅\n\nVeja como aplicar no seu negócio pelo link no perfil. ✅",
+  "titulo": "Confirmação automática de consultas no WhatsApp",
+  "modelo_roteiro": "gemini-4-argon",
+  "pauta_id": "clinica_whatsapp",
+  "pauta_tipo": "como_funciona",
+  "tempo_roteiro_s": 149,
+  "tentativas_roteiro": 2
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "moana",
+ "efeito_transicao": "glitch",
+ "trilha": "calm_chill.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\inovareagenda_20261206_205643\\dono_3.mp4",
+ "duracao_s": 32.01,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-06T22:00:43",
+ "variante": "dono_abre_fecha",
+ "cenas_dono_feitas": [
+  1,
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [],
+ "veo_extra_feitos": [],
+ "veo_total": 2,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.68,
+   "fala": "Paciente falta na consulta porque ninguém lembrou de confirmar?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.68,
+   "fim": 11.41,
+   "fala": "Na minha clínica, a recepção esquecia de confirmar a consulta e o paciente faltava.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 11.41,
+   "fim": 20.23,
+   "fala": "Pelo WhatsApp, a Agenda IA envia a confirmação sozinha e ainda reagenda se o paciente precisar mudar o horário.",
+   "tipo": "conversa"
+  },
+  {
+   "n": 3,
+   "ini": 20.23,
+   "fim": 28.07,
+   "fala": "Hoje toda consulta é confirmada no WhatsApp, sem duplo agendamento e com atendimento vinte e quatro horas.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 28.07,
+   "fim": 32.01,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ]
+}

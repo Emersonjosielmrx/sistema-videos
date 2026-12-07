@@ -83,6 +83,97 @@
    "ideia": "A IA agenda, confirma e reagenda de forma autônoma na conversa do WhatsApp, eliminando o trabalho braçal da recepção.",
    "pergunta_cliente": "Como a inteligência artificial cuida da confirmação dos horários marcados?",
    "criada": "2026-11-03T13:00:46"
+  },
+  {
+   "id": "barbeiro_sujo",
+   "tipo": "dor",
+   "ideia": "O barbeiro com a mão cheia de cabelo precisa parar o atendimento para mexer no celular; a Agenda IA assume os agendamentos automáticos no WhatsApp e evita que o profissional interrompa o serviço.",
+   "pergunta_cliente": "Preciso parar o meu atendimento para responder o WhatsApp?",
+   "criada": "2026-12-06T20:57:30"
+  },
+  {
+   "id": "clinica_whatsapp",
+   "tipo": "como_funciona",
+   "ideia": "A secretária da clínica esquece de mandar a mensagem de confirmação e o paciente não aparece; a IA agenda, confirma e reagenda sozinha direto no WhatsApp, sem falhas.",
+   "pergunta_cliente": "Onde os pacientes recebem as mensagens de confirmação?",
+   "criada": "2026-12-06T20:57:30"
+  },
+  {
+   "id": "duplo_agendamento",
+   "tipo": "caso_de_uso",
+   "ideia": "Dois clientes pedem o mesmo horário no mesmo segundo e a recepcionista se confunde; a Agenda IA realiza agendamentos automáticos sem conflito e sem duplo agendamento.",
+   "pergunta_cliente": "Existe o risco da IA marcar duas pessoas no mesmo horário?",
+   "criada": "2026-12-06T20:57:30"
+  },
+  {
+   "id": "medo_robo",
+   "tipo": "pergunta_frequente",
+   "ideia": "O cliente tem receio de que o atendimento pareça um robô frio, mas a IA conduz a conversa de forma natural e resolve tudo direto no WhatsApp.",
+   "pergunta_cliente": "O atendimento no WhatsApp parece um robô chato?",
+   "criada": "2026-12-06T20:57:30"
+  },
+  {
+   "id": "cancelamento_imediato",
+   "tipo": "como_funciona",
+   "ideia": "O cliente cancela em cima da hora e o prestador de serviço fica no prejuízo; a IA assume o reagendamento automático direto pelo WhatsApp e preenche a vaga rapidamente.",
+   "pergunta_cliente": "O que acontece se o cliente desmarcar o horário?",
+   "criada": "2026-12-06T20:57:30"
+  },
+  {
+   "id": "faturamento_perdido",
+   "tipo": "dor",
+   "ideia": "O consultório perde pacientes porque o telefone só dá ocupado durante o horário de pico; a Agenda IA atende vários chats ao mesmo tempo no WhatsApp, sem deixar ninguém sem resposta.",
+   "pergunta_cliente": "E se muitas pessoas mandarem mensagem ao mesmo tempo?",
+   "criada": "2026-12-06T20:57:30"
+  },
+  {
+   "id": "complicacao_app",
+   "tipo": "objecao",
+   "ideia": "O cliente idoso não quer baixar aplicativo novo para marcar consulta; com a Agenda IA, ele resolve tudo direto no WhatsApp do negócio, sem links externos.",
+   "pergunta_cliente": "Meu cliente vai precisar baixar algum aplicativo?",
+   "criada": "2026-12-06T20:57:30"
+  },
+  {
+   "id": "barbearia_fim_semana",
+   "tipo": "caso_de_uso",
+   "ideia": "Na sexta-feira à tarde o WhatsApp da barbearia trava com dezenas de mensagens e o barbeiro não dá conta; a IA agenda, confirma e reagenda sozinha sem estresse.",
+   "pergunta_cliente": "Como a barbearia consegue organizar o pico de mensagens?",
+   "criada": "2026-12-06T20:57:30"
+  },
+  {
+   "id": "cliente_indeciso",
+   "tipo": "como_funciona",
+   "ideia": "O cliente pergunta os horários disponíveis, demora para escolher e a recepcionista perde a paciência; a IA gerencia a agenda com paciência infinita direto no WhatsApp.",
+   "pergunta_cliente": "A IA mostra os horários livres que eu tenho disponíveis?",
+   "criada": "2026-12-06T20:57:30"
+  },
+  {
+   "id": "instalacao_simples",
+   "tipo": "pergunta_frequente",
+   "ideia": "O prestador de serviço acha que precisa de um programador para configurar o sistema, mas a Agenda IA integra-se facilmente para cuidar de tudo no WhatsApp.",
+   "pergunta_cliente": "É muito difícil configurar essa inteligência artificial?",
+   "criada": "2026-12-06T20:57:30"
+  },
+  {
+   "id": "horario_almoco",
+   "tipo": "caso_de_uso",
+   "ideia": "Enquanto toda a equipe do salão para para almoçar, os clientes continuam mandando mensagens que ficam sem resposta; a IA assume o plantão e faz os agendamentos automáticos.",
+   "pergunta_cliente": "Quem responde os clientes quando estamos almoçando?",
+   "criada": "2026-12-06T20:57:30"
+  },
+  {
+   "id": "clinica_estetica_confusao",
+   "tipo": "antes_depois",
+   "ideia": "Antes a agenda de papel da estética rasurava e causava brigas por horários; hoje os agendamentos automáticos com IA mantêm a organização impecável no WhatsApp.",
+   "pergunta_cliente": "Como acabo com os erros na minha agenda de papel?",
+   "criada": "2026-12-06T20:57:30"
+  },
+  {
+   "id": "mudanca_horario_cliente",
+   "tipo": "dor",
+   "ideia": "O cliente avisa em cima da hora que precisa mudar o horário e gera um buraco na agenda do estúdio; a IA faz o reagendamento automático direto pelo WhatsApp e salva o dia.",
+   "pergunta_cliente": "O cliente consegue mudar o horário sozinho pelo WhatsApp?",
+   "criada": "2026-12-06T20:57:30"
   }
  ]
 }
