@@ -1122,3 +1122,21 @@ STATUS: OK
 - Causa provável: Token do rclone expirado na conta manwha-drive.
 - CONSERTO PROPOSTO: Nenhum (Modo só aviso / falso alarme, pois o controlador e as gerações estão operando normalmente).
 - Estado: NADA A FAZER
+## 20261208_1229 — recap longo: 19 de 19 GPUs sem conta (sem conta livre/verificada); contas verificadas: 7 de 90
+- Motivo / O que achei (trecho de log): anime_health_monitor.log / anime_ocioso.log indicam que o recap longo está pausado porque todas as 19 GPUs estão sem conta livre ou verificada, com um total de 7 contas verificadas de 90.
+- Causa provável: Esgotamento temporário das cotas das contas livres/verificadas disponíveis nas plataformas de geração para o lote atual de recaps longos.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso ativo; aguardar renovação de cota das contas verificadas/livres).
+- Estado: NADA A FAZER
+
+## 20261208_1256 — Substituição de referências ao modelo descontinuado agy/gemini-3.8-flash-high para antigravity/gemini-3-flash
+- Motivo / O que achei: O modelo agy/gemini-3.8-flash-high não existe mais no gateway OmniRoute, gerando falhas e recusas textuais nos arquivos de ajustes e clientes.
+- Causa provável: Descontinuação do alias antigo no gateway de IA.
+- CONSERTO PROPOSTO: Substituir referências restantes a agy/gemini-3.8-flash-high por antigravity/gemini-3-flash em cortes_ajustes.json (claude_client.py e cortes_juri.py já estavam atualizados).
+- O que fez: Atualizou cortes_ajustes.json com backup prévio em D:\video-fila\vigia_backups\20261208_1256\.
+- Estado: RESOLVIDO
+
+## 20261208_1335 — recap longo: alimentador (cliente.py alimentar) analisado e sistema normalizado (PC2 online)
+- Motivo / O que achei (trecho de log): anime_health_monitor.log confirmou que o worker PC2 voltou a responder online em 100.125.7.77:8772 às 12:55; alimentar_pc2.log mostra filas cheias/processamento regular.
+- Causa provável: Conexão transitória ou reinicialização do daemon no PC2, agora restabelecida automaticamente.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso ativo — nenhuma intervenção ou alteração de código realizada; sistema operando normalmente).
+- Estado: NADA A FAZER

@@ -4,21 +4,18 @@
    "email": "emersonjosiel2029@gmail.com",
    "apelido": "emersonjosiel2029",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-08T11:49",
+   "ultimo_uso": "2026-12-08T16:01",
    "erros_seguidos": 0,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 3475,
+    "ok": 3498,
     "erros": 542,
-    "seg_total": 116544.8
+    "seg_total": 116802.8
    },
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
-   "voltou_em": "2026-12-08T09:06",
-   "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true,
-   "espera_min": 14,
-   "sem_cota_ate": "2026-12-08T12:04"
+   "voltou_em": "2026-12-08T12:06",
+   "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "emersonjosiel2030@gmail.com",
@@ -272,13 +269,13 @@
    "email": "murilodoctor192@gmail.com",
    "apelido": "murilodoctor192",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-08T08:47",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-08T14:50",
+   "erros_seguidos": 1,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "volta_exata": false,
    "stats": {
     "ok": 17,
-    "erros": 49,
+    "erros": 50,
     "seg_total": 508.1
    },
    "ultimo_erro": "murilodoctor192: ressincronização pelo cofre falhou (conta deslogada?)",
@@ -291,12 +288,12 @@
    "email": "emersonjosiel1995@gmail.com",
    "apelido": "emersonjosiel1995",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-08T08:48",
-   "erros_seguidos": 2,
+   "ultimo_uso": "2026-12-08T14:50",
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 477,
-    "erros": 244,
+    "erros": 245,
     "seg_total": 15323.8
    },
    "volta_exata": false,
@@ -474,12 +471,12 @@
    "email": "vendeafiliados3@gmail.com",
    "apelido": "vendeafiliados3",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-08T08:48",
-   "erros_seguidos": 2,
+   "ultimo_uso": "2026-12-08T14:51",
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 67,
-    "erros": 151,
+    "erros": 152,
     "seg_total": 2673.4
    },
    "ultimo_erro": "vendeafiliados3: ressincronização pelo cofre falhou (conta deslogada?)",

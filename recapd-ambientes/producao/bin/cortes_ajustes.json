@@ -26,7 +26,7 @@
  "cobertura_legenda": "delogo",
  "legenda_impacto": "lateral",
  "texto_video_modelo": "gemini-4-argon",
- "texto_video_reserva": "agy/gemini-3.8-flash-high",
+ "texto_video_reserva": "antigravity/gemini-3-flash",
  "texto_video_timeout_s": 120,
  "gancho_remotion": "B",
  "gancho_meio": "A",

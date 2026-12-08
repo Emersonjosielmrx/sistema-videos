@@ -82,7 +82,43 @@ def _upload_uguu(video_path):
     return None
 
 
+def _link_inteiro(url, tamanho):
+    """08/12: o catbox devolve o MESMO link para o mesmo arquivo (deduplica) e alguns ficaram com 0 bytes no servidor
+    (o Instagram baixa vazio e dá 'processamento deu erro'). Confere que o link entrega o arquivo inteiro."""
+    import subprocess
+    try:
+        r = subprocess.run(["curl.exe", "-s", "-o", "NUL", "-w", "%{size_download}", "--max-time", "180", url],
+                           capture_output=True, text=True, timeout=200)
+        return int((r.stdout or "0").strip() or 0) >= tamanho * 0.98
+    except Exception:  # noqa: BLE001
+        return False
+
+
 def _upload_catbox(video_path):
+    """Sobe no catbox; se o link vier vazio (deduplicado e perdido no servidor), sobe uma cópia com 16 bytes a mais no
+    fim (o vídeo não muda; o catbox vê arquivo novo e dá link novo)."""
+    import os as _os
+    url = _upload_catbox_1(video_path)
+    if not url or _link_inteiro(url, _os.path.getsize(video_path)):
+        return url
+    print(f"  catbox devolveu link vazio ({url}) — subindo cópia variante")
+    tmp = str(video_path) + ".var.mp4"
+    try:
+        with open(video_path, "rb") as a, open(tmp, "wb") as b:
+            b.write(a.read())
+            b.write(_os.urandom(16))
+        url2 = _upload_catbox_1(tmp)
+        if url2 and _link_inteiro(url2, _os.path.getsize(tmp)):
+            return url2
+        return None
+    finally:
+        try:
+            _os.remove(tmp)
+        except OSError:
+            pass
+
+
+def _upload_catbox_1(video_path):
     """03/12: uguu.se saiu do ar (DNS nao resolve) e o litterbox deu 500 no mp4 a manha toda -> 5 contas da API sem
     postar. catbox.moe (mesmo dono do litterbox, hospedagem sem prazo) entrega video/mp4 direto (testado 03/12 13:20)."""
     import subprocess
@@ -232,7 +268,7 @@ def postar_reel(conta, video_url, caption="", share_to_feed=True, thumb_offset=N
     for _ in range(30):
         time.sleep(5)
         status_resp = graph_get(container_id, {
-            "fields": "status_code",
+            "fields": "status_code,status",
             "access_token": token
         })
         status = status_resp.get("status_code", "")

@@ -1,22 +1,21 @@
-# Vigilância 24 h — 2026-12-08T11:50:57
+# Vigilância 24 h — 2026-12-08T15:50:58
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (19)
+## Alarmes desta volta (18)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
-- tiktok: 5 posts até 11:50, normal ~42
-- instagram: 0 posts até 11:50, normal ~5
-- tiktok: mesmo erro 46x em 6 h
-- tiktok: mesmo erro 41x em 6 h
-- tiktok: mesmo erro 16x em 6 h
+- tiktok: 6 posts até 15:50, normal ~46
+- tiktok: mesmo erro 48x em 6 h
+- tiktok: mesmo erro 44x em 6 h
+- tiktok: mesmo erro 15x em 6 h
 - facebook: mesmo erro 10x em 6 h
 - facebook: mesmo erro 6x em 6 h
 - facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 98 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 96 h (limite 30 h)
-- Longos no YouTube: sem sucesso há 183 h (limite 36 h)
-- Instagram (contas de vídeo): sem sucesso há 15 h (limite 14 h)
+- Carrossel Advance Solar: sem sucesso há 102 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 100 h (limite 30 h)
+- Longos no YouTube: sem sucesso há 187 h (limite 36 h)
+- TikTok: sem sucesso há 12 h (limite 8 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - celulares: nenhum post OK há 3 h+ (7 ok de 19 hoje, 53 na fila)
@@ -145,10 +144,9 @@
 - [consertar] medidor med_saude_solar quebrou (-)
 - [consertar] tiktok: mesmo erro 32x em 6 h (-)
 - [consertar] Facebook Comédia Noturna: 0 Reels hoje (-)
-- [vigia_rodando] instagram: 0 posts até 11:50, normal ~5 (-)
+- [consertar] solares: 2 posts até 12:30, normal ~5 (-)
 
 ## Últimos fechados
-- [falso] [ronda] TAREFAS COM ERRO: PainelExterno (0x1, 06 07:19) — - / -
 - [falso] [ronda] TAREFAS COM ERRO: VigiaFlow (0x1, 06 09:20) — - / -
 - [falso] [ronda] TAREFAS COM ERRO: AbrirAdvance_tmp (0x1, 05 15:06) — - / -
 - [falso] [ronda] TAREFAS COM ERRO: VigiaChats (0x41306, 06 10:10) — - / -
@@ -163,6 +161,7 @@
 - [dona] [ronda] TAREFAS COM ERRO: EngenhariaReversaFila (0x1, 27 15:00) — gemini-4-argon / -
 - [dona] [ronda] asusx: [asusx] !! FORA — gemini-4-argon / -
 - [dona] [ronda] TAREFAS COM ERRO: EngenhariaReversaMedir (0x1, 27 14:56) — gemini-4-argon / -
+- [falso] instagram: 0 posts até 11:50, normal ~5 — - / -
 
 ## Placar dos consertadores
 - **gemini-4-argon**: 112 casos, nota 3% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/24 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/3 (voltou 0), sem-sucesso-longos: 0/2 (voltou 0), sem-sucesso-msenergy: 0/3 (voltou 0), postagem-celulares: 0/9 (voltou 0), ronda-tarefa: 0/43 (voltou 0), ronda-producao-de-video: 0/4 (voltou 0), sem-sucesso-cortes: 0/3 (voltou 0), ronda-asusx: 0/5 (voltou 0), ronda-maquinas: 0/2 (voltou 0), ronda-sti: 0/2 (voltou 0)

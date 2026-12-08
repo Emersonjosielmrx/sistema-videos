@@ -2282,3 +2282,4 @@
 - 2026-12-08 00:12 | propor | terminou | CONSERTO PEDIDO PELA VIGILÂNCIA. PROBLEMA: [ronda] MAQUINAS: !! ssh config diferente da lista unica: asusx: user emerson → [20261208_000206_19af.md](20261208_000206_19af.md)
 - 2026-12-08 00:14 | propor | terminou | CONSERTO PEDIDO PELA VIGILÂNCIA. PROBLEMA: [ronda] TAREFAS COM ERRO: EngenhariaReversaMedir (0x1, 27 14:56) EVIDÊNCIA: A → [20261208_000206_0e05.md](20261208_000206_0e05.md)
 - 2026-12-08 11:51 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): instagram: 0 posts até 11:50, normal ~5 EVIDÊNCIA: ledger/logs de instagram: hoje → [20261208_115057_9122.md](20261208_115057_9122.md)
+- 2026-12-08 12:35 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): solares: 2 posts até 12:30, normal ~5 EVIDÊNCIA: ledger/logs de solares: hoje 2 x → [20261208_123215_5875.md](20261208_123215_5875.md)

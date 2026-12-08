@@ -8968,5 +8968,60 @@
    "clinicalucrativaia": 5.0,
    "codigobilhao3d": 4.0
   }
+ },
+ "veo:aulas_ia_20261208_082033": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "empresariointeligenteia": 8.0,
+   "vendasqueescalam": 7.0,
+   "clinicalucrativaia": 6.0,
+   "leielucro": 6.0,
+   "assistiainvestimentos": 5.0,
+   "codigobilhao3d": 4.0
+  }
+ },
+ "veo:recordes_mundia_20261208_061447": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fatochocante": 9.0,
+   "fiodameada": 5.0,
+   "cenareact": 4.0,
+   "historiasemframes": 3.0,
+   "animenoturno": 2.0,
+   "inovaremanhwabr": 1.0
+  }
+ },
+ "veo:segredos_do_oce_20261208_055058": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fatochocante": 8.0,
+   "fiodameada": 7.0,
+   "historiasemframes": 4.0,
+   "cenareact": 3.0,
+   "animenoturno": 2.0,
+   "inovaremanhwabr": 1.0
+  }
+ },
+ "veo:transformacao_20261208_085949": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fatochocante": 4.0,
+   "fiodameada": 2.0,
+   "animenoturno": 1.0,
+   "cenareact": 1.0,
+   "historiasemframes": 1.0,
+   "inovaremanhwabr": 0.0
+  }
+ },
+ "veo:super_slow_ia_20261208_070228": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fatochocante": 5.0,
+   "codigobilhao3d": 3.0,
+   "empresariointeligenteia": 2.0,
+   "clinicalucrativaia": 1.0,
+   "fiodameada": 1.0,
+   "animenoturno": 0.0
+  }
  }
 }
