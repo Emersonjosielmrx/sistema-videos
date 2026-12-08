@@ -1,26 +1,22 @@
-# Vigilância 24 h — 2026-12-08T04:01:33
+# Vigilância 24 h — 2026-12-08T07:50:59
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (18)
+## Alarmes desta volta (14)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
-- tiktok: 2 posts até 04:00, normal ~20
-- tiktok: mesmo erro 19x em 6 h
-- tiktok: mesmo erro 6x em 6 h
-- tiktok: mesmo erro 5x em 6 h
-- facebook: mesmo erro 10x em 6 h
-- facebook: mesmo erro 6x em 6 h
-- facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 90 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 88 h (limite 30 h)
-- Longos no YouTube: sem sucesso há 175 h (limite 36 h)
-- TikTok: sem sucesso há 13 h (limite 8 h)
+- tiktok: 4 posts até 07:50, normal ~36
+- tiktok: mesmo erro 40x em 6 h
+- tiktok: mesmo erro 18x em 6 h
+- tiktok: mesmo erro 15x em 6 h
+- Carrossel Advance Solar: sem sucesso há 94 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 92 h (limite 30 h)
+- Longos no YouTube: sem sucesso há 179 h (limite 36 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
-- celulares: mesmo erro 5x em 6 h
-- celulares: 7 vídeos esperando conferência da troca da @
-- celulares: 3 celulares fora do adb
+- celulares: mesmo erro 8x em 6 h
+- celulares: 6 vídeos esperando conferência da troca da @
+- celulares: 4 celulares fora do adb
 
 ## Casos abertos (121)
 - [consertar] [ronda] TAREFAS COM ERRO: FacebookPaginas (0x1, 27 19:20) (gemini-4-argon)

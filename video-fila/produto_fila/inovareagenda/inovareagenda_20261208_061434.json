@@ -1,0 +1,129 @@
+{
+ "conta": "inovareagenda",
+ "produto": "agenda_ia",
+ "marca": "Inovare Agenda",
+ "titulo": "Atendimento automatizado e natural no WhatsApp",
+ "legenda": "Atendimento automatizado com tom natural e sem complicação no seu WhatsApp. Saiba mais no link no perfil.\n\n👉 Chame no direct • link no perfil\n\n#agendamentoonline #clinica #salaodebeleza #barbearia #inteligenciaartificial",
+ "roteiro": {
+  "gancho_tela": "Atendimento natural",
+  "pergunta_cliente": "O atendimento no WhatsApp parece um robô chato?",
+  "blocos": [
+   {
+    "rotulo": "O receio",
+    "fala": "Eu achava que ia parecer um robô frio, mas o cliente conversa normalmente e resolve tudo rápido.",
+    "visual": "apresentador",
+    "cenario_en": "a clean and modern Brazilian clinic reception, bright lighting, tidy, professional",
+    "destaques": [
+     "parecer um robô frio",
+     "resolve tudo rápido"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovareagenda_20261208_062121_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "A IA conduz a conversa de forma natural, entende o pedido e agenda direto no WhatsApp.",
+    "visual": "conversa",
+    "prompt_en": "a clean modern Brazilian clinic reception desk, warm light, cinematic",
+    "cenario_en": "",
+    "destaques": [],
+    "conversa": [
+     {
+      "de": "cliente",
+      "texto": "Boa tarde, tem horário para limpeza amanhã às 14h?"
+     },
+     {
+      "de": "empresa",
+      "texto": "Boa tarde! Tenho sim às 14h. Posso confirmar para você?"
+     },
+     {
+      "de": "cliente",
+      "texto": "Por favor, pode sim!"
+     },
+     {
+      "de": "empresa",
+      "texto": "Perfeito, horário marcado com sucesso para amanhã."
+     }
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Hoje meus clientes elogiam a rapidez, sem perder a proximidade e sem nenhum conflito de horário.",
+    "visual": "apresentador",
+    "cenario_en": "a clean and modern Brazilian clinic reception, bright lighting, tidy, professional",
+    "destaques": [
+     "elogiam a rapidez",
+     "sem nenhum conflito"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovareagenda_20261208_062121_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovareagenda_20261208_062121_1.png"
+   }
+  ],
+  "legenda": "Atendimento automatizado com tom natural e sem complicação no seu WhatsApp. Saiba mais no link no perfil.",
+  "titulo": "Atendimento automatizado e natural no WhatsApp",
+  "modelo_roteiro": "antigravity/gemini-3.8-flash-tiered (Argon falhou)",
+  "pauta_id": "medo_robo",
+  "pauta_tipo": "pergunta_frequente",
+  "tempo_roteiro_s": 400,
+  "tentativas_roteiro": 3
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "fatos_desconhecidos",
+ "efeito_transicao": "glitch",
+ "trilha": "Beyond - Patrick Patrikios.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\inovareagenda_20261208_061434\\dono_3.mp4",
+ "duracao_s": 31.41,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-08T06:58:36",
+ "variante": "dono_mesma_foto",
+ "cenas_dono_feitas": [
+  1,
+  3
+ ],
+ "mesma_foto": true,
+ "veo_broll_feitos": [],
+ "veo_extra_feitos": [],
+ "veo_total": 2,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.15,
+   "fala": "O atendimento no WhatsApp parece um robô chato?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.15,
+   "fim": 11.98,
+   "fala": "Eu achava que ia parecer um robô frio, mas o cliente conversa normalmente e resolve tudo rápido.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 11.98,
+   "fim": 19.63,
+   "fala": "A IA conduz a conversa de forma natural, entende o pedido e agenda direto no WhatsApp.",
+   "tipo": "conversa"
+  },
+  {
+   "n": 3,
+   "ini": 19.63,
+   "fim": 27.47,
+   "fala": "Hoje meus clientes elogiam a rapidez, sem perder a proximidade e sem nenhum conflito de horário.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 27.47,
+   "fim": 31.41,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ]
+}

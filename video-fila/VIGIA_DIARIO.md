@@ -1107,3 +1107,13 @@ STATUS: OK
 - Causa provável: Variações momentâneas de rede/proxy e funcionamento normal dos ciclos de alimentador/parceiro.
 - CONSERTO PROPOSTO: Nenhum (Modo Só Aviso ativo — nenhuma intervenção ou alteração de código realizada).
 - Estado: NADA A FAZER
+## 20261208_0556 — recap longo pausado por falta de contas livres/verificadas nas GPUs
+- Motivo / O que achei (trecho de log): anime_health_monitor.log / parceiro_postar_auto.log indicam que o recap longo está pausado devido a 19/19 GPUs sem conta livre ou verificada (total de 7 contas verificadas de 90). Além disso, há avisos de proxy webshare fora e timeout SSH no painel desktop.
+- Causa provável: Esgotamento temporário das cotas das contas livres/verificadas disponíveis nas plataformas de geração para o lote atual de recaps longos, aliado a falhas transitórias de proxy e conectividade SSH.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso ativo; aguardar renovação automática das cotas e ciclos normais das plataformas).
+- Estado: NADA A FAZER
+## 20261208_0715 — recap longo: alimentador operando normalmente com pausas e filas preenchidas
+- Motivo / O que achei (trecho de log): alimentar_pc2.log e encher_pilha.log mostram o alimentador e o PC2 processando Shorts regularmente ("PC2 livre -> PC2 faz o Short... Short PRONTO"), com mensagens ocasionais de "filas cheias — PC2 sem Short pra fazer" e verificação regular de canais parceiros.
+- Causa provável: Ciclo normal de operação, alternando entre períodos de processamento ativo de Shorts e filas cheias.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso ativo — nenhuma intervenção ou alteração de código realizada).
+- Estado: NADA A FAZER
