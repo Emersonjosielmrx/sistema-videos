@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Figurinhas para WhatsApp</title><meta name="theme-color" content="#050507">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>__CSS__
+.pag{max-width:960px;margin:0 auto;padding:34px 18px 80px;position:relative;z-index:1}
+.topo-p{text-align:center;margin-bottom:26px}.topo-p .lg{width:74px;height:74px;border-radius:22px;margin:0 auto 12px;display:grid;place-items:center;font-size:38px;background:linear-gradient(135deg,var(--pri),color-mix(in srgb,var(--pri) 40%,#000));box-shadow:var(--glow)}
+.topo-p h1{font-size:clamp(24px,4vw,34px);font-weight:800;letter-spacing:-.02em}.topo-p p{color:var(--tx2);margin-top:6px}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px}
+.fig{border-radius:18px;aspect-ratio:1;display:grid;place-items:center;border:1px solid var(--borda);background:var(--card);cursor:pointer;transition:transform .15s}
+.fig:hover{transform:scale(1.04) rotate(-1.5deg)}.fig img{width:90%;height:90%;object-fit:contain;filter:drop-shadow(0 6px 12px rgba(0,0,0,.25))}
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0}@media (max-width:760px){.passos{grid-template-columns:1fr}}
+.passos .card{display:flex;gap:12px;align-items:flex-start}.passos .n{width:30px;height:30px;border-radius:50%;background:var(--pri);color:#04130a;font-weight:800;display:grid;place-items:center;flex:none}
+.cta{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:6px 0 22px}
+.rod{text-align:center;color:var(--mu);font-size:12.5px;margin-top:30px}
+</style></head><body>
+<div class="pag" id="app"><div class="esqueleto" style="height:300px"></div></div>
+<script>
+const API = location.origin + '/webhook/fig-api';
+const IMG = id => location.origin + '/webhook/fig-img?id=' + id;
+__BASE__
+tema();
+const cod = new URLSearchParams(location.search).get('c') || '';
+(async () => {
+  const j = await api('pub_pacote', { codigo: cod });
+  if (!j.ok) { $('#app').innerHTML = `<div class="card vazio"><div class="em">🔎</div><b>Pacote não encontrado</b>Confira o link com a loja.</div>`; return; }
+  const P = j.pacote, C = P.conta || {}, figs = P.figurinhas.filter(f => f.ativa && f.status === 'pronta');
+  document.documentElement.style.setProperty('--pri', C.cor || '#22C55E');
+  document.title = P.nome + ' · Figurinhas de ' + C.nome;
+  const zap = C.whatsapp ? 'https://wa.me/' + (C.whatsapp.length <= 11 ? '55' : '') + C.whatsapp : '';
+  $('#app').innerHTML = `<div class="aparece"><div class="topo-p"><div class="lg">😄</div><h1>${esc(P.nome)}</h1><p>Figurinhas de <b>${esc(C.nome)}</b> para usar no WhatsApp · ${figs.length} figurinhas</p></div>
+    <div class="cta"><button class="btn pri gr" id="bz">${ic('baixar')} Baixar o pacote (.zip)</button>${zap ? `<a class="btn gr" href="${zap}" target="_blank" rel="noopener">${ic('whats')} Falar com a loja</a>` : ''}</div>
+    ${P.status === 'gerando' ? '<div class="nota" style="text-align:center;margin-bottom:14px">⏳ Algumas figurinhas ainda estão sendo feitas. Volte em alguns minutos.</div>' : ''}
+    <div class="grade">${figs.map(f => `<a class="fig xadrez" href="${IMG(f.arquivo)}" download="${esc(f.frase)}.webp" title="Baixar só esta"><img src="${IMG(f.arquivo)}" alt="${esc(f.frase)}" loading="lazy"></a>`).join('')}</div>
+    <div class="passos"><div class="card"><div class="n">1</div><div><b>Baixe o pacote</b><div class="mu pq">Toque em "Baixar o pacote" ou numa figurinha para baixar só ela.</div></div></div>
+      <div class="card"><div class="n">2</div><div><b>Abra um app de figurinhas</b><div class="mu pq">Ex.: <i>Sticker Maker</i> ou <i>Sticker.ly</i> (grátis). Crie um pacote e importe os arquivos.</div></div></div>
+      <div class="card"><div class="n">3</div><div><b>Adicione ao WhatsApp</b><div class="mu pq">Toque em "Adicionar ao WhatsApp" e pronto: use nas conversas!</div></div></div></div>
+    <div class="rod">Feito com ❤️ pelo gerador de figurinhas</div></div>`;
+  $('#bz').onclick = () => ocupado($('#bz'), async () => {
+    let k = await api('pub_zip', { codigo: cod });
+    if (k.ok && !k.zip) { await new Promise(r => setTimeout(r, 1500)); k = await api('pub_zip', { codigo: cod }); }
+    if (!k.ok || !k.zip) return aviso(k.erro || 'Tente de novo em instantes.', true);
+    location.href = IMG(k.zip);
+  });
+})();
+</script></body></html>

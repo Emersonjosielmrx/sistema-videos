@@ -1140,3 +1140,13 @@ STATUS: OK
 - Causa provável: Conexão transitória ou reinicialização do daemon no PC2, agora restabelecida automaticamente.
 - CONSERTO PROPOSTO: Nenhum (Modo Só Aviso ativo — nenhuma intervenção ou alteração de código realizada; sistema operando normalmente).
 - Estado: NADA A FAZER
+## 20261208_1718 — Vigia geral recapd-producao: nenhum short novo gerado na ultima hora, mas ciclo de anime processing ativo e processando vídeo longo no PC2 com sucesso recente (fYy-hjql1j4 OK às 17:08)
+- Motivo / O que achei (trecho de log): anime_ocioso_20261208.log mostra download e despacho bem-sucedido pro worker (PC2) com vídeo longo processado e finalizado às 17:08:29. parceiro_postar.log mostra verificações de canais sem falhas sistêmicas críticas além de canais sem vídeos prontos ou pausa por cota/YouTube.
+- Causa provável: Fluxo normal de processamento de vídeos longos/shorts em andamento.
+- CONSERTO PROPOSTO: nenhum
+- Estado: NADA A FAZER
+## 20261208_1835 — parceiro-render: anime_auto.py rodando mas _parceiro_20261208.log sem escrever há ~60 min; recap longo com 19/19 GPUs sem conta livre/verificada (7/90 verificadas)
+- Motivo / O que achei (trecho de log): [2026-12-08 17:35:47] _parceiro_20261208.log estacionado após conferir canais de shorts (Nenhum candidato short disponível). anime_auto / anime_ocioso operando normalmente. Recap longo mantido em espera por falta de contas livres/verificadas nas 19 GPUs (7/90 contas verificadas totais).
+- Causa provável: Pausa transitória na descoberta de novos shorts pelos canais monitorados ou espera natural por novas contas/cotas de GPU.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso ativo — nenhuma intervenção ou alteração de código realizada; aguardar renovação de cota ou novos vídeos nos canais).
+- Estado: NADA A FAZER

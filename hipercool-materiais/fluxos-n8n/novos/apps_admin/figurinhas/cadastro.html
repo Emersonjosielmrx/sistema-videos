@@ -1,0 +1,51 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Figurinhas da sua empresa para WhatsApp · Criar conta</title><meta name="theme-color" content="#050507">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>__CSS__
+:root{--pri:#22C55E}
+.hero{max-width:1100px;margin:0 auto;padding:48px 20px 30px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+@media (max-width:900px){.hero{grid-template-columns:1fr;padding-top:28px}}
+.hero h1{font-size:clamp(30px,5vw,48px);line-height:1.08;font-weight:800;letter-spacing:-.02em}
+.hero h1 span{background:linear-gradient(90deg,#22C55E,#14b8a6,#facc15);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.l{color:var(--tx2);font-size:16.5px;margin:16px 0 22px;max-width:540px}
+.pontos{display:grid;gap:10px}.pontos div{display:flex;gap:10px;align-items:flex-start;color:var(--tx2)}.pontos svg{color:var(--pri);margin-top:2px;flex:none}
+.bolhas{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0}.bolhas span{background:var(--card2);border:1px solid var(--borda);border-radius:999px;padding:7px 12px;font-size:13.5px}
+.cod{font-family:ui-monospace,Consolas,monospace;background:var(--card2);border:1px dashed var(--borda2);border-radius:12px;padding:12px;font-size:18px;font-weight:800;margin:10px 0}
+</style></head><body>
+<div class="hero">
+  <div class="aparece">
+    <h1>Figurinhas de WhatsApp <span>com a cara da sua empresa</span></h1>
+    <p class="l">Mande a sua foto ou a do mascote: a IA cria um pacote com 15 figurinhas prontas para atender os clientes, com fundo transparente e a frase escrita.</p>
+    <div class="pontos">
+      <div>__IC_OK__<span><b>Com você ou com o mascote</b> (foto) — ou descreva e a IA inventa um</span></div>
+      <div>__IC_OK__<span><b>15 frases prontas</b> para o dia a dia: dá para trocar, apagar e criar</span></div>
+      <div>__IC_OK__<span><b>6 estilos</b>: 3D, desenho, anime, aquarela, pixel e realista</span></div>
+      <div>__IC_OK__<span><b>Formato do WhatsApp</b>: WEBP 512×512 transparente com borda branca</span></div>
+      <div>__IC_OK__<span><b>Página para os clientes</b> baixarem o pacote da sua loja</span></div>
+    </div>
+    <div class="bolhas"><span>🙏 Obrigado pela preferência!</span><span>🛵 Seu pedido saiu!</span><span>💸 Aceitamos Pix</span><span>☀️ Bom dia!</span><span>📣 Promoção!</span></div>
+  </div>
+  <div class="card vidro aparece" id="caixa">
+    <h3 style="font-size:19px">Crie a sua conta</h3><div class="sub">Grátis para testar.</div>
+    <label>Nome da empresa</label><input id="nome" maxlength="60" placeholder="ex.: Padaria Pão Quente">
+    <label>Ramo</label><input id="ramo" maxlength="80" placeholder="ex.: padaria, barbearia, pet shop">
+    <label>Seu nome</label><input id="resp" maxlength="40">
+    <label>WhatsApp da empresa</label><input id="zap" inputmode="tel" placeholder="(11) 99999-9999">
+    <label>Crie uma senha</label><input id="senha" type="password" placeholder="mínimo 6 caracteres">
+    <button class="btn pri gr bl" style="margin-top:16px" id="criar">Criar conta</button>
+    <p class="mu pq" style="margin-top:12px;text-align:center">Já tem conta? <a href="fig-painel">Entrar</a></p>
+  </div>
+</div>
+<script>
+const API = location.origin + '/webhook/fig-api';
+__BASE__
+tema();
+$('#criar').onclick = () => ocupado($('#criar'), async () => {
+  const j = await api('cadastro', { nome: $('#nome').value, ramo: $('#ramo').value, responsavel: $('#resp').value, whatsapp: $('#zap').value, senha: $('#senha').value });
+  if (!j.ok) return aviso(j.erro, true);
+  guarda.gravar('fig_conta', j.conta);
+  $('#caixa').innerHTML = `<div style="text-align:center" class="aparece"><div style="font-size:52px">🎉</div><h3 style="justify-content:center;font-size:20px">Conta criada!</h3>
+    <p class="mu">Código da sua conta (use para entrar):</p><div class="cod">${esc(j.conta)}</div><p class="mu pq">Usuário: <b>dono</b></p>
+    <a class="btn pri gr bl" style="margin-top:14px" href="${location.origin}/webhook/fig-painel?c=${encodeURIComponent(j.conta)}">Criar o primeiro pacote</a></div>`;
+});
+</script></body></html>

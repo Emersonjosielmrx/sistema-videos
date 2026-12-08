@@ -1,0 +1,119 @@
+{
+ "conta": "inovareagenda",
+ "produto": "agenda_ia",
+ "marca": "Inovare Agenda",
+ "titulo": "Confirmação automática de horários no WhatsApp",
+ "legenda": "Chega de pausar o atendimento para confirmar e remarcar horários manualmente no WhatsApp.\nA Agenda IA agenda, confirma e reagenda sozinha 24 horas por dia, sem conflito e sem duplo agendamento. 📅\nSaiba mais pelo link no perfil.\n\n👉 Chame no direct • link no perfil\n\n#agendamentoonline #clinica #salaodebeleza #barbearia #inteligenciaartificial",
+ "roteiro": {
+  "gancho_tela": "Confirmação automática no WhatsApp",
+  "pergunta_cliente": "Cansado de perder tempo confirmando horários no WhatsApp?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Antes, eu parava o atendimento o dia todo só para confirmar e remarcar horários no WhatsApp.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "standing at a tidy, well lit reception counter of a modern Brazilian barbershop",
+    "real_tema": "trabalho manual na confirmação de horários",
+    "destaques": [
+     "parava o atendimento",
+     "confirmar e remarcar"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovareagenda_20261208_182233_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "Na conversa do WhatsApp, a Agenda IA confirma o horário, agenda e reagenda sozinha, sem gerar duplo agendamento.",
+    "visual": "veo",
+    "prompt_en": "a tidy, well lit modern Brazilian barbershop reception desk, warm natural light, commercial photography, barber seen from the side attending a client in the background, no readable text or screens, cinematic",
+    "cenario_en": "",
+    "real_tema": "agendamento, confirmação e reagendamento autônomo no WhatsApp",
+    "destaques": [
+     "confirma o horário",
+     "reagenda sozinha"
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Hoje eu foco no meu cliente enquanto a agenda funciona vinte e quatro horas, sem nenhum conflito.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "standing at a tidy, well lit reception counter of a modern Brazilian barbershop",
+    "real_tema": "foco no cliente e agenda organizada 24h",
+    "destaques": [
+     "foco no meu cliente",
+     "sem nenhum conflito"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovareagenda_20261208_182233_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovareagenda_20261208_182233_1.png"
+   }
+  ],
+  "legenda": "Chega de pausar o atendimento para confirmar e remarcar horários manualmente no WhatsApp.\nA Agenda IA agenda, confirma e reagenda sozinha 24 horas por dia, sem conflito e sem duplo agendamento. 📅\nSaiba mais pelo link no perfil.",
+  "titulo": "Confirmação automática de horários no WhatsApp",
+  "modelo_roteiro": "gemini-4-argon",
+  "pauta_id": "passo_confirmacao_ia",
+  "pauta_tipo": "como_funciona",
+  "tempo_roteiro_s": 167,
+  "tentativas_roteiro": 3
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "moana",
+ "efeito_transicao": "glitch",
+ "trilha": "Beyond - Patrick Patrikios.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\inovareagenda_20261208_181946\\dono_3.mp4",
+ "duracao_s": 32.34,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-08T19:25:33",
+ "variante": "dono_abre_fecha_veo_meio",
+ "cenas_dono_feitas": [
+  1,
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [],
+ "veo_extra_feitos": [],
+ "veo_total": 2,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.63,
+   "fala": "Cansado de perder tempo confirmando horários no WhatsApp?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.63,
+   "fim": 11.85,
+   "fala": "Antes, eu parava o atendimento o dia todo só para confirmar e remarcar horários no WhatsApp.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 11.85,
+   "fim": 20.99,
+   "fala": "Na conversa do WhatsApp, a Agenda IA confirma o horário, agenda e reagenda sozinha, sem gerar duplo agendamento.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 3,
+   "ini": 20.99,
+   "fim": 28.4,
+   "fala": "Hoje eu foco no meu cliente enquanto a agenda funciona vinte e quatro horas, sem nenhum conflito.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 28.4,
+   "fim": 32.34,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ]
+}

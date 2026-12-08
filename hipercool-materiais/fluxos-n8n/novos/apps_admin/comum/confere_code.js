@@ -2,7 +2,8 @@
 const j = require(require('path').resolve(process.argv[2]));
 let erros = 0;
 for (const n of j.nodes.filter(n => n.type.endsWith('.code'))) {
-  try { new Function('$input', '$', '$json', '$items', n.parameters.jsCode); console.log('ok  ', n.name); }
+  // o n8n roda o Code dentro de uma função async (pode usar await e this.helpers)
+  try { const AF = Object.getPrototypeOf(async function () {}).constructor; new AF('$input', '$', '$json', '$items', n.parameters.jsCode); console.log('ok  ', n.name); }
   catch (e) { erros++; console.log('ERRO', n.name, e.message); }
 }
 for (const n of j.nodes.filter(n => !n.type.endsWith('respondToWebhook') || !/<html/i.test(JSON.stringify(n.parameters)))) {

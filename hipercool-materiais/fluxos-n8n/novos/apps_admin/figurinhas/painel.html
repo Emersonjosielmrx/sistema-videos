@@ -1,0 +1,170 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Figurinhas · Painel</title><meta name="robots" content="noindex"><meta name="theme-color" content="#050507">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>__CSS__
+.xadrez{background-color:#e9edf2;background-image:linear-gradient(45deg,#d5dbe3 25%,transparent 25%,transparent 75%,#d5dbe3 75%),linear-gradient(45deg,#d5dbe3 25%,transparent 25%,transparent 75%,#d5dbe3 75%);background-size:18px 18px;background-position:0 0,9px 9px}
+[data-theme="dark"] .xadrez,:root:not([data-theme="light"]) .xadrez{background-color:#1b2029;background-image:linear-gradient(45deg,#232a35 25%,transparent 25%,transparent 75%,#232a35 75%),linear-gradient(45deg,#232a35 25%,transparent 25%,transparent 75%,#232a35 75%)}
+.pacotes{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.pac{cursor:pointer;transition:transform .15s,border-color .15s;padding:0;overflow:hidden}.pac:hover{transform:translateY(-2px);border-color:var(--pri)}
+.pac .capa{aspect-ratio:1.35;display:grid;place-items:center;font-size:54px}.pac .capa img{width:62%;height:auto;filter:drop-shadow(0 6px 14px rgba(0,0,0,.25))}
+.pac .rod{padding:12px 14px}.pac .rod b{display:block;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.fig{border:1px solid var(--borda);border-radius:16px;overflow:hidden;background:var(--card);position:relative}
+.fig .im{aspect-ratio:1;display:grid;place-items:center;position:relative}.fig .im img{width:92%;height:92%;object-fit:contain}
+.fig .im .st{position:absolute;inset:0;display:grid;place-items:center;text-align:center;font-size:12.5px;color:var(--mu);padding:10px;gap:6px;align-content:center}
+.fig .pe{display:flex;align-items:center;gap:6px;padding:8px 10px;border-top:1px solid var(--borda);font-size:12.5px}
+.fig .pe span{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:650}
+.fig.off .im{opacity:.35}.fig .em{font-size:16px}
+.passo{display:flex;gap:12px;align-items:flex-start;margin-bottom:6px}.passo .n{width:28px;height:28px;border-radius:50%;background:var(--pri);color:#04130a;font-weight:800;display:grid;place-items:center;flex:none}
+.escolhas{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.esc{border:2px solid var(--borda);border-radius:16px;padding:14px;cursor:pointer;background:var(--card2);text-align:center;transition:.15s}
+.esc.on{border-color:var(--pri);background:color-mix(in srgb,var(--pri) 12%,var(--card2))}.esc .e{font-size:30px}.esc b{display:block;margin-top:4px}.esc small{color:var(--mu);font-size:12px}
+.foto{width:120px;height:120px;border-radius:18px;border:2px dashed var(--borda2);display:grid;place-items:center;cursor:pointer;overflow:hidden;background:var(--card2);flex:none}
+.foto img{width:100%;height:100%;object-fit:cover}
+.fr{display:grid;grid-template-columns:44px minmax(0,1fr) minmax(0,1.3fr) 34px;gap:8px;align-items:center;margin-bottom:8px}
+.fr input{margin:0}@media (max-width:700px){.fr{grid-template-columns:44px minmax(0,1fr) 34px}.fr .ac{display:none}}
+.prog{display:flex;gap:12px;align-items:center;padding:14px 16px;border-radius:16px;background:color-mix(in srgb,var(--pri) 10%,var(--card2));border:1px solid color-mix(in srgb,var(--pri) 35%,transparent);margin-bottom:14px}
+</style></head><body>
+<div id="app"></div>
+<script>
+const API = location.origin + '/webhook/fig-api';
+const IMG = id => location.origin + '/webhook/fig-img?id=' + id;
+const PUB = c => location.origin + '/webhook/fig-ver?c=' + c;
+__BASE__
+tema();
+const ESTILOS = [['3d', '🧸', '3D fofo'], ['cartoon', '🖍️', 'Desenho'], ['anime', '🌸', 'Anime'], ['aquarela', '🎨', 'Aquarela'], ['pixel', '👾', 'Pixel'], ['realista', '📷', 'Realista']];
+const PERS = [['dono', '🧑', 'Eu (o dono)', 'envie uma foto sua'], ['mascote', '🐻', 'O mascote', 'envie a imagem dele'], ['descricao', '✍️', 'Inventar um', 'descreva e a IA cria']];
+const ST = { rascunho: ['📝 Rascunho', ''], gerando: ['⏳ Gerando', 'av'], pronto: ['✅ Pronto', 'ok'], erro: ['⚠️ Com erro', 'er'] };
+let EU = null, TIMER = null;
+const params = new URLSearchParams(location.search);
+window.TOKEN = guarda.ler('fig_token');
+function sair(silencioso) { if (!silencioso) api('sair'); guarda.gravar('fig_token', null); window.TOKEN = ''; clearInterval(TIMER); entrar(); }
+function entrar(msg) {
+  telaEntrar({ titulo: 'Figurinhas', emoji: '😄', erro: msg,
+    campos: `<label>Código da conta</label><input id="ct" value="${esc(params.get('c') || guarda.ler('fig_conta') || '')}" autocapitalize="off">
+      <label>Usuário</label><input id="lg" value="dono" autocapitalize="off"><label>Senha</label><input id="sn" type="password">`,
+    rodape: `Ainda não tem conta? <a href="${location.origin}/webhook/fig-criar">Crie grátis</a>`,
+    aoEntrar: async () => { const j = await api('login', { conta: $('#ct').value.trim(), login: $('#lg').value.trim(), senha: $('#sn').value });
+      if (!j.ok) return aviso(j.erro, true); window.TOKEN = j.token; guarda.gravar('fig_token', j.token); guarda.gravar('fig_conta', $('#ct').value.trim().toLowerCase()); iniciar(); } });
+}
+async function iniciar() {
+  if (!window.TOKEN) return entrar();
+  const j = await api('eu'); if (!j.ok) return entrar(j.sair ? '' : j.erro);
+  EU = j; const C = j.conta;
+  document.documentElement.style.setProperty('--pri', C.cor || '#22C55E');
+  casca({ marca: C.nome, sub: 'Figurinhas', abas: [{ id: 'pacotes', nome: 'Meus pacotes', icone: 'sorriso' }, { id: 'novo', nome: 'Novo pacote', icone: 'mais' },
+    { id: 'config', nome: 'Minha empresa', icone: 'config', grupo: 'Ajustes' }], usuario: j.usuario.nome, papel: 'Dono', aoAbrir: abrir });
+  const h = location.hash.slice(1).split(':');
+  abrir(h[0] === 'pacote' && h[1] ? 'pacote' : (['pacotes', 'novo', 'config'].includes(h[0]) ? h[0] : 'pacotes'), h[1]);
+}
+function abrir(aba, arg) { clearInterval(TIMER); ({ pacotes: telaPacotes, novo: () => telaEditar(null), config: telaConfig, pacote: () => telaPacote(arg) })[aba](); }
+
+async function telaPacotes() {
+  marcaAba('pacotes', 'Meus pacotes', `<button class="btn pri" onclick="abrir('novo')">${ic('mais')}<span>Novo pacote</span></button>`);
+  $('#tela').innerHTML = '<div class="pacotes">' + '<div class="card esqueleto" style="height:230px"></div>'.repeat(3) + '</div>';
+  const j = await chama('pacotes'); if (!j) return;
+  if (!j.pacotes.length) { $('#tela').innerHTML = `<div class="card vazio aparece"><div class="em">😄</div><b>Nenhum pacote ainda</b>Crie o primeiro: escolha o personagem, o estilo e as frases.<br><br>
+    <button class="btn pri gr" onclick="abrir('novo')">${ic('mais')} Criar pacote</button></div>`; return; }
+  $('#tela').innerHTML = `<div class="pacotes aparece">${j.pacotes.map(p => `<div class="card pac" onclick="abrir('pacote','${p.codigo}')">
+    <div class="capa xadrez">${p.capa ? `<img src="${IMG(p.capa)}" alt="">` : (p.status === 'gerando' ? '<span class="girando" style="width:34px;height:34px"></span>' : '😄')}</div>
+    <div class="rod"><b>${esc(p.nome)}</b><div class="linha" style="margin-top:6px"><span class="selo ${ST[p.status][1]}">${ST[p.status][0]}</span><span class="mu pq">${p.prontas}/${p.total} prontas</span></div></div></div>`).join('')}</div>`;
+  if (j.pacotes.some(p => p.status === 'gerando')) TIMER = setInterval(async () => { const k = await api('pacotes'); if (k.ok && !k.pacotes.some(p => p.status === 'gerando')) telaPacotes(); }, 15000);
+}
+
+async function telaPacote(cod) {
+  marcaAba('pacotes', 'Pacote'); location.hash = 'pacote:' + cod;
+  const j = await chama('pacote_ver', { codigo: cod }); if (!j) return abrir('pacotes');
+  const P = j.pacote, figs = P.figurinhas, ger = figs.filter(f => f.status === 'gerando').length;
+  $('#titulo').textContent = P.nome;
+  $('#acoes-topo').innerHTML = `<button class="btn" onclick="telaEditar('${cod}')">${ic('lapis')}<span>Editar</span></button>
+    <button class="btn" onclick="copiar('${PUB(cod)}','Link da página copiado!')">${ic('link')}<span>Link para clientes</span></button>
+    <button class="btn pri" id="bz">${ic('baixar')}<span>Baixar pacote</span></button>`;
+  const falta = figs.filter(f => f.ativa && f.status !== 'pronta' && f.status !== 'gerando').length;
+  $('#tela').innerHTML = `<div class="aparece">
+    ${ger ? `<div class="prog"><span class="girando"></span><div class="esp"><b>Gerando ${ger} figurinha(s)…</b><div class="mu pq">Sai 1 por minuto. Pode fechar esta página: elas continuam saindo.</div>
+      <div class="barra-prog" style="margin-top:8px"><i style="width:${Math.round(100 * P.prontas / Math.max(1, P.total))}%"></i></div></div><b class="num">${P.prontas}/${P.total}</b></div>` : ''}
+    ${!ger && falta ? `<div class="prog"><div class="esp"><b>${falta} figurinha(s) para gerar</b><div class="mu pq">As que já estão prontas não são refeitas.</div></div><button class="btn pri" id="bg">${ic('varinha')} Gerar agora</button></div>` : ''}
+    <div class="grade">${figs.map(f => `<div class="fig${f.ativa ? '' : ' off'}">
+      <div class="im xadrez">${f.status === 'pronta' && f.arquivo ? `<img src="${IMG(f.arquivo)}" alt="${esc(f.frase)}" loading="lazy">` :
+        `<div class="st">${f.status === 'gerando' ? '<span class="girando"></span>na fila' : f.status === 'erro' ? '⚠️<br>' + esc(f.erro || 'não saiu') : '⏳ ainda não gerada'}</div>`}</div>
+      <div class="pe"><span class="em">${esc(f.emoji)}</span><span title="${esc(f.frase)}">${esc(f.frase)}</span>
+        <label class="chave" title="Entra no pacote"><input type="checkbox" ${f.ativa ? 'checked' : ''} data-at="${f.id}"><span></span></label>
+        <button class="btn fant ic" title="Refazer esta" data-rf="${f.id}" ${f.status === 'gerando' ? 'disabled' : ''}>${ic('varinha')}</button></div></div>`).join('')}</div>
+    <p class="mu pq" style="margin-top:16px">💡 <b>Como pôr no WhatsApp:</b> baixe o pacote (.zip), abra um app de figurinhas (ex.: <i>Sticker Maker</i>), crie um pacote e importe os arquivos. Ou mande o link da página para os clientes.</p></div>`;
+  $('#bz').onclick = () => ocupado($('#bz'), async () => { const k = await chama('pacote_zip', { codigo: cod }); if (k && k.ok) { aviso('Pacote pronto!'); location.href = IMG(k.zip); } });
+  if ($('#bg')) $('#bg').onclick = () => ocupado($('#bg'), async () => { if (await chama('pacote_gerar', { codigo: cod }, 'Na fila! Sai 1 por minuto.')) telaPacote(cod); });
+  $$('[data-at]').forEach(c => c.onchange = async () => { await chama('figurinha_ativa', { id: +c.dataset.at, ativa: c.checked }); c.closest('.fig').classList.toggle('off', !c.checked); });
+  $$('[data-rf]').forEach(b => b.onclick = () => refazer(cod, figs.find(f => f.id === +b.dataset.rf)));
+  if (ger) TIMER = setInterval(async () => { const k = await api('pacote_ver', { codigo: cod }); if (k.ok && (k.pacote.prontas !== P.prontas || !k.pacote.figurinhas.some(f => f.status === 'gerando'))) { clearInterval(TIMER); telaPacote(cod); } }, 12000);
+}
+function refazer(cod, f) {
+  const m = modal(`<h3>${ic('varinha')} Refazer figurinha</h3><p class="mu">Mude a frase ou o que o personagem faz (em inglês funciona melhor, mas português também vai).</p>
+    <label>Frase</label><input id="rf-fr" maxlength="40" value="${esc(f.frase)}"><label>O que ele está fazendo</label><textarea id="rf-ac" maxlength="200">${esc(f.acao)}</textarea>
+    <div class="acoes"><button class="btn" data-fechar>Cancelar</button><button class="btn pri" id="rf-ok">Refazer</button></div>`);
+  $('#rf-ok', m).onclick = () => ocupado($('#rf-ok', m), async () => { if (await chama('figurinha_refazer', { codigo: cod, id: f.id, frase: $('#rf-fr', m).value, acao: $('#rf-ac', m).value }, 'Na fila!')) { m.fechar(); telaPacote(cod); } });
+}
+
+let ED = null;
+async function telaEditar(cod) {
+  clearInterval(TIMER);
+  marcaAba(cod ? 'pacotes' : 'novo', cod ? 'Editar pacote' : 'Novo pacote');
+  ED = { codigo: cod, nome: '', personagem: 'dono', descricao: '', referencia: '', estilo: '3d', com_frase: true, borda: true, frases: EU.frases.map(x => ({ ...x })) };
+  if (cod) { const j = await chama('pacote_ver', { codigo: cod }); if (!j) return; const P = j.pacote;
+    Object.assign(ED, { nome: P.nome, personagem: P.personagem, descricao: P.descricao, referencia: P.referencia || '', estilo: P.estilo, com_frase: P.com_frase, borda: P.borda,
+      frases: P.figurinhas.map(f => ({ frase: f.frase, acao: f.acao, emoji: f.emoji })), antes: { personagem: P.personagem, referencia: P.referencia || '', estilo: P.estilo, descricao: P.descricao, com_frase: P.com_frase, borda: P.borda } }); }
+  desenhaEditar();
+}
+function desenhaEditar() {
+  const pers = PERS.find(p => p[0] === ED.personagem);
+  $('#tela').innerHTML = `<div class="aparece" style="max-width:900px">
+    <div class="card"><div class="passo"><div class="n">1</div><div class="esp"><h3>Nome do pacote</h3><input id="e-nome" maxlength="60" value="${esc(ED.nome)}" placeholder="ex.: Atendimento ${esc(EU.conta.nome)}"></div></div></div>
+    <div class="card" style="margin-top:14px"><div class="passo"><div class="n">2</div><div class="esp"><h3>Quem aparece nas figurinhas?</h3>
+      <div class="escolhas">${PERS.map(p => `<div class="esc${p[0] === ED.personagem ? ' on' : ''}" data-ps="${p[0]}"><div class="e">${p[1]}</div><b>${p[2]}</b><small>${p[3]}</small></div>`).join('')}</div>
+      <div class="linha" style="margin-top:14px;align-items:flex-start">
+        ${ED.personagem !== 'descricao' ? `<label class="foto" for="e-foto">${ED.referencia ? `<img src="${IMG(ED.referencia)}">` : `<span class="mu pq" style="text-align:center">${ic('imagem')}<br>Enviar foto</span>`}</label><input type="file" id="e-foto" accept="image/*" hidden>` : ''}
+        <div class="esp"><label style="margin-top:0">${ED.personagem === 'descricao' ? 'Como é o mascote?' : 'Detalhes (opcional)'}</label>
+          <textarea id="e-desc" maxlength="600" placeholder="${ED.personagem === 'descricao' ? 'ex.: um pãozinho fofo com chapéu de chef e avental verde' : ED.personagem === 'dono' ? 'ex.: use avental azul da loja, óculos' : 'ex.: o urso tem cachecol vermelho'}">${esc(ED.descricao)}</textarea>
+          <p class="mu pq">${ED.personagem === 'dono' ? '📸 Foto de frente, rosto bem iluminado. A IA faz uma versão desenhada parecida com você.' : ED.personagem === 'mascote' ? '🐻 Imagem do mascote em fundo simples.' : '✨ Quanto mais detalhes (cores, roupa, acessórios), melhor.'}</p></div></div></div></div></div>
+    <div class="card" style="margin-top:14px"><div class="passo"><div class="n">3</div><div class="esp"><h3>Estilo</h3>
+      <div class="escolhas">${ESTILOS.map(e => `<div class="esc${e[0] === ED.estilo ? ' on' : ''}" data-es="${e[0]}"><div class="e">${e[1]}</div><b>${e[2]}</b></div>`).join('')}</div>
+      <div class="linha" style="margin-top:14px"><label class="chave"><input type="checkbox" id="e-cf" ${ED.com_frase ? 'checked' : ''}><span></span></label><span>Escrever a frase na figurinha</span>
+        <span style="width:20px"></span><label class="chave"><input type="checkbox" id="e-bd" ${ED.borda ? 'checked' : ''}><span></span></label><span>Borda branca</span></div></div></div></div>
+    <div class="card" style="margin-top:14px"><div class="passo"><div class="n">4</div><div class="esp"><h3>Frases <span class="selo">${ED.frases.length}/30</span></h3>
+      <div class="sub">Emoji · frase (aparece escrita) · o que o personagem faz</div>
+      <div id="e-frs">${ED.frases.map((f, i) => `<div class="fr"><input value="${esc(f.emoji)}" maxlength="8" data-i="${i}" data-k="emoji" style="text-align:center">
+        <input value="${esc(f.frase)}" maxlength="40" data-i="${i}" data-k="frase" placeholder="Frase"><input class="ac" value="${esc(f.acao)}" maxlength="200" data-i="${i}" data-k="acao" placeholder="ex.: waving happily">
+        <button class="btn fant ic" data-rm="${i}" title="Tirar">${ic('x')}</button></div>`).join('')}</div>
+      <div class="linha"><button class="btn" id="e-add">${ic('mais')} Frase</button><button class="btn fant" id="e-pad">Voltar às 15 padrão</button></div></div></div></div>
+    <div class="linha" style="margin-top:18px;justify-content:flex-end"><button class="btn" id="e-salva">Só salvar</button><button class="btn pri gr" id="e-gera">${ic('varinha')} Salvar e gerar</button></div></div>`;
+  const lerCampos = () => { ED.nome = $('#e-nome').value; ED.descricao = $('#e-desc').value; ED.com_frase = $('#e-cf').checked; ED.borda = $('#e-bd').checked;
+    $$('#e-frs [data-i]').forEach(x => ED.frases[+x.dataset.i][x.dataset.k] = x.value); };
+  $$('[data-ps]').forEach(x => x.onclick = () => { lerCampos(); ED.personagem = x.dataset.ps; desenhaEditar(); });
+  $$('[data-es]').forEach(x => x.onclick = () => { lerCampos(); ED.estilo = x.dataset.es; desenhaEditar(); });
+  $$('[data-rm]').forEach(x => x.onclick = () => { lerCampos(); ED.frases.splice(+x.dataset.rm, 1); desenhaEditar(); });
+  $('#e-add').onclick = () => { lerCampos(); if (ED.frases.length >= 30) return aviso('O WhatsApp aceita até 30 por pacote.', true); ED.frases.push({ emoji: '😀', frase: '', acao: '' }); desenhaEditar(); };
+  $('#e-pad').onclick = () => { lerCampos(); ED.frases = EU.frases.map(x => ({ ...x })); desenhaEditar(); };
+  if ($('#e-foto')) $('#e-foto').onchange = async e => { const a = e.target.files[0]; if (!a) return; lerCampos();
+    try { const b64 = await reduzFoto(a, 1024, 0.88); const j = await chama('foto_salvar', { b64 }); if (j) { ED.referencia = j.id; desenhaEditar(); } } catch (er) { aviso(er.message, true); } };
+  const salvar = async gerar => { lerCampos();
+    const A = ED.antes, mudou = A && (A.personagem !== ED.personagem || A.referencia !== ED.referencia || A.estilo !== ED.estilo || A.descricao !== ED.descricao || A.com_frase !== ED.com_frase || A.borda !== ED.borda);
+    if (mudou && !(await confirma('Você mudou o personagem ou o estilo. Refazer todas as figurinhas?', 'Refazer todas'))) return;
+    const j = await chama('pacote_salvar', { codigo: ED.codigo || '', nome: ED.nome, personagem: ED.personagem, descricao: ED.descricao, referencia: ED.referencia, estilo: ED.estilo,
+      com_frase: ED.com_frase, borda: ED.borda, refazer: !!mudou, frases: ED.frases.filter(f => f.frase.trim()) });
+    if (!j) return;
+    if (gerar) { const g = await api('pacote_gerar', { codigo: j.codigo }); aviso(g.ok ? 'Na fila! Sai 1 figurinha por minuto.' : g.erro, !g.ok); } else aviso('Salvo!');
+    abrir('pacote', j.codigo); };
+  $('#e-salva').onclick = () => ocupado($('#e-salva'), () => salvar(false));
+  $('#e-gera').onclick = () => ocupado($('#e-gera'), () => salvar(true));
+}
+
+function telaConfig() {
+  marcaAba('config', 'Minha empresa'); const C = EU.conta;
+  $('#tela').innerHTML = `<div class="card aparece" style="max-width:620px"><label style="margin-top:0">Nome da empresa</label><input id="c-nome" value="${esc(C.nome)}" maxlength="60">
+    <label>Ramo</label><input id="c-ramo" value="${esc(C.ramo)}" maxlength="80"><label>WhatsApp</label><input id="c-zap" value="${esc(C.whatsapp)}" inputmode="tel">
+    <label>Cor da marca (contorno da frase e do painel)</label><input id="c-cor" type="color" value="${esc(C.cor)}" style="height:46px">
+    <p class="mu pq" style="margin-top:10px">Código da conta: <b>${esc(C.slug)}</b></p>
+    <div class="linha" style="justify-content:flex-end;margin-top:16px"><button class="btn pri" id="c-ok">Salvar</button></div></div>`;
+  $('#c-ok').onclick = () => ocupado($('#c-ok'), async () => { if (await chama('config_salvar', { nome: $('#c-nome').value, ramo: $('#c-ramo').value, whatsapp: $('#c-zap').value, cor: $('#c-cor').value }, 'Salvo!')) iniciar(); });
+}
+iniciar();
+</script></body></html>

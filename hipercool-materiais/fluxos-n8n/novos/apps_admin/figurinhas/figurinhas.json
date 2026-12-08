@@ -1,0 +1,1524 @@
+{
+ "name": "😄 Figurinhas para WhatsApp · pacote com o dono ou o mascote, frases prontas, fundo transparente e download",
+ "nodes": [
+  {
+   "parameters": {
+    "content": "## 😄 FIGURINHAS PARA WHATSAPP — comece aqui\nO dono cria um **pacote de figurinhas** com ele mesmo ou com o mascote da empresa: \"Obrigado pela preferência!\", \"Bom dia!\", \"Seu pedido saiu!\"... (15 prontas, dá para trocar).\n\n**Links:** 🆕 `/webhook/fig-criar` · 🔐 `/webhook/fig-painel` · 🌐 página pública para os clientes baixarem: `/webhook/fig-ver?c=<código>`\n\n**Como sai cada figurinha:** 🤖 (se mandou foto) a IA descreve o personagem → ⏰ a cada minuto pega **1** da fila → 🎨 o gerador de imagem desenha → 🧩 tira o fundo, põe a **borda branca** e centraliza em 512×512 → 🖌️ escreve a frase → WEBP transparente (o formato do WhatsApp) → 🐘 guarda no banco.\n1 por minuto porque o gerador grátis aceita 1 imagem a cada 45 s. Falhou? tenta de novo até 3 vezes com outra semente.\n\n**Pacote:** botão \"Baixar pacote\" → .zip com os WEBP + ícone 96×96. No celular: app *Sticker Maker* (ou similar) → importar.\n\n**Legenda:** 🔔 gatilho · 📤 resposta · 🐘 banco · 🔀 decisão · 🤖 IA · 🎨 gerador de imagem · 🧩 código · 🖌️ edita a imagem · ⏰ agendado",
+    "height": 700,
+    "width": 780,
+    "color": 6
+   },
+   "id": "974712f4-bca5-53da-b016-e40d97d05eed",
+   "name": "Nota 1",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    -1300,
+    -700
+   ]
+  },
+  {
+   "parameters": {
+    "content": "## 1️⃣ PÁGINAS 📄\nCriar conta, painel e página pública do pacote.",
+    "height": 700,
+    "width": 560,
+    "color": 7
+   },
+   "id": "07ebe7db-8e75-51c2-bf28-2ad6e1a54506",
+   "name": "Nota 2",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    -460,
+    -700
+   ]
+  },
+  {
+   "parameters": {
+    "content": "## 2️⃣ API 🔌\n🐘 **fig_api(jsonb)**: login, pacotes, frases, foto, gerar, refazer, pacote .zip.\nAs funções `fig_int_*` só o fluxo chama.",
+    "height": 700,
+    "width": 1500,
+    "color": 4
+   },
+   "id": "dfd3360f-4035-5cf1-b989-3dc1fcb5fa1f",
+   "name": "Nota 3",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    160,
+    -700
+   ]
+  },
+  {
+   "parameters": {
+    "content": "## 3️⃣ ⏰ FÁBRICA (1 figurinha por minuto)\n🐘 pega a próxima → 🎨 desenha → 🖌️ vira PNG → 🧩 recorta + borda → 🖌️ frase + WEBP → 🐘 guarda.",
+    "height": 520,
+    "width": 2400,
+    "color": 5
+   },
+   "id": "54d77aad-2069-504c-bb3a-b2aa9a8e05a7",
+   "name": "Nota 4",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    -460,
+    60
+   ]
+  },
+  {
+   "parameters": {
+    "content": "## 🖼️ IMAGENS\n`/webhook/fig-img?id=...` entrega as figurinhas, ícones, fotos e o .zip guardados no banco.",
+    "height": 300,
+    "width": 1100,
+    "color": 3
+   },
+   "id": "9184b3b2-2f2d-5e81-967d-e4bc690d8f08",
+   "name": "Nota 5",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    -460,
+    640
+   ]
+  },
+  {
+   "parameters": {
+    "path": "fig-criar",
+    "responseMode": "responseNode",
+    "options": {}
+   },
+   "id": "f5f94ef4-1fc8-535f-a5a9-4c3c48b87cb7",
+   "name": "🔔 Criar conta",
+   "type": "n8n-nodes-base.webhook",
+   "typeVersion": 2,
+   "position": [
+    -420,
+    -560
+   ],
+   "webhookId": "a2b4736b-f993-5467-8c96-77d61e7515ae"
+  },
+  {
+   "parameters": {
+    "respondWith": "text",
+    "responseBody": "<!DOCTYPE html><html lang=\"pt-BR\"><head><meta charset=\"UTF-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1,viewport-fit=cover\">\n<title>Figurinhas da sua empresa para WhatsApp · Criar conta</title><meta name=\"theme-color\" content=\"#050507\">\n<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\"><link href=\"https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap\" rel=\"stylesheet\">\n<style>/* Visual dos painéis novos (estilo Hermes Call: escuro, verde-esmeralda, vidro, cantos grandes). #22C55E = cor da marca. */\n:root{color-scheme:dark;--bg:#050507;--bg2:#0b0b0f;--card:#0e0f13;--card2:#15161c;--card3:#1c1e26;--tx:#f2f3f5;--tx2:#c3c6cf;--mu:#8b8f9c;\n--borda:rgba(255,255,255,.08);--borda2:rgba(255,255,255,.14);--pri:#22C55E;--pri-tx:#fff;--ok:#34d399;--ok-bg:rgba(52,211,153,.12);--av:#fbbf24;--av-bg:rgba(251,191,36,.12);\n--er:#f87171;--er-bg:rgba(248,113,113,.12);--info:#60a5fa;--info-bg:rgba(96,165,250,.12);--raio:18px;--sombra:0 10px 40px -12px rgba(0,0,0,.6);\n--glow:0 0 24px -6px color-mix(in srgb,var(--pri) 55%,transparent);--fonte:\"Plus Jakarta Sans\",Inter,system-ui,-apple-system,\"Segoe UI\",Roboto,sans-serif}\n:root[data-theme=\"light\"]{color-scheme:light;--bg:#f4f5f7;--bg2:#eceef2;--card:#fff;--card2:#f7f8fa;--card3:#eef0f4;--tx:#0f1115;--tx2:#3b404b;--mu:#6b7180;\n--borda:rgba(15,17,21,.08);--borda2:rgba(15,17,21,.16);--ok:#059669;--ok-bg:#d1fae5;--av:#b45309;--av-bg:#fef3c7;--er:#dc2626;--er-bg:#fee2e2;--info:#2563eb;--info-bg:#dbeafe;\n--sombra:0 6px 24px -10px rgba(15,17,21,.18)}\n*{box-sizing:border-box;margin:0;padding:0}[hidden]{display:none!important}\nhtml{-webkit-text-size-adjust:100%}\nbody{font-family:var(--fonte);background:var(--bg);color:var(--tx);line-height:1.5;font-size:14.5px;-webkit-font-smoothing:antialiased;min-height:100vh}\nbody::before{content:\"\";position:fixed;inset:-20% -10% auto auto;width:60vw;height:60vw;background:radial-gradient(closest-side,color-mix(in srgb,var(--pri) 16%,transparent),transparent);pointer-events:none;z-index:0}\na{color:var(--pri);text-decoration:none}a:hover{text-decoration:underline}\nbutton,input,select,textarea{font:inherit;color:inherit}\n::-webkit-scrollbar{width:7px;height:7px}::-webkit-scrollbar-thumb{background:color-mix(in srgb,var(--mu) 35%,transparent);border-radius:9px}::-webkit-scrollbar-thumb:hover{background:var(--pri)}\nsvg.i{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}\n/* ── botões e campos ── */\n.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--borda2);background:var(--card2);border-radius:12px;padding:9px 15px;cursor:pointer;font-weight:650;min-height:40px;color:var(--tx);transition:transform .15s,background .15s,box-shadow .2s,border-color .15s;white-space:nowrap;text-decoration:none!important}\n.btn:hover{background:var(--card3);border-color:color-mix(in srgb,var(--pri) 40%,var(--borda2))}.btn:active{transform:scale(.97)}.btn:disabled{opacity:.45;cursor:default;transform:none}\n.btn.pri{background:linear-gradient(180deg,color-mix(in srgb,var(--pri) 92%,#fff),var(--pri));border-color:transparent;color:var(--pri-tx);box-shadow:var(--glow)}\n.btn.pri:hover{filter:brightness(1.08)}.btn.ok{background:var(--ok);border-color:transparent;color:#04130d}.btn.er{color:var(--er)}.btn.er:hover{background:var(--er-bg)}\n.btn.fant{background:transparent;border-color:transparent}.btn.fant:hover{background:var(--card2)}\n.btn.pq{padding:6px 11px;min-height:32px;font-size:13px;border-radius:10px}.btn.gr{min-height:48px;padding:12px 22px;font-size:15.5px;border-radius:14px}.btn.bl{width:100%}\n.btn.ic{padding:0;width:38px;min-height:38px}\ninput,select,textarea{width:100%;border:1px solid var(--borda2);background:var(--card2);border-radius:12px;padding:10px 13px;min-height:42px;transition:border-color .15s,box-shadow .15s}\ntextarea{min-height:92px;resize:vertical;line-height:1.5}\ninput:focus,select:focus,textarea:focus{outline:none;border-color:var(--pri);box-shadow:0 0 0 3px color-mix(in srgb,var(--pri) 22%,transparent)}\ninput[type=color]{padding:3px;width:52px;min-height:42px;cursor:pointer}input[type=checkbox]{width:auto;min-height:0;accent-color:var(--pri)}\nlabel{display:block;font-size:12.5px;font-weight:650;color:var(--tx2);margin:12px 0 5px;letter-spacing:.01em}\n.dica{font-size:12.5px;color:var(--mu);margin-top:4px}\n/* ── estrutura (barra lateral) ── */\n.app{display:flex;min-height:100vh;position:relative;z-index:1}\n.side{width:248px;flex:none;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;gap:4px;padding:16px 12px;border-right:1px solid var(--borda);background:color-mix(in srgb,var(--bg2) 82%,transparent);backdrop-filter:blur(14px);z-index:30}\n.marca{display:flex;align-items:center;gap:11px;padding:4px 8px 18px}\n.marca .logo{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;font-size:22px;background:linear-gradient(135deg,var(--pri),color-mix(in srgb,var(--pri) 45%,#000));box-shadow:var(--glow);overflow:hidden;flex:none;color:#fff}\n.marca .logo img{width:100%;height:100%;object-fit:cover}\n.marca .nm{font-weight:800;font-size:16px;line-height:1.15;background:linear-gradient(90deg,var(--tx),color-mix(in srgb,var(--pri) 70%,var(--tx)));-webkit-background-clip:text;background-clip:text;color:transparent;overflow:hidden;text-overflow:ellipsis}\n.marca .sb{font-size:11.5px;color:var(--mu);font-weight:600}\n.nav{display:flex;flex-direction:column;gap:3px;overflow-y:auto;min-height:0;flex:1}\n.nav button{display:flex;align-items:center;gap:11px;border:0;background:none;border-radius:14px;padding:10px 13px;font-weight:600;color:var(--mu);cursor:pointer;text-align:left;transition:background .15s,color .15s,transform .15s;position:relative}\n.nav button:hover{color:var(--tx);background:var(--card2);transform:translateX(3px)}\n.nav button.on{color:var(--pri);background:color-mix(in srgb,var(--pri) 12%,transparent)}\n.nav button.on::before{content:\"\";position:absolute;left:-12px;top:22%;bottom:22%;width:3px;border-radius:9px;background:var(--pri);box-shadow:var(--glow)}\n.nav .bolha{margin-left:auto;background:var(--er);color:#fff;border-radius:99px;font-size:11px;font-weight:800;padding:1px 7px}\n.nav .grupo{font-size:10.5px;text-transform:uppercase;letter-spacing:.12em;color:var(--mu);padding:14px 13px 4px;font-weight:700;opacity:.8}\n.pe{border-top:1px solid var(--borda);padding-top:10px;display:flex;align-items:center;gap:9px}\n.pe .quem{flex:1;min-width:0;font-size:12.5px}.pe .quem b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pe .quem span{color:var(--mu)}\n.avatar{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:800;background:color-mix(in srgb,var(--pri) 20%,var(--card2));color:var(--pri);flex:none;font-size:13px}\n.principal{flex:1;min-width:0;display:flex;flex-direction:column}\n.topo{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:12px;padding:14px 26px;background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--borda)}\n.topo h1{font-size:19px;font-weight:800;letter-spacing:-.01em;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.topo .acoes{display:flex;gap:8px;align-items:center}\n.menu-cel{display:none}\nmain{padding:22px 26px 100px;max-width:1320px;width:100%}\n@media (max-width:900px){\n .side{position:fixed;left:0;top:0;bottom:0;transform:translateX(-105%);transition:transform .25s;box-shadow:var(--sombra)}\n .app.menu-aberto .side{transform:none}.app.menu-aberto::after{content:\"\";position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:25}\n .menu-cel{display:inline-flex}.topo{padding:12px 14px}main{padding:16px 14px 100px}.topo h1{font-size:17px}\n .topo .acoes .btn span{display:none}}\n/* ── blocos ── */\n.card{background:var(--card);border:1px solid var(--borda);border-radius:var(--raio);padding:18px;box-shadow:var(--sombra);position:relative}\n.card.vidro{background:color-mix(in srgb,var(--card) 70%,transparent);backdrop-filter:blur(12px)}\n.card h3{font-size:15.5px;font-weight:750;margin-bottom:10px;display:flex;align-items:center;gap:8px}\n.card .sub{color:var(--mu);font-size:13px;margin:-6px 0 12px}\n.secao{margin:26px 0 12px;display:flex;align-items:center;gap:10px}.secao h2{font-size:16px;font-weight:800;flex:1}\n.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}\n.gauto{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}\n@media (max-width:900px){.g2,.g3{grid-template-columns:1fr}}\n.linha{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.linha>.cr{flex:1 1 160px;min-width:0}\n.esp{flex:1}.mu{color:var(--mu)}.pq{font-size:12.5px}.forte{font-weight:750}.num{font-variant-numeric:tabular-nums}.dir{text-align:right}\n.kpis{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px;margin-bottom:6px}\n.kpi{background:var(--card);border:1px solid var(--borda);border-radius:var(--raio);padding:16px;display:flex;gap:13px;align-items:center;position:relative;overflow:hidden}\n.kpi::after{content:\"\";position:absolute;right:-30px;top:-30px;width:90px;height:90px;border-radius:50%;background:color-mix(in srgb,var(--c,var(--pri)) 10%,transparent)}\n.kpi .bi{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:color-mix(in srgb,var(--c,var(--pri)) 15%,transparent);color:var(--c,var(--pri));flex:none}\n.kpi .r{font-size:11.5px;color:var(--mu);font-weight:700;text-transform:uppercase;letter-spacing:.06em}.kpi .v{font-size:21px;font-weight:800;letter-spacing:-.01em;font-variant-numeric:tabular-nums}\n.selo{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:750;border-radius:99px;padding:3px 10px;background:var(--card3);color:var(--tx2);white-space:nowrap}\n.selo.ok{background:var(--ok-bg);color:var(--ok)}.selo.av{background:var(--av-bg);color:var(--av)}.selo.er{background:var(--er-bg);color:var(--er)}.selo.info{background:var(--info-bg);color:var(--info)}\n.selo.pri{background:color-mix(in srgb,var(--pri) 15%,transparent);color:var(--pri)}\n.selo .pt{width:6px;height:6px;border-radius:50%;background:currentColor}\n.tabela{overflow-x:auto;border:1px solid var(--borda);border-radius:var(--raio);background:var(--card)}\ntable{width:100%;border-collapse:collapse}th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--borda);vertical-align:middle}\nth{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--mu);font-weight:750;background:var(--card2)}\ntr:last-child td{border-bottom:0}tbody tr{transition:background .12s}tbody tr:hover{background:var(--card2)}tr.clica{cursor:pointer}\n.vazio{text-align:center;padding:46px 16px;color:var(--mu)}.vazio .em{font-size:44px;margin-bottom:8px}.vazio b{display:block;color:var(--tx);font-size:15.5px;margin-bottom:4px}\n.chave{position:relative;width:44px;height:25px;flex:none;display:inline-block;margin:0}.chave input{opacity:0;width:0;height:0;position:absolute}\n.chave span{position:absolute;inset:0;background:var(--card3);border:1px solid var(--borda2);border-radius:99px;cursor:pointer;transition:.2s}\n.chave span::before{content:\"\";position:absolute;width:19px;height:19px;left:2px;top:2px;background:#fff;border-radius:50%;transition:.2s}\n.chave input:checked+span{background:var(--pri);border-color:transparent}.chave input:checked+span::before{transform:translateX(19px)}\n.seg{display:inline-flex;background:var(--card2);border:1px solid var(--borda);border-radius:12px;padding:3px;gap:2px;flex-wrap:wrap}\n.seg button{border:0;background:none;padding:7px 13px;border-radius:9px;font-weight:650;color:var(--mu);cursor:pointer;font-size:13px}\n.seg button.on{background:var(--card);color:var(--tx);box-shadow:0 1px 6px rgba(0,0,0,.25)}\n.chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--borda2);border-radius:99px;padding:6px 12px;font-size:13px;font-weight:600;cursor:pointer;background:var(--card2);user-select:none}\n.chip.on{border-color:var(--pri);background:color-mix(in srgb,var(--pri) 14%,transparent);color:var(--pri)}\n.barra-prog{height:8px;border-radius:9px;background:var(--card3);overflow:hidden}.barra-prog i{display:block;height:100%;background:linear-gradient(90deg,var(--pri),color-mix(in srgb,var(--pri) 55%,#fff));border-radius:9px;transition:width .4s}\n.esqueleto{background:linear-gradient(90deg,var(--card2),var(--card3),var(--card2));background-size:200% 100%;animation:brilho 1.2s infinite;border-radius:12px;min-height:16px}\n@keyframes brilho{to{background-position:-200% 0}}\n.girando{width:18px;height:18px;border:2.5px solid color-mix(in srgb,currentColor 25%,transparent);border-top-color:currentColor;border-radius:50%;animation:gira .8s linear infinite;display:inline-block}\n@keyframes gira{to{transform:rotate(360deg)}}\n.pulsa{animation:pulsa 2s infinite}@keyframes pulsa{0%,100%{box-shadow:0 0 0 0 color-mix(in srgb,var(--pri) 45%,transparent)}50%{box-shadow:0 0 0 7px transparent}}\n.aparece{animation:aparece .35s ease both}@keyframes aparece{from{opacity:0;transform:translateY(8px)}}\n/* ── avisos e janelas ── */\n.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--card3);color:var(--tx);border:1px solid var(--borda2);padding:12px 18px;border-radius:14px;font-weight:650;z-index:99;max-width:92vw;box-shadow:var(--sombra);display:flex;gap:9px;align-items:center;animation:aparece .25s}\n.toast::before{content:\"\";width:8px;height:8px;border-radius:50%;background:var(--ok);flex:none}.toast.er::before{background:var(--er)}\n.modal-fundo{position:fixed;inset:0;background:rgba(0,0,0,.62);backdrop-filter:blur(4px);display:flex;align-items:flex-end;justify-content:center;z-index:60;animation:aparece .2s}\n@media (min-width:700px){.modal-fundo{align-items:center;padding:20px}}\n.modal{background:var(--card);border:1px solid var(--borda2);width:100%;max-width:640px;max-height:92vh;overflow:auto;border-radius:22px 22px 0 0;padding:22px;box-shadow:var(--sombra)}\n.modal.larga{max-width:920px}@media (min-width:700px){.modal{border-radius:22px}}\n.modal h3{font-size:18px;font-weight:800;margin-bottom:4px}\n.modal .acoes{display:flex;gap:8px;justify-content:flex-end;margin-top:18px;position:sticky;bottom:-22px;background:var(--card);padding:14px 0 4px;flex-wrap:wrap}\n.login{min-height:100vh;display:grid;place-items:center;padding:20px;position:relative;z-index:1}\n.login .card{width:100%;max-width:410px;padding:28px}\n.login .topo-l{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;margin-bottom:8px}\n.login .topo-l .logo{width:58px;height:58px;border-radius:18px;display:grid;place-items:center;font-size:30px;background:linear-gradient(135deg,var(--pri),color-mix(in srgb,var(--pri) 40%,#000));box-shadow:var(--glow)}\n.login h2{font-size:21px;font-weight:800}\n.alerta{background:var(--er-bg);color:var(--er);border-radius:12px;padding:10px 13px;font-weight:650;margin:10px 0;font-size:13.5px}\n.nota{background:var(--info-bg);color:var(--info);border-radius:12px;padding:10px 13px;font-size:13px;font-weight:600}\n@media print{.side,.topo,.nao-imprime{display:none!important}body::before{display:none}main{padding:0}}\n\n:root{--pri:#22C55E}\n.hero{max-width:1100px;margin:0 auto;padding:48px 20px 30px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}\n@media (max-width:900px){.hero{grid-template-columns:1fr;padding-top:28px}}\n.hero h1{font-size:clamp(30px,5vw,48px);line-height:1.08;font-weight:800;letter-spacing:-.02em}\n.hero h1 span{background:linear-gradient(90deg,#22C55E,#14b8a6,#facc15);-webkit-background-clip:text;background-clip:text;color:transparent}\n.hero p.l{color:var(--tx2);font-size:16.5px;margin:16px 0 22px;max-width:540px}\n.pontos{display:grid;gap:10px}.pontos div{display:flex;gap:10px;align-items:flex-start;color:var(--tx2)}.pontos svg{color:var(--pri);margin-top:2px;flex:none}\n.bolhas{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0}.bolhas span{background:var(--card2);border:1px solid var(--borda);border-radius:999px;padding:7px 12px;font-size:13.5px}\n.cod{font-family:ui-monospace,Consolas,monospace;background:var(--card2);border:1px dashed var(--borda2);border-radius:12px;padding:12px;font-size:18px;font-weight:800;margin:10px 0}\n</style></head><body>\n<div class=\"hero\">\n  <div class=\"aparece\">\n    <h1>Figurinhas de WhatsApp <span>com a cara da sua empresa</span></h1>\n    <p class=\"l\">Mande a sua foto ou a do mascote: a IA cria um pacote com 15 figurinhas prontas para atender os clientes, com fundo transparente e a frase escrita.</p>\n    <div class=\"pontos\">\n      <div><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 6 9 17l-5-5\"/></svg><span><b>Com você ou com o mascote</b> (foto) — ou descreva e a IA inventa um</span></div>\n      <div><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 6 9 17l-5-5\"/></svg><span><b>15 frases prontas</b> para o dia a dia: dá para trocar, apagar e criar</span></div>\n      <div><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 6 9 17l-5-5\"/></svg><span><b>6 estilos</b>: 3D, desenho, anime, aquarela, pixel e realista</span></div>\n      <div><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 6 9 17l-5-5\"/></svg><span><b>Formato do WhatsApp</b>: WEBP 512×512 transparente com borda branca</span></div>\n      <div><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 6 9 17l-5-5\"/></svg><span><b>Página para os clientes</b> baixarem o pacote da sua loja</span></div>\n    </div>\n    <div class=\"bolhas\"><span>🙏 Obrigado pela preferência!</span><span>🛵 Seu pedido saiu!</span><span>💸 Aceitamos Pix</span><span>☀️ Bom dia!</span><span>📣 Promoção!</span></div>\n  </div>\n  <div class=\"card vidro aparece\" id=\"caixa\">\n    <h3 style=\"font-size:19px\">Crie a sua conta</h3><div class=\"sub\">Grátis para testar.</div>\n    <label>Nome da empresa</label><input id=\"nome\" maxlength=\"60\" placeholder=\"ex.: Padaria Pão Quente\">\n    <label>Ramo</label><input id=\"ramo\" maxlength=\"80\" placeholder=\"ex.: padaria, barbearia, pet shop\">\n    <label>Seu nome</label><input id=\"resp\" maxlength=\"40\">\n    <label>WhatsApp da empresa</label><input id=\"zap\" inputmode=\"tel\" placeholder=\"(11) 99999-9999\">\n    <label>Crie uma senha</label><input id=\"senha\" type=\"password\" placeholder=\"mínimo 6 caracteres\">\n    <button class=\"btn pri gr bl\" style=\"margin-top:16px\" id=\"criar\">Criar conta</button>\n    <p class=\"mu pq\" style=\"margin-top:12px;text-align:center\">Já tem conta? <a href=\"fig-painel\">Entrar</a></p>\n  </div>\n</div>\n<script>\nconst API = location.origin + '/webhook/fig-api';\n// Funções comuns dos painéis novos (API, avisos, janelas, fotos, ícones, menu lateral). API = endereço do webhook da API.\nconst $ = (s, el = document) => el.querySelector(s);\nconst $$ = (s, el = document) => [...el.querySelectorAll(s)];\nconst esc = s => String(s ?? '').replace(/[&<>\"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '\"': '&quot;', \"'\": '&#39;' }[c]));\nconst brl = v => 'R$ ' + Number(v || 0).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });\nconst brl0 = v => 'R$ ' + Number(v || 0).toLocaleString('pt-BR', { maximumFractionDigits: 0 });\nconst numIn = v => { const s = String(v ?? '').trim(); if (!s) return 0; return s.includes(',') ? Number(s.replace(/\\./g, '').replace(',', '.')) || 0 : Number(s) || 0; };\nconst dataBR = d => d ? new Date(String(d).length === 10 ? d + 'T12:00:00' : d).toLocaleDateString('pt-BR') : '';\nconst horaBR = d => d ? new Date(d).toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }) : '';\nconst guarda = { ler(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, gravar(k, v) { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch (e) {} } };\nconst iniciais = n => String(n || '?').trim().split(/\\s+/).slice(0, 2).map(p => p[0]).join('').toUpperCase();\nfunction quando(iso) { if (!iso) return ''; const s = (Date.now() - new Date(iso)) / 1000; if (s < 60) return 'agora'; if (s < 3600) return Math.floor(s / 60) + ' min'; if (s < 86400) return Math.floor(s / 3600) + ' h'; if (s < 86400 * 7) return Math.floor(s / 86400) + ' d'; return dataBR(iso); }\n\n// ícones (traço, estilo lucide)\nconst ICONES = {\n  inicio: '<rect x=\"3\" y=\"3\" width=\"7\" height=\"9\" rx=\"1.5\"/><rect x=\"14\" y=\"3\" width=\"7\" height=\"5\" rx=\"1.5\"/><rect x=\"14\" y=\"12\" width=\"7\" height=\"9\" rx=\"1.5\"/><rect x=\"3\" y=\"16\" width=\"7\" height=\"5\" rx=\"1.5\"/>',\n  doc: '<path d=\"M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z\"/><path d=\"M14 2v6h6M8 13h8M8 17h5\"/>',\n  caixa: '<path d=\"M21 8 12 3 3 8v8l9 5 9-5z\"/><path d=\"m3 8 9 5 9-5M12 13v8\"/>',\n  pessoas: '<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"/><circle cx=\"9\" cy=\"7\" r=\"4\"/><path d=\"M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75\"/>',\n  config: '<circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z\"/>',\n  link: '<path d=\"M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71\"/><path d=\"M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71\"/>',\n  mais: '<path d=\"M12 5v14M5 12h14\"/>', sair: '<path d=\"M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9\"/>',\n  lua: '<path d=\"M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z\"/>', menu: '<path d=\"M3 6h18M3 12h18M3 18h18\"/>',\n  dinheiro: '<path d=\"M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6\"/>', olho: '<path d=\"M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>',\n  ok: '<path d=\"M20 6 9 17l-5-5\"/>', x: '<path d=\"M18 6 6 18M6 6l12 12\"/>', lapis: '<path d=\"M12 20h9M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4z\"/>',\n  lixo: '<path d=\"M3 6h18M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6M10 11v6M14 11v6M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2\"/>',\n  copiar: '<rect x=\"9\" y=\"9\" width=\"13\" height=\"13\" rx=\"2\"/><path d=\"M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1\"/>',\n  zap: '<path d=\"M13 2 3 14h9l-1 8 10-12h-9z\"/>', estrela: '<path d=\"m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z\"/>',\n  baixar: '<path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3\"/>', whats: '<path d=\"M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z\"/>',\n  calendario: '<rect x=\"3\" y=\"4\" width=\"18\" height=\"18\" rx=\"2\"/><path d=\"M16 2v4M8 2v4M3 10h18\"/>', relogio: '<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 6v6l4 2\"/>',\n  grafico: '<path d=\"M3 3v18h18\"/><path d=\"m19 9-5 5-4-4-3 3\"/>', tesoura: '<circle cx=\"6\" cy=\"6\" r=\"3\"/><circle cx=\"6\" cy=\"18\" r=\"3\"/><path d=\"M20 4 8.12 15.88M14.47 14.48 20 20M8.12 8.12 12 12\"/>',\n  imagem: '<rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"/><circle cx=\"8.5\" cy=\"8.5\" r=\"1.5\"/><path d=\"m21 15-5-5L5 21\"/>', presente: '<path d=\"M20 12v10H4V12M2 7h20v5H2zM12 22V7M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z\"/>',\n  sorriso: '<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01\"/>', varinha: '<path d=\"m15 4 5 5M4 20 15 9M17 2v4M21 6h-4M19 11v2M3 7h2\"/>',\n  busca: '<circle cx=\"11\" cy=\"11\" r=\"8\"/><path d=\"m21 21-4.35-4.35\"/>', alvo: '<circle cx=\"12\" cy=\"12\" r=\"10\"/><circle cx=\"12\" cy=\"12\" r=\"6\"/><circle cx=\"12\" cy=\"12\" r=\"2\"/>',\n  mensagem: '<path d=\"M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z\"/>', tag: '<path d=\"M20.59 13.41 13.42 20.58a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z\"/><path d=\"M7 7h.01\"/>',\n  pix: '<path d=\"m12 2 4 4-4 4-4-4zM12 14l4 4-4 4-4-4zM2 12l4-4 4 4-4 4zM14 12l4-4 4 4-4 4z\"/>', cartao: '<rect x=\"1\" y=\"4\" width=\"22\" height=\"16\" rx=\"2\"/><path d=\"M1 10h22\"/>',\n};\nconst ic = (n, cls = '') => `<svg class=\"i ${cls}\" viewBox=\"0 0 24 24\">${ICONES[n] || ICONES.doc}</svg>`;\n\nasync function api(acao, dados = {}, tentativas = 2) {\n  for (let i = 0; i < tentativas; i++) {\n    try {\n      const r = await fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ acao, token: window.TOKEN || '', ...dados }) });\n      const t = await r.text(); let j;\n      try { j = JSON.parse(t); } catch (e) { throw new Error(r.status >= 500 ? 'O servidor demorou. Tente de novo.' : 'Resposta inválida do servidor.'); }\n      if (j && j.sair && typeof sair === 'function') { sair(true); throw new Error(j.erro); }\n      return j;\n    } catch (e) {\n      if (i === tentativas - 1) return { ok: false, erro: e.message && e.message !== 'Failed to fetch' ? e.message : 'Sem conexão. Tente de novo.' };\n      await new Promise(r => setTimeout(r, 900));\n    }\n  }\n}\nfunction aviso(msg, erro = false) {\n  $$('.toast').forEach(x => x.remove());\n  const t = document.createElement('div'); t.className = 'toast' + (erro ? ' er' : ''); t.textContent = msg;\n  document.body.appendChild(t); setTimeout(() => t.remove(), erro ? 5000 : 2800);\n}\nasync function chama(acao, dados, ok) { const j = await api(acao, dados); if (!j.ok) { aviso(j.erro || 'Algo deu errado.', true); return null; } if (ok) aviso(ok); return j; }\nasync function ocupado(botao, fn) { const o = botao.innerHTML; botao.disabled = true; botao.innerHTML = '<span class=\"girando\"></span>'; try { return await fn(); } finally { botao.disabled = false; botao.innerHTML = o; } }\nfunction modal(html, aoAbrir, larga = false) {\n  const f = document.createElement('div'); f.className = 'modal-fundo';\n  f.innerHTML = `<div class=\"modal${larga ? ' larga' : ''}\" role=\"dialog\">${html}</div>`;\n  f.addEventListener('mousedown', e => { if (e.target === f) f.remove(); });\n  document.body.appendChild(f);\n  const m = f.firstChild; m.fechar = () => f.remove();\n  $$('[data-fechar]', m).forEach(b => b.onclick = m.fechar);\n  if (aoAbrir) aoAbrir(m);\n  return m;\n}\nfunction confirma(msg, sim = 'Sim') { return new Promise(res => { const m = modal(`<h3>${esc(msg)}</h3><div class=\"acoes\"><button class=\"btn\" data-n>Cancelar</button><button class=\"btn pri\" data-s>${esc(sim)}</button></div>`);\n  $('[data-n]', m).onclick = () => { m.fechar(); res(false); }; $('[data-s]', m).onclick = () => { m.fechar(); res(true); }; }); }\nfunction copiar(t, msg = 'Copiado!') { (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => aviso(msg)).catch(() => { const a = document.createElement('textarea'); a.value = t; document.body.appendChild(a); a.select(); document.execCommand('copy'); a.remove(); aviso(msg); }); }\nfunction reduzFoto(arquivo, max = 1400, qual = 0.85, tipo = 'image/jpeg') {\n  return new Promise((res, rej) => {\n    const url = URL.createObjectURL(arquivo); const img = new Image();\n    img.onload = () => { const k = Math.min(1, max / Math.max(img.width, img.height)); const c = document.createElement('canvas');\n      c.width = Math.round(img.width * k); c.height = Math.round(img.height * k); const g = c.getContext('2d');\n      if (tipo === 'image/jpeg') { g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); }\n      g.drawImage(img, 0, 0, c.width, c.height); URL.revokeObjectURL(url); res(c.toDataURL(tipo, qual).split(',')[1]); };\n    img.onerror = () => { URL.revokeObjectURL(url); rej(new Error('Não consegui abrir essa foto (use JPG ou PNG).')); };\n    img.src = url;\n  });\n}\nfunction tema() { const s = guarda.ler('tema'); if (s) document.documentElement.dataset.theme = s; }\nfunction trocaTema() { const n = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light'; document.documentElement.dataset.theme = n; guarda.gravar('tema', n); }\nfunction bipe() { try { const c = new (window.AudioContext || window.webkitAudioContext)(); const o = c.createOscillator(); const g = c.createGain();\n  o.connect(g); g.connect(c.destination); o.frequency.value = 880; g.gain.value = .12; o.start(); setTimeout(() => { o.frequency.value = 1320; }, 140); setTimeout(() => { o.stop(); c.close(); }, 320); } catch (e) {} }\nfunction pixCopiaECola({ chave, nome, cidade, valor, txid }) {\n  const emv = (id, v) => id + String(String(v).length).padStart(2, '0') + v;\n  const ascii = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^A-Za-z0-9 ]/g, '').trim().toUpperCase();\n  let s = emv('00', '01') + emv('26', emv('00', 'br.gov.bcb.pix') + emv('01', chave)) + emv('52', '0000') + emv('53', '986');\n  if (valor > 0) s += emv('54', Number(valor).toFixed(2));\n  s += emv('58', 'BR') + emv('59', ascii(nome).slice(0, 25) || 'LOJA') + emv('60', ascii(cidade).slice(0, 15) || 'BRASIL');\n  s += emv('62', emv('05', String(txid || '***').replace(/[^A-Za-z0-9]/g, '').slice(0, 25) || '***')) + '6304';\n  let crc = 0xFFFF;\n  for (let i = 0; i < s.length; i++) { crc ^= s.charCodeAt(i) << 8; for (let j = 0; j < 8; j++) { crc = (crc & 0x8000) ? ((crc << 1) ^ 0x1021) : (crc << 1); crc &= 0xFFFF; } }\n  return s + crc.toString(16).toUpperCase().padStart(4, '0');\n}\n// monta a casca do painel: barra lateral + topo. abas = [{id, nome, icone, grupo?}]\nfunction casca({ marca, sub, logo, abas, usuario, papel, aoAbrir }) {\n  $('#app').innerHTML = `<div class=\"app\" id=\"casca\"><aside class=\"side\">\n      <div class=\"marca\"><div class=\"logo\">${logo ? `<img src=\"${esc(logo)}\" alt=\"\">` : esc(marca.slice(0, 1))}</div><div style=\"min-width:0\"><div class=\"nm\">${esc(marca)}</div><div class=\"sb\">${esc(sub || '')}</div></div></div>\n      <nav class=\"nav\">${abas.map(a => (a.grupo ? `<div class=\"grupo\">${esc(a.grupo)}</div>` : '') + `<button data-aba=\"${a.id}\">${ic(a.icone)}<span>${esc(a.nome)}</span><span class=\"bolha\" hidden></span></button>`).join('')}</nav>\n      <div class=\"pe\"><div class=\"avatar\">${esc(iniciais(usuario))}</div><div class=\"quem\"><b>${esc(usuario)}</b><span>${esc(papel)}</span></div>\n        <button class=\"btn fant ic\" title=\"Tema claro/escuro\" onclick=\"trocaTema()\">${ic('lua')}</button><button class=\"btn fant ic\" title=\"Sair\" onclick=\"sair()\">${ic('sair')}</button></div>\n    </aside><div class=\"principal\"><header class=\"topo\"><button class=\"btn fant ic menu-cel\" id=\"abre-menu\">${ic('menu')}</button><h1 id=\"titulo\"></h1><div class=\"acoes\" id=\"acoes-topo\"></div></header><main id=\"tela\"></main></div></div>`;\n  $('#abre-menu').onclick = () => $('#casca').classList.toggle('menu-aberto');\n  $('#casca').addEventListener('click', e => { if (e.target.id === 'casca') $('#casca').classList.remove('menu-aberto'); });\n  $$('[data-aba]').forEach(b => b.onclick = () => { $('#casca').classList.remove('menu-aberto'); aoAbrir(b.dataset.aba); });\n}\nfunction marcaAba(id, titulo, acoesHtml = '') {\n  $$('[data-aba]').forEach(b => b.classList.toggle('on', b.dataset.aba === id));\n  $('#titulo').textContent = titulo; $('#acoes-topo').innerHTML = acoesHtml; location.hash = id; window.scrollTo(0, 0);\n}\nfunction bolha(aba, n) { const b = $(`[data-aba=\"${aba}\"] .bolha`); if (b) { b.hidden = !n; b.textContent = n; } }\nfunction telaEntrar({ titulo, emoji, campos, rodape, aoEntrar, erro }) {\n  $('#app').innerHTML = `<div class=\"login\"><div class=\"card aparece\"><div class=\"topo-l\"><div class=\"logo\">${emoji}</div><h2>${esc(titulo)}</h2></div>\n    ${erro ? `<div class=\"alerta\">${esc(erro)}</div>` : ''}${campos}<button class=\"btn pri gr bl\" style=\"margin-top:18px\" id=\"entrar\">Entrar</button>\n    <p class=\"mu pq\" style=\"margin-top:14px;text-align:center\">${rodape || ''}</p></div></div>`;\n  const ir = () => ocupado($('#entrar'), aoEntrar);\n  $('#entrar').onclick = ir; $$('.login input').forEach(i => i.onkeydown = e => { if (e.key === 'Enter') ir(); });\n}\n\ntema();\n$('#criar').onclick = () => ocupado($('#criar'), async () => {\n  const j = await api('cadastro', { nome: $('#nome').value, ramo: $('#ramo').value, responsavel: $('#resp').value, whatsapp: $('#zap').value, senha: $('#senha').value });\n  if (!j.ok) return aviso(j.erro, true);\n  guarda.gravar('fig_conta', j.conta);\n  $('#caixa').innerHTML = `<div style=\"text-align:center\" class=\"aparece\"><div style=\"font-size:52px\">🎉</div><h3 style=\"justify-content:center;font-size:20px\">Conta criada!</h3>\n    <p class=\"mu\">Código da sua conta (use para entrar):</p><div class=\"cod\">${esc(j.conta)}</div><p class=\"mu pq\">Usuário: <b>dono</b></p>\n    <a class=\"btn pri gr bl\" style=\"margin-top:14px\" href=\"${location.origin}/webhook/fig-painel?c=${encodeURIComponent(j.conta)}\">Criar o primeiro pacote</a></div>`;\n});\n</script></body></html>\n",
+    "options": {
+     "responseHeaders": {
+      "entries": [
+       {
+        "name": "Content-Type",
+        "value": "text/html; charset=UTF-8"
+       },
+       {
+        "name": "Cache-Control",
+        "value": "no-store"
+       },
+       {
+        "name": "Access-Control-Allow-Origin",
+        "value": "*"
+       }
+      ]
+     }
+    }
+   },
+   "id": "46f85849-a69d-55f7-8be5-2547381db933",
+   "name": "📤 Criar conta",
+   "type": "n8n-nodes-base.respondToWebhook",
+   "typeVersion": 1.1,
+   "position": [
+    -180,
+    -560
+   ]
+  },
+  {
+   "parameters": {
+    "path": "fig-painel",
+    "responseMode": "responseNode",
+    "options": {}
+   },
+   "id": "9894a97e-84fd-578c-9c20-54750e84adf5",
+   "name": "🔔 Painel",
+   "type": "n8n-nodes-base.webhook",
+   "typeVersion": 2,
+   "position": [
+    -420,
+    -340
+   ],
+   "webhookId": "a45ba9de-1c01-5dce-b57b-0e114221fa33"
+  },
+  {
+   "parameters": {
+    "respondWith": "text",
+    "responseBody": "<!DOCTYPE html><html lang=\"pt-BR\"><head><meta charset=\"UTF-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1,viewport-fit=cover\">\n<title>Figurinhas · Painel</title><meta name=\"robots\" content=\"noindex\"><meta name=\"theme-color\" content=\"#050507\">\n<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\"><link href=\"https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap\" rel=\"stylesheet\">\n<style>/* Visual dos painéis novos (estilo Hermes Call: escuro, verde-esmeralda, vidro, cantos grandes). #22C55E = cor da marca. */\n:root{color-scheme:dark;--bg:#050507;--bg2:#0b0b0f;--card:#0e0f13;--card2:#15161c;--card3:#1c1e26;--tx:#f2f3f5;--tx2:#c3c6cf;--mu:#8b8f9c;\n--borda:rgba(255,255,255,.08);--borda2:rgba(255,255,255,.14);--pri:#22C55E;--pri-tx:#fff;--ok:#34d399;--ok-bg:rgba(52,211,153,.12);--av:#fbbf24;--av-bg:rgba(251,191,36,.12);\n--er:#f87171;--er-bg:rgba(248,113,113,.12);--info:#60a5fa;--info-bg:rgba(96,165,250,.12);--raio:18px;--sombra:0 10px 40px -12px rgba(0,0,0,.6);\n--glow:0 0 24px -6px color-mix(in srgb,var(--pri) 55%,transparent);--fonte:\"Plus Jakarta Sans\",Inter,system-ui,-apple-system,\"Segoe UI\",Roboto,sans-serif}\n:root[data-theme=\"light\"]{color-scheme:light;--bg:#f4f5f7;--bg2:#eceef2;--card:#fff;--card2:#f7f8fa;--card3:#eef0f4;--tx:#0f1115;--tx2:#3b404b;--mu:#6b7180;\n--borda:rgba(15,17,21,.08);--borda2:rgba(15,17,21,.16);--ok:#059669;--ok-bg:#d1fae5;--av:#b45309;--av-bg:#fef3c7;--er:#dc2626;--er-bg:#fee2e2;--info:#2563eb;--info-bg:#dbeafe;\n--sombra:0 6px 24px -10px rgba(15,17,21,.18)}\n*{box-sizing:border-box;margin:0;padding:0}[hidden]{display:none!important}\nhtml{-webkit-text-size-adjust:100%}\nbody{font-family:var(--fonte);background:var(--bg);color:var(--tx);line-height:1.5;font-size:14.5px;-webkit-font-smoothing:antialiased;min-height:100vh}\nbody::before{content:\"\";position:fixed;inset:-20% -10% auto auto;width:60vw;height:60vw;background:radial-gradient(closest-side,color-mix(in srgb,var(--pri) 16%,transparent),transparent);pointer-events:none;z-index:0}\na{color:var(--pri);text-decoration:none}a:hover{text-decoration:underline}\nbutton,input,select,textarea{font:inherit;color:inherit}\n::-webkit-scrollbar{width:7px;height:7px}::-webkit-scrollbar-thumb{background:color-mix(in srgb,var(--mu) 35%,transparent);border-radius:9px}::-webkit-scrollbar-thumb:hover{background:var(--pri)}\nsvg.i{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}\n/* ── botões e campos ── */\n.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--borda2);background:var(--card2);border-radius:12px;padding:9px 15px;cursor:pointer;font-weight:650;min-height:40px;color:var(--tx);transition:transform .15s,background .15s,box-shadow .2s,border-color .15s;white-space:nowrap;text-decoration:none!important}\n.btn:hover{background:var(--card3);border-color:color-mix(in srgb,var(--pri) 40%,var(--borda2))}.btn:active{transform:scale(.97)}.btn:disabled{opacity:.45;cursor:default;transform:none}\n.btn.pri{background:linear-gradient(180deg,color-mix(in srgb,var(--pri) 92%,#fff),var(--pri));border-color:transparent;color:var(--pri-tx);box-shadow:var(--glow)}\n.btn.pri:hover{filter:brightness(1.08)}.btn.ok{background:var(--ok);border-color:transparent;color:#04130d}.btn.er{color:var(--er)}.btn.er:hover{background:var(--er-bg)}\n.btn.fant{background:transparent;border-color:transparent}.btn.fant:hover{background:var(--card2)}\n.btn.pq{padding:6px 11px;min-height:32px;font-size:13px;border-radius:10px}.btn.gr{min-height:48px;padding:12px 22px;font-size:15.5px;border-radius:14px}.btn.bl{width:100%}\n.btn.ic{padding:0;width:38px;min-height:38px}\ninput,select,textarea{width:100%;border:1px solid var(--borda2);background:var(--card2);border-radius:12px;padding:10px 13px;min-height:42px;transition:border-color .15s,box-shadow .15s}\ntextarea{min-height:92px;resize:vertical;line-height:1.5}\ninput:focus,select:focus,textarea:focus{outline:none;border-color:var(--pri);box-shadow:0 0 0 3px color-mix(in srgb,var(--pri) 22%,transparent)}\ninput[type=color]{padding:3px;width:52px;min-height:42px;cursor:pointer}input[type=checkbox]{width:auto;min-height:0;accent-color:var(--pri)}\nlabel{display:block;font-size:12.5px;font-weight:650;color:var(--tx2);margin:12px 0 5px;letter-spacing:.01em}\n.dica{font-size:12.5px;color:var(--mu);margin-top:4px}\n/* ── estrutura (barra lateral) ── */\n.app{display:flex;min-height:100vh;position:relative;z-index:1}\n.side{width:248px;flex:none;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;gap:4px;padding:16px 12px;border-right:1px solid var(--borda);background:color-mix(in srgb,var(--bg2) 82%,transparent);backdrop-filter:blur(14px);z-index:30}\n.marca{display:flex;align-items:center;gap:11px;padding:4px 8px 18px}\n.marca .logo{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;font-size:22px;background:linear-gradient(135deg,var(--pri),color-mix(in srgb,var(--pri) 45%,#000));box-shadow:var(--glow);overflow:hidden;flex:none;color:#fff}\n.marca .logo img{width:100%;height:100%;object-fit:cover}\n.marca .nm{font-weight:800;font-size:16px;line-height:1.15;background:linear-gradient(90deg,var(--tx),color-mix(in srgb,var(--pri) 70%,var(--tx)));-webkit-background-clip:text;background-clip:text;color:transparent;overflow:hidden;text-overflow:ellipsis}\n.marca .sb{font-size:11.5px;color:var(--mu);font-weight:600}\n.nav{display:flex;flex-direction:column;gap:3px;overflow-y:auto;min-height:0;flex:1}\n.nav button{display:flex;align-items:center;gap:11px;border:0;background:none;border-radius:14px;padding:10px 13px;font-weight:600;color:var(--mu);cursor:pointer;text-align:left;transition:background .15s,color .15s,transform .15s;position:relative}\n.nav button:hover{color:var(--tx);background:var(--card2);transform:translateX(3px)}\n.nav button.on{color:var(--pri);background:color-mix(in srgb,var(--pri) 12%,transparent)}\n.nav button.on::before{content:\"\";position:absolute;left:-12px;top:22%;bottom:22%;width:3px;border-radius:9px;background:var(--pri);box-shadow:var(--glow)}\n.nav .bolha{margin-left:auto;background:var(--er);color:#fff;border-radius:99px;font-size:11px;font-weight:800;padding:1px 7px}\n.nav .grupo{font-size:10.5px;text-transform:uppercase;letter-spacing:.12em;color:var(--mu);padding:14px 13px 4px;font-weight:700;opacity:.8}\n.pe{border-top:1px solid var(--borda);padding-top:10px;display:flex;align-items:center;gap:9px}\n.pe .quem{flex:1;min-width:0;font-size:12.5px}.pe .quem b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pe .quem span{color:var(--mu)}\n.avatar{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:800;background:color-mix(in srgb,var(--pri) 20%,var(--card2));color:var(--pri);flex:none;font-size:13px}\n.principal{flex:1;min-width:0;display:flex;flex-direction:column}\n.topo{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:12px;padding:14px 26px;background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--borda)}\n.topo h1{font-size:19px;font-weight:800;letter-spacing:-.01em;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.topo .acoes{display:flex;gap:8px;align-items:center}\n.menu-cel{display:none}\nmain{padding:22px 26px 100px;max-width:1320px;width:100%}\n@media (max-width:900px){\n .side{position:fixed;left:0;top:0;bottom:0;transform:translateX(-105%);transition:transform .25s;box-shadow:var(--sombra)}\n .app.menu-aberto .side{transform:none}.app.menu-aberto::after{content:\"\";position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:25}\n .menu-cel{display:inline-flex}.topo{padding:12px 14px}main{padding:16px 14px 100px}.topo h1{font-size:17px}\n .topo .acoes .btn span{display:none}}\n/* ── blocos ── */\n.card{background:var(--card);border:1px solid var(--borda);border-radius:var(--raio);padding:18px;box-shadow:var(--sombra);position:relative}\n.card.vidro{background:color-mix(in srgb,var(--card) 70%,transparent);backdrop-filter:blur(12px)}\n.card h3{font-size:15.5px;font-weight:750;margin-bottom:10px;display:flex;align-items:center;gap:8px}\n.card .sub{color:var(--mu);font-size:13px;margin:-6px 0 12px}\n.secao{margin:26px 0 12px;display:flex;align-items:center;gap:10px}.secao h2{font-size:16px;font-weight:800;flex:1}\n.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}\n.gauto{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}\n@media (max-width:900px){.g2,.g3{grid-template-columns:1fr}}\n.linha{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.linha>.cr{flex:1 1 160px;min-width:0}\n.esp{flex:1}.mu{color:var(--mu)}.pq{font-size:12.5px}.forte{font-weight:750}.num{font-variant-numeric:tabular-nums}.dir{text-align:right}\n.kpis{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px;margin-bottom:6px}\n.kpi{background:var(--card);border:1px solid var(--borda);border-radius:var(--raio);padding:16px;display:flex;gap:13px;align-items:center;position:relative;overflow:hidden}\n.kpi::after{content:\"\";position:absolute;right:-30px;top:-30px;width:90px;height:90px;border-radius:50%;background:color-mix(in srgb,var(--c,var(--pri)) 10%,transparent)}\n.kpi .bi{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:color-mix(in srgb,var(--c,var(--pri)) 15%,transparent);color:var(--c,var(--pri));flex:none}\n.kpi .r{font-size:11.5px;color:var(--mu);font-weight:700;text-transform:uppercase;letter-spacing:.06em}.kpi .v{font-size:21px;font-weight:800;letter-spacing:-.01em;font-variant-numeric:tabular-nums}\n.selo{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:750;border-radius:99px;padding:3px 10px;background:var(--card3);color:var(--tx2);white-space:nowrap}\n.selo.ok{background:var(--ok-bg);color:var(--ok)}.selo.av{background:var(--av-bg);color:var(--av)}.selo.er{background:var(--er-bg);color:var(--er)}.selo.info{background:var(--info-bg);color:var(--info)}\n.selo.pri{background:color-mix(in srgb,var(--pri) 15%,transparent);color:var(--pri)}\n.selo .pt{width:6px;height:6px;border-radius:50%;background:currentColor}\n.tabela{overflow-x:auto;border:1px solid var(--borda);border-radius:var(--raio);background:var(--card)}\ntable{width:100%;border-collapse:collapse}th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--borda);vertical-align:middle}\nth{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--mu);font-weight:750;background:var(--card2)}\ntr:last-child td{border-bottom:0}tbody tr{transition:background .12s}tbody tr:hover{background:var(--card2)}tr.clica{cursor:pointer}\n.vazio{text-align:center;padding:46px 16px;color:var(--mu)}.vazio .em{font-size:44px;margin-bottom:8px}.vazio b{display:block;color:var(--tx);font-size:15.5px;margin-bottom:4px}\n.chave{position:relative;width:44px;height:25px;flex:none;display:inline-block;margin:0}.chave input{opacity:0;width:0;height:0;position:absolute}\n.chave span{position:absolute;inset:0;background:var(--card3);border:1px solid var(--borda2);border-radius:99px;cursor:pointer;transition:.2s}\n.chave span::before{content:\"\";position:absolute;width:19px;height:19px;left:2px;top:2px;background:#fff;border-radius:50%;transition:.2s}\n.chave input:checked+span{background:var(--pri);border-color:transparent}.chave input:checked+span::before{transform:translateX(19px)}\n.seg{display:inline-flex;background:var(--card2);border:1px solid var(--borda);border-radius:12px;padding:3px;gap:2px;flex-wrap:wrap}\n.seg button{border:0;background:none;padding:7px 13px;border-radius:9px;font-weight:650;color:var(--mu);cursor:pointer;font-size:13px}\n.seg button.on{background:var(--card);color:var(--tx);box-shadow:0 1px 6px rgba(0,0,0,.25)}\n.chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--borda2);border-radius:99px;padding:6px 12px;font-size:13px;font-weight:600;cursor:pointer;background:var(--card2);user-select:none}\n.chip.on{border-color:var(--pri);background:color-mix(in srgb,var(--pri) 14%,transparent);color:var(--pri)}\n.barra-prog{height:8px;border-radius:9px;background:var(--card3);overflow:hidden}.barra-prog i{display:block;height:100%;background:linear-gradient(90deg,var(--pri),color-mix(in srgb,var(--pri) 55%,#fff));border-radius:9px;transition:width .4s}\n.esqueleto{background:linear-gradient(90deg,var(--card2),var(--card3),var(--card2));background-size:200% 100%;animation:brilho 1.2s infinite;border-radius:12px;min-height:16px}\n@keyframes brilho{to{background-position:-200% 0}}\n.girando{width:18px;height:18px;border:2.5px solid color-mix(in srgb,currentColor 25%,transparent);border-top-color:currentColor;border-radius:50%;animation:gira .8s linear infinite;display:inline-block}\n@keyframes gira{to{transform:rotate(360deg)}}\n.pulsa{animation:pulsa 2s infinite}@keyframes pulsa{0%,100%{box-shadow:0 0 0 0 color-mix(in srgb,var(--pri) 45%,transparent)}50%{box-shadow:0 0 0 7px transparent}}\n.aparece{animation:aparece .35s ease both}@keyframes aparece{from{opacity:0;transform:translateY(8px)}}\n/* ── avisos e janelas ── */\n.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--card3);color:var(--tx);border:1px solid var(--borda2);padding:12px 18px;border-radius:14px;font-weight:650;z-index:99;max-width:92vw;box-shadow:var(--sombra);display:flex;gap:9px;align-items:center;animation:aparece .25s}\n.toast::before{content:\"\";width:8px;height:8px;border-radius:50%;background:var(--ok);flex:none}.toast.er::before{background:var(--er)}\n.modal-fundo{position:fixed;inset:0;background:rgba(0,0,0,.62);backdrop-filter:blur(4px);display:flex;align-items:flex-end;justify-content:center;z-index:60;animation:aparece .2s}\n@media (min-width:700px){.modal-fundo{align-items:center;padding:20px}}\n.modal{background:var(--card);border:1px solid var(--borda2);width:100%;max-width:640px;max-height:92vh;overflow:auto;border-radius:22px 22px 0 0;padding:22px;box-shadow:var(--sombra)}\n.modal.larga{max-width:920px}@media (min-width:700px){.modal{border-radius:22px}}\n.modal h3{font-size:18px;font-weight:800;margin-bottom:4px}\n.modal .acoes{display:flex;gap:8px;justify-content:flex-end;margin-top:18px;position:sticky;bottom:-22px;background:var(--card);padding:14px 0 4px;flex-wrap:wrap}\n.login{min-height:100vh;display:grid;place-items:center;padding:20px;position:relative;z-index:1}\n.login .card{width:100%;max-width:410px;padding:28px}\n.login .topo-l{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;margin-bottom:8px}\n.login .topo-l .logo{width:58px;height:58px;border-radius:18px;display:grid;place-items:center;font-size:30px;background:linear-gradient(135deg,var(--pri),color-mix(in srgb,var(--pri) 40%,#000));box-shadow:var(--glow)}\n.login h2{font-size:21px;font-weight:800}\n.alerta{background:var(--er-bg);color:var(--er);border-radius:12px;padding:10px 13px;font-weight:650;margin:10px 0;font-size:13.5px}\n.nota{background:var(--info-bg);color:var(--info);border-radius:12px;padding:10px 13px;font-size:13px;font-weight:600}\n@media print{.side,.topo,.nao-imprime{display:none!important}body::before{display:none}main{padding:0}}\n\n.xadrez{background-color:#e9edf2;background-image:linear-gradient(45deg,#d5dbe3 25%,transparent 25%,transparent 75%,#d5dbe3 75%),linear-gradient(45deg,#d5dbe3 25%,transparent 25%,transparent 75%,#d5dbe3 75%);background-size:18px 18px;background-position:0 0,9px 9px}\n[data-theme=\"dark\"] .xadrez,:root:not([data-theme=\"light\"]) .xadrez{background-color:#1b2029;background-image:linear-gradient(45deg,#232a35 25%,transparent 25%,transparent 75%,#232a35 75%),linear-gradient(45deg,#232a35 25%,transparent 25%,transparent 75%,#232a35 75%)}\n.pacotes{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}\n.pac{cursor:pointer;transition:transform .15s,border-color .15s;padding:0;overflow:hidden}.pac:hover{transform:translateY(-2px);border-color:var(--pri)}\n.pac .capa{aspect-ratio:1.35;display:grid;place-items:center;font-size:54px}.pac .capa img{width:62%;height:auto;filter:drop-shadow(0 6px 14px rgba(0,0,0,.25))}\n.pac .rod{padding:12px 14px}.pac .rod b{display:block;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}\n.fig{border:1px solid var(--borda);border-radius:16px;overflow:hidden;background:var(--card);position:relative}\n.fig .im{aspect-ratio:1;display:grid;place-items:center;position:relative}.fig .im img{width:92%;height:92%;object-fit:contain}\n.fig .im .st{position:absolute;inset:0;display:grid;place-items:center;text-align:center;font-size:12.5px;color:var(--mu);padding:10px;gap:6px;align-content:center}\n.fig .pe{display:flex;align-items:center;gap:6px;padding:8px 10px;border-top:1px solid var(--borda);font-size:12.5px}\n.fig .pe span{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:650}\n.fig.off .im{opacity:.35}.fig .em{font-size:16px}\n.passo{display:flex;gap:12px;align-items:flex-start;margin-bottom:6px}.passo .n{width:28px;height:28px;border-radius:50%;background:var(--pri);color:#04130a;font-weight:800;display:grid;place-items:center;flex:none}\n.escolhas{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}\n.esc{border:2px solid var(--borda);border-radius:16px;padding:14px;cursor:pointer;background:var(--card2);text-align:center;transition:.15s}\n.esc.on{border-color:var(--pri);background:color-mix(in srgb,var(--pri) 12%,var(--card2))}.esc .e{font-size:30px}.esc b{display:block;margin-top:4px}.esc small{color:var(--mu);font-size:12px}\n.foto{width:120px;height:120px;border-radius:18px;border:2px dashed var(--borda2);display:grid;place-items:center;cursor:pointer;overflow:hidden;background:var(--card2);flex:none}\n.foto img{width:100%;height:100%;object-fit:cover}\n.fr{display:grid;grid-template-columns:44px minmax(0,1fr) minmax(0,1.3fr) 34px;gap:8px;align-items:center;margin-bottom:8px}\n.fr input{margin:0}@media (max-width:700px){.fr{grid-template-columns:44px minmax(0,1fr) 34px}.fr .ac{display:none}}\n.prog{display:flex;gap:12px;align-items:center;padding:14px 16px;border-radius:16px;background:color-mix(in srgb,var(--pri) 10%,var(--card2));border:1px solid color-mix(in srgb,var(--pri) 35%,transparent);margin-bottom:14px}\n</style></head><body>\n<div id=\"app\"></div>\n<script>\nconst API = location.origin + '/webhook/fig-api';\nconst IMG = id => location.origin + '/webhook/fig-img?id=' + id;\nconst PUB = c => location.origin + '/webhook/fig-ver?c=' + c;\n// Funções comuns dos painéis novos (API, avisos, janelas, fotos, ícones, menu lateral). API = endereço do webhook da API.\nconst $ = (s, el = document) => el.querySelector(s);\nconst $$ = (s, el = document) => [...el.querySelectorAll(s)];\nconst esc = s => String(s ?? '').replace(/[&<>\"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '\"': '&quot;', \"'\": '&#39;' }[c]));\nconst brl = v => 'R$ ' + Number(v || 0).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });\nconst brl0 = v => 'R$ ' + Number(v || 0).toLocaleString('pt-BR', { maximumFractionDigits: 0 });\nconst numIn = v => { const s = String(v ?? '').trim(); if (!s) return 0; return s.includes(',') ? Number(s.replace(/\\./g, '').replace(',', '.')) || 0 : Number(s) || 0; };\nconst dataBR = d => d ? new Date(String(d).length === 10 ? d + 'T12:00:00' : d).toLocaleDateString('pt-BR') : '';\nconst horaBR = d => d ? new Date(d).toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }) : '';\nconst guarda = { ler(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, gravar(k, v) { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch (e) {} } };\nconst iniciais = n => String(n || '?').trim().split(/\\s+/).slice(0, 2).map(p => p[0]).join('').toUpperCase();\nfunction quando(iso) { if (!iso) return ''; const s = (Date.now() - new Date(iso)) / 1000; if (s < 60) return 'agora'; if (s < 3600) return Math.floor(s / 60) + ' min'; if (s < 86400) return Math.floor(s / 3600) + ' h'; if (s < 86400 * 7) return Math.floor(s / 86400) + ' d'; return dataBR(iso); }\n\n// ícones (traço, estilo lucide)\nconst ICONES = {\n  inicio: '<rect x=\"3\" y=\"3\" width=\"7\" height=\"9\" rx=\"1.5\"/><rect x=\"14\" y=\"3\" width=\"7\" height=\"5\" rx=\"1.5\"/><rect x=\"14\" y=\"12\" width=\"7\" height=\"9\" rx=\"1.5\"/><rect x=\"3\" y=\"16\" width=\"7\" height=\"5\" rx=\"1.5\"/>',\n  doc: '<path d=\"M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z\"/><path d=\"M14 2v6h6M8 13h8M8 17h5\"/>',\n  caixa: '<path d=\"M21 8 12 3 3 8v8l9 5 9-5z\"/><path d=\"m3 8 9 5 9-5M12 13v8\"/>',\n  pessoas: '<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"/><circle cx=\"9\" cy=\"7\" r=\"4\"/><path d=\"M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75\"/>',\n  config: '<circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z\"/>',\n  link: '<path d=\"M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71\"/><path d=\"M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71\"/>',\n  mais: '<path d=\"M12 5v14M5 12h14\"/>', sair: '<path d=\"M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9\"/>',\n  lua: '<path d=\"M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z\"/>', menu: '<path d=\"M3 6h18M3 12h18M3 18h18\"/>',\n  dinheiro: '<path d=\"M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6\"/>', olho: '<path d=\"M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>',\n  ok: '<path d=\"M20 6 9 17l-5-5\"/>', x: '<path d=\"M18 6 6 18M6 6l12 12\"/>', lapis: '<path d=\"M12 20h9M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4z\"/>',\n  lixo: '<path d=\"M3 6h18M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6M10 11v6M14 11v6M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2\"/>',\n  copiar: '<rect x=\"9\" y=\"9\" width=\"13\" height=\"13\" rx=\"2\"/><path d=\"M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1\"/>',\n  zap: '<path d=\"M13 2 3 14h9l-1 8 10-12h-9z\"/>', estrela: '<path d=\"m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z\"/>',\n  baixar: '<path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3\"/>', whats: '<path d=\"M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z\"/>',\n  calendario: '<rect x=\"3\" y=\"4\" width=\"18\" height=\"18\" rx=\"2\"/><path d=\"M16 2v4M8 2v4M3 10h18\"/>', relogio: '<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 6v6l4 2\"/>',\n  grafico: '<path d=\"M3 3v18h18\"/><path d=\"m19 9-5 5-4-4-3 3\"/>', tesoura: '<circle cx=\"6\" cy=\"6\" r=\"3\"/><circle cx=\"6\" cy=\"18\" r=\"3\"/><path d=\"M20 4 8.12 15.88M14.47 14.48 20 20M8.12 8.12 12 12\"/>',\n  imagem: '<rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"/><circle cx=\"8.5\" cy=\"8.5\" r=\"1.5\"/><path d=\"m21 15-5-5L5 21\"/>', presente: '<path d=\"M20 12v10H4V12M2 7h20v5H2zM12 22V7M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z\"/>',\n  sorriso: '<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01\"/>', varinha: '<path d=\"m15 4 5 5M4 20 15 9M17 2v4M21 6h-4M19 11v2M3 7h2\"/>',\n  busca: '<circle cx=\"11\" cy=\"11\" r=\"8\"/><path d=\"m21 21-4.35-4.35\"/>', alvo: '<circle cx=\"12\" cy=\"12\" r=\"10\"/><circle cx=\"12\" cy=\"12\" r=\"6\"/><circle cx=\"12\" cy=\"12\" r=\"2\"/>',\n  mensagem: '<path d=\"M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z\"/>', tag: '<path d=\"M20.59 13.41 13.42 20.58a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z\"/><path d=\"M7 7h.01\"/>',\n  pix: '<path d=\"m12 2 4 4-4 4-4-4zM12 14l4 4-4 4-4-4zM2 12l4-4 4 4-4 4zM14 12l4-4 4 4-4 4z\"/>', cartao: '<rect x=\"1\" y=\"4\" width=\"22\" height=\"16\" rx=\"2\"/><path d=\"M1 10h22\"/>',\n};\nconst ic = (n, cls = '') => `<svg class=\"i ${cls}\" viewBox=\"0 0 24 24\">${ICONES[n] || ICONES.doc}</svg>`;\n\nasync function api(acao, dados = {}, tentativas = 2) {\n  for (let i = 0; i < tentativas; i++) {\n    try {\n      const r = await fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ acao, token: window.TOKEN || '', ...dados }) });\n      const t = await r.text(); let j;\n      try { j = JSON.parse(t); } catch (e) { throw new Error(r.status >= 500 ? 'O servidor demorou. Tente de novo.' : 'Resposta inválida do servidor.'); }\n      if (j && j.sair && typeof sair === 'function') { sair(true); throw new Error(j.erro); }\n      return j;\n    } catch (e) {\n      if (i === tentativas - 1) return { ok: false, erro: e.message && e.message !== 'Failed to fetch' ? e.message : 'Sem conexão. Tente de novo.' };\n      await new Promise(r => setTimeout(r, 900));\n    }\n  }\n}\nfunction aviso(msg, erro = false) {\n  $$('.toast').forEach(x => x.remove());\n  const t = document.createElement('div'); t.className = 'toast' + (erro ? ' er' : ''); t.textContent = msg;\n  document.body.appendChild(t); setTimeout(() => t.remove(), erro ? 5000 : 2800);\n}\nasync function chama(acao, dados, ok) { const j = await api(acao, dados); if (!j.ok) { aviso(j.erro || 'Algo deu errado.', true); return null; } if (ok) aviso(ok); return j; }\nasync function ocupado(botao, fn) { const o = botao.innerHTML; botao.disabled = true; botao.innerHTML = '<span class=\"girando\"></span>'; try { return await fn(); } finally { botao.disabled = false; botao.innerHTML = o; } }\nfunction modal(html, aoAbrir, larga = false) {\n  const f = document.createElement('div'); f.className = 'modal-fundo';\n  f.innerHTML = `<div class=\"modal${larga ? ' larga' : ''}\" role=\"dialog\">${html}</div>`;\n  f.addEventListener('mousedown', e => { if (e.target === f) f.remove(); });\n  document.body.appendChild(f);\n  const m = f.firstChild; m.fechar = () => f.remove();\n  $$('[data-fechar]', m).forEach(b => b.onclick = m.fechar);\n  if (aoAbrir) aoAbrir(m);\n  return m;\n}\nfunction confirma(msg, sim = 'Sim') { return new Promise(res => { const m = modal(`<h3>${esc(msg)}</h3><div class=\"acoes\"><button class=\"btn\" data-n>Cancelar</button><button class=\"btn pri\" data-s>${esc(sim)}</button></div>`);\n  $('[data-n]', m).onclick = () => { m.fechar(); res(false); }; $('[data-s]', m).onclick = () => { m.fechar(); res(true); }; }); }\nfunction copiar(t, msg = 'Copiado!') { (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => aviso(msg)).catch(() => { const a = document.createElement('textarea'); a.value = t; document.body.appendChild(a); a.select(); document.execCommand('copy'); a.remove(); aviso(msg); }); }\nfunction reduzFoto(arquivo, max = 1400, qual = 0.85, tipo = 'image/jpeg') {\n  return new Promise((res, rej) => {\n    const url = URL.createObjectURL(arquivo); const img = new Image();\n    img.onload = () => { const k = Math.min(1, max / Math.max(img.width, img.height)); const c = document.createElement('canvas');\n      c.width = Math.round(img.width * k); c.height = Math.round(img.height * k); const g = c.getContext('2d');\n      if (tipo === 'image/jpeg') { g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); }\n      g.drawImage(img, 0, 0, c.width, c.height); URL.revokeObjectURL(url); res(c.toDataURL(tipo, qual).split(',')[1]); };\n    img.onerror = () => { URL.revokeObjectURL(url); rej(new Error('Não consegui abrir essa foto (use JPG ou PNG).')); };\n    img.src = url;\n  });\n}\nfunction tema() { const s = guarda.ler('tema'); if (s) document.documentElement.dataset.theme = s; }\nfunction trocaTema() { const n = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light'; document.documentElement.dataset.theme = n; guarda.gravar('tema', n); }\nfunction bipe() { try { const c = new (window.AudioContext || window.webkitAudioContext)(); const o = c.createOscillator(); const g = c.createGain();\n  o.connect(g); g.connect(c.destination); o.frequency.value = 880; g.gain.value = .12; o.start(); setTimeout(() => { o.frequency.value = 1320; }, 140); setTimeout(() => { o.stop(); c.close(); }, 320); } catch (e) {} }\nfunction pixCopiaECola({ chave, nome, cidade, valor, txid }) {\n  const emv = (id, v) => id + String(String(v).length).padStart(2, '0') + v;\n  const ascii = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^A-Za-z0-9 ]/g, '').trim().toUpperCase();\n  let s = emv('00', '01') + emv('26', emv('00', 'br.gov.bcb.pix') + emv('01', chave)) + emv('52', '0000') + emv('53', '986');\n  if (valor > 0) s += emv('54', Number(valor).toFixed(2));\n  s += emv('58', 'BR') + emv('59', ascii(nome).slice(0, 25) || 'LOJA') + emv('60', ascii(cidade).slice(0, 15) || 'BRASIL');\n  s += emv('62', emv('05', String(txid || '***').replace(/[^A-Za-z0-9]/g, '').slice(0, 25) || '***')) + '6304';\n  let crc = 0xFFFF;\n  for (let i = 0; i < s.length; i++) { crc ^= s.charCodeAt(i) << 8; for (let j = 0; j < 8; j++) { crc = (crc & 0x8000) ? ((crc << 1) ^ 0x1021) : (crc << 1); crc &= 0xFFFF; } }\n  return s + crc.toString(16).toUpperCase().padStart(4, '0');\n}\n// monta a casca do painel: barra lateral + topo. abas = [{id, nome, icone, grupo?}]\nfunction casca({ marca, sub, logo, abas, usuario, papel, aoAbrir }) {\n  $('#app').innerHTML = `<div class=\"app\" id=\"casca\"><aside class=\"side\">\n      <div class=\"marca\"><div class=\"logo\">${logo ? `<img src=\"${esc(logo)}\" alt=\"\">` : esc(marca.slice(0, 1))}</div><div style=\"min-width:0\"><div class=\"nm\">${esc(marca)}</div><div class=\"sb\">${esc(sub || '')}</div></div></div>\n      <nav class=\"nav\">${abas.map(a => (a.grupo ? `<div class=\"grupo\">${esc(a.grupo)}</div>` : '') + `<button data-aba=\"${a.id}\">${ic(a.icone)}<span>${esc(a.nome)}</span><span class=\"bolha\" hidden></span></button>`).join('')}</nav>\n      <div class=\"pe\"><div class=\"avatar\">${esc(iniciais(usuario))}</div><div class=\"quem\"><b>${esc(usuario)}</b><span>${esc(papel)}</span></div>\n        <button class=\"btn fant ic\" title=\"Tema claro/escuro\" onclick=\"trocaTema()\">${ic('lua')}</button><button class=\"btn fant ic\" title=\"Sair\" onclick=\"sair()\">${ic('sair')}</button></div>\n    </aside><div class=\"principal\"><header class=\"topo\"><button class=\"btn fant ic menu-cel\" id=\"abre-menu\">${ic('menu')}</button><h1 id=\"titulo\"></h1><div class=\"acoes\" id=\"acoes-topo\"></div></header><main id=\"tela\"></main></div></div>`;\n  $('#abre-menu').onclick = () => $('#casca').classList.toggle('menu-aberto');\n  $('#casca').addEventListener('click', e => { if (e.target.id === 'casca') $('#casca').classList.remove('menu-aberto'); });\n  $$('[data-aba]').forEach(b => b.onclick = () => { $('#casca').classList.remove('menu-aberto'); aoAbrir(b.dataset.aba); });\n}\nfunction marcaAba(id, titulo, acoesHtml = '') {\n  $$('[data-aba]').forEach(b => b.classList.toggle('on', b.dataset.aba === id));\n  $('#titulo').textContent = titulo; $('#acoes-topo').innerHTML = acoesHtml; location.hash = id; window.scrollTo(0, 0);\n}\nfunction bolha(aba, n) { const b = $(`[data-aba=\"${aba}\"] .bolha`); if (b) { b.hidden = !n; b.textContent = n; } }\nfunction telaEntrar({ titulo, emoji, campos, rodape, aoEntrar, erro }) {\n  $('#app').innerHTML = `<div class=\"login\"><div class=\"card aparece\"><div class=\"topo-l\"><div class=\"logo\">${emoji}</div><h2>${esc(titulo)}</h2></div>\n    ${erro ? `<div class=\"alerta\">${esc(erro)}</div>` : ''}${campos}<button class=\"btn pri gr bl\" style=\"margin-top:18px\" id=\"entrar\">Entrar</button>\n    <p class=\"mu pq\" style=\"margin-top:14px;text-align:center\">${rodape || ''}</p></div></div>`;\n  const ir = () => ocupado($('#entrar'), aoEntrar);\n  $('#entrar').onclick = ir; $$('.login input').forEach(i => i.onkeydown = e => { if (e.key === 'Enter') ir(); });\n}\n\ntema();\nconst ESTILOS = [['3d', '🧸', '3D fofo'], ['cartoon', '🖍️', 'Desenho'], ['anime', '🌸', 'Anime'], ['aquarela', '🎨', 'Aquarela'], ['pixel', '👾', 'Pixel'], ['realista', '📷', 'Realista']];\nconst PERS = [['dono', '🧑', 'Eu (o dono)', 'envie uma foto sua'], ['mascote', '🐻', 'O mascote', 'envie a imagem dele'], ['descricao', '✍️', 'Inventar um', 'descreva e a IA cria']];\nconst ST = { rascunho: ['📝 Rascunho', ''], gerando: ['⏳ Gerando', 'av'], pronto: ['✅ Pronto', 'ok'], erro: ['⚠️ Com erro', 'er'] };\nlet EU = null, TIMER = null;\nconst params = new URLSearchParams(location.search);\nwindow.TOKEN = guarda.ler('fig_token');\nfunction sair(silencioso) { if (!silencioso) api('sair'); guarda.gravar('fig_token', null); window.TOKEN = ''; clearInterval(TIMER); entrar(); }\nfunction entrar(msg) {\n  telaEntrar({ titulo: 'Figurinhas', emoji: '😄', erro: msg,\n    campos: `<label>Código da conta</label><input id=\"ct\" value=\"${esc(params.get('c') || guarda.ler('fig_conta') || '')}\" autocapitalize=\"off\">\n      <label>Usuário</label><input id=\"lg\" value=\"dono\" autocapitalize=\"off\"><label>Senha</label><input id=\"sn\" type=\"password\">`,\n    rodape: `Ainda não tem conta? <a href=\"${location.origin}/webhook/fig-criar\">Crie grátis</a>`,\n    aoEntrar: async () => { const j = await api('login', { conta: $('#ct').value.trim(), login: $('#lg').value.trim(), senha: $('#sn').value });\n      if (!j.ok) return aviso(j.erro, true); window.TOKEN = j.token; guarda.gravar('fig_token', j.token); guarda.gravar('fig_conta', $('#ct').value.trim().toLowerCase()); iniciar(); } });\n}\nasync function iniciar() {\n  if (!window.TOKEN) return entrar();\n  const j = await api('eu'); if (!j.ok) return entrar(j.sair ? '' : j.erro);\n  EU = j; const C = j.conta;\n  document.documentElement.style.setProperty('--pri', C.cor || '#22C55E');\n  casca({ marca: C.nome, sub: 'Figurinhas', abas: [{ id: 'pacotes', nome: 'Meus pacotes', icone: 'sorriso' }, { id: 'novo', nome: 'Novo pacote', icone: 'mais' },\n    { id: 'config', nome: 'Minha empresa', icone: 'config', grupo: 'Ajustes' }], usuario: j.usuario.nome, papel: 'Dono', aoAbrir: abrir });\n  const h = location.hash.slice(1).split(':');\n  abrir(h[0] === 'pacote' && h[1] ? 'pacote' : (['pacotes', 'novo', 'config'].includes(h[0]) ? h[0] : 'pacotes'), h[1]);\n}\nfunction abrir(aba, arg) { clearInterval(TIMER); ({ pacotes: telaPacotes, novo: () => telaEditar(null), config: telaConfig, pacote: () => telaPacote(arg) })[aba](); }\n\nasync function telaPacotes() {\n  marcaAba('pacotes', 'Meus pacotes', `<button class=\"btn pri\" onclick=\"abrir('novo')\">${ic('mais')}<span>Novo pacote</span></button>`);\n  $('#tela').innerHTML = '<div class=\"pacotes\">' + '<div class=\"card esqueleto\" style=\"height:230px\"></div>'.repeat(3) + '</div>';\n  const j = await chama('pacotes'); if (!j) return;\n  if (!j.pacotes.length) { $('#tela').innerHTML = `<div class=\"card vazio aparece\"><div class=\"em\">😄</div><b>Nenhum pacote ainda</b>Crie o primeiro: escolha o personagem, o estilo e as frases.<br><br>\n    <button class=\"btn pri gr\" onclick=\"abrir('novo')\">${ic('mais')} Criar pacote</button></div>`; return; }\n  $('#tela').innerHTML = `<div class=\"pacotes aparece\">${j.pacotes.map(p => `<div class=\"card pac\" onclick=\"abrir('pacote','${p.codigo}')\">\n    <div class=\"capa xadrez\">${p.capa ? `<img src=\"${IMG(p.capa)}\" alt=\"\">` : (p.status === 'gerando' ? '<span class=\"girando\" style=\"width:34px;height:34px\"></span>' : '😄')}</div>\n    <div class=\"rod\"><b>${esc(p.nome)}</b><div class=\"linha\" style=\"margin-top:6px\"><span class=\"selo ${ST[p.status][1]}\">${ST[p.status][0]}</span><span class=\"mu pq\">${p.prontas}/${p.total} prontas</span></div></div></div>`).join('')}</div>`;\n  if (j.pacotes.some(p => p.status === 'gerando')) TIMER = setInterval(async () => { const k = await api('pacotes'); if (k.ok && !k.pacotes.some(p => p.status === 'gerando')) telaPacotes(); }, 15000);\n}\n\nasync function telaPacote(cod) {\n  marcaAba('pacotes', 'Pacote'); location.hash = 'pacote:' + cod;\n  const j = await chama('pacote_ver', { codigo: cod }); if (!j) return abrir('pacotes');\n  const P = j.pacote, figs = P.figurinhas, ger = figs.filter(f => f.status === 'gerando').length;\n  $('#titulo').textContent = P.nome;\n  $('#acoes-topo').innerHTML = `<button class=\"btn\" onclick=\"telaEditar('${cod}')\">${ic('lapis')}<span>Editar</span></button>\n    <button class=\"btn\" onclick=\"copiar('${PUB(cod)}','Link da página copiado!')\">${ic('link')}<span>Link para clientes</span></button>\n    <button class=\"btn pri\" id=\"bz\">${ic('baixar')}<span>Baixar pacote</span></button>`;\n  const falta = figs.filter(f => f.ativa && f.status !== 'pronta' && f.status !== 'gerando').length;\n  $('#tela').innerHTML = `<div class=\"aparece\">\n    ${ger ? `<div class=\"prog\"><span class=\"girando\"></span><div class=\"esp\"><b>Gerando ${ger} figurinha(s)…</b><div class=\"mu pq\">Sai 1 por minuto. Pode fechar esta página: elas continuam saindo.</div>\n      <div class=\"barra-prog\" style=\"margin-top:8px\"><i style=\"width:${Math.round(100 * P.prontas / Math.max(1, P.total))}%\"></i></div></div><b class=\"num\">${P.prontas}/${P.total}</b></div>` : ''}\n    ${!ger && falta ? `<div class=\"prog\"><div class=\"esp\"><b>${falta} figurinha(s) para gerar</b><div class=\"mu pq\">As que já estão prontas não são refeitas.</div></div><button class=\"btn pri\" id=\"bg\">${ic('varinha')} Gerar agora</button></div>` : ''}\n    <div class=\"grade\">${figs.map(f => `<div class=\"fig${f.ativa ? '' : ' off'}\">\n      <div class=\"im xadrez\">${f.status === 'pronta' && f.arquivo ? `<img src=\"${IMG(f.arquivo)}\" alt=\"${esc(f.frase)}\" loading=\"lazy\">` :\n        `<div class=\"st\">${f.status === 'gerando' ? '<span class=\"girando\"></span>na fila' : f.status === 'erro' ? '⚠️<br>' + esc(f.erro || 'não saiu') : '⏳ ainda não gerada'}</div>`}</div>\n      <div class=\"pe\"><span class=\"em\">${esc(f.emoji)}</span><span title=\"${esc(f.frase)}\">${esc(f.frase)}</span>\n        <label class=\"chave\" title=\"Entra no pacote\"><input type=\"checkbox\" ${f.ativa ? 'checked' : ''} data-at=\"${f.id}\"><span></span></label>\n        <button class=\"btn fant ic\" title=\"Refazer esta\" data-rf=\"${f.id}\" ${f.status === 'gerando' ? 'disabled' : ''}>${ic('varinha')}</button></div></div>`).join('')}</div>\n    <p class=\"mu pq\" style=\"margin-top:16px\">💡 <b>Como pôr no WhatsApp:</b> baixe o pacote (.zip), abra um app de figurinhas (ex.: <i>Sticker Maker</i>), crie um pacote e importe os arquivos. Ou mande o link da página para os clientes.</p></div>`;\n  $('#bz').onclick = () => ocupado($('#bz'), async () => { const k = await chama('pacote_zip', { codigo: cod }); if (k && k.ok) { aviso('Pacote pronto!'); location.href = IMG(k.zip); } });\n  if ($('#bg')) $('#bg').onclick = () => ocupado($('#bg'), async () => { if (await chama('pacote_gerar', { codigo: cod }, 'Na fila! Sai 1 por minuto.')) telaPacote(cod); });\n  $$('[data-at]').forEach(c => c.onchange = async () => { await chama('figurinha_ativa', { id: +c.dataset.at, ativa: c.checked }); c.closest('.fig').classList.toggle('off', !c.checked); });\n  $$('[data-rf]').forEach(b => b.onclick = () => refazer(cod, figs.find(f => f.id === +b.dataset.rf)));\n  if (ger) TIMER = setInterval(async () => { const k = await api('pacote_ver', { codigo: cod }); if (k.ok && (k.pacote.prontas !== P.prontas || !k.pacote.figurinhas.some(f => f.status === 'gerando'))) { clearInterval(TIMER); telaPacote(cod); } }, 12000);\n}\nfunction refazer(cod, f) {\n  const m = modal(`<h3>${ic('varinha')} Refazer figurinha</h3><p class=\"mu\">Mude a frase ou o que o personagem faz (em inglês funciona melhor, mas português também vai).</p>\n    <label>Frase</label><input id=\"rf-fr\" maxlength=\"40\" value=\"${esc(f.frase)}\"><label>O que ele está fazendo</label><textarea id=\"rf-ac\" maxlength=\"200\">${esc(f.acao)}</textarea>\n    <div class=\"acoes\"><button class=\"btn\" data-fechar>Cancelar</button><button class=\"btn pri\" id=\"rf-ok\">Refazer</button></div>`);\n  $('#rf-ok', m).onclick = () => ocupado($('#rf-ok', m), async () => { if (await chama('figurinha_refazer', { codigo: cod, id: f.id, frase: $('#rf-fr', m).value, acao: $('#rf-ac', m).value }, 'Na fila!')) { m.fechar(); telaPacote(cod); } });\n}\n\nlet ED = null;\nasync function telaEditar(cod) {\n  clearInterval(TIMER);\n  marcaAba(cod ? 'pacotes' : 'novo', cod ? 'Editar pacote' : 'Novo pacote');\n  ED = { codigo: cod, nome: '', personagem: 'dono', descricao: '', referencia: '', estilo: '3d', com_frase: true, borda: true, frases: EU.frases.map(x => ({ ...x })) };\n  if (cod) { const j = await chama('pacote_ver', { codigo: cod }); if (!j) return; const P = j.pacote;\n    Object.assign(ED, { nome: P.nome, personagem: P.personagem, descricao: P.descricao, referencia: P.referencia || '', estilo: P.estilo, com_frase: P.com_frase, borda: P.borda,\n      frases: P.figurinhas.map(f => ({ frase: f.frase, acao: f.acao, emoji: f.emoji })), antes: { personagem: P.personagem, referencia: P.referencia || '', estilo: P.estilo, descricao: P.descricao, com_frase: P.com_frase, borda: P.borda } }); }\n  desenhaEditar();\n}\nfunction desenhaEditar() {\n  const pers = PERS.find(p => p[0] === ED.personagem);\n  $('#tela').innerHTML = `<div class=\"aparece\" style=\"max-width:900px\">\n    <div class=\"card\"><div class=\"passo\"><div class=\"n\">1</div><div class=\"esp\"><h3>Nome do pacote</h3><input id=\"e-nome\" maxlength=\"60\" value=\"${esc(ED.nome)}\" placeholder=\"ex.: Atendimento ${esc(EU.conta.nome)}\"></div></div></div>\n    <div class=\"card\" style=\"margin-top:14px\"><div class=\"passo\"><div class=\"n\">2</div><div class=\"esp\"><h3>Quem aparece nas figurinhas?</h3>\n      <div class=\"escolhas\">${PERS.map(p => `<div class=\"esc${p[0] === ED.personagem ? ' on' : ''}\" data-ps=\"${p[0]}\"><div class=\"e\">${p[1]}</div><b>${p[2]}</b><small>${p[3]}</small></div>`).join('')}</div>\n      <div class=\"linha\" style=\"margin-top:14px;align-items:flex-start\">\n        ${ED.personagem !== 'descricao' ? `<label class=\"foto\" for=\"e-foto\">${ED.referencia ? `<img src=\"${IMG(ED.referencia)}\">` : `<span class=\"mu pq\" style=\"text-align:center\">${ic('imagem')}<br>Enviar foto</span>`}</label><input type=\"file\" id=\"e-foto\" accept=\"image/*\" hidden>` : ''}\n        <div class=\"esp\"><label style=\"margin-top:0\">${ED.personagem === 'descricao' ? 'Como é o mascote?' : 'Detalhes (opcional)'}</label>\n          <textarea id=\"e-desc\" maxlength=\"600\" placeholder=\"${ED.personagem === 'descricao' ? 'ex.: um pãozinho fofo com chapéu de chef e avental verde' : ED.personagem === 'dono' ? 'ex.: use avental azul da loja, óculos' : 'ex.: o urso tem cachecol vermelho'}\">${esc(ED.descricao)}</textarea>\n          <p class=\"mu pq\">${ED.personagem === 'dono' ? '📸 Foto de frente, rosto bem iluminado. A IA faz uma versão desenhada parecida com você.' : ED.personagem === 'mascote' ? '🐻 Imagem do mascote em fundo simples.' : '✨ Quanto mais detalhes (cores, roupa, acessórios), melhor.'}</p></div></div></div></div></div>\n    <div class=\"card\" style=\"margin-top:14px\"><div class=\"passo\"><div class=\"n\">3</div><div class=\"esp\"><h3>Estilo</h3>\n      <div class=\"escolhas\">${ESTILOS.map(e => `<div class=\"esc${e[0] === ED.estilo ? ' on' : ''}\" data-es=\"${e[0]}\"><div class=\"e\">${e[1]}</div><b>${e[2]}</b></div>`).join('')}</div>\n      <div class=\"linha\" style=\"margin-top:14px\"><label class=\"chave\"><input type=\"checkbox\" id=\"e-cf\" ${ED.com_frase ? 'checked' : ''}><span></span></label><span>Escrever a frase na figurinha</span>\n        <span style=\"width:20px\"></span><label class=\"chave\"><input type=\"checkbox\" id=\"e-bd\" ${ED.borda ? 'checked' : ''}><span></span></label><span>Borda branca</span></div></div></div></div>\n    <div class=\"card\" style=\"margin-top:14px\"><div class=\"passo\"><div class=\"n\">4</div><div class=\"esp\"><h3>Frases <span class=\"selo\">${ED.frases.length}/30</span></h3>\n      <div class=\"sub\">Emoji · frase (aparece escrita) · o que o personagem faz</div>\n      <div id=\"e-frs\">${ED.frases.map((f, i) => `<div class=\"fr\"><input value=\"${esc(f.emoji)}\" maxlength=\"8\" data-i=\"${i}\" data-k=\"emoji\" style=\"text-align:center\">\n        <input value=\"${esc(f.frase)}\" maxlength=\"40\" data-i=\"${i}\" data-k=\"frase\" placeholder=\"Frase\"><input class=\"ac\" value=\"${esc(f.acao)}\" maxlength=\"200\" data-i=\"${i}\" data-k=\"acao\" placeholder=\"ex.: waving happily\">\n        <button class=\"btn fant ic\" data-rm=\"${i}\" title=\"Tirar\">${ic('x')}</button></div>`).join('')}</div>\n      <div class=\"linha\"><button class=\"btn\" id=\"e-add\">${ic('mais')} Frase</button><button class=\"btn fant\" id=\"e-pad\">Voltar às 15 padrão</button></div></div></div></div>\n    <div class=\"linha\" style=\"margin-top:18px;justify-content:flex-end\"><button class=\"btn\" id=\"e-salva\">Só salvar</button><button class=\"btn pri gr\" id=\"e-gera\">${ic('varinha')} Salvar e gerar</button></div></div>`;\n  const lerCampos = () => { ED.nome = $('#e-nome').value; ED.descricao = $('#e-desc').value; ED.com_frase = $('#e-cf').checked; ED.borda = $('#e-bd').checked;\n    $$('#e-frs [data-i]').forEach(x => ED.frases[+x.dataset.i][x.dataset.k] = x.value); };\n  $$('[data-ps]').forEach(x => x.onclick = () => { lerCampos(); ED.personagem = x.dataset.ps; desenhaEditar(); });\n  $$('[data-es]').forEach(x => x.onclick = () => { lerCampos(); ED.estilo = x.dataset.es; desenhaEditar(); });\n  $$('[data-rm]').forEach(x => x.onclick = () => { lerCampos(); ED.frases.splice(+x.dataset.rm, 1); desenhaEditar(); });\n  $('#e-add').onclick = () => { lerCampos(); if (ED.frases.length >= 30) return aviso('O WhatsApp aceita até 30 por pacote.', true); ED.frases.push({ emoji: '😀', frase: '', acao: '' }); desenhaEditar(); };\n  $('#e-pad').onclick = () => { lerCampos(); ED.frases = EU.frases.map(x => ({ ...x })); desenhaEditar(); };\n  if ($('#e-foto')) $('#e-foto').onchange = async e => { const a = e.target.files[0]; if (!a) return; lerCampos();\n    try { const b64 = await reduzFoto(a, 1024, 0.88); const j = await chama('foto_salvar', { b64 }); if (j) { ED.referencia = j.id; desenhaEditar(); } } catch (er) { aviso(er.message, true); } };\n  const salvar = async gerar => { lerCampos();\n    const A = ED.antes, mudou = A && (A.personagem !== ED.personagem || A.referencia !== ED.referencia || A.estilo !== ED.estilo || A.descricao !== ED.descricao || A.com_frase !== ED.com_frase || A.borda !== ED.borda);\n    if (mudou && !(await confirma('Você mudou o personagem ou o estilo. Refazer todas as figurinhas?', 'Refazer todas'))) return;\n    const j = await chama('pacote_salvar', { codigo: ED.codigo || '', nome: ED.nome, personagem: ED.personagem, descricao: ED.descricao, referencia: ED.referencia, estilo: ED.estilo,\n      com_frase: ED.com_frase, borda: ED.borda, refazer: !!mudou, frases: ED.frases.filter(f => f.frase.trim()) });\n    if (!j) return;\n    if (gerar) { const g = await api('pacote_gerar', { codigo: j.codigo }); aviso(g.ok ? 'Na fila! Sai 1 figurinha por minuto.' : g.erro, !g.ok); } else aviso('Salvo!');\n    abrir('pacote', j.codigo); };\n  $('#e-salva').onclick = () => ocupado($('#e-salva'), () => salvar(false));\n  $('#e-gera').onclick = () => ocupado($('#e-gera'), () => salvar(true));\n}\n\nfunction telaConfig() {\n  marcaAba('config', 'Minha empresa'); const C = EU.conta;\n  $('#tela').innerHTML = `<div class=\"card aparece\" style=\"max-width:620px\"><label style=\"margin-top:0\">Nome da empresa</label><input id=\"c-nome\" value=\"${esc(C.nome)}\" maxlength=\"60\">\n    <label>Ramo</label><input id=\"c-ramo\" value=\"${esc(C.ramo)}\" maxlength=\"80\"><label>WhatsApp</label><input id=\"c-zap\" value=\"${esc(C.whatsapp)}\" inputmode=\"tel\">\n    <label>Cor da marca (contorno da frase e do painel)</label><input id=\"c-cor\" type=\"color\" value=\"${esc(C.cor)}\" style=\"height:46px\">\n    <p class=\"mu pq\" style=\"margin-top:10px\">Código da conta: <b>${esc(C.slug)}</b></p>\n    <div class=\"linha\" style=\"justify-content:flex-end;margin-top:16px\"><button class=\"btn pri\" id=\"c-ok\">Salvar</button></div></div>`;\n  $('#c-ok').onclick = () => ocupado($('#c-ok'), async () => { if (await chama('config_salvar', { nome: $('#c-nome').value, ramo: $('#c-ramo').value, whatsapp: $('#c-zap').value, cor: $('#c-cor').value }, 'Salvo!')) iniciar(); });\n}\niniciar();\n</script></body></html>\n",
+    "options": {
+     "responseHeaders": {
+      "entries": [
+       {
+        "name": "Content-Type",
+        "value": "text/html; charset=UTF-8"
+       },
+       {
+        "name": "Cache-Control",
+        "value": "no-store"
+       },
+       {
+        "name": "Access-Control-Allow-Origin",
+        "value": "*"
+       }
+      ]
+     }
+    }
+   },
+   "id": "9703e602-3382-576d-b5b9-b327ebcfffcd",
+   "name": "📤 Painel",
+   "type": "n8n-nodes-base.respondToWebhook",
+   "typeVersion": 1.1,
+   "position": [
+    -180,
+    -340
+   ]
+  },
+  {
+   "parameters": {
+    "path": "fig-ver",
+    "responseMode": "responseNode",
+    "options": {}
+   },
+   "id": "15f2203e-b30a-54e0-9dec-3768b3923284",
+   "name": "🔔 Página pública do pacote",
+   "type": "n8n-nodes-base.webhook",
+   "typeVersion": 2,
+   "position": [
+    -420,
+    -120
+   ],
+   "webhookId": "09f8d695-b6c2-5586-b2f1-8e6ee7746cbc"
+  },
+  {
+   "parameters": {
+    "respondWith": "text",
+    "responseBody": "<!DOCTYPE html><html lang=\"pt-BR\"><head><meta charset=\"UTF-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1,viewport-fit=cover\">\n<title>Figurinhas para WhatsApp</title><meta name=\"theme-color\" content=\"#050507\">\n<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\"><link href=\"https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap\" rel=\"stylesheet\">\n<style>/* Visual dos painéis novos (estilo Hermes Call: escuro, verde-esmeralda, vidro, cantos grandes). #22C55E = cor da marca. */\n:root{color-scheme:dark;--bg:#050507;--bg2:#0b0b0f;--card:#0e0f13;--card2:#15161c;--card3:#1c1e26;--tx:#f2f3f5;--tx2:#c3c6cf;--mu:#8b8f9c;\n--borda:rgba(255,255,255,.08);--borda2:rgba(255,255,255,.14);--pri:#22C55E;--pri-tx:#fff;--ok:#34d399;--ok-bg:rgba(52,211,153,.12);--av:#fbbf24;--av-bg:rgba(251,191,36,.12);\n--er:#f87171;--er-bg:rgba(248,113,113,.12);--info:#60a5fa;--info-bg:rgba(96,165,250,.12);--raio:18px;--sombra:0 10px 40px -12px rgba(0,0,0,.6);\n--glow:0 0 24px -6px color-mix(in srgb,var(--pri) 55%,transparent);--fonte:\"Plus Jakarta Sans\",Inter,system-ui,-apple-system,\"Segoe UI\",Roboto,sans-serif}\n:root[data-theme=\"light\"]{color-scheme:light;--bg:#f4f5f7;--bg2:#eceef2;--card:#fff;--card2:#f7f8fa;--card3:#eef0f4;--tx:#0f1115;--tx2:#3b404b;--mu:#6b7180;\n--borda:rgba(15,17,21,.08);--borda2:rgba(15,17,21,.16);--ok:#059669;--ok-bg:#d1fae5;--av:#b45309;--av-bg:#fef3c7;--er:#dc2626;--er-bg:#fee2e2;--info:#2563eb;--info-bg:#dbeafe;\n--sombra:0 6px 24px -10px rgba(15,17,21,.18)}\n*{box-sizing:border-box;margin:0;padding:0}[hidden]{display:none!important}\nhtml{-webkit-text-size-adjust:100%}\nbody{font-family:var(--fonte);background:var(--bg);color:var(--tx);line-height:1.5;font-size:14.5px;-webkit-font-smoothing:antialiased;min-height:100vh}\nbody::before{content:\"\";position:fixed;inset:-20% -10% auto auto;width:60vw;height:60vw;background:radial-gradient(closest-side,color-mix(in srgb,var(--pri) 16%,transparent),transparent);pointer-events:none;z-index:0}\na{color:var(--pri);text-decoration:none}a:hover{text-decoration:underline}\nbutton,input,select,textarea{font:inherit;color:inherit}\n::-webkit-scrollbar{width:7px;height:7px}::-webkit-scrollbar-thumb{background:color-mix(in srgb,var(--mu) 35%,transparent);border-radius:9px}::-webkit-scrollbar-thumb:hover{background:var(--pri)}\nsvg.i{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}\n/* ── botões e campos ── */\n.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--borda2);background:var(--card2);border-radius:12px;padding:9px 15px;cursor:pointer;font-weight:650;min-height:40px;color:var(--tx);transition:transform .15s,background .15s,box-shadow .2s,border-color .15s;white-space:nowrap;text-decoration:none!important}\n.btn:hover{background:var(--card3);border-color:color-mix(in srgb,var(--pri) 40%,var(--borda2))}.btn:active{transform:scale(.97)}.btn:disabled{opacity:.45;cursor:default;transform:none}\n.btn.pri{background:linear-gradient(180deg,color-mix(in srgb,var(--pri) 92%,#fff),var(--pri));border-color:transparent;color:var(--pri-tx);box-shadow:var(--glow)}\n.btn.pri:hover{filter:brightness(1.08)}.btn.ok{background:var(--ok);border-color:transparent;color:#04130d}.btn.er{color:var(--er)}.btn.er:hover{background:var(--er-bg)}\n.btn.fant{background:transparent;border-color:transparent}.btn.fant:hover{background:var(--card2)}\n.btn.pq{padding:6px 11px;min-height:32px;font-size:13px;border-radius:10px}.btn.gr{min-height:48px;padding:12px 22px;font-size:15.5px;border-radius:14px}.btn.bl{width:100%}\n.btn.ic{padding:0;width:38px;min-height:38px}\ninput,select,textarea{width:100%;border:1px solid var(--borda2);background:var(--card2);border-radius:12px;padding:10px 13px;min-height:42px;transition:border-color .15s,box-shadow .15s}\ntextarea{min-height:92px;resize:vertical;line-height:1.5}\ninput:focus,select:focus,textarea:focus{outline:none;border-color:var(--pri);box-shadow:0 0 0 3px color-mix(in srgb,var(--pri) 22%,transparent)}\ninput[type=color]{padding:3px;width:52px;min-height:42px;cursor:pointer}input[type=checkbox]{width:auto;min-height:0;accent-color:var(--pri)}\nlabel{display:block;font-size:12.5px;font-weight:650;color:var(--tx2);margin:12px 0 5px;letter-spacing:.01em}\n.dica{font-size:12.5px;color:var(--mu);margin-top:4px}\n/* ── estrutura (barra lateral) ── */\n.app{display:flex;min-height:100vh;position:relative;z-index:1}\n.side{width:248px;flex:none;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;gap:4px;padding:16px 12px;border-right:1px solid var(--borda);background:color-mix(in srgb,var(--bg2) 82%,transparent);backdrop-filter:blur(14px);z-index:30}\n.marca{display:flex;align-items:center;gap:11px;padding:4px 8px 18px}\n.marca .logo{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;font-size:22px;background:linear-gradient(135deg,var(--pri),color-mix(in srgb,var(--pri) 45%,#000));box-shadow:var(--glow);overflow:hidden;flex:none;color:#fff}\n.marca .logo img{width:100%;height:100%;object-fit:cover}\n.marca .nm{font-weight:800;font-size:16px;line-height:1.15;background:linear-gradient(90deg,var(--tx),color-mix(in srgb,var(--pri) 70%,var(--tx)));-webkit-background-clip:text;background-clip:text;color:transparent;overflow:hidden;text-overflow:ellipsis}\n.marca .sb{font-size:11.5px;color:var(--mu);font-weight:600}\n.nav{display:flex;flex-direction:column;gap:3px;overflow-y:auto;min-height:0;flex:1}\n.nav button{display:flex;align-items:center;gap:11px;border:0;background:none;border-radius:14px;padding:10px 13px;font-weight:600;color:var(--mu);cursor:pointer;text-align:left;transition:background .15s,color .15s,transform .15s;position:relative}\n.nav button:hover{color:var(--tx);background:var(--card2);transform:translateX(3px)}\n.nav button.on{color:var(--pri);background:color-mix(in srgb,var(--pri) 12%,transparent)}\n.nav button.on::before{content:\"\";position:absolute;left:-12px;top:22%;bottom:22%;width:3px;border-radius:9px;background:var(--pri);box-shadow:var(--glow)}\n.nav .bolha{margin-left:auto;background:var(--er);color:#fff;border-radius:99px;font-size:11px;font-weight:800;padding:1px 7px}\n.nav .grupo{font-size:10.5px;text-transform:uppercase;letter-spacing:.12em;color:var(--mu);padding:14px 13px 4px;font-weight:700;opacity:.8}\n.pe{border-top:1px solid var(--borda);padding-top:10px;display:flex;align-items:center;gap:9px}\n.pe .quem{flex:1;min-width:0;font-size:12.5px}.pe .quem b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pe .quem span{color:var(--mu)}\n.avatar{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:800;background:color-mix(in srgb,var(--pri) 20%,var(--card2));color:var(--pri);flex:none;font-size:13px}\n.principal{flex:1;min-width:0;display:flex;flex-direction:column}\n.topo{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:12px;padding:14px 26px;background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--borda)}\n.topo h1{font-size:19px;font-weight:800;letter-spacing:-.01em;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.topo .acoes{display:flex;gap:8px;align-items:center}\n.menu-cel{display:none}\nmain{padding:22px 26px 100px;max-width:1320px;width:100%}\n@media (max-width:900px){\n .side{position:fixed;left:0;top:0;bottom:0;transform:translateX(-105%);transition:transform .25s;box-shadow:var(--sombra)}\n .app.menu-aberto .side{transform:none}.app.menu-aberto::after{content:\"\";position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:25}\n .menu-cel{display:inline-flex}.topo{padding:12px 14px}main{padding:16px 14px 100px}.topo h1{font-size:17px}\n .topo .acoes .btn span{display:none}}\n/* ── blocos ── */\n.card{background:var(--card);border:1px solid var(--borda);border-radius:var(--raio);padding:18px;box-shadow:var(--sombra);position:relative}\n.card.vidro{background:color-mix(in srgb,var(--card) 70%,transparent);backdrop-filter:blur(12px)}\n.card h3{font-size:15.5px;font-weight:750;margin-bottom:10px;display:flex;align-items:center;gap:8px}\n.card .sub{color:var(--mu);font-size:13px;margin:-6px 0 12px}\n.secao{margin:26px 0 12px;display:flex;align-items:center;gap:10px}.secao h2{font-size:16px;font-weight:800;flex:1}\n.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}\n.gauto{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}\n@media (max-width:900px){.g2,.g3{grid-template-columns:1fr}}\n.linha{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.linha>.cr{flex:1 1 160px;min-width:0}\n.esp{flex:1}.mu{color:var(--mu)}.pq{font-size:12.5px}.forte{font-weight:750}.num{font-variant-numeric:tabular-nums}.dir{text-align:right}\n.kpis{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px;margin-bottom:6px}\n.kpi{background:var(--card);border:1px solid var(--borda);border-radius:var(--raio);padding:16px;display:flex;gap:13px;align-items:center;position:relative;overflow:hidden}\n.kpi::after{content:\"\";position:absolute;right:-30px;top:-30px;width:90px;height:90px;border-radius:50%;background:color-mix(in srgb,var(--c,var(--pri)) 10%,transparent)}\n.kpi .bi{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:color-mix(in srgb,var(--c,var(--pri)) 15%,transparent);color:var(--c,var(--pri));flex:none}\n.kpi .r{font-size:11.5px;color:var(--mu);font-weight:700;text-transform:uppercase;letter-spacing:.06em}.kpi .v{font-size:21px;font-weight:800;letter-spacing:-.01em;font-variant-numeric:tabular-nums}\n.selo{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:750;border-radius:99px;padding:3px 10px;background:var(--card3);color:var(--tx2);white-space:nowrap}\n.selo.ok{background:var(--ok-bg);color:var(--ok)}.selo.av{background:var(--av-bg);color:var(--av)}.selo.er{background:var(--er-bg);color:var(--er)}.selo.info{background:var(--info-bg);color:var(--info)}\n.selo.pri{background:color-mix(in srgb,var(--pri) 15%,transparent);color:var(--pri)}\n.selo .pt{width:6px;height:6px;border-radius:50%;background:currentColor}\n.tabela{overflow-x:auto;border:1px solid var(--borda);border-radius:var(--raio);background:var(--card)}\ntable{width:100%;border-collapse:collapse}th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--borda);vertical-align:middle}\nth{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--mu);font-weight:750;background:var(--card2)}\ntr:last-child td{border-bottom:0}tbody tr{transition:background .12s}tbody tr:hover{background:var(--card2)}tr.clica{cursor:pointer}\n.vazio{text-align:center;padding:46px 16px;color:var(--mu)}.vazio .em{font-size:44px;margin-bottom:8px}.vazio b{display:block;color:var(--tx);font-size:15.5px;margin-bottom:4px}\n.chave{position:relative;width:44px;height:25px;flex:none;display:inline-block;margin:0}.chave input{opacity:0;width:0;height:0;position:absolute}\n.chave span{position:absolute;inset:0;background:var(--card3);border:1px solid var(--borda2);border-radius:99px;cursor:pointer;transition:.2s}\n.chave span::before{content:\"\";position:absolute;width:19px;height:19px;left:2px;top:2px;background:#fff;border-radius:50%;transition:.2s}\n.chave input:checked+span{background:var(--pri);border-color:transparent}.chave input:checked+span::before{transform:translateX(19px)}\n.seg{display:inline-flex;background:var(--card2);border:1px solid var(--borda);border-radius:12px;padding:3px;gap:2px;flex-wrap:wrap}\n.seg button{border:0;background:none;padding:7px 13px;border-radius:9px;font-weight:650;color:var(--mu);cursor:pointer;font-size:13px}\n.seg button.on{background:var(--card);color:var(--tx);box-shadow:0 1px 6px rgba(0,0,0,.25)}\n.chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--borda2);border-radius:99px;padding:6px 12px;font-size:13px;font-weight:600;cursor:pointer;background:var(--card2);user-select:none}\n.chip.on{border-color:var(--pri);background:color-mix(in srgb,var(--pri) 14%,transparent);color:var(--pri)}\n.barra-prog{height:8px;border-radius:9px;background:var(--card3);overflow:hidden}.barra-prog i{display:block;height:100%;background:linear-gradient(90deg,var(--pri),color-mix(in srgb,var(--pri) 55%,#fff));border-radius:9px;transition:width .4s}\n.esqueleto{background:linear-gradient(90deg,var(--card2),var(--card3),var(--card2));background-size:200% 100%;animation:brilho 1.2s infinite;border-radius:12px;min-height:16px}\n@keyframes brilho{to{background-position:-200% 0}}\n.girando{width:18px;height:18px;border:2.5px solid color-mix(in srgb,currentColor 25%,transparent);border-top-color:currentColor;border-radius:50%;animation:gira .8s linear infinite;display:inline-block}\n@keyframes gira{to{transform:rotate(360deg)}}\n.pulsa{animation:pulsa 2s infinite}@keyframes pulsa{0%,100%{box-shadow:0 0 0 0 color-mix(in srgb,var(--pri) 45%,transparent)}50%{box-shadow:0 0 0 7px transparent}}\n.aparece{animation:aparece .35s ease both}@keyframes aparece{from{opacity:0;transform:translateY(8px)}}\n/* ── avisos e janelas ── */\n.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--card3);color:var(--tx);border:1px solid var(--borda2);padding:12px 18px;border-radius:14px;font-weight:650;z-index:99;max-width:92vw;box-shadow:var(--sombra);display:flex;gap:9px;align-items:center;animation:aparece .25s}\n.toast::before{content:\"\";width:8px;height:8px;border-radius:50%;background:var(--ok);flex:none}.toast.er::before{background:var(--er)}\n.modal-fundo{position:fixed;inset:0;background:rgba(0,0,0,.62);backdrop-filter:blur(4px);display:flex;align-items:flex-end;justify-content:center;z-index:60;animation:aparece .2s}\n@media (min-width:700px){.modal-fundo{align-items:center;padding:20px}}\n.modal{background:var(--card);border:1px solid var(--borda2);width:100%;max-width:640px;max-height:92vh;overflow:auto;border-radius:22px 22px 0 0;padding:22px;box-shadow:var(--sombra)}\n.modal.larga{max-width:920px}@media (min-width:700px){.modal{border-radius:22px}}\n.modal h3{font-size:18px;font-weight:800;margin-bottom:4px}\n.modal .acoes{display:flex;gap:8px;justify-content:flex-end;margin-top:18px;position:sticky;bottom:-22px;background:var(--card);padding:14px 0 4px;flex-wrap:wrap}\n.login{min-height:100vh;display:grid;place-items:center;padding:20px;position:relative;z-index:1}\n.login .card{width:100%;max-width:410px;padding:28px}\n.login .topo-l{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;margin-bottom:8px}\n.login .topo-l .logo{width:58px;height:58px;border-radius:18px;display:grid;place-items:center;font-size:30px;background:linear-gradient(135deg,var(--pri),color-mix(in srgb,var(--pri) 40%,#000));box-shadow:var(--glow)}\n.login h2{font-size:21px;font-weight:800}\n.alerta{background:var(--er-bg);color:var(--er);border-radius:12px;padding:10px 13px;font-weight:650;margin:10px 0;font-size:13.5px}\n.nota{background:var(--info-bg);color:var(--info);border-radius:12px;padding:10px 13px;font-size:13px;font-weight:600}\n@media print{.side,.topo,.nao-imprime{display:none!important}body::before{display:none}main{padding:0}}\n\n.pag{max-width:960px;margin:0 auto;padding:34px 18px 80px;position:relative;z-index:1}\n.topo-p{text-align:center;margin-bottom:26px}.topo-p .lg{width:74px;height:74px;border-radius:22px;margin:0 auto 12px;display:grid;place-items:center;font-size:38px;background:linear-gradient(135deg,var(--pri),color-mix(in srgb,var(--pri) 40%,#000));box-shadow:var(--glow)}\n.topo-p h1{font-size:clamp(24px,4vw,34px);font-weight:800;letter-spacing:-.02em}.topo-p p{color:var(--tx2);margin-top:6px}\n.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px}\n.fig{border-radius:18px;aspect-ratio:1;display:grid;place-items:center;border:1px solid var(--borda);background:var(--card);cursor:pointer;transition:transform .15s}\n.fig:hover{transform:scale(1.04) rotate(-1.5deg)}.fig img{width:90%;height:90%;object-fit:contain;filter:drop-shadow(0 6px 12px rgba(0,0,0,.25))}\n.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0}@media (max-width:760px){.passos{grid-template-columns:1fr}}\n.passos .card{display:flex;gap:12px;align-items:flex-start}.passos .n{width:30px;height:30px;border-radius:50%;background:var(--pri);color:#04130a;font-weight:800;display:grid;place-items:center;flex:none}\n.cta{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:6px 0 22px}\n.rod{text-align:center;color:var(--mu);font-size:12.5px;margin-top:30px}\n</style></head><body>\n<div class=\"pag\" id=\"app\"><div class=\"esqueleto\" style=\"height:300px\"></div></div>\n<script>\nconst API = location.origin + '/webhook/fig-api';\nconst IMG = id => location.origin + '/webhook/fig-img?id=' + id;\n// Funções comuns dos painéis novos (API, avisos, janelas, fotos, ícones, menu lateral). API = endereço do webhook da API.\nconst $ = (s, el = document) => el.querySelector(s);\nconst $$ = (s, el = document) => [...el.querySelectorAll(s)];\nconst esc = s => String(s ?? '').replace(/[&<>\"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '\"': '&quot;', \"'\": '&#39;' }[c]));\nconst brl = v => 'R$ ' + Number(v || 0).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });\nconst brl0 = v => 'R$ ' + Number(v || 0).toLocaleString('pt-BR', { maximumFractionDigits: 0 });\nconst numIn = v => { const s = String(v ?? '').trim(); if (!s) return 0; return s.includes(',') ? Number(s.replace(/\\./g, '').replace(',', '.')) || 0 : Number(s) || 0; };\nconst dataBR = d => d ? new Date(String(d).length === 10 ? d + 'T12:00:00' : d).toLocaleDateString('pt-BR') : '';\nconst horaBR = d => d ? new Date(d).toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }) : '';\nconst guarda = { ler(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, gravar(k, v) { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch (e) {} } };\nconst iniciais = n => String(n || '?').trim().split(/\\s+/).slice(0, 2).map(p => p[0]).join('').toUpperCase();\nfunction quando(iso) { if (!iso) return ''; const s = (Date.now() - new Date(iso)) / 1000; if (s < 60) return 'agora'; if (s < 3600) return Math.floor(s / 60) + ' min'; if (s < 86400) return Math.floor(s / 3600) + ' h'; if (s < 86400 * 7) return Math.floor(s / 86400) + ' d'; return dataBR(iso); }\n\n// ícones (traço, estilo lucide)\nconst ICONES = {\n  inicio: '<rect x=\"3\" y=\"3\" width=\"7\" height=\"9\" rx=\"1.5\"/><rect x=\"14\" y=\"3\" width=\"7\" height=\"5\" rx=\"1.5\"/><rect x=\"14\" y=\"12\" width=\"7\" height=\"9\" rx=\"1.5\"/><rect x=\"3\" y=\"16\" width=\"7\" height=\"5\" rx=\"1.5\"/>',\n  doc: '<path d=\"M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z\"/><path d=\"M14 2v6h6M8 13h8M8 17h5\"/>',\n  caixa: '<path d=\"M21 8 12 3 3 8v8l9 5 9-5z\"/><path d=\"m3 8 9 5 9-5M12 13v8\"/>',\n  pessoas: '<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"/><circle cx=\"9\" cy=\"7\" r=\"4\"/><path d=\"M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75\"/>',\n  config: '<circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z\"/>',\n  link: '<path d=\"M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71\"/><path d=\"M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71\"/>',\n  mais: '<path d=\"M12 5v14M5 12h14\"/>', sair: '<path d=\"M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9\"/>',\n  lua: '<path d=\"M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z\"/>', menu: '<path d=\"M3 6h18M3 12h18M3 18h18\"/>',\n  dinheiro: '<path d=\"M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6\"/>', olho: '<path d=\"M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>',\n  ok: '<path d=\"M20 6 9 17l-5-5\"/>', x: '<path d=\"M18 6 6 18M6 6l12 12\"/>', lapis: '<path d=\"M12 20h9M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4z\"/>',\n  lixo: '<path d=\"M3 6h18M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6M10 11v6M14 11v6M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2\"/>',\n  copiar: '<rect x=\"9\" y=\"9\" width=\"13\" height=\"13\" rx=\"2\"/><path d=\"M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1\"/>',\n  zap: '<path d=\"M13 2 3 14h9l-1 8 10-12h-9z\"/>', estrela: '<path d=\"m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z\"/>',\n  baixar: '<path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3\"/>', whats: '<path d=\"M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z\"/>',\n  calendario: '<rect x=\"3\" y=\"4\" width=\"18\" height=\"18\" rx=\"2\"/><path d=\"M16 2v4M8 2v4M3 10h18\"/>', relogio: '<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 6v6l4 2\"/>',\n  grafico: '<path d=\"M3 3v18h18\"/><path d=\"m19 9-5 5-4-4-3 3\"/>', tesoura: '<circle cx=\"6\" cy=\"6\" r=\"3\"/><circle cx=\"6\" cy=\"18\" r=\"3\"/><path d=\"M20 4 8.12 15.88M14.47 14.48 20 20M8.12 8.12 12 12\"/>',\n  imagem: '<rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"/><circle cx=\"8.5\" cy=\"8.5\" r=\"1.5\"/><path d=\"m21 15-5-5L5 21\"/>', presente: '<path d=\"M20 12v10H4V12M2 7h20v5H2zM12 22V7M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z\"/>',\n  sorriso: '<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01\"/>', varinha: '<path d=\"m15 4 5 5M4 20 15 9M17 2v4M21 6h-4M19 11v2M3 7h2\"/>',\n  busca: '<circle cx=\"11\" cy=\"11\" r=\"8\"/><path d=\"m21 21-4.35-4.35\"/>', alvo: '<circle cx=\"12\" cy=\"12\" r=\"10\"/><circle cx=\"12\" cy=\"12\" r=\"6\"/><circle cx=\"12\" cy=\"12\" r=\"2\"/>',\n  mensagem: '<path d=\"M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z\"/>', tag: '<path d=\"M20.59 13.41 13.42 20.58a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z\"/><path d=\"M7 7h.01\"/>',\n  pix: '<path d=\"m12 2 4 4-4 4-4-4zM12 14l4 4-4 4-4-4zM2 12l4-4 4 4-4 4zM14 12l4-4 4 4-4 4z\"/>', cartao: '<rect x=\"1\" y=\"4\" width=\"22\" height=\"16\" rx=\"2\"/><path d=\"M1 10h22\"/>',\n};\nconst ic = (n, cls = '') => `<svg class=\"i ${cls}\" viewBox=\"0 0 24 24\">${ICONES[n] || ICONES.doc}</svg>`;\n\nasync function api(acao, dados = {}, tentativas = 2) {\n  for (let i = 0; i < tentativas; i++) {\n    try {\n      const r = await fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ acao, token: window.TOKEN || '', ...dados }) });\n      const t = await r.text(); let j;\n      try { j = JSON.parse(t); } catch (e) { throw new Error(r.status >= 500 ? 'O servidor demorou. Tente de novo.' : 'Resposta inválida do servidor.'); }\n      if (j && j.sair && typeof sair === 'function') { sair(true); throw new Error(j.erro); }\n      return j;\n    } catch (e) {\n      if (i === tentativas - 1) return { ok: false, erro: e.message && e.message !== 'Failed to fetch' ? e.message : 'Sem conexão. Tente de novo.' };\n      await new Promise(r => setTimeout(r, 900));\n    }\n  }\n}\nfunction aviso(msg, erro = false) {\n  $$('.toast').forEach(x => x.remove());\n  const t = document.createElement('div'); t.className = 'toast' + (erro ? ' er' : ''); t.textContent = msg;\n  document.body.appendChild(t); setTimeout(() => t.remove(), erro ? 5000 : 2800);\n}\nasync function chama(acao, dados, ok) { const j = await api(acao, dados); if (!j.ok) { aviso(j.erro || 'Algo deu errado.', true); return null; } if (ok) aviso(ok); return j; }\nasync function ocupado(botao, fn) { const o = botao.innerHTML; botao.disabled = true; botao.innerHTML = '<span class=\"girando\"></span>'; try { return await fn(); } finally { botao.disabled = false; botao.innerHTML = o; } }\nfunction modal(html, aoAbrir, larga = false) {\n  const f = document.createElement('div'); f.className = 'modal-fundo';\n  f.innerHTML = `<div class=\"modal${larga ? ' larga' : ''}\" role=\"dialog\">${html}</div>`;\n  f.addEventListener('mousedown', e => { if (e.target === f) f.remove(); });\n  document.body.appendChild(f);\n  const m = f.firstChild; m.fechar = () => f.remove();\n  $$('[data-fechar]', m).forEach(b => b.onclick = m.fechar);\n  if (aoAbrir) aoAbrir(m);\n  return m;\n}\nfunction confirma(msg, sim = 'Sim') { return new Promise(res => { const m = modal(`<h3>${esc(msg)}</h3><div class=\"acoes\"><button class=\"btn\" data-n>Cancelar</button><button class=\"btn pri\" data-s>${esc(sim)}</button></div>`);\n  $('[data-n]', m).onclick = () => { m.fechar(); res(false); }; $('[data-s]', m).onclick = () => { m.fechar(); res(true); }; }); }\nfunction copiar(t, msg = 'Copiado!') { (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => aviso(msg)).catch(() => { const a = document.createElement('textarea'); a.value = t; document.body.appendChild(a); a.select(); document.execCommand('copy'); a.remove(); aviso(msg); }); }\nfunction reduzFoto(arquivo, max = 1400, qual = 0.85, tipo = 'image/jpeg') {\n  return new Promise((res, rej) => {\n    const url = URL.createObjectURL(arquivo); const img = new Image();\n    img.onload = () => { const k = Math.min(1, max / Math.max(img.width, img.height)); const c = document.createElement('canvas');\n      c.width = Math.round(img.width * k); c.height = Math.round(img.height * k); const g = c.getContext('2d');\n      if (tipo === 'image/jpeg') { g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); }\n      g.drawImage(img, 0, 0, c.width, c.height); URL.revokeObjectURL(url); res(c.toDataURL(tipo, qual).split(',')[1]); };\n    img.onerror = () => { URL.revokeObjectURL(url); rej(new Error('Não consegui abrir essa foto (use JPG ou PNG).')); };\n    img.src = url;\n  });\n}\nfunction tema() { const s = guarda.ler('tema'); if (s) document.documentElement.dataset.theme = s; }\nfunction trocaTema() { const n = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light'; document.documentElement.dataset.theme = n; guarda.gravar('tema', n); }\nfunction bipe() { try { const c = new (window.AudioContext || window.webkitAudioContext)(); const o = c.createOscillator(); const g = c.createGain();\n  o.connect(g); g.connect(c.destination); o.frequency.value = 880; g.gain.value = .12; o.start(); setTimeout(() => { o.frequency.value = 1320; }, 140); setTimeout(() => { o.stop(); c.close(); }, 320); } catch (e) {} }\nfunction pixCopiaECola({ chave, nome, cidade, valor, txid }) {\n  const emv = (id, v) => id + String(String(v).length).padStart(2, '0') + v;\n  const ascii = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^A-Za-z0-9 ]/g, '').trim().toUpperCase();\n  let s = emv('00', '01') + emv('26', emv('00', 'br.gov.bcb.pix') + emv('01', chave)) + emv('52', '0000') + emv('53', '986');\n  if (valor > 0) s += emv('54', Number(valor).toFixed(2));\n  s += emv('58', 'BR') + emv('59', ascii(nome).slice(0, 25) || 'LOJA') + emv('60', ascii(cidade).slice(0, 15) || 'BRASIL');\n  s += emv('62', emv('05', String(txid || '***').replace(/[^A-Za-z0-9]/g, '').slice(0, 25) || '***')) + '6304';\n  let crc = 0xFFFF;\n  for (let i = 0; i < s.length; i++) { crc ^= s.charCodeAt(i) << 8; for (let j = 0; j < 8; j++) { crc = (crc & 0x8000) ? ((crc << 1) ^ 0x1021) : (crc << 1); crc &= 0xFFFF; } }\n  return s + crc.toString(16).toUpperCase().padStart(4, '0');\n}\n// monta a casca do painel: barra lateral + topo. abas = [{id, nome, icone, grupo?}]\nfunction casca({ marca, sub, logo, abas, usuario, papel, aoAbrir }) {\n  $('#app').innerHTML = `<div class=\"app\" id=\"casca\"><aside class=\"side\">\n      <div class=\"marca\"><div class=\"logo\">${logo ? `<img src=\"${esc(logo)}\" alt=\"\">` : esc(marca.slice(0, 1))}</div><div style=\"min-width:0\"><div class=\"nm\">${esc(marca)}</div><div class=\"sb\">${esc(sub || '')}</div></div></div>\n      <nav class=\"nav\">${abas.map(a => (a.grupo ? `<div class=\"grupo\">${esc(a.grupo)}</div>` : '') + `<button data-aba=\"${a.id}\">${ic(a.icone)}<span>${esc(a.nome)}</span><span class=\"bolha\" hidden></span></button>`).join('')}</nav>\n      <div class=\"pe\"><div class=\"avatar\">${esc(iniciais(usuario))}</div><div class=\"quem\"><b>${esc(usuario)}</b><span>${esc(papel)}</span></div>\n        <button class=\"btn fant ic\" title=\"Tema claro/escuro\" onclick=\"trocaTema()\">${ic('lua')}</button><button class=\"btn fant ic\" title=\"Sair\" onclick=\"sair()\">${ic('sair')}</button></div>\n    </aside><div class=\"principal\"><header class=\"topo\"><button class=\"btn fant ic menu-cel\" id=\"abre-menu\">${ic('menu')}</button><h1 id=\"titulo\"></h1><div class=\"acoes\" id=\"acoes-topo\"></div></header><main id=\"tela\"></main></div></div>`;\n  $('#abre-menu').onclick = () => $('#casca').classList.toggle('menu-aberto');\n  $('#casca').addEventListener('click', e => { if (e.target.id === 'casca') $('#casca').classList.remove('menu-aberto'); });\n  $$('[data-aba]').forEach(b => b.onclick = () => { $('#casca').classList.remove('menu-aberto'); aoAbrir(b.dataset.aba); });\n}\nfunction marcaAba(id, titulo, acoesHtml = '') {\n  $$('[data-aba]').forEach(b => b.classList.toggle('on', b.dataset.aba === id));\n  $('#titulo').textContent = titulo; $('#acoes-topo').innerHTML = acoesHtml; location.hash = id; window.scrollTo(0, 0);\n}\nfunction bolha(aba, n) { const b = $(`[data-aba=\"${aba}\"] .bolha`); if (b) { b.hidden = !n; b.textContent = n; } }\nfunction telaEntrar({ titulo, emoji, campos, rodape, aoEntrar, erro }) {\n  $('#app').innerHTML = `<div class=\"login\"><div class=\"card aparece\"><div class=\"topo-l\"><div class=\"logo\">${emoji}</div><h2>${esc(titulo)}</h2></div>\n    ${erro ? `<div class=\"alerta\">${esc(erro)}</div>` : ''}${campos}<button class=\"btn pri gr bl\" style=\"margin-top:18px\" id=\"entrar\">Entrar</button>\n    <p class=\"mu pq\" style=\"margin-top:14px;text-align:center\">${rodape || ''}</p></div></div>`;\n  const ir = () => ocupado($('#entrar'), aoEntrar);\n  $('#entrar').onclick = ir; $$('.login input').forEach(i => i.onkeydown = e => { if (e.key === 'Enter') ir(); });\n}\n\ntema();\nconst cod = new URLSearchParams(location.search).get('c') || '';\n(async () => {\n  const j = await api('pub_pacote', { codigo: cod });\n  if (!j.ok) { $('#app').innerHTML = `<div class=\"card vazio\"><div class=\"em\">🔎</div><b>Pacote não encontrado</b>Confira o link com a loja.</div>`; return; }\n  const P = j.pacote, C = P.conta || {}, figs = P.figurinhas.filter(f => f.ativa && f.status === 'pronta');\n  document.documentElement.style.setProperty('--pri', C.cor || '#22C55E');\n  document.title = P.nome + ' · Figurinhas de ' + C.nome;\n  const zap = C.whatsapp ? 'https://wa.me/' + (C.whatsapp.length <= 11 ? '55' : '') + C.whatsapp : '';\n  $('#app').innerHTML = `<div class=\"aparece\"><div class=\"topo-p\"><div class=\"lg\">😄</div><h1>${esc(P.nome)}</h1><p>Figurinhas de <b>${esc(C.nome)}</b> para usar no WhatsApp · ${figs.length} figurinhas</p></div>\n    <div class=\"cta\"><button class=\"btn pri gr\" id=\"bz\">${ic('baixar')} Baixar o pacote (.zip)</button>${zap ? `<a class=\"btn gr\" href=\"${zap}\" target=\"_blank\" rel=\"noopener\">${ic('whats')} Falar com a loja</a>` : ''}</div>\n    ${P.status === 'gerando' ? '<div class=\"nota\" style=\"text-align:center;margin-bottom:14px\">⏳ Algumas figurinhas ainda estão sendo feitas. Volte em alguns minutos.</div>' : ''}\n    <div class=\"grade\">${figs.map(f => `<a class=\"fig xadrez\" href=\"${IMG(f.arquivo)}\" download=\"${esc(f.frase)}.webp\" title=\"Baixar só esta\"><img src=\"${IMG(f.arquivo)}\" alt=\"${esc(f.frase)}\" loading=\"lazy\"></a>`).join('')}</div>\n    <div class=\"passos\"><div class=\"card\"><div class=\"n\">1</div><div><b>Baixe o pacote</b><div class=\"mu pq\">Toque em \"Baixar o pacote\" ou numa figurinha para baixar só ela.</div></div></div>\n      <div class=\"card\"><div class=\"n\">2</div><div><b>Abra um app de figurinhas</b><div class=\"mu pq\">Ex.: <i>Sticker Maker</i> ou <i>Sticker.ly</i> (grátis). Crie um pacote e importe os arquivos.</div></div></div>\n      <div class=\"card\"><div class=\"n\">3</div><div><b>Adicione ao WhatsApp</b><div class=\"mu pq\">Toque em \"Adicionar ao WhatsApp\" e pronto: use nas conversas!</div></div></div></div>\n    <div class=\"rod\">Feito com ❤️ pelo gerador de figurinhas</div></div>`;\n  $('#bz').onclick = () => ocupado($('#bz'), async () => {\n    let k = await api('pub_zip', { codigo: cod });\n    if (k.ok && !k.zip) { await new Promise(r => setTimeout(r, 1500)); k = await api('pub_zip', { codigo: cod }); }\n    if (!k.ok || !k.zip) return aviso(k.erro || 'Tente de novo em instantes.', true);\n    location.href = IMG(k.zip);\n  });\n})();\n</script></body></html>\n",
+    "options": {
+     "responseHeaders": {
+      "entries": [
+       {
+        "name": "Content-Type",
+        "value": "text/html; charset=UTF-8"
+       },
+       {
+        "name": "Cache-Control",
+        "value": "no-store"
+       },
+       {
+        "name": "Access-Control-Allow-Origin",
+        "value": "*"
+       }
+      ]
+     }
+    }
+   },
+   "id": "3edceb39-217b-5b7a-bdbf-facd00e641f7",
+   "name": "📤 Página pública do pacote",
+   "type": "n8n-nodes-base.respondToWebhook",
+   "typeVersion": 1.1,
+   "position": [
+    -180,
+    -120
+   ]
+  },
+  {
+   "parameters": {
+    "path": "fig-api",
+    "responseMode": "responseNode",
+    "options": {},
+    "httpMethod": "POST"
+   },
+   "id": "f1cf5345-44e8-5a06-bd50-eb131f9641a3",
+   "name": "🔔 API (POST)",
+   "type": "n8n-nodes-base.webhook",
+   "typeVersion": 2,
+   "position": [
+    200,
+    -560
+   ],
+   "webhookId": "38bb658a-9e0d-5b57-8c30-41285ef4c857"
+  },
+  {
+   "parameters": {
+    "operation": "executeQuery",
+    "query": "SELECT fig_api($1::jsonb) AS r",
+    "options": {
+     "queryReplacement": "={{ JSON.stringify(Object.assign({}, (typeof $json.body === 'object' && $json.body) || {}, { ip: ($json.headers['x-real-ip'] || String($json.headers['x-forwarded-for'] || '').split(',')[0] || '').trim() })) }}"
+    }
+   },
+   "id": "195a2afa-6ac0-5599-be96-423eb4e43740",
+   "name": "🐘 fig_api",
+   "type": "n8n-nodes-base.postgres",
+   "typeVersion": 2.6,
+   "position": [
+    420,
+    -560
+   ],
+   "credentials": {
+    "postgres": {
+     "id": "iG55YIDJm3Q0HLuz",
+     "name": "Postgres apps_aulas (painéis das aulas)"
+    }
+   },
+   "alwaysOutputData": true
+  },
+  {
+   "parameters": {
+    "rules": {
+     "values": [
+      {
+       "conditions": {
+        "options": {
+         "caseSensitive": true,
+         "leftValue": "",
+         "typeValidation": "loose",
+         "version": 2
+        },
+        "conditions": [
+         {
+          "id": "2b8856c7-ac1d-5119-bb18-c90bc2c56b53",
+          "leftValue": "={{ $json.r && $json.r.ok && $json.r.ia === 'descrever' }}",
+          "rightValue": "",
+          "operator": {
+           "type": "boolean",
+           "operation": "true",
+           "singleValue": true
+          }
+         }
+        ],
+        "combinator": "and"
+       },
+       "renameOutput": true,
+       "outputKey": "descrever"
+      },
+      {
+       "conditions": {
+        "options": {
+         "caseSensitive": true,
+         "leftValue": "",
+         "typeValidation": "loose",
+         "version": 2
+        },
+        "conditions": [
+         {
+          "id": "9b49035c-cc01-59c6-a500-c11aa94a1615",
+          "leftValue": "={{ $json.r && $json.r.ok && $json.r.ia === 'zip' }}",
+          "rightValue": "",
+          "operator": {
+           "type": "boolean",
+           "operation": "true",
+           "singleValue": true
+          }
+         }
+        ],
+        "combinator": "and"
+       },
+       "renameOutput": true,
+       "outputKey": "zip"
+      }
+     ]
+    },
+    "options": {
+     "fallbackOutput": "extra",
+     "renameFallbackOutput": "resto"
+    }
+   },
+   "id": "b682c842-2c29-5eab-9e5c-f16d2c366cf5",
+   "name": "🔀 Precisa de IA ou de montar o pacote?",
+   "type": "n8n-nodes-base.switch",
+   "typeVersion": 3.2,
+   "position": [
+    640,
+    -560
+   ]
+  },
+  {
+   "parameters": {
+    "respondWith": "text",
+    "responseBody": "={{ JSON.stringify($json.r || { ok: false, erro: 'Sem resposta do banco' }) }}",
+    "options": {
+     "responseHeaders": {
+      "entries": [
+       {
+        "name": "Content-Type",
+        "value": "application/json; charset=UTF-8"
+       },
+       {
+        "name": "Cache-Control",
+        "value": "no-store"
+       },
+       {
+        "name": "Access-Control-Allow-Origin",
+        "value": "*"
+       }
+      ]
+     }
+    }
+   },
+   "id": "137a3947-ba13-5ec0-b8d5-a74e1fac16dd",
+   "name": "📤 Responde",
+   "type": "n8n-nodes-base.respondToWebhook",
+   "typeVersion": 1.1,
+   "position": [
+    880,
+    -680
+   ]
+  },
+  {
+   "parameters": {
+    "respondWith": "text",
+    "responseBody": "={{ JSON.stringify({ ok: true, codigo: $json.r.codigo, na_fila: true }) }}",
+    "options": {
+     "responseHeaders": {
+      "entries": [
+       {
+        "name": "Content-Type",
+        "value": "application/json; charset=UTF-8"
+       },
+       {
+        "name": "Cache-Control",
+        "value": "no-store"
+       },
+       {
+        "name": "Access-Control-Allow-Origin",
+        "value": "*"
+       }
+      ]
+     }
+    }
+   },
+   "id": "5af4abba-3e56-5fd1-8ff0-9be0b8740cc1",
+   "name": "📤 Já responde (descrevendo)",
+   "type": "n8n-nodes-base.respondToWebhook",
+   "typeVersion": 1.1,
+   "position": [
+    880,
+    -560
+   ]
+  },
+  {
+   "parameters": {
+    "method": "POST",
+    "url": "http://157.173.207.22:20128/v1/chat/completions",
+    "authentication": "predefinedCredentialType",
+    "nodeCredentialType": "openAiApi",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ model: 'antigravity/gemini-3-flash', max_tokens: 300, temperature: 0.3, messages: [{ role: 'system', content: \"You write character descriptions for an image generator that will draw cute sticker versions of a character.\\nLook at the photo (or, if there is no photo, create the character from the owner's notes). If it is a PERSON, describe them as a friendly cartoon version: apparent gender, approximate age range, skin tone, hair (color, length, style), facial hair, glasses, clothing (colors) and one or two striking features. Never name the person.\\nIf it is a MASCOT/LOGO/DRAWING/OBJECT, describe its shape, colors, face, clothing/accessories precisely.\\nUse the owner's notes if given. Write ONE paragraph in English, max 60 words, only visual traits, no background, no pose, no text. Start directly with the description (e.g. \\\"a smiling young man with...\\\").\" }, { role: 'user', content: [{ type: 'text', text: 'Character type: ' + ($('🐘 fig_api').first().json.r.contexto.personagem === 'dono' ? 'the business owner (a person)' : 'the company mascot') + '. Business: ' + ($('🐘 fig_api').first().json.r.contexto.ramo || '-') + '. Owner notes (may be in Portuguese; translate): ' + ($('🐘 fig_api').first().json.r.contexto.descricao || '-') + ($('🐘 fig_api').first().json.r.contexto.foto ? '' : '. There is NO photo: invent the character from the notes.') }].concat($('🐘 fig_api').first().json.r.contexto.foto ? [{ type: 'image_url', image_url: { url: 'data:image/jpeg;base64,' + $('🐘 fig_api').first().json.r.contexto.foto } }] : []) }] }) }}",
+    "options": {
+     "timeout": 90000,
+     "response": {
+      "response": {
+       "neverError": true
+      }
+     }
+    }
+   },
+   "id": "8c469a37-5ff4-5888-a913-695ca669ffa6",
+   "name": "🤖 IA descreve o personagem",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    1100,
+    -560
+   ],
+   "credentials": {
+    "openAiApi": {
+     "id": "9L3A8W0GrI5kEyTG",
+     "name": "roteador 20128 (rápido)"
+    }
+   },
+   "onError": "continueRegularOutput",
+   "retryOnFail": true,
+   "maxTries": 2,
+   "waitBetweenTries": 2000
+  },
+  {
+   "parameters": {
+    "operation": "executeQuery",
+    "query": "SELECT fig_int_descricao($1::int, $2) AS r",
+    "options": {
+     "queryReplacement": "={{ [$('🐘 fig_api').first().json.r.contexto.pacote_id, $json.choices && $json.choices[0] ? String($json.choices[0].message.content || '').replace(/\\s+/g, ' ').trim() : ''] }}"
+    }
+   },
+   "id": "f8118da2-3b44-5b54-bb27-3d5de50d415c",
+   "name": "🐘 Guarda a descrição",
+   "type": "n8n-nodes-base.postgres",
+   "typeVersion": 2.6,
+   "position": [
+    1320,
+    -560
+   ],
+   "credentials": {
+    "postgres": {
+     "id": "iG55YIDJm3Q0HLuz",
+     "name": "Postgres apps_aulas (painéis das aulas)"
+    }
+   },
+   "alwaysOutputData": true
+  },
+  {
+   "parameters": {
+    "operation": "executeQuery",
+    "query": "SELECT fig_int_pacote($1) AS p",
+    "options": {
+     "queryReplacement": "={{ [$json.r.codigo] }}"
+    }
+   },
+   "id": "02e9e8ac-a09f-5f73-8184-cce78ec22d70",
+   "name": "🐘 Lê as figurinhas prontas",
+   "type": "n8n-nodes-base.postgres",
+   "typeVersion": 2.6,
+   "position": [
+    880,
+    -420
+   ],
+   "credentials": {
+    "postgres": {
+     "id": "iG55YIDJm3Q0HLuz",
+     "name": "Postgres apps_aulas (painéis das aulas)"
+    }
+   },
+   "alwaysOutputData": true
+  },
+  {
+   "parameters": {
+    "jsCode": "// ── Recorte da figurinha em JS puro (só zlib do Node): PNG → tira o fundo → borda branca → 512×512 com espaço p/ a frase ──\nconst zlib = require('zlib');\n\nfunction crc32(buf) {\n  let c, crc = 0xFFFFFFFF;\n  if (!crc32.t) { crc32.t = []; for (let n = 0; n < 256; n++) { c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; crc32.t[n] = c >>> 0; } }\n  for (let i = 0; i < buf.length; i++) crc = crc32.t[(crc ^ buf[i]) & 0xFF] ^ (crc >>> 8);\n  return (crc ^ 0xFFFFFFFF) >>> 0;\n}\n\nfunction pngLe(buf) {\n  if (buf.readUInt32BE(0) !== 0x89504E47) throw new Error('não é PNG');\n  let p = 8, w = 0, h = 0, bd = 8, ct = 2, pal = null, trns = null; const idat = [];\n  while (p < buf.length) {\n    const len = buf.readUInt32BE(p), tipo = buf.toString('ascii', p + 4, p + 8), d = buf.subarray(p + 8, p + 8 + len);\n    if (tipo === 'IHDR') { w = d.readUInt32BE(0); h = d.readUInt32BE(4); bd = d[8]; ct = d[9]; if (d[12]) throw new Error('PNG entrelaçado'); }\n    else if (tipo === 'PLTE') pal = d; else if (tipo === 'tRNS') trns = d; else if (tipo === 'IDAT') idat.push(d); else if (tipo === 'IEND') break;\n    p += 12 + len;\n  }\n  const canais = { 0: 1, 2: 3, 3: 1, 4: 2, 6: 4 }[ct], bpp = Math.max(1, canais * bd / 8), linha = Math.ceil(w * canais * bd / 8);\n  const raw = zlib.inflateSync(Buffer.concat(idat)), px = Buffer.alloc(linha * h);\n  for (let y = 0; y < h; y++) {\n    const f = raw[y * (linha + 1)], s = y * (linha + 1) + 1, o = y * linha;\n    for (let x = 0; x < linha; x++) {\n      const a = x >= bpp ? px[o + x - bpp] : 0, b = y ? px[o - linha + x] : 0, c = x >= bpp && y ? px[o - linha + x - bpp] : 0;\n      let v = raw[s + x];\n      if (f === 1) v += a; else if (f === 2) v += b; else if (f === 3) v += (a + b) >> 1;\n      else if (f === 4) { const q = a + b - c, pa = Math.abs(q - a), pb = Math.abs(q - b), pc = Math.abs(q - c); v += pa <= pb && pa <= pc ? a : pb <= pc ? b : c; }\n      px[o + x] = v & 255;\n    }\n  }\n  const rgba = new Uint8Array(w * h * 4);\n  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {\n    const i = (y * w + x) * 4, o = y * linha;\n    const amostra = k => bd === 16 ? px[o + (x * canais + k) * 2] : bd === 8 ? px[o + x * canais + k] : ((px[o + ((x * bd) >> 3)] >> (8 - bd - (x * bd) % 8)) & ((1 << bd) - 1)) * (255 / ((1 << bd) - 1));\n    if (ct === 3) { const ix = amostra(0); rgba[i] = pal[ix * 3]; rgba[i + 1] = pal[ix * 3 + 1]; rgba[i + 2] = pal[ix * 3 + 2]; rgba[i + 3] = trns && ix < trns.length ? trns[ix] : 255; }\n    else if (ct === 0 || ct === 4) { const g = amostra(0); rgba[i] = rgba[i + 1] = rgba[i + 2] = g; rgba[i + 3] = ct === 4 ? amostra(1) : 255; }\n    else { rgba[i] = amostra(0); rgba[i + 1] = amostra(1); rgba[i + 2] = amostra(2); rgba[i + 3] = ct === 6 ? amostra(3) : 255; }\n  }\n  return { w, h, rgba };\n}\n\nfunction pngGrava(w, h, rgba) {\n  const linha = w * 4, raw = Buffer.alloc((linha + 1) * h);\n  for (let y = 0; y < h; y++) { raw[y * (linha + 1)] = 0; Buffer.from(rgba.buffer, rgba.byteOffset + y * linha, linha).copy(raw, y * (linha + 1) + 1); }\n  const pedaco = (tipo, d) => { const l = Buffer.alloc(4); l.writeUInt32BE(d.length); const td = Buffer.concat([Buffer.from(tipo, 'ascii'), d]); const c = Buffer.alloc(4); c.writeUInt32BE(crc32(td)); return Buffer.concat([l, td, c]); };\n  const ihdr = Buffer.alloc(13); ihdr.writeUInt32BE(w, 0); ihdr.writeUInt32BE(h, 4); ihdr[8] = 8; ihdr[9] = 6;\n  return Buffer.concat([Buffer.from([0x89, 0x50, 0x4E, 0x47, 0x0D, 0x0A, 0x1A, 0x0A]), pedaco('IHDR', ihdr), pedaco('IDAT', zlib.deflateSync(raw, { level: 9 })), pedaco('IEND', Buffer.alloc(0))]);\n}\n\n// tira o fundo: inunda a partir das bordas (cor parecida com a do vizinho E com o fundo médio), fica só o personagem\nfunction recorta(img, opc = {}) {\n  const { w, h, rgba } = img, N = w * h, fundo = new Uint8Array(N);\n  const tolViz = opc.tolViz || 18, tolFundo = opc.tolFundo || 62;\n  // cor média do fundo = mediana das bordas\n  const bordas = [];\n  for (let x = 0; x < w; x += 2) bordas.push(x, (h - 1) * w + x);\n  for (let y = 0; y < h; y += 2) bordas.push(y * w, y * w + w - 1);\n  const med = k => { const v = bordas.map(i => rgba[i * 4 + k]).sort((a, b) => a - b); return v[v.length >> 1]; };\n  const F = [med(0), med(1), med(2)];\n  const dist = (i, c) => Math.abs(rgba[i * 4] - c[0]) + Math.abs(rgba[i * 4 + 1] - c[1]) + Math.abs(rgba[i * 4 + 2] - c[2]);\n  const pilha = new Int32Array(N); let topo = 0;\n  for (const i of bordas) if (!fundo[i] && (dist(i, F) < tolFundo * 1.6 || rgba[i * 4 + 3] < 30)) { fundo[i] = 1; pilha[topo++] = i; }\n  const tenta = (i, j) => {\n    if (fundo[j]) return;\n    const dv = Math.abs(rgba[j * 4] - rgba[i * 4]) + Math.abs(rgba[j * 4 + 1] - rgba[i * 4 + 1]) + Math.abs(rgba[j * 4 + 2] - rgba[i * 4 + 2]);\n    if (rgba[j * 4 + 3] < 30 || (dv < tolViz && dist(j, F) < tolFundo)) { fundo[j] = 1; pilha[topo++] = j; }\n  };\n  while (topo) {\n    const i = pilha[--topo], x = i % w;\n    if (x > 0) tenta(i, i - 1); if (x < w - 1) tenta(i, i + 1); if (i >= w) tenta(i, i - w); if (i < N - w) tenta(i, i + w);\n  }\n  // pedaços soltos: fica o maior e os que tiverem pelo menos 4% dele (some a marca d'água e sujeira)\n  const rot = new Int32Array(N).fill(-1), areas = [];\n  for (let s = 0; s < N; s++) {\n    if (fundo[s] || rot[s] >= 0) continue;\n    const id = areas.length; let a = 0; rot[s] = id; pilha[topo++] = s;\n    while (topo) {\n      const i = pilha[--topo], x = i % w; a++;\n      if (x > 0 && !fundo[i - 1] && rot[i - 1] < 0) { rot[i - 1] = id; pilha[topo++] = i - 1; }\n      if (x < w - 1 && !fundo[i + 1] && rot[i + 1] < 0) { rot[i + 1] = id; pilha[topo++] = i + 1; }\n      if (i >= w && !fundo[i - w] && rot[i - w] < 0) { rot[i - w] = id; pilha[topo++] = i - w; }\n      if (i < N - w && !fundo[i + w] && rot[i + w] < 0) { rot[i + w] = id; pilha[topo++] = i + w; }\n    }\n    areas.push(a);\n  }\n  const maior = Math.max(0, ...areas), fica = areas.map(a => a >= maior * 0.04);\n  // furos internos pequenos de fundo (entre braço e corpo) também saem: já saíram se ligados à borda; os presos ficam (normal)\n  const masc = new Uint8Array(N);\n  let x0 = w, y0 = h, x1 = -1, y1 = -1;\n  for (let i = 0; i < N; i++) if (!fundo[i] && fica[rot[i]]) { masc[i] = 1; const x = i % w, y = (i / w) | 0; if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }\n  if (x1 < 0) throw new Error('não achei o personagem na imagem');\n  const cobre = (x1 - x0 + 1) * (y1 - y0 + 1) / N;\n  return { masc, caixa: [x0, y0, x1, y1], cobre, fundo: F, pedacos: areas.length };\n}\n\n// monta a figurinha 512×512: personagem centrado (área de cima se tiver frase), borda branca grossa, bordas suaves\nfunction monta(img, r, opc = {}) {\n  const S = 512, margem = 14, borda = opc.borda === false ? 0 : (opc.raioBorda || 9), altTexto = opc.comTexto ? (opc.altTexto || 120) : 0;\n  const [x0, y0, x1, y1] = r.caixa, bw = x1 - x0 + 1, bh = y1 - y0 + 1;\n  const caixaW = S - 2 * (margem + borda), caixaH = S - 2 * (margem + borda) - altTexto + (altTexto ? margem : 0);\n  const esc = Math.min(caixaW / bw, caixaH / bh), nw = Math.round(bw * esc), nh = Math.round(bh * esc);\n  const ox = Math.round((S - nw) / 2), oy = Math.round(margem + borda + (caixaH - nh) / 2);\n  const out = new Uint8Array(S * S * 4), alfa = new Float32Array(S * S);\n  // reamostra (bilinear) cor e máscara\n  for (let y = 0; y < nh; y++) for (let x = 0; x < nw; x++) {\n    const sx = x0 + (x + 0.5) / esc - 0.5, sy = y0 + (y + 0.5) / esc - 0.5;\n    const ax = Math.max(0, Math.min(img.w - 1, Math.floor(sx))), ay = Math.max(0, Math.min(img.h - 1, Math.floor(sy)));\n    const bx = Math.min(img.w - 1, ax + 1), by = Math.min(img.h - 1, ay + 1), fx = Math.max(0, Math.min(1, sx - ax)), fy = Math.max(0, Math.min(1, sy - ay));\n    let m = 0, cr = 0, cg = 0, cb = 0, pm = 0;\n    const soma = (i, p) => { if (r.masc[i]) { m += p; cr += img.rgba[i * 4] * p; cg += img.rgba[i * 4 + 1] * p; cb += img.rgba[i * 4 + 2] * p; pm += p; } };\n    soma(ay * img.w + ax, (1 - fx) * (1 - fy)); soma(ay * img.w + bx, fx * (1 - fy)); soma(by * img.w + ax, (1 - fx) * fy); soma(by * img.w + bx, fx * fy);\n    const o = ((oy + y) * S + ox + x);\n    alfa[o] = m;\n    if (pm) { out[o * 4] = cr / pm; out[o * 4 + 1] = cg / pm; out[o * 4 + 2] = cb / pm; }\n  }\n  // borda branca: dilata a máscara em disco (com borda suave)\n  const fundoBranco = new Float32Array(S * S);\n  if (borda) {\n    const R = borda, offs = [];\n    for (let dy = -R - 1; dy <= R + 1; dy++) for (let dx = -R - 1; dx <= R + 1; dx++) { const d = Math.hypot(dx, dy); if (d <= R + 1) offs.push([dx, dy, Math.max(0, Math.min(1, R + 1 - d))]); }\n    const solido = [];  // só a beirada do personagem (o miolo já está coberto)\n    for (let i = 0; i < S * S; i++) {\n      if (alfa[i] <= 0.5) continue;\n      const x = i % S;\n      if (x === 0 || x === S - 1 || i < S || i >= S * S - S || alfa[i - 1] <= 0.5 || alfa[i + 1] <= 0.5 || alfa[i - S] <= 0.5 || alfa[i + S] <= 0.5) solido.push(i);\n    }\n    for (const i of solido) {\n      const x = i % S, y = (i / S) | 0;\n      for (const [dx, dy, p] of offs) { const xx = x + dx, yy = y + dy; if (xx < 0 || yy < 0 || xx >= S || yy >= S) continue; const j = yy * S + xx; if (p > fundoBranco[j]) fundoBranco[j] = p; }\n    }\n  }\n  for (let i = 0; i < S * S; i++) {\n    const a = Math.min(1, alfa[i]), b = fundoBranco[i];\n    const A = a + b * (1 - a);\n    if (A <= 0) { out[i * 4 + 3] = 0; continue; }\n    for (let k = 0; k < 3; k++) out[i * 4 + k] = Math.round((out[i * 4 + k] * a + 255 * b * (1 - a)) / A);\n    out[i * 4 + 3] = Math.round(A * 255);\n  }\n  return { w: S, h: S, rgba: out, topoTexto: S - altTexto - 6 };\n}\n\n// reduz (média de caixa) — ícone da bandeja 96×96\nfunction reduz(img, T) {\n  const out = new Uint8Array(T * T * 4), f = img.w / T;\n  for (let y = 0; y < T; y++) for (let x = 0; x < T; x++) {\n    let s = [0, 0, 0, 0], n = 0;\n    for (let yy = Math.floor(y * f); yy < Math.floor((y + 1) * f); yy++) for (let xx = Math.floor(x * f); xx < Math.floor((x + 1) * f); xx++) {\n      const i = (yy * img.w + xx) * 4, a = img.rgba[i + 3] / 255; s[0] += img.rgba[i] * a; s[1] += img.rgba[i + 1] * a; s[2] += img.rgba[i + 2] * a; s[3] += a; n++;\n    }\n    const o = (y * T + x) * 4; out[o + 3] = Math.round(s[3] / n * 255);\n    if (s[3]) { out[o] = s[0] / s[3]; out[o + 1] = s[1] / s[3]; out[o + 2] = s[2] / s[3]; }\n  }\n  return { w: T, h: T, rgba: out };\n}\n\n// ZIP simples (sem compressão: webp/png já são comprimidos)\nfunction zipa(arquivos) {\n  const partes = [], central = []; let off = 0;\n  for (const a of arquivos) {\n    const nome = Buffer.from(a.nome, 'utf8'), d = a.dados, crc = crc32(d);\n    const lh = Buffer.alloc(30); lh.writeUInt32LE(0x04034b50, 0); lh.writeUInt16LE(20, 4); lh.writeUInt16LE(0x0800, 6); lh.writeUInt16LE(0, 8);\n    lh.writeUInt32LE(crc, 14); lh.writeUInt32LE(d.length, 18); lh.writeUInt32LE(d.length, 22); lh.writeUInt16LE(nome.length, 26);\n    partes.push(lh, nome, d);\n    const ch = Buffer.alloc(46); ch.writeUInt32LE(0x02014b50, 0); ch.writeUInt16LE(20, 4); ch.writeUInt16LE(20, 6); ch.writeUInt16LE(0x0800, 8);\n    ch.writeUInt32LE(crc, 16); ch.writeUInt32LE(d.length, 20); ch.writeUInt32LE(d.length, 24); ch.writeUInt16LE(nome.length, 28); ch.writeUInt32LE(off, 42);\n    central.push(ch, nome);\n    off += 30 + nome.length + d.length;\n  }\n  const cd = Buffer.concat(central), fim = Buffer.alloc(22);\n  fim.writeUInt32LE(0x06054b50, 0); fim.writeUInt16LE(arquivos.length, 8); fim.writeUInt16LE(arquivos.length, 10); fim.writeUInt32LE(cd.length, 12); fim.writeUInt32LE(off, 16);\n  return Buffer.concat([...partes, cd, fim]);\n}\n\n// frase em até 2 linhas + tamanho da letra para caber em ~470 px (Verdana Bold ≈ 0,64 da altura por letra)\nfunction frase(t) {\n  t = String(t || '').trim();\n  let l1 = t, l2 = '';\n  if (t.length > 13) {\n    const meio = t.length / 2; let corte = -1, melhor = 1e9;\n    for (let i = 0; i < t.length; i++) if (t[i] === ' ' && Math.abs(i - meio) < melhor) { melhor = Math.abs(i - meio); corte = i; }\n    if (corte > 0) { l1 = t.slice(0, corte); l2 = t.slice(corte + 1); }\n  }\n  const maior = Math.max(l1.length, l2.length, 4);\n  const tam = Math.max(26, Math.min(58, Math.floor(470 / (maior * 0.64))));\n  const larg = s => Math.round(s.length * tam * 0.64);\n  return { l1, l2, tam, x1: Math.max(4, Math.round((512 - larg(l1)) / 2)), x2: Math.max(4, Math.round((512 - larg(l2)) / 2)) };\n}\n\n// .zip do pacote: 01.webp, 02.webp... + tray.png (96×96) + LEIA.txt (como pôr no WhatsApp)\nconst P = $input.first().json.p || {};\nconst figs = P.figurinhas || [];\nconst arquivos = figs.map((x, i) => ({ nome: String(i + 1).padStart(2, '0') + '.webp', dados: Buffer.from(x.webp, 'base64') }));\nconst capa = figs.find(x => x.png);\nif (capa) arquivos.push({ nome: 'tray.png', dados: Buffer.from(capa.png, 'base64') });\nconst leia = `Pacote \"${P.nome}\" de ${P.autor}\\r\\n\\r\\nComo colocar no WhatsApp (Android ou iPhone):\\r\\n1) Instale um app de figurinhas, ex.: \"Sticker Maker\" ou \"Sticker.ly\".\\r\\n2) Crie um pacote novo e importe os arquivos .webp desta pasta (use tray.png como ícone).\\r\\n3) Toque em \"Adicionar ao WhatsApp\".\\r\\n\\r\\nEmojis de cada figurinha:\\r\\n` +\n  figs.map((x, i) => String(i + 1).padStart(2, '0') + '.webp  ' + x.emoji).join('\\r\\n');\narquivos.push({ nome: 'LEIA.txt', dados: Buffer.from(leia, 'utf8') });\nreturn [{ json: { pacote_id: P.pacote_id, zip: figs.length >= 3 ? zipa(arquivos).toString('base64') : '' } }];"
+   },
+   "id": "4b09122c-9a60-56b8-96e9-4bb40a0b9d96",
+   "name": "🧩 Monta o .zip",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    1100,
+    -420
+   ]
+  },
+  {
+   "parameters": {
+    "operation": "executeQuery",
+    "query": "SELECT fig_int_zip($1::int, $2) AS r",
+    "options": {
+     "queryReplacement": "={{ [$json.pacote_id, $json.zip] }}"
+    }
+   },
+   "id": "9bf6168f-abdc-5acd-99df-2c9bf53223db",
+   "name": "🐘 Guarda o .zip",
+   "type": "n8n-nodes-base.postgres",
+   "typeVersion": 2.6,
+   "position": [
+    1320,
+    -420
+   ],
+   "credentials": {
+    "postgres": {
+     "id": "iG55YIDJm3Q0HLuz",
+     "name": "Postgres apps_aulas (painéis das aulas)"
+    }
+   },
+   "alwaysOutputData": true
+  },
+  {
+   "parameters": {
+    "respondWith": "text",
+    "responseBody": "={{ JSON.stringify($json.r) }}",
+    "options": {
+     "responseHeaders": {
+      "entries": [
+       {
+        "name": "Content-Type",
+        "value": "application/json; charset=UTF-8"
+       },
+       {
+        "name": "Cache-Control",
+        "value": "no-store"
+       },
+       {
+        "name": "Access-Control-Allow-Origin",
+        "value": "*"
+       }
+      ]
+     }
+    }
+   },
+   "id": "23272796-8dbe-58fa-80ed-144f378a8ef7",
+   "name": "📤 Pacote pronto",
+   "type": "n8n-nodes-base.respondToWebhook",
+   "typeVersion": 1.1,
+   "position": [
+    1540,
+    -420
+   ]
+  },
+  {
+   "parameters": {
+    "rule": {
+     "interval": [
+      {
+       "field": "cronExpression",
+       "expression": "* * * * *"
+      }
+     ]
+    }
+   },
+   "id": "e8cb6733-0ba0-595a-9dd6-07091421166d",
+   "name": "⏰ A cada minuto",
+   "type": "n8n-nodes-base.scheduleTrigger",
+   "typeVersion": 1.2,
+   "position": [
+    -420,
+    220
+   ]
+  },
+  {
+   "parameters": {
+    "operation": "executeQuery",
+    "query": "SELECT fig_int_proxima() AS t",
+    "options": {
+     "queryReplacement": ""
+    }
+   },
+   "id": "1750a901-60eb-5829-a21c-255acd8b68c1",
+   "name": "🐘 Pega a próxima da fila",
+   "type": "n8n-nodes-base.postgres",
+   "typeVersion": 2.6,
+   "position": [
+    -200,
+    220
+   ],
+   "credentials": {
+    "postgres": {
+     "id": "iG55YIDJm3Q0HLuz",
+     "name": "Postgres apps_aulas (painéis das aulas)"
+    }
+   },
+   "alwaysOutputData": true
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "c417ba9b-23c2-5448-a16b-01d9267b0788",
+       "leftValue": "={{ !!$json.t }}",
+       "rightValue": "",
+       "operator": {
+        "type": "boolean",
+        "operation": "true",
+        "singleValue": true
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "options": {}
+   },
+   "id": "b803a5d0-4cbd-5495-b26b-d240bb7fa537",
+   "name": "🔀 Tem figurinha na fila?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    20,
+    220
+   ]
+  },
+  {
+   "parameters": {
+    "url": "=https://image.pollinations.ai/prompt/{{ encodeURIComponent($json.t.prompt) }}?model=flux&width=768&height=768&nologo=true&seed={{ $json.t.seed }}",
+    "options": {
+     "timeout": 150000,
+     "response": {
+      "response": {
+       "responseFormat": "file",
+       "neverError": true
+      }
+     }
+    }
+   },
+   "id": "183498d6-2137-5675-8378-3a4c4bed7e76",
+   "name": "🎨 Gerador desenha (Pollinations)",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    240,
+    200
+   ],
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "operation": "resize",
+    "width": 768,
+    "height": 768,
+    "resizeOption": "onlyIfLarger",
+    "options": {
+     "format": "png"
+    }
+   },
+   "id": "8d392b7a-55c0-53ec-b575-4b9ee8bbbbea",
+   "name": "🖌️ Vira PNG",
+   "type": "n8n-nodes-base.editImage",
+   "typeVersion": 1,
+   "position": [
+    460,
+    200
+   ],
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "jsCode": "// ── Recorte da figurinha em JS puro (só zlib do Node): PNG → tira o fundo → borda branca → 512×512 com espaço p/ a frase ──\nconst zlib = require('zlib');\n\nfunction crc32(buf) {\n  let c, crc = 0xFFFFFFFF;\n  if (!crc32.t) { crc32.t = []; for (let n = 0; n < 256; n++) { c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; crc32.t[n] = c >>> 0; } }\n  for (let i = 0; i < buf.length; i++) crc = crc32.t[(crc ^ buf[i]) & 0xFF] ^ (crc >>> 8);\n  return (crc ^ 0xFFFFFFFF) >>> 0;\n}\n\nfunction pngLe(buf) {\n  if (buf.readUInt32BE(0) !== 0x89504E47) throw new Error('não é PNG');\n  let p = 8, w = 0, h = 0, bd = 8, ct = 2, pal = null, trns = null; const idat = [];\n  while (p < buf.length) {\n    const len = buf.readUInt32BE(p), tipo = buf.toString('ascii', p + 4, p + 8), d = buf.subarray(p + 8, p + 8 + len);\n    if (tipo === 'IHDR') { w = d.readUInt32BE(0); h = d.readUInt32BE(4); bd = d[8]; ct = d[9]; if (d[12]) throw new Error('PNG entrelaçado'); }\n    else if (tipo === 'PLTE') pal = d; else if (tipo === 'tRNS') trns = d; else if (tipo === 'IDAT') idat.push(d); else if (tipo === 'IEND') break;\n    p += 12 + len;\n  }\n  const canais = { 0: 1, 2: 3, 3: 1, 4: 2, 6: 4 }[ct], bpp = Math.max(1, canais * bd / 8), linha = Math.ceil(w * canais * bd / 8);\n  const raw = zlib.inflateSync(Buffer.concat(idat)), px = Buffer.alloc(linha * h);\n  for (let y = 0; y < h; y++) {\n    const f = raw[y * (linha + 1)], s = y * (linha + 1) + 1, o = y * linha;\n    for (let x = 0; x < linha; x++) {\n      const a = x >= bpp ? px[o + x - bpp] : 0, b = y ? px[o - linha + x] : 0, c = x >= bpp && y ? px[o - linha + x - bpp] : 0;\n      let v = raw[s + x];\n      if (f === 1) v += a; else if (f === 2) v += b; else if (f === 3) v += (a + b) >> 1;\n      else if (f === 4) { const q = a + b - c, pa = Math.abs(q - a), pb = Math.abs(q - b), pc = Math.abs(q - c); v += pa <= pb && pa <= pc ? a : pb <= pc ? b : c; }\n      px[o + x] = v & 255;\n    }\n  }\n  const rgba = new Uint8Array(w * h * 4);\n  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {\n    const i = (y * w + x) * 4, o = y * linha;\n    const amostra = k => bd === 16 ? px[o + (x * canais + k) * 2] : bd === 8 ? px[o + x * canais + k] : ((px[o + ((x * bd) >> 3)] >> (8 - bd - (x * bd) % 8)) & ((1 << bd) - 1)) * (255 / ((1 << bd) - 1));\n    if (ct === 3) { const ix = amostra(0); rgba[i] = pal[ix * 3]; rgba[i + 1] = pal[ix * 3 + 1]; rgba[i + 2] = pal[ix * 3 + 2]; rgba[i + 3] = trns && ix < trns.length ? trns[ix] : 255; }\n    else if (ct === 0 || ct === 4) { const g = amostra(0); rgba[i] = rgba[i + 1] = rgba[i + 2] = g; rgba[i + 3] = ct === 4 ? amostra(1) : 255; }\n    else { rgba[i] = amostra(0); rgba[i + 1] = amostra(1); rgba[i + 2] = amostra(2); rgba[i + 3] = ct === 6 ? amostra(3) : 255; }\n  }\n  return { w, h, rgba };\n}\n\nfunction pngGrava(w, h, rgba) {\n  const linha = w * 4, raw = Buffer.alloc((linha + 1) * h);\n  for (let y = 0; y < h; y++) { raw[y * (linha + 1)] = 0; Buffer.from(rgba.buffer, rgba.byteOffset + y * linha, linha).copy(raw, y * (linha + 1) + 1); }\n  const pedaco = (tipo, d) => { const l = Buffer.alloc(4); l.writeUInt32BE(d.length); const td = Buffer.concat([Buffer.from(tipo, 'ascii'), d]); const c = Buffer.alloc(4); c.writeUInt32BE(crc32(td)); return Buffer.concat([l, td, c]); };\n  const ihdr = Buffer.alloc(13); ihdr.writeUInt32BE(w, 0); ihdr.writeUInt32BE(h, 4); ihdr[8] = 8; ihdr[9] = 6;\n  return Buffer.concat([Buffer.from([0x89, 0x50, 0x4E, 0x47, 0x0D, 0x0A, 0x1A, 0x0A]), pedaco('IHDR', ihdr), pedaco('IDAT', zlib.deflateSync(raw, { level: 9 })), pedaco('IEND', Buffer.alloc(0))]);\n}\n\n// tira o fundo: inunda a partir das bordas (cor parecida com a do vizinho E com o fundo médio), fica só o personagem\nfunction recorta(img, opc = {}) {\n  const { w, h, rgba } = img, N = w * h, fundo = new Uint8Array(N);\n  const tolViz = opc.tolViz || 18, tolFundo = opc.tolFundo || 62;\n  // cor média do fundo = mediana das bordas\n  const bordas = [];\n  for (let x = 0; x < w; x += 2) bordas.push(x, (h - 1) * w + x);\n  for (let y = 0; y < h; y += 2) bordas.push(y * w, y * w + w - 1);\n  const med = k => { const v = bordas.map(i => rgba[i * 4 + k]).sort((a, b) => a - b); return v[v.length >> 1]; };\n  const F = [med(0), med(1), med(2)];\n  const dist = (i, c) => Math.abs(rgba[i * 4] - c[0]) + Math.abs(rgba[i * 4 + 1] - c[1]) + Math.abs(rgba[i * 4 + 2] - c[2]);\n  const pilha = new Int32Array(N); let topo = 0;\n  for (const i of bordas) if (!fundo[i] && (dist(i, F) < tolFundo * 1.6 || rgba[i * 4 + 3] < 30)) { fundo[i] = 1; pilha[topo++] = i; }\n  const tenta = (i, j) => {\n    if (fundo[j]) return;\n    const dv = Math.abs(rgba[j * 4] - rgba[i * 4]) + Math.abs(rgba[j * 4 + 1] - rgba[i * 4 + 1]) + Math.abs(rgba[j * 4 + 2] - rgba[i * 4 + 2]);\n    if (rgba[j * 4 + 3] < 30 || (dv < tolViz && dist(j, F) < tolFundo)) { fundo[j] = 1; pilha[topo++] = j; }\n  };\n  while (topo) {\n    const i = pilha[--topo], x = i % w;\n    if (x > 0) tenta(i, i - 1); if (x < w - 1) tenta(i, i + 1); if (i >= w) tenta(i, i - w); if (i < N - w) tenta(i, i + w);\n  }\n  // pedaços soltos: fica o maior e os que tiverem pelo menos 4% dele (some a marca d'água e sujeira)\n  const rot = new Int32Array(N).fill(-1), areas = [];\n  for (let s = 0; s < N; s++) {\n    if (fundo[s] || rot[s] >= 0) continue;\n    const id = areas.length; let a = 0; rot[s] = id; pilha[topo++] = s;\n    while (topo) {\n      const i = pilha[--topo], x = i % w; a++;\n      if (x > 0 && !fundo[i - 1] && rot[i - 1] < 0) { rot[i - 1] = id; pilha[topo++] = i - 1; }\n      if (x < w - 1 && !fundo[i + 1] && rot[i + 1] < 0) { rot[i + 1] = id; pilha[topo++] = i + 1; }\n      if (i >= w && !fundo[i - w] && rot[i - w] < 0) { rot[i - w] = id; pilha[topo++] = i - w; }\n      if (i < N - w && !fundo[i + w] && rot[i + w] < 0) { rot[i + w] = id; pilha[topo++] = i + w; }\n    }\n    areas.push(a);\n  }\n  const maior = Math.max(0, ...areas), fica = areas.map(a => a >= maior * 0.04);\n  // furos internos pequenos de fundo (entre braço e corpo) também saem: já saíram se ligados à borda; os presos ficam (normal)\n  const masc = new Uint8Array(N);\n  let x0 = w, y0 = h, x1 = -1, y1 = -1;\n  for (let i = 0; i < N; i++) if (!fundo[i] && fica[rot[i]]) { masc[i] = 1; const x = i % w, y = (i / w) | 0; if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }\n  if (x1 < 0) throw new Error('não achei o personagem na imagem');\n  const cobre = (x1 - x0 + 1) * (y1 - y0 + 1) / N;\n  return { masc, caixa: [x0, y0, x1, y1], cobre, fundo: F, pedacos: areas.length };\n}\n\n// monta a figurinha 512×512: personagem centrado (área de cima se tiver frase), borda branca grossa, bordas suaves\nfunction monta(img, r, opc = {}) {\n  const S = 512, margem = 14, borda = opc.borda === false ? 0 : (opc.raioBorda || 9), altTexto = opc.comTexto ? (opc.altTexto || 120) : 0;\n  const [x0, y0, x1, y1] = r.caixa, bw = x1 - x0 + 1, bh = y1 - y0 + 1;\n  const caixaW = S - 2 * (margem + borda), caixaH = S - 2 * (margem + borda) - altTexto + (altTexto ? margem : 0);\n  const esc = Math.min(caixaW / bw, caixaH / bh), nw = Math.round(bw * esc), nh = Math.round(bh * esc);\n  const ox = Math.round((S - nw) / 2), oy = Math.round(margem + borda + (caixaH - nh) / 2);\n  const out = new Uint8Array(S * S * 4), alfa = new Float32Array(S * S);\n  // reamostra (bilinear) cor e máscara\n  for (let y = 0; y < nh; y++) for (let x = 0; x < nw; x++) {\n    const sx = x0 + (x + 0.5) / esc - 0.5, sy = y0 + (y + 0.5) / esc - 0.5;\n    const ax = Math.max(0, Math.min(img.w - 1, Math.floor(sx))), ay = Math.max(0, Math.min(img.h - 1, Math.floor(sy)));\n    const bx = Math.min(img.w - 1, ax + 1), by = Math.min(img.h - 1, ay + 1), fx = Math.max(0, Math.min(1, sx - ax)), fy = Math.max(0, Math.min(1, sy - ay));\n    let m = 0, cr = 0, cg = 0, cb = 0, pm = 0;\n    const soma = (i, p) => { if (r.masc[i]) { m += p; cr += img.rgba[i * 4] * p; cg += img.rgba[i * 4 + 1] * p; cb += img.rgba[i * 4 + 2] * p; pm += p; } };\n    soma(ay * img.w + ax, (1 - fx) * (1 - fy)); soma(ay * img.w + bx, fx * (1 - fy)); soma(by * img.w + ax, (1 - fx) * fy); soma(by * img.w + bx, fx * fy);\n    const o = ((oy + y) * S + ox + x);\n    alfa[o] = m;\n    if (pm) { out[o * 4] = cr / pm; out[o * 4 + 1] = cg / pm; out[o * 4 + 2] = cb / pm; }\n  }\n  // borda branca: dilata a máscara em disco (com borda suave)\n  const fundoBranco = new Float32Array(S * S);\n  if (borda) {\n    const R = borda, offs = [];\n    for (let dy = -R - 1; dy <= R + 1; dy++) for (let dx = -R - 1; dx <= R + 1; dx++) { const d = Math.hypot(dx, dy); if (d <= R + 1) offs.push([dx, dy, Math.max(0, Math.min(1, R + 1 - d))]); }\n    const solido = [];  // só a beirada do personagem (o miolo já está coberto)\n    for (let i = 0; i < S * S; i++) {\n      if (alfa[i] <= 0.5) continue;\n      const x = i % S;\n      if (x === 0 || x === S - 1 || i < S || i >= S * S - S || alfa[i - 1] <= 0.5 || alfa[i + 1] <= 0.5 || alfa[i - S] <= 0.5 || alfa[i + S] <= 0.5) solido.push(i);\n    }\n    for (const i of solido) {\n      const x = i % S, y = (i / S) | 0;\n      for (const [dx, dy, p] of offs) { const xx = x + dx, yy = y + dy; if (xx < 0 || yy < 0 || xx >= S || yy >= S) continue; const j = yy * S + xx; if (p > fundoBranco[j]) fundoBranco[j] = p; }\n    }\n  }\n  for (let i = 0; i < S * S; i++) {\n    const a = Math.min(1, alfa[i]), b = fundoBranco[i];\n    const A = a + b * (1 - a);\n    if (A <= 0) { out[i * 4 + 3] = 0; continue; }\n    for (let k = 0; k < 3; k++) out[i * 4 + k] = Math.round((out[i * 4 + k] * a + 255 * b * (1 - a)) / A);\n    out[i * 4 + 3] = Math.round(A * 255);\n  }\n  return { w: S, h: S, rgba: out, topoTexto: S - altTexto - 6 };\n}\n\n// reduz (média de caixa) — ícone da bandeja 96×96\nfunction reduz(img, T) {\n  const out = new Uint8Array(T * T * 4), f = img.w / T;\n  for (let y = 0; y < T; y++) for (let x = 0; x < T; x++) {\n    let s = [0, 0, 0, 0], n = 0;\n    for (let yy = Math.floor(y * f); yy < Math.floor((y + 1) * f); yy++) for (let xx = Math.floor(x * f); xx < Math.floor((x + 1) * f); xx++) {\n      const i = (yy * img.w + xx) * 4, a = img.rgba[i + 3] / 255; s[0] += img.rgba[i] * a; s[1] += img.rgba[i + 1] * a; s[2] += img.rgba[i + 2] * a; s[3] += a; n++;\n    }\n    const o = (y * T + x) * 4; out[o + 3] = Math.round(s[3] / n * 255);\n    if (s[3]) { out[o] = s[0] / s[3]; out[o + 1] = s[1] / s[3]; out[o + 2] = s[2] / s[3]; }\n  }\n  return { w: T, h: T, rgba: out };\n}\n\n// ZIP simples (sem compressão: webp/png já são comprimidos)\nfunction zipa(arquivos) {\n  const partes = [], central = []; let off = 0;\n  for (const a of arquivos) {\n    const nome = Buffer.from(a.nome, 'utf8'), d = a.dados, crc = crc32(d);\n    const lh = Buffer.alloc(30); lh.writeUInt32LE(0x04034b50, 0); lh.writeUInt16LE(20, 4); lh.writeUInt16LE(0x0800, 6); lh.writeUInt16LE(0, 8);\n    lh.writeUInt32LE(crc, 14); lh.writeUInt32LE(d.length, 18); lh.writeUInt32LE(d.length, 22); lh.writeUInt16LE(nome.length, 26);\n    partes.push(lh, nome, d);\n    const ch = Buffer.alloc(46); ch.writeUInt32LE(0x02014b50, 0); ch.writeUInt16LE(20, 4); ch.writeUInt16LE(20, 6); ch.writeUInt16LE(0x0800, 8);\n    ch.writeUInt32LE(crc, 16); ch.writeUInt32LE(d.length, 20); ch.writeUInt32LE(d.length, 24); ch.writeUInt16LE(nome.length, 28); ch.writeUInt32LE(off, 42);\n    central.push(ch, nome);\n    off += 30 + nome.length + d.length;\n  }\n  const cd = Buffer.concat(central), fim = Buffer.alloc(22);\n  fim.writeUInt32LE(0x06054b50, 0); fim.writeUInt16LE(arquivos.length, 8); fim.writeUInt16LE(arquivos.length, 10); fim.writeUInt32LE(cd.length, 12); fim.writeUInt32LE(off, 16);\n  return Buffer.concat([...partes, cd, fim]);\n}\n\n// frase em até 2 linhas + tamanho da letra para caber em ~470 px (Verdana Bold ≈ 0,64 da altura por letra)\nfunction frase(t) {\n  t = String(t || '').trim();\n  let l1 = t, l2 = '';\n  if (t.length > 13) {\n    const meio = t.length / 2; let corte = -1, melhor = 1e9;\n    for (let i = 0; i < t.length; i++) if (t[i] === ' ' && Math.abs(i - meio) < melhor) { melhor = Math.abs(i - meio); corte = i; }\n    if (corte > 0) { l1 = t.slice(0, corte); l2 = t.slice(corte + 1); }\n  }\n  const maior = Math.max(l1.length, l2.length, 4);\n  const tam = Math.max(26, Math.min(58, Math.floor(470 / (maior * 0.64))));\n  const larg = s => Math.round(s.length * tam * 0.64);\n  return { l1, l2, tam, x1: Math.max(4, Math.round((512 - larg(l1)) / 2)), x2: Math.max(4, Math.round((512 - larg(l2)) / 2)) };\n}\n\n// PNG do gerador → recorta o personagem → 512×512 transparente com borda branca (espaço embaixo para a frase)\nconst T = $('🐘 Pega a próxima da fila').first().json.t;\nconst it = $input.first();\nlet erro = '';\ntry {\n  if (!it.binary || !it.binary.data) throw new Error((it.json && it.json.error && (it.json.error.message || it.json.error)) || 'o gerador não devolveu imagem');\n  const buf = await this.helpers.getBinaryDataBuffer(0, 'data');\n  if (buf.length < 3000) throw new Error('o gerador devolveu: ' + buf.toString('utf8').slice(0, 160));\n  const img = pngLe(buf);\n  const r = recorta(img);\n  if (r.cobre > 0.97 || r.cobre < 0.06) throw new Error('não consegui separar o personagem do fundo');\n  const fig = monta(img, r, { comTexto: T.com_frase, borda: T.borda });\n  const fr = frase(T.frase);\n  const bin = await this.helpers.prepareBinaryData(pngGrava(fig.w, fig.h, fig.rgba), 'fig.png', 'image/png');\n  const icone = pngGrava(96, 96, reduz(fig, 96).rgba).toString('base64');\n  return [{ json: { ok: true, icone, texto: T.com_frase, l1: fr.l1, l2: fr.l2, tam: fr.tam, x1: fr.x1, x2: fr.x2,\n    y1: fr.l2 ? 404 : 440, y2: 404 + Math.round(fr.tam * 1.05), cor: T.cor }, binary: { data: bin } }];\n} catch (e) { erro = String(e.message || e).slice(0, 250); }\nreturn [{ json: { ok: false, erro } }];"
+   },
+   "id": "2bdcac44-96a4-5b0f-8acd-5268231dae82",
+   "name": "🧩 Tira o fundo e põe a borda",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    680,
+    200
+   ]
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "c2c32d21-3bc9-5b2f-8293-cc498b504fc6",
+       "leftValue": "={{ $json.ok }}",
+       "rightValue": "",
+       "operator": {
+        "type": "boolean",
+        "operation": "true",
+        "singleValue": true
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "options": {}
+   },
+   "id": "8ddf885e-e4fe-56a7-a0ac-97c715e0cc08",
+   "name": "🔀 Recortou?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    900,
+    200
+   ]
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "3a4d2e05-1544-5833-a86d-8cb0608edc31",
+       "leftValue": "={{ $json.texto }}",
+       "rightValue": "",
+       "operator": {
+        "type": "boolean",
+        "operation": "true",
+        "singleValue": true
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "options": {}
+   },
+   "id": "66a6791a-cfa8-5545-9f94-3fef21ccef3a",
+   "name": "🔀 Com frase?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    1120,
+    200
+   ]
+  },
+  {
+   "parameters": {
+    "operation": "multiStep",
+    "operations": {
+     "operations": [
+      {
+       "operation": "text",
+       "text": "={{ $json.l1 }}",
+       "fontSize": "={{ $json.tam }}",
+       "fontColor": "={{ $json.cor || '#111111' }}",
+       "positionX": "={{ $json.x1 + -4 }}",
+       "positionY": "={{ $json.y1 + 0 }}",
+       "lineLength": 200
+      },
+      {
+       "operation": "text",
+       "text": "={{ $json.l2 || ' ' }}",
+       "fontSize": "={{ $json.tam }}",
+       "fontColor": "={{ $json.cor || '#111111' }}",
+       "positionX": "={{ $json.x2 + -4 }}",
+       "positionY": "={{ $json.y2 + 0 }}",
+       "lineLength": 200
+      },
+      {
+       "operation": "text",
+       "text": "={{ $json.l1 }}",
+       "fontSize": "={{ $json.tam }}",
+       "fontColor": "={{ $json.cor || '#111111' }}",
+       "positionX": "={{ $json.x1 + 4 }}",
+       "positionY": "={{ $json.y1 + 0 }}",
+       "lineLength": 200
+      },
+      {
+       "operation": "text",
+       "text": "={{ $json.l2 || ' ' }}",
+       "fontSize": "={{ $json.tam }}",
+       "fontColor": "={{ $json.cor || '#111111' }}",
+       "positionX": "={{ $json.x2 + 4 }}",
+       "positionY": "={{ $json.y2 + 0 }}",
+       "lineLength": 200
+      },
+      {
+       "operation": "text",
+       "text": "={{ $json.l1 }}",
+       "fontSize": "={{ $json.tam }}",
+       "fontColor": "={{ $json.cor || '#111111' }}",
+       "positionX": "={{ $json.x1 + 0 }}",
+       "positionY": "={{ $json.y1 + -4 }}",
+       "lineLength": 200
+      },
+      {
+       "operation": "text",
+       "text": "={{ $json.l2 || ' ' }}",
+       "fontSize": "={{ $json.tam }}",
+       "fontColor": "={{ $json.cor || '#111111' }}",
+       "positionX": "={{ $json.x2 + 0 }}",
+       "positionY": "={{ $json.y2 + -4 }}",
+       "lineLength": 200
+      },
+      {
+       "operation": "text",
+       "text": "={{ $json.l1 }}",
+       "fontSize": "={{ $json.tam }}",
+       "fontColor": "={{ $json.cor || '#111111' }}",
+       "positionX": "={{ $json.x1 + 0 }}",
+       "positionY": "={{ $json.y1 + 4 }}",
+       "lineLength": 200
+      },
+      {
+       "operation": "text",
+       "text": "={{ $json.l2 || ' ' }}",
+       "fontSize": "={{ $json.tam }}",
+       "fontColor": "={{ $json.cor || '#111111' }}",
+       "positionX": "={{ $json.x2 + 0 }}",
+       "positionY": "={{ $json.y2 + 4 }}",
+       "lineLength": 200
+      },
+      {
+       "operation": "text",
+       "text": "={{ $json.l1 }}",
+       "fontSize": "={{ $json.tam }}",
+       "fontColor": "={{ $json.cor || '#111111' }}",
+       "positionX": "={{ $json.x1 + -3 }}",
+       "positionY": "={{ $json.y1 + -3 }}",
+       "lineLength": 200
+      },
+      {
+       "operation": "text",
+       "text": "={{ $json.l2 || ' ' }}",
+       "fontSize": "={{ $json.tam }}",
+       "fontColor": "={{ $json.cor || '#111111' }}",
+       "positionX": "={{ $json.x2 + -3 }}",
+       "positionY": "={{ $json.y2 + -3 }}",
+       "lineLength": 200
+      },
+      {
+       "operation": "text",
+       "text": "={{ $json.l1 }}",
+       "fontSize": "={{ $json.tam }}",
+       "fontColor": "={{ $json.cor || '#111111' }}",
+       "positionX": "={{ $json.x1 + 3 }}",
+       "positionY": "={{ $json.y1 + -3 }}",
+       "lineLength": 200
+      },
+      {
+       "operation": "text",
+       "text": "={{ $json.l2 || ' ' }}",
+       "fontSize": "={{ $json.tam }}",
+       "fontColor": "={{ $json.cor || '#111111' }}",
+       "positionX": "={{ $json.x2 + 3 }}",
+       "positionY": "={{ $json.y2 + -3 }}",
+       "lineLength": 200
+      },
+      {
+       "operation": "text",
+       "text": "={{ $json.l1 }}",
+       "fontSize": "={{ $json.tam }}",
+       "fontColor": "={{ $json.cor || '#111111' }}",
+       "positionX": "={{ $json.x1 + -3 }}",
+       "positionY": "={{ $json.y1 + 3 }}",
+       "lineLength": 200
+      },
+      {
+       "operation": "text",
+       "text": "={{ $json.l2 || ' ' }}",
+       "fontSize": "={{ $json.tam }}",
+       "fontColor": "={{ $json.cor || '#111111' }}",
+       "positionX": "={{ $json.x2 + -3 }}",
+       "positionY": "={{ $json.y2 + 3 }}",
+       "lineLength": 200
+      },
+      {
+       "operation": "text",
+       "text": "={{ $json.l1 }}",
+       "fontSize": "={{ $json.tam }}",
+       "fontColor": "={{ $json.cor || '#111111' }}",
+       "positionX": "={{ $json.x1 + 3 }}",
+       "positionY": "={{ $json.y1 + 3 }}",
+       "lineLength": 200
+      },
+      {
+       "operation": "text",
+       "text": "={{ $json.l2 || ' ' }}",
+       "fontSize": "={{ $json.tam }}",
+       "fontColor": "={{ $json.cor || '#111111' }}",
+       "positionX": "={{ $json.x2 + 3 }}",
+       "positionY": "={{ $json.y2 + 3 }}",
+       "lineLength": 200
+      },
+      {
+       "operation": "text",
+       "text": "={{ $json.l1 }}",
+       "fontSize": "={{ $json.tam }}",
+       "fontColor": "#FFFFFF",
+       "positionX": "={{ $json.x1 + 0 }}",
+       "positionY": "={{ $json.y1 + 0 }}",
+       "lineLength": 200
+      },
+      {
+       "operation": "text",
+       "text": "={{ $json.l2 || ' ' }}",
+       "fontSize": "={{ $json.tam }}",
+       "fontColor": "#FFFFFF",
+       "positionX": "={{ $json.x2 + 0 }}",
+       "positionY": "={{ $json.y2 + 0 }}",
+       "lineLength": 200
+      }
+     ]
+    },
+    "options": {
+     "format": "webp",
+     "quality": 90,
+     "font": "/usr/share/fonts/truetype/msttcorefonts/Verdana_Bold.ttf",
+     "fileName": "figurinha.webp"
+    }
+   },
+   "id": "32d6749d-e470-512a-b5c5-ccdfd7a96dce",
+   "name": "🖌️ Escreve a frase e faz o WEBP",
+   "type": "n8n-nodes-base.editImage",
+   "typeVersion": 1,
+   "position": [
+    1340,
+    120
+   ],
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "operation": "resize",
+    "width": 512,
+    "height": 512,
+    "resizeOption": "ignoreAspectRatio",
+    "options": {
+     "format": "webp",
+     "quality": 90,
+     "fileName": "figurinha.webp"
+    }
+   },
+   "id": "11fc33ec-ab2a-55ba-9938-d3b25bcb9448",
+   "name": "🖌️ Só faz o WEBP",
+   "type": "n8n-nodes-base.editImage",
+   "typeVersion": 1,
+   "position": [
+    1340,
+    280
+   ],
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "jsCode": "// WEBP pronto → base64 para o banco (+ o ícone 96×96 feito no recorte)\nconst it = $input.first();\nlet webp = '', erro = '';\ntry { webp = it.binary && it.binary.data ? (await this.helpers.getBinaryDataBuffer(0, 'data')).toString('base64') : ''; } catch (e) { erro = String(e.message || e); }\nif (!webp) erro = erro || (it.json && it.json.error ? String(it.json.error.message || it.json.error) : 'não consegui escrever a frase');\nreturn [{ json: { webp, icone: $('🧩 Tira o fundo e põe a borda').first().json.icone || '', erro } }];"
+   },
+   "id": "5ee04d95-38e2-57df-8571-743417177004",
+   "name": "🧩 Lê o WEBP",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    1560,
+    200
+   ]
+  },
+  {
+   "parameters": {
+    "operation": "executeQuery",
+    "query": "SELECT fig_int_resultado($1::int, $2, $3, $4, $5) AS r",
+    "options": {
+     "queryReplacement": "={{ [$('🐘 Pega a próxima da fila').first().json.t.id, $json.webp, $json.icone, $json.erro, 'pollinations/flux'] }}"
+    }
+   },
+   "id": "78fc2c9a-b6b4-568d-8381-4fbd2dda0fb7",
+   "name": "🐘 Guarda a figurinha",
+   "type": "n8n-nodes-base.postgres",
+   "typeVersion": 2.6,
+   "position": [
+    1780,
+    200
+   ],
+   "credentials": {
+    "postgres": {
+     "id": "iG55YIDJm3Q0HLuz",
+     "name": "Postgres apps_aulas (painéis das aulas)"
+    }
+   },
+   "alwaysOutputData": true
+  },
+  {
+   "parameters": {
+    "operation": "executeQuery",
+    "query": "SELECT fig_int_resultado($1::int, '', '', $2, 'pollinations/flux') AS r",
+    "options": {
+     "queryReplacement": "={{ [$('🐘 Pega a próxima da fila').first().json.t.id, $json.erro || 'não saiu'] }}"
+    }
+   },
+   "id": "0c95867c-d31c-52ae-9e43-5fbb94357d36",
+   "name": "🐘 Marca a falha",
+   "type": "n8n-nodes-base.postgres",
+   "typeVersion": 2.6,
+   "position": [
+    1120,
+    380
+   ],
+   "credentials": {
+    "postgres": {
+     "id": "iG55YIDJm3Q0HLuz",
+     "name": "Postgres apps_aulas (painéis das aulas)"
+    }
+   },
+   "alwaysOutputData": true
+  },
+  {
+   "parameters": {
+    "path": "fig-img",
+    "responseMode": "responseNode",
+    "options": {}
+   },
+   "id": "2066148f-460f-5f87-9fc7-85f4983432f1",
+   "name": "🔔 Imagem (GET)",
+   "type": "n8n-nodes-base.webhook",
+   "typeVersion": 2,
+   "position": [
+    -420,
+    780
+   ],
+   "webhookId": "23740379-bc2a-52a6-b140-b78366e047be"
+  },
+  {
+   "parameters": {
+    "operation": "executeQuery",
+    "query": "SELECT mime, b64 FROM fig_img($1)",
+    "options": {
+     "queryReplacement": "={{ String($json.query.id || '').replace(/[^0-9a-f-]/g, '').slice(0, 36) || '0' }}"
+    }
+   },
+   "id": "6ffde083-9109-55d4-a6fb-485cf9901fba",
+   "name": "🐘 Lê a imagem",
+   "type": "n8n-nodes-base.postgres",
+   "typeVersion": 2.6,
+   "position": [
+    -200,
+    780
+   ],
+   "credentials": {
+    "postgres": {
+     "id": "iG55YIDJm3Q0HLuz",
+     "name": "Postgres apps_aulas (painéis das aulas)"
+    }
+   },
+   "alwaysOutputData": true
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "a61503a5-763b-5f8e-bcda-484c7cfe2abf",
+       "leftValue": "={{ !!$json.b64 }}",
+       "rightValue": "",
+       "operator": {
+        "type": "boolean",
+        "operation": "true",
+        "singleValue": true
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "options": {}
+   },
+   "id": "54a74820-b1a8-5670-ae92-3f817938a5f3",
+   "name": "🔀 Achou?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    20,
+    780
+   ]
+  },
+  {
+   "parameters": {
+    "operation": "toBinary",
+    "sourceProperty": "b64",
+    "binaryPropertyName": "data",
+    "options": {
+     "mimeType": "={{ $json.mime }}",
+     "fileName": "={{ $json.mime === 'application/zip' ? 'figurinhas.zip' : ($json.mime === 'image/webp' ? 'figurinha.webp' : 'imagem') }}"
+    }
+   },
+   "id": "92862a5e-dd90-58a3-87d0-d97678d72e18",
+   "name": "🧩 Vira arquivo",
+   "type": "n8n-nodes-base.convertToFile",
+   "typeVersion": 1.1,
+   "position": [
+    240,
+    720
+   ]
+  },
+  {
+   "parameters": {
+    "respondWith": "binary",
+    "options": {
+     "responseHeaders": {
+      "entries": [
+       {
+        "name": "Cache-Control",
+        "value": "public, max-age=86400"
+       },
+       {
+        "name": "Access-Control-Allow-Origin",
+        "value": "*"
+       },
+       {
+        "name": "Access-Control-Expose-Headers",
+        "value": "*"
+       },
+       {
+        "name": "Content-Disposition",
+        "value": "={{ $('🐘 Lê a imagem').first().json.mime === 'application/zip' ? 'attachment; filename=figurinhas.zip' : 'inline' }}"
+       }
+      ]
+     }
+    }
+   },
+   "id": "9b0d1c3c-e34f-527f-90bc-2c02df7946da",
+   "name": "📤 Entrega a imagem",
+   "type": "n8n-nodes-base.respondToWebhook",
+   "typeVersion": 1.1,
+   "position": [
+    460,
+    720
+   ]
+  },
+  {
+   "parameters": {
+    "respondWith": "text",
+    "responseBody": "não encontrada",
+    "options": {
+     "responseHeaders": {
+      "entries": [
+       {
+        "name": "Content-Type",
+        "value": "text/plain; charset=UTF-8"
+       },
+       {
+        "name": "Cache-Control",
+        "value": "no-store"
+       },
+       {
+        "name": "Access-Control-Allow-Origin",
+        "value": "*"
+       }
+      ]
+     },
+     "responseCode": 404
+    }
+   },
+   "id": "cdea64e7-c09f-5c70-a369-c29be73a2059",
+   "name": "📤 Sem imagem",
+   "type": "n8n-nodes-base.respondToWebhook",
+   "typeVersion": 1.1,
+   "position": [
+    240,
+    860
+   ]
+  }
+ ],
+ "connections": {
+  "🔔 Criar conta": {
+   "main": [
+    [
+     {
+      "node": "📤 Criar conta",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🔔 Painel": {
+   "main": [
+    [
+     {
+      "node": "📤 Painel",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🔔 Página pública do pacote": {
+   "main": [
+    [
+     {
+      "node": "📤 Página pública do pacote",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🔔 API (POST)": {
+   "main": [
+    [
+     {
+      "node": "🐘 fig_api",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🐘 fig_api": {
+   "main": [
+    [
+     {
+      "node": "🔀 Precisa de IA ou de montar o pacote?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🔀 Precisa de IA ou de montar o pacote?": {
+   "main": [
+    [
+     {
+      "node": "📤 Já responde (descrevendo)",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "🐘 Lê as figurinhas prontas",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "📤 Responde",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "📤 Já responde (descrevendo)": {
+   "main": [
+    [
+     {
+      "node": "🤖 IA descreve o personagem",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🤖 IA descreve o personagem": {
+   "main": [
+    [
+     {
+      "node": "🐘 Guarda a descrição",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🐘 Lê as figurinhas prontas": {
+   "main": [
+    [
+     {
+      "node": "🧩 Monta o .zip",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🧩 Monta o .zip": {
+   "main": [
+    [
+     {
+      "node": "🐘 Guarda o .zip",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🐘 Guarda o .zip": {
+   "main": [
+    [
+     {
+      "node": "📤 Pacote pronto",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "⏰ A cada minuto": {
+   "main": [
+    [
+     {
+      "node": "🐘 Pega a próxima da fila",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🐘 Pega a próxima da fila": {
+   "main": [
+    [
+     {
+      "node": "🔀 Tem figurinha na fila?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🔀 Tem figurinha na fila?": {
+   "main": [
+    [
+     {
+      "node": "🎨 Gerador desenha (Pollinations)",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🎨 Gerador desenha (Pollinations)": {
+   "main": [
+    [
+     {
+      "node": "🖌️ Vira PNG",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🖌️ Vira PNG": {
+   "main": [
+    [
+     {
+      "node": "🧩 Tira o fundo e põe a borda",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🧩 Tira o fundo e põe a borda": {
+   "main": [
+    [
+     {
+      "node": "🔀 Recortou?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🔀 Recortou?": {
+   "main": [
+    [
+     {
+      "node": "🔀 Com frase?",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "🐘 Marca a falha",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🔀 Com frase?": {
+   "main": [
+    [
+     {
+      "node": "🖌️ Escreve a frase e faz o WEBP",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "🖌️ Só faz o WEBP",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🖌️ Escreve a frase e faz o WEBP": {
+   "main": [
+    [
+     {
+      "node": "🧩 Lê o WEBP",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🖌️ Só faz o WEBP": {
+   "main": [
+    [
+     {
+      "node": "🧩 Lê o WEBP",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🧩 Lê o WEBP": {
+   "main": [
+    [
+     {
+      "node": "🐘 Guarda a figurinha",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🔔 Imagem (GET)": {
+   "main": [
+    [
+     {
+      "node": "🐘 Lê a imagem",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🐘 Lê a imagem": {
+   "main": [
+    [
+     {
+      "node": "🔀 Achou?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🔀 Achou?": {
+   "main": [
+    [
+     {
+      "node": "🧩 Vira arquivo",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "📤 Sem imagem",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🧩 Vira arquivo": {
+   "main": [
+    [
+     {
+      "node": "📤 Entrega a imagem",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "settings": {
+  "executionOrder": "v1",
+  "saveManualExecutions": true,
+  "executionTimeout": 600,
+  "saveDataErrorExecution": "all",
+  "saveDataSuccessExecution": "all"
+ },
+ "pinData": {},
+ "meta": {
+  "templateCredsSetupCompleted": true
+ }
+}

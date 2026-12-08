@@ -1,21 +1,21 @@
-# Vigilância 24 h — 2026-12-08T15:50:58
+# Vigilância 24 h — 2026-12-08T19:50:56
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
 ## Alarmes desta volta (18)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
-- tiktok: 6 posts até 15:50, normal ~46
-- tiktok: mesmo erro 48x em 6 h
+- tiktok: 7 posts até 19:50, normal ~52
+- tiktok: mesmo erro 55x em 6 h
 - tiktok: mesmo erro 44x em 6 h
-- tiktok: mesmo erro 15x em 6 h
+- tiktok: mesmo erro 22x em 6 h
 - facebook: mesmo erro 10x em 6 h
 - facebook: mesmo erro 6x em 6 h
 - facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 102 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 100 h (limite 30 h)
-- Longos no YouTube: sem sucesso há 187 h (limite 36 h)
-- TikTok: sem sucesso há 12 h (limite 8 h)
+- Carrossel Advance Solar: sem sucesso há 106 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 104 h (limite 30 h)
+- Longos no YouTube: sem sucesso há 191 h (limite 36 h)
+- TikTok: sem sucesso há 16 h (limite 8 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - celulares: nenhum post OK há 3 h+ (7 ok de 19 hoje, 53 na fila)

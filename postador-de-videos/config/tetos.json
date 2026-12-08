@@ -1074,7 +1074,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-11-15T05:08:39",
     "ultimo_sinal": {
-     "em": "2026-12-08T05:20:04",
+     "em": "2026-12-08T17:17:54",
      "tipo": "saude_morto",
      "maquina": "acer"
     },
@@ -1319,9 +1319,9 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-29T22:09:34",
     "ultimo_sinal": {
-     "em": "2026-11-25T11:22:04",
+     "em": "2026-12-08T15:19:58",
      "tipo": "saude_morto",
-     "maquina": "sti"
+     "maquina": "pc2"
     },
     "historico": [
      {
@@ -1809,7 +1809,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-31T00:08:01",
     "ultimo_sinal": {
-     "em": "2026-12-08T11:20:20",
+     "em": "2026-12-08T17:20:21",
      "tipo": "saude_morto",
      "maquina": "pc2"
     },
@@ -2289,7 +2289,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-31T01:07:58",
     "ultimo_sinal": {
-     "em": "2026-12-07T22:20:06",
+     "em": "2026-12-08T18:31:08",
      "tipo": "sessao_expirada",
      "maquina": "pc1"
     },
@@ -2564,7 +2564,7 @@
     "desde": "2026-10-30T10:07:57",
     "ultimo_degrau": "2026-11-05T13:08:06",
     "ultimo_sinal": {
-     "em": "2026-12-08T14:17:00",
+     "em": "2026-12-08T17:17:54",
      "tipo": "saude_morto",
      "maquina": "acer"
     },
@@ -2729,9 +2729,9 @@
     "desde": "2026-10-31T06:07:57",
     "ultimo_degrau": "2026-11-11T17:08:03",
     "ultimo_sinal": {
-     "em": "2026-12-05T11:24:26",
+     "em": "2026-12-08T18:18:27",
      "tipo": "saude_morto",
-     "maquina": "pc2"
+     "maquina": "sti"
     },
     "historico": [
      {
@@ -4482,9 +4482,9 @@
    "desde": "2026-10-29T22:09:34",
    "ultimo_degrau": "2026-10-29T22:09:34",
    "ultimo_sinal": {
-    "em": "2026-12-08T14:19:13",
-    "tipo": "saude_morto",
-    "conta": "inovaremanhwaverseing"
+    "em": "2026-12-08T18:31:08",
+    "tipo": "sessao_expirada",
+    "conta": "solarmundo195"
    },
    "historico": [
     {
