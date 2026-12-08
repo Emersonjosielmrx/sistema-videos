@@ -392,6 +392,17 @@ def med_sem_sucesso(agora):
             elif re.search(r"(ERRO|ERROR|erro:|falhou|recusad)", l):
                 erros.append((dia, _norm(re.sub(r"^\[[^]]*\]\s*", "", l))[:120]))
         # processo com marca de sucesso nova: "desde" = só cobra depois disso (sem histórico ainda)
+        # 08/12: log diario logo depois da meia-noite ainda nao tem sucesso -> dava "9999 h" falso; olha o de ontem
+        if ultimo_ok is None and "{hoje}" in pr["log"]:
+            ontem = agora - timedelta(days=1)
+            try:
+                lo = Path(pr["log"].replace("{hoje}", f"{ontem:%Y%m%d}")).read_text(encoding="utf-8", errors="ignore").splitlines()
+            except OSError:
+                lo = []
+            for l in lo:
+                if re.search(pr["sucesso"], l):
+                    mh = re.search(r"\[(\d{1,2}):(\d\d)", l)
+                    ultimo_ok = ontem.replace(hour=int(mh.group(1)), minute=int(mh.group(2)), second=0) if mh else ultimo_ok
         if ultimo_ok is None and pr.get("desde"):
             try:
                 ultimo_ok = datetime.fromisoformat(pr["desde"])

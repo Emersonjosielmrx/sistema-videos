@@ -1102,3 +1102,8 @@ STATUS: OK
 - CONSERTO PROPOSTO: Nenhum (Modo Só Aviso ativo; aguardar renovação de cotas/contas verificadas).
 - Estado: NADA A FAZER
 
+## 20261208_0104 — recap longo: alimentador e PC2 operando com pausas de proxy e filas do parceiro
+- Motivo / O que achei (trecho de log): alimentar_pc2.log mostra processamento contínuo de Shorts para canais parceiros (Tech Noturno, inovare manhwa br) e conexões regulares, enquanto anime_health_monitor.log relata erros transientes de proxy no Groq (ProxyError WebShare) e avisos ocasionais de resposta do PC2.
+- Causa provável: Variações momentâneas de rede/proxy e funcionamento normal dos ciclos de alimentador/parceiro.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso ativo — nenhuma intervenção ou alteração de código realizada).
+- Estado: NADA A FAZER

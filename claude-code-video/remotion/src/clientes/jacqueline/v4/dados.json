@@ -4,243 +4,243 @@
    "selo": "SALÁRIO-MATERNIDADE",
    "titulo": "MEI tem salário-maternidade?",
    "cor_titulo": "#2BB3B1",
-   "frames": 117
+   "frames": 119
   },
   {
    "titulo": "Tem sim!",
    "pilulas": [
     "DAS EM DIA"
    ],
-   "frames": 150
+   "frames": 139
   },
   {
    "titulo": "Sem meses em atraso",
    "pilulas": [
     "CONFIRA ANTES"
    ],
-   "frames": 184
+   "frames": 200
   }
  ],
  "final_frames": 105,
- "total": 556,
+ "total": 563,
  "palavras": [
   {
    "p": "Você",
    "ini": 0.0,
-   "fim": 0.249,
+   "fim": 0.234,
    "novoBloco": true
   },
   {
    "p": "que",
-   "ini": 0.27,
-   "fim": 0.47
+   "ini": 0.254,
+   "fim": 0.441
   },
   {
    "p": "é",
-   "ini": 0.487,
-   "fim": 0.586
+   "ini": 0.457,
+   "fim": 0.551
   },
   {
    "p": "MEI",
-   "ini": 0.595,
-   "fim": 0.794
+   "ini": 0.559,
+   "fim": 0.746
   },
   {
    "p": "sabia",
-   "ini": 0.811,
-   "fim": 1.11
+   "ini": 0.762,
+   "fim": 1.043
   },
   {
    "p": "que",
-   "ini": 1.136,
-   "fim": 1.335
+   "ini": 1.067,
+   "fim": 1.254
   },
   {
    "p": "tem",
-   "ini": 1.352,
-   "fim": 1.552
+   "ini": 1.27,
+   "fim": 1.458
   },
   {
    "p": "direito",
-   "ini": 1.569,
-   "fim": 1.967
+   "ini": 1.474,
+   "fim": 1.848
   },
   {
    "p": "ao",
-   "ini": 2.002,
-   "fim": 2.151
+   "ini": 1.88,
+   "fim": 2.021
   },
   {
    "p": "salário-maternidade?",
-   "ini": 2.164,
-   "fim": 3.209
+   "ini": 2.033,
+   "fim": 3.015
   },
   {
    "p": "Isso",
-   "ini": 3.882,
-   "fim": 4.161,
+   "ini": 3.961,
+   "fim": 4.201,
    "novoBloco": true
   },
   {
    "p": "mesmo!",
-   "ini": 4.185,
-   "fim": 4.575
+   "ini": 4.201,
+   "fim": 4.481
   },
   {
    "p": "Se",
-   "ini": 4.609,
-   "fim": 4.776
+   "ini": 4.721,
+   "fim": 4.801
   },
   {
    "p": "você",
-   "ini": 4.79,
-   "fim": 5.069
+   "ini": 4.801,
+   "fim": 4.961
   },
   {
    "p": "paga",
-   "ini": 5.093,
-   "fim": 5.371
+   "ini": 4.961,
+   "fim": 5.321
   },
   {
    "p": "o",
-   "ini": 5.396,
-   "fim": 5.507
+   "ini": 5.321,
+   "fim": 5.461
   },
   {
    "p": "DAS",
-   "ini": 5.517,
-   "fim": 5.739
+   "ini": 5.461,
+   "fim": 5.661
   },
   {
    "p": "em",
-   "ini": 5.759,
-   "fim": 5.926
+   "ini": 5.661,
+   "fim": 5.901
   },
   {
    "p": "dia,",
-   "ini": 5.94,
-   "fim": 6.219
+   "ini": 6.001,
+   "fim": 6.161
   },
   {
    "p": "pode",
-   "ini": 6.243,
-   "fim": 6.522
+   "ini": 6.161,
+   "fim": 6.581
   },
   {
    "p": "receber",
-   "ini": 6.546,
-   "fim": 6.991
+   "ini": 6.581,
+   "fim": 6.721
   },
   {
    "p": "o",
-   "ini": 7.03,
-   "fim": 7.142
+   "ini": 6.721,
+   "fim": 7.061
   },
   {
    "p": "salário-maternidade",
-   "ini": 7.151,
-   "fim": 8.265
+   "ini": 7.061,
+   "fim": 7.701
   },
   {
    "p": "Só",
-   "ini": 8.894,
-   "fim": 8.974,
+   "ini": 8.577,
+   "fim": 8.717,
    "novoBloco": true
   },
   {
    "p": "confira",
-   "ini": 8.974,
-   "fim": 9.394
+   "ini": 8.717,
+   "fim": 9.217
   },
   {
    "p": "antes",
-   "ini": 9.394,
-   "fim": 9.634
+   "ini": 9.217,
+   "fim": 9.497
   },
   {
    "p": "se",
-   "ini": 9.634,
-   "fim": 9.874
+   "ini": 9.497,
+   "fim": 9.717
   },
   {
    "p": "não",
-   "ini": 9.874,
-   "fim": 9.994
+   "ini": 9.717,
+   "fim": 9.837
   },
   {
    "p": "tem",
-   "ini": 9.994,
-   "fim": 10.174
+   "ini": 9.837,
+   "fim": 10.037
   },
   {
    "p": "nenhum",
-   "ini": 10.174,
-   "fim": 10.474
+   "ini": 10.037,
+   "fim": 10.277
   },
   {
    "p": "mês",
-   "ini": 10.474,
-   "fim": 10.694
+   "ini": 10.277,
+   "fim": 10.557
   },
   {
    "p": "em",
-   "ini": 10.694,
-   "fim": 10.814
+   "ini": 10.557,
+   "fim": 10.697
   },
   {
    "p": "atraso.",
-   "ini": 10.814,
-   "fim": 11.314
+   "ini": 10.697,
+   "fim": 11.277
   },
   {
    "p": "Ficou",
-   "ini": 11.454,
-   "fim": 11.794
+   "ini": 11.317,
+   "fim": 11.457
   },
   {
    "p": "com",
-   "ini": 11.794,
-   "fim": 11.954
+   "ini": 11.457,
+   "fim": 11.657
   },
   {
    "p": "dúvida?",
-   "ini": 11.954,
-   "fim": 12.334
+   "ini": 11.657,
+   "fim": 12.037
   },
   {
    "p": "Me",
-   "ini": 12.614,
-   "fim": 12.714
+   "ini": 12.177,
+   "fim": 12.237
   },
   {
    "p": "procure",
-   "ini": 12.714,
-   "fim": 13.054
+   "ini": 12.237,
+   "fim": 12.577
   },
   {
    "p": "que",
-   "ini": 13.054,
-   "fim": 13.254
+   "ini": 12.577,
+   "fim": 12.797
   },
   {
    "p": "eu",
-   "ini": 13.254,
-   "fim": 13.354
+   "ini": 12.797,
+   "fim": 12.897
   },
   {
    "p": "vou",
-   "ini": 13.354,
-   "fim": 13.474
+   "ini": 12.897,
+   "fim": 12.997
   },
   {
    "p": "te",
-   "ini": 13.474,
-   "fim": 13.594
+   "ini": 12.997,
+   "fim": 13.097
   },
   {
    "p": "auxiliar!",
-   "ini": 13.594,
-   "fim": 13.994
+   "ini": 13.097,
+   "fim": 13.457
   }
  ]
 }

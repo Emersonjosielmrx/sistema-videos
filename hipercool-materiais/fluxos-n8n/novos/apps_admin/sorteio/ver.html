@@ -1,0 +1,74 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sorteio</title><meta name="theme-color" content="#050507">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>__CSS__
+.w{max-width:760px;margin:0 auto;padding:24px 16px 60px;display:grid;gap:14px}
+.top{display:flex;gap:12px;align-items:center}.top .f{width:52px;height:52px;border-radius:50%;padding:2px;background:linear-gradient(135deg,#f58529,#dd2a7b,#8134af)}
+.top .f img,.top .f div{width:100%;height:100%;border-radius:50%;object-fit:cover;background:var(--card2);display:grid;place-items:center;border:2px solid var(--bg)}
+.premio{display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:center}@media (max-width:560px){.premio{grid-template-columns:1fr}}
+.premio .im{aspect-ratio:1;border-radius:18px;overflow:hidden;background:var(--card2)}.premio .im img{width:100%;height:100%;object-fit:cover}
+.premio h1{font-size:clamp(22px,4.4vw,30px);font-weight:800;line-height:1.15}
+.cont{display:flex;gap:10px;margin-top:12px}.cont div{background:var(--card2);border-radius:12px;padding:8px 12px;text-align:center;min-width:64px}.cont b{display:block;font-size:22px}.cont span{font-size:11px;color:var(--mu)}
+.gan{display:flex;gap:14px;align-items:center;padding:16px;border-radius:16px;background:linear-gradient(135deg,color-mix(in srgb,var(--pri) 25%,var(--card)),var(--card));border:1px solid color-mix(in srgb,var(--pri) 45%,transparent);margin-top:10px}
+.gan .n{font-size:30px;font-weight:800;color:var(--pri);min-width:70px;text-align:center}.gan b{font-size:18px}
+.mono{font-family:ui-monospace,Consolas,monospace;font-size:12px;word-break:break-all;background:var(--card2);border-radius:10px;padding:10px;margin:6px 0}
+.passo{display:flex;gap:10px;margin:8px 0}.passo i{width:24px;height:24px;border-radius:50%;background:var(--card3);display:grid;place-items:center;font-style:normal;font-weight:800;font-size:12px;flex:none}
+.lista{max-height:300px;overflow:auto;font-size:13px;columns:3 140px}.lista div{break-inside:avoid;padding:2px 0}.lista .g{color:var(--pri);font-weight:800}
+</style></head><body>
+<div class="w" id="w"><div class="vazio" style="padding-top:25vh"><span class="girando"></span></div></div>
+<script>
+const API = location.origin + '/webhook/srt-api';
+__BASE__
+tema();
+const COD = new URLSearchParams(location.search).get('c') || '';
+async function sha(t) { const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t)); return [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join(''); }
+async function inicio() {
+  const j = await api('pub_sorteio', { codigo: COD });
+  if (!j.ok) { $('#w').innerHTML = `<div class="vazio" style="padding-top:20vh"><div class="em">🔎</div><b>${esc(j.erro)}</b></div>`; return; }
+  const S = j.sorteio, C = S.conta, R = S.resultado;
+  if (C.cor) document.documentElement.style.setProperty('--pri', C.cor);
+  document.title = S.titulo + ' · @' + C.ig;
+  const st = { ativo: '🟢 Participações abertas', encerrado: '⏸️ Participações encerradas', sorteado: '🏆 Resultado' }[S.status];
+  $('#w').innerHTML = `<div class="top aparece"><div class="f">${C.foto ? `<img src="${esc(C.foto)}">` : '<div>📸</div>'}</div><div><b>${esc(C.nome)}</b><div class="pq mu">@${esc(C.ig)}</div></div><div class="esp"></div><span class="selo pri">${st}</span></div>
+    <div class="card aparece premio"><div class="im">${S.midia_url ? `<img src="${esc(S.midia_url)}">` : ''}</div><div><div class="pq mu">${esc(S.titulo)}</div><h1>🎁 ${esc(S.premio)}</h1>
+      ${S.status === 'ativo' && S.fim ? `<div class="cont" id="cont"></div>` : `<div class="pq mu" style="margin-top:8px">${S.fim ? 'Encerrou em ' + horaBR(S.fim) : ''}</div>`}
+      <div class="pq mu" style="margin-top:10px">${S.entradas} participações · ${S.pessoas} pessoas</div>
+      ${S.status === 'ativo' && S.permalink ? `<a class="btn pri" style="margin-top:12px" href="${esc(S.permalink)}" target="_blank">${ic('mensagem')} Comentar e participar</a>` : ''}</div></div>
+    ${R ? `<div class="card aparece"><h3>🏆 ${R.ganhadores.length > 1 ? 'Ganhadores' : 'Ganhador(a)'}</h3>${R.ganhadores.map(g => `<div class="gan"><div class="n">#${g.numero}</div><div><b>@${esc(g.username)}</b><div class="pq mu">parabéns! 🎉</div></div></div>`).join('')}
+      ${R.suplentes.length ? `<div class="pq mu" style="margin-top:10px">Suplentes (se o ganhador não responder): ${R.suplentes.map(g => '#' + g.numero + ' @' + esc(g.username)).join(' · ')}</div>` : ''}</div>` : ''}
+    <div class="card aparece"><h3>📋 Como participar</h3>
+      <div class="passo"><i>1</i><span>Comente no post${S.palavra ? ` com a palavra <b>${esc(S.palavra)}</b>` : ''}${S.exigir_marcar ? ` marcando <b>${S.exigir_marcar}</b> amigo(s)` : ''}.</span></div>
+      ${S.exigir_seguir ? `<div class="passo"><i>2</i><span>Siga <b>@${esc(C.ig)}</b>.</span></div>` : ''}
+      ${S.exigir_confirmar ? `<div class="passo"><i>${S.exigir_seguir ? 3 : 2}</i><span>Toque em <b>Confirmar participação</b> no direct que você vai receber.</span></div>` : ''}
+      <div class="passo"><i>★</i><span>Cada comentário válido é um número da sorte (até ${S.max_entradas} por pessoa).</span></div>
+      ${S.regras ? `<div class="pq mu" style="white-space:pre-wrap;margin-top:10px">${esc(S.regras)}</div>` : ''}</div>
+    ${S.semente_hash ? `<div class="card aparece"><h3>🔒 Prova de que o sorteio é justo</h3>
+      <p class="pq mu">Quando o sorteio começou (${horaBR(S.ativado_em)}), uma chave secreta foi gerada e só o "cadeado" dela foi publicado. Ninguém consegue trocar a chave depois sem mudar o cadeado.</p>
+      <div class="pq" style="margin-top:8px"><b>Cadeado</b> (SHA-256 da chave):</div><div class="mono">${esc(S.semente_hash)}</div>
+      ${R ? `<div class="pq"><b>Chave revelada:</b></div><div class="mono">${esc(R.semente)}</div>
+        <div class="pq"><b>Impressão da lista</b> (SHA-256 da lista de números abaixo):</div><div class="mono">${esc(R.hash_lista)}</div>
+        <p class="pq mu">Sorteio = SHA-256("chave:impressão:rodada"), os 12 primeiros dígitos viram um número, dividido pelo total de números; o resto + 1 é a posição sorteada. Pessoas repetidas são puladas.</p>
+        <button class="btn pri" id="conf" style="margin-top:8px">🔎 Conferir agora no meu celular</button><div id="res" class="pq" style="margin-top:10px"></div>
+        <details style="margin-top:12px"><summary class="pq">Ver os ${R.lista.length} números</summary><div class="lista">${R.lista.map(x => `<div class="${R.ganhadores.some(g => g.numero === x[0]) ? 'g' : ''}">#${x[0]} @${esc(x[1])}</div>`).join('')}</div></details>`
+        : '<p class="pq mu">A chave será revelada aqui logo depois do sorteio.</p>'}</div>` : ''}`;
+  if (S.status === 'ativo' && S.fim) { const t = () => { const s = Math.max(0, (new Date(S.fim) - Date.now()) / 1000);
+      $('#cont').innerHTML = [[Math.floor(s / 86400), 'dias'], [Math.floor(s % 86400 / 3600), 'horas'], [Math.floor(s % 3600 / 60), 'min'], [Math.floor(s % 60), 'seg']].map(([v, n]) => `<div><b>${v}</b><span>${n}</span></div>`).join(''); };
+    t(); setInterval(t, 1000); }
+  if ($('#conf')) $('#conf').onclick = async () => {
+    const ok1 = await sha(R.semente) === R.semente_hash;
+    const lista = R.lista.map(x => x[0] + ':' + x[1]).join('\n');
+    const ok2 = await sha(lista) === R.hash_lista;
+    const quer = R.ganhadores.length + R.suplentes.length, usados = new Set(), achou = [];
+    for (let k = 1; achou.length < quer && k < 100000; k++) {
+      const h = await sha(R.semente + ':' + R.hash_lista + ':' + k);
+      const i = Number(BigInt('0x' + h.slice(0, 12)) % BigInt(R.lista.length));
+      const [n, u] = R.lista[i]; if (usados.has(u)) continue; usados.add(u); achou.push(n);
+    }
+    const esperado = R.ganhadores.concat(R.suplentes).map(g => g.numero);
+    const ok3 = JSON.stringify(achou) === JSON.stringify(esperado);
+    $('#res').innerHTML = [[ok1, 'A chave bate com o cadeado publicado no início'], [ok2, 'A lista de números não foi mexida'], [ok3, 'Refiz o sorteio aqui e deu: ' + achou.map(n => '#' + n).join(', ')]]
+      .map(([ok, t]) => `<div style="color:${ok ? 'var(--ok)' : 'var(--er)'}">${ok ? '✅' : '❌'} ${esc(t)}</div>`).join('');
+  };
+}
+inicio();
+</script></body></html>

@@ -1233,8 +1233,8 @@ def sec_recuperacao():
                        .replace(",", ".")))
     linhas.sort(key=lambda x: -x[0])
     out = ["## 🩺 Recuperação dos canais vivos — ontem x anteontem (dona 25/11)",
-           f"- {sum(1 for x, _ in linhas if x >= 0.10)} subiram, {sum(1 for x, _ in linhas if x <= -0.10)} caíram, "
-           f"{sum(1 for x, _ in linhas if -0.10 < x < 0.10)} iguais (🟢 +10% ou mais, 🔴 -10% ou mais)",
+           f"- {sum(1 for x, _ in linhas if x >= 0.10)} subiram, {sum(1 for x, _ in linhas if -9 < x <= -0.10)} caíram, "
+           f"{sum(1 for x, _ in linhas if -0.10 < x < 0.10)} iguais, {sum(1 for x, _ in linhas if x == -9)} sem dado (🟢 +10% ou mais, 🔴 -10% ou mais)",
            "| Canal | Anteontem | Ontem | Ontem x anteontem | Média pré-ban | Situação |", "|---|---:|---:|---:|---:|---|"]
     out += [l for _, l in linhas]
     n = Counter(l.rsplit("|", 2)[-2].strip() for _, l in linhas)

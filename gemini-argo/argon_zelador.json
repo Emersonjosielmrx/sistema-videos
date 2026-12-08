@@ -1,27 +1,31 @@
 {
  "contas": 29,
  "prontas": 4,
- "cookies_mortos": 24,
+ "cookies_mortos": 25,
  "sem_cota": 1,
  "bloqueadas": 0,
  "aguardando_oi": 11,
- "proxima_volta": "2026-12-08T00:43",
+ "proxima_volta": "2026-12-08T04:32",
  "ultimas_voltas": [
+  [
+   "2026-12-08T02:28",
+   "inovaremanhwaverseing"
+  ],
+  [
+   "2026-12-08T02:25",
+   "emersonjosiel2029"
+  ],
+  [
+   "2026-12-08T02:12",
+   "inovaremanhwaversethai"
+  ],
   [
    "2026-12-07T21:21",
    "emersonjosiel2030"
   ],
   [
-   "2026-12-07T21:16",
-   "emersonjosiel2029"
-  ],
-  [
    "2026-12-07T18:28",
    "fabiovideoseducativos"
-  ],
-  [
-   "2026-12-07T16:15",
-   "inovaremanhwaverseing"
   ],
   [
    "2026-12-07T15:55",
@@ -32,22 +36,17 @@
    "fabricadeautomacoes0"
   ],
   [
-   "2026-12-07T06:52",
-   "inovaremanhwaversethai"
-  ],
-  [
    "2026-12-04T07:09",
    "emersongencshin"
   ]
  ],
- "em": "2026-12-08T00:25:08",
- "duracao_s": 724,
- "conferidas": 3,
+ "em": "2026-12-08T04:28:00",
+ "duracao_s": 596,
+ "conferidas": 5,
  "mortas_vistas": [
   "comoseriasecomia",
   "emersonjosiel2033",
   "inovaremanhwaverseesp",
-  "inovaremanhwaversethai",
   "solarmundo195",
   "aulacomia",
   "aulasrevolution",
@@ -70,15 +69,14 @@
   "emersonjosiel2031",
   "entrevistacomia"
  ],
- "renovadas": [
-  "inovaremanhwaversethai"
- ],
+ "renovadas": [],
  "falhas_renovar": [
   "comoseriasecomia",
   "emersonjosiel2033",
   "inovaremanhwaverseesp",
   "solarmundo195",
-  "aulacomia"
+  "aulacomia",
+  "aulasrevolution"
  ],
  "voltaram": [],
  "oi_sem_cota": []

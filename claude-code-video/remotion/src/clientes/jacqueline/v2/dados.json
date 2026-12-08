@@ -4,278 +4,278 @@
    "selo": "APOSENTADORIA",
    "titulo": "Parei de pagar. Perdi tudo?",
    "cor_titulo": "#2BB3B1",
-   "frames": 93
+   "frames": 118
   },
   {
    "titulo": "O que você pagou continua contando",
    "pilulas": [
     "CONTRIBUIÇÕES"
    ],
-   "frames": 144
+   "frames": 189
   },
   {
    "titulo": "Confira seu extrato antes",
    "pilulas": [
     "QUALIDADE DE SEGURADA"
    ],
-   "frames": 214
+   "frames": 218
   }
  ],
  "final_frames": 105,
- "total": 556,
+ "total": 630,
  "palavras": [
   {
    "p": "Você",
    "ini": 0.0,
-   "fim": 0.14,
+   "fim": 0.18,
    "novoBloco": true
   },
   {
    "p": "parou",
-   "ini": 0.14,
-   "fim": 0.46
+   "ini": 0.18,
+   "fim": 0.54
   },
   {
    "p": "de",
-   "ini": 0.46,
-   "fim": 0.56
+   "ini": 0.54,
+   "fim": 0.6
   },
   {
    "p": "pagar",
-   "ini": 0.56,
-   "fim": 0.82
+   "ini": 0.6,
+   "fim": 0.8
   },
   {
    "p": "o",
-   "ini": 0.82,
-   "fim": 1.06
+   "ini": 0.8,
+   "fim": 1.02
   },
   {
    "p": "INSS",
-   "ini": 1.06,
-   "fim": 1.36
+   "ini": 1.02,
+   "fim": 1.42
   },
   {
    "p": "e",
-   "ini": 1.36,
-   "fim": 1.48
+   "ini": 1.42,
+   "fim": 1.54
   },
   {
    "p": "acha",
-   "ini": 1.48,
-   "fim": 1.7
+   "ini": 1.54,
+   "fim": 1.72
   },
   {
    "p": "que",
-   "ini": 1.7,
+   "ini": 1.72,
    "fim": 1.88
   },
   {
    "p": "perdeu",
    "ini": 1.88,
-   "fim": 2.26
+   "fim": 2.3
   },
   {
    "p": "tudo?",
-   "ini": 2.26,
-   "fim": 2.42
+   "ini": 2.3,
+   "fim": 2.52
   },
   {
    "p": "Calma,",
-   "ini": 3.092,
-   "fim": 3.408,
+   "ini": 3.903,
+   "fim": 4.269,
    "novoBloco": true
   },
   {
    "p": "não",
-   "ini": 3.435,
-   "fim": 3.615
+   "ini": 4.301,
+   "fim": 4.51
   },
   {
    "p": "perdeu!",
-   "ini": 3.631,
-   "fim": 3.991
+   "ini": 4.528,
+   "fim": 4.946
   },
   {
    "p": "Tudo",
-   "ini": 4.023,
-   "fim": 4.248
+   "ini": 4.982,
+   "fim": 5.243
   },
   {
    "p": "o",
-   "ini": 4.267,
-   "fim": 4.358
+   "ini": 5.266,
+   "fim": 5.371
   },
   {
    "p": "que",
-   "ini": 4.365,
-   "fim": 4.546
+   "ini": 5.38,
+   "fim": 5.589
   },
   {
    "p": "você",
-   "ini": 4.561,
-   "fim": 4.786
+   "ini": 5.607,
+   "fim": 5.868
   },
   {
    "p": "já",
-   "ini": 4.806,
-   "fim": 4.941
+   "ini": 5.891,
+   "fim": 6.047
   },
   {
    "p": "pagou",
-   "ini": 4.953,
-   "fim": 5.223
+   "ini": 6.061,
+   "fim": 6.375
   },
   {
    "p": "continua",
-   "ini": 5.247,
-   "fim": 5.652
+   "ini": 6.402,
+   "fim": 6.872
   },
   {
    "p": "contando",
-   "ini": 5.687,
-   "fim": 6.093
+   "ini": 6.913,
+   "fim": 7.383
   },
   {
    "p": "para",
-   "ini": 6.128,
-   "fim": 6.353
+   "ini": 7.424,
+   "fim": 7.685
   },
   {
    "p": "a",
-   "ini": 6.373,
-   "fim": 6.463
+   "ini": 7.708,
+   "fim": 7.812
   },
   {
    "p": "sua",
-   "ini": 6.471,
-   "fim": 6.651
+   "ini": 7.821,
+   "fim": 8.03
   },
   {
    "p": "aposentadoria",
-   "ini": 6.667,
-   "fim": 7.297
+   "ini": 8.048,
+   "fim": 8.78
   },
   {
    "p": "O",
-   "ini": 7.87,
-   "fim": 7.91,
+   "ini": 10.223,
+   "fim": 10.303,
    "novoBloco": true
   },
   {
    "p": "que",
-   "ini": 7.91,
-   "fim": 8.03
+   "ini": 10.303,
+   "fim": 10.383
   },
   {
    "p": "pode",
-   "ini": 8.03,
-   "fim": 8.23
+   "ini": 10.383,
+   "fim": 10.603
   },
   {
    "p": "mudar",
-   "ini": 8.23,
-   "fim": 8.61
+   "ini": 10.603,
+   "fim": 10.963
   },
   {
    "p": "é",
-   "ini": 8.61,
-   "fim": 8.85
+   "ini": 10.963,
+   "fim": 11.243
   },
   {
    "p": "a",
-   "ini": 8.85,
-   "fim": 8.89
+   "ini": 11.243,
+   "fim": 11.323
   },
   {
    "p": "sua",
-   "ini": 8.89,
-   "fim": 9.01
+   "ini": 11.323,
+   "fim": 11.463
   },
   {
    "p": "qualidade",
-   "ini": 9.01,
-   "fim": 9.45
+   "ini": 11.463,
+   "fim": 11.803
   },
   {
    "p": "de",
-   "ini": 9.45,
-   "fim": 9.73
+   "ini": 11.803,
+   "fim": 12.043
   },
   {
    "p": "segurada.",
-   "ini": 9.73,
-   "fim": 10.27
+   "ini": 12.043,
+   "fim": 12.603
   },
   {
    "p": "Quer",
-   "ini": 10.61,
-   "fim": 10.71
+   "ini": 12.683,
+   "fim": 12.783
   },
   {
    "p": "saber",
-   "ini": 10.71,
-   "fim": 11.03
+   "ini": 12.783,
+   "fim": 13.043
   },
   {
    "p": "como",
-   "ini": 11.03,
-   "fim": 11.31
+   "ini": 13.043,
+   "fim": 13.223
   },
   {
    "p": "está",
-   "ini": 11.31,
-   "fim": 11.53
+   "ini": 13.223,
+   "fim": 13.463
   },
   {
    "p": "a",
-   "ini": 11.53,
-   "fim": 11.61
+   "ini": 13.463,
+   "fim": 13.563
   },
   {
    "p": "sua",
-   "ini": 11.61,
-   "fim": 11.71
+   "ini": 13.563,
+   "fim": 13.663
   },
   {
    "p": "situação?",
-   "ini": 11.71,
-   "fim": 12.27
+   "ini": 13.663,
+   "fim": 14.143
   },
   {
    "p": "Me",
-   "ini": 12.65,
-   "fim": 12.75
+   "ini": 14.583,
+   "fim": 14.643
   },
   {
    "p": "procure",
-   "ini": 12.75,
-   "fim": 13.09
+   "ini": 14.643,
+   "fim": 14.943
   },
   {
    "p": "que",
-   "ini": 13.09,
-   "fim": 13.29
+   "ini": 14.943,
+   "fim": 15.143
   },
   {
    "p": "eu",
-   "ini": 13.29,
-   "fim": 13.37
+   "ini": 15.143,
+   "fim": 15.223
   },
   {
    "p": "vou",
-   "ini": 13.37,
-   "fim": 13.47
+   "ini": 15.223,
+   "fim": 15.323
   },
   {
    "p": "te",
-   "ini": 13.47,
-   "fim": 13.59
+   "ini": 15.323,
+   "fim": 15.403
   },
   {
    "p": "auxiliar!",
-   "ini": 13.59,
-   "fim": 13.97
+   "ini": 15.403,
+   "fim": 15.723
   }
  ]
 }

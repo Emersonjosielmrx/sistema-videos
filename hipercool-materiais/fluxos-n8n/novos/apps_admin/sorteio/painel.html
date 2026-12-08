@@ -1,0 +1,360 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sorteio PRO · Painel</title><meta name="robots" content="noindex"><meta name="theme-color" content="#050507">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>__CSS__
+.srt-l{display:flex;gap:14px;align-items:center;padding:14px 16px;border-bottom:1px solid var(--borda);cursor:pointer;transition:background .12s}
+.srt-l:hover{background:var(--card2)}.srt-l:last-child{border:0}
+.mini{width:54px;height:54px;border-radius:12px;background:var(--card3);overflow:hidden;flex:none;display:grid;place-items:center;font-size:22px;border:1px solid var(--borda)}
+.mini img{width:100%;height:100%;object-fit:cover}
+.posts{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:8px;max-height:52vh;overflow:auto}
+.posts button{position:relative;aspect-ratio:1;border-radius:12px;overflow:hidden;border:2px solid transparent;padding:0;background:var(--card2);cursor:pointer}
+.posts button.on{border-color:var(--pri);box-shadow:var(--glow)}.posts img{width:100%;height:100%;object-fit:cover}
+.posts span{position:absolute;left:0;right:0;bottom:0;padding:4px 6px;font-size:10.5px;background:linear-gradient(transparent,rgba(0,0,0,.8));color:#fff;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chat{display:grid;grid-template-columns:320px minmax(0,1fr);gap:14px;height:calc(100vh - 130px)}
+@media (max-width:900px){.chat{grid-template-columns:1fr;height:auto}.chat.aberta .lista-c{display:none}.chat:not(.aberta) .conv{display:none}}
+.lista-c{overflow:auto;padding:0}.lista-c .it{display:flex;gap:10px;padding:12px 14px;border-bottom:1px solid var(--borda);cursor:pointer}
+.lista-c .it.on,.lista-c .it:hover{background:var(--card2)}.lista-c .av{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,#f58529,#dd2a7b,#8134af);display:grid;place-items:center;color:#fff;font-weight:800;flex:none}
+.lista-c .t{font-weight:700;display:flex;gap:6px;align-items:center}.lista-c .s{font-size:12.5px;color:var(--mu);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.conv{display:flex;flex-direction:column;padding:0;overflow:hidden}
+.conv .cab{display:flex;gap:10px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--borda)}
+.msgs{flex:1;overflow:auto;padding:16px;display:flex;flex-direction:column;gap:8px;min-height:300px}
+.bal{max-width:78%;padding:9px 13px;border-radius:16px;font-size:14px;white-space:pre-wrap;word-wrap:break-word}
+.bal small{display:block;font-size:10.5px;opacity:.6;margin-top:3px}
+.bal.cliente{background:var(--card3);align-self:flex-start;border-bottom-left-radius:4px}
+.bal.ia{background:color-mix(in srgb,var(--pri) 22%,var(--card2));align-self:flex-end;border-bottom-right-radius:4px}
+.bal.humano{background:color-mix(in srgb,var(--info) 25%,var(--card2));align-self:flex-end;border-bottom-right-radius:4px}
+.bal.sistema{align-self:center;background:transparent;border:1px dashed var(--borda2);font-size:12px;color:var(--mu)}
+.envia{display:flex;gap:8px;padding:12px;border-top:1px solid var(--borda)}.envia textarea{min-height:44px;height:44px;resize:none}
+.barras{display:flex;align-items:flex-end;gap:3px;height:80px}.barras i{flex:1;background:linear-gradient(var(--pri),color-mix(in srgb,var(--pri) 40%,transparent));border-radius:4px 4px 0 0;min-height:2px}
+.ac{display:flex;gap:10px;padding:9px 0;border-bottom:1px solid var(--borda);font-size:13.5px}.ac:last-child{border:0}
+.ac .ti{width:30px;height:30px;border-radius:9px;background:var(--card2);display:grid;place-items:center;flex:none}
+.cadeado{font-family:ui-monospace,Consolas,monospace;font-size:11.5px;word-break:break-all;color:var(--mu)}
+.ensaio{background:repeating-linear-gradient(45deg,color-mix(in srgb,var(--av) 14%,transparent) 0 10px,transparent 10px 20px);border:1px solid color-mix(in srgb,var(--av) 45%,transparent);border-radius:14px;padding:12px 14px;margin-bottom:14px;display:flex;gap:10px;align-items:center}
+.ganhou{display:flex;gap:12px;align-items:center;padding:12px;border-radius:14px;background:color-mix(in srgb,var(--ok) 12%,var(--card2));border:1px solid color-mix(in srgb,var(--ok) 40%,transparent);margin-top:8px}
+.ganhou .n{font-size:22px;font-weight:800;color:var(--ok);min-width:56px;text-align:center}
+</style></head><body>
+<div id="app"></div>
+<script>
+const API = location.origin + '/webhook/srt-api';
+const PUB = c => location.origin + '/webhook/srt-ver?c=' + c;
+__BASE__
+tema();
+const STATUS = { rascunho: ['📝 Rascunho', ''], ativo: ['🟢 Ativo', 'ok'], encerrado: ['⏸️ Encerrado', 'av'], sorteado: ['🏆 Sorteado', 'pri'] };
+const TIPO = { comentar: '💬', dm_privada: '📩', dm_privada_botao: '📩', dm: '✉️', dm_botao: '✉️', ia: '🤖', seguidor: '👤', postar: '📸', ativar: '🟢', sortear: '🎲', encerrar: '⏸️' };
+const NOME_TIPO = { comentar: 'Respondeu comentário', dm_privada: 'Chamou no direct', dm_privada_botao: 'Chamou no direct (botão)', dm: 'Mensagem no direct', dm_botao: 'Direct com botão',
+  ia: 'IA atendeu', seguidor: 'Conferiu se segue', postar: 'Postou o resultado', ativar: 'Sorteio ativado', sortear: 'Sorteio realizado', encerrar: 'Sorteio encerrado' };
+let EU = null, TIMER = null;
+const params = new URLSearchParams(location.search);
+window.TOKEN = guarda.ler('srt_token');
+function sair(silencioso) { if (!silencioso) api('sair'); guarda.gravar('srt_token', null); window.TOKEN = ''; clearInterval(TIMER); entrar(); }
+function entrar(msg) {
+  telaEntrar({ titulo: 'Sorteio PRO', emoji: '🎁', erro: msg,
+    campos: `<label>Código da conta</label><input id="ct" value="${esc(params.get('c') || guarda.ler('srt_conta') || '')}" autocapitalize="off">
+      <label>Usuário</label><input id="lg" value="dono" autocapitalize="off"><label>Senha</label><input id="sn" type="password">`,
+    rodape: `Ainda não tem conta? <a href="${location.origin}/webhook/srt-criar">Crie grátis</a>`,
+    aoEntrar: async () => { const j = await api('login', { conta: $('#ct').value.trim(), login: $('#lg').value.trim(), senha: $('#sn').value });
+      if (!j.ok) return aviso(j.erro, true); window.TOKEN = j.token; guarda.gravar('srt_token', j.token); guarda.gravar('srt_conta', $('#ct').value.trim().toLowerCase()); iniciar(); } });
+}
+async function iniciar() {
+  if (!window.TOKEN) return entrar();
+  const j = await api('eu'); if (!j.ok) return entrar(j.sair ? '' : j.erro);
+  EU = j; const C = j.conta, dono = j.usuario.papel === 'dono';
+  document.documentElement.style.setProperty('--pri', C.cor || '#E1306C');
+  const abas = [{ id: 'inicio', nome: 'Ao vivo', icone: 'zap' }, { id: 'sorteios', nome: 'Sorteios', icone: 'presente' }, { id: 'direct', nome: 'Direct', icone: 'mensagem' },
+    { id: 'robo', nome: 'O que o robô fez', icone: 'relogio' }];
+  if (dono) abas.push({ id: 'instagram', nome: 'Instagram e IA', icone: 'config', grupo: 'Ajustes' }, { id: 'equipe', nome: 'Equipe', icone: 'pessoas' });
+  casca({ marca: C.nome, sub: C.ig_usuario ? '@' + C.ig_usuario : 'Sorteio PRO', logo: C.ig_foto || '', abas, usuario: j.usuario.nome, papel: dono ? 'Dono' : 'Atendente', aoAbrir: abrir });
+  const h = location.hash.slice(1).split(':');
+  abrir(abas.some(a => a.id === h[0]) ? h[0] : 'inicio', h[1]);
+  setInterval(bolhas, 20000); bolhas();
+}
+async function bolhas() { const j = await api('inicio'); if (j.ok) bolha('direct', j.kpi.conversas); }
+function abrir(aba, extra) {
+  clearInterval(TIMER);
+  ({ inicio: telaInicio, sorteios: telaSorteios, novo: () => telaEditor(extra), ver: () => telaVer(extra), direct: () => telaDirect(extra), robo: telaRobo, instagram: telaInstagram, equipe: telaEquipe })[aba]();
+}
+const faixaEnsaio = () => EU.conta.modo_teste ? `<div class="ensaio">🧪 <div style="flex:1"><b>Modo ensaio ligado.</b> <span class="mu pq">O robô registra tudo o que faria, mas não comenta, não manda direct e não posta de verdade.</span></div>${EU.usuario.papel === 'dono' ? `<button class="btn pq" onclick="abrir('instagram')">Ajustar</button>` : ''}</div>` : '';
+const fimTxt = d => d ? new Date(d).toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }) : 'sem prazo';
+function falta(d) { if (!d) return ''; const s = (new Date(d) - Date.now()) / 1000; if (s <= 0) return 'terminou'; const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60); return h > 48 ? Math.floor(h / 24) + ' dias' : h ? `${h}h ${m}min` : `${m} min`; }
+
+// ═════════ AO VIVO ═════════
+async function telaInicio() {
+  marcaAba('inicio', 'Ao vivo', `<button class="btn pri" onclick="abrir('novo')">${ic('mais')}<span>Novo sorteio</span></button>`);
+  const carrega = async () => {
+    const j = await api('inicio'); if (!j.ok) return;
+    const k = j.kpi, mx = Math.max(1, ...j.por_hora.map(x => x.n));
+    const horas = Array.from({ length: 24 }, (_, i) => { const d = new Date(Date.now() - (23 - i) * 3600e3); d.setMinutes(0, 0, 0); const x = j.por_hora.find(z => new Date(z.h).getTime() === d.getTime()); return x ? x.n : 0; });
+    $('#tela').innerHTML = faixaEnsaio() + `<div class="kpis">
+        <div class="kpi" style="--c:var(--ok)"><div class="bi">${ic('presente')}</div><div><div class="r">Sorteios ativos</div><div class="v">${k.ativos}</div></div></div>
+        <div class="kpi" style="--c:var(--pri)"><div class="bi">${ic('mensagem')}</div><div><div class="r">Comentários hoje</div><div class="v">${k.entradas_hoje}</div></div></div>
+        <div class="kpi" style="--c:var(--info)"><div class="bi">${ic('pessoas')}</div><div><div class="r">Pessoas / confirmadas</div><div class="v">${k.pessoas} / ${k.confirmados}</div></div></div>
+        <div class="kpi" style="--c:var(--av)"><div class="bi">${ic('whats')}</div><div><div class="r">Direct sem ler${k.humano ? ' · ' + k.humano + ' pedem humano' : ''}</div><div class="v">${k.conversas}</div></div></div></div>
+      <div class="g2" style="margin-top:14px;align-items:start">
+        <div style="display:grid;gap:14px">
+          ${j.ativos.map(s => `<div class="card aparece" style="cursor:pointer" onclick="abrir('ver','${s.codigo}')"><div class="linha"><div class="mini">${s.midia_url ? `<img src="${esc(s.midia_url)}">` : '🎁'}</div>
+            <div class="cr"><b>${esc(s.titulo)}</b><div class="pq mu">🏆 ${esc(s.premio)}</div></div><div style="text-align:right"><div style="font-size:22px;font-weight:800">${s.entradas}</div><div class="pq mu">${s.validas} valendo</div></div></div>
+            <div class="linha pq mu" style="margin-top:10px"><span>⏳ ${s.fim ? 'termina em ' + falta(s.fim) + ' (' + fimTxt(s.fim) + ')' : 'sem prazo — sorteie quando quiser'}</span></div></div>`).join('') ||
+            `<div class="card aparece"><div class="vazio"><div class="em">🎁</div><b>Nenhum sorteio rodando</b>Crie um, escolha o post e o robô faz o resto.<button class="btn pri" style="margin-top:12px" onclick="abrir('novo')">Criar sorteio</button></div></div>`}
+          <div class="card aparece"><h3>${ic('grafico')} Comentários nas últimas 24 h</h3><div class="barras">${horas.map(n => `<i style="height:${Math.round(n / mx * 100)}%" title="${n}"></i>`).join('')}</div></div></div>
+        <div class="card aparece"><h3>${ic('zap')} O robô agora</h3><div class="sub">${k.acoes_hoje} ações hoje${k.erros_hoje ? ` · <span style="color:var(--er)">${k.erros_hoje} com erro</span>` : ''}</div>
+          ${j.acoes.map(linhaAcao).join('') || '<div class="mu pq">Nada ainda.</div>'}<button class="btn bl" style="margin-top:10px" onclick="abrir('robo')">Ver tudo</button></div></div>`;
+  };
+  $('#tela').innerHTML = '<div class="kpis">' + '<div class="kpi esqueleto" style="height:78px"></div>'.repeat(4) + '</div>';
+  await carrega(); TIMER = setInterval(carrega, 8000);
+}
+const linhaAcao = a => `<div class="ac"><div class="ti">${TIPO[a.tipo] || '•'}</div><div style="flex:1;min-width:0"><b>${esc(NOME_TIPO[a.tipo] || a.tipo)}</b>
+  ${a.status === 'teste' ? '<span class="selo av">ensaio</span>' : a.status === 'erro' ? '<span class="selo er">erro</span>' : a.status === 'pendente' ? '<span class="selo info">enviando</span>' : ''}
+  ${a.sorteio ? `<span class="pq mu"> · ${esc(a.sorteio)}</span>` : ''}<div class="pq mu" style="white-space:pre-wrap">${esc(String(a.texto || '').slice(0, 220))}</div>${a.erro ? `<div class="pq" style="color:var(--er)">${esc(a.erro)}</div>` : ''}</div><span class="pq mu">${quando(a.em)}</span></div>`;
+
+// ═════════ LISTA DE SORTEIOS ═════════
+async function telaSorteios() {
+  marcaAba('sorteios', 'Sorteios', `<button class="btn pri" onclick="abrir('novo')">${ic('mais')}<span>Novo</span></button>`);
+  const j = await api('sorteios'); if (!j.ok) return aviso(j.erro, true);
+  $('#tela').innerHTML = faixaEnsaio() + (j.sorteios.length ? `<div class="tabela">${j.sorteios.map(s => `<div class="srt-l" onclick="abrir('ver','${s.codigo}')">
+      <div class="mini">${s.midia_url ? `<img src="${esc(s.midia_url)}" loading="lazy">` : '🎁'}</div>
+      <div class="cr"><b>${esc(s.titulo)}</b><div class="pq mu">🏆 ${esc(s.premio)} · ${s.pessoas} pessoas · ${s.entradas} participações</div>
+        ${s.ganhadores ? `<div class="pq" style="color:var(--ok)">🎉 ${s.ganhadores.map(g => '@' + esc(g.username)).join(', ')}</div>` : ''}</div>
+      <div style="text-align:right"><span class="selo ${STATUS[s.status][1]}">${STATUS[s.status][0]}</span><div class="pq mu" style="margin-top:4px">${s.status === 'ativo' && s.fim ? '⏳ ' + falta(s.fim) : dataBR(s.criado_em)}</div></div></div>`).join('')}</div>`
+    : `<div class="vazio"><div class="em">🎁</div><b>Nenhum sorteio ainda</b><button class="btn pri" style="margin-top:10px" onclick="abrir('novo')">Criar o primeiro</button></div>`);
+}
+
+// ═════════ CRIAR / EDITAR ═════════
+async function telaEditor(codigo) {
+  marcaAba('sorteios', codigo ? 'Editar sorteio' : 'Novo sorteio', `<button class="btn" onclick="${codigo ? `abrir('ver','${codigo}')` : `abrir('sorteios')`}">Voltar</button>`);
+  const P = EU.padroes;
+  let S = { titulo: '', premio: '', regras: '', media_id: '', permalink: '', midia_url: '', legenda: '', palavra: '', exigir_confirmar: true, exigir_seguir: true, exigir_marcar: 1, max_entradas: 10,
+    ganhadores: 1, suplentes: 2, inicio: null, fim: null, auto_sortear: true, postar_resultado: true, avisar_dm: true, avisar_comentario: true, responder_todos: true,
+    respostas: P.respostas, convite_dm: P.convite_dm, msg_confirmado: P.msg_confirmado, msg_nao_segue: P.msg_nao_segue, msg_ganhador: P.msg_ganhador, msg_ganhador_comentario: P.msg_ganhador_comentario, status: 'rascunho' };
+  if (codigo) { const j = await api('sorteio_ver', { codigo }); if (!j.ok) return aviso(j.erro, true); S = j.sorteio; }
+  const trava = S.status !== 'rascunho';
+  const dtl = d => { if (!d) return ''; const x = new Date(d); x.setMinutes(x.getMinutes() - x.getTimezoneOffset()); return x.toISOString().slice(0, 16); };
+  const amanha = new Date(Date.now() + 3 * 86400e3); amanha.setHours(20, 0, 0, 0);
+  const sw = (id, txt, v, dica) => `<label style="display:flex;gap:10px;align-items:flex-start;margin-top:12px;font-weight:600"><span class="chave"><input type="checkbox" id="${id}" ${v ? 'checked' : ''} ${trava && /exigir/.test(id) ? 'disabled' : ''}><span></span></span><span>${txt}${dica ? `<div class="dica" style="margin:2px 0 0">${dica}</div>` : ''}</span></label>`;
+  $('#tela').innerHTML = `${trava ? '<div class="nota" style="margin-bottom:14px">🔒 Sorteio já ativo: as regras que mudam quem pode ganhar ficaram travadas (garantia de transparência). Dá para mudar textos, prazo e avisos.</div>' : ''}
+    <div class="g2" style="align-items:start">
+      <div style="display:grid;gap:14px">
+        <div class="card aparece"><h3>${ic('presente')} O sorteio</h3>
+          <label>Título</label><input id="f-tit" value="${esc(S.titulo)}" placeholder="ex.: Sorteio de Natal 🎄">
+          <label>Prêmio</label><input id="f-pre" value="${esc(S.premio)}" placeholder="ex.: Cesta de café da manhã para 2 pessoas">
+          <label>Regras (aparecem na página pública e a IA usa para tirar dúvidas)</label><textarea id="f-reg" placeholder="Válido para Belém e região. Entrega em até 7 dias. Perfis fake serão desclassificados.">${esc(S.regras)}</textarea>
+          <div class="g2"><div><label>Começa</label><input type="datetime-local" id="f-ini" value="${dtl(S.inicio)}" ${trava ? 'disabled' : ''}></div><div><label>Termina</label><input type="datetime-local" id="f-fim" value="${dtl(S.fim) || dtl(amanha)}"></div></div></div>
+        <div class="card aparece"><h3>${ic('imagem')} Post do sorteio</h3><div id="post-esc" class="linha">${S.media_id ? `<div class="mini" style="width:80px;height:80px">${S.midia_url ? `<img src="${esc(S.midia_url)}">` : '📸'}</div><div class="cr pq mu">${esc(S.legenda || S.media_id)}</div>` : '<span class="mu">Nenhum post escolhido.</span>'}</div>
+          ${trava ? '' : `<button class="btn" style="margin-top:10px" id="esc-post">${ic('imagem')} Escolher do Instagram</button>`}</div>
+        <div class="card aparece"><h3>${ic('alvo')} Quem pode ganhar</h3>
+          <div class="g3"><div><label>Marcar amigos</label><input id="f-mar" type="number" min="0" max="5" value="${S.exigir_marcar}" ${trava ? 'disabled' : ''}></div>
+            <div><label>Chances por pessoa</label><input id="f-max" type="number" min="1" max="1000" value="${S.max_entradas}" ${trava ? 'disabled' : ''}></div>
+            <div><label>Palavra-chave</label><input id="f-pal" value="${esc(S.palavra)}" placeholder="(opcional)" ${trava ? 'disabled' : ''}></div>
+            <div><label>Ganhadores</label><input id="f-gan" type="number" min="1" max="20" value="${S.ganhadores}" ${trava ? 'disabled' : ''}></div>
+            <div><label>Suplentes</label><input id="f-sup" type="number" min="0" max="10" value="${S.suplentes}" ${trava ? 'disabled' : ''}></div></div>
+          ${sw('f-seg', 'Precisa seguir o perfil', S.exigir_seguir, 'O robô confere sozinho quando a pessoa toca no botão do direct.')}
+          ${sw('f-con', 'Precisa confirmar no direct', S.exigir_confirmar, 'Evita robôs e perfis fake: só vale quem toca em "Confirmar".')}
+          <div class="dica" style="margin-top:12px">Cada comentário válido = 1 número da sorte (até o limite de chances).</div></div>
+      </div>
+      <div style="display:grid;gap:14px">
+        <div class="card aparece"><h3>${ic('zap')} O que o robô faz sozinho</h3>
+          ${sw('f-rtd', 'Responder TODO comentário', S.responder_todos, 'Alterna entre as frases abaixo (mais engajamento e não parece robô).')}
+          ${sw('f-aut', 'Sortear sozinho quando terminar', S.auto_sortear, 'Se desligar, o sorteio para e espera você clicar em Sortear.')}
+          ${sw('f-pos', 'Postar o resultado no feed', S.postar_resultado, 'Arte com o ganhador + legenda com a prova.')}
+          ${sw('f-adm', 'Avisar o ganhador no direct', S.avisar_dm)}
+          ${sw('f-acm', 'Avisar o ganhador no comentário dele', S.avisar_comentario)}</div>
+        <div class="card aparece"><h3>${ic('mensagem')} Textos</h3><div class="dica">Use {usuario} {nome} {numero} {suas} {max} {premio} {fim} {numeros} {conta}.</div>
+          <label>Respostas nos comentários (uma por linha)</label><textarea id="f-res" style="min-height:120px">${esc((S.respostas || []).join('\n'))}</textarea>
+          <label>Convite no direct (1º comentário)</label><textarea id="f-cvt">${esc(S.convite_dm)}</textarea>
+          <label>Confirmado</label><textarea id="f-cok">${esc(S.msg_confirmado)}</textarea>
+          <label>Não segue ainda</label><textarea id="f-nsg">${esc(S.msg_nao_segue)}</textarea>
+          <label>Para o ganhador (direct)</label><textarea id="f-gdm">${esc(S.msg_ganhador)}</textarea>
+          <label>Para o ganhador (comentário)</label><input id="f-gcm" value="${esc(S.msg_ganhador_comentario)}"></div>
+        <div class="linha"><button class="btn pri gr" style="flex:1" id="salvar">${ic('ok')} Salvar</button>${S.status === 'rascunho' ? `<button class="btn ok gr" id="salvar-ativar">${ic('zap')} Salvar e ativar</button>` : ''}</div>
+      </div></div>`;
+  let post = { media_id: S.media_id, permalink: S.permalink, midia_url: S.midia_url, legenda: S.legenda };
+  if ($('#esc-post')) $('#esc-post').onclick = e => ocupado(e.target, async () => {
+    const j = await api('posts'); if (!j.ok) return aviso(j.erro, true);
+    if (!j.posts.length) return aviso('Não achei posts no Instagram.', true);
+    const m = modal(`<h3>📸 Qual post é o do sorteio?</h3><div class="posts">${j.posts.map((p, i) => `<button data-i="${i}" class="${p.id === post.media_id ? 'on' : ''}"><img src="${esc(p.media_type === 'VIDEO' ? p.thumbnail_url : p.media_url)}" loading="lazy"><span>${esc((p.caption || '').slice(0, 60))}</span></button>`).join('')}</div>
+      <div class="acoes"><button class="btn" data-fechar>Fechar</button></div>`, null, true);
+    $$('[data-i]', m).forEach(b => b.onclick = () => { const p = j.posts[b.dataset.i];
+      post = { media_id: p.id, permalink: p.permalink || '', midia_url: p.media_type === 'VIDEO' ? p.thumbnail_url : p.media_url, legenda: (p.caption || '').slice(0, 300) };
+      $('#post-esc').innerHTML = `<div class="mini" style="width:80px;height:80px"><img src="${esc(post.midia_url)}"></div><div class="cr pq mu">${esc(post.legenda || post.media_id)}</div>`; m.fechar(); });
+  });
+  const salva = ativar => async () => {
+    const iso = v => v ? new Date(v).toISOString() : '';
+    const j = await api('sorteio_salvar', { codigo: codigo || '', titulo: $('#f-tit').value, premio: $('#f-pre').value, regras: $('#f-reg').value, ...post,
+      inicio: iso($('#f-ini').value), fim: iso($('#f-fim').value), palavra: $('#f-pal').value, exigir_marcar: $('#f-mar').value, max_entradas: $('#f-max').value,
+      ganhadores: $('#f-gan').value, suplentes: $('#f-sup').value, exigir_seguir: $('#f-seg').checked, exigir_confirmar: $('#f-con').checked,
+      responder_todos: $('#f-rtd').checked, auto_sortear: $('#f-aut').checked, postar_resultado: $('#f-pos').checked, avisar_dm: $('#f-adm').checked, avisar_comentario: $('#f-acm').checked,
+      respostas: $('#f-res').value.split('\n').map(x => x.trim()).filter(Boolean), convite_dm: $('#f-cvt').value, msg_confirmado: $('#f-cok').value, msg_nao_segue: $('#f-nsg').value,
+      msg_ganhador: $('#f-gdm').value, msg_ganhador_comentario: $('#f-gcm').value });
+    if (!j.ok) return aviso(j.erro, true);
+    if (ativar) { if (!await confirma('Ativar agora? A partir daqui cada comentário no post vira participação e as regras ficam travadas.', 'Ativar')) return abrir('ver', j.codigo);
+      const a = await api('sorteio_ativar', { codigo: j.codigo }); if (!a.ok) { aviso(a.erro, true); return abrir('ver', j.codigo); } aviso('🟢 Sorteio ativo!'); }
+    else aviso('Salvo.');
+    abrir('ver', j.codigo);
+  };
+  $('#salvar').onclick = e => ocupado(e.target, salva(false));
+  if ($('#salvar-ativar')) $('#salvar-ativar').onclick = e => ocupado(e.target, salva(true));
+}
+
+// ═════════ UM SORTEIO ═════════
+async function telaVer(codigo) {
+  location.hash = 'ver:' + codigo;
+  const carrega = async (silencioso) => {
+    const j = await api('sorteio_ver', { codigo }); if (!j.ok) { if (!silencioso) { aviso(j.erro, true); abrir('sorteios'); } return; }
+    const S = j.sorteio, R = S.resultado, link = PUB(S.codigo);
+    marcaAba('sorteios', S.titulo, `<button class="btn" onclick="abrir('sorteios')">Voltar</button>`);
+    const conf = j.participantes.filter(p => p.confirmado_em).length;
+    $('#tela').innerHTML = faixaEnsaio() + `<div class="g2" style="grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:start">
+      <div style="display:grid;gap:14px">
+        <div class="card aparece"><div class="linha" style="align-items:flex-start"><div class="mini" style="width:92px;height:92px">${S.midia_url ? `<img src="${esc(S.midia_url)}">` : '🎁'}</div>
+          <div class="cr"><span class="selo ${STATUS[S.status][1]}">${STATUS[S.status][0]}</span><h3 style="font-size:19px;margin-top:8px">🏆 ${esc(S.premio)}</h3>
+            <div class="pq mu">${S.fim ? (S.status === 'ativo' ? '⏳ termina em ' + falta(S.fim) + ' · ' : '') + fimTxt(S.fim) : 'sem prazo'}${S.permalink ? ` · <a href="${esc(S.permalink)}" target="_blank">ver post</a>` : ''}</div></div></div>
+          <div class="kpis" style="margin-top:14px;grid-template-columns:repeat(4,1fr)">
+            <div class="kpi"><div><div class="r">Comentários</div><div class="v">${j.entradas.length}</div></div></div>
+            <div class="kpi"><div><div class="r">Pessoas</div><div class="v">${j.participantes.length}</div></div></div>
+            <div class="kpi"><div><div class="r">Confirmadas</div><div class="v">${conf}</div></div></div>
+            <div class="kpi" style="--c:var(--ok)"><div><div class="r">Números valendo</div><div class="v">${S.validas}</div></div></div></div>
+          <div class="linha" style="margin-top:14px">
+            ${S.status === 'rascunho' ? `<button class="btn ok" id="b-ativar">${ic('zap')} Ativar</button>` : ''}
+            ${['ativo', 'encerrado'].includes(S.status) ? `<button class="btn pri" id="b-sortear">${ic('presente')} Sortear agora</button>` : ''}
+            ${S.status === 'ativo' ? `<button class="btn" id="b-encerrar">⏸️ Encerrar sem sortear</button>` : ''}
+            ${S.status === 'sorteado' && !S.anunciado_em ? `<button class="btn pri" id="b-anunciar">📣 Anunciar o resultado</button>` : ''}
+            ${S.status !== 'sorteado' ? `<button class="btn" onclick="abrir('novo','${S.codigo}')">${ic('lapis')} Editar</button>` : ''}
+            ${S.status !== 'rascunho' ? `<a class="btn" href="${link}" target="_blank">${ic('olho')} Página pública</a>` : ''}</div></div>
+        ${R ? `<div class="card aparece" style="border-color:var(--ok)"><h3>🎉 Resultado</h3>${R.ganhadores.map(g => `<div class="ganhou"><div class="n">#${g.numero}</div><div class="cr"><b>@${esc(g.username)}</b><div class="pq mu">Ganhador(a)</div></div>
+            <a class="btn pq" href="https://instagram.com/${esc(g.username)}" target="_blank">Perfil</a></div>`).join('')}
+          ${R.suplentes.length ? `<div class="pq mu" style="margin-top:10px">Suplentes: ${R.suplentes.map(g => `#${g.numero} @${esc(g.username)}`).join(' · ')}</div>` : ''}
+          <div class="pq mu" style="margin-top:8px">Entre ${R.total_entradas} números de ${R.total_pessoas} pessoas · ${horaBR(R.em)}${S.anunciado_em ? ' · anunciado ' + horaBR(S.anunciado_em) : ''}</div></div>` : ''}
+        <div class="card aparece"><div class="secao" style="margin-top:0"><h2>Comentários</h2><div class="seg" id="filtro"><button data-f="" class="on">Todos</button><button data-f="v">Valendo</button><button data-f="x">Não valem</button></div></div>
+          <div id="lista-ent"></div></div>
+      </div>
+      <div style="display:grid;gap:14px">
+        ${EU.conta.modo_teste && S.status === 'ativo' ? `<div class="card aparece"><h3>🧪 Simular um comentário</h3><div class="sub">Só no modo ensaio. Mostra o que o robô faria.</div>
+          <div class="g2"><div><label>@ da pessoa</label><input id="t-u" value="cliente.teste"></div><div><label>Comentário</label><input id="t-t" value="Quero! @amiga"></div></div>
+          <label style="display:flex;gap:8px;align-items:center;margin-top:10px"><input type="checkbox" id="t-c" checked> Já confirmou no direct e segue</label>
+          <button class="btn bl" style="margin-top:10px" id="t-ok">Simular</button><div id="t-res" class="pq" style="margin-top:10px"></div></div>` : ''}
+        ${S.semente_hash ? `<div class="card aparece"><h3>🔒 Cadeado do sorteio</h3><div class="pq mu">Fixado em ${horaBR(S.ativado_em)}, antes do 1º comentário. Depois do sorteio a chave é revelada e qualquer pessoa confere na página pública.</div><div class="cadeado" style="margin-top:8px">${esc(S.semente_hash)}</div></div>` : ''}
+        <div class="card aparece"><h3>${ic('pessoas')} Participantes</h3><div style="max-height:420px;overflow:auto">${j.participantes.map(p => `<div class="ac"><div class="ti">${p.confirmado_em ? '✅' : p.segue === false ? '🚫' : '⏳'}</div>
+          <div class="cr"><b>@${esc(p.username || p.user_id)}</b><div class="pq mu">${p.entradas} número(s)${p.confirmado_em ? ' · confirmou' : p.segue === false ? ' · não segue' : ' · falta confirmar'}</div></div></div>`).join('') || '<div class="mu pq">Ninguém ainda.</div>'}</div></div>
+      </div></div>`;
+    let filtro = '';
+    const lista = () => { $('#lista-ent').innerHTML = j.entradas.filter(e => !filtro || (filtro === 'v' ? e.valida : !e.valida)).slice(0, 200).map(e => `<div class="ac"><div class="ti" style="font-weight:800;font-size:12px">${e.numero ? '#' + e.numero : '—'}</div>
+        <div class="cr"><b>@${esc(e.username)}</b> <span class="pq">${esc(e.texto)}</span>${e.resposta ? `<div class="pq mu">↳ ${esc(e.resposta)}</div>` : ''}${e.valida ? '' : `<div class="pq" style="color:var(--av)">não vale: ${esc(e.motivo)}</div>`}</div>
+        ${['ativo', 'encerrado'].includes(S.status) ? `<button class="btn pq ${e.valida ? 'fant' : ''}" data-ent="${e.id}" data-v="${e.valida ? 0 : 1}">${e.valida ? 'Anular' : 'Validar'}</button>` : ''}<span class="pq mu">${quando(e.criado_em)}</span></div>`).join('') || '<div class="vazio">Sem comentários aqui.</div>';
+      $$('[data-ent]').forEach(b => b.onclick = async () => { if (await chama('entrada_valida', { id: +b.dataset.ent, valida: b.dataset.v === '1' }, 'Atualizado.')) carrega(true); }); };
+    $$('#filtro button').forEach(b => b.onclick = () => { $$('#filtro button').forEach(x => x.classList.toggle('on', x === b)); filtro = b.dataset.f; lista(); }); lista();
+    if ($('#b-ativar')) $('#b-ativar').onclick = async () => { if (!await confirma('Ativar agora? As regras ficam travadas.', 'Ativar')) return; if (await chama('sorteio_ativar', { codigo }, '🟢 Ativo!')) carrega(); };
+    if ($('#b-encerrar')) $('#b-encerrar').onclick = async () => { if (!await confirma('Encerrar sem sortear? Novos comentários deixam de valer.', 'Encerrar')) return; if (await chama('sorteio_encerrar', { codigo }, 'Encerrado.')) carrega(); };
+    if ($('#b-sortear')) $('#b-sortear').onclick = () => sortear(S, carrega);
+    if ($('#b-anunciar')) $('#b-anunciar').onclick = async () => { if (!await confirma(EU.conta.modo_teste ? 'Modo ensaio: só vai registrar o anúncio. Continuar?' : 'Comentar, mandar direct ao ganhador e postar o resultado agora?', 'Anunciar')) return;
+      if (await chama('sorteio_anunciar', { codigo }, '📣 Anúncio enviado!')) setTimeout(carrega, 1500); };
+    if ($('#t-ok')) $('#t-ok').onclick = e => ocupado(e.target, async () => { const r = await api('teste_comentario', { codigo, usuario: $('#t-u').value, texto: $('#t-t').value, confirmar: $('#t-c').checked });
+      if (!r.ok) return aviso(r.erro, true); await carrega(true);
+      $('#t-res').innerHTML = (r.motivo ? `<div style="color:var(--av)">Não vale: ${esc(r.motivo)}</div>` : `<div style="color:var(--ok)">Número #${r.numero}</div>`) + (r.acoes || []).map(a => `<div class="ac"><div class="ti">${TIPO[a.tipo]}</div><div class="cr">${esc(a.texto)}</div></div>`).join(''); });
+  };
+  await carrega(); TIMER = setInterval(() => carrega(true), 15000);
+}
+// animação do sorteio (o resultado vem do banco: verificável)
+async function sortear(S, depois) {
+  if (!await confirma(`Sortear ${S.ganhadores} ganhador(es) entre ${S.validas} números valendo?`, '🎲 Sortear')) return;
+  const m = modal(`<div style="text-align:center"><div class="mu pq">Sorteando…</div><div id="rol" style="font-size:54px;font-weight:800;margin:18px 0;font-variant-numeric:tabular-nums">#—</div><div id="rol-u" class="mu">&nbsp;</div><div class="acoes" id="rol-ac" hidden></div></div>`);
+  const t0 = Date.now(), vai = setInterval(() => { $('#rol', m).textContent = '#' + (1 + Math.floor(Math.random() * Math.max(1, S.validas))); }, 60);
+  const j = await api('sorteio_sortear', { codigo: S.codigo });
+  await new Promise(r => setTimeout(r, Math.max(0, 2600 - (Date.now() - t0))));
+  clearInterval(vai);
+  if (!j.ok) { m.fechar(); return aviso(j.erro, true); }
+  const g = j.resultado.ganhadores[0]; bipe();
+  $('#rol', m).textContent = '#' + g.numero; $('#rol', m).style.color = 'var(--ok)';
+  $('#rol-u', m).innerHTML = `🎉 <b>@${esc(g.username)}</b>${j.resultado.ganhadores.length > 1 ? ' + ' + (j.resultado.ganhadores.length - 1) : ''}`;
+  $('#rol-ac', m).hidden = false;
+  $('#rol-ac', m).innerHTML = `<button class="btn" data-x>Anunciar depois</button><button class="btn pri" data-a>📣 Anunciar agora</button>`;
+  $('[data-x]', m).onclick = () => { m.fechar(); depois(); };
+  $('[data-a]', m).onclick = async () => { m.fechar(); if (await chama('sorteio_anunciar', { codigo: S.codigo }, '📣 Anúncio enviado!')) setTimeout(depois, 1500); };
+}
+
+// ═════════ DIRECT ═════════
+let CONV = null;
+async function telaDirect(id) {
+  marcaAba('direct', 'Direct', '');
+  $('#tela').innerHTML = `<div class="chat" id="chat"><div class="card lista-c" id="lc"></div><div class="card conv" id="cv"><div class="vazio" style="margin:auto"><div class="em">💬</div>Escolha uma conversa</div></div></div>`;
+  const lista = async () => { const j = await api('conversas'); if (!j.ok) return;
+    $('#lc').innerHTML = j.conversas.map(c => `<div class="it ${CONV === c.id ? 'on' : ''}" data-c="${c.id}"><div class="av">${esc(iniciais(c.username || '?'))}</div><div class="cr" style="min-width:0">
+      <div class="t">@${esc(c.username || c.user_id)} ${c.nao_lidas ? `<span class="selo pri">${c.nao_lidas}</span>` : ''}${c.etiqueta ? `<span class="selo ${c.etiqueta === 'ganhador' ? 'ok' : 'av'}">${esc(c.etiqueta)}</span>` : ''}</div>
+      <div class="s">${c.modo === 'humano' ? '👤 ' : '🤖 '}${esc(c.ultima_msg)}</div></div><span class="pq mu">${quando(c.ultima_em)}</span></div>`).join('') || '<div class="vazio">Quando alguém comentar no sorteio, a conversa aparece aqui.</div>';
+    $$('[data-c]').forEach(e => e.onclick = () => abre(+e.dataset.c)); };
+  const abre = async cid => {
+    CONV = cid; $('#chat').classList.add('aberta'); $$('[data-c]').forEach(e => e.classList.toggle('on', +e.dataset.c === cid));
+    const j = await api('conversa_ver', { id: cid }); if (!j.ok) return aviso(j.erro, true);
+    const c = j.conversa, sorte = (j.sorteios || []).filter(s => (s.meus_numeros || []).length).map(s => `${esc(s.titulo)}: ${s.meus_numeros.map(n => '#' + n).join(' ')}`).join(' · ');
+    $('#cv').innerHTML = `<div class="cab"><button class="btn fant ic menu-cel" onclick="document.getElementById('chat').classList.remove('aberta')">←</button><div class="cr"><b>@${esc(c.username || c.user_id)}</b><div class="pq mu">${sorte || 'sem números'}</div></div>
+        <div class="seg"><button data-m="ia" class="${c.modo === 'ia' ? 'on' : ''}">🤖 IA</button><button data-m="humano" class="${c.modo === 'humano' ? 'on' : ''}">👤 Eu</button></div></div>
+      <div class="msgs" id="msgs">${j.mensagens.map(m => `<div class="bal ${m.de}">${esc(m.texto)}<small>${m.de === 'ia' ? '🤖 ' : m.de === 'humano' ? '👤 ' : ''}${horaBR(m.em)}</small></div>`).join('')}</div>
+      ${j.janela_aberta || EU.conta.modo_teste ? `<div class="envia"><textarea id="txt" placeholder="Responder como a loja… (Enter envia)"></textarea><button class="btn pri" id="env">${ic('ok')}</button></div>`
+        : '<div class="nota" style="margin:12px">⏱️ Passaram 24 h desde a última mensagem da pessoa. O Instagram só deixa responder quando ela mandar de novo.</div>'}`;
+    $('#msgs').scrollTop = 1e9;
+    $$('[data-m]').forEach(b => b.onclick = async () => { if (await chama('conversa_modo', { id: cid, modo: b.dataset.m }, b.dataset.m === 'ia' ? '🤖 A IA volta a responder.' : '👤 Você assumiu a conversa.')) abre(cid); });
+    if ($('#env')) { const envia = () => ocupado($('#env'), async () => { const t = $('#txt').value.trim(); if (!t) return; if (await chama('conversa_enviar', { id: cid, texto: t })) { $('#txt').value = ''; abre(cid); lista(); } });
+      $('#env').onclick = envia; $('#txt').onkeydown = e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); envia(); } }; }
+    if (EU.conta.modo_teste && $('.envia')) { const b = document.createElement('button'); b.className = 'btn'; b.textContent = '🧪 Como cliente'; b.title = 'Simula a pessoa mandando esta mensagem';
+      b.onclick = () => ocupado(b, async () => { const t = $('#txt').value.trim(); if (!t) return aviso('Escreva a mensagem do cliente.', true);
+        const r = await api('teste_direct', { usuario: c.username || c.user_id.replace('ensaio-', ''), texto: t }); if (!r.ok) return aviso(r.erro, true); $('#txt').value = ''; setTimeout(() => abre(cid), 5000); aviso('🤖 A IA está respondendo…'); });
+      $('.envia').insertBefore(b, $('#env')); }
+  };
+  await lista(); if (id) abre(+id);
+  TIMER = setInterval(async () => { await lista(); if (CONV && !($('#txt') && $('#txt').value)) { const at = $('#msgs') && $('#msgs').children.length; const j = await api('conversa_ver', { id: CONV }); if (j.ok && j.mensagens.length !== at) abre(CONV); } }, 7000);
+}
+
+// ═════════ O QUE O ROBÔ FEZ ═════════
+async function telaRobo() {
+  marcaAba('robo', 'O que o robô fez');
+  let st = '';
+  const carrega = async () => { const j = await api('acoes', { status: st }); if (!j.ok) return;
+    $('#lista').innerHTML = j.acoes.map(linhaAcao).join('') || '<div class="vazio">Nada aqui.</div>'; };
+  $('#tela').innerHTML = faixaEnsaio() + `<div class="seg" id="fs" style="margin-bottom:12px"><button data-s="" class="on">Tudo</button><button data-s="ok">Feito</button><button data-s="teste">Ensaio</button><button data-s="erro">Erros</button></div><div class="card" id="lista"></div>`;
+  $$('#fs button').forEach(b => b.onclick = () => { $$('#fs button').forEach(x => x.classList.toggle('on', x === b)); st = b.dataset.s; carrega(); });
+  await carrega(); TIMER = setInterval(carrega, 10000);
+}
+
+// ═════════ INSTAGRAM E IA ═════════
+async function telaInstagram() {
+  marcaAba('instagram', 'Instagram e IA');
+  const C = (await api('eu')).conta; EU.conta = C;
+  $('#tela').innerHTML = `<div class="g2" style="align-items:start">
+    <div style="display:grid;gap:14px">
+      <div class="card aparece"><h3>${ic('link')} Conta do Instagram</h3>
+        ${C.ig_id && !String(C.ig_id).startsWith('ensaio') ? `<div class="linha"><div class="mini" style="border-radius:50%">${C.ig_foto ? `<img src="${esc(C.ig_foto)}">` : '📸'}</div><div class="cr"><b>@${esc(C.ig_usuario)}</b><div class="pq mu">ID ${esc(C.ig_id)}</div></div><span class="selo ok">ligada</span></div>`
+          : '<p class="mu pq">Ainda não ligada. O n8n usa a credencial do Instagram configurada no fluxo; o botão abaixo lê qual perfil ela é e liga a esta conta.</p>'}
+        <button class="btn" style="margin-top:12px" id="vinc">${ic('link')} ${C.ig_id && !String(C.ig_id).startsWith('ensaio') ? 'Ler de novo' : 'Ligar o Instagram'}</button></div>
+      <div class="card aparece"><h3>🧪 Modo ensaio</h3><p class="pq mu">Com o ensaio ligado o robô <b>não</b> comenta, não manda direct e não posta. Ele só registra o que faria (aba "O que o robô fez"). Deixe ligado até conferir tudo.</p>
+        <label style="display:flex;gap:10px;align-items:center;margin-top:12px;font-weight:700"><span class="chave"><input type="checkbox" id="c-tst" ${C.modo_teste ? 'checked' : ''}><span></span></span> Ensaio ligado</label></div>
+    </div>
+    <div class="card aparece"><h3>${ic('varinha')} IA no direct</h3><p class="pq mu">Quem comentou no sorteio e manda mensagem no direct é atendido pela IA: tira dúvidas do sorteio, informa os números da pessoa e fala do negócio. Se a pessoa pedir um humano (ou a IA não souber), a conversa vai para você.</p>
+      <label style="display:flex;gap:10px;align-items:center;margin-top:10px;font-weight:700"><span class="chave"><input type="checkbox" id="c-ia" ${C.ia_ativa ? 'checked' : ''}><span></span></span> IA respondendo</label>
+      <label>Nome da empresa</label><input id="c-nome" value="${esc(C.nome)}">
+      <label>Sobre o negócio (produtos, preços, horário, endereço, entrega…)</label><textarea id="c-neg" style="min-height:140px">${esc(C.negocio)}</textarea>
+      <div class="g2"><div><label>Tom</label><select id="c-tom">${[['amigavel', '😊 Amigável'], ['divertido', '🎉 Divertido'], ['profissional', '💼 Profissional'], ['premium', '💎 Premium']].map(([v, n]) => `<option value="${v}" ${C.tom === v ? 'selected' : ''}>${n}</option>`).join('')}</select></div>
+        <div><label>Cor do painel e da arte</label><input type="color" id="c-cor" value="${esc(C.cor)}"></div>
+        <div><label>WhatsApp</label><input id="c-zap" value="${esc(C.whatsapp)}"></div><div><label>Link (site/cardápio)</label><input id="c-lnk" value="${esc(C.link)}"></div></div>
+      <button class="btn pri gr bl" style="margin-top:16px" id="c-ok">Salvar</button></div></div>`;
+  $('#vinc').onclick = e => ocupado(e.target, async () => { const j = await api('vincular'); if (!j.ok) return aviso(j.erro, true); aviso('📸 Ligado: @' + j.ig_usuario); iniciar(); });
+  $('#c-ok').onclick = e => ocupado(e.target, async () => {
+    const tst = $('#c-tst').checked;
+    if (!tst && C.modo_teste && !await confirma('Desligar o ensaio? A partir de agora o robô comenta, manda direct e posta de verdade.', 'Desligar ensaio')) return;
+    const j = await chama('config_salvar', { nome: $('#c-nome').value, negocio: $('#c-neg').value, tom: $('#c-tom').value, cor: $('#c-cor').value, whatsapp: $('#c-zap').value, link: $('#c-lnk').value,
+      ia_ativa: $('#c-ia').checked, modo_teste: tst }, 'Salvo.');
+    if (j) iniciar(); });
+}
+async function telaEquipe() {
+  marcaAba('equipe', 'Equipe', `<button class="btn pri" id="novo">${ic('mais')}<span>Novo usuário</span></button>`);
+  const j = await api('usuarios'); if (!j.ok) return aviso(j.erro, true);
+  const ed = u => { u = u || {}; const m = modal(`<h3>${u.id ? 'Editar' : 'Novo'} usuário</h3><div class="g2"><div><label>Nome</label><input id="u-n" value="${esc(u.nome || '')}"></div>
+      <div><label>Login</label><input id="u-l" value="${esc(u.login || '')}" ${u.id ? 'disabled' : ''}></div><div><label>Papel</label><select id="u-p"><option value="atendente">Atendente (direct e sorteios)</option><option value="dono" ${u.papel === 'dono' ? 'selected' : ''}>Dono</option></select></div>
+      <div><label>${u.id ? 'Nova senha (opcional)' : 'Senha'}</label><input id="u-s" type="password"></div></div>
+      ${u.id ? `<label style="display:flex;gap:8px;align-items:center;margin-top:10px"><input type="checkbox" id="u-a" ${u.ativo ? 'checked' : ''}> Ativo</label>` : ''}
+      <div class="acoes"><button class="btn" data-fechar>Cancelar</button><button class="btn pri" id="u-ok">Salvar</button></div>`);
+    $('#u-ok', m).onclick = e => ocupado(e.target, async () => { if (await chama('usuario_salvar', { id: u.id || '', nome: $('#u-n', m).value, login: $('#u-l', m).value.trim().toLowerCase(), papel: $('#u-p', m).value,
+      senha: $('#u-s', m).value, ativo: u.id ? $('#u-a', m).checked : true }, 'Salvo.')) { m.fechar(); telaEquipe(); } }); };
+  $('#novo').onclick = () => ed(null);
+  $('#tela').innerHTML = `<div class="tabela"><table><thead><tr><th>Nome</th><th>Login</th><th>Papel</th><th></th></tr></thead><tbody>${j.usuarios.map(u => `<tr><td><b>${esc(u.nome)}</b>${u.ativo ? '' : ' <span class="selo er">inativo</span>'}</td><td>${esc(u.login)}</td><td>${u.papel}</td><td class="dir">${u.login !== EU.usuario.login ? `<button class="btn pq" data-u="${u.id}">${ic('lapis')}</button>` : '<span class="pq mu">você</span>'}</td></tr>`).join('')}</tbody></table></div>`;
+  $$('[data-u]').forEach(b => b.onclick = () => ed(j.usuarios.find(u => u.id == b.dataset.u)));
+}
+iniciar();
+</script></body></html>

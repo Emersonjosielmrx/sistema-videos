@@ -2277,3 +2277,7 @@
 - 2026-12-08 00:06 | propor | terminou | CONSERTO PEDIDO PELA VIGILÂNCIA. PROBLEMA: [ronda] TAREFAS COM ERRO: FacebookPaginas (0x1, 27 19:20) EVIDÊNCIA: Achado p → [20261208_000206_c46c.md](20261208_000206_c46c.md)
 - 2026-12-08 00:08 | propor | terminou | CONSERTO PEDIDO PELA VIGILÂNCIA. PROBLEMA: [ronda] asusx: [asusx] !! FORA EVIDÊNCIA: Achado pela RONDA GERAL (D:\video-f → [20261208_000206_75f0.md](20261208_000206_75f0.md)
 - 2026-12-08 00:09 | propor | terminou | CONSERTO PEDIDO PELA VIGILÂNCIA. PROBLEMA: [ronda] asusx: !! servicos falhos: bluetooth.service testes-mint.service EVID → [20261208_000206_7007.md](20261208_000206_7007.md)
+- 2026-12-08 00:10 | propor | terminou | CONSERTO PEDIDO PELA VIGILÂNCIA. PROBLEMA: [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): M → [20261208_000206_5458.md](20261208_000206_5458.md)
+- 2026-12-08 00:11 | propor | terminou | CONSERTO PEDIDO PELA VIGILÂNCIA. PROBLEMA: [ronda] TAREFAS COM ERRO: AplicarNobre28nov (0x1, 28 10:05) EVIDÊNCIA: Achado → [20261208_000206_3452.md](20261208_000206_3452.md)
+- 2026-12-08 00:12 | propor | terminou | CONSERTO PEDIDO PELA VIGILÂNCIA. PROBLEMA: [ronda] MAQUINAS: !! ssh config diferente da lista unica: asusx: user emerson → [20261208_000206_19af.md](20261208_000206_19af.md)
+- 2026-12-08 00:14 | propor | terminou | CONSERTO PEDIDO PELA VIGILÂNCIA. PROBLEMA: [ronda] TAREFAS COM ERRO: EngenhariaReversaMedir (0x1, 27 14:56) EVIDÊNCIA: A → [20261208_000206_0e05.md](20261208_000206_0e05.md)

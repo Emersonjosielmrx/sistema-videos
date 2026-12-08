@@ -1,34 +1,35 @@
-# Vigilância 24 h — 2026-12-08T00:02:08
+# Vigilância 24 h — 2026-12-08T04:01:33
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (12)
+## Alarmes desta volta (18)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
+- tiktok: 2 posts até 04:00, normal ~20
+- tiktok: mesmo erro 19x em 6 h
+- tiktok: mesmo erro 6x em 6 h
+- tiktok: mesmo erro 5x em 6 h
 - facebook: mesmo erro 10x em 6 h
 - facebook: mesmo erro 6x em 6 h
 - facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 86 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 84 h (limite 30 h)
-- Longos no YouTube: sem sucesso há 171 h (limite 36 h)
+- Carrossel Advance Solar: sem sucesso há 90 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 88 h (limite 30 h)
+- Longos no YouTube: sem sucesso há 175 h (limite 36 h)
+- TikTok: sem sucesso há 13 h (limite 8 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
-- celulares: 6 vídeos esperando conferência da troca da @
+- celulares: mesmo erro 5x em 6 h
+- celulares: 7 vídeos esperando conferência da troca da @
 - celulares: 3 celulares fora do adb
 
-## Casos abertos (126)
-- [consertando] celulares: laço laco do noite_encher não está rodando (gemini-4-argon)
-- [consertando] celulares: laço laco_postar do noite_encher não está rodando (gemini-4-argon)
-- [consertando] [ronda] TAREFAS COM ERRO: EngenhariaReversaFila (0x1, 27 15:00) (gemini-4-argon)
-- [consertando] [ronda] TAREFAS COM ERRO: EngenhariaReversaMedir (0x1, 27 14:56) (gemini-4-argon)
-- [consertando] [ronda] asusx: [asusx] !! FORA (gemini-4-argon)
-- [consertando] [ronda] TAREFAS COM ERRO: FacebookPaginas (0x1, 27 19:20) (gemini-4-argon)
-- [consertando] [ronda] TAREFAS COM ERRO: AplicarNobre28nov (0x1, 28 10:05) (gemini-4-argon)
-- [consertando] [ronda] MAQUINAS: !! ssh config diferente da lista unica: asusx: user emerson-asusx (deveria ser emerson) (gemini-4-argon)
-- [consertando] [ronda] asusx: !! servicos falhos: bluetooth.service testes-mint.service (gemini-4-argon)
-- [consertando] [ronda] sti: !! TEMPERATURA ACIMA DE 90 C (93 C) (gemini-4-argon)
-- [consertando] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): MusicasRVC (gemini-4-argon)
-- [consertando] [ronda] TAREFAS COM ERRO: SalvarGithub (0x1, 29 08:00) (gemini-4-argon)
+## Casos abertos (121)
+- [consertar] [ronda] TAREFAS COM ERRO: FacebookPaginas (0x1, 27 19:20) (gemini-4-argon)
+- [consertar] [ronda] TAREFAS COM ERRO: AplicarNobre28nov (0x1, 28 10:05) (gemini-4-argon)
+- [consertar] [ronda] MAQUINAS: !! ssh config diferente da lista unica: asusx: user emerson-asusx (deveria ser emerson) (gemini-4-argon)
+- [consertar] [ronda] asusx: !! servicos falhos: bluetooth.service testes-mint.service (gemini-4-argon)
+- [consertar] [ronda] sti: !! TEMPERATURA ACIMA DE 90 C (93 C) (gemini-4-argon)
+- [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): MusicasRVC (gemini-4-argon)
+- [consertar] [ronda] TAREFAS COM ERRO: SalvarGithub (0x1, 29 08:00) (gemini-4-argon)
 - [consertar] [ronda] ESTADO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min) (-)
 - [consertar] Rede: reagendar pro horário nobre: sem sucesso há 30 h (limite 30 h) (-)
 - [consertar] Facebook Invento React: 0 Reels hoje (-)
@@ -145,11 +146,6 @@
 - [consertar] Facebook Comédia Noturna: 0 Reels hoje (-)
 
 ## Últimos fechados
-- [falso] [ronda] sti: [sti] !! FORA — - / -
-- [falso] [ronda] TAREFAS COM ERRO: VigiaMemoria (0x41306, 06 01:13) — - / -
-- [falso] [ronda] TAREFAS COM ERRO: PrioridadeVSCode (0x41306, 06 01:12) — - / -
-- [falso] [ronda] TAREFAS COM ERRO: AbrirAdvance_tmp (0x1, 05 15:06) — - / -
-- [falso] instagram: 0 posts até 05:50, normal ~6 — - / -
 - [falso] [ronda] TAREFAS COM ERRO: PainelExterno (0x1, 06 07:19) — - / -
 - [falso] [ronda] TAREFAS COM ERRO: VigiaFlow (0x1, 06 09:20) — - / -
 - [falso] [ronda] TAREFAS COM ERRO: AbrirAdvance_tmp (0x1, 05 15:06) — - / -
@@ -160,9 +156,14 @@
 - [falso] [ronda] ESTADO: !! ESTADO QUEBRADO (pode travar o projeto; restaurar de .bak/.anterior): D:\recap_central_casa\estado.json (0 byte) — - / -
 - [falso] [ronda] TAREFAS COM ERRO: PainelClientes_Coletar (0x1, 06 15:02) — - / -
 - [falso] instagram: 0 posts até 11:30, normal ~5 — - / -
+- [dona] celulares: laço laco do noite_encher não está rodando — gemini-4-argon / -
+- [dona] celulares: laço laco_postar do noite_encher não está rodando — gemini-4-argon / -
+- [dona] [ronda] TAREFAS COM ERRO: EngenhariaReversaFila (0x1, 27 15:00) — gemini-4-argon / -
+- [dona] [ronda] asusx: [asusx] !! FORA — gemini-4-argon / -
+- [dona] [ronda] TAREFAS COM ERRO: EngenhariaReversaMedir (0x1, 27 14:56) — gemini-4-argon / -
 
 ## Placar dos consertadores
-- **gemini-4-argon**: 100 casos, nota 3% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/24 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/3 (voltou 0), sem-sucesso-longos: 0/2 (voltou 0), sem-sucesso-msenergy: 0/3 (voltou 0), postagem-celulares: 0/7 (voltou 0), ronda-tarefa: 0/37 (voltou 0), ronda-producao-de-video: 0/4 (voltou 0), sem-sucesso-cortes: 0/3 (voltou 0), ronda-asusx: 0/3 (voltou 0), ronda-maquinas: 0/1 (voltou 0), ronda-sti: 0/1 (voltou 0)
+- **gemini-4-argon**: 112 casos, nota 3% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/24 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/3 (voltou 0), sem-sucesso-longos: 0/2 (voltou 0), sem-sucesso-msenergy: 0/3 (voltou 0), postagem-celulares: 0/9 (voltou 0), ronda-tarefa: 0/43 (voltou 0), ronda-producao-de-video: 0/4 (voltou 0), sem-sucesso-cortes: 0/3 (voltou 0), ronda-asusx: 0/5 (voltou 0), ronda-maquinas: 0/2 (voltou 0), ronda-sti: 0/2 (voltou 0)
 - **gemini/gemini-4-hydrogen**: 1 casos, nota 0% — postagem-tiktok: 0/1 (voltou 0)
 - **cw/claude-sonnet-5-5**: 32 casos, nota 6% — capa-longo: 2/27 (voltou 0), postagem-tiktok: 0/1 (voltou 0), qualidade-longo: 0/4 (voltou 0)
 - **kr/claude-sonnet-4.5**: 2 casos, nota 100% — capa-longo: 1/1 (voltou 0), solar-montagem: 1/1 (voltou 0)
