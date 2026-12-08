@@ -1,7 +1,9 @@
-Último vídeo do Claude Code Video: Globo Solar (globosolarenergiag) — 07/12 17:25
-Título: Energia solar em Concórdia do Pará: economize com o sol!
-Arquivo original: D:\sistema\1-VIDEO\1-producao\anuncios\claude-code-video\saida\globosolarenergiag\globosolarenergiag_20261207_090108.mp4
-Nota dos verificadores (melhor versão): 6.5
-  rodada 1: 6.5 {'legibilidade': 7.0, 'movimento': 4.0, 'roteiro_marca': 10.0, 'diretor': 5.0}
+Último vídeo do Claude Code Video: MS Energy (msenergycap) — 08/12 10:49
+Título: Diminua sua conta de luz com energia solar no Pará
+Arquivo original: D:\sistema\1-VIDEO\1-producao\anuncios\claude-code-video\saida\msenergycap\msenergycap_20261208_044242.mp4
+Nota dos verificadores (melhor versão): 8.5
+  rodada 1: 8.5 {'legibilidade': 10.0, 'movimento': 7.0, 'roteiro_marca': 10.0, 'diretor': 7.0}
+  rodada 2: 8.0 {'legibilidade': 8.0, 'movimento': 7.0, 'roteiro_marca': 10.0, 'diretor': 7.0}
+  rodada 3: 8.5 {'legibilidade': 10.0, 'movimento': 7.0, 'roteiro_marca': 10.0, 'diretor': 7.0}
 
 Quer opinar? Escreva em SUA_OPINIAO.txt (abaixo da linha). O próximo vídeo já usa a sua opinião como regra mais forte que a dos verificadores.

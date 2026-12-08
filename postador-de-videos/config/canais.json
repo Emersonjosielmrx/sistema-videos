@@ -913,7 +913,7 @@
       "nicho": "fatos",
       "dono": "parceiro",
       "alimentadores": {},
-      "max_dia": 2,
+      "max_dia": 4,
       "horarios_rede": [
         "12:00",
         "19:00",
@@ -939,7 +939,7 @@
       "nicho": "dorama",
       "dono": "parceiro",
       "alimentadores": {},
-      "max_dia": 2,
+      "max_dia": 4,
       "horarios_rede": [
         "12:00",
         "19:00",

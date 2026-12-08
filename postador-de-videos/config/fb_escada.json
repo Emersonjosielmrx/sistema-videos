@@ -1,8 +1,8 @@
 {
  "anime_noturno": {
-  "degrau": 2,
+  "degrau": 3,
   "segurar_ate": "2026-11-27T12:08:05",
-  "mudou_em": "2026-12-05T08:31:36",
+  "mudou_em": "2026-12-08T08:30:34",
   "historico": [
    {
     "quando": "2026-11-25T08:30:30",
@@ -23,12 +23,17 @@
     "quando": "2026-12-05T08:31:36",
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
+   },
+   {
+    "quando": "2026-12-08T08:30:34",
+    "delta": 1,
+    "motivo": "encheu o teto, sem bloqueio"
    }
   ]
  },
  "assistia": {
-  "degrau": 1,
-  "mudou_em": "2026-12-05T08:31:36",
+  "degrau": 2,
+  "mudou_em": "2026-12-08T08:30:34",
   "segurar_ate": "2026-11-27T12:08:05",
   "historico": [
    {
@@ -45,14 +50,19 @@
     "quando": "2026-12-05T08:31:36",
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
+   },
+   {
+    "quando": "2026-12-08T08:30:34",
+    "delta": 1,
+    "motivo": "encheu o teto, sem bloqueio"
    }
   ]
  },
  "curiosidades": {
-  "degrau": 3,
+  "degrau": 4,
   "bonus_dia": "2026-11-24",
   "segurar_ate": "2026-11-27T12:08:05",
-  "mudou_em": "2026-12-05T08:31:36",
+  "mudou_em": "2026-12-08T08:30:34",
   "historico": [
    {
     "quando": "2026-11-25T08:30:30",
@@ -66,15 +76,20 @@
    },
    {
     "quando": "2026-12-05T08:31:36",
+    "delta": 1,
+    "motivo": "encheu o teto, sem bloqueio"
+   },
+   {
+    "quando": "2026-12-08T08:30:34",
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
   ]
  },
  "dorama": {
-  "degrau": 3,
+  "degrau": 4,
   "segurar_ate": "2026-11-27T12:08:05",
-  "mudou_em": "2026-12-05T08:31:36",
+  "mudou_em": "2026-12-08T08:30:34",
   "historico": [
    {
     "quando": "2026-11-25T08:30:30",
@@ -88,15 +103,20 @@
    },
    {
     "quando": "2026-12-05T08:31:36",
+    "delta": 1,
+    "motivo": "encheu o teto, sem bloqueio"
+   },
+   {
+    "quando": "2026-12-08T08:30:34",
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
   ]
  },
  "filmes": {
-  "degrau": 3,
+  "degrau": 4,
   "segurar_ate": "2026-11-27T12:08:05",
-  "mudou_em": "2026-12-05T08:31:36",
+  "mudou_em": "2026-12-08T08:30:34",
   "historico": [
    {
     "quando": "2026-11-25T08:30:30",
@@ -110,6 +130,11 @@
    },
    {
     "quando": "2026-12-05T08:31:36",
+    "delta": 1,
+    "motivo": "encheu o teto, sem bloqueio"
+   },
+   {
+    "quando": "2026-12-08T08:30:34",
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
@@ -190,9 +215,9 @@
   ]
  },
  "esporte_noturno": {
-  "degrau": 2,
+  "degrau": 3,
   "segurar_ate": "2026-11-27T12:08:05",
-  "mudou_em": "2026-12-05T08:31:36",
+  "mudou_em": "2026-12-08T08:30:34",
   "historico": [
    {
     "quando": "2026-11-25T08:30:30",
@@ -201,15 +226,20 @@
    },
    {
     "quando": "2026-12-05T08:31:36",
+    "delta": 1,
+    "motivo": "encheu o teto, sem bloqueio"
+   },
+   {
+    "quando": "2026-12-08T08:30:34",
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
   ]
  },
  "cartucho_react": {
-  "degrau": 2,
+  "degrau": 3,
   "segurar_ate": "2026-11-27T12:08:05",
-  "mudou_em": "2026-12-05T08:31:36",
+  "mudou_em": "2026-12-08T08:30:34",
   "historico": [
    {
     "quando": "2026-11-25T08:30:30",
@@ -218,6 +248,11 @@
    },
    {
     "quando": "2026-12-05T08:31:36",
+    "delta": 1,
+    "motivo": "encheu o teto, sem bloqueio"
+   },
+   {
+    "quando": "2026-12-08T08:30:34",
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
@@ -241,8 +276,8 @@
  },
  "inovare_manhwa_br": {
   "bonus_dia": "2026-11-24",
-  "degrau": 1,
-  "mudou_em": "2026-12-05T08:31:36",
+  "degrau": 2,
+  "mudou_em": "2026-12-08T08:30:34",
   "segurar_ate": "2026-11-27T12:08:05",
   "historico": [
    {
@@ -257,6 +292,11 @@
    },
    {
     "quando": "2026-12-05T08:31:36",
+    "delta": 1,
+    "motivo": "encheu o teto, sem bloqueio"
+   },
+   {
+    "quando": "2026-12-08T08:30:34",
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
@@ -296,9 +336,9 @@
   ]
  },
  "tech_noturno": {
-  "degrau": 3,
+  "degrau": 4,
   "segurar_ate": "2026-11-27T12:08:05",
-  "mudou_em": "2026-12-05T08:31:36",
+  "mudou_em": "2026-12-08T08:30:34",
   "historico": [
    {
     "quando": "2026-11-25T20:02:16",
@@ -312,6 +352,11 @@
    },
    {
     "quando": "2026-12-05T08:31:36",
+    "delta": 1,
+    "motivo": "encheu o teto, sem bloqueio"
+   },
+   {
+    "quando": "2026-12-08T08:30:34",
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }

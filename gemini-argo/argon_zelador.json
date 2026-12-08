@@ -2,30 +2,30 @@
  "contas": 29,
  "prontas": 4,
  "cookies_mortos": 24,
- "sem_cota": 0,
- "bloqueadas": 1,
+ "sem_cota": 1,
+ "bloqueadas": 0,
  "aguardando_oi": 11,
- "proxima_volta": null,
+ "proxima_volta": "2026-12-08T12:04",
  "ultimas_voltas": [
   [
-   "2026-12-08T07:12",
-   "inovaremanhwabr"
-  ],
-  [
-   "2026-12-08T06:10",
+   "2026-12-08T11:06",
    "inovaremanhwaverseing"
   ],
   [
-   "2026-12-08T04:38",
+   "2026-12-08T11:06",
+   "inovaremanhwabr"
+  ],
+  [
+   "2026-12-08T11:01",
+   "emersonjosiel2030"
+  ],
+  [
+   "2026-12-08T09:06",
    "emersonjosiel2029"
   ],
   [
-   "2026-12-08T02:12",
+   "2026-12-08T08:33",
    "inovaremanhwaversethai"
-  ],
-  [
-   "2026-12-07T21:21",
-   "emersonjosiel2030"
   ],
   [
    "2026-12-07T18:28",
@@ -40,9 +40,9 @@
    "emersongencshin"
   ]
  ],
- "em": "2026-12-08T08:01:27",
- "duracao_s": 207,
- "conferidas": 1,
+ "em": "2026-12-08T12:01:44",
+ "duracao_s": 223,
+ "conferidas": 2,
  "mortas_vistas": [
   "comoseriasecomia",
   "emersonjosiel2033",
@@ -79,7 +79,5 @@
   "aulasrevolution"
  ],
  "voltaram": [],
- "oi_sem_cota": [
-  "inovaremanhwaversethai"
- ]
+ "oi_sem_cota": []
 }

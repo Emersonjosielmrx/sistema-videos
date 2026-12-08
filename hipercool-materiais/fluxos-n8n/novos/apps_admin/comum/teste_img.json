@@ -1,0 +1,369 @@
+{
+ "name": "🧪 teste roteador de imagem (apagar)",
+ "nodes": [
+  {
+   "parameters": {
+    "path": "teste-img-rot",
+    "responseMode": "responseNode",
+    "options": {},
+    "httpMethod": "POST"
+   },
+   "id": "5c5ff613-abed-53b5-8cb5-398a25f1ad39",
+   "name": "🔔 teste",
+   "type": "n8n-nodes-base.webhook",
+   "typeVersion": 2,
+   "position": [
+    0,
+    0
+   ],
+   "webhookId": "3ca64118-f9f8-5b83-8131-1c7273f10782"
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "9b069ade-e819-5c06-bf7f-cdd7ca795b12",
+       "leftValue": "={{ $json.body.modo === 'chat' }}",
+       "rightValue": "",
+       "operator": {
+        "type": "boolean",
+        "operation": "true",
+        "singleValue": true
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "options": {}
+   },
+   "id": "cf439f87-5af4-582b-848c-2273e890ec19",
+   "name": "🔀 chat?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    200,
+    0
+   ]
+  },
+  {
+   "parameters": {
+    "method": "POST",
+    "url": "http://157.173.207.22:20128/v1/images/generations",
+    "authentication": "predefinedCredentialType",
+    "nodeCredentialType": "openAiApi",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify(Object.assign({ model: $json.body.modelo || 'antigravity/gemini-3.1-flash-image', n: 1, prompt: $json.body.prompt }, $json.body.ref_b64 ? { image: 'data:image/jpeg;base64,' + $json.body.ref_b64 } : {})) }}",
+    "options": {
+     "timeout": 180000,
+     "response": {
+      "response": {
+       "neverError": true
+      }
+     }
+    }
+   },
+   "id": "48128582-842c-57a8-aac1-114b106a5d83",
+   "name": "🌐 generations",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    400,
+    100
+   ],
+   "credentials": {
+    "openAiApi": {
+     "id": "9L3A8W0GrI5kEyTG",
+     "name": "roteador 20128 (rápido)"
+    }
+   },
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "method": "POST",
+    "url": "http://157.173.207.22:20128/v1/chat/completions",
+    "authentication": "predefinedCredentialType",
+    "nodeCredentialType": "openAiApi",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ model: $json.body.modelo || 'antigravity/gemini-3.1-flash-image', messages: [{ role: 'user', content: [{ type: 'text', text: $json.body.prompt }].concat($json.body.ref_b64 ? [{ type: 'image_url', image_url: { url: 'data:image/jpeg;base64,' + $json.body.ref_b64 } }] : []) }] }) }}",
+    "options": {
+     "timeout": 180000,
+     "response": {
+      "response": {
+       "neverError": true
+      }
+     }
+    }
+   },
+   "id": "5001705b-2c70-58c7-94b2-f61f72eb9953",
+   "name": "🌐 chat",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    400,
+    -100
+   ],
+   "credentials": {
+    "openAiApi": {
+     "id": "9L3A8W0GrI5kEyTG",
+     "name": "roteador 20128 (rápido)"
+    }
+   },
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "jsCode": "// Resume a resposta sem devolver o base64 inteiro (só o tamanho e onde está a imagem).\nconst r = $input.first().json;\nconst t = JSON.stringify(r);\nconst achados = [];\nconst anda = (o, cam) => { if (o && typeof o === 'object') { for (const k in o) anda(o[k], cam + '.' + k); } else if (typeof o === 'string' && o.length > 2000) achados.push({ cam, tam: o.length, ini: o.slice(0, 40) }); };\nanda(r, '$');\nlet img = '';\nfor (const a of achados) { const m = String(eval('r' + a.cam.slice(1).replace(/\\.(\\d+)/g, '[$1]')) || ''); const b = m.match(/base64,([A-Za-z0-9+/=]+)/); img = b ? b[1] : (/^[A-Za-z0-9+/=]+$/.test(m.slice(0, 100)) ? m : img); if (img) break; }\nreturn [{ json: { tamanho_total: t.length, achados, curto: t.replace(/[A-Za-z0-9+/=]{300,}/g, '<b64>').slice(0, 1500), img } }];"
+   },
+   "id": "e22a4ff1-9c77-5c01-8877-55db07d89e4c",
+   "name": "🧩 resumo",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    600,
+    0
+   ]
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "c5689416-16f9-50fe-8304-a2c7f52317bb",
+       "leftValue": "={{ $json.body.modo === 'modelos' }}",
+       "rightValue": "",
+       "operator": {
+        "type": "boolean",
+        "operation": "true",
+        "singleValue": true
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "options": {}
+   },
+   "id": "28e1ab98-e533-572f-bfe7-53345e6148c3",
+   "name": "🔀 modelos?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    100,
+    200
+   ]
+  },
+  {
+   "parameters": {
+    "url": "http://157.173.207.22:20128/v1/models",
+    "authentication": "predefinedCredentialType",
+    "nodeCredentialType": "openAiApi",
+    "options": {
+     "timeout": 30000,
+     "response": {
+      "response": {
+       "neverError": true
+      }
+     }
+    }
+   },
+   "id": "af811279-264f-5a4d-97ac-0386aa00a7f3",
+   "name": "🌐 modelos",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    300,
+    300
+   ],
+   "credentials": {
+    "openAiApi": {
+     "id": "9L3A8W0GrI5kEyTG",
+     "name": "roteador 20128 (rápido)"
+    }
+   },
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "respondWith": "text",
+    "responseBody": "={{ JSON.stringify(($json.data || []).map(m => m.id).filter(i => /image|imagen|flux|dall|gpt-image|banana|seedream|sdxl|draw/i.test(i))) }}",
+    "options": {
+     "responseHeaders": {
+      "entries": [
+       {
+        "name": "Content-Type",
+        "value": "application/json; charset=UTF-8"
+       },
+       {
+        "name": "Cache-Control",
+        "value": "no-store"
+       },
+       {
+        "name": "Access-Control-Allow-Origin",
+        "value": "*"
+       }
+      ]
+     }
+    }
+   },
+   "id": "dabfe35e-6959-5bc7-a7ad-ce3052c1c0c9",
+   "name": "📤 modelos",
+   "type": "n8n-nodes-base.respondToWebhook",
+   "typeVersion": 1.1,
+   "position": [
+    500,
+    300
+   ]
+  },
+  {
+   "parameters": {
+    "respondWith": "text",
+    "responseBody": "={{ JSON.stringify($json) }}",
+    "options": {
+     "responseHeaders": {
+      "entries": [
+       {
+        "name": "Content-Type",
+        "value": "application/json; charset=UTF-8"
+       },
+       {
+        "name": "Cache-Control",
+        "value": "no-store"
+       },
+       {
+        "name": "Access-Control-Allow-Origin",
+        "value": "*"
+       }
+      ]
+     }
+    }
+   },
+   "id": "60f0b941-2c4a-5958-a162-013bd7c4544c",
+   "name": "📤 resposta",
+   "type": "n8n-nodes-base.respondToWebhook",
+   "typeVersion": 1.1,
+   "position": [
+    800,
+    0
+   ]
+  }
+ ],
+ "connections": {
+  "🔔 teste": {
+   "main": [
+    [
+     {
+      "node": "🔀 modelos?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🔀 modelos?": {
+   "main": [
+    [
+     {
+      "node": "🌐 modelos",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "🔀 chat?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🌐 modelos": {
+   "main": [
+    [
+     {
+      "node": "📤 modelos",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🔀 chat?": {
+   "main": [
+    [
+     {
+      "node": "🌐 chat",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "🌐 generations",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🌐 chat": {
+   "main": [
+    [
+     {
+      "node": "🧩 resumo",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🌐 generations": {
+   "main": [
+    [
+     {
+      "node": "🧩 resumo",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🧩 resumo": {
+   "main": [
+    [
+     {
+      "node": "📤 resposta",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "settings": {
+  "executionOrder": "v1",
+  "saveManualExecutions": true,
+  "executionTimeout": 300,
+  "saveDataErrorExecution": "all",
+  "saveDataSuccessExecution": "all"
+ },
+ "pinData": {},
+ "meta": {
+  "templateCredsSetupCompleted": true
+ }
+}

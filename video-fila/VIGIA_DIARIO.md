@@ -1117,3 +1117,8 @@ STATUS: OK
 - Causa provável: Ciclo normal de operação, alternando entre períodos de processamento ativo de Shorts e filas cheias.
 - CONSERTO PROPOSTO: Nenhum (Modo Só Aviso ativo — nenhuma intervenção ou alteração de código realizada).
 - Estado: NADA A FAZER
+## 20261208_1035 — Produção e controlador rodando normalmente; leve aviso de rclone token expirado mas sem impacto no fluxo principal de vídeos.
+- Motivo / O que achei (trecho de log): [2026-12-08 10:01:23] [!] rclone falhou (... invalid_grant: maybe token expired?); produção de shorts e geração via Flow ativas e funcionando.
+- Causa provável: Token do rclone expirado na conta manwha-drive.
+- CONSERTO PROPOSTO: Nenhum (Modo só aviso / falso alarme, pois o controlador e as gerações estão operando normalmente).
+- Estado: NADA A FAZER

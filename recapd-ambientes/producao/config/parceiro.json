@@ -2338,7 +2338,7 @@
     "21:15"
    ],
    "horario": "12:40",
-   "por_dia": 2,
+   "por_dia": 4,
    "fila_alvo": 21,
    "ativo": true,
    "_obs": "29/10: canal de tema novo (dona: temas que os parceiros têm e nós não)",
@@ -2351,7 +2351,8 @@
     "pesca": 1000.0,
     "dorama": 601.0,
     "fatos": 247.0
-   }
+   },
+   "_por_dia_08dez": "08/12 10h: 2->4 (dona: subir quem rende; rampa já o via forte e o max_dia=2 travava). Desfazer: .bak_08dez_pordia"
   },
   {
    "canal": "novo_inovareu8b",
@@ -2365,7 +2366,7 @@
     "21:25"
    ],
    "horario": "13:00",
-   "por_dia": 2,
+   "por_dia": 4,
    "fila_alvo": 21,
    "ativo": true,
    "_obs": "29/10: canal de tema novo (dona: temas que os parceiros têm e nós não)",
@@ -2377,7 +2378,8 @@
     "fatos": 118.0
    },
    "nicho_antes": "tecnologia",
-   "tema_nota": "15/11 dona ('os temas vc escolhe conforme o que ta dando visualizacao'): placar_nicho_canal"
+   "tema_nota": "15/11 dona ('os temas vc escolhe conforme o que ta dando visualizacao'): placar_nicho_canal",
+   "_por_dia_08dez": "08/12 10h: 2->4 (dona: subir quem rende; rampa já o via forte e o max_dia=2 travava). Desfazer: .bak_08dez_pordia"
   },
   {
    "canal": "novo_empresariointeligenteia",

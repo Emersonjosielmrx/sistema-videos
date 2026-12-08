@@ -1,6 +1,6 @@
 # Aprendizado com os parceiros — PARA IMPLEMENTAR (refeito a cada rodada; não editar à mão)
 
-Atualizado 08/12/2026 05:54. Gerado por D:\video-fila\aprendizado.py.
+Atualizado 08/12/2026 11:56. Gerado por D:\video-fila\aprendizado.py.
 
 OBRIGATÓRIO (dona 01/11): ninguém implanta isto sozinho — o chat que for melhorar vídeo analisa estes itens
 ANTES de editar e marca cada um. Passo a passo: D:\video-fila\aprendizado\LEIA_ANTES_DE_MELHORAR.md
@@ -14,9 +14,14 @@ com backup) ou descartar com motivo. Depois:
 Candidato = o dono não respondeu em 24 h e a nota era >= 7: é sugestão, não ordem. Cuidado com o que já existe
 na produção, com humor/visual que derruba monetização e com marca do parceiro (não copiar marca).
 
-## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (0)
+## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (1)
 
-(nenhum)
+### 1. [visual] Inclusão de faixa/banner desenhado à mão com texto escriturado ('Shafted Characters') estilo anime/mangá indie sobre fundo dinâmico radicado.
+- visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
+- como aplicar: Criar overlays em PNG com faixas estilo rascunho de papel/anime contendo títulos de categorias para introduzir seções nos vídeos.
+- por que é novo: Não temos esse template específico de banner customizado com estética de desenho à mão livre para destacar grupos de personagens secundários ou categorias.
+- exemplos: https://www.youtube.com/watch?v=5Zoe0LTQj8k seg 135.4 (trecho 176214cf.mp4)
+- ids: 176214cf
 
 ## B. Candidatos (sem resposta em 24 h): 520 grupo(s), os 40 mais fortes
 
