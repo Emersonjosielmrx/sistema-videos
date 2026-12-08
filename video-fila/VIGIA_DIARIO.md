@@ -1091,3 +1091,14 @@ STATUS: OK
 - Causa provável: O PC2 ou o daemon/cliente alimentador correspondente no PC1 está offline ou sem comunicação.
 - CONSERTO PROPOSTO: Nenhum (Modo só aviso ativo — nenhuma intervenção ou alteração de código realizada).
 - Estado: NADA A FAZER
+## 20261207_2135 — Assist-IA Investimentos: sem-obra-401899 barrado contra envio em dobro
+- Motivo / O que achei (trecho de log): [2026-12-07 21:24:59] Assist-IA Investimentos: sem-obra-401899_cap1_20261204 barrado contra envio em dobro (envio anterior desta pasta falhou DEPOIS do botão final em 2026-12-04T21:48 — pode já estar no canal — confira no Studio).
+- Causa provável: Mecanismo de segurança anti-duplicidade do postador detectou tentativa de reenvio da mesma pasta sem-obra-401899_cap1_20261204 cujo upload anterior falhou após a conclusão do botão final devido a crash na página (TargetClosedError).
+- CONSERTO PROPOSTO: Nenhum (Modo só aviso). Verificar manualmente no YouTube Studio do canal Assist-IA Investimentos se o vídeo sem-obra-401899_cap1_20261204 foi publicado ou se a pasta precisa ser limpa/removida da fila de reenvio pelo dono.
+- Estado: NADA A FAZER
+## 20261207_2335 — recap longo: 25 de 25 GPUs sem conta (contas verificadas: 7 de 90)
+- Motivo / O que achei (trecho de log): anime_health_monitor.log / anime_ocioso.log indicam que o recap longo está pausado porque todas as 25 GPUs estão sem conta livre ou verificada, com um total de 7 contas verificadas de 90.
+- Causa provável: Esgotamento temporário das cotas das contas livres/verificadas disponíveis nas plataformas de geração para o lote atual de recaps longos.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso ativo; aguardar renovação de cotas/contas verificadas).
+- Estado: NADA A FAZER
+

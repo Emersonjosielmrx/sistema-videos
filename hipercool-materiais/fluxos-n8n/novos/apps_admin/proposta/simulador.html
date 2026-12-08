@@ -1,0 +1,131 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Monte a sua automação</title><meta name="theme-color" content="#050507">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>__CSS__
+body{padding-bottom:120px}
+.cab{max-width:1080px;margin:0 auto;padding:22px 20px 6px;display:flex;align-items:center;gap:12px}
+.cab .lg{width:44px;height:44px;border-radius:12px;background:var(--card2);display:grid;place-items:center;overflow:hidden;font-weight:800;border:1px solid var(--borda)}
+.cab .lg img{width:100%;height:100%;object-fit:contain}
+.hero-s{max-width:1080px;margin:0 auto;padding:22px 20px 8px}
+.hero-s h1{font-size:clamp(26px,4.4vw,40px);font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.hero-s h1 span{color:var(--pri)}
+.hero-s p{color:var(--tx2);margin-top:10px;max-width:620px}
+.passos{display:flex;gap:8px;margin-top:18px;flex-wrap:wrap}.passos div{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--tx2);background:var(--card);border:1px solid var(--borda);border-radius:99px;padding:6px 12px}
+.passos b{width:20px;height:20px;border-radius:50%;background:var(--pri);color:#04130c;display:grid;place-items:center;font-size:11px}
+.corpo{max-width:1080px;margin:0 auto;padding:10px 20px;display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:22px;align-items:start}
+@media (max-width:880px){.corpo{grid-template-columns:1fr}.lado{display:none}}
+.cat{margin:22px 0 10px;font-size:11.5px;text-transform:uppercase;letter-spacing:.12em;color:var(--mu);font-weight:800}
+.sv{display:flex;gap:14px;padding:16px;border:1px solid var(--borda);border-radius:18px;margin-bottom:10px;background:var(--card);cursor:pointer;transition:all .15s;position:relative}
+.sv:hover{border-color:var(--borda2);transform:translateY(-1px)}
+.sv.on{border-color:var(--pri);background:color-mix(in srgb,var(--pri) 8%,var(--card));box-shadow:0 0 0 1px var(--pri),0 10px 30px -12px color-mix(in srgb,var(--pri) 50%,transparent)}
+.sv .em{font-size:24px;width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:var(--card2);flex:none}
+.sv .nm{font-weight:700;font-size:15.5px}.sv .rs{font-size:13.5px;color:var(--tx2);margin-top:3px}
+.sv ul{margin:8px 0 0;padding:0;list-style:none;display:none;gap:4px}.sv.on ul{display:grid}
+.sv li{font-size:12.5px;color:var(--tx2);display:flex;gap:6px}.sv li::before{content:'✓';color:var(--pri);font-weight:800}
+.sv .pr{text-align:right;white-space:nowrap;font-size:13px;color:var(--mu)}.sv .pr b{display:block;font-size:15.5px;color:var(--tx)}
+.sv .marca{position:absolute;top:12px;right:12px;width:22px;height:22px;border-radius:50%;border:2px solid var(--borda2);display:grid;place-items:center;font-size:12px;color:transparent}
+.sv.on .marca{background:var(--pri);border-color:var(--pri);color:#04130c}
+.sv .pr{margin-right:28px}
+.res{position:sticky;top:18px}
+.tot{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px dashed var(--borda)}.tot:last-child{border:0}
+.tot.gr{font-size:22px;font-weight:800}.it-r{display:flex;justify-content:space-between;gap:8px;font-size:13.5px;padding:4px 0;color:var(--tx2)}
+.barra-fixa{position:fixed;left:0;right:0;bottom:0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);border-top:1px solid var(--borda);display:none;z-index:30}
+@media (max-width:880px){.barra-fixa{display:flex;gap:12px;align-items:center}}
+.barra-fixa .v{flex:1}.barra-fixa .v b{font-size:19px;display:block}.barra-fixa .v span{font-size:12px;color:var(--mu)}
+.fim{max-width:560px;margin:40px auto;padding:0 20px;text-align:center}
+.fim .capa{width:220px;aspect-ratio:210/297;margin:18px auto;border-radius:14px;overflow:hidden;background:var(--card2);display:grid;place-items:center;box-shadow:var(--sombra);border:1px solid var(--borda2)}
+.fim .capa img{width:100%;height:100%;object-fit:cover}
+.etapa-g{display:flex;gap:10px;align-items:center;justify-content:center;color:var(--tx2);margin:6px 0}
+.etapa-g i{width:10px;height:10px;border-radius:50%;background:var(--borda2)}.etapa-g i.on{background:var(--pri);box-shadow:var(--glow)}
+</style></head><body>
+<div id="app"><div class="fim"><span class="girando"></span></div></div>
+<script>
+const API = location.origin + '/webhook/prp-api';
+const IMG = id => location.origin + '/webhook/prp-img?id=' + id;
+const ARQ = p => location.origin + '/videos/arquivo/' + p;
+__BASE__
+tema();
+const AG = new URLSearchParams(location.search).get('a') || '';
+let A = null, S = [], SEL = new Set();
+async function inicio() {
+  const j = await api('sim_catalogo', { agencia: AG });
+  if (!j.ok) { $('#app').innerHTML = `<div class="fim"><div style="font-size:48px">🔎</div><h2>Simulador não encontrado</h2><p class="mu">Confira o link com quem te enviou.</p></div>`; return; }
+  A = j.agencia; S = j.servicos; document.title = A.titulo + ' · ' + A.nome;
+  if (A.cor3 && A.cor3 !== '#1F6F78') document.documentElement.style.setProperty('--pri', A.cor3);
+  const cats = [...new Set(S.map(s => s.categoria))];
+  $('#app').innerHTML = `<div class="cab aparece"><div class="lg">${A.logo ? `<img src="${IMG(A.logo)}">` : esc(A.nome.slice(0, 1))}</div><div><b>${esc(A.nome)}</b><div class="pq mu">${esc(A.cidade || '')}</div></div><div class="esp"></div>
+      <button class="btn fant ic" onclick="trocaTema()" title="Tema">${ic('lua')}</button></div>
+    <div class="hero-s aparece"><h1>${esc(A.titulo).replace(/automação/i, '<span>$&</span>')}</h1>
+      <p>Escolha o que faz sentido para o seu negócio e veja o investimento na hora. No final você recebe uma proposta completa em PDF, feita para você.</p>
+      <div class="passos"><div><b>1</b> Escolha</div><div><b>2</b> Veja o preço</div><div><b>3</b> Receba a proposta</div></div></div>
+    <div class="corpo"><div>${cats.map(c => `<div class="cat">${esc(c)}</div>` + S.filter(s => s.categoria === c).map(s => `
+        <div class="sv aparece" data-id="${s.id}"><span class="marca">✓</span><div class="em">${esc(s.icone)}</div>
+          <div style="flex:1;min-width:0"><div class="nm">${esc(s.nome)}</div><div class="rs">${esc(s.resumo)}</div><ul>${(s.entregaveis || []).map(e => `<li>${esc(e)}</li>`).join('')}</ul></div>
+          <div class="pr">${Number(s.implantacao) ? `<b>${brl0(s.implantacao)}</b>` : '<b>sem taxa</b>'}${Number(s.mensal) ? `+ ${brl0(s.mensal)}/mês` : 'pagamento único'}</div></div>`).join('')).join('')}
+        ${S.length ? '' : '<div class="vazio"><div class="em">🛠️</div>Em breve.</div>'}</div>
+      <div class="lado"><div class="card res"><h3>${ic('dinheiro')} Seu orçamento</h3><div id="resumo"></div><button class="btn pri gr bl" style="margin-top:14px" onclick="dados()">Quero a proposta em PDF</button>
+        <p class="dica" style="text-align:center;margin-top:8px">Sem compromisso. Você recebe na hora.</p></div></div></div>
+    <div class="barra-fixa"><div class="v" id="resumo-cel"></div><button class="btn pri gr" onclick="dados()">Receber proposta</button></div>`;
+  $$('.sv').forEach(e => e.onclick = () => { const id = +e.dataset.id; SEL.has(id) ? SEL.delete(id) : SEL.add(id); e.classList.toggle('on', SEL.has(id)); resumo(); });
+  resumo();
+}
+function contas() {
+  const it = S.filter(s => SEL.has(s.id)); let imp = 0, men = 0, prz = 0;
+  it.forEach(s => { imp += +s.implantacao; men += +s.mensal; prz = Math.max(prz, s.prazo_dias); });
+  return { it, imp, men, prz: prz + (it.length > 3 ? 7 : 0) };
+}
+function resumo() {
+  const { it, imp, men, prz } = contas();
+  const avista = imp * (1 - (A.desconto_avista || 0) / 100);
+  $('#resumo').innerHTML = it.length ? it.map(s => `<div class="it-r"><span>${esc(s.icone)} ${esc(s.nome)}</span><span>${Number(s.implantacao) ? brl0(s.implantacao) : '—'}</span></div>`).join('') + `<div style="height:10px"></div>
+      <div class="tot gr"><span>Implantação</span><span>${brl(imp)}</span></div>${men ? `<div class="tot"><span>Mensalidade</span><b>${brl(men)}/mês</b></div>` : ''}
+      ${imp && A.desconto_avista ? `<div class="tot"><span class="mu">À vista (−${A.desconto_avista}%)</span><span>${brl(avista)}</span></div>` : ''}
+      ${imp && A.parcelas_max > 1 ? `<div class="tot"><span class="mu">Ou em ${A.parcelas_max}×</span><span>${brl(imp / A.parcelas_max)}</span></div>` : ''}
+      <div class="tot"><span class="mu">Fica pronto em</span><span>~${prz} dias</span></div>`
+    : '<div class="vazio" style="padding:22px"><div class="em">👈</div>Toque nas automações que você quer</div>';
+  $('#resumo-cel').innerHTML = it.length ? `<b>${brl(imp)}</b><span>${it.length} escolhida${it.length > 1 ? 's' : ''}${men ? ' · + ' + brl(men) + '/mês' : ''}</span>` : '<span>Escolha as automações</span>';
+}
+function dados() {
+  if (!SEL.size) return aviso('Escolha pelo menos uma automação.', true);
+  const m = modal(`<h3>📄 Para quem é a proposta?</h3><p class="mu pq">Leva 20 segundos. A proposta sai personalizada para o seu negócio.</p>
+    <div class="g2"><div><label>Seu nome *</label><input id="d-nome" autocomplete="name"></div><div><label>WhatsApp com DDD *</label><input id="d-zap" inputmode="tel" autocomplete="tel"></div>
+      <div><label>Nome da empresa</label><input id="d-emp" autocomplete="organization"></div><div><label>Ramo</label><input id="d-seg" placeholder="ex.: pizzaria, clínica, loja"></div>
+      <div><label>Cidade</label><input id="d-cid"></div><div><label>Instagram</label><input id="d-ig" placeholder="@"></div></div>
+    <label>O que você quer melhorar? (opcional)</label><textarea id="d-dor" placeholder="ex.: perco cliente porque demoro a responder no WhatsApp"></textarea>
+    <div class="acoes"><button class="btn" data-fechar>Voltar</button><button class="btn pri" id="d-ok">Gerar a minha proposta</button></div>`);
+  $('#d-ok', m).onclick = e => ocupado(e.target, async () => {
+    const j = await api('sim_enviar', { agencia: AG, nome: $('#d-nome', m).value, whatsapp: $('#d-zap', m).value, empresa: $('#d-emp', m).value, segmento: $('#d-seg', m).value,
+      cidade: $('#d-cid', m).value, instagram: $('#d-ig', m).value, dor: $('#d-dor', m).value, itens: [...SEL].map(id => ({ servico_id: id, qtd: 1 })) });
+    if (!j.ok) return aviso(j.erro, true);
+    m.fechar(); espera(j.codigo, $('#d-nome', m).value);
+  });
+}
+function espera(codigo, nome) {
+  window.scrollTo(0, 0);
+  const fases = ['Lendo o que você escolheu', 'Escrevendo a proposta para o seu negócio', 'Montando o PDF com o investimento', 'Quase lá…'];
+  let f = 0, ini = Date.now();
+  $('#app').innerHTML = `<div class="fim aparece"><div class="capa" id="capa"><span class="girando"></span></div>
+    <h2 id="fase">${fases[0]}…</h2><div class="etapa-g">${fases.map((_, i) => `<i data-i="${i}" class="${i ? '' : 'on'}"></i>`).join('')}</div>
+    <p class="mu" style="margin-top:10px">Isso leva menos de 1 minuto. Não feche esta página.</p></div>`;
+  const tf = setInterval(() => { f = Math.min(f + 1, fases.length - 1); $('#fase').textContent = fases[f] + (f < 3 ? '…' : ''); $$('.etapa-g i').forEach(i => i.classList.toggle('on', +i.dataset.i <= f)); }, 9000);
+  const t = setInterval(async () => {
+    const s = await api('pub_status', { codigo });
+    if (s.ok && s.pdf && s.status !== 'gerando') { clearInterval(t); clearInterval(tf); pronto(codigo, s, nome); }
+    else if ((s.ok && s.status === 'erro') || Date.now() - ini > 200000) { clearInterval(t); clearInterval(tf);
+      $('#app').innerHTML = `<div class="fim"><div style="font-size:48px">🙏</div><h2>Recebemos o seu pedido!</h2><p class="mu">A proposta vai chegar no seu WhatsApp em instantes.</p>
+        ${A.whatsapp ? `<a class="btn ok gr" style="margin-top:16px" href="https://wa.me/${A.whatsapp.length <= 11 ? '55' + A.whatsapp : A.whatsapp}?text=${encodeURIComponent('Olá! Montei uma proposta no simulador (código ' + codigo + ').')}">${ic('whats')} Falar no WhatsApp</a>` : ''}</div>`; }
+  }, 4000);
+}
+function pronto(codigo, s, nome) {
+  bipe();
+  const ver = location.origin + '/webhook/prp-ver?c=' + codigo;
+  $('#app').innerHTML = `<div class="fim aparece"><div style="font-size:44px">🎉</div><h2>${esc(String(nome || '').split(' ')[0] || 'Pronto')}, a sua proposta está pronta!</h2>
+    <a href="${ver}" class="capa">${s.capa ? `<img src="${ARQ(s.capa)}">` : '📄'}</a>
+    <div style="display:grid;gap:10px;max-width:340px;margin:0 auto">
+      <a class="btn pri gr bl" href="${ver}">${ic('olho')} Ver e aceitar a proposta</a>
+      <a class="btn bl" href="${ARQ(s.pdf)}" target="_blank">${ic('baixar')} Baixar o PDF</a>
+      ${A.whatsapp ? `<a class="btn ok bl" href="https://wa.me/${A.whatsapp.length <= 11 ? '55' + A.whatsapp : A.whatsapp}?text=${encodeURIComponent('Olá! Vi a minha proposta (código ' + codigo + ') e quero conversar: ' + ver)}">${ic('whats')} Tirar dúvidas no WhatsApp</a>` : ''}</div>
+    <p class="mu pq" style="margin-top:16px">Guarde o link: ${esc(ver)}</p></div>`;
+}
+inicio();
+</script></body></html>

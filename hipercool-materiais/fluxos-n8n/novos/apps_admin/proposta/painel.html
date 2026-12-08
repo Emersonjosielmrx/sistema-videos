@@ -1,0 +1,453 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Propostas · Painel</title><meta name="robots" content="noindex"><meta name="theme-color" content="#050507">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>__CSS__
+.st-rascunho{--c:var(--mu)}.st-gerando{--c:var(--info)}.st-pronta{--c:var(--pri)}.st-enviada{--c:var(--info)}.st-vista{--c:var(--av)}.st-aceita{--c:var(--ok)}.st-recusada{--c:var(--er)}.st-erro{--c:var(--er)}
+.prop-l{display:flex;gap:14px;align-items:center;padding:14px 16px;border-bottom:1px solid var(--borda);cursor:pointer;transition:background .12s}
+.prop-l:hover{background:var(--card2)}.prop-l:last-child{border-bottom:0}
+.prop-l .capa{width:46px;height:64px;border-radius:8px;background:var(--card3);flex:none;overflow:hidden;display:grid;place-items:center;font-size:20px;border:1px solid var(--borda)}
+.prop-l .capa img{width:100%;height:100%;object-fit:cover}
+.prop-l .in{flex:1;min-width:0}.prop-l .t{font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.prop-l .s{font-size:12.5px;color:var(--mu);margin-top:2px}
+.prop-l .v{text-align:right;font-weight:800;white-space:nowrap}.prop-l .v small{display:block;font-weight:600;color:var(--mu);font-size:12px}
+.cat-sv{margin:18px 0 8px;font-size:11.5px;text-transform:uppercase;letter-spacing:.1em;color:var(--mu);font-weight:800}
+.sv{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border:1px solid var(--borda);border-radius:14px;margin-bottom:8px;background:var(--card);transition:border-color .15s,background .15s}
+.sv.on{border-color:var(--pri);background:color-mix(in srgb,var(--pri) 7%,var(--card))}
+.sv .em{font-size:22px;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--card2);flex:none}
+.sv .in{flex:1;min-width:0}.sv .nm{font-weight:700}.sv .rs{font-size:12.5px;color:var(--mu);margin-top:2px}
+.sv .pr{text-align:right;font-size:13px;white-space:nowrap}.sv .pr b{display:block;font-size:14.5px}
+.sv .ajuste{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}.sv .ajuste input{width:110px;min-height:34px;padding:6px 9px;font-size:13px}
+.resumo-fixo{position:sticky;top:76px}
+.tot{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px dashed var(--borda)}.tot:last-child{border:0}.tot.gr{font-size:19px;font-weight:800}
+.prev{display:flex;gap:18px;align-items:flex-start;flex-wrap:wrap}.prev .capa-g{width:190px;aspect-ratio:210/297;border-radius:12px;overflow:hidden;background:var(--card3);border:1px solid var(--borda2);flex:none;box-shadow:var(--sombra);display:grid;place-items:center}
+.prev .capa-g img{width:100%;height:100%;object-fit:cover}
+.linha-t{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--borda)}.linha-t:last-child{border:0}
+.linha-t .bi{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:var(--card2);flex:none;font-size:16px}
+.cor-l{display:flex;gap:10px;align-items:center}.cor-l input[type=text]{flex:1}
+.link-box{display:flex;gap:8px;align-items:center;background:var(--card2);border:1px solid var(--borda2);border-radius:12px;padding:6px 6px 6px 12px}
+.link-box code{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:13px;color:var(--tx2)}
+.lista-ed .it{display:flex;gap:6px;margin-bottom:6px}.lista-ed .it input{flex:1}
+.logo-p{width:84px;height:84px;border-radius:16px;background:var(--card2);border:1px dashed var(--borda2);display:grid;place-items:center;overflow:hidden;flex:none}.logo-p img{width:100%;height:100%;object-fit:contain}
+</style></head><body>
+<div id="app"></div>
+<script>
+const API = location.origin + '/webhook/prp-api';
+const IMG = id => location.origin + '/webhook/prp-img?id=' + id;
+const ARQ = (p, v) => p ? location.origin + '/videos/arquivo/' + p + (v ? '?v=' + encodeURIComponent(v) : '') : '';
+const LINK = c => location.origin + '/webhook/prp-ver?c=' + c;
+__BASE__
+tema();
+const STATUS = { rascunho: '📝 Rascunho', gerando: '✨ Gerando', pronta: '📄 Pronta', enviada: '📤 Enviada', vista: '👀 Vista', aceita: '✅ Aceita', recusada: '✖️ Recusada', erro: '⚠️ Erro' };
+const SELO = { rascunho: '', gerando: 'info', pronta: 'pri', enviada: 'info', vista: 'av', aceita: 'ok', recusada: 'er', erro: 'er' };
+const TONS = { consultivo: '🤝 Consultivo (explica e passa confiança)', direto: '🎯 Direto (curto e objetivo)', premium: '💎 Premium (sofisticado)', amigavel: '😊 Amigável (leve e próximo)' };
+const EVENTO = { cadastro: ['🎉', 'Conta criada'], criou: ['📝', 'Proposta criada'], editou: ['✏️', 'Proposta editada'], abriu: ['👀', 'Cliente abriu'], aceitou: ['✅', 'Cliente aceitou'],
+  recusou: ['✖️', 'Cliente recusou'], simulacao: ['🧮', 'Simulação no site'], pdf: ['📄', 'PDF pronto'], erro: ['⚠️', 'Falhou'], status: ['🔁', 'Status mudou'] };
+let EU = null, ABA = null, TIMER = null, SERV = [], CLI = [], ULT_EV = guarda.ler('prp_ult_ev') || '';
+const params = new URLSearchParams(location.search);
+window.TOKEN = guarda.ler('prp_token');
+
+function sair(silencioso) { if (!silencioso) api('sair'); guarda.gravar('prp_token', null); window.TOKEN = ''; clearInterval(TIMER); entrar(); }
+function entrar(msg) {
+  clearInterval(TIMER);
+  telaEntrar({ titulo: 'Painel de propostas', emoji: '📄', erro: msg,
+    campos: `<label>Código da agência</label><input id="ag" value="${esc(params.get('a') || guarda.ler('prp_agencia') || '')}" placeholder="ex.: inovare-1a2b" autocapitalize="off">
+      <label>Usuário</label><input id="lg" value="${esc(params.get('u') || 'dono')}" autocapitalize="off"><label>Senha</label><input id="sn" type="password">`,
+    rodape: `Ainda não tem conta? <a href="${location.origin}/webhook/prp-criar">Crie grátis</a>`,
+    aoEntrar: async () => {
+      const j = await api('login', { agencia: $('#ag').value.trim(), login: $('#lg').value.trim(), senha: $('#sn').value });
+      if (!j.ok) return aviso(j.erro, true);
+      window.TOKEN = j.token; guarda.gravar('prp_token', j.token); guarda.gravar('prp_agencia', $('#ag').value.trim().toLowerCase()); iniciar();
+    } });
+}
+async function iniciar() {
+  if (!window.TOKEN) return entrar();
+  const j = await api('eu');
+  if (!j.ok) return entrar(j.sair ? '' : j.erro);
+  EU = j; const A = j.agencia;
+  document.documentElement.style.setProperty('--pri', A.cor3 && A.cor3 !== '#1F6F78' ? A.cor3 : '#10b981');
+  const dono = j.usuario.papel === 'dono';
+  const abas = [{ id: 'inicio', nome: 'Visão geral', icone: 'inicio' }, { id: 'nova', nome: 'Nova proposta', icone: 'mais' },
+    { id: 'propostas', nome: 'Propostas', icone: 'doc' }, { id: 'clientes', nome: 'Clientes', icone: 'pessoas' },
+    { id: 'servicos', nome: 'Automações e preços', icone: 'caixa', grupo: 'Catálogo' }, { id: 'simulador', nome: 'Simulador do cliente', icone: 'link' }];
+  if (dono) abas.push({ id: 'marca', nome: 'Marca e pagamento', icone: 'config', grupo: 'Ajustes' }, { id: 'equipe', nome: 'Equipe', icone: 'pessoas' });
+  casca({ marca: A.nome, sub: 'Propostas em PDF', logo: A.logo ? IMG(A.logo) : '', abas, usuario: j.usuario.nome, papel: dono ? 'Dono' : 'Vendedor', aoAbrir: abrir });
+  const h = location.hash.slice(1);
+  abrir(abas.some(a => a.id === h) ? h : 'inicio');
+  vigia(); setInterval(vigia, 30000);
+}
+function abrir(aba, extra) {
+  ABA = aba; clearInterval(TIMER);
+  ({ inicio: telaInicio, nova: () => telaEditor(extra), propostas: telaPropostas, clientes: telaClientes, servicos: telaServicos,
+     simulador: telaSimulador, marca: telaMarca, equipe: telaEquipe, ver: () => telaVer(extra) })[aba]();
+}
+// avisa quando chega novidade (cliente abriu, aceitou, simulação)
+async function vigia() {
+  const j = await api('inicio'); if (!j.ok) return;
+  const novos = (j.eventos || []).filter(e => ['abriu', 'aceitou', 'recusou', 'simulacao'].includes(e.acao) && e.em > ULT_EV);
+  if (novos.length && ULT_EV) { const e = novos[0]; bipe(); aviso(`${EVENTO[e.acao][0]} ${EVENTO[e.acao][1]}: ${e.titulo || e.usuario}`);
+    if (window.Notification && Notification.permission === 'granted') new Notification(EVENTO[e.acao][1], { body: e.titulo || '' }); }
+  if (j.eventos && j.eventos[0]) { ULT_EV = j.eventos[0].em; guarda.gravar('prp_ult_ev', ULT_EV); }
+  bolha('propostas', (j.kpi && j.kpi.simulacoes_semana) || 0);
+}
+async function carregaServ() { const j = await api('servicos'); SERV = j.ok ? j.servicos : []; return SERV; }
+async function carregaCli() { const j = await api('clientes'); CLI = j.ok ? j.clientes : []; return CLI; }
+
+// ═════════ VISÃO GERAL ═════════
+async function telaInicio() {
+  marcaAba('inicio', 'Visão geral', `<button class="btn pri" onclick="abrir('nova')">${ic('mais')}<span>Nova proposta</span></button>`);
+  $('#tela').innerHTML = '<div class="kpis">' + '<div class="kpi esqueleto" style="height:78px"></div>'.repeat(4) + '</div>';
+  const j = await api('inicio'); if (!j.ok) return aviso(j.erro, true);
+  const k = j.kpi || {};
+  if (window.Notification && Notification.permission === 'default') setTimeout(() => Notification.requestPermission(), 1500);
+  $('#tela').innerHTML = `<div class="kpis aparece">
+      <div class="kpi" style="--c:var(--ok)"><div class="bi">${ic('dinheiro')}</div><div><div class="r">Fechado no mês</div><div class="v">${brl0(k.valor_aceito_mes)}</div></div></div>
+      <div class="kpi" style="--c:var(--pri)"><div class="bi">${ic('zap')}</div><div><div class="r">Mensalidades ativas</div><div class="v">${brl0(k.mensal_aceito)}</div></div></div>
+      <div class="kpi" style="--c:var(--av)"><div class="bi">${ic('doc')}</div><div><div class="r">Em aberto (${k.abertas || 0})</div><div class="v">${brl0(k.em_aberto_valor)}</div></div></div>
+      <div class="kpi" style="--c:var(--info)"><div class="bi">${ic('alvo')}</div><div><div class="r">Conversão</div><div class="v">${k.conversao == null ? '—' : k.conversao + '%'}</div></div></div>
+    </div>
+    <div class="g2" style="margin-top:14px">
+      <div class="card aparece"><h3>${ic('relogio')} O que aconteceu</h3>
+        ${(j.eventos || []).length ? j.eventos.map(e => { const ev = EVENTO[e.acao] || ['•', e.acao]; return `<div class="linha-t"${e.codigo ? ` style="cursor:pointer" onclick="abrir('ver','${e.codigo}')"` : ''}><div class="bi">${ev[0]}</div><div style="flex:1;min-width:0"><b>${esc(ev[1])}</b>${e.titulo ? ` · <span class="mu">${esc(e.titulo)}</span>` : ''}<div class="pq mu">${esc(e.detalhe || '')}</div></div><span class="pq mu">${quando(e.em)}</span></div>`; }).join('')
+          : '<div class="vazio"><div class="em">🌱</div><b>Nada ainda</b>Crie a primeira proposta ou mande o link do simulador.</div>'}</div>
+      <div style="display:grid;gap:14px;align-content:start">
+        <div class="card aparece"><h3>${ic('varinha')} Comece por aqui</h3>
+          <div class="linha-t"><div class="bi">1️⃣</div><div style="flex:1">Ponha a <b>logo e as cores</b> da sua marca</div><button class="btn pq" onclick="abrir('marca')">Abrir</button></div>
+          <div class="linha-t"><div class="bi">2️⃣</div><div style="flex:1">Revise as <b>${j.servicos} automações</b> e os preços</div><button class="btn pq" onclick="abrir('servicos')">Abrir</button></div>
+          <div class="linha-t"><div class="bi">3️⃣</div><div style="flex:1">Faça uma <b>proposta</b> com a IA</div><button class="btn pq pri" onclick="abrir('nova')">Criar</button></div>
+          <div class="linha-t"><div class="bi">4️⃣</div><div style="flex:1">Divulgue o <b>simulador</b> para os clientes montarem sozinhos</div><button class="btn pq" onclick="abrir('simulador')">Abrir</button></div></div>
+        <div class="card aparece"><h3>${ic('link')} Seu simulador público</h3><div class="sub">${k.simulacoes_semana || 0} simulações nos últimos 7 dias</div>
+          <div class="link-box"><code>${esc(location.origin + '/webhook/prp-simular?a=' + EU.agencia.slug)}</code><button class="btn pq" onclick="copiar('${location.origin}/webhook/prp-simular?a=${EU.agencia.slug}')">${ic('copiar')}</button></div></div>
+      </div></div>`;
+}
+
+// ═════════ LISTA DE PROPOSTAS ═════════
+let FILTRO = '';
+async function telaPropostas() {
+  marcaAba('propostas', 'Propostas', `<button class="btn pri" onclick="abrir('nova')">${ic('mais')}<span>Nova</span></button>`);
+  $('#tela').innerHTML = `<div class="linha" style="margin-bottom:14px"><div class="seg" id="filtro">${[['', 'Todas'], ['pronta', 'Prontas'], ['enviada', 'Enviadas'], ['vista', 'Vistas'], ['aceita', 'Aceitas'], ['recusada', 'Recusadas'], ['rascunho', 'Rascunhos']]
+      .map(([v, n]) => `<button data-f="${v}" class="${FILTRO === v ? 'on' : ''}">${n}</button>`).join('')}</div><div class="esp"></div>
+      <input id="busca" placeholder="Buscar cliente ou título…" style="max-width:280px"></div><div class="tabela" id="lista"><div class="vazio"><span class="girando"></span></div></div>`;
+  $$('#filtro button').forEach(b => b.onclick = () => { FILTRO = b.dataset.f; telaPropostas(); });
+  const j = await api('propostas', { status: FILTRO }); if (!j.ok) return aviso(j.erro, true);
+  const desenha = () => {
+    const q = $('#busca').value.toLowerCase().trim();
+    const l = j.propostas.filter(p => !q || [p.titulo, p.cliente, p.empresa].join(' ').toLowerCase().includes(q));
+    $('#lista').innerHTML = l.length ? l.map(p => `<div class="prop-l" onclick="abrir('ver','${p.codigo}')">
+        <div class="capa">${p.capa ? `<img src="${ARQ(p.capa)}" loading="lazy">` : (p.origem === 'simulador' ? '🧮' : '📄')}</div>
+        <div class="in"><div class="t">${esc(p.titulo || 'Sem título')}</div>
+          <div class="s">${esc(p.empresa || p.cliente || 'Sem cliente')} · ${p.n_itens} automaç${p.n_itens === 1 ? 'ão' : 'ões'} · ${quando(p.criado_em)}${p.origem === 'simulador' ? ' · <span class="selo info">simulador</span>' : ''}${p.vistas ? ` · 👀 ${p.vistas}×` : ''}</div></div>
+        <div class="v">${brl(p.total_implantacao)}${Number(p.total_mensal) ? `<small>+ ${brl(p.total_mensal)}/mês</small>` : ''}<div style="margin-top:4px"><span class="selo ${SELO[p.status]}">${STATUS[p.status] || p.status}</span></div></div></div>`).join('')
+      : `<div class="vazio"><div class="em">📭</div><b>Nenhuma proposta aqui</b><button class="btn pri" style="margin-top:10px" onclick="abrir('nova')">Criar proposta</button></div>`;
+  };
+  $('#busca').oninput = desenha; desenha();
+}
+
+// ═════════ EDITOR (nova ou editar) ═════════
+async function telaEditor(codigo) {
+  marcaAba('nova', codigo ? 'Editar proposta' : 'Nova proposta');
+  $('#tela').innerHTML = '<div class="vazio"><span class="girando"></span></div>';
+  const [_, __, ex] = await Promise.all([carregaServ(), carregaCli(), codigo ? api('proposta_ver', { codigo }) : null]);
+  const P = ex && ex.ok ? ex.proposta : null;
+  const sel = {}; (P ? P.itens : []).forEach(i => { sel[i.servico_id] = { qtd: i.qtd || 1, implantacao: i.implantacao, mensal: i.mensal }; });
+  const dono = EU.usuario.papel === 'dono';
+  const cats = [...new Set(SERV.map(s => s.categoria))];
+  $('#tela').innerHTML = `<div class="g2" style="grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:start">
+    <div>
+      <div class="card aparece"><h3>${ic('pessoas')} Para quem é</h3>
+        <div class="linha"><div class="cr"><select id="cli"><option value="">— escolha o cliente —</option>${CLI.map(c => `<option value="${c.id}" ${P && P.cliente_id === c.id ? 'selected' : ''}>${esc(c.nome)}${c.empresa ? ' · ' + esc(c.empresa) : ''}</option>`).join('')}</select></div>
+          <button class="btn" id="novo-cli">${ic('mais')} Novo cliente</button></div>
+        <label>O que o cliente precisa / a dor dele</label>
+        <textarea id="dor" placeholder="ex.: Padaria com muito pedido no WhatsApp, perde encomendas, Instagram parado. Quer vender mais no Natal.">${esc(P ? P.dor : '')}</textarea>
+        <div class="dica">Quanto mais detalhe, mais personalizado a IA escreve (ramo, cidade, problema, objetivo).</div>
+        <div class="linha" style="margin-top:4px"><div class="cr"><label>Tom do texto</label><select id="tom">${Object.entries(TONS).map(([v, n]) => `<option value="${v}" ${P && P.tom === v ? 'selected' : ''}>${n}</option>`).join('')}</select></div>
+          <div class="cr"><label>Título (opcional)</label><input id="titulo" maxlength="120" value="${esc(P ? P.titulo : '')}" placeholder="a IA cria se deixar vazio"></div></div>
+      </div>
+      <div class="secao"><h2>Automações</h2><input id="busca-sv" placeholder="Buscar…" style="max-width:220px"></div>
+      <div id="servs">${cats.map(c => `<div class="cat-sv" data-cat="${esc(c)}">${esc(c)}</div>` + SERV.filter(s => s.categoria === c).map(s => `
+        <div class="sv ${sel[s.id] ? 'on' : ''}" data-id="${s.id}" data-busca="${esc((s.nome + ' ' + s.resumo + ' ' + c).toLowerCase())}">
+          <label class="chave" style="margin-top:8px"><input type="checkbox" ${sel[s.id] ? 'checked' : ''}><span></span></label>
+          <div class="em">${esc(s.icone)}</div>
+          <div class="in"><div class="nm">${esc(s.nome)}</div><div class="rs">${esc(s.resumo)}</div>
+            <div class="ajuste" ${sel[s.id] ? '' : 'hidden'}><input type="number" min="1" max="20" value="${sel[s.id] ? sel[s.id].qtd : 1}" data-k="qtd" title="Quantidade" style="width:70px">
+              ${dono ? `<input inputmode="decimal" data-k="implantacao" value="${sel[s.id] ? sel[s.id].implantacao : s.implantacao}" title="Implantação (R$)"><input inputmode="decimal" data-k="mensal" value="${sel[s.id] ? sel[s.id].mensal : s.mensal}" title="Mensal (R$)">` : ''}</div></div>
+          <div class="pr">${Number(s.implantacao) ? `<b>${brl(s.implantacao)}</b>` : '<b>—</b>'}${Number(s.mensal) ? `<span class="mu">+ ${brl(s.mensal)}/mês</span>` : ''}</div></div>`).join('')).join('')}
+        ${SERV.length ? '' : `<div class="vazio"><div class="em">📦</div><b>Seu catálogo está vazio</b><button class="btn pri" style="margin-top:8px" onclick="abrir('servicos')">Cadastrar automações</button></div>`}</div>
+    </div>
+    <div class="resumo-fixo"><div class="card aparece"><h3>${ic('dinheiro')} Resumo</h3><div id="resumo"></div>
+      <div class="linha" style="margin-top:12px"><div class="cr"><label>Desconto (%)</label><input id="desc" inputmode="decimal" value="${P ? Number(P.desconto_pct) : 0}"></div>
+        <div class="cr"><label>Validade (dias)</label><input id="val" inputmode="numeric" value="${EU.agencia.validade_dias}"></div></div>
+      ${dono ? '' : '<div class="dica">Vendedor pode dar até 10% de desconto.</div>'}
+      <button class="btn pri gr bl" style="margin-top:16px" id="gerar">${ic('varinha')} Gerar texto com IA + PDF</button>
+      <button class="btn bl" style="margin-top:8px" id="rascunho">Salvar rascunho</button>
+      <p class="dica" style="text-align:center;margin-top:10px">A IA escreve em ~30 s e o PDF sai logo depois. Você pode editar o texto antes de mandar.</p></div></div></div>`;
+  const filtra = () => { const q = $('#busca-sv').value.toLowerCase().trim(); $$('.sv').forEach(e => e.hidden = q && !e.dataset.busca.includes(q));
+    $$('.cat-sv').forEach(c => c.hidden = !$$(`.sv[data-id]`).some(e => !e.hidden && SERV.find(s => s.id == e.dataset.id).categoria === c.dataset.cat)); };
+  $('#busca-sv').oninput = filtra;
+  const itensSel = () => $$('.sv').filter(e => $('input[type=checkbox]', e).checked).map(e => { const o = { servico_id: +e.dataset.id, qtd: +($('[data-k=qtd]', e).value || 1) };
+    if (dono) { o.implantacao = numIn($('[data-k=implantacao]', e).value); o.mensal = numIn($('[data-k=mensal]', e).value); } return o; });
+  const resumo = () => {
+    const it = itensSel(); let imp = 0, men = 0, prz = 0;
+    it.forEach(x => { const s = SERV.find(z => z.id === x.servico_id); imp += (dono ? x.implantacao : +s.implantacao) * x.qtd; men += (dono ? x.mensal : +s.mensal) * x.qtd; prz = Math.max(prz, s.prazo_dias); });
+    const d = Math.min(Math.max(numIn($('#desc').value), 0), dono ? 90 : 10), fim = imp * (1 - d / 100);
+    $('#resumo').innerHTML = it.length ? `<div class="tot"><span class="mu">${it.length} automaç${it.length === 1 ? 'ão' : 'ões'}</span><span>${brl(imp)}</span></div>
+      ${d ? `<div class="tot"><span class="mu">Desconto ${d}%</span><span>− ${brl(imp - fim)}</span></div>` : ''}
+      <div class="tot gr"><span>Implantação</span><span>${brl(fim)}</span></div>${men ? `<div class="tot"><span>Mensalidade</span><b>${brl(men)}/mês</b></div>` : ''}
+      <div class="tot"><span class="mu">Prazo estimado</span><span>${prz + (it.length > 3 ? 7 : 0)} dias</span></div>`
+      : '<div class="vazio" style="padding:20px"><div class="em">👈</div>Ligue as automações que o cliente quer</div>';
+  };
+  $$('.sv').forEach(e => { const cb = $('input[type=checkbox]', e);
+    cb.onchange = () => { e.classList.toggle('on', cb.checked); $('.ajuste', e).hidden = !cb.checked; resumo(); };
+    $$('.ajuste input', e).forEach(i => i.oninput = resumo); });
+  $('#desc').oninput = resumo; resumo();
+  $('#novo-cli').onclick = () => editaCliente(null, async id => { await carregaCli(); $('#cli').innerHTML = '<option value="">— escolha o cliente —</option>' + CLI.map(c => `<option value="${c.id}">${esc(c.nome)}${c.empresa ? ' · ' + esc(c.empresa) : ''}</option>`).join(''); $('#cli').value = id; });
+  const salva = gerar => async () => {
+    if (gerar && !$('#cli').value) return aviso('Escolha ou cadastre o cliente.', true);
+    const j = await api('proposta_salvar', { codigo: codigo || '', cliente_id: $('#cli').value, dor: $('#dor').value, tom: $('#tom').value, titulo: $('#titulo').value,
+      itens: itensSel(), desconto_pct: numIn($('#desc').value), validade_dias: numIn($('#val').value), gerar });
+    if (!j.ok) return aviso(j.erro, true);
+    aviso(gerar ? '✨ A IA está escrevendo a proposta…' : 'Rascunho salvo.'); abrir('ver', j.codigo);
+  };
+  $('#gerar').onclick = () => ocupado($('#gerar'), salva(true));
+  $('#rascunho').onclick = () => ocupado($('#rascunho'), salva(false));
+}
+
+// ═════════ VER UMA PROPOSTA ═════════
+async function telaVer(codigo) {
+  marcaAba('propostas', 'Proposta');
+  const j = await api('proposta_ver', { codigo }); if (!j.ok) { aviso(j.erro, true); return abrir('propostas'); }
+  const P = j.proposta, C = P.cliente, gerando = P.status === 'gerando';
+  const link = LINK(P.codigo), zap = String(P.cliente_zap || '').replace(/\D/g, '');
+  const msg = `Olá${C.nome ? ', ' + C.nome.split(' ')[0] : ''}! Preparei a sua proposta${P.titulo ? ' "' + P.titulo + '"' : ''}. Você pode ver, baixar o PDF e aceitar por aqui: ${link}`;
+  $('#titulo').textContent = P.titulo || 'Proposta';
+  $('#acoes-topo').innerHTML = `<button class="btn" onclick="abrir('propostas')">Voltar</button>`;
+  $('#tela').innerHTML = `<div class="g2" style="grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);align-items:start">
+    <div style="display:grid;gap:14px">
+      <div class="card aparece"><div class="prev">
+        <div class="capa-g">${P.capa && !gerando ? `<img src="${ARQ(P.capa)}">` : gerando ? '<span class="girando"></span>' : '<span style="font-size:40px">📄</span>'}</div>
+        <div style="flex:1;min-width:220px"><span class="selo ${SELO[P.status]}">${STATUS[P.status]}</span>${P.origem === 'simulador' ? ' <span class="selo info">veio do simulador</span>' : ''}
+          <h3 style="font-size:19px;margin-top:10px">${esc(P.titulo || 'Sem título')}</h3>
+          <div class="mu">${esc(C.nome || '')}${C.empresa ? ' · ' + esc(C.empresa) : ''}</div>
+          <div style="margin:12px 0;font-size:22px;font-weight:800">${brl(P.total_implantacao)} ${Number(P.total_mensal) ? `<span class="mu" style="font-size:14px;font-weight:600">+ ${brl(P.total_mensal)}/mês</span>` : ''}</div>
+          <div class="pq mu">${P.itens.length} automações · prazo ${P.prazo_dias} dias · válida até ${dataBR(P.validade)}${P.paginas ? ' · ' + P.paginas + ' páginas' : ''}</div>
+          ${gerando ? `<div class="nota" style="margin-top:12px"><span class="girando" style="width:14px;height:14px;vertical-align:-2px"></span> A IA está escrevendo e o PDF está sendo montado. Esta tela atualiza sozinha.</div>` : ''}
+          ${P.status === 'erro' ? `<div class="alerta">Não deu certo desta vez. Tente "Gerar de novo".</div>` : ''}
+          <div class="linha" style="margin-top:14px">
+            ${P.pdf ? `<a class="btn pri" href="${ARQ(P.pdf)}" target="_blank">${ic('baixar')} Baixar PDF</a>` : P.texto && !gerando && P.status !== 'erro' ? '<span class="selo info"><span class="girando" style="width:12px;height:12px"></span> montando o PDF…</span>' : ''}
+            ${P.texto ? `<a class="btn" href="${link}&v=0" target="_blank">${ic('olho')} Página do cliente</a>` : ''}</div></div></div></div>
+      ${P.texto ? `<div class="card aparece"><h3>${ic('mensagem')} Enviar para o cliente</h3>
+        <div class="link-box"><code>${esc(link)}</code><button class="btn pq" onclick="copiar('${link}','Link copiado!')">${ic('copiar')}</button></div>
+        <div class="linha" style="margin-top:10px"><a class="btn ok" target="_blank" id="zap" href="https://wa.me/${zap ? (zap.length <= 11 ? '55' + zap : zap) : ''}?text=${encodeURIComponent(msg)}">${ic('whats')} Mandar no WhatsApp</a>
+          <button class="btn" onclick="copiar(${esc(JSON.stringify(msg))},'Mensagem copiada!')">${ic('copiar')} Copiar mensagem</button></div>
+        <div class="dica">Quando o cliente abrir o link, você recebe aviso aqui no painel.</div></div>` : ''}
+      <div class="card aparece"><h3>${ic('caixa')} Automações</h3><div class="tabela" style="border:0"><table><thead><tr><th>Automação</th><th class="dir">Implantação</th><th class="dir">Mensal</th></tr></thead><tbody>
+        ${P.itens.map(i => `<tr><td>${esc(i.icone)} ${esc(i.nome)}${i.qtd > 1 ? ' × ' + i.qtd : ''}</td><td class="dir num">${brl(i.implantacao * (i.qtd || 1))}</td><td class="dir num">${Number(i.mensal) ? brl(i.mensal * (i.qtd || 1)) : '—'}</td></tr>`).join('')}
+        </tbody></table></div></div>
+    </div>
+    <div style="display:grid;gap:14px">
+      <div class="card aparece"><h3>${ic('config')} Ações</h3><div style="display:grid;gap:8px">
+        ${P.aceita_em ? '' : `<button class="btn" onclick="abrir('nova','${P.codigo}')">${ic('lapis')} Editar automações e valores</button>`}
+        ${P.texto && !P.aceita_em ? `<button class="btn" id="ed-texto">${ic('doc')} Editar o texto da IA</button><button class="btn" id="refaz-pdf">${ic('baixar')} Refazer só o PDF</button>` : ''}
+        ${!P.aceita_em ? `<button class="btn" id="regera">${ic('varinha')} Gerar de novo com IA</button>` : ''}
+        <button class="btn" id="duplica">${ic('copiar')} Duplicar</button>
+        ${P.status === 'pronta' ? `<button class="btn" id="m-env">${ic('ok')} Marcar como enviada</button>` : ''}
+        ${!P.aceita_em ? `<button class="btn" id="m-ac">${ic('estrela')} Marcar como aceita</button>` : ''}
+        <button class="btn er" id="exclui">${ic('lixo')} Excluir</button></div></div>
+      ${P.aceita_em ? `<div class="card aparece" style="border-color:var(--ok)"><h3>✅ Aceita em ${horaBR(P.aceita_em)}</h3>
+        <div class="pq">Por: <b>${esc((P.aceite || {}).nome || '')}</b>${(P.aceite || {}).documento ? ' · ' + esc(P.aceite.documento) : ''}${(P.aceite || {}).pagamento ? '<br>Pagamento escolhido: <b>' + esc(P.aceite.pagamento) + '</b>' : ''}</div></div>` : ''}
+      ${P.motivo_recusa ? `<div class="card aparece" style="border-color:var(--er)"><h3>✖️ Motivo da recusa</h3><div class="pq">${esc(P.motivo_recusa)}</div></div>` : ''}
+      ${P.dor ? `<div class="card aparece"><h3>${ic('alvo')} Necessidade do cliente</h3><div class="pq" style="white-space:pre-wrap">${esc(P.dor)}</div></div>` : ''}
+      <div class="card aparece"><h3>${ic('relogio')} Histórico</h3>${j.eventos.map(e => { const ev = EVENTO[e.acao] || ['•', e.acao]; return `<div class="linha-t"><div class="bi">${ev[0]}</div><div style="flex:1"><b>${ev[1]}</b><div class="pq mu">${esc(e.detalhe)}</div></div><span class="pq mu">${horaBR(e.em)}</span></div>`; }).join('') || '<div class="mu pq">—</div>'}</div>
+    </div></div>`;
+  const re = () => telaVer(codigo);
+  if ($('#ed-texto')) $('#ed-texto').onclick = () => editaTexto(P, re);
+  if ($('#refaz-pdf')) $('#refaz-pdf').onclick = e => ocupado(e.target, async () => { if (await chama('proposta_pdf', { codigo }, 'Montando o PDF…')) setTimeout(re, 600); });
+  if ($('#regera')) $('#regera').onclick = async () => { if (!await confirma('Gerar o texto de novo com a IA? O texto atual será trocado.', 'Gerar de novo')) return;
+    const j2 = await chama('proposta_salvar', { codigo, cliente_id: P.cliente_id || '', dor: P.dor, tom: P.tom, titulo: '', itens: P.itens, desconto_pct: P.desconto_pct, gerar: true }, '✨ Gerando…'); if (j2) re(); };
+  $('#duplica').onclick = async () => { const j2 = await chama('proposta_duplicar', { codigo }, 'Cópia criada.'); if (j2) abrir('ver', j2.codigo); };
+  if ($('#m-env')) $('#m-env').onclick = async () => { if (await chama('proposta_status', { codigo, status: 'enviada' }, 'Marcada como enviada.')) re(); };
+  if ($('#m-ac')) $('#m-ac').onclick = async () => { if (!await confirma('Marcar como aceita (o cliente fechou por fora)?')) return; if (await chama('proposta_status', { codigo, status: 'aceita' }, 'Parabéns! 🎉')) re(); };
+  $('#exclui').onclick = async () => { if (!await confirma('Excluir esta proposta de vez?', 'Excluir')) return; if (await chama('proposta_excluir', { codigo }, 'Excluída.')) abrir('propostas'); };
+  // enquanto gera, confere a cada 4 s
+  if (gerando || (P.texto && !P.pdf && P.status !== 'erro')) { const ini = Date.now(); TIMER = setInterval(async () => {
+    if (Date.now() - ini > 240000) { clearInterval(TIMER); return aviso('Está demorando mais que o normal. Atualize a página em instantes.', true); }
+    const s = await api('pub_status', { codigo }); if (s.ok && (s.status !== 'gerando' && s.pdf || s.status === 'erro')) { clearInterval(TIMER); if (s.status !== 'erro') { bipe(); aviso('📄 Proposta pronta!'); } re(); } }, 4000); }
+}
+// editor do texto que a IA escreveu
+function editaTexto(P, depois) {
+  const T = JSON.parse(JSON.stringify(P.texto || {}));
+  const lista = (id, v) => `<div class="lista-ed" id="${id}">${(v || []).map(x => `<div class="it"><input value="${esc(x)}"><button class="btn ic er" type="button" onclick="this.parentNode.remove()">${ic('x')}</button></div>`).join('')}</div>
+    <button class="btn pq" type="button" onclick="const d=document.createElement('div');d.className='it';d.innerHTML='<input><button class=&quot;btn ic er&quot; type=&quot;button&quot; onclick=&quot;this.parentNode.remove()&quot;>✕</button>';document.getElementById('${id}').appendChild(d)">+ linha</button>`;
+  const itens = P.itens.map(i => { const x = (T.itens || []).find(z => String(z.servico_id) === String(i.servico_id)) || {};
+    return `<div class="card" style="padding:12px;margin-top:8px" data-sv="${i.servico_id}"><b>${esc(i.icone)} ${esc(i.nome)}</b><label>Como ajuda o cliente</label><textarea data-k="como">${esc(x.como || '')}</textarea><label>Benefício em 1 frase</label><input data-k="beneficio" value="${esc(x.beneficio || '')}"></div>`; }).join('');
+  const m = modal(`<h3>✏️ Editar o texto da proposta</h3><p class="mu pq">Use *palavra* no título para deixar dourado e **trecho** nos textos para destacar.</p>
+    <label>Título da capa</label><input id="t-titulo" value="${esc(T.titulo || '')}"><label>Subtítulo</label><textarea id="t-sub">${esc(T.subtitulo || '')}</textarea>
+    <label>Título do objetivo</label><input id="t-objt" value="${esc(T.objetivo_titulo || '')}"><label>Texto do objetivo</label><textarea id="t-obj">${esc(T.objetivo_texto || '')}</textarea>
+    <div class="g2"><div><label>Hoje (como está)</label>${lista('t-hoje', T.hoje)}</div><div><label>Com a automação</label>${lista('t-depois', T.depois)}</div></div>
+    <label>Compromisso</label><textarea id="t-comp">${esc(T.compromisso || '')}</textarea>
+    <label>Cada automação</label>${itens}
+    <label>O que precisamos do cliente</label>${lista('t-prec', T.precisamos)}
+    <label>Resumo final</label><textarea id="t-res">${esc(T.resumo || '')}</textarea><label>Frase de fechamento</label><input id="t-fim" value="${esc(T.fechamento || '')}">
+    <div class="acoes"><button class="btn" data-fechar>Cancelar</button><button class="btn pri" id="t-salvar">Salvar e refazer o PDF</button></div>`, null, true);
+  const vals = id => $$(`#${id} input`, m).map(i => i.value.trim()).filter(Boolean);
+  $('#t-salvar', m).onclick = e => ocupado(e.target, async () => {
+    Object.assign(T, { titulo: $('#t-titulo', m).value, subtitulo: $('#t-sub', m).value, objetivo_titulo: $('#t-objt', m).value, objetivo_texto: $('#t-obj', m).value,
+      hoje: vals('t-hoje'), depois: vals('t-depois'), compromisso: $('#t-comp', m).value, precisamos: vals('t-prec'), resumo: $('#t-res', m).value, fechamento: $('#t-fim', m).value,
+      itens: $$('[data-sv]', m).map(c => ({ servico_id: +c.dataset.sv, como: $('[data-k=como]', c).value, beneficio: $('[data-k=beneficio]', c).value })) });
+    if (!await chama('proposta_texto', { codigo: P.codigo, texto: T })) return;
+    await chama('proposta_pdf', { codigo: P.codigo }, 'Texto salvo. Montando o PDF…'); m.fechar(); setTimeout(depois, 600);
+  });
+}
+
+// ═════════ CLIENTES ═════════
+async function telaClientes() {
+  marcaAba('clientes', 'Clientes', `<button class="btn pri" id="novo">${ic('mais')}<span>Novo cliente</span></button>`);
+  $('#novo').onclick = () => editaCliente(null, telaClientes);
+  $('#tela').innerHTML = '<div class="vazio"><span class="girando"></span></div>';
+  await carregaCli();
+  $('#tela').innerHTML = CLI.length ? `<input id="busca" placeholder="Buscar…" style="max-width:320px;margin-bottom:12px"><div class="tabela"><table><thead><tr><th>Cliente</th><th>Contato</th><th>Origem</th><th>Propostas</th><th></th></tr></thead><tbody id="tb"></tbody></table></div>`
+    : '<div class="vazio"><div class="em">👥</div><b>Nenhum cliente ainda</b>Cadastre aqui ou deixe o simulador trazer os clientes até você.</div>';
+  const desenha = () => { const q = ($('#busca') || {}).value || '';
+    $('#tb').innerHTML = CLI.filter(c => !q || (c.nome + c.empresa + c.whatsapp).toLowerCase().includes(q.toLowerCase())).map(c => `<tr>
+      <td><b>${esc(c.nome)}</b><div class="pq mu">${esc(c.empresa || '')}${c.segmento ? ' · ' + esc(c.segmento) : ''}</div></td>
+      <td class="pq">${c.whatsapp ? `<a href="https://wa.me/${c.whatsapp.length <= 11 ? '55' + c.whatsapp : c.whatsapp}" target="_blank">📱 ${esc(c.whatsapp)}</a>` : ''}${c.email ? '<br>' + esc(c.email) : ''}</td>
+      <td>${c.origem === 'simulador' ? '<span class="selo info">simulador</span>' : '<span class="selo">painel</span>'}</td>
+      <td>${c.propostas}${c.fechou ? ' <span class="selo ok">fechou</span>' : ''}</td>
+      <td class="dir"><button class="btn pq" data-ed="${c.id}">${ic('lapis')}</button> <button class="btn pq pri" data-pr="${c.id}">Proposta</button></td></tr>`).join('');
+    $$('[data-ed]').forEach(b => b.onclick = () => editaCliente(CLI.find(c => c.id == b.dataset.ed), telaClientes));
+    $$('[data-pr]').forEach(b => b.onclick = async () => { await abrir('nova'); setTimeout(() => { if ($('#cli')) $('#cli').value = b.dataset.pr; }, 400); }); };
+  if (CLI.length) { $('#busca').oninput = desenha; desenha(); }
+}
+function editaCliente(c, depois) {
+  c = c || {};
+  const m = modal(`<h3>${c.id ? 'Editar cliente' : 'Novo cliente'}</h3>
+    <div class="g2"><div><label>Nome *</label><input id="c-nome" value="${esc(c.nome || '')}"></div><div><label>Empresa</label><input id="c-emp" value="${esc(c.empresa || '')}"></div>
+    <div><label>Ramo / segmento</label><input id="c-seg" value="${esc(c.segmento || '')}" placeholder="ex.: padaria, clínica, loja de roupas"></div><div><label>Cidade</label><input id="c-cid" value="${esc(c.cidade || '')}"></div>
+    <div><label>WhatsApp</label><input id="c-zap" inputmode="tel" value="${esc(c.whatsapp || '')}"></div><div><label>E-mail</label><input id="c-mail" value="${esc(c.email || '')}"></div>
+    <div><label>Instagram</label><input id="c-ig" value="${esc(c.instagram || '')}"></div></div>
+    <label>Anotações</label><textarea id="c-obs">${esc(c.obs || '')}</textarea>
+    <div class="acoes"><button class="btn" data-fechar>Cancelar</button><button class="btn pri" id="c-ok">Salvar</button></div>`);
+  $('#c-ok', m).onclick = e => ocupado(e.target, async () => {
+    const j = await chama('cliente_salvar', { id: c.id || '', nome: $('#c-nome', m).value, empresa: $('#c-emp', m).value, segmento: $('#c-seg', m).value, cidade: $('#c-cid', m).value,
+      whatsapp: $('#c-zap', m).value, email: $('#c-mail', m).value, instagram: $('#c-ig', m).value, obs: $('#c-obs', m).value }, 'Cliente salvo.');
+    if (j) { m.fechar(); depois(j.id); } });
+}
+
+// ═════════ AUTOMAÇÕES (catálogo) ═════════
+async function telaServicos() {
+  const dono = EU.usuario.papel === 'dono';
+  marcaAba('servicos', 'Automações e preços', dono ? `<button class="btn pri" id="novo">${ic('mais')}<span>Nova automação</span></button>` : '');
+  if (dono) $('#novo').onclick = () => editaServico(null);
+  await carregaServ();
+  const cats = [...new Set(SERV.map(s => s.categoria))];
+  $('#tela').innerHTML = SERV.length ? `<p class="mu" style="margin-bottom:6px">Estes são os serviços que aparecem para montar as propostas${dono ? ' (e no simulador, se marcado). Clique para editar.' : '.'}</p>` +
+    cats.map(c => `<div class="cat-sv">${esc(c)}</div><div class="gauto">` + SERV.filter(s => s.categoria === c).map(s => `<div class="card aparece" style="cursor:${dono ? 'pointer' : 'default'};padding:16px" data-id="${s.id}">
+      <div class="linha" style="align-items:flex-start"><div style="font-size:26px">${esc(s.icone)}</div><div class="cr"><b>${esc(s.nome)}</b><div class="pq mu">${esc(s.resumo)}</div></div></div>
+      <div class="linha" style="margin-top:12px"><span class="selo pri">${Number(s.implantacao) ? brl(s.implantacao) : 'sem implantação'}</span>${Number(s.mensal) ? `<span class="selo">${brl(s.mensal)}/mês</span>` : ''}<span class="selo">${s.prazo_dias} dias</span>${s.no_simulador ? '<span class="selo info">no simulador</span>' : ''}</div></div>`).join('') + '</div>').join('')
+    : `<div class="vazio"><div class="em">📦</div><b>Nenhuma automação</b>${dono ? '<button class="btn pri" style="margin-top:10px" id="exemplo">Carregar as 20 de exemplo</button>' : ''}</div>`;
+  if (dono) { $$('[data-id]').forEach(e => e.onclick = () => editaServico(SERV.find(s => s.id == e.dataset.id)));
+    if ($('#exemplo')) $('#exemplo').onclick = async () => { if (await chama('catalogo_exemplo', {}, 'Catálogo carregado.')) telaServicos(); }; }
+}
+function editaServico(s) {
+  s = s || { icone: '⚙️', categoria: '', entregaveis: [], implantacao: 0, mensal: 0, prazo_dias: 7, no_simulador: true };
+  const cats = [...new Set(SERV.map(x => x.categoria))];
+  const m = modal(`<h3>${s.id ? 'Editar automação' : 'Nova automação'}</h3>
+    <div class="linha"><div style="width:84px"><label>Ícone</label><input id="s-ic" value="${esc(s.icone)}" maxlength="4" style="text-align:center;font-size:20px"></div>
+      <div class="cr"><label>Nome *</label><input id="s-nome" value="${esc(s.nome || '')}"></div></div>
+    <label>Categoria</label><input id="s-cat" list="cats" value="${esc(s.categoria)}"><datalist id="cats">${cats.map(c => `<option value="${esc(c)}">`).join('')}</datalist>
+    <label>Resumo (aparece na proposta e no simulador)</label><textarea id="s-res">${esc(s.resumo || '')}</textarea>
+    <label>Entregáveis (um por linha)</label><textarea id="s-ent">${esc((s.entregaveis || []).join('\n'))}</textarea>
+    <div class="g3"><div><label>Implantação (R$)</label><input id="s-imp" inputmode="decimal" value="${s.implantacao}"></div><div><label>Mensal (R$)</label><input id="s-men" inputmode="decimal" value="${s.mensal}"></div>
+      <div><label>Prazo (dias)</label><input id="s-prz" inputmode="numeric" value="${s.prazo_dias}"></div></div>
+    <label style="display:flex;gap:10px;align-items:center;margin-top:14px"><span class="chave"><input type="checkbox" id="s-sim" ${s.no_simulador ? 'checked' : ''}><span></span></span> Mostrar no simulador público</label>
+    <div class="acoes">${s.id ? '<button class="btn er" id="s-del" style="margin-right:auto">Excluir</button>' : ''}<button class="btn" data-fechar>Cancelar</button><button class="btn pri" id="s-ok">Salvar</button></div>`);
+  $('#s-ok', m).onclick = e => ocupado(e.target, async () => {
+    const j = await chama('servico_salvar', { id: s.id || '', icone: $('#s-ic', m).value, nome: $('#s-nome', m).value, categoria: $('#s-cat', m).value, resumo: $('#s-res', m).value,
+      entregaveis: $('#s-ent', m).value.split('\n').map(x => x.trim()).filter(Boolean).slice(0, 8), implantacao: numIn($('#s-imp', m).value), mensal: numIn($('#s-men', m).value),
+      prazo_dias: numIn($('#s-prz', m).value), no_simulador: $('#s-sim', m).checked }, 'Salvo.');
+    if (j) { m.fechar(); telaServicos(); } });
+  if ($('#s-del', m)) $('#s-del', m).onclick = async () => { if (!await confirma('Excluir esta automação do catálogo?', 'Excluir')) return; if (await chama('servico_excluir', { id: s.id }, 'Excluída.')) { m.fechar(); telaServicos(); } };
+}
+
+// ═════════ SIMULADOR ═════════
+async function telaSimulador() {
+  marcaAba('simulador', 'Simulador do cliente');
+  const A = EU.agencia, url = location.origin + '/webhook/prp-simular?a=' + A.slug, dono = EU.usuario.papel === 'dono';
+  await carregaServ();
+  const n = SERV.filter(s => s.no_simulador).length;
+  $('#tela').innerHTML = `<div class="g2" style="align-items:start">
+    <div class="card aparece"><h3>${ic('link')} Link para os seus clientes</h3><div class="sub">O cliente escolhe as automações, vê o preço na hora e recebe a proposta em PDF. O pedido cai aqui em Propostas.</div>
+      <div class="link-box"><code>${esc(url)}</code><button class="btn pq" onclick="copiar('${url}')">${ic('copiar')}</button></div>
+      <div class="linha" style="margin-top:12px"><a class="btn pri" href="${url}" target="_blank">${ic('olho')} Abrir o simulador</a>
+        <a class="btn" target="_blank" href="https://wa.me/?text=${encodeURIComponent('Monte a sua automação e veja o preço na hora: ' + url)}">${ic('whats')} Divulgar</a></div>
+      <div style="margin-top:18px;display:flex;justify-content:center"><img alt="QR" style="width:180px;height:180px;border-radius:14px;background:#fff;padding:10px" src="https://api.qrserver.com/v1/create-qr-code/?size=360x360&margin=0&data=${encodeURIComponent(url)}"></div>
+      <p class="dica" style="text-align:center">QR para cartão de visita, Instagram ou balcão.</p></div>
+    <div class="card aparece"><h3>${ic('config')} Como o simulador aparece</h3>
+      ${!A.simulador_ativo ? '<div class="alerta">O simulador está desligado.</div>' : ''}
+      <p class="pq mu">${n} automações aparecem no simulador. Escolha quais em <a href="#" onclick="abrir('servicos');return false">Automações e preços</a>.</p>
+      ${dono ? `<label>Título do simulador</label><input id="sm-t" value="${esc(A.simulador_titulo)}">
+        <label style="display:flex;gap:10px;align-items:center;margin-top:14px"><span class="chave"><input type="checkbox" id="sm-on" ${A.simulador_ativo ? 'checked' : ''}><span></span></span> Simulador ligado</label>
+        <button class="btn pri" style="margin-top:14px" id="sm-ok">Salvar</button>` : ''}
+      <div class="nota" style="margin-top:14px">💡 Propostas do simulador usam sempre o preço do catálogo (o cliente não consegue mudar). Você pode editar e mandar uma versão nova depois.</div></div></div>`;
+  if (dono) $('#sm-ok').onclick = e => ocupado(e.target, async () => {
+    const j = await chama('config_salvar', Object.assign({}, A, { simulador_titulo: $('#sm-t').value, simulador_ativo: $('#sm-on').checked }), 'Salvo.');
+    if (j) { const e2 = await api('eu'); EU = e2; } });
+}
+
+// ═════════ MARCA E PAGAMENTO ═════════
+async function telaMarca() {
+  marcaAba('marca', 'Marca e pagamento');
+  const A = (await api('eu')).agencia; EU.agencia = A;
+  const cor = (id, nome, v) => `<div><label>${nome}</label><div class="cor-l"><input type="color" id="${id}" value="${esc(v)}"><input type="text" id="${id}-t" value="${esc(v)}" maxlength="7"></div></div>`;
+  $('#tela').innerHTML = `<div class="g2" style="align-items:start">
+    <div class="card aparece"><h3>${ic('imagem')} Sua marca</h3>
+      <div class="linha"><div class="logo-p" id="logo-p">${A.logo ? `<img src="${IMG(A.logo)}">` : '<span class="mu">logo</span>'}</div>
+        <div class="cr"><input type="file" id="logo-f" accept="image/*" hidden><button class="btn" onclick="$('#logo-f').click()">${ic('imagem')} Trocar logo</button><div class="dica">PNG com fundo transparente fica melhor.</div></div></div>
+      <label>Nome da empresa</label><input id="m-nome" value="${esc(A.nome)}">
+      <div class="g2"><div><label>Responsável</label><input id="m-resp" value="${esc(A.responsavel)}"></div><div><label>CNPJ / CPF</label><input id="m-doc" value="${esc(A.documento)}"></div>
+        <div><label>WhatsApp</label><input id="m-zap" value="${esc(A.whatsapp)}"></div><div><label>E-mail</label><input id="m-mail" value="${esc(A.email)}"></div>
+        <div><label>Instagram</label><input id="m-ig" value="${esc(A.instagram)}"></div><div><label>Site</label><input id="m-site" value="${esc(A.site)}"></div>
+        <div><label>Cidade</label><input id="m-cid" value="${esc(A.cidade)}"></div></div>
+      <label>Sobre a empresa (a IA usa para escrever)</label><textarea id="m-sobre" placeholder="ex.: Agência de automação com IA para pequenos negócios do Pará, 3 anos, 80 clientes.">${esc(A.sobre)}</textarea>
+      <div class="secao" style="margin-top:18px"><h2 style="font-size:14px">Cores do PDF</h2></div>
+      <div class="g3">${cor('c1', 'Principal (capa)', A.cor1)}${cor('c2', 'Destaque (dourado)', A.cor2)}${cor('c3', 'Secundária', A.cor3)}</div>
+      <div class="linha" style="margin-top:10px">${[['#14324A', '#C9A227', '#1F6F78', 'Clássico'], ['#0B132B', '#10B981', '#1C2541', 'Esmeralda'], ['#2B1B3D', '#E8A0BF', '#6D3A7C', 'Rosé'], ['#1A1A1A', '#F59E0B', '#3F3F46', 'Grafite'], ['#0C2D48', '#2E8BC0', '#145DA0', 'Oceano']]
+        .map(p => `<button class="chip" data-pal="${p.slice(0, 3).join(',')}"><span style="display:inline-flex;gap:2px">${p.slice(0, 3).map(c => `<i style="width:12px;height:12px;border-radius:50%;background:${c};display:inline-block"></i>`).join('')}</span>${p[3]}</button>`).join('')}</div></div>
+    <div class="card aparece"><h3>${ic('cartao')} Pagamento e condições</h3>
+      <label>Chave Pix (aparece quando o cliente aceita)</label><input id="m-pix" value="${esc(A.pix_chave)}">
+      <div class="g3"><div><label>Desconto à vista (%)</label><input id="m-dav" inputmode="decimal" value="${A.desconto_avista}"></div><div><label>Parcelas até</label><input id="m-par" inputmode="numeric" value="${A.parcelas_max}"></div>
+        <div><label>Entrada (%)</label><input id="m-sin" inputmode="decimal" value="${A.sinal_pct}"></div></div>
+      <label>Validade padrão (dias)</label><input id="m-val" inputmode="numeric" value="${A.validade_dias}">
+      <label>Garantia</label><input id="m-gar" value="${esc(A.garantia)}">
+      <label>Outras condições (uma por linha)</label><textarea id="m-cond" placeholder="Hospedagem inclusa na mensalidade&#10;Suporte em horário comercial">${esc(A.condicoes)}</textarea>
+      <button class="btn pri gr bl" style="margin-top:18px" id="m-ok">Salvar</button></div></div>`;
+  ['c1', 'c2', 'c3'].forEach(id => { $('#' + id).oninput = () => $('#' + id + '-t').value = $('#' + id).value; $('#' + id + '-t').oninput = () => { if (/^#[0-9a-f]{6}$/i.test($('#' + id + '-t').value)) $('#' + id).value = $('#' + id + '-t').value; }; });
+  $$('[data-pal]').forEach(b => b.onclick = () => b.dataset.pal.split(',').forEach((c, i) => { $('#c' + (i + 1)).value = c; $('#c' + (i + 1) + '-t').value = c; }));
+  $('#logo-f').onchange = async e => { const f = e.target.files[0]; if (!f) return;
+    try { const png = /png|svg|webp/.test(f.type); const b64 = await reduzFoto(f, 600, 0.9, png ? 'image/png' : 'image/jpeg');
+      const j = await chama('logo_salvar', { b64, mime: png ? 'image/png' : 'image/jpeg' }, 'Logo atualizada.'); if (j) $('#logo-p').innerHTML = `<img src="${IMG(j.logo)}">`; } catch (er) { aviso(er.message, true); } };
+  $('#m-ok').onclick = e => ocupado(e.target, async () => {
+    const j = await chama('config_salvar', { nome: $('#m-nome').value, responsavel: $('#m-resp').value, documento: $('#m-doc').value, whatsapp: $('#m-zap').value, email: $('#m-mail').value,
+      instagram: $('#m-ig').value, site: $('#m-site').value, cidade: $('#m-cid').value, sobre: $('#m-sobre').value, cor1: $('#c1').value, cor2: $('#c2').value, cor3: $('#c3').value,
+      pix_chave: $('#m-pix').value, desconto_avista: numIn($('#m-dav').value), parcelas_max: numIn($('#m-par').value), sinal_pct: numIn($('#m-sin').value),
+      validade_dias: numIn($('#m-val').value), garantia: $('#m-gar').value, condicoes: $('#m-cond').value, simulador_ativo: A.simulador_ativo, simulador_titulo: A.simulador_titulo }, 'Salvo! As próximas propostas já saem assim.');
+    if (j) { EU = await api('eu'); } });
+}
+
+// ═════════ EQUIPE ═════════
+async function telaEquipe() {
+  marcaAba('equipe', 'Equipe', `<button class="btn pri" id="novo">${ic('mais')}<span>Novo usuário</span></button>`);
+  const j = await api('usuarios'); if (!j.ok) return aviso(j.erro, true);
+  const ed = u => { u = u || {}; const m = modal(`<h3>${u.id ? 'Editar' : 'Novo'} usuário</h3><div class="g2"><div><label>Nome</label><input id="u-nome" value="${esc(u.nome || '')}"></div>
+      <div><label>Usuário (login)</label><input id="u-login" value="${esc(u.login || '')}" ${u.id ? 'disabled' : ''} autocapitalize="off"></div>
+      <div><label>Papel</label><select id="u-papel"><option value="vendedor">Vendedor (faz propostas)</option><option value="dono" ${u.papel === 'dono' ? 'selected' : ''}>Dono (tudo)</option></select></div>
+      <div><label>${u.id ? 'Nova senha (opcional)' : 'Senha'}</label><input id="u-senha" type="password"></div></div>
+      ${u.id ? `<label style="display:flex;gap:10px;align-items:center;margin-top:12px"><span class="chave"><input type="checkbox" id="u-at" ${u.ativo ? 'checked' : ''}><span></span></span> Ativo</label>` : ''}
+      <div class="acoes"><button class="btn" data-fechar>Cancelar</button><button class="btn pri" id="u-ok">Salvar</button></div>`);
+    $('#u-ok', m).onclick = e => ocupado(e.target, async () => { if (await chama('usuario_salvar', { id: u.id || '', nome: $('#u-nome', m).value, login: $('#u-login', m).value.trim().toLowerCase(),
+      papel: $('#u-papel', m).value, senha: $('#u-senha', m).value, ativo: u.id ? $('#u-at', m).checked : true }, 'Salvo.')) { m.fechar(); telaEquipe(); } }); };
+  $('#novo').onclick = () => ed(null);
+  $('#tela').innerHTML = `<p class="mu" style="margin-bottom:12px">Vendedores criam e mandam propostas, mas não mudam preços do catálogo nem dão mais de 10% de desconto. Eles entram com o código <b>${esc(EU.agencia.slug)}</b>.</p>
+    <div class="tabela"><table><thead><tr><th>Nome</th><th>Login</th><th>Papel</th><th></th></tr></thead><tbody>${j.usuarios.map(u => `<tr><td><b>${esc(u.nome)}</b>${u.ativo ? '' : ' <span class="selo er">inativo</span>'}</td><td>${esc(u.login)}</td><td><span class="selo ${u.papel === 'dono' ? 'pri' : ''}">${u.papel === 'dono' ? 'Dono' : 'Vendedor'}</span></td><td class="dir">${u.login !== EU.usuario.login ? `<button class="btn pq" data-u="${u.id}">${ic('lapis')}</button>` : '<span class="pq mu">você</span>'}</td></tr>`).join('')}</tbody></table></div>`;
+  $$('[data-u]').forEach(b => b.onclick = () => ed(j.usuarios.find(u => u.id == b.dataset.u)));
+}
+iniciar();
+</script></body></html>

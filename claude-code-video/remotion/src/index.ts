@@ -1,9 +1,4 @@
 import {registerRoot} from 'remotion';
-import {Raiz} from './videos/msenergycap_20261204_182103/Video';
-import React from 'react';
+import {Raiz} from './videos/followupia_ia_20261207_214146/Video';
 
-export const Root = () => {
-  return React.createElement(Raiz, null);
-};
-
-registerRoot(Root);
+registerRoot(Raiz);

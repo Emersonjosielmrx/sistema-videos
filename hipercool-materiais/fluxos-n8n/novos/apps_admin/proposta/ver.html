@@ -1,0 +1,138 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Proposta</title><meta name="robots" content="noindex"><meta name="theme-color" content="#050507">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+<style>__CSS__
+body{padding-bottom:110px}
+.capa-h{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--c1),var(--c3));color:#fff;padding:26px 20px 40px}
+.capa-h::after{content:'';position:absolute;inset:auto -10% -60% 40%;height:120%;background:radial-gradient(closest-side,color-mix(in srgb,var(--c2) 35%,transparent),transparent);pointer-events:none}
+.capa-h .in{max-width:860px;margin:0 auto;position:relative;z-index:1}
+.capa-h .tp{display:flex;align-items:center;gap:12px}.capa-h .lg{width:46px;height:46px;border-radius:12px;background:rgba(255,255,255,.12);display:grid;place-items:center;overflow:hidden;font-weight:800}
+.capa-h .lg img{width:100%;height:100%;object-fit:contain}
+.capa-h .tag{display:inline-block;margin-top:28px;border:1px solid var(--c2);color:var(--c2);border-radius:99px;padding:5px 14px;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+.capa-h h1{font-family:'Playfair Display',serif;font-weight:600;font-size:clamp(28px,5.4vw,46px);line-height:1.1;margin-top:14px}
+.capa-h h1 em{color:var(--c2)}.capa-h p{opacity:.85;margin-top:12px;max-width:640px;font-size:16px}
+.capa-h .meta{display:flex;gap:18px;flex-wrap:wrap;margin-top:22px;font-size:13px;opacity:.85}
+.cont{max-width:860px;margin:-22px auto 0;padding:0 16px;position:relative;z-index:2;display:grid;gap:14px}
+.cont .card{padding:22px}
+.kick{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--c2);font-weight:800;margin-bottom:6px}
+.h2{font-family:'Playfair Display',serif;font-size:24px;font-weight:600;margin-bottom:10px}
+.hd{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}@media (max-width:640px){.hd{grid-template-columns:1fr}}
+.hd>div{border-radius:14px;padding:14px 16px}.hd .h{border:1px dashed var(--borda2)}.hd .d{background:color-mix(in srgb,var(--c3) 22%,var(--card));border:1px solid color-mix(in srgb,var(--c3) 50%,transparent)}
+.hd b{display:block;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:6px}.hd li{margin:4px 0 4px 16px;font-size:14px;color:var(--tx2)}
+.it{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--borda)}.it:last-child{border:0}
+.it .em{width:46px;height:46px;border-radius:14px;background:var(--card2);display:grid;place-items:center;font-size:22px;flex:none}
+.it .nm{font-weight:700}.it .tx{font-size:14px;color:var(--tx2);margin-top:4px}.it .bn{font-size:13px;color:var(--c2);margin-top:6px;font-weight:600}
+mark{background:color-mix(in srgb,var(--c2) 28%,transparent);color:inherit;padding:0 3px;border-radius:4px}
+.inv{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}@media (max-width:640px){.inv{grid-template-columns:1fr}}
+.inv>div{background:var(--card2);border-radius:14px;padding:16px}.inv b{font-size:26px;display:block;margin-top:4px}
+.forma{display:grid;gap:8px;margin-top:12px}.forma label{display:flex;gap:12px;align-items:center;border:1px solid var(--borda2);border-radius:14px;padding:12px 14px;cursor:pointer;margin:0;font-weight:600}
+.forma label:has(input:checked){border-color:var(--pri);background:color-mix(in srgb,var(--pri) 8%,var(--card))}
+.forma small{display:block;color:var(--mu);font-weight:500}
+.barra-a{position:fixed;left:0;right:0;bottom:0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);border-top:1px solid var(--borda);z-index:30}
+.barra-a .in{max-width:860px;margin:0 auto;display:flex;gap:10px;align-items:center}.barra-a .v{flex:1}.barra-a .v b{display:block;font-size:18px}.barra-a .v span{font-size:12px;color:var(--mu)}
+.pix{font-family:ui-monospace,Consolas,monospace;font-size:12px;word-break:break-all;background:var(--card2);border:1px dashed var(--borda2);border-radius:12px;padding:12px;margin:10px 0}
+</style></head><body>
+<div id="app"><div class="vazio" style="padding-top:30vh"><span class="girando"></span></div></div>
+<script>
+const API = location.origin + '/webhook/prp-api';
+const IMG = id => location.origin + '/webhook/prp-img?id=' + id;
+const ARQ = p => location.origin + '/videos/arquivo/' + p;
+__BASE__
+tema();
+const Q = new URLSearchParams(location.search), COD = (Q.get('c') || '').toLowerCase();
+let P = null;
+const marca = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<mark>$1</mark>');
+const titulo = s => esc(s).replace(/\*(.+?)\*/g, '<em>$1</em>');
+async function inicio() {
+  if (!COD) return falha();
+  const j = await api('pub_ver', { codigo: COD, conta: Q.get('v') !== '0' && !sessionStorage.getItem('vi' + COD) });
+  if (!j.ok) return falha(j.erro);
+  try { sessionStorage.setItem('vi' + COD, 1); } catch (e) {}
+  P = j.proposta; desenha();
+}
+function falha(m) { $('#app').innerHTML = `<div class="vazio" style="padding-top:22vh"><div class="em">🔎</div><b>${esc(m || 'Proposta não encontrada')}</b>Confira o link com quem te enviou.</div>`; }
+function zapAg(txt) { const z = String(P.agencia.whatsapp || '').replace(/\D/g, ''); return z ? `https://wa.me/${z.length <= 11 ? '55' + z : z}?text=${encodeURIComponent(txt)}` : ''; }
+function desenha() {
+  const A = P.agencia, T = P.texto || {}, C = P.cliente, r = document.documentElement.style;
+  r.setProperty('--c1', A.cor1); r.setProperty('--c2', A.cor2); r.setProperty('--c3', A.cor3); r.setProperty('--pri', A.cor2);
+  document.title = (T.titulo || P.titulo || 'Proposta').replace(/\*/g, '') + ' · ' + A.nome;
+  const imp = +P.total_implantacao, men = +P.total_mensal, bruto = P.itens.reduce((s, i) => s + i.implantacao * (i.qtd || 1), 0);
+  const aceita = !!P.aceita_em, recusada = P.status === 'recusada';
+  const formas = [];
+  if (imp && A.desconto_avista) formas.push(['avista', `À vista no Pix (−${A.desconto_avista}%)`, brl(imp * (1 - A.desconto_avista / 100))]);
+  else if (imp) formas.push(['avista', 'À vista', brl(imp)]);
+  if (imp && A.parcelas_max > 1) formas.push(['parcelado', `Em até ${A.parcelas_max}× sem juros`, `${A.parcelas_max}× de ${brl(imp / A.parcelas_max)}`]);
+  if (imp && A.sinal_pct > 0 && A.sinal_pct < 100) formas.push(['sinal', `${A.sinal_pct}% de entrada + restante na entrega`, `${brl(imp * A.sinal_pct / 100)} agora`]);
+  if (!imp) formas.push(['mensal', 'Só a mensalidade', brl(men) + '/mês']);
+  $('#app').innerHTML = `<div class="capa-h"><div class="in">
+      <div class="tp"><div class="lg">${A.logo ? `<img src="${IMG(A.logo)}">` : esc(A.nome.slice(0, 1))}</div><div><b>${esc(A.nome)}</b><div style="font-size:12.5px;opacity:.75">${esc(A.cidade || '')}</div></div><div class="esp"></div>
+        ${P.pdf ? `<a class="btn pq" style="background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.2)" href="${ARQ(P.pdf)}" target="_blank">${ic('baixar')} PDF</a>` : ''}</div>
+      <span class="tag">Proposta para ${esc(C.empresa || C.nome || 'você')}</span>
+      <h1>${titulo(T.titulo || P.titulo || 'Proposta comercial')}</h1>${T.subtitulo ? `<p>${marca(T.subtitulo)}</p>` : ''}
+      <div class="meta"><span>📅 ${dataBR(P.criado_em)}</span><span>⏳ válida até ${dataBR(P.validade)}</span><span>🚀 pronto em ~${P.prazo_dias} dias</span><span>#${esc(P.codigo)}</span></div></div></div>
+    <div class="cont">
+      ${aceita ? `<div class="card aparece" style="border-color:var(--ok)"><h3>✅ Proposta aceita em ${horaBR(P.aceita_em)}</h3><p class="mu">Obrigado, ${esc((P.aceite || {}).nome || '')}! A equipe da ${esc(A.nome)} já foi avisada.</p>
+          ${A.pix ? '<button class="btn pri" style="margin-top:12px" onclick="pagar()">' + ic('pix') + ' Ver o Pix</button>' : ''}</div>` : ''}
+      ${recusada ? `<div class="card aparece"><h3>Proposta recusada</h3><p class="mu">Se mudar de ideia, é só chamar a gente.</p></div>` : ''}
+      ${P.vencida && !aceita ? `<div class="alerta">Esta proposta venceu em ${dataBR(P.validade)}. Fale com a ${esc(A.nome)} para atualizar.</div>` : ''}
+      ${T.objetivo_texto ? `<div class="card aparece"><div class="kick">O objetivo</div><div class="h2">${titulo(T.objetivo_titulo || 'Onde queremos chegar')}</div><p style="color:var(--tx2)">${marca(T.objetivo_texto)}</p>
+        ${(T.hoje || []).length ? `<div class="hd"><div class="h"><b>Hoje</b><ul>${T.hoje.map(x => `<li>${marca(x)}</li>`).join('')}</ul></div><div class="d"><b>Com a automação</b><ul>${(T.depois || []).map(x => `<li>${marca(x)}</li>`).join('')}</ul></div></div>` : ''}</div>` : ''}
+      <div class="card aparece"><div class="kick">A solução</div><div class="h2">O que vamos fazer</div>
+        ${P.itens.map(i => { const x = (T.itens || []).find(z => String(z.servico_id) === String(i.servico_id)) || {};
+          return `<div class="it"><div class="em">${esc(i.icone)}</div><div style="flex:1"><div class="nm">${esc(i.nome)}${i.qtd > 1 ? ' × ' + i.qtd : ''}</div><div class="tx">${marca(x.como || i.resumo || '')}</div>${x.beneficio ? `<div class="bn">→ ${marca(x.beneficio)}</div>` : ''}</div></div>`; }).join('')}</div>
+      ${(T.etapas || []).length ? `<div class="card aparece"><div class="kick">Como vai ser</div><div class="h2">Etapas</div>${T.etapas.map((e, n) => `<div class="it"><div class="em" style="font-size:16px;font-weight:800">${n + 1}</div><div style="flex:1"><div class="nm">${esc(e.titulo)}${e.dias ? ` <span class="selo">${esc(e.dias)} dias</span>` : ''}</div><div class="tx">${marca(e.texto)}</div></div></div>`).join('')}</div>` : ''}
+      <div class="card aparece"><div class="kick">Investimento</div><div class="h2">Quanto custa</div>
+        <div class="tabela" style="border:0"><table><tbody>${P.itens.map(i => `<tr><td>${esc(i.icone)} ${esc(i.nome)}</td><td class="dir num">${Number(i.implantacao) ? brl(i.implantacao * (i.qtd || 1)) : '—'}</td><td class="dir num mu">${Number(i.mensal) ? brl(i.mensal * (i.qtd || 1)) + '/mês' : ''}</td></tr>`).join('')}
+          ${bruto > imp ? `<tr><td>Desconto</td><td class="dir num" style="color:var(--ok)">− ${brl(bruto - imp)}</td><td></td></tr>` : ''}</tbody></table></div>
+        <div class="inv"><div><span class="mu">Implantação</span><b>${imp ? brl(imp) : 'sem taxa'}</b></div><div><span class="mu">Mensalidade</span><b>${men ? brl(men) : '—'}</b>${men ? '<span class="pq mu">a partir da entrega</span>' : ''}</div></div>
+        ${A.garantia ? `<p class="pq mu" style="margin-top:12px">🛡️ ${esc(A.garantia)}</p>` : ''}
+        ${A.condicoes ? `<ul class="pq mu" style="margin:8px 0 0 18px">${A.condicoes.split('\n').filter(Boolean).map(c => `<li>${esc(c)}</li>`).join('')}</ul>` : ''}</div>
+      ${T.resumo ? `<div class="card aparece"><div class="kick">Resumo</div><p>${marca(T.resumo)}</p>${T.fechamento ? `<p style="margin-top:10px;font-family:'Playfair Display',serif;font-size:19px">${titulo(T.fechamento)}</p>` : ''}</div>` : ''}
+      <div class="card aparece"><div class="linha"><div class="cr"><b>${esc(A.nome)}</b><div class="pq mu">${[A.responsavel, A.email, A.site, A.instagram && '@' + A.instagram.replace('@', '')].filter(Boolean).map(esc).join(' · ')}</div></div>
+        ${zapAg('') ? `<a class="btn ok" href="${zapAg('Olá! Estou vendo a proposta #' + P.codigo + ' e tenho uma dúvida.')}" target="_blank">${ic('whats')} Tirar dúvida</a>` : ''}</div></div>
+      ${!aceita && !recusada && !P.vencida ? `<p style="text-align:center;margin:6px 0 20px"><a href="#" class="mu pq" onclick="recusar();return false">Não tenho interesse agora</a></p>` : ''}
+    </div>
+    ${!aceita && !recusada && !P.vencida ? `<div class="barra-a"><div class="in"><div class="v"><b>${imp ? brl(imp) : brl(men) + '/mês'}</b><span>${imp && men ? '+ ' + brl(men) + '/mês' : 'válida até ' + dataBR(P.validade)}</span></div>
+      <button class="btn pri gr" onclick="aceitar()">${ic('ok')} Aceitar proposta</button></div></div>` : ''}`;
+  window.FORMAS = formas;
+}
+function aceitar() {
+  const m = modal(`<h3>✍️ Aceitar a proposta</h3><p class="mu pq">Ao confirmar, a ${esc(P.agencia.nome)} recebe o aviso e começa o projeto.</p>
+    <label>Seu nome completo *</label><input id="a-nome" autocomplete="name" value="${esc(P.cliente.nome || '')}">
+    <label>CPF ou CNPJ (opcional)</label><input id="a-doc" inputmode="numeric">
+    <label>Como prefere pagar?</label><div class="forma">${FORMAS.map((f, i) => `<label><input type="radio" name="fp" value="${f[0]}" ${i ? '' : 'checked'}><span style="flex:1">${esc(f[1])}<small>${esc(f[2])}</small></span></label>`).join('')}</div>
+    <div class="acoes"><button class="btn" data-fechar>Voltar</button><button class="btn pri" id="a-ok">Confirmar aceite</button></div>`);
+  $('#a-ok', m).onclick = e => ocupado(e.target, async () => {
+    const fp = ($('input[name=fp]:checked', m) || {}).value || '';
+    const j = await api('pub_aceitar', { codigo: COD, nome: $('#a-nome', m).value, documento: $('#a-doc', m).value, pagamento: (FORMAS.find(f => f[0] === fp) || [, fp])[1] });
+    if (!j.ok) return aviso(j.erro, true);
+    m.fechar(); P = j.proposta; window.PIX = j.pix; desenha(); bipe(); aviso('🎉 Proposta aceita!');
+    if (j.pix) pagar(fp);
+  });
+}
+function pagar(fp) {
+  const A = P.agencia, imp = +P.total_implantacao, pix = window.PIX;
+  fp = fp || (/vista/i.test((P.aceite || {}).pagamento || '') ? 'avista' : /entrada/i.test((P.aceite || {}).pagamento || '') ? 'sinal' : 'parcelado');
+  const valor = fp === 'avista' ? imp * (1 - (A.desconto_avista || 0) / 100) : fp === 'sinal' ? imp * A.sinal_pct / 100 : fp === 'parcelado' ? imp / A.parcelas_max : 0;
+  if (!pix) { const z = zapAg(`Olá! Aceitei a proposta #${P.codigo}. Pode me mandar o Pix?`); return z ? window.open(z) : aviso('A equipe vai te mandar os dados de pagamento.'); }
+  const cod = pixCopiaECola({ chave: pix.chave, nome: pix.nome, cidade: pix.cidade, valor: Math.round(valor * 100) / 100, txid: 'PRP' + P.codigo });
+  modal(`<h3>${ic('pix')} Pagar com Pix</h3><p class="mu pq">${valor ? 'Valor: <b>' + brl(valor) + '</b>' : 'Digite o valor combinado no seu banco.'}</p>
+    <div style="display:flex;justify-content:center;margin:10px 0"><img style="width:210px;height:210px;background:#fff;padding:10px;border-radius:14px" src="https://api.qrserver.com/v1/create-qr-code/?size=420x420&margin=0&data=${encodeURIComponent(cod)}"></div>
+    <div class="pix">${esc(cod)}</div><button class="btn pri bl" onclick="copiar(${esc(JSON.stringify(cod))},'Pix copiado! Cole no app do banco.')">${ic('copiar')} Copiar Pix copia e cola</button>
+    ${zapAg('') ? `<a class="btn ok bl" style="margin-top:8px" target="_blank" href="${zapAg('Olá! Paguei o Pix da proposta #' + P.codigo + '. Segue o comprovante:')}">${ic('whats')} Enviar comprovante</a>` : ''}
+    <div class="acoes"><button class="btn" data-fechar>Fechar</button></div>`);
+}
+function recusar() {
+  const m = modal(`<h3>Tudo bem!</h3><p class="mu pq">Pode contar o motivo? Ajuda a gente a melhorar.</p>
+    <div class="forma">${['Está acima do orçamento agora', 'Quero só uma parte', 'Vou deixar para depois', 'Escolhi outra empresa'].map((x, i) => `<label><input type="radio" name="mt" value="${esc(x)}" ${i ? '' : 'checked'}>${esc(x)}</label>`).join('')}</div>
+    <label>Outro comentário</label><textarea id="r-obs"></textarea>
+    <div class="acoes"><button class="btn" data-fechar>Voltar</button><button class="btn er" id="r-ok">Recusar</button></div>`);
+  $('#r-ok', m).onclick = e => ocupado(e.target, async () => {
+    const mt = ($('input[name=mt]:checked', m) || {}).value || '', obs = $('#r-obs', m).value.trim();
+    const j = await api('pub_recusar', { codigo: COD, motivo: mt + (obs ? ' — ' + obs : '') });
+    if (!j.ok) return aviso(j.erro, true);
+    m.fechar(); P.status = 'recusada'; desenha(); aviso('Obrigado pelo retorno!');
+  });
+}
+inicio();
+</script></body></html>

@@ -1,38 +1,34 @@
-# Vigilância 24 h — 2026-12-07T19:51:25
+# Vigilância 24 h — 2026-12-08T00:02:08
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (16)
+## Alarmes desta volta (12)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
-- tiktok: 10 posts até 19:50, normal ~55
-- tiktok: mesmo erro 36x em 6 h
-- tiktok: mesmo erro 19x em 6 h
-- tiktok: mesmo erro 12x em 6 h
+- facebook: mesmo erro 10x em 6 h
 - facebook: mesmo erro 6x em 6 h
 - facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 82 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 80 h (limite 30 h)
-- Longos no YouTube: sem sucesso há 167 h (limite 36 h)
+- Carrossel Advance Solar: sem sucesso há 86 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 84 h (limite 30 h)
+- Longos no YouTube: sem sucesso há 171 h (limite 36 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
-- celulares: nenhum post OK há 3 h+ (9 ok de 11 hoje, 43 na fila)
 - celulares: 6 vídeos esperando conferência da troca da @
 - celulares: 3 celulares fora do adb
 
 ## Casos abertos (126)
-- [consertar] celulares: laço laco do noite_encher não está rodando (gemini-4-argon)
-- [consertar] celulares: laço laco_postar do noite_encher não está rodando (gemini-4-argon)
-- [consertar] [ronda] TAREFAS COM ERRO: EngenhariaReversaFila (0x1, 27 15:00) (gemini-4-argon)
-- [consertar] [ronda] TAREFAS COM ERRO: EngenhariaReversaMedir (0x1, 27 14:56) (gemini-4-argon)
-- [consertar] [ronda] asusx: [asusx] !! FORA (gemini-4-argon)
-- [consertar] [ronda] TAREFAS COM ERRO: FacebookPaginas (0x1, 27 19:20) (gemini-4-argon)
-- [consertar] [ronda] TAREFAS COM ERRO: AplicarNobre28nov (0x1, 28 10:05) (gemini-4-argon)
-- [consertar] [ronda] MAQUINAS: !! ssh config diferente da lista unica: asusx: user emerson-asusx (deveria ser emerson) (gemini-4-argon)
-- [consertar] [ronda] asusx: !! servicos falhos: bluetooth.service testes-mint.service (gemini-4-argon)
-- [consertar] [ronda] sti: !! TEMPERATURA ACIMA DE 90 C (93 C) (gemini-4-argon)
-- [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): MusicasRVC (gemini-4-argon)
-- [consertar] [ronda] TAREFAS COM ERRO: SalvarGithub (0x1, 29 08:00) (gemini-4-argon)
+- [consertando] celulares: laço laco do noite_encher não está rodando (gemini-4-argon)
+- [consertando] celulares: laço laco_postar do noite_encher não está rodando (gemini-4-argon)
+- [consertando] [ronda] TAREFAS COM ERRO: EngenhariaReversaFila (0x1, 27 15:00) (gemini-4-argon)
+- [consertando] [ronda] TAREFAS COM ERRO: EngenhariaReversaMedir (0x1, 27 14:56) (gemini-4-argon)
+- [consertando] [ronda] asusx: [asusx] !! FORA (gemini-4-argon)
+- [consertando] [ronda] TAREFAS COM ERRO: FacebookPaginas (0x1, 27 19:20) (gemini-4-argon)
+- [consertando] [ronda] TAREFAS COM ERRO: AplicarNobre28nov (0x1, 28 10:05) (gemini-4-argon)
+- [consertando] [ronda] MAQUINAS: !! ssh config diferente da lista unica: asusx: user emerson-asusx (deveria ser emerson) (gemini-4-argon)
+- [consertando] [ronda] asusx: !! servicos falhos: bluetooth.service testes-mint.service (gemini-4-argon)
+- [consertando] [ronda] sti: !! TEMPERATURA ACIMA DE 90 C (93 C) (gemini-4-argon)
+- [consertando] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): MusicasRVC (gemini-4-argon)
+- [consertando] [ronda] TAREFAS COM ERRO: SalvarGithub (0x1, 29 08:00) (gemini-4-argon)
 - [consertar] [ronda] ESTADO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min) (-)
 - [consertar] Rede: reagendar pro horário nobre: sem sucesso há 30 h (limite 30 h) (-)
 - [consertar] Facebook Invento React: 0 Reels hoje (-)
