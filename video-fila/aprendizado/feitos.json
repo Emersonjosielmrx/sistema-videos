@@ -4593,5 +4593,10 @@
   "em": "2026-12-08T23:58:48",
   "achados": 1,
   "erros": "claude-sonnet: HTTPError HTTP Error 503: Service Unavailable"
+ },
+ "SVp062yfB-g_Spider_Man__Across_the_Spider_Verse_Expl": {
+  "em": "2026-12-09T13:19:05",
+  "achados": 3,
+  "erros": "claude-sonnet: HTTPError HTTP Error 503: Service Unavailable"
  }
 }

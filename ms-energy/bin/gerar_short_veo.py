@@ -466,6 +466,8 @@ def gerar_short_veo(output_dir=None, tipo=TIPO_CRIATIVO, log=print):
         "gancho_tela": roteiro["gancho_tela"],
         "estilo": roteiro.get("estilo"),
         "cenas": roteiro.get("cenas", 1),
+        # 09/12: voz do clone - nome do modelo RVC (voz real) ou "veo"/None; placar/relatorio comparam
+        "voz": roteiro.get("voz_rvc") or ("veo" if roteiro.get("clone_bases") else None),
         "cenario": roteiro.get("cenario"),
         "roteiro_fonte": roteiro["fonte"],
         "foto_usada": roteiro.get("foto"),

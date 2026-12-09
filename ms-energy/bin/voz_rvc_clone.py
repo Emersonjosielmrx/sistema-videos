@@ -62,7 +62,12 @@ def converter(clip, empresa, log=print):
     remoto_ent, remoto_sai = f"noite_rvc/fila_conv/{nome}.mp4", f"noite_rvc/fila_conv/{nome}_out.mp4"
     t0 = time.time()
     try:
-        _ssh("mkdir -p ~/noite_rvc/fila_conv", 60)
+        # 09/12: mkdir/rm sao so arrumacao - se o ssh nao responder (pc1 OpenSSH 7.7 as vezes segura a resposta),
+        # segue: a pasta ja existe na asusx e o arquivo de saida pode ficar la. Antes isso jogava fora a conversao.
+        try:
+            _ssh("mkdir -p ~/noite_rvc/fila_conv", 60)
+        except Exception as _e:  # noqa: BLE001
+            log(f"  [VOZ RVC] mkdir sem resposta ({type(_e).__name__}) - sigo (a pasta ja existe)")
         subprocess.run(["scp", "-q", str(clip), f"{MAQ}:{remoto_ent}"], check=True, timeout=300, capture_output=True)
         saida_conv, _rc = _ssh(f"~/hipercool-materiais/python/venv_vozes/bin/python ~/noite_rvc/converter_clipe.py"
                                f" {voz} ~/{remoto_ent} ~/{remoto_sai}; rm -f ~/{remoto_ent}", TEMPO_MAX_S)
@@ -70,7 +75,10 @@ def converter(clip, empresa, log=print):
             log(f"  [VOZ RVC] asusx não converteu ({saida_conv[-200:]}) - fica a voz do Veo")
             return None
         subprocess.run(["scp", "-q", f"{MAQ}:{remoto_sai}", str(saida)], check=True, timeout=300, capture_output=True)
-        _ssh(f"rm -f ~/{remoto_sai}", 60)
+        try:
+            _ssh(f"rm -f ~/{remoto_sai}", 60)
+        except Exception as _e:  # noqa: BLE001
+            log(f"  [VOZ RVC] limpeza na asusx sem resposta ({type(_e).__name__}) - o video convertido vale")
         if not saida.exists() or saida.stat().st_size < 50_000:
             log("  [VOZ RVC] arquivo convertido vazio - fica a voz do Veo")
             return None

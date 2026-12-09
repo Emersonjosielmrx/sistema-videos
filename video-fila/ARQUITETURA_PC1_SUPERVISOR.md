@@ -502,3 +502,4 @@ Medido: 1.645 Shorts de parceiro PRONTOS; 377 presos em 17 canais travados pelo 
 
 - 09/12 09h (aba SAUDE): disparar_sti.py — fonte sem fala (roteiro 0/1 frase, transcrição LIXO/vazia) não conta mais como falha da máquina (igual PC3 12/11). Causa: asusx/itau/STI pausados 2 h a cada 3 fontes mudas (09/12 04:01 e 08:06). Backup disparar_sti.py.bak_09dez_semfala; desligar: STI_FALHA_VIDEO_NAO_CONTA=0.
 - 09/12 10:50 (aba SAUDE): disparar_sti.py — STI_CHROMES_MAX padrão 1 nos clones (asusx/itau), 0 no STI. Causa: clones frios (43-52 °C) parados horas por 1 navegador de upload aberto (itau 14 esperas e 9 Shorts em 09/12). Trava de 70 °C segue. Backup disparar_sti.py.bak_09dez_chromes; voltar: STI_CHROMES_MAX=0.
+- 09/12 15:30 Facebook: fb_reel_bs.py desiste do video quando o envio estoura o tempo (set_files Timeout) em vez de tentar mais 2x (1 de 14 passava; rodadas morriam aos 55 min). bak .bak_09dez_timeout.

@@ -1,6 +1,6 @@
 # Aprendizado com os parceiros — PARA IMPLEMENTAR (refeito a cada rodada; não editar à mão)
 
-Atualizado 08/12/2026 23:59. Gerado por D:\video-fila\aprendizado.py.
+Atualizado 09/12/2026 13:19. Gerado por D:\video-fila\aprendizado.py.
 
 OBRIGATÓRIO (dona 01/11): ninguém implanta isto sozinho — o chat que for melhorar vídeo analisa estes itens
 ANTES de editar e marca cada um. Passo a passo: D:\video-fila\aprendizado\LEIA_ANTES_DE_MELHORAR.md
@@ -14,35 +14,28 @@ com backup) ou descartar com motivo. Depois:
 Candidato = o dono não respondeu em 24 h e a nota era >= 7: é sugestão, não ordem. Cuidado com o que já existe
 na produção, com humor/visual que derruba monetização e com marca do parceiro (não copiar marca).
 
-## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (4)
+## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (3)
 
-### 1. [visual] Inclusão de faixa/banner desenhado à mão com texto escriturado ('Shafted Characters') estilo anime/mangá indie sobre fundo dinâmico radicado.
+### 1. [visual] Estilo de arte indie/esboço em preto e branco (estilo zine/quadrinho alternativo) com furos no corpo.
 - visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
-- como aplicar: Criar overlays em PNG com faixas estilo rascunho de papel/anime contendo títulos de categorias para introduzir seções nos vídeos.
-- por que é novo: Não temos esse template específico de banner customizado com estética de desenho à mão livre para destacar grupos de personagens secundários ou categorias.
-- exemplos: https://www.youtube.com/watch?v=5Zoe0LTQj8k seg 135.4 (trecho 176214cf.mp4)
-- ids: 176214cf
+- como aplicar: Usar imagens estáticas ou breves inserções em cenas de explicação abstrata com estilo de hachura/sketch em preto e branco para contraste visual marcante.
+- por que é novo: Apesar de termos memes PNG e séries, não usamos um estilo visual inteiramente estilizado em desenho preto e branco tipo hachura/esboço cru como transição ou ilustração de cena conceitual.
+- exemplos: https://www.youtube.com/watch?v=SVp062yfB-g seg 145.5 (trecho b29efd00.mp4)
+- ids: b29efd00
 
-### 2. [visual] Uso de escala de cinza/preto e branco dramático em momentos de transição de cenário (imagem 9)
+### 2. [efeito] Cena de múltiplas projeções holográficas/trajetórias wireframe sobrepostas (efeito multiverso/fantasmas temporais).
 - visto em 1 vídeo(s) · nota máx. 7 · modelos: gemini
-- como aplicar: Aplicar filtro de dessaturação total combinado com leve vinheta escura nas cenas de transição ou em mapas/visões aéreas de castelos/cenários.
-- por que é novo: Apesar de termos filtros e efeitos, não usamos rotineiramente um tom totalmente cinza para destacar uma visão panorâmica aérea ou flashforwards/flashbacks com esse acabamento limpo monocromático.
-- exemplos: https://www.youtube.com/watch?v=RhBRl-RgrTU seg 5856.9 (trecho 6cdc4450.mp4)
-- ids: 6cdc4450
+- como aplicar: Aplicar sobreposição de silhuetas wireframe com efeito glow (neon) em cenas de duplicação, repetição de ações ou multiverso.
+- por que é novo: O efeito de múltiplos clones em wireframe luminoso/neon roxo/laranja mostrando linhas de tempo paralelas é mais avançado que nossos efeitos padrão de zoom ou transições simples.
+- exemplos: https://www.youtube.com/watch?v=SVp062yfB-g seg 320.0 (trecho e4f52401.mp4)
+- ids: e4f52401
 
-### 3. [efeito] Efeito de projétil/flecha mágica cortando o céu sobre a floresta (imagem 4)
-- visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
-- como aplicar: Inserir animações de projéteis/feixes de energia vermelhos/escuros cortando o eixo superior da tela com efeito de rastro (motion blur) em cenas de batalha ou tensão.
-- por que é novo: Adicionar elementos dinâmicos de projeção mágica cortando a tela acima de personagens em cena aberta é um recurso visual de ação imersivo que eleva a produção.
-- exemplos: https://www.youtube.com/watch?v=RhBRl-RgrTU seg 2733.2 (trecho 88194437.mp4)
-- ids: 88194437
-
-### 4. [visual] Uso de estilo de desenho contínuo estilo Whiteboard Animation (mão desenhando em preto e branco com toques pontuais de cor) combinado dinamicamente com ilustrações vetoriais coloridas e capas reais de livros.
-- visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
-- como aplicar: Integrar elementos de assets vetoriais de animação em estilo esboço/desenho com ferramenta de escrita/desenho progressivo nas transições de introdução de conceitos densos.
-- por que é novo: Embora tenhamos memes e imagens estáticas, não utilizamos o formato de transição visual de animação estilo 'Whiteboard Sketch' progressivo com mão desenhando para ilustrar conceitos de finanças em vídeos curtos.
-- exemplos: https://www.youtube.com/watch?v=nvh3jQFKwMs seg 4.1 (trecho 00116b75.mp4)
-- ids: 00116b75
+### 3. [transição] Corte dinâmico por fenda/rasgo de glitch vermelho estilizado no estilo Spider-Verse.
+- visto em 1 vídeo(s) · nota máx. 9 · modelos: gemini
+- como aplicar: Criar transições rápidas de cena utilizando recortes geométricos com linhas diagonais/verticais vermelhas vibrantes e efeito de cromatismo/glitch.
+- por que é novo: Embora tenhamos divisores elétricos, o rasgo gráfico estilizado com glitch em blocos vermelhos verticais imitando a estética do filme de animação é único e altamente dinâmico.
+- exemplos: https://www.youtube.com/watch?v=SVp062yfB-g seg 203.6 (trecho 069a5635.mp4)
+- ids: 069a5635
 
 ## B. Candidatos (sem resposta em 24 h): 520 grupo(s), os 40 mais fortes
 

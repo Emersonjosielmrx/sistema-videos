@@ -186,6 +186,10 @@ def postar(ctx, asset_id, nome_pagina, video, texto, tag="fb"):
             except Exception as ex:
                 ult_erro = str(ex).splitlines()[0][:80]
                 print(f"  upload tent {tent + 1} falhou ({ult_erro}); recarrego e tento de novo", flush=True)
+                # 09/12: timeout do envio (6+ min) quase nunca passa na 2a/3a (1 de 14 no log) e cada tentativa come
+                # 6-12 min da rodada (73 de 264 rodadas encerradas aos 55 min). Desiste deste video e segue a rodada.
+                if "set_files" in ult_erro and "Timeout" in ult_erro:
+                    break
                 if tent < 2:
                     try:
                         pg.goto(COMPOSER.format(asset_id), wait_until="domcontentloaded", timeout=120000)

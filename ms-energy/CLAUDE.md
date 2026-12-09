@@ -70,4 +70,8 @@ Instagram MS: Reel 08:40, 11:40, 14:40, 17:40, 20:40 (`MSEnergy_PostarInsta`) e 
 - 09/12 (aba melhorias views): cache de cookies da MS renovado pelo Chrome do cofre (estava sem sessionid ->
   placar_estilos da MS falhava com missing_required_variable_value desde nov e a MS nunca entrou no placar).
   Bak: nsn\projeto-navegador-sem-navegador\cookies\cofre_ig_msenergycap.json.bak-20261209. Prova: linha
-  "[placar] msenergycap: mediana" em logs\vigia_pastas.log.
+  "[placar] msenergycap: mediana" em logs\vigia_pastas.log.- 09/12: gerar_short_veo.py grava "voz" no json do Reel ("emerson_ms"/"dono_globo" = voz real; "veo" = clone sem
+  conversao) para o placar/relatorio compararem voz real x Veo. Bak: gerar_short_veo.py.bak-20261209-vozjson.
+- 09/12: voz_rvc_clone.py - mkdir e rm (arrumacao na asusx) em try/except: se o ssh nao responder, registra e segue
+  (antes, um rm sem resposta jogava fora a conversao pronta, como em 07/12 02:48). Teste real: aplicada em 183 s.
+  Bak: voz_rvc_clone.py.bak-20261209-tolerante.

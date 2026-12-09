@@ -1219,3 +1219,18 @@ STATUS: OK
 - Causa provável: Intervalo normal de verificação entre canais/shorts ou ausência de novos candidatos imediatos.
 - CONSERTO PROPOSTO: nenhum
 - Estado: NADA A FAZER
+
+## 20261209_1235 — Vigia geral: disco D: com 5.20 GB livres e WiseMemoryOptimizer ativo
+- Motivo / O que achei: Disco D: com 5.20 GB livres (abaixo do mínimo de 8 GB). Unidade D: com 160.81 GB usados de 166.01 GB total. WiseMemoryOptimizer em execução (PID 33356). Processos de produção e portas operando normalmente sem travamentos anômalos.| Causa provável: Acúmulo natural de arquivos de produção, workspaces e caches de vídeo no disco D:. | CONSERTO PROPOSTO: Nenhum (Modo só aviso, espaço gerenciado automaticamente pelas rotinas existentes sem limpeza agressiva manual). | Estado: NADA A FAZER
+- STATUS: OK
+## 20261209_1335 — recap longo: status verificado, PC2 oscilando mas recuperando, recaps gerados (134 nas ultimas 12h)
+- Motivo / O que achei (trecho de log): anime_health_monitor.log indica 134 recaps gerados nas últimas 12h. Houve aviso pontual sobre o worker do PC2 em uma checagem (reconectado/recuperado após) e erros de proxy Groq contornados. Espaço em D: estável em ~5.2 GB e WiseMemoryOptimizer rodando.
+- Causa provável: Funcionamento autônomo contínuo das filas de anime e shorts, com oscilações normais de rede/proxy e comunicação entre PC1 e PC2.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso: sistema operando dentro dos parâmetros esperados, sem necessidade de intervenção).
+- Estado: NADA A FAZER
+
+## 20261209_1435 — recap longo: alimentador (cliente.py alimentar) rodando regularmente no PC1
+- Motivo / O que achei (trecho de log): alimentar_pc2.log e anime_ocioso mostram que o alimentador e o PC2 estão ativos, com disparos regulares e controle de filas de shorts e recaps. `parceiro: filas cheias — PC2 sem Short pra fazer` indica ciclos normais quando as filas atingem o limite e aguardam consumo.
+- Causa provável: Funcionamento normal e contínuo do sistema de filas e pausas automáticas.
+- CONSERTO PROPOSTO: Nenhum (Modo só aviso ativo — nenhuma intervenção necessária).
+- Estado: NADA A FAZER

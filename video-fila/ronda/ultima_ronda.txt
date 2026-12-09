@@ -1,21 +1,20 @@
-RONDA AUTOMATICA 09/12 11:20 (PC1)
+RONDA AUTOMATICA 09/12 15:20 (PC1)
 ########## PC1
-RONDA PC1 09/12 11:20
-[MAQUINA] D livre 5,7 GB | C livre 8,4 GB | RAM livre 9,3 GB | commit 15,5 GB | CPU 57%
+RONDA PC1 09/12 15:21
+[MAQUINA] D livre 5 GB | C livre 8,4 GB | RAM livre 7 GB | commit 23,2 GB | CPU 100%
 [POSTAGEM] ligada
-[TAREFAS COM ERRO] 12
+[TAREFAS COM ERRO] 11
   - BackupCachesHipercool (0x1, 09 06:10)
-  - BackupDriveVideos (0x1, 09 10:40)
+  - BackupDriveVideos (0x1, 09 14:40)
   - BuscarFontesCampeas (0x1, 09 06:10)
   - DriveChaveRenovar (0x1, 09 04:20)
   - InstagramMedirSeguidores (0x1, 09 07:40)
-  - MSEnergy_VigiaClientes (0x1, 09 11:15)
-  - ParceiroRvcHibrido (0x1, 09 11:05)
-  - Produto_Videos (0x41306, 09 04:41)
+  - MSEnergy_VigiaClientes (0x1, 09 15:15)
   - ReacoesColheita (0x1, 09 01:30)
-  - ShortsNoASUSX (0x1, 09 11:16)
-  - ShortsNoITAU (0x1, 09 11:11)
-  - ShortsNoSTI (0x1, 09 11:16)
+  - RecapAlimentar (0x1, 09 15:15)
+  - ShortsNoASUSX (0x1, 09 15:16)
+  - ShortsNoITAU (0x1, 09 15:11)
+  - ShortsNoSTI (0x1, 09 15:16)
 [LACOS] todos vivos
 [PONTES KAGGLE/COLAB] 63 portas abertas
 [CELULARES adb] 2 conectados (esperado 5: A2 G20 A3 S20 S20U): 100.117.134.73:5555 192.168.18.28:5555
@@ -23,50 +22,50 @@ RONDA PC1 09/12 11:20
   - tarefa AdvanceSolar_Reel DESLIGADA
   - tarefa AdvanceSolar_Carrossel DESLIGADA
   - tarefa GloboSolar_Carrossel terminou com erro 267014
-  - tiktok: 7 posts até 11:10, normal ~35
-  - tiktok: mesmo erro 50x em 6 h
-  - tiktok: mesmo erro 37x em 6 h
-  - tiktok: mesmo erro 17x em 6 h
+  - tiktok: 7 posts até 15:10, normal ~35
+  - tiktok: mesmo erro 59x em 6 h
+  - tiktok: mesmo erro 57x em 6 h
+  - tiktok: mesmo erro 19x em 6 h
   - facebook: mesmo erro 10x em 6 h
   - facebook: mesmo erro 6x em 6 h
   - facebook: mesmo erro 6x em 6 h
-  - Carrossel Advance Solar: sem sucesso há 121 h (limite 30 h)
-  - Carrossel Globo Solar: sem sucesso há 36 h (limite 30 h)
-  - Reel Advance Solar: sem sucesso há 119 h (limite 30 h)
-  - Longos no YouTube: sem sucesso há 206 h (limite 36 h)
+  - Carrossel Advance Solar: sem sucesso há 125 h (limite 30 h)
+  - Carrossel Globo Solar: sem sucesso há 40 h (limite 30 h)
+  - Reel Advance Solar: sem sucesso há 123 h (limite 30 h)
+  - Longos no YouTube: sem sucesso há 210 h (limite 36 h)
   - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
   - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
   - celulares: nenhum post OK há 3 h+ (5 ok de 6 hoje, 65 na fila)
   - celulares: 6 vídeos esperando conferência da troca da @
   - celulares: 4 celulares fora do adb
   - [ronda] TAREFAS COM ERRO: BackupCachesHipercool (0x1, 09 06:10)
-  - [ronda] TAREFAS COM ERRO: BackupDriveVideos (0x1, 09 09:40)
+  - [ronda] TAREFAS COM ERRO: BackupDriveVideos (0x1, 09 13:40)
   - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 09 06:10)
   - [ronda] TAREFAS COM ERRO: DriveChaveRenovar (0x1, 09 04:20)
-  - [ronda] TAREFAS COM ERRO: GloboSolar_Carrossel (0x41306, 08 23:20)
-  - [ronda] TAREFAS COM ERRO: ParceiroRvcHibrido (0x1, 09 10:05)
+  - [ronda] TAREFAS COM ERRO: EscadaCelulares (0x1, 09 13:10)
+  - [ronda] TAREFAS COM ERRO: GloboSolar_Carrossel (0x41306, 09 11:20)
+  - [ronda] TAREFAS COM ERRO: ParceiroRvcHibrido (0x1, 09 14:05)
   - [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 09 01:30)
-  - [ronda] TAREFAS COM ERRO: RecapAlimentar (0x1, 09 10:15)
-  - [ronda] TAREFAS COM ERRO: ShortsNoASUSX (0x1, 09 10:16)
-  - [ronda] TAREFAS COM ERRO: ShortsNoITAU (0x1, 09 10:11)
+  - [ronda] TAREFAS COM ERRO: RecapAlimentar (0x1, 09 14:15)
+  - [ronda] TAREFAS COM ERRO: ShortsNoASUSX (0x1, 09 14:16)
+  - [ronda] TAREFAS COM ERRO: ShortsNoITAU (0x1, 09 14:11)
   - [ronda] x200ma: [x200ma] !! FORA
 [RELATORIOS] todos frescos
-[ANUNCIOS REMOTION] ultimo: advance_novoestrela_20261209_092049 (0,1 h atras)
-[LOGS COM TRACEBACK no fim do log (mexidos na ultima hora)] fb_criar_emersonjosiel02.log (1), vigia_clientes.log (6)
+[ANUNCIOS REMOTION] ultimo: globosolarenergiag_20261209_114220 (0,2 h atras)
+[LOGS COM TRACEBACK no fim do log (mexidos na ultima hora)] fb_criar_emersonjosiel02.log (1), avaliar_testes_voz_saida.log (1), vigia_clientes.log (6)
 [FACEBOOK] pontes: 18558 ok, 18569 ok / travas de PID morto: 0 / bloqueios 368 em 2h: 0
 [CELULARES] posts PRONTO hoje: 3 / ultimo: 09/12 02:29:56 20261212_1230_S20_el2043: PRONTO 
   !! nenhum post de celular ha mais de 4 h
-[SUPERVISOR] Shorts parceiro AGENDADO hoje: 71 / TikTok OK hoje: 7
-[INSTAGRAM] OK hoje: 0 / falhas de link publico (uguu/litterbox): 0 / ultimo OK: nenhum
+[SUPERVISOR] Shorts parceiro AGENDADO hoje: 101 / TikTok OK hoje: 7
+[INSTAGRAM] OK hoje: 5 / falhas de link publico (uguu/litterbox): 0 / ultimo OK: 12:01
 [TAREFAS ATRASADAS] nenhuma
-[INVENTARIO] 284 tarefas / novas: 0 / sumiram: 0
+[INVENTARIO] 285 tarefas / novas: 0 / sumiram: 0
 [HANDOFFS 24h no PC1] 
-[VIEWS 24h x 24h antes] 42 canais medidos | coleta de 0 h atras | subiram: Bicho Noturno 1173->2900, ManhwaReact 437->1833, Tech Noturno 5204->10848, Manhwa Noturno 1103->2945
+[VIEWS 24h x 24h antes] 42 canais medidos | coleta de 0 h atras | subiram: Bicho Noturno 1173->2900, ManhwaReact 437->1833, Mistérios Noturnos 3067->7132, Manhwa Noturno 1103->2945, Tech Noturno 5204->14919, inovare manhwa br 1853->5223
   !! VIEWS DESABARARAM: Game Noturno 1025->86 (ganho do dia anterior -> ultimas 24 h)
-[KAGGLE] GPUs curto 0/46 | longo 0/11 | reserva na meta 6/22 | balanco de 0.2 h atras | canais sem estoque: 4
-  !! NENHUMA GPU do Kaggle rodando
+[KAGGLE] GPUs curto 1/46 | longo 0/11 | reserva na meta 7/22 | balanco de 0.2 h atras | canais sem estoque: 4
 [ESTADO] arquivos .json de controle conferidos em 15 pastas | vazios/quebrados: 0
-[CATALOGO] 41 projetos (ativo 32, parado 4, parcial 4, teste 1) | 221 tarefas com dono | 25 avulsas | sem dono: 24 | avisos: 25
+[CATALOGO] 41 projetos (ativo 32, parado 4, parcial 4, teste 1) | 221 tarefas com dono | 25 avulsas | sem dono: 25 | avisos: 26
   !! AVISO catalogo: projeto vozes: pasta sumiu D:\tmp\xtts88
   !! AVISO catalogo: TAREFA SEM DONO no catalogo (ligada): AbrirAdvance_tmp
   !! AVISO catalogo: TAREFA SEM DONO no catalogo (ligada): AbrirQuang_tmp
@@ -92,37 +91,39 @@ RONDA PC1 09/12 11:20
   !! AVISO catalogo: TAREFA SEM DONO no catalogo (ligada): RelatorioAvulso
   !! AVISO catalogo: TAREFA SEM DONO no catalogo (ligada): RepostarP29_Itau
   !! AVISO catalogo: TAREFA SEM DONO no catalogo (ligada): RepostarVel80_27_29
-[PRODUCAO DE VIDEO] (do catalogo) ok: parceiro 1h, anuncios 3h, empresas 3h, produtos 3h, ia-midia 11h, manhwa-react 10h, celulares 6h
+[PRODUCAO DE VIDEO] (do catalogo) ok: parceiro 0h, anuncios 7h, empresas 0h, produtos 0h, ia-midia 1h, manhwa-react 14h
+  !! celulares parado ha 10 h (limite 8 h)
 !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 ########## NOTEBOOKS
-[asusx] disco 27% | carga 0.00 | ram livre 9934 MB | ligado desde 2026-12-07 15:43:49
-  temperatura max 43 C
-[hp] disco 43% | carga 0.23 | ram livre 6315 MB | ligado desde 2026-12-07 15:44:41
-  temperatura max 54 C
-[sti] disco 84% | carga 0.58 | ram livre 6391 MB | ligado desde 2026-11-27 23:48:32
-  temperatura max 52 C
+[asusx] disco 27% | carga 0.00 | ram livre 10331 MB | ligado desde 2026-12-07 15:43:49
+  temperatura max 44 C
+[hp] disco 43% | carga 0.01 | ram livre 6272 MB | ligado desde 2026-12-07 15:44:41
+  temperatura max 53 C
+[sti] disco 84% | carga 0.00 | ram livre 6214 MB | ligado desde 2026-11-27 23:48:32
+  temperatura max 51 C
 [x200ma] !! FORA
-[itau] disco 29% | carga 0.56 | ram livre 10049 MB | ligado desde 2026-12-07 15:44:15
-  temperatura max 55 C
-[asus] disco 9% | carga 0.06 | ram livre 642 MB | ligado desde 2026-11-27 12:12:25
-  temperatura max 77 C
+[itau] disco 29% | carga 0.01 | ram livre 10211 MB | ligado desde 2026-12-07 15:44:15
+  temperatura max 54 C
+[asus] disco 9% | carga 0.04 | ram livre 635 MB | ligado desde 2026-11-27 12:12:25
+  temperatura max 78 C
 ########## VPS
-[hermes-prod] disco 70% | ram livre 5864 MB
+[hermes-prod] disco 68% | ram livre 5841 MB
+  !! servico falho: hermes-backup-vps.service
   !! backup_v2.log: [backup] ERRO: container infra_postgres não encontrado
-[hermes-staging] disco 36% | ram livre 16690 MB
-  !! container parou recente: evo3_evolution.1.84vllxcav5efa2uwdwkgxxb6j Exited (137) 5 hours ago
-  !! container parou recente: evo3_evolution.1.qtlkzyohs7zu5rqfmk4zf5mbp Exited (137) 11 hours ago
-  !! container parou recente: evo3_evolution.1.0d4orwieoltnq6yu4g7j58wn1 Exited (137) 17 hours ago
-  !! container parou recente: evo3_evolution.1.ints78as9lfey9vvi3pjht5al Exited (137) 23 hours ago
-[hermes-bloqueio] disco 89% | ram livre 4990 MB
+[hermes-staging] disco 36% | ram livre 16693 MB
+  !! container parou recente: evo3_evolution.1.jfzld5ha1niznmpqn1ubw0zin Exited (137) 3 hours ago
+  !! container parou recente: evo3_evolution.1.84vllxcav5efa2uwdwkgxxb6j Exited (137) 9 hours ago
+  !! container parou recente: evo3_evolution.1.qtlkzyohs7zu5rqfmk4zf5mbp Exited (137) 15 hours ago
+  !! container parou recente: evo3_evolution.1.0d4orwieoltnq6yu4g7j58wn1 Exited (137) 21 hours ago
+[hermes-bloqueio] disco 89% | ram livre 7699 MB
   !! servico falho: systemd-networkd-wait-online.service
-  !! container parou recente: redroid Exited (137) 2 hours ago
+  !! container parou recente: redroid Exited (137) 6 hours ago
   !! VPS hermes-bloqueio DISCO ACIMA DE 85% (89%)
 ########## CELULARES
-[s20] ok | bateria 67% CHARGING | 37.1 C
+[s20] ok | bateria 76% CHARGING | 37.0 C
 [s20ultra] !! sem ssh
-[a2] ok | bateria 100% FULL | 34.9 C
-[a3] ok | bateria 80% DISCHARGING | 31.0 C
+[a2] ok | bateria 100% FULL | 35.3 C
+[a3] ok | bateria 99% DISCHARGING | 30.0 C
 [g20] !! sem ssh
 ########## OMARCHY (creditos das IAs, vigias, chats - gravado pela Omarchy)
 [IA 1min] 1min 17/19 (atualizado ha 2 min)
@@ -186,4 +187,4 @@ RONDA PC1 09/12 11:20
    dona: oi
    chat: Oi! Como posso ajudar?
 (omarchy.txt gravado 28/11 13:47)
-  !! parte da Omarchy velha ha 15697 min (Omarchy desligada ou timer ronda-omarchy parado)
+  !! parte da Omarchy velha ha 15937 min (Omarchy desligada ou timer ronda-omarchy parado)
