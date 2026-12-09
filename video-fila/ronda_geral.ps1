@@ -21,6 +21,18 @@ if ($c.Free -lt 5GB) { "  !! DISCO C QUASE CHEIO" }
 if (Test-Path 'D:\postador-de-videos\config\POSTAGEM_DESLIGADA.json') { "[POSTAGEM] !! DESLIGADA (existe POSTAGEM_DESLIGADA.json)" } else { "[POSTAGEM] ligada" }
 
 # 3) Tarefas agendadas com erro real na ultima execucao
+# Coleta unica via Schedule.Service COM (substitui 3x Get-ScheduledTask + ~560x Get-ScheduledTaskInfo)
+$todasTarefas = [Collections.Generic.List[object]]::new()
+$schedSvc = New-Object -ComObject Schedule.Service
+$schedSvc.Connect()
+function Coletar-Tarefas($pasta) {
+  if ($pasta.Path -like '\Microsoft*') { return }
+  foreach ($tk in $pasta.GetTasks(1)) {
+    $todasTarefas.Add([pscustomobject]@{ TaskName=$tk.Name; TaskPath=$pasta.Path; State=$tk.State; LastRunTime=$tk.LastRunTime; LastTaskResult=$tk.LastTaskResult; NextRunTime=$tk.NextRunTime })
+  }
+  foreach ($sub in $pasta.GetFolders(0)) { Coletar-Tarefas $sub }
+}
+Coletar-Tarefas ($schedSvc.GetFolder('\'))
 # ignorados: 0 ok | 0x41301 rodando | 0x41303 nunca rodou | 0x800710E0 pulou porque ja estava rodando
 $ok = @(0, 267009, 267011, -2147020576, 2147946720)
 $ruins = @()
@@ -31,16 +43,15 @@ foreach ($ln in (Get-Content D:\sistema\mapa\mudanca.log -ErrorAction SilentlyCo
   if ($ln -match '^(\d\d/\d\d \d\d:\d\d:\d\d) .*(JANELA (MADRUGADA|DE MUDANCA): inicio)') { $ini = [datetime]::ParseExact($agora.Year.ToString() + '/' + $matches[1], 'yyyy/dd/MM HH:mm:ss', $null) }
   elseif ($ini -and $ln -match '^(\d\d/\d\d \d\d:\d\d:\d\d) .*(fim|encerrada)') { $janelas += ,@($ini.AddMinutes(-2), [datetime]::ParseExact($agora.Year.ToString() + '/' + $matches[1], 'yyyy/dd/MM HH:mm:ss', $null).AddMinutes(5)); $ini = $null }
 }
-foreach ($t in (Get-ScheduledTask | Where-Object { $_.TaskPath -notlike '\Microsoft*' -and $_.State -ne 'Disabled' })) {
+foreach ($t in ($todasTarefas | Where-Object { $_.State -ne 1 })) {
   if ($t.TaskName -match '^(HP |IObit|Microsoft|Google|RunPlatform|Wise)') { continue }
-  $i = Get-ScheduledTaskInfo -TaskName $t.TaskName -TaskPath $t.TaskPath
-  if (-not $i.LastRunTime -or $i.LastRunTime.Year -lt 2000) { continue }
-  if (($agora - $i.LastRunTime).TotalHours -gt 48) { continue }
+  if (-not $t.LastRunTime -or $t.LastRunTime.Year -lt 2000) { continue }
+  if (($agora - $t.LastRunTime).TotalHours -gt 48) { continue }
   # 27/11: 0xFFFFFFFF/0x8007042B = encerrada a forca (janela de mudanca / desligamento do PC). Se a tarefa ainda tem
   # proxima execucao e foi morta dentro de uma janela registrada em D:\sistema\mapa\mudanca.log, nao e defeito dela.
   $forca = @(-1, 4294967295, -2147023829, 2147943467)
-  if ($forca -contains $i.LastTaskResult -and $janelas | Where-Object { $i.LastRunTime -ge $_[0] -and $i.LastRunTime -le $_[1] }) { continue }
-  if ($ok -notcontains $i.LastTaskResult) { $ruins += ("{0} (0x{1:X}, {2})" -f $t.TaskName, $i.LastTaskResult, $i.LastRunTime.ToString('dd HH:mm')) }
+  if ($forca -contains $t.LastTaskResult -and $janelas | Where-Object { $t.LastRunTime -ge $_[0] -and $t.LastRunTime -le $_[1] }) { continue }
+  if ($ok -notcontains $t.LastTaskResult) { $ruins += ("{0} (0x{1:X}, {2})" -f $t.TaskName, $t.LastTaskResult, $t.LastRunTime.ToString('dd HH:mm')) }
 }
 "[TAREFAS COM ERRO] {0}" -f $ruins.Count
 $ruins | ForEach-Object { "  - $_" }
@@ -142,16 +153,15 @@ if ($k3 -match 'sem tema novo') { '[KIT 3D] !! parado: fila de temas vazia (tema
 
 # 13) Tarefas atrasadas: proxima execucao ja passou ha mais de 90 min (o agendador nao rodou)
 $atras = @()
-foreach ($t in (Get-ScheduledTask | Where-Object { $_.TaskPath -notlike '\Microsoft*' -and $_.State -eq 'Ready' })) {
+foreach ($t in ($todasTarefas | Where-Object { $_.State -eq 3 })) {
   if ($t.TaskName -match '^(HP |IObit|Microsoft|Google|RunPlatform|Wise)') { continue }
-  $i = Get-ScheduledTaskInfo -TaskName $t.TaskName -TaskPath $t.TaskPath
-  if ($i.NextRunTime -and $i.NextRunTime.Year -gt 2000 -and $i.NextRunTime -lt $agora.AddMinutes(-90)) { $atras += $t.TaskName }
+  if ($t.NextRunTime -and $t.NextRunTime.Year -gt 2000 -and $t.NextRunTime -lt $agora.AddMinutes(-90)) { $atras += $t.TaskName }
 }
 if ($atras.Count) { '[TAREFAS ATRASADAS] ' + $atras.Count; $atras | ForEach-Object { '  !! nao rodou no horario: ' + $_ } } else { '[TAREFAS ATRASADAS] nenhuma' }
 
 # 14) Inventario: tarefa agendada NOVA que ninguem acompanha ainda (1o aviso e entra na base)
 $base = 'D:\video-fila\estado\ronda_tarefas_base.txt'
-$atuais = @(Get-ScheduledTask | Where-Object { $_.TaskPath -notlike '\Microsoft*' } | ForEach-Object { $_.TaskName } | Sort-Object -Unique)
+$atuais = @($todasTarefas | ForEach-Object { $_.TaskName } | Sort-Object -Unique)
 if (-not (Test-Path $base)) { $atuais | Set-Content -Encoding UTF8 $base; '[INVENTARIO] base criada com ' + $atuais.Count + ' tarefas' }
 else {
   $conhecidas = Get-Content -Encoding UTF8 $base

@@ -939,9 +939,9 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-31T06:07:57",
     "ultimo_sinal": {
-     "em": "2026-11-22T07:20:47",
-     "tipo": "saude_morto",
-     "maquina": "pc2"
+     "em": "2026-12-09T02:00:45",
+     "tipo": "sessao_expirada",
+     "maquina": "?"
     },
     "historico": [
      {
@@ -1074,7 +1074,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-11-15T05:08:39",
     "ultimo_sinal": {
-     "em": "2026-12-08T19:18:38",
+     "em": "2026-12-09T01:21:01",
      "tipo": "saude_morto",
      "maquina": "acer"
     },
@@ -1319,7 +1319,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-29T22:09:34",
     "ultimo_sinal": {
-     "em": "2026-12-08T20:19:55",
+     "em": "2026-12-09T02:21:23",
      "tipo": "saude_morto",
      "maquina": "pc2"
     },
@@ -1809,7 +1809,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-31T00:08:01",
     "ultimo_sinal": {
-     "em": "2026-12-08T22:21:28",
+     "em": "2026-12-09T02:21:23",
      "tipo": "saude_morto",
      "maquina": "pc2"
     },
@@ -1840,11 +1840,11 @@
     "base": 90,
     "nivel": 2,
     "teto": 120,
-    "estado": "subindo",
+    "estado": "segurando",
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-11-25T16:08:07",
     "ultimo_sinal": {
-     "em": "2026-11-18T21:31:04",
+     "em": "2026-12-09T02:00:45",
      "tipo": "sessao_expirada",
      "maquina": "?"
     },
@@ -1872,6 +1872,11 @@
      {
       "em": "2026-11-25T16:08:07",
       "o_que": "24 h sem sinal: sobe 1 degrau (105 → 120)",
+      "teto": 120
+     },
+     {
+      "em": "2026-12-09T02:08:04",
+      "o_que": "sinal de login/recusa: segurando (não sobe nesta janela)",
       "teto": 120
      }
     ]
@@ -2564,7 +2569,7 @@
     "desde": "2026-10-30T10:07:57",
     "ultimo_degrau": "2026-11-05T13:08:06",
     "ultimo_sinal": {
-     "em": "2026-12-08T22:18:39",
+     "em": "2026-12-09T01:21:01",
      "tipo": "saude_morto",
      "maquina": "acer"
     },
@@ -4482,7 +4487,7 @@
    "desde": "2026-10-29T22:09:34",
    "ultimo_degrau": "2026-10-29T22:09:34",
    "ultimo_sinal": {
-    "em": "2026-12-08T22:21:28",
+    "em": "2026-12-09T02:21:23",
     "tipo": "saude_morto",
     "conta": "jornalcomia"
    },

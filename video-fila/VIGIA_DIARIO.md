@@ -1163,3 +1163,18 @@ STATUS: OK
 - CONSERTO PROPOSTO: nenhum
 - Estado: RESOLVIDO
 STATUS: OK
+
+## 20261209_0010 — Disco D: com 6.88 GB livres (abaixo do limite mínimo de 8 GB)
+- Motivo / O que achei (trecho de log): Disco D: com 6.88 GB livres (mínimo de 8 GB), verificado via WMI. Os processos rodando estão ativos e normais.
+- Causa provável: Acúmulo natural de arquivos de produção de vídeos e renders nas pastas compartilhadas e workspace.
+- CONSERTO PROPOSTO: nenhum (Modo Só Aviso: proíbido apagar arquivos ou fazer limpeza de disco).
+- Estado: NADA A FAZER## 20261209_0118 — recap longo: 19 de 19 GPUs sem conta livre/verificada (7 de 90 contas verificadas); PC2 temporariamente sem resposta em ciclos mas recuperando, canais em ordem e modo só aviso respeitado
+- Motivo / O que achei (trecho de log): anime_health_monitor.log e parceiro_postar_auto.log mostram recap longo pausado por falta de GPUs/contas livres e PC2 sem responder em alguns ciclos da madrugada, com proxy Groq testando agendamentos futuros após falha transitória.
+- Causa provável: Esgotamento temporário das cotas das contas livres/verificadas disponíveis nas plataformas para o lote de recaps longos e oscilação transitória de rede/daemon no PC2.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso ativo — nenhuma intervenção ou alteração de código realizada; aguardar renovação de cota/contas pelas rotinas automáticas).
+- Estado: NADA A FAZER
+## 20261209_0216 — recap longo: alimentador/PC2 recuperado e operando normalmente, restrições transitórias de proxy/upload respeitadas
+- Motivo / O que achei (anime_health_monitor.log): O monitor registrou recuperação completa do PC2 (worker online em 100.125.7.77:8772) após instabilidade anterior. Avisos de proxy em Groq e limite diário do YouTube sendo gerenciados pelas pausas e retentativas automáticas.
+- Causa provável: Oscilação temporária de rede/daemon no PC2 já estabilizada automaticamente, e limites de cota/envio de plataformas.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso ativo — nenhuma intervenção ou alteração de código realizada; monitoramento e ciclos automáticos mantidos).
+- Estado: NADA A FAZER

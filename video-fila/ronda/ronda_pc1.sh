@@ -79,7 +79,7 @@ fi
 
 mkdir -p "$AQUI"
 exec 9>"$AQUI/ronda.lock"
-flock -n 9 2>/dev/null || { [ -e "$AQUI/rodando.txt" ] && exit 0; }
+flock -n 9 2>/dev/null || { [ -e "$AQUI/rodando.txt" ] && [ $(( $(date +%s) - $(stat -c %Y "$AQUI/rodando.txt" 2>/dev/null || echo 0) )) -lt 1200 ] && exit 0; }
 
 SAIDA="$AQUI/ultima_ronda.txt"; ANTES="$AQUI/ronda_anterior.txt"; QUANDO=$(date '+%d/%m %H:%M')
 date '+%d/%m %H:%M' > "$AQUI/rodando.txt"

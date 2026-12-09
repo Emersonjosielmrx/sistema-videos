@@ -12047,6 +12047,14 @@
    "config": "1",
    "quando": "08/12 23:40",
    "nicho": "anime"
+  },
+  "chiquinha:francisca:r1.15": {
+   "video": "D:\\hipercool-materiais\\animes recap\\shorts\\sem-obra-b5a370_cap1_20261209\\video.mp4",
+   "txt": "D:\\hipercool-materiais\\videos_voz_clonada\\chiquinha\\v2_r1_francisca_config2_09-12_0134_sem-obra-b5a370_cap1_20261209.txt",
+   "postagem": "D:\\hipercool-materiais\\animes recap\\shorts\\sem-obra-b5a370_cap1_20261209",
+   "config": "2",
+   "quando": "09/12 01:34",
+   "nicho": "curiosidades"
   }
  },
  "falhas": {
@@ -12056,7 +12064,7 @@
   "homem_de_ferro_tony_stark:kokoro:r1": 1,
   "julius:kokoro:r1": 2
  },
- "proxima_config": "2",
+ "proxima_config": "1",
  "falhas_em": {
   "thomas_shelby_peaky_blinders:kokoro:r1": "2026-11-02T19:30:51",
   "thomas_shelby_peaky_blinders:francisca:r1": "2026-10-22T05:36:33",

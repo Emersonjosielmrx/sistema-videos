@@ -1,0 +1,11 @@
+Narrador (voz clonada): chiquinha
+Voz base: edge Francisca
+Config 2 (timbre forte, como as amostras aprovadas): index_rate 0,80, protect 0,33, volume_envelope 0,80 em todas as frases
+Canal: novo_historias_em_frames  |  título: COMO COMEÇAR A INVESTIR do zero e TER RENDER MAIS dinheiro com plano certo
+Vídeo: D:\hipercool-materiais\animes recap\shorts\sem-obra-b5a370_cap1_20261209\video.mp4
+
+frase 0: kokoro x1.0 | clima normal | tom +0 | index 0.8 | protect 0.33 | vol 0.8 | Ué, investir é mais cabeça do que dinheiro mesmo?
+frase 1: francisca -1% | clima epico | tom -1 | index 0.8 | protect 0.33 | vol 0.8 | Napoleon Hill manda ter meta, plano e investir sempre, bem diferente do Seu Madruga.
+frase 2: francisca +16% | clima engracado | tom +0 | index 0.8 | protect 0.33 | vol 0.8 | Isso, isso, isso!
+frase 3: kokoro x0.95 | clima tensao | tom -1 | index 0.8 | protect 0.33 | vol 0.8 | Com persistência e estudo cê vence as crises e escolhe melhor.
+frase 4: kokoro x1.15 | clima normal | tom +1 | index 0.8 | protect 0.33 | vol 0.8 | Investir não é só pra especialista, qualquer um que planeja já pode começar hoje, mas apos

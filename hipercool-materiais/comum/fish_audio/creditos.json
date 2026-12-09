@@ -9,8 +9,8 @@
   "lido_em": "2026-11-22T16:15"
  },
  "jogoscomia@gmail.com": {
-  "logado": true,
-  "erro": null,
+  "logado": false,
+  "erro": "deslogada",
   "lido_em": "2026-11-22T16:20",
   "restantes": 3973,
   "total": 8000,
@@ -52,8 +52,8 @@
  "fabiovideoseducativos@gmail.com": {
   "restantes": 6681,
   "total": 8000,
-  "logado": true,
-  "erro": null,
+  "logado": false,
+  "erro": "deslogada",
   "gasto_desde_leitura": 0,
   "lido_em": "2026-11-22T10:46"
  },
@@ -138,8 +138,8 @@
   "lido_em": "2026-11-20T06:21"
  },
  "mentoriaiapro@gmail.com": {
-  "logado": true,
-  "erro": null,
+  "logado": false,
+  "erro": "deslogada",
   "restantes": 6574,
   "total": 8000,
   "gasto_desde_leitura": 0,
@@ -162,8 +162,8 @@
   "lido_em": "2026-11-23T10:44"
  },
  "revolutionemerson2@gmail.com": {
-  "logado": true,
-  "erro": null,
+  "logado": false,
+  "erro": "deslogada",
   "restantes": 6848,
   "total": 8000,
   "gasto_desde_leitura": 0,
@@ -180,8 +180,8 @@
  "canalalucinaai@gmail.com": {
   "restantes": 6845,
   "total": 8000,
-  "logado": true,
-  "erro": null,
+  "logado": false,
+  "erro": "deslogada",
   "gasto_desde_leitura": 0,
   "lido_em": "2026-11-22T10:24"
  },
@@ -196,8 +196,8 @@
  "canalhistoriacomia@gmail.com": {
   "restantes": 6859,
   "total": 8000,
-  "logado": true,
-  "erro": null,
+  "logado": false,
+  "erro": "deslogada",
   "gasto_desde_leitura": 0,
   "lido_em": "2026-11-26T17:04"
  },
@@ -244,8 +244,8 @@
  "emersonjosiel1995@gmail.com": {
   "restantes": 6859,
   "total": 8000,
-  "logado": true,
-  "erro": null,
+  "logado": false,
+  "erro": "deslogada",
   "gasto_desde_leitura": 0,
   "lido_em": "2026-11-23T08:23"
  },
@@ -276,8 +276,8 @@
  "emersonjosiel2033@gmail.com": {
   "restantes": 6711,
   "total": 8000,
-  "logado": true,
-  "erro": null,
+  "logado": false,
+  "erro": "deslogada",
   "gasto_desde_leitura": 0,
   "lido_em": "2026-11-20T22:53"
  },
@@ -308,8 +308,8 @@
  "en1653964@gmail.com": {
   "restantes": 6851,
   "total": 8000,
-  "logado": true,
-  "erro": null,
+  "logado": false,
+  "erro": "deslogada",
   "gasto_desde_leitura": 0,
   "lido_em": "2026-11-26T17:06"
  },
@@ -364,8 +364,8 @@
  "emersonjosiel2038@gmail.com": {
   "restantes": 6818,
   "total": 8000,
-  "logado": true,
-  "erro": null,
+  "logado": false,
+  "erro": "deslogada",
   "gasto_desde_leitura": 0,
   "lido_em": "2026-11-23T09:25"
  },
