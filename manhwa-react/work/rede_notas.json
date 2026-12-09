@@ -9111,5 +9111,38 @@
    "cenareact": 2.0,
    "empresariointeligenteia": 1.0
   }
+ },
+ "veo:alucinaai_20261209_153726": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fatochocante": 4.0,
+   "fiodameada": 3.0,
+   "animenoturno": 2.0,
+   "historiasemframes": 2.0,
+   "cenareact": 1.0,
+   "assistiainvestimentos": 0.0
+  }
+ },
+ "veo:noticias_de_ia_20261209_135831": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "assistiainvestimentos": 5.0,
+   "empresariointeligenteia": 7.0,
+   "fatochocante": 6.0,
+   "vendasqueescalam": 4.0,
+   "clinicalucrativaia": 4.0,
+   "leielucro": 3.0
+  }
+ },
+ "veo:motivacao_ia_20261208_224359": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "historiasemframes": 7.0,
+   "assistiainvestimentos": 6.0,
+   "empresariointeligenteia": 5.0,
+   "vendasqueescalam": 5.0,
+   "codigobilhao3d": 4.0,
+   "imovelemfoco": 4.0
+  }
  }
 }

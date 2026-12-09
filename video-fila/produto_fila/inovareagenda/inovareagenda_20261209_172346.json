@@ -1,0 +1,112 @@
+{
+ "conta": "inovareagenda",
+ "produto": "agenda_ia",
+ "marca": "Inovare Agenda",
+ "titulo": "Agenda IA: atendimento com calma no WhatsApp",
+ "legenda": "Quando o cliente demora para decidir o horário, o atendimento não precisa travar nem gerar estresse na recepção. 💬\nA Agenda IA conduz a conversa com calma direto no WhatsApp, confirma e reagenda sozinha, sem duplo agendamento.\nVeja como aplicar no seu negócio pelo link no perfil. ✨\n\n👉 Chame no direct • link no perfil\n\n#agendamentoonline #clinica #salaodebeleza #barbearia #inteligenciaartificial",
+ "roteiro": {
+  "gancho_tela": "Cliente demora para escolher horário?",
+  "pergunta_cliente": "Sua recepção perde a paciência quando o cliente demora para escolher?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Aqui na minha barbearia, a recepção se estressava quando o cliente demorava para escolher o horário.",
+    "visual": "imagem",
+    "cenario_en": "standing behind a clean modern Brazilian barbershop reception desk, tidy, well lit",
+    "destaques": [
+     "recepção se estressava",
+     "demorava para escolher"
+    ],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovareagenda_20261209_172457_1.png",
+    "prompt_en": "standing behind a clean modern Brazilian barbershop reception desk, tidy, well lit, no people in focus"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "A Agenda IA mostra os horários livres no WhatsApp, espera com calma e marca sozinha, sem gerar duplo agendamento.",
+    "visual": "veo",
+    "prompt_en": "a tidy modern Brazilian barbershop interior during the day, barber working with a client seen from the side, warm natural light, cinematic, no text, no logos",
+    "destaques": [
+     "mostra os horários livres",
+     "marca sozinha"
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Hoje o cliente escolhe no tempo dele e minha agenda segue organizada o dia inteiro, sem conflito.",
+    "visual": "imagem",
+    "cenario_en": "standing in a clean modern Brazilian barbershop reception area, tidy, well lit",
+    "destaques": [
+     "escolhe no tempo dele",
+     "organizada o dia inteiro"
+    ],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovareagenda_20261209_172457_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovareagenda_20261209_172457_1.png",
+    "prompt_en": "standing in a clean modern Brazilian barbershop reception area, tidy, well lit, no people in focus"
+   }
+  ],
+  "legenda": "Quando o cliente demora para decidir o horário, o atendimento não precisa travar nem gerar estresse na recepção. 💬\nA Agenda IA conduz a conversa com calma direto no WhatsApp, confirma e reagenda sozinha, sem duplo agendamento.\nVeja como aplicar no seu negócio pelo link no perfil. ✨",
+  "titulo": "Agenda IA: atendimento com calma no WhatsApp",
+  "modelo_roteiro": "gemini-4-argon",
+  "pauta_id": "cliente_indeciso",
+  "pauta_tipo": "como_funciona",
+  "tempo_roteiro_s": 71,
+  "tentativas_roteiro": 2
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "fatos_desconhecidos",
+ "efeito_transicao": "eletrico",
+ "trilha": "calm_chill.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\inovareagenda_20261209_172346\\veo_2.mp4",
+ "duracao_s": 31.79,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-09T19:25:01",
+ "variante": "dono_abre_fecha_veo_meio",
+ "cenas_dono_feitas": [],
+ "mesma_foto": false,
+ "veo_broll_feitos": [
+  2
+ ],
+ "veo_extra_feitos": [],
+ "veo_total": 1,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 5.16,
+   "fala": "Sua recepção perde a paciência quando o cliente demora para escolher?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 5.16,
+   "fim": 11.73,
+   "fala": "Aqui na minha barbearia, a recepção se estressava quando o cliente demorava para escolher o horário.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 2,
+   "ini": 11.73,
+   "fim": 21.11,
+   "fala": "A Agenda IA mostra os horários livres no WhatsApp, espera com calma e marca sozinha, sem gerar duplo agendamento.",
+   "tipo": "veo"
+  },
+  {
+   "n": 3,
+   "ini": 21.11,
+   "fim": 27.85,
+   "fala": "Hoje o cliente escolhe no tempo dele e minha agenda segue organizada o dia inteiro, sem conflito.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 4,
+   "ini": 27.85,
+   "fim": 31.79,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ]
+}

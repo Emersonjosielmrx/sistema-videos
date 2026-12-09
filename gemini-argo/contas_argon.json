@@ -4,35 +4,41 @@
    "email": "emersonjosiel2029@gmail.com",
    "apelido": "emersonjosiel2029",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-09T16:01",
+   "ultimo_uso": "2026-12-09T18:44",
    "erros_seguidos": 0,
-   "volta_exata": false,
+   "volta_exata": true,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 3705,
+    "ok": 3743,
     "erros": 553,
-    "seg_total": 125885.0
+    "seg_total": 126895.3
    },
    "ultimo_erro": "resposta vazia",
-   "voltou_em": "2026-12-09T14:21",
-   "cookies_novos_em": "<SEGREDO_REMOVIDO>"
+   "voltou_em": "2026-12-09T16:33",
+   "cookies_novos_em": "<SEGREDO_REMOVIDO>",
+   "confirmar_volta": true,
+   "espera_min": 14,
+   "sem_cota_ate": "2026-12-09T20:16"
   },
   {
    "email": "emersonjosiel2030@gmail.com",
    "apelido": "emersonjosiel2030",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-09T15:33",
+   "ultimo_uso": "2026-12-09T20:02",
    "erros_seguidos": 0,
-   "volta_exata": false,
+   "volta_exata": true,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 2160,
+    "ok": 2201,
     "erros": 497,
-    "seg_total": 86999.6
+    "seg_total": 87691.5
    },
    "voltou_em": "2026-12-09T11:11",
    "ultimo_erro": "HTTPSConnectionPool(host='gemini.google.com', port=443): Max retries exceeded with url: /app (Caused by SSLError(SSLEOFE",
-   "cookies_novos_em": "<SEGREDO_REMOVIDO>"
+   "cookies_novos_em": "<SEGREDO_REMOVIDO>",
+   "confirmar_volta": true,
+   "espera_min": 14,
+   "sem_cota_ate": "2026-12-09T20:18"
   },
   {
    "email": "comoseriasecomia@gmail.com",
@@ -98,14 +104,14 @@
    "email": "inovaremanhwaversethai@gmail.com",
    "apelido": "inovaremanhwaversethai",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-09T15:23",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-12-09T20:03",
+   "erros_seguidos": 0,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1495,
+    "ok": 1509,
     "erros": 582,
-    "seg_total": 60483.6
+    "seg_total": 60645.0
    },
    "ultimo_erro": "resposta vazia",
    "voltou_em": "2026-12-09T08:11",
@@ -147,8 +153,7 @@
    "ultimo_erro": "resposta vazia",
    "volta_exata": false,
    "voltou_em": "2026-12-09T13:26",
-   "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "inovaremanhwaverseing@gmail.com",

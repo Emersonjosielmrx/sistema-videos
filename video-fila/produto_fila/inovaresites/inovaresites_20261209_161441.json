@@ -1,0 +1,125 @@
+{
+ "conta": "inovaresites",
+ "produto": "landing_page",
+ "marca": "Inovare Sites",
+ "titulo": "Para onde mandar os cliques dos seus anúncios",
+ "legenda": "Mandar tráfego de anúncios para um perfil confuso faz você perder interessados no caminho.\nCom uma página de vendas pronta e vídeo de demonstração, seu produto fica claro desde o primeiro clique.\nSaiba como estruturar a sua no link no perfil. 👇\n\n👉 Chame no direct • link no perfil",
+ "roteiro": {
+  "gancho_tela": "Para onde vai seu anúncio?",
+  "pergunta_cliente": "Investe em anúncios e o cliente se perde no perfil?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Eu investia em anúncios, mas mandava as pessoas para um perfil confuso e perdia o interesse delas.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "standing in a bright, tidy small business office, well lit, professional",
+    "real_tema": "caso_de_uso",
+    "destaques": [
+     "investia em anúncios",
+     "perfil confuso"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261208_175623_1.png"
+   },
+   {
+    "rotulo": "A solução",
+    "fala": "Passei a direcionar os cliques para uma página de vendas pronta com vídeo de demonstração.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "sitting at a clean, tidy desk in a modern Brazilian office, well lit",
+    "real_tema": "caso_de_uso",
+    "destaques": [
+     "página de vendas pronta",
+     "vídeo de demonstração"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261208_175623_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261208_175623_1.png"
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Agora a comunicação apresenta bem meu produto e transforma quem clica no anúncio em cliente.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "standing near a bright window in a tidy, well lit Brazilian office",
+    "real_tema": "caso_de_uso",
+    "destaques": [
+     "apresenta bem meu produto",
+     "anúncio em cliente"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261208_175623_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261208_175623_1.png"
+   }
+  ],
+  "legenda": "Mandar tráfego de anúncios para um perfil confuso faz você perder interessados no caminho.\nCom uma página de vendas pronta e vídeo de demonstração, seu produto fica claro desde o primeiro clique.\nSaiba como estruturar a sua no link no perfil. 👇",
+  "titulo": "Para onde mandar os cliques dos seus anúncios",
+  "modelo_roteiro": "gemini-4-argon",
+  "pauta_id": "anuncio_sem_retorno",
+  "pauta_tipo": "caso_de_uso",
+  "tempo_roteiro_s": 70,
+  "tentativas_roteiro": 1
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "fatos_desconhecidos",
+ "efeito_transicao": "eletrico",
+ "trilha": "Beyond - Patrick Patrikios.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\inovaresites_20261209_161441\\dono_3.mp4",
+ "duracao_s": 30.15,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-09T17:02:43",
+ "variante": "dono_tres_veo_final",
+ "cenas_dono_feitas": [
+  1,
+  2,
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [],
+ "veo_extra_feitos": [
+  "cartao"
+ ],
+ "veo_total": 4,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.08,
+   "fala": "Investe em anúncios e o cliente se perde no perfil?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.08,
+   "fim": 11.91,
+   "fala": "Eu investia em anúncios, mas mandava as pessoas para um perfil confuso e perdia o interesse delas.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 11.91,
+   "fim": 18.37,
+   "fala": "Passei a direcionar os cliques para uma página de vendas pronta com vídeo de demonstração.",
+   "tipo": "dono"
+  },
+  {
+   "n": 3,
+   "ini": 18.37,
+   "fim": 26.2,
+   "fala": "Agora a comunicação apresenta bem meu produto e transforma quem clica no anúncio em cliente.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 26.2,
+   "fim": 30.15,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ]
+}

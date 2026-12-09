@@ -1074,7 +1074,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-11-15T05:08:39",
     "ultimo_sinal": {
-     "em": "2026-12-09T13:18:05",
+     "em": "2026-12-09T18:17:07",
      "tipo": "saude_morto",
      "maquina": "acer"
     },
@@ -1134,9 +1134,9 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-31T11:07:58",
     "ultimo_sinal": {
-     "em": "2026-12-04T19:23:00",
-     "tipo": "saude_morto",
-     "maquina": "sti"
+     "em": "2026-12-09T16:49:50",
+     "tipo": "sessao_expirada",
+     "maquina": "?"
     },
     "historico": [
      {
@@ -1809,7 +1809,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-31T00:08:01",
     "ultimo_sinal": {
-     "em": "2026-12-09T13:20:30",
+     "em": "2026-12-09T17:18:08",
      "tipo": "saude_morto",
      "maquina": "pc2"
     },
@@ -2124,7 +2124,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-29T22:09:34",
     "ultimo_sinal": {
-     "em": "2026-12-09T11:18:00",
+     "em": "2026-12-09T16:20:01",
      "tipo": "saude_morto",
      "maquina": "pc2"
     },
@@ -2189,9 +2189,9 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-31T18:07:57",
     "ultimo_sinal": {
-     "em": "2026-12-02T13:17:52",
-     "tipo": "saude_morto",
-     "maquina": "sti"
+     "em": "2026-12-09T16:49:50",
+     "tipo": "sessao_expirada",
+     "maquina": "?"
     },
     "historico": [
      {
@@ -2294,9 +2294,9 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-31T01:07:58",
     "ultimo_sinal": {
-     "em": "2026-12-08T18:31:08",
+     "em": "2026-12-09T16:49:50",
      "tipo": "sessao_expirada",
-     "maquina": "pc1"
+     "maquina": "?"
     },
     "historico": [
      {
@@ -2569,7 +2569,7 @@
     "desde": "2026-10-30T10:07:57",
     "ultimo_degrau": "2026-11-05T13:08:06",
     "ultimo_sinal": {
-     "em": "2026-12-09T14:16:07",
+     "em": "2026-12-09T18:17:07",
      "tipo": "saude_morto",
      "maquina": "acer"
     },
@@ -2734,7 +2734,7 @@
     "desde": "2026-10-31T06:07:57",
     "ultimo_degrau": "2026-11-11T17:08:03",
     "ultimo_sinal": {
-     "em": "2026-12-09T11:18:00",
+     "em": "2026-12-09T16:20:01",
      "tipo": "saude_morto",
      "maquina": "pc2"
     },
@@ -4497,9 +4497,9 @@
    "desde": "2026-10-29T22:09:34",
    "ultimo_degrau": "2026-10-29T22:09:34",
    "ultimo_sinal": {
-    "em": "2026-12-09T14:18:13",
+    "em": "2026-12-09T18:17:07",
     "tipo": "saude_morto",
-    "conta": "inovaremanhwaverse6"
+    "conta": "filmescomia00"
    },
    "historico": [
     {

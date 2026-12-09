@@ -1,6 +1,6 @@
 # Aprendizado com os parceiros — PARA IMPLEMENTAR (refeito a cada rodada; não editar à mão)
 
-Atualizado 09/12/2026 13:19. Gerado por D:\video-fila\aprendizado.py.
+Atualizado 09/12/2026 17:56. Gerado por D:\video-fila\aprendizado.py.
 
 OBRIGATÓRIO (dona 01/11): ninguém implanta isto sozinho — o chat que for melhorar vídeo analisa estes itens
 ANTES de editar e marca cada um. Passo a passo: D:\video-fila\aprendizado\LEIA_ANTES_DE_MELHORAR.md
@@ -14,28 +14,9 @@ com backup) ou descartar com motivo. Depois:
 Candidato = o dono não respondeu em 24 h e a nota era >= 7: é sugestão, não ordem. Cuidado com o que já existe
 na produção, com humor/visual que derruba monetização e com marca do parceiro (não copiar marca).
 
-## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (3)
+## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (0)
 
-### 1. [visual] Estilo de arte indie/esboço em preto e branco (estilo zine/quadrinho alternativo) com furos no corpo.
-- visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
-- como aplicar: Usar imagens estáticas ou breves inserções em cenas de explicação abstrata com estilo de hachura/sketch em preto e branco para contraste visual marcante.
-- por que é novo: Apesar de termos memes PNG e séries, não usamos um estilo visual inteiramente estilizado em desenho preto e branco tipo hachura/esboço cru como transição ou ilustração de cena conceitual.
-- exemplos: https://www.youtube.com/watch?v=SVp062yfB-g seg 145.5 (trecho b29efd00.mp4)
-- ids: b29efd00
-
-### 2. [efeito] Cena de múltiplas projeções holográficas/trajetórias wireframe sobrepostas (efeito multiverso/fantasmas temporais).
-- visto em 1 vídeo(s) · nota máx. 7 · modelos: gemini
-- como aplicar: Aplicar sobreposição de silhuetas wireframe com efeito glow (neon) em cenas de duplicação, repetição de ações ou multiverso.
-- por que é novo: O efeito de múltiplos clones em wireframe luminoso/neon roxo/laranja mostrando linhas de tempo paralelas é mais avançado que nossos efeitos padrão de zoom ou transições simples.
-- exemplos: https://www.youtube.com/watch?v=SVp062yfB-g seg 320.0 (trecho e4f52401.mp4)
-- ids: e4f52401
-
-### 3. [transição] Corte dinâmico por fenda/rasgo de glitch vermelho estilizado no estilo Spider-Verse.
-- visto em 1 vídeo(s) · nota máx. 9 · modelos: gemini
-- como aplicar: Criar transições rápidas de cena utilizando recortes geométricos com linhas diagonais/verticais vermelhas vibrantes e efeito de cromatismo/glitch.
-- por que é novo: Embora tenhamos divisores elétricos, o rasgo gráfico estilizado com glitch em blocos vermelhos verticais imitando a estética do filme de animação é único e altamente dinâmico.
-- exemplos: https://www.youtube.com/watch?v=SVp062yfB-g seg 203.6 (trecho 069a5635.mp4)
-- ids: 069a5635
+(nenhum)
 
 ## B. Candidatos (sem resposta em 24 h): 520 grupo(s), os 40 mais fortes
 

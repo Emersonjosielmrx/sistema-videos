@@ -1234,3 +1234,14 @@ STATUS: OK
 - Causa provável: Funcionamento normal e contínuo do sistema de filas e pausas automáticas.
 - CONSERTO PROPOSTO: Nenhum (Modo só aviso ativo — nenhuma intervenção necessária).
 - Estado: NADA A FAZER
+## 20261209_1655 — parceiro-render: anime_auto.py rodando e aguardando novos shorts / candidatos
+- Motivo / O que achei (trecho de log): `_parceiro_20261209.log` estacionado após conferência de canais (Nenhum candidato short disponível). Busca do `anime_ocioso` registra timeouts ocasionais em `yt-dlp` devidos a proteção de IP / rate limit transitório, já tratados pelas pausas automáticas. Processos Python ativos e operando normalmente.
+- Causa provável: Intervalo normal de descoberta e ausência momentânea de novos shorts candidatos nos canais monitorados, aliado ao comportamento padrão de proteção/pausa do yt-dlp.
+- CONSERTO PROPOSTO: nenhum
+- Estado: NADA A FAZER
+## 20261209_1935 — vigia geral: PC1 e PC2 operando normalmente, recaps longos processados pelo worker e shorts atualizados
+- Motivo / O que achei (trecho de log): `anime_ocioso_20261209.log` registra conclusão recente de vídeo longo (`final_anime_deitado.mp4` gerado pelo worker PC2 para o ID `1HPKL8c9A7A`). `anime_health_monitor.log` reporta checagens periódicas e WiseMemoryOptimizer ativo. Rate limits temporários do `yt-dlp` tratados pelas pausas e retentativas automáticas.
+- Causa provável: Funcionamento autônomo e contínuo das filas de produção entre PC1 e PC2.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso: sistema operando perfeitamente dentro da normalidade).
+- Estado: NADA A FAZER
+STATUS: OK

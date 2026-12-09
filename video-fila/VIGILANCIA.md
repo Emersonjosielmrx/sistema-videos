@@ -1,38 +1,41 @@
-# Vigilância 24 h — 2026-12-09T15:51:28
+# Vigilância 24 h — 2026-12-09T19:51:04
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (28)
+## Alarmes desta volta (31)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
-- tiktok: 7 posts até 15:50, normal ~35
-- tiktok: mesmo erro 64x em 6 h
-- tiktok: mesmo erro 61x em 6 h
-- tiktok: mesmo erro 21x em 6 h
+- tiktok: 7 posts até 19:50, normal ~35
+- tiktok: mesmo erro 66x em 6 h
+- tiktok: mesmo erro 66x em 6 h
+- tiktok: mesmo erro 22x em 6 h
 - facebook: mesmo erro 10x em 6 h
 - facebook: mesmo erro 6x em 6 h
 - facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 126 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 41 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 124 h (limite 30 h)
-- Longos no YouTube: sem sucesso há 211 h (limite 36 h)
+- Carrossel Advance Solar: sem sucesso há 130 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 45 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 128 h (limite 30 h)
+- Longos no YouTube: sem sucesso há 215 h (limite 36 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - celulares: nenhum post OK há 3 h+ (5 ok de 6 hoje, 65 na fila)
 - celulares: 6 vídeos esperando conferência da troca da @
 - celulares: 4 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: BackupCachesHipercool (0x1, 09 06:10)
-- [ronda] TAREFAS COM ERRO: BackupDriveVideos (0x1, 09 14:40)
+- [ronda] TAREFAS COM ERRO: BackupDriveVideos (0x1, 09 18:40)
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 09 06:10)
 - [ronda] TAREFAS COM ERRO: DriveChaveRenovar (0x1, 09 04:20)
+- [ronda] TAREFAS COM ERRO: ParceiroRvcHibrido (0x1, 09 19:05)
 - [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 09 01:30)
-- [ronda] TAREFAS COM ERRO: RecapAlimentar (0x1, 09 15:15)
-- [ronda] TAREFAS COM ERRO: ShortsNoASUSX (0x1, 09 15:16)
-- [ronda] TAREFAS COM ERRO: ShortsNoITAU (0x1, 09 15:11)
+- [ronda] TAREFAS COM ERRO: RecapAlimentar (0x1, 09 19:15)
+- [ronda] TAREFAS COM ERRO: ShortsNoASUSX (0x1, 09 19:16)
+- [ronda] TAREFAS COM ERRO: ShortsNoITAU (0x1, 09 19:11)
 - [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
+- [ronda] asusx: [asusx] !! FORA
+- [ronda] hp: [hp] !! FORA
 - [ronda] x200ma: [x200ma] !! FORA
 
-## Casos abertos (129)
+## Casos abertos (131)
 - [revisar] [ronda] ESTADO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min) (gemini-4-argon)
 - [consertar] Facebook Invento React: 0 Reels hoje (gemini-4-argon)
 - [consertar] [ronda] TAREFAS COM ERRO: ProxiesGratisTeste (0x41306, 30 00:00) (-)
@@ -162,6 +165,8 @@
 - [consertar] Carrossel Globo Solar: sem sucesso há 30 h (limite 30 h) (-)
 - [consertar] [ronda] MAQUINA: !! DISCO C QUASE CHEIO (-)
 - [consertar] [ronda] PRODUCAO DE VIDEO: !! ia-midia parado ha 12 h (limite 12 h) (-)
+- [consertar] [ronda] asusx: [asusx] !! FORA (-)
+- [consertar] [ronda] hp: [hp] !! FORA (-)
 
 ## Últimos fechados
 - [falso] [ronda] TAREFAS COM ERRO: PainelClientes_Coletar (0x1, 06 15:02) — - / -

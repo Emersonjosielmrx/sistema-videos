@@ -1,9 +1,11 @@
-import {Config} from '@remotion/cli/config';
+import {
+  Config
+} from '@remotion/cli';
 
-Config.setVideoImageFormat('jpeg');
-Config.setConcurrency(1);
-Config.setOverwriteOutput(true);
-Config.setDelayRenderTimeoutInMilliseconds(120000);
-Config.setChromiumOpenGlRenderer('swangle');
-// Config.setBrowserExecutable('C:/Program Files/Google/Chrome/Application/chrome.exe');
+Config.setVideoConfiguration({
+  fps: 30,
+  width: 1080,
+  height: 1920,
+});
 
+Config.setEntryPoint(`src/index.ts`);
