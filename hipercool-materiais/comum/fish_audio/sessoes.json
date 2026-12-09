@@ -1,18 +1,18 @@
 {
  "vendeafiliados3@gmail.com": {
   "token": "<SEGREDO_REMOVIDO>",
-  "workspace": "810ae35aadfd4c298dd2b1b00b9f27ce",
+  "workspace": null,
   "nasceu_em": "2026-11-19T01:22",
-  "gravado_em": "2026-11-26T17:54",
-  "ok_em": "2026-11-26T17:54",
+  "gravado_em": "2026-12-08T23:02",
+  "ok_em": "2026-12-08T23:02",
   "morta": false
  },
  "jogoscomia@gmail.com": {
   "token": "<SEGREDO_REMOVIDO>",
   "workspace": "5f7fef9f39b848b9bc4e0ece3f52b07c",
   "nasceu_em": "2026-11-18T21:52",
-  "gravado_em": "2026-11-26T17:58",
-  "ok_em": "2026-11-26T17:58",
+  "gravado_em": "2026-12-08T23:08",
+  "ok_em": "2026-12-08T23:08",
   "morta": false
  },
  "contapessoal@gmail.com": {
@@ -51,17 +51,17 @@
   "token": "<SEGREDO_REMOVIDO>",
   "workspace": "6e0d7474f2ad4a8d8cc15d739d51bf5d",
   "nasceu_em": "2026-11-19T09:40",
-  "gravado_em": "2026-11-26T17:42",
-  "ok_em": "2026-11-26T17:42",
+  "gravado_em": "2026-12-08T22:58",
+  "ok_em": "2026-12-08T22:58",
   "morta": false
  },
  "fabricadeautomacoes0@gmail.com": {
   "token": "<SEGREDO_REMOVIDO>",
   "workspace": "fc154477f9f641dcac3df74f385c8784",
   "nasceu_em": "2026-11-19T09:43",
-  "gravado_em": "2026-11-26T16:34",
-  "ok_em": "2026-11-26T16:34",
-  "morta": false
+  "gravado_em": "2026-12-08T22:19",
+  "ok_em": "2026-12-08T22:19",
+  "morta": true
  },
  "filmescomia1@gmail.com": {
   "token": "<SEGREDO_REMOVIDO>",
@@ -107,9 +107,9 @@
   "token": "<SEGREDO_REMOVIDO>",
   "workspace": "7261e3ceb6c641edaaa62d701f7f746f",
   "nasceu_em": "2026-11-19T10:26",
-  "gravado_em": "2026-11-26T17:34",
-  "ok_em": "2026-11-26T17:37",
-  "morta": false
+  "gravado_em": "2026-12-08T22:56",
+  "ok_em": "2026-12-08T22:56",
+  "morta": true
  },
  "inovaremultiatendimento@gmail.com": {
   "token": "<SEGREDO_REMOVIDO>",
@@ -123,16 +123,16 @@
   "token": "<SEGREDO_REMOVIDO>",
   "workspace": "73505fd0bb67485b9bc41c67cba2e79a",
   "nasceu_em": "2026-11-19T10:35",
-  "gravado_em": "2026-11-26T17:02",
-  "ok_em": "2026-11-26T17:02",
+  "gravado_em": "2026-12-08T22:29",
+  "ok_em": "2026-12-08T22:29",
   "morta": false
  },
  "mentoriaiapro@gmail.com": {
   "token": "<SEGREDO_REMOVIDO>",
   "workspace": "80863c4ed7ae44fa8c964b4ea40847db",
   "nasceu_em": "2026-11-19T11:12",
-  "gravado_em": "2026-11-26T17:51",
-  "ok_em": "2026-11-26T17:51",
+  "gravado_em": "2026-12-08T23:01",
+  "ok_em": "2026-12-08T23:01",
   "morta": false
  },
  "msenergypara@gmail.com": {
@@ -156,8 +156,8 @@
   "token": "<SEGREDO_REMOVIDO>",
   "workspace": "d0d1b0f4e44e4e53a370e6b5fb7560a0",
   "nasceu_em": "2026-11-19T11:36",
-  "gravado_em": "2026-11-26T17:07",
-  "ok_em": "2026-11-26T17:10",
+  "gravado_em": "2026-12-08T22:35",
+  "ok_em": "2026-12-08T22:35",
   "morta": false
  },
  "fabricadeautomacoesia@gmail.com": {
@@ -180,8 +180,8 @@
   "token": "<SEGREDO_REMOVIDO>",
   "workspace": "a118e2f094284eb6963b9d115bb28c7a",
   "nasceu_em": "2026-11-19T13:47",
-  "gravado_em": "2026-11-26T17:13",
-  "ok_em": "2026-11-26T17:13",
+  "gravado_em": "2026-12-08T22:36",
+  "ok_em": "2026-12-08T22:36",
   "morta": false
  },
  "canalanimescomia@gmail.com": {
@@ -196,24 +196,24 @@
   "token": "<SEGREDO_REMOVIDO>",
   "workspace": "eb37bc9bbec84e03bc81a17053c9acfa",
   "nasceu_em": "2026-11-19T13:53",
-  "gravado_em": "2026-11-26T17:02",
-  "ok_em": "2026-11-26T17:04",
+  "gravado_em": "2026-12-08T22:33",
+  "ok_em": "2026-12-08T22:33",
   "morta": false
  },
  "e4487017@gmail.com": {
   "token": "<SEGREDO_REMOVIDO>",
   "workspace": "6778f8fd5eac4d5cbdacf84eabcc72fc",
   "nasceu_em": "2026-11-19T13:59",
-  "gravado_em": "2026-11-25T01:04",
-  "ok_em": "2026-11-25T01:04",
+  "gravado_em": "2026-12-08T22:28",
+  "ok_em": "2026-12-08T22:28",
   "morta": false
  },
  "emersongenc@gmail.com": {
   "token": "<SEGREDO_REMOVIDO>",
-  "workspace": "4723214ca5a342c9af02462103ab5dd9",
+  "workspace": null,
   "nasceu_em": "2026-11-19T14:02",
-  "gravado_em": "2026-12-05T09:32",
-  "ok_em": "2026-12-05T09:32",
+  "gravado_em": "2026-12-08T23:56",
+  "ok_em": "2026-12-08T23:56",
   "morta": false
  },
  "emersongencshin@gmail.com": {
@@ -236,16 +236,16 @@
   "token": "<SEGREDO_REMOVIDO>",
   "workspace": "9b9f903237824e138aa2d7ab93d486b5",
   "nasceu_em": "2026-11-19T14:34",
-  "gravado_em": "2026-11-23T12:46",
-  "ok_em": "2026-11-23T12:46",
+  "gravado_em": "2026-12-08T22:27",
+  "ok_em": "2026-12-08T22:27",
   "morta": false
  },
  "emersonjosiel1995@gmail.com": {
   "token": "<SEGREDO_REMOVIDO>",
   "workspace": "0165760852dd4186b5a004bdda4d1e2d",
   "nasceu_em": "2026-11-19T14:36",
-  "gravado_em": "2026-11-26T17:02",
-  "ok_em": "2026-11-26T17:02",
+  "gravado_em": "2026-12-08T22:31",
+  "ok_em": "2026-12-08T22:31",
   "morta": false
  },
  "emersonjosiel2026@gmail.com": {
@@ -268,16 +268,16 @@
   "token": "<SEGREDO_REMOVIDO>",
   "workspace": "f97210b0f18a45929a90376d1dd358e8",
   "nasceu_em": "2026-11-19T14:48",
-  "gravado_em": "2026-11-26T17:45",
-  "ok_em": "2026-11-26T17:45",
+  "gravado_em": "2026-12-08T22:59",
+  "ok_em": "2026-12-08T22:59",
   "morta": false
  },
  "emersonjosiel2033@gmail.com": {
   "token": "<SEGREDO_REMOVIDO>",
   "workspace": "315d8a1e242e480ba4ec0b7b1be799d1",
   "nasceu_em": "2026-11-19T14:53",
-  "gravado_em": "2026-11-26T17:39",
-  "ok_em": "2026-11-26T17:39",
+  "gravado_em": "2026-12-08T22:57",
+  "ok_em": "2026-12-08T22:57",
   "morta": false
  },
  "emersonjosiel2034@gmail.com": {
@@ -292,24 +292,24 @@
   "token": "<SEGREDO_REMOVIDO>",
   "workspace": "4ebd8cb0e5674b63b55107f9d8650997",
   "nasceu_em": "2026-11-19T15:04",
-  "gravado_em": "2026-11-26T17:22",
-  "ok_em": "2026-11-26T17:26",
+  "gravado_em": "2026-12-08T22:44",
+  "ok_em": "2026-12-08T22:44",
   "morta": false
  },
  "emersonjosiel649@gmail.com": {
   "token": "<SEGREDO_REMOVIDO>",
   "workspace": "097f2a2c845f4d929873df4407985e4f",
   "nasceu_em": "2026-11-19T15:11",
-  "gravado_em": "2026-11-25T04:05",
-  "ok_em": "2026-11-25T04:05",
+  "gravado_em": "2026-12-08T22:26",
+  "ok_em": "2026-12-08T22:26",
   "morta": false
  },
  "en1653964@gmail.com": {
   "token": "<SEGREDO_REMOVIDO>",
   "workspace": "0bd4edb903a840c9b807d5b6b80fd525",
   "nasceu_em": "2026-11-19T15:14",
-  "gravado_em": "2026-11-26T17:04",
-  "ok_em": "2026-11-26T17:06",
+  "gravado_em": "2026-12-08T22:34",
+  "ok_em": "2026-12-08T22:34",
   "morta": false
  },
  "inovaremanhwaverse5@gmail.com": {
@@ -324,16 +324,16 @@
   "token": "<SEGREDO_REMOVIDO>",
   "workspace": "b8e38b7480684f8c9aee44f3740963a2",
   "nasceu_em": "2026-11-19T15:19",
-  "gravado_em": "2026-11-26T17:19",
-  "ok_em": "2026-11-26T17:19",
+  "gravado_em": "2026-12-08T22:42",
+  "ok_em": "2026-12-08T22:42",
   "morta": false
  },
  "inovaremanhwaverse9@gmail.com": {
   "token": "<SEGREDO_REMOVIDO>",
   "workspace": "ea649430bff74c7fa61e02ce3390aa3a",
   "nasceu_em": "2026-11-19T15:24",
-  "gravado_em": "2026-11-26T17:48",
-  "ok_em": "2026-11-26T17:48",
+  "gravado_em": "2026-12-08T22:59",
+  "ok_em": "2026-12-08T22:59",
   "morta": false
  },
  "mundosolar1995@gmail.com": {
@@ -364,16 +364,16 @@
   "token": "<SEGREDO_REMOVIDO>",
   "workspace": "9652b2c8b81b47dabec2dc99d0bb7786",
   "nasceu_em": "2026-11-19T15:48",
-  "gravado_em": "2026-11-26T17:16",
-  "ok_em": "2026-11-26T17:16",
+  "gravado_em": "2026-12-08T22:38",
+  "ok_em": "2026-12-08T22:38",
   "morta": false
  },
  "empressinovare@gmail.com": {
   "token": "<SEGREDO_REMOVIDO>",
   "workspace": "585828dd35224a15abeb900ef138fb83",
   "nasceu_em": "2026-11-19T15:53",
-  "gravado_em": "2026-11-24T12:47",
-  "ok_em": "2026-11-24T12:47",
+  "gravado_em": "2026-12-08T22:23",
+  "ok_em": "2026-12-08T22:23",
   "morta": false
  },
  "solarmundo195@gmail.com": {

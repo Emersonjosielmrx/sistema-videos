@@ -1,0 +1,606 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Painel do salão</title><meta name="theme-color" content="#050507">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>__CSS__
+/* agenda em colunas por profissional */
+.ag-topo{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+.ag-grade{display:grid;border:1px solid var(--borda);border-radius:var(--raio);background:var(--card);overflow:auto;max-height:calc(100vh - 190px);position:relative}
+.ag-cab{position:sticky;top:0;z-index:3;background:var(--card2);border-bottom:1px solid var(--borda);padding:10px;font-weight:750;font-size:13px;display:flex;gap:8px;align-items:center;min-width:170px}
+.ag-cab .bol{width:10px;height:10px;border-radius:50%}
+.ag-hora{position:sticky;left:0;z-index:2;background:var(--card2);font-size:11.5px;color:var(--mu);text-align:right;padding:0 8px;border-right:1px solid var(--borda);font-variant-numeric:tabular-nums}
+.ag-cel{border-bottom:1px dashed var(--borda);cursor:pointer;position:relative;min-width:170px}.ag-cel:hover{background:color-mix(in srgb,var(--pri) 7%,transparent)}
+.ag-cel.fechado{background:repeating-linear-gradient(45deg,transparent 0 6px,var(--card2) 6px 12px);cursor:default}
+.ag-item{position:absolute;left:4px;right:4px;border-radius:10px;padding:5px 8px;font-size:12px;overflow:hidden;cursor:pointer;z-index:1;border-left:4px solid var(--c);background:color-mix(in srgb,var(--c) 20%,var(--card));line-height:1.3;transition:transform .12s}
+.ag-item:hover{transform:scale(1.01);z-index:2}.ag-item b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ag-item span{color:var(--tx2)}
+.ag-item.faltou{opacity:.5;text-decoration:line-through}.ag-item.concluido{opacity:.65}.ag-item.atendendo{box-shadow:0 0 0 2px var(--c)}
+.ag-agora{position:absolute;left:0;right:0;height:2px;background:var(--er);z-index:4;pointer-events:none}
+.lista-ag{display:grid;gap:8px}.lista-ag .it{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--borda);border-left:4px solid var(--c);border-radius:14px;padding:11px 13px;cursor:pointer}
+.lista-ag .hr{font-weight:800;font-variant-numeric:tabular-nums;min-width:48px}
+/* comanda */
+.cmd-grade{display:grid;grid-template-columns:1fr 360px;gap:16px}@media (max-width:1000px){.cmd-grade{grid-template-columns:1fr}}
+.itens .it{display:flex;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--borda)}.itens .it:last-child{border-bottom:0}
+.tot{display:flex;justify-content:space-between;padding:4px 0}.tot.g{font-size:22px;font-weight:800;border-top:1px solid var(--borda);margin-top:6px;padding-top:10px}
+.pag-linha{display:grid;grid-template-columns:1fr 120px 36px;gap:8px;margin-bottom:8px}
+.formas{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:10px}.formas button{border:1px solid var(--borda2);background:var(--card2);border-radius:12px;padding:9px 4px;cursor:pointer;font-weight:700;font-size:12.5px}
+.formas button:hover{border-color:var(--pri);color:var(--pri)}
+.catalogo{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;max-height:46vh;overflow:auto}
+.catalogo button{text-align:left;border:1px solid var(--borda);background:var(--card2);border-radius:12px;padding:10px;cursor:pointer}.catalogo button:hover{border-color:var(--pri)}
+.catalogo button b{display:block;font-size:13px}.catalogo button span{font-size:12px;color:var(--mu)}
+.cmd-card{cursor:pointer;transition:transform .15s,border-color .15s}.cmd-card:hover{transform:translateY(-2px);border-color:var(--pri)}
+.barras{display:flex;align-items:flex-end;gap:3px;height:160px;padding-top:10px}.barras div{flex:1;background:linear-gradient(180deg,var(--pri),color-mix(in srgb,var(--pri) 45%,transparent));border-radius:6px 6px 2px 2px;min-height:2px;position:relative}
+.barras div:hover::after{content:attr(data-t);position:absolute;bottom:100%;left:50%;transform:translateX(-50%);background:var(--card3);padding:3px 7px;border-radius:7px;font-size:11px;white-space:nowrap;margin-bottom:4px}
+.hbar{display:flex;align-items:center;gap:10px;margin:7px 0;font-size:13px}.hbar .nm{width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.hbar .tr{flex:1;height:10px;background:var(--card3);border-radius:9px;overflow:hidden}
+.hbar .tr i{display:block;height:100%;background:var(--c,var(--pri));border-radius:9px}.hbar .vl{width:100px;text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.dias-sem{display:grid;gap:8px}.dias-sem .d{display:grid;grid-template-columns:90px 50px 1fr 1fr;gap:8px;align-items:center}
+.link-box{display:flex;gap:8px;align-items:center;background:var(--card2);border:1px dashed var(--borda2);border-radius:12px;padding:8px 8px 8px 14px;font-family:ui-monospace,Consolas,monospace;font-size:13px;word-break:break-all}
+</style></head><body>
+<div id="app"><div class="login"><div class="girando"></div></div></div>
+<script>
+const API = location.origin + '/webhook/sal-api';
+__BASE__
+tema();
+let EU = null, TIMER = null, DIA = null;
+const P = new URLSearchParams(location.search);
+window.TOKEN = guarda.ler('sal_token');
+const PAPEL = { dono: 'Dono', recepcao: 'Recepção', profissional: 'Profissional' };
+const ST = { agendado: ['Agendado', 'info'], confirmado: ['Confirmado', 'ok'], atendendo: ['Atendendo', 'pri'], concluido: ['Concluído', ''], faltou: ['Faltou', 'er'], cancelado: ['Cancelado', 'er'] };
+const FORMAS = { dinheiro: '💵 Dinheiro', pix: '⚡ Pix', debito: '💳 Débito', credito: '💳 Crédito' };
+const DSEM = ['Domingo', 'Segunda', 'Terça', 'Quarta', 'Quinta', 'Sexta', 'Sábado'];
+const iso = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+const hm = s => String(s).slice(11, 16);
+const min = t => { const [h, m] = String(t).split(':').map(Number); return h * 60 + m; };
+const dono = () => EU.usuario.papel === 'dono', recep = () => EU.usuario.papel !== 'profissional';
+const prof = id => EU.profissionais.find(p => p.id == id) || { nome: '?', cor: '#888' };
+const zapLink = (n, t) => 'https://wa.me/' + (String(n).length <= 11 ? '55' : '') + n + (t ? '?text=' + encodeURIComponent(t) : '');
+const selo = s => `<span class="selo ${(ST[s] || [])[1] || ''}"><span class="pt"></span>${(ST[s] || [s])[0]}</span>`;
+const linkAgendar = () => location.origin + '/webhook/sal-agendar?c=' + EU.conta.slug;
+
+function sair(s) { if (!s) api('sair'); guarda.gravar('sal_token', null); window.TOKEN = ''; clearInterval(TIMER); entrar(); }
+function entrar(msg) {
+  telaEntrar({ titulo: 'Painel do salão', emoji: '💈', erro: msg,
+    campos: `<label>Código da conta</label><input id="ct" value="${esc(P.get('c') || guarda.ler('sal_conta') || '')}" autocapitalize="off">
+      <label>Usuário</label><input id="lg" value="${esc(guarda.ler('sal_login') || 'dono')}" autocapitalize="off"><label>Senha</label><input id="sn" type="password">`,
+    rodape: `Ainda não tem conta? <a href="${location.origin}/webhook/sal-criar">Crie grátis</a>`,
+    aoEntrar: async () => { const j = await api('login', { conta: $('#ct').value.trim(), login: $('#lg').value.trim(), senha: $('#sn').value });
+      if (!j.ok) return aviso(j.erro, true); window.TOKEN = j.token; guarda.gravar('sal_token', j.token);
+      guarda.gravar('sal_conta', $('#ct').value.trim().toLowerCase()); guarda.gravar('sal_login', $('#lg').value.trim().toLowerCase()); iniciar(); } });
+}
+async function recarregaEu() { const j = await api('eu'); if (j.ok) EU = j; return j; }
+async function iniciar() {
+  if (!window.TOKEN) return entrar();
+  const j = await recarregaEu(); if (!j.ok) return entrar(j.sair ? '' : j.erro);
+  document.documentElement.style.setProperty('--pri', j.conta.cor || '#A855F7');
+  DIA = j.hoje;
+  const abas = [{ id: 'inicio', nome: 'Início', icone: 'inicio' }, { id: 'agenda', nome: 'Agenda', icone: 'calendario' }];
+  if (recep()) abas.push({ id: 'comandas', nome: 'Comandas', icone: 'doc' }, { id: 'caixa', nome: 'Caixa', icone: 'dinheiro' });
+  else abas.push({ id: 'comandas', nome: 'Comandas', icone: 'doc' });
+  abas.push({ id: 'clientes', nome: 'Clientes', icone: 'pessoas' }, { id: 'comissoes', nome: dono() ? 'Comissões' : 'Minha comissão', icone: 'estrela' });
+  if (dono()) abas.push({ id: 'relatorios', nome: 'Relatórios', icone: 'grafico' }, { id: 'servicos', nome: 'Serviços e produtos', icone: 'tesoura', grupo: 'Ajustes' },
+    { id: 'equipe', nome: 'Equipe e acessos', icone: 'pessoas' }, { id: 'config', nome: 'Meu salão', icone: 'config' });
+  abas.push({ id: 'link', nome: 'Link de agendamento', icone: 'link', grupo: dono() ? '' : 'Compartilhar' });
+  casca({ marca: j.conta.nome, sub: { salao: 'Salão', barbearia: 'Barbearia', ambos: 'Salão e barbearia' }[j.conta.tipo], abas, usuario: j.usuario.nome, papel: PAPEL[j.usuario.papel], aoAbrir: abrir });
+  const h = location.hash.slice(1).split(':');
+  abrir(abas.some(a => a.id === h[0]) ? h[0] : 'inicio', h[1]);
+  clearInterval(TIMER); TIMER = setInterval(() => { if (document.visibilityState === 'visible' && ['inicio', 'agenda', 'comandas'].includes(location.hash.slice(1))) abrir(location.hash.slice(1), null, true); }, 60000);
+}
+function abrir(aba, extra, silencioso) {
+  const t = { inicio: telaInicio, agenda: telaAgenda, comandas: telaComandas, caixa: telaCaixa, clientes: telaClientes, comissoes: telaComissoes, relatorios: telaRelatorios,
+    servicos: telaServicos, equipe: telaEquipe, config: telaConfig, link: telaLink }[aba] || telaInicio;
+  if (!silencioso) $('#tela').innerHTML = '<div class="esqueleto" style="height:110px"></div><div class="esqueleto" style="height:260px;margin-top:14px"></div>';
+  t(extra);
+}
+
+// ── INÍCIO ──
+async function telaInicio() {
+  marcaAba('inicio', 'Olá, ' + EU.usuario.nome.split(' ')[0] + ' 👋', recep() ? `<button class="btn pri" onclick="novaComanda()">${ic('mais')}<span>Nova comanda</span></button>` : '');
+  const j = await api('inicio'); if (!j.ok) return aviso(j.erro, true);
+  bolha('comandas', j.comandas_abertas);
+  const agora = j.agora, prox = j.agenda.filter(a => ['agendado', 'confirmado', 'atendendo'].includes(a.status));
+  $('#tela').innerHTML = `<div class="kpis aparece">
+      ${j.faturamento_hoje != null ? `<div class="kpi" style="--c:#34d399"><div class="bi">${ic('dinheiro')}</div><div><div class="r">Hoje</div><div class="v">${brl(j.faturamento_hoje)}</div></div></div>` : ''}
+      ${j.faturamento_mes != null ? `<div class="kpi" style="--c:#60a5fa"><div class="bi">${ic('grafico')}</div><div><div class="r">No mês</div><div class="v">${brl(j.faturamento_mes)}</div></div></div>` : ''}
+      <div class="kpi"><div class="bi">${ic('calendario')}</div><div><div class="r">Agenda de hoje</div><div class="v">${prox.length}</div></div></div>
+      <div class="kpi" style="--c:#f59e0b"><div class="bi">${ic('estrela')}</div><div><div class="r">${dono() ? 'Atendimentos no mês' : 'Minha comissão no mês'}</div><div class="v">${dono() ? j.atendimentos_mes : brl(j.minha_comissao_mes)}</div></div></div>
+    </div>
+    ${recep() && !j.caixa_aberto ? `<div class="nota" style="margin:12px 0;display:flex;gap:10px;align-items:center">${ic('dinheiro')}<span class="esp">O caixa está fechado. Ele abre sozinho na primeira venda, ou abra agora com o troco do dia.</span><button class="btn pq" onclick="abrir('caixa')">Abrir caixa</button></div>` : ''}
+    <div class="g2" style="margin-top:14px">
+      <div class="card"><h3>${ic('relogio')} Próximos de hoje</h3>
+        ${prox.length ? `<div class="lista-ag">${prox.map(a => itemLista(a, agora)).join('')}</div>` : `<div class="vazio" style="padding:24px"><div class="em">☕</div><b>Agenda livre</b>Nenhum horário pendente hoje.</div>`}
+        <button class="btn fant bl" style="margin-top:10px" onclick="abrir('agenda')">Ver agenda completa</button></div>
+      <div style="display:grid;gap:14px;align-content:start">
+        ${j.aniversariantes.length ? `<div class="card"><h3>🎂 Aniversariantes da semana</h3>${j.aniversariantes.map(c => `<div class="linha" style="padding:5px 0"><b class="esp">${esc(c.nome)}</b><span class="mu">${c.dia}</span>
+          ${c.whatsapp ? `<a class="btn pq" target="_blank" href="${zapLink(c.whatsapp, `Feliz aniversário, ${c.nome.split(' ')[0]}! 🎉 Presente da ${EU.conta.nome}: passe aqui esta semana que tem mimo para você!`)}">${ic('whats')}</a>` : ''}</div>`).join('')}</div>` : ''}
+        ${j.sumidos && j.sumidos.length ? `<div class="card"><h3>💌 Clientes que sumiram (45+ dias)</h3><div class="sub">Um "oi" traz de volta.</div>${j.sumidos.map(c => `<div class="linha" style="padding:5px 0"><b class="esp">${esc(c.nome)}</b><span class="mu pq">${quando(c.ultima)}</span>
+          ${c.whatsapp ? `<a class="btn pq" target="_blank" href="${zapLink(c.whatsapp, `Oi, ${c.nome.split(' ')[0]}! Saudade de você aqui na ${EU.conta.nome} 💜 Bora marcar? ${linkAgendar()}`)}">${ic('whats')}</a>` : ''}</div>`).join('')}</div>` : ''}
+        ${j.estoque_baixo && j.estoque_baixo.length ? `<div class="card"><h3>📦 Estoque baixo</h3>${j.estoque_baixo.map(p => `<div class="linha" style="padding:4px 0"><span class="esp">${esc(p.nome)}</span><span class="selo ${p.estoque <= 0 ? 'er' : 'av'}">${p.estoque} un.</span></div>`).join('')}</div>` : ''}
+        <div class="card"><h3>${ic('link')} Agendamento online</h3><div class="sub">Coloque na bio do Instagram e no WhatsApp.</div>
+          <div class="link-box"><span class="esp">${esc(linkAgendar())}</span><button class="btn pq" onclick="copiar(linkAgendar(),'Link copiado!')">${ic('copiar')}</button></div></div>
+      </div></div>`;
+  $$('[data-ag]').forEach(e => e.onclick = () => abreAgendamento(j.agenda.find(a => a.id == e.dataset.ag)));
+}
+function itemLista(a, agora) {
+  const p = prof(a.profissional_id), atras = agora && a.status !== 'atendendo' && a.inicio < agora;
+  return `<div class="it" style="--c:${esc(p.cor)}" data-ag="${a.id}"><div class="hr">${hm(a.inicio)}</div><div class="esp" style="min-width:0"><b>${esc(a.cliente ? a.cliente.nome : 'Sem nome')}</b>
+    <div class="mu pq">${esc(a.servico)} · ${esc(p.nome)}${a.origem === 'online' ? ' · 📲 online' : ''}</div></div>${atras ? '<span class="selo av">atrasado</span>' : selo(a.status)}</div>`;
+}
+
+// ── AGENDA ──
+async function telaAgenda(dia) {
+  if (dia) DIA = dia;
+  marcaAba('agenda', 'Agenda', `<button class="btn pri" onclick="novoAgendamento()">${ic('mais')}<span>Agendar</span></button>`);
+  const j = await api('agenda', { dia: DIA }); if (!j.ok) return aviso(j.erro, true);
+  const d = new Date(DIA + 'T12:00:00'), passo = j.intervalo, hor = j.horario;
+  const profs = EU.profissionais.filter(p => p.ativo && (recep() || p.id === EU.usuario.profissional_id));
+  const ini = hor ? min(hor[0]) : 480, fim = hor ? min(hor[1]) : 1200;
+  const a0 = Math.min(ini, ...j.itens.map(a => min(hm(a.inicio)))), a1 = Math.max(fim, ...j.itens.map(a => min(hm(a.fim))));
+  const linhas = []; for (let t = Math.floor(a0 / passo) * passo; t < a1; t += passo) linhas.push(t);
+  const H = 44, px = H / passo;
+  const cab = `<div class="ag-topo"><button class="btn ic" id="ant">‹</button><input type="date" id="dt" value="${DIA}" style="width:auto"><button class="btn ic" id="prx">›</button>
+    <button class="btn pq" id="hj">Hoje</button><b style="font-size:16px">${DSEM[d.getDay()]}, ${d.toLocaleDateString('pt-BR', { day: '2-digit', month: 'long' })}</b>
+    <span class="esp"></span>${hor ? `<span class="mu pq">Aberto ${hor[0]}–${hor[1]}</span>` : '<span class="selo av">Fechado neste dia</span>'}<span class="mu pq">${j.itens.filter(a => a.status !== 'faltou').length} horários</span></div>`;
+  const hh = t => String(Math.floor(t / 60)).padStart(2, '0') + ':' + String(t % 60).padStart(2, '0');
+  let g = `<div class="ag-grade" style="grid-template-columns:60px repeat(${profs.length},minmax(170px,1fr))"><div class="ag-cab" style="min-width:0;left:0;z-index:4;position:sticky"></div>`;
+  g += profs.map(p => `<div class="ag-cab"><span class="bol" style="background:${esc(p.cor)}"></span>${esc(p.nome)}</div>`).join('');
+  linhas.forEach((t, i) => {
+    g += `<div class="ag-hora" style="height:${H}px;line-height:${H}px">${t % 60 === 0 || passo >= 60 ? hh(t) : `<span style="opacity:.5">${hh(t)}</span>`}</div>`;
+    profs.forEach(p => {
+      const fechado = !hor || t < ini || t >= fim;
+      const itens = i === 0 ? j.itens.filter(a => a.profissional_id === p.id) : [];
+      g += `<div class="ag-cel${fechado ? ' fechado' : ''}" style="height:${H}px" data-p="${p.id}" data-h="${hh(t)}">${itens.map(a => {
+        const top = (min(hm(a.inicio)) - linhas[0]) * px, alt = Math.max(22, (min(hm(a.fim)) - min(hm(a.inicio))) * px - 3);
+        return `<div class="ag-item ${a.status}" style="--c:${esc(p.cor)};top:${top + 1}px;height:${alt}px" data-ag="${a.id}"><b>${esc(a.cliente ? a.cliente.nome : 'Sem nome')}</b>
+          <span>${hm(a.inicio)} · ${esc(a.servico)}${a.origem === 'online' ? ' 📲' : ''}</span></div>`; }).join('')}</div>`;
+    });
+  });
+  g += '</div>';
+  $('#tela').innerHTML = cab + (profs.length ? g : '<div class="vazio"><b>Nenhum profissional ativo</b></div>');
+  // linha do "agora"
+  if (DIA === j.agora.slice(0, 10)) { const m = min(hm(j.agora)); if (m >= linhas[0] && m <= linhas[linhas.length - 1] + passo) {
+    const l = document.createElement('div'); l.className = 'ag-agora'; l.style.top = (41 + (m - linhas[0]) * px) + 'px'; $('.ag-grade').appendChild(l); } }
+  const muda = n => { const x = new Date(DIA + 'T12:00:00'); x.setDate(x.getDate() + n); telaAgenda(iso(x)); };
+  $('#ant').onclick = () => muda(-1); $('#prx').onclick = () => muda(1); $('#hj').onclick = () => telaAgenda(EU.hoje); $('#dt').onchange = e => e.target.value && telaAgenda(e.target.value);
+  $$('.ag-cel:not(.fechado)').forEach(c => c.onclick = e => { if (e.target.closest('.ag-item')) return; novoAgendamento({ dia: DIA, hora: c.dataset.h, profissional: +c.dataset.p }); });
+  $$('.ag-item').forEach(e => e.onclick = ev => { ev.stopPropagation(); abreAgendamento(j.itens.find(a => a.id == e.dataset.ag)); });
+}
+function abreAgendamento(a) {
+  if (!a) return;
+  const p = prof(a.profissional_id), ativo = ['agendado', 'confirmado'].includes(a.status), cl = a.cliente;
+  const msg = cl ? `Oi, ${cl.nome.split(' ')[0]}! Confirmando seu horário na ${EU.conta.nome}: ${a.servico} em ${dataBR(a.inicio.slice(0, 10))} às ${hm(a.inicio)} com ${p.nome}. Posso confirmar? 💜` : '';
+  const m = modal(`<h3>${esc(cl ? cl.nome : 'Sem nome')}</h3><div class="mu" style="margin-bottom:12px">${esc(a.servico)} · ${dataBR(a.inicio.slice(0, 10))} ${hm(a.inicio)}–${hm(a.fim)} · ${esc(p.nome)}</div>
+    <div class="linha" style="margin-bottom:10px">${selo(a.status)}${a.origem === 'online' ? '<span class="selo info">📲 marcou online</span>' : ''}<span class="selo">${brl(a.preco)}</span><span class="selo">cód. ${esc(a.codigo)}</span></div>
+    ${a.obs ? `<div class="nota" style="margin-bottom:10px">${esc(a.obs)}</div>` : ''}
+    <div class="linha">
+      ${ativo || a.status === 'atendendo' ? `<button class="btn pri" id="cmd">${ic('doc')} ${a.comanda_id ? 'Abrir comanda' : 'Iniciar atendimento'}</button>` : ''}
+      ${a.status === 'agendado' ? '<button class="btn" data-st="confirmado">✅ Confirmar</button>' : ''}
+      ${cl && cl.whatsapp ? `<a class="btn" target="_blank" href="${zapLink(cl.whatsapp, msg)}">${ic('whats')} WhatsApp</a>` : ''}
+      ${ativo ? `<button class="btn" id="ed">${ic('lapis')} Remarcar</button>` : ''}
+      ${ativo ? '<button class="btn" data-st="faltou">Faltou</button><button class="btn er" data-st="cancelado">Cancelar</button>' : ''}
+      ${a.status === 'faltou' ? '<button class="btn" data-st="agendado">Desfazer falta</button>' : ''}
+    </div>${cl ? `<button class="btn fant bl" style="margin-top:12px" id="vcl">Ver ficha do cliente</button>` : ''}
+    <div class="acoes"><button class="btn" data-fechar>Fechar</button></div>`);
+  $$('[data-st]', m).forEach(b => b.onclick = () => ocupado(b, async () => {
+    if (b.dataset.st === 'cancelado' && !await confirma('Cancelar este horário?', 'Cancelar horário')) return;
+    if (await chama('agendamento_status', { id: a.id, status: b.dataset.st }, 'Atualizado')) { m.fechar(); recarregaTela(); } }));
+  if ($('#cmd', m)) $('#cmd', m).onclick = () => ocupado($('#cmd', m), async () => { const j = await chama('comanda_abrir', { agendamento: a.id }); if (j) { m.fechar(); abreComanda(j.comanda); } });
+  if ($('#ed', m)) $('#ed', m).onclick = () => { m.fechar(); novoAgendamento({ ...a, dia: a.inicio.slice(0, 10), hora: hm(a.inicio), profissional: a.profissional_id }); };
+  if ($('#vcl', m)) $('#vcl', m).onclick = () => { m.fechar(); fichaCliente(cl.id); };
+}
+function recarregaTela() { const h = location.hash.slice(1); abrir(h || 'inicio', null, true); }
+function novoAgendamento(pre = {}) {
+  const profs = EU.profissionais.filter(p => p.ativo && (recep() || p.id === EU.usuario.profissional_id));
+  const servs = EU.servicos.filter(s => s.ativo);
+  const m = modal(`<h3>${pre.id ? 'Remarcar' : 'Novo agendamento'}</h3>
+    <div class="g2"><div><label>Cliente</label><input id="cn" placeholder="nome" value="${esc(pre.cliente ? pre.cliente.nome : '')}" list="cls"><datalist id="cls"></datalist></div>
+    <div><label>WhatsApp</label><input id="cz" inputmode="tel" value="${esc(pre.cliente ? pre.cliente.whatsapp : '')}"></div></div>
+    <label>Serviço</label><select id="sv">${servs.map(s => `<option value="${s.id}" ${s.id == pre.servico_id ? 'selected' : ''}>${esc(s.nome)} · ${s.duracao_min} min · ${brl(s.preco)}</option>`).join('')}</select>
+    <div class="g2"><div><label>Profissional</label><select id="pf">${profs.map(p => `<option value="${p.id}" ${p.id == pre.profissional ? 'selected' : ''}>${esc(p.nome)}</option>`).join('')}</select></div>
+    <div><label>Dia</label><input type="date" id="di" value="${pre.dia || DIA}"></div></div>
+    <label>Horário</label><div id="hrs" class="linha"></div><input id="hr" type="time" value="${pre.hora || ''}" style="margin-top:8px;width:140px">
+    <div class="g2"><div><label>Preço (opcional)</label><input id="pr" inputmode="decimal" placeholder="preço do serviço" value="${pre.id ? esc(String(pre.preco).replace('.', ',')) : ''}"></div>
+    <div><label>Observação</label><input id="ob" maxlength="300" value="${esc(pre.obs || '')}"></div></div>
+    <label class="linha" style="margin-top:14px"><span class="chave"><input type="checkbox" id="cf"><span></span></span>Já confirmado com o cliente</label>
+    <div class="acoes"><button class="btn" data-fechar>Cancelar</button><button class="btn pri" id="ok">${pre.id ? 'Salvar' : 'Agendar'}</button></div>`);
+  const busca = async () => { const v = $('#cn', m).value.trim(); if (v.length < 2) return; const j = await api('clientes', { busca: v });
+    if (j.ok) { $('#cls', m).innerHTML = j.clientes.map(c => `<option value="${esc(c.nome)}">${esc(c.whatsapp || '')}</option>`).join(''); m._cl = j.clientes; } };
+  let tb; $('#cn', m).oninput = () => { clearTimeout(tb); tb = setTimeout(busca, 300); const c = (m._cl || []).find(c => c.nome === $('#cn', m).value); if (c && c.whatsapp) $('#cz', m).value = c.whatsapp; };
+  const livres = async () => { $('#hrs', m).innerHTML = '<span class="girando"></span>';
+    const j = await api('livres', { dia: $('#di', m).value, servico: $('#sv', m).value, profissional: $('#pf', m).value });
+    const l = j.ok ? j.horarios : [];
+    $('#hrs', m).innerHTML = l.length ? l.slice(0, 40).map(h => `<span class="chip${h.hora === $('#hr', m).value ? ' on' : ''}" data-h="${h.hora}">${h.hora}</span>`).join('') : '<span class="mu pq">Sem horários livres (digite o horário para encaixe).</span>';
+    $$('[data-h]', m).forEach(c => c.onclick = () => { $('#hr', m).value = c.dataset.h; $$('[data-h]', m).forEach(x => x.classList.toggle('on', x === c)); }); };
+  ['#sv', '#pf', '#di'].forEach(s => $(s, m).onchange = livres); livres();
+  const salvar = async encaixe => {
+    if (!$('#hr', m).value) return aviso('Escolha o horário.', true);
+    const j = await api('agendar', { id: pre.id || '', cliente_nome: $('#cn', m).value, cliente_zap: $('#cz', m).value, servico: $('#sv', m).value, profissional: $('#pf', m).value,
+      dia: $('#di', m).value, hora: $('#hr', m).value, preco: $('#pr', m).value ? numIn($('#pr', m).value) : '', obs: $('#ob', m).value, confirmado: $('#cf', m).checked, encaixe });
+    if (j.conflito) { if (await confirma(j.erro, 'Encaixar')) return salvar(true); return; }
+    if (!j.ok) return aviso(j.erro, true);
+    aviso(pre.id ? 'Remarcado!' : 'Agendado!'); m.fechar(); DIA = $('#di', m).value; location.hash === '#agenda' ? telaAgenda() : recarregaTela();
+  };
+  $('#ok', m).onclick = () => ocupado($('#ok', m), () => salvar(false));
+}
+
+// ── COMANDAS ──
+async function telaComandas() {
+  marcaAba('comandas', 'Comandas', `<button class="btn" id="hist">${ic('relogio')}<span>Últimos 30 dias</span></button><button class="btn pri" onclick="novaComanda()">${ic('mais')}<span>Nova comanda</span></button>`);
+  const j = await api('comandas'); if (!j.ok) return aviso(j.erro, true);
+  bolha('comandas', j.comandas.length);
+  $('#tela').innerHTML = j.comandas.length ? `<div class="gauto aparece">${j.comandas.map(k => `<div class="card cmd-card" data-k="${k.id}"><div class="linha"><b style="font-size:18px">#${k.numero}</b><span class="esp"></span><span class="selo pri">aberta</span></div>
+    <div style="margin:6px 0 2px;font-weight:700">${esc(k.cliente ? k.cliente.nome : 'Cliente avulso')}</div><div class="mu pq">${k.itens.length} itens · aberta ${quando(k.aberta_em)}</div>
+    <div style="font-size:20px;font-weight:800;margin-top:8px">${brl(k.total)}</div></div>`).join('')}</div>`
+    : `<div class="vazio"><div class="em">🧾</div><b>Nenhuma comanda aberta</b>Abra pela agenda ("Iniciar atendimento") ou em "Nova comanda".</div>`;
+  $$('[data-k]').forEach(e => e.onclick = () => abreComanda(j.comandas.find(k => k.id == e.dataset.k)));
+  $('#hist').onclick = () => historicoComandas();
+}
+async function historicoComandas() {
+  const j = await api('comandas', { todas: true }); if (!j.ok) return aviso(j.erro, true);
+  const l = j.comandas.filter(k => k.status !== 'aberta');
+  const m = modal(`<h3>Comandas dos últimos 30 dias</h3><div class="tabela" style="margin-top:12px"><table><thead><tr><th>#</th><th>Cliente</th><th>Data</th><th>Situação</th><th class="dir">Total</th></tr></thead>
+    <tbody>${l.map(k => `<tr class="clica" data-k="${k.id}"><td>${k.numero}</td><td>${esc(k.cliente ? k.cliente.nome : 'Avulso')}</td><td>${horaBR(k.fechada_em || k.aberta_em)}</td>
+    <td>${k.status === 'fechada' ? '<span class="selo ok">fechada</span>' : '<span class="selo er">cancelada</span>'}</td><td class="dir num">${brl(k.total)}</td></tr>`).join('') || '<tr><td colspan="5" class="mu">Nada ainda.</td></tr>'}</tbody></table></div>
+    <div class="acoes"><button class="btn" data-fechar>Fechar</button></div>`, null, true);
+  $$('[data-k]', m).forEach(e => e.onclick = () => { m.fechar(); abreComanda(l.find(k => k.id == e.dataset.k)); });
+}
+function novaComanda() {
+  const m = modal(`<h3>Nova comanda</h3><div class="sub mu">Deixe em branco para cliente avulso.</div>
+    <div class="g2"><div><label>Cliente</label><input id="cn" list="cls" placeholder="nome"><datalist id="cls"></datalist></div><div><label>WhatsApp</label><input id="cz" inputmode="tel"></div></div>
+    <div class="acoes"><button class="btn" data-fechar>Cancelar</button><button class="btn pri" id="ok">Abrir comanda</button></div>`);
+  let tb; $('#cn', m).oninput = () => { clearTimeout(tb); tb = setTimeout(async () => { const v = $('#cn', m).value.trim(); if (v.length < 2) return;
+    const j = await api('clientes', { busca: v }); if (j.ok) { m._cl = j.clientes; $('#cls', m).innerHTML = j.clientes.map(c => `<option value="${esc(c.nome)}">${esc(c.whatsapp || '')}</option>`).join(''); } }, 300);
+    const c = (m._cl || []).find(c => c.nome === $('#cn', m).value); if (c) { $('#cz', m).value = c.whatsapp || ''; m._id = c.id; } else m._id = null; };
+  $('#ok', m).onclick = () => ocupado($('#ok', m), async () => {
+    const j = await chama('comanda_abrir', m._id ? { cliente_id: m._id } : { cliente_nome: $('#cn', m).value, cliente_zap: $('#cz', m).value });
+    if (j) { m.fechar(); abreComanda(j.comanda); } });
+}
+function abreComanda(k) {
+  const aberta = k.status === 'aberta';
+  const m = modal('<div id="cmd"></div>', null, true);
+  const desenha = k => {
+    const pagos = k.pagamentos || [];
+    $('#cmd', m).innerHTML = `<div class="linha"><h3 class="esp">Comanda #${k.numero}</h3>${aberta ? '<span class="selo pri">aberta</span>' : k.status === 'fechada' ? '<span class="selo ok">fechada</span>' : '<span class="selo er">cancelada</span>'}</div>
+      <div class="linha" style="margin:6px 0 14px">${ic('pessoas')}<b>${esc(k.cliente ? k.cliente.nome : 'Cliente avulso')}</b>${k.cliente ? `<span class="selo">⭐ ${k.cliente.pontos} pts</span>` : ''}
+        ${aberta ? `<button class="btn pq fant" id="tcl">${k.cliente ? 'trocar' : 'pôr cliente'}</button>` : ''}</div>
+      <div class="cmd-grade"><div>
+        <div class="card" style="padding:12px 16px"><div class="itens">${k.itens.map(i => `<div class="it"><div class="esp" style="min-width:0"><b>${i.qtd > 1 ? i.qtd + '× ' : ''}${esc(i.descricao)}</b>
+          <div class="mu pq">${i.profissional ? esc(i.profissional) : i.tipo === 'produto' ? 'produto' : ''}${i.do_pacote ? ' · sessão do pacote' : ''}</div></div>
+          <b class="num">${brl(i.qtd * i.preco_unit)}</b>${aberta ? `<button class="btn fant ic er" data-rm="${i.id}" title="Tirar">${ic('x')}</button>` : ''}</div>`).join('') || '<div class="mu" style="padding:16px 0">Nenhum item ainda. Adicione ao lado.</div>'}</div></div>
+        ${k.pacotes && k.pacotes.length ? `<div class="nota" style="margin-top:10px">🎟️ Pacotes do cliente: ${k.pacotes.map(p => `${esc(p.nome)} (${p.restantes} restantes)`).join(' · ')} — o serviço do pacote entra sem cobrar.</div>` : ''}
+        ${aberta ? `<div class="card" style="margin-top:12px"><div class="linha" style="margin-bottom:10px"><div class="seg" id="tp"><button data-t="servico" class="on">Serviços</button><button data-t="produto">Produtos</button><button data-t="pacote">Pacotes</button></div>
+          <span class="esp"></span><select id="pf" style="width:auto">${EU.profissionais.filter(p => p.ativo).map(p => `<option value="${p.id}" ${p.id == EU.usuario.profissional_id ? 'selected' : ''}>${esc(p.nome)}</option>`).join('')}<option value="">— sem profissional —</option></select></div>
+          <div class="catalogo" id="cat"></div></div>` : ''}
+      </div><div>
+        <div class="card"><div class="tot"><span class="mu">Subtotal</span><b class="num">${brl(k.subtotal)}</b></div>
+          <div class="tot"><span class="mu">Desconto</span>${aberta ? `<input id="dc" inputmode="decimal" style="width:110px;min-height:34px;text-align:right" value="${Number(k.desconto) ? String(k.desconto).replace('.', ',') : ''}" placeholder="0,00">` : `<b class="num">${brl(k.desconto)}</b>`}</div>
+          <div class="tot g"><span>Total</span><span class="num">${brl(k.total)}</span></div>
+          ${aberta ? `<label>Pagamento</label><div class="formas">${Object.entries(FORMAS).map(([f, n]) => `<button data-f="${f}">${n}</button>`).join('')}</div><div id="pgs"></div>
+            <div class="tot" id="falta"></div><button class="btn ok gr bl" id="fechar" style="margin-top:8px">${ic('ok')} Fechar comanda</button>
+            ${EU.conta.pix_chave ? `<button class="btn bl" style="margin-top:8px" id="pix">${ic('pix')} Pix copia e cola</button>` : ''}`
+            : `${pagos.map(p => `<div class="tot"><span>${FORMAS[p.forma] || p.forma}</span><b class="num">${brl(p.valor)}</b></div>`).join('')}${Number(k.troco) ? `<div class="tot"><span class="mu">Troco</span><b class="num">${brl(k.troco)}</b></div>` : ''}
+            ${k.pontos ? `<div class="tot"><span class="mu">Pontos ganhos</span><b>⭐ ${k.pontos}</b></div>` : ''}<div class="mu pq" style="margin-top:6px">${k.fechada_em ? 'Fechada em ' + horaBR(k.fechada_em) : ''}</div>`}
+        </div>
+        ${aberta || (k.status === 'fechada' && dono()) ? `<button class="btn er fant bl" style="margin-top:8px" id="canc">${k.status === 'fechada' ? 'Cancelar e estornar' : 'Cancelar comanda'}</button>` : ''}
+      </div></div><div class="acoes"><button class="btn" data-fechar>Fechar janela</button></div>`;
+    $$('[data-fechar]', m).forEach(b => b.onclick = () => { m.fechar(); if (location.hash.slice(1) === 'comandas' || location.hash.slice(1) === 'inicio') recarregaTela(); });
+    if (!aberta) { if ($('#canc', m)) $('#canc', m).onclick = () => cancelar(k); return; }
+    let tipo = 'servico';
+    const cat = () => {
+      const l = tipo === 'servico' ? EU.servicos.filter(s => s.ativo).map(s => ({ id: s.id, n: s.nome, p: s.preco, x: s.duracao_min + ' min' }))
+        : tipo === 'produto' ? EU.produtos.filter(s => s.ativo).map(s => ({ id: s.id, n: s.nome, p: s.preco, x: s.estoque + ' em estoque' }))
+        : EU.pacotes.filter(s => s.ativo).map(s => ({ id: s.id, n: s.nome, p: s.preco, x: s.sessoes + ' sessões' }));
+      $('#cat', m).innerHTML = l.map(s => `<button data-add="${s.id}"><b>${esc(s.n)}</b><span>${brl(s.p)} · ${esc(s.x)}</span></button>`).join('') || '<span class="mu pq">Nada cadastrado. O dono cadastra em "Serviços e produtos".</span>';
+      $$('[data-add]', m).forEach(b => b.onclick = () => ocupado(b, async () => { const j = await chama('comanda_item', { id: k.id, tipo, ref: +b.dataset.add, profissional: tipo === 'pacote' ? '' : $('#pf', m).value });
+        if (j) { k = j.comanda; desenha(k); } }));
+    };
+    $$('#tp button', m).forEach(b => b.onclick = () => { tipo = b.dataset.t; $$('#tp button', m).forEach(x => x.classList.toggle('on', x === b)); cat(); }); cat();
+    $$('[data-rm]', m).forEach(b => b.onclick = () => ocupado(b, async () => { const j = await chama('comanda_item_rm', { id: k.id, item: +b.dataset.rm }); if (j) { k = j.comanda; desenha(k); } }));
+    $('#dc', m).onchange = async () => { const j = await chama('comanda_desconto', { id: k.id, desconto: numIn($('#dc', m).value) }); if (j) { k = j.comanda; desenha(k); } else $('#dc', m).value = ''; };
+    $('#tcl', m).onclick = () => { const nm = prompt('Nome do cliente:'); if (!nm) return; const z = prompt('WhatsApp (opcional):') || '';
+      chama('comanda_cliente', { id: k.id, cliente_nome: nm, cliente_zap: z }).then(j => { if (j) { k = j.comanda; desenha(k); } }); };
+    // pagamentos
+    let pg = [];
+    const contaPg = () => {
+      $('#pgs', m).innerHTML = pg.map((p, i) => `<div class="pag-linha"><span style="align-self:center;font-weight:650">${FORMAS[p.forma]}</span><input inputmode="decimal" data-v="${i}" value="${String(p.valor.toFixed(2)).replace('.', ',')}" style="text-align:right">
+        <button class="btn fant ic er" data-x="${i}">${ic('x')}</button></div>`).join('');
+      const soma = pg.reduce((a, p) => a + p.valor, 0), falta = Math.round((k.total - soma) * 100) / 100;
+      $('#falta', m).innerHTML = falta > 0 ? `<span class="mu">Falta</span><b style="color:var(--er)">${brl(falta)}</b>` : falta < 0 ? `<span class="mu">Troco</span><b style="color:var(--ok)">${brl(-falta)}</b>` : pg.length ? '<span class="mu">Pago</span><b style="color:var(--ok)">✓</b>' : '';
+      $$('[data-v]', m).forEach(e => e.onchange = () => { pg[e.dataset.v].valor = numIn(e.value); contaPg(); });
+      $$('[data-x]', m).forEach(e => e.onclick = () => { pg.splice(+e.dataset.x, 1); contaPg(); });
+    };
+    $$('[data-f]', m).forEach(b => b.onclick = () => { const soma = pg.reduce((a, p) => a + p.valor, 0); pg.push({ forma: b.dataset.f, valor: Math.max(0, Math.round((k.total - soma) * 100) / 100) }); contaPg(); });
+    $('#fechar', m).onclick = () => ocupado($('#fechar', m), async () => {
+      if (!k.itens.length) return aviso('A comanda está vazia.', true);
+      if (!pg.length && k.total > 0) return aviso('Escolha a forma de pagamento.', true);
+      const j = await chama('comanda_fechar', { id: k.id, pagamentos: pg.map(p => ({ forma: p.forma, valor: p.valor.toFixed(2) })) });
+      if (!j) return;
+      bipe(); m.fechar();
+      modal(`<div style="text-align:center"><div style="font-size:52px">✅</div><h3>Comanda #${j.comanda.numero} fechada</h3><div style="font-size:26px;font-weight:800;margin:6px 0">${brl(j.comanda.total)}</div>
+        ${j.troco > 0 ? `<div class="selo ok" style="font-size:15px;padding:8px 14px">Troco: ${brl(j.troco)}</div>` : ''}${j.pontos ? `<p class="mu" style="margin-top:10px">⭐ ${j.pontos} pontos para ${esc(j.comanda.cliente.nome)}</p>` : ''}
+        ${j.comanda.cliente && j.comanda.cliente.whatsapp ? `<a class="btn bl" style="margin-top:14px" target="_blank" href="${zapLink(j.comanda.cliente.whatsapp, `Obrigada pela visita, ${j.comanda.cliente.nome.split(' ')[0]}! 💜 Você ganhou ${j.pontos} pontos (total ${j.comanda.cliente.pontos}). Próximo horário: ${linkAgendar()}`)}">${ic('whats')} Agradecer no WhatsApp</a>` : ''}</div>
+        <div class="acoes"><button class="btn pri" data-fechar>Pronto</button></div>`);
+      recarregaTela();
+    });
+    if ($('#pix', m)) $('#pix', m).onclick = () => copiar(pixCopiaECola({ chave: EU.conta.pix_chave, nome: EU.conta.nome, cidade: EU.conta.cidade, valor: k.total, txid: 'CMD' + k.numero }), 'Pix copia e cola copiado!');
+    $('#canc', m).onclick = () => cancelar(k);
+  };
+  const cancelar = async k => {
+    if (!await confirma(k.status === 'fechada' ? 'Cancelar a comanda fechada? O valor sai do caixa, o estoque e os pontos voltam.' : 'Cancelar esta comanda?', 'Cancelar comanda')) return;
+    if (await chama('comanda_cancelar', { id: k.id }, 'Comanda cancelada')) { m.fechar(); recarregaTela(); }
+  };
+  desenha(k);
+}
+
+// ── CAIXA ──
+async function telaCaixa() {
+  marcaAba('caixa', 'Caixa');
+  const j = await api('caixa'); if (!j.ok) return aviso(j.erro, true);
+  const c = j.caixa;
+  const tipos = { venda: ['Venda', 'ok'], saida: ['Despesa', 'er'], sangria: ['Sangria', 'av'], suprimento: ['Suprimento', 'info'] };
+  $('#tela').innerHTML = (c ? `<div class="kpis aparece">
+      <div class="kpi" style="--c:#34d399"><div class="bi">${ic('dinheiro')}</div><div><div class="r">Vendas</div><div class="v">${brl(c.vendas)}</div></div></div>
+      ${Object.entries(c.por_forma).map(([f, v]) => `<div class="kpi"><div class="bi">${f === 'pix' ? ic('pix') : f === 'dinheiro' ? ic('dinheiro') : ic('cartao')}</div><div><div class="r">${FORMAS[f] || f}</div><div class="v">${brl(v)}</div></div></div>`).join('')}
+      <div class="kpi" style="--c:#f59e0b"><div class="bi">${ic('caixa')}</div><div><div class="r">Dinheiro na gaveta</div><div class="v">${brl(c.dinheiro_esperado)}</div></div></div></div>
+    <div class="linha" style="margin:14px 0"><span class="mu">Aberto ${horaBR(c.aberto_em)} por ${esc(c.aberto_por)} · troco inicial ${brl(c.valor_inicial)}</span><span class="esp"></span>
+      <button class="btn" data-mv="saida">− Despesa</button><button class="btn" data-mv="sangria">↑ Sangria</button><button class="btn" data-mv="suprimento">↓ Suprimento</button><button class="btn pri" id="fc">Fechar caixa</button></div>
+    <div class="tabela"><table><thead><tr><th>Hora</th><th>Tipo</th><th>Descrição</th><th>Forma</th><th class="dir">Valor</th></tr></thead><tbody>
+      ${c.movimentos.map(v => `<tr><td>${horaBR(v.criado_em)}</td><td><span class="selo ${tipos[v.tipo][1]}">${tipos[v.tipo][0]}</span></td><td>${esc(v.descricao)}<div class="mu pq">${esc(v.usuario)}</div></td>
+        <td>${FORMAS[v.forma] || v.forma}</td><td class="dir num" style="color:${['venda', 'suprimento'].includes(v.tipo) ? 'var(--ok)' : 'var(--er)'}">${['venda', 'suprimento'].includes(v.tipo) ? '+' : '−'} ${brl(v.valor)}</td></tr>`).join('') || '<tr><td colspan="5" class="mu">Nenhum movimento ainda.</td></tr>'}
+    </tbody></table></div>`
+    : `<div class="card aparece" style="max-width:460px"><h3>${ic('dinheiro')} Abrir o caixa</h3><div class="sub">Quanto tem de troco na gaveta agora?</div>
+      <input id="vi" inputmode="decimal" placeholder="0,00"><button class="btn pri gr bl" style="margin-top:12px" id="ab">Abrir caixa</button></div>`) +
+    (j.anteriores.length ? `<div class="secao"><h2>Caixas anteriores</h2></div><div class="tabela"><table><thead><tr><th>Aberto</th><th>Fechado</th><th class="dir">Vendas</th><th class="dir">Dinheiro esperado</th><th class="dir">Contado</th><th class="dir">Diferença</th></tr></thead>
+      <tbody>${j.anteriores.map(x => { const d = Number(x.valor_contado) - Number(x.dinheiro_esperado); return `<tr><td>${horaBR(x.aberto_em)}</td><td>${horaBR(x.fechado_em)}<div class="mu pq">${esc(x.fechado_por)}</div></td><td class="dir num">${brl(x.vendas)}</td>
+        <td class="dir num">${brl(x.dinheiro_esperado)}</td><td class="dir num">${brl(x.valor_contado)}</td><td class="dir num" style="color:${Math.abs(d) < .01 ? 'var(--ok)' : 'var(--er)'}">${Math.abs(d) < .01 ? 'ok' : brl(d)}</td></tr>`; }).join('')}</tbody></table></div>` : '');
+  if (!c) { $('#ab').onclick = () => ocupado($('#ab'), async () => { if (await chama('caixa_abrir', { valor: numIn($('#vi').value) }, 'Caixa aberto')) telaCaixa(); }); return; }
+  $$('[data-mv]').forEach(b => b.onclick = () => {
+    const t = b.dataset.mv, nome = { saida: 'Despesa (paga com o dinheiro do caixa)', sangria: 'Sangria (tirar dinheiro da gaveta)', suprimento: 'Suprimento (colocar troco)' }[t];
+    const m = modal(`<h3>${nome}</h3><label>Valor</label><input id="v" inputmode="decimal" placeholder="0,00"><label>Descrição</label><input id="d" maxlength="120" placeholder="${t === 'saida' ? 'ex.: lanche, material' : 'ex.: depósito no banco'}">
+      ${t === 'saida' ? `<label>Pago com</label><select id="f">${Object.entries(FORMAS).map(([f, n]) => `<option value="${f}">${n}</option>`).join('')}</select>` : ''}
+      <div class="acoes"><button class="btn" data-fechar>Cancelar</button><button class="btn pri" id="ok">Lançar</button></div>`);
+    $('#ok', m).onclick = () => ocupado($('#ok', m), async () => { if (await chama('caixa_movimento', { tipo: t, valor: numIn($('#v', m).value), descricao: $('#d', m).value, forma: $('#f', m) ? $('#f', m).value : 'dinheiro' }, 'Lançado')) { m.fechar(); telaCaixa(); } });
+  });
+  $('#fc').onclick = () => {
+    const m = modal(`<h3>Fechar o caixa</h3><div class="sub mu">Conte o dinheiro da gaveta.</div><div class="tot"><span>Esperado em dinheiro</span><b>${brl(c.dinheiro_esperado)}</b></div>
+      <label>Dinheiro contado</label><input id="ct" inputmode="decimal" placeholder="0,00"><div id="df" class="pq" style="margin-top:6px"></div>
+      <div class="acoes"><button class="btn" data-fechar>Cancelar</button><button class="btn pri" id="ok">Fechar caixa</button></div>`);
+    $('#ct', m).oninput = () => { const d = numIn($('#ct', m).value) - c.dinheiro_esperado; $('#df', m).innerHTML = Math.abs(d) < .01 ? '<span style="color:var(--ok)">✓ Bateu certinho</span>' : `<span style="color:var(--er)">${d > 0 ? 'Sobrando' : 'Faltando'} ${brl(Math.abs(d))}</span>`; };
+    const fecha = async forcar => { const j = await api('caixa_fechar', { contado: numIn($('#ct', m).value), forcar });
+      if (j.abertas) { if (await confirma(j.erro, 'Fechar mesmo assim')) return fecha(true); return; }
+      if (!j.ok) return aviso(j.erro, true); aviso('Caixa fechado'); m.fechar(); telaCaixa(); };
+    $('#ok', m).onclick = () => ocupado($('#ok', m), () => fecha(false));
+  };
+}
+
+// ── CLIENTES ──
+async function telaClientes(id) {
+  marcaAba('clientes', 'Clientes', `<button class="btn pri" id="nv">${ic('mais')}<span>Novo cliente</span></button>`);
+  $('#tela').innerHTML = `<div class="linha" style="margin-bottom:14px"><input id="bs" placeholder="Buscar por nome ou WhatsApp" style="max-width:420px"></div><div id="lst"></div>`;
+  const carrega = async () => {
+    const j = await api('clientes', { busca: $('#bs').value }); if (!j.ok) return aviso(j.erro, true);
+    $('#lst').innerHTML = j.clientes.length ? `<div class="tabela"><table><thead><tr><th>Cliente</th><th>WhatsApp</th><th class="dir">Visitas</th><th>Última</th>${recep() ? '<th class="dir">Gasto</th>' : ''}<th class="dir">Pontos</th></tr></thead>
+      <tbody>${j.clientes.map(c => `<tr class="clica" data-c="${c.id}"><td><b>${esc(c.nome)}</b></td><td>${esc(c.whatsapp || '')}</td><td class="dir">${c.visitas}</td><td>${c.ultima ? quando(c.ultima) : '<span class="mu">—</span>'}</td>
+        ${recep() ? `<td class="dir num">${brl(c.gasto)}</td>` : ''}<td class="dir">⭐ ${c.pontos}</td></tr>`).join('')}</tbody></table></div>`
+      : `<div class="vazio"><div class="em">👥</div><b>Nenhum cliente${$('#bs').value ? ' encontrado' : ' ainda'}</b>Eles entram sozinhos quando agendam ou passam pela comanda.</div>`;
+    $$('[data-c]').forEach(e => e.onclick = () => fichaCliente(+e.dataset.c));
+  };
+  let tb; $('#bs').oninput = () => { clearTimeout(tb); tb = setTimeout(carrega, 300); };
+  $('#nv').onclick = () => editaCliente({});
+  carrega();
+  if (id) fichaCliente(+id);
+}
+function editaCliente(c, depois) {
+  const m = modal(`<h3>${c.id ? 'Editar cliente' : 'Novo cliente'}</h3><label>Nome</label><input id="n" maxlength="80" value="${esc(c.nome || '')}">
+    <div class="g2"><div><label>WhatsApp</label><input id="z" inputmode="tel" value="${esc(c.whatsapp || '')}"></div><div><label>Aniversário</label><input id="d" type="date" value="${esc(c.nascimento || '')}"></div></div>
+    <label>Observações (alergias, preferências...)</label><textarea id="o" maxlength="500">${esc(c.obs || '')}</textarea>
+    <div class="acoes"><button class="btn" data-fechar>Cancelar</button><button class="btn pri" id="ok">Salvar</button></div>`);
+  $('#ok', m).onclick = () => ocupado($('#ok', m), async () => { const j = await chama('cliente_salvar', { id: c.id || '', nome: $('#n', m).value, whatsapp: $('#z', m).value, nascimento: $('#d', m).value, obs: $('#o', m).value }, 'Salvo');
+    if (j) { m.fechar(); depois ? depois() : location.hash.startsWith('#clientes') && telaClientes(); } });
+}
+async function fichaCliente(id) {
+  const j = await api('cliente_ver', { id }); if (!j.ok) return aviso(j.erro, true);
+  const c = j.cliente, falta = Math.max(0, j.meta - c.pontos);
+  const m = modal(`<div class="linha"><div class="avatar" style="width:48px;height:48px;font-size:17px">${esc(iniciais(c.nome))}</div><div class="esp"><h3>${esc(c.nome)}</h3><div class="mu pq">${esc(c.whatsapp || 'sem WhatsApp')}${c.nascimento ? ' · 🎂 ' + dataBR(c.nascimento) : ''}</div></div>
+      ${c.whatsapp ? `<a class="btn" target="_blank" href="${zapLink(c.whatsapp)}">${ic('whats')}</a>` : ''}<button class="btn" id="ed">${ic('lapis')}</button></div>
+    ${c.obs ? `<div class="nota" style="margin-top:12px">${esc(c.obs)}</div>` : ''}
+    <div class="card" style="margin-top:14px;padding:14px"><div class="linha"><b>⭐ ${c.pontos} pontos</b><span class="esp"></span><span class="mu pq">${falta ? `faltam ${falta} para: ${esc(j.premio)}` : `pode resgatar: ${esc(j.premio)}`}</span></div>
+      <div class="barra-prog" style="margin-top:8px"><i style="width:${Math.min(100, c.pontos / j.meta * 100)}%"></i></div>
+      ${!falta && recep() ? `<button class="btn pri bl" style="margin-top:10px" id="rs">🎁 Resgatar prêmio</button>` : ''}</div>
+    ${j.pacotes.length ? `<div class="secao"><h2>🎟️ Pacotes</h2></div>${j.pacotes.map(p => `<div class="linha" style="padding:4px 0"><span class="esp">${esc(p.nome)}</span><span class="selo ${p.restantes ? 'ok' : ''}">${p.restantes}/${p.sessoes}</span><span class="mu pq">até ${dataBR(p.validade)}</span></div>`).join('')}` : ''}
+    ${j.agendamentos.length ? `<div class="secao"><h2>📅 Agendamentos</h2></div>${j.agendamentos.slice(0, 8).map(a => `<div class="linha" style="padding:4px 0"><span class="esp">${dataBR(a.inicio.slice(0, 10))} ${hm(a.inicio)} · ${esc(a.servico)} · ${esc(a.profissional)}</span>${selo(a.status)}</div>`).join('')}` : ''}
+    <div class="secao"><h2>🧾 Histórico</h2></div>${j.historico.length ? j.historico.map(h => `<div class="linha" style="padding:5px 0;border-bottom:1px solid var(--borda)"><span class="mu pq" style="width:90px">${dataBR(h.data)}</span><span class="esp pq">${esc(h.itens || '')}</span><b class="num">${brl(h.total)}</b></div>`).join('') : '<p class="mu">Nenhuma visita ainda.</p>'}
+    <div class="acoes">${recep() ? '<button class="btn" id="ag">Agendar</button><button class="btn" id="cm">Abrir comanda</button>' : ''}<button class="btn pri" data-fechar>Fechar</button></div>`);
+  $('#ed', m).onclick = () => { m.fechar(); editaCliente(c, () => fichaCliente(id)); };
+  if ($('#rs', m)) $('#rs', m).onclick = () => ocupado($('#rs', m), async () => { if (!await confirma(`Resgatar "${j.premio}" usando ${j.meta} pontos?`, 'Resgatar')) return;
+    if (await chama('cliente_resgatar', { id }, '🎁 Prêmio resgatado!')) { m.fechar(); fichaCliente(id); } });
+  if ($('#ag', m)) $('#ag', m).onclick = () => { m.fechar(); novoAgendamento({ cliente: c }); };
+  if ($('#cm', m)) $('#cm', m).onclick = () => ocupado($('#cm', m), async () => { const r = await chama('comanda_abrir', { cliente_id: id }); if (r) { m.fechar(); abreComanda(r.comanda); } });
+}
+
+// ── COMISSÕES ──
+async function telaComissoes(per) {
+  marcaAba('comissoes', dono() ? 'Comissões' : 'Minha comissão');
+  const hoje = new Date(EU.hoje + 'T12:00:00'), ini = per ? per.de : iso(new Date(hoje.getFullYear(), hoje.getMonth(), 1)), fim = per ? per.ate : EU.hoje;
+  const j = await api('comissoes', { de: ini, ate: fim, detalhe: per && per.detalhe || '' }); if (!j.ok) return aviso(j.erro, true);
+  const tot = j.profissionais.reduce((a, p) => a + Number(p.comissao), 0);
+  $('#tela').innerHTML = `<div class="linha" style="margin-bottom:14px"><label style="margin:0">De</label><input type="date" id="de" value="${j.de}" style="width:auto"><label style="margin:0">até</label><input type="date" id="ate" value="${j.ate}" style="width:auto">
+      <span class="esp"></span><b>Total de comissões: ${brl(tot)}</b></div>
+    <div class="tabela aparece"><table><thead><tr><th>Profissional</th><th class="dir">Atendimentos</th><th class="dir">Serviços</th><th class="dir">Produtos</th><th class="dir">Comissão</th><th></th></tr></thead>
+      <tbody>${j.profissionais.map(p => `<tr><td><span class="linha"><span style="width:10px;height:10px;border-radius:50%;background:${esc(p.cor)}"></span><b>${esc(p.nome)}</b></span></td><td class="dir">${p.atendimentos}</td>
+        <td class="dir num">${brl(p.servicos)}</td><td class="dir num">${brl(p.produtos)}</td><td class="dir num"><b>${brl(p.comissao)}</b></td><td class="dir"><button class="btn pq" data-d="${p.id}">Extrato</button></td></tr>
+        ${p.itens ? `<tr><td colspan="6" style="background:var(--card2)">${p.itens.map(i => `<div class="linha pq" style="padding:3px 0"><span class="mu" style="width:110px">${horaBR(i.data)}</span><span>#${i.numero}</span><span class="esp">${esc(i.descricao)}</span>
+          <span class="num">${brl(i.valor)} × ${Number(i.pct)}%</span><b class="num" style="width:90px;text-align:right">${brl(i.comissao)}</b></div>`).join('') || '<span class="mu">Sem itens no período.</span>'}</td></tr>` : ''}`).join('')}</tbody></table></div>
+    <p class="mu pq" style="margin-top:10px">A comissão usa a % do serviço (se tiver) ou a % do profissional. Serviço de pacote comissiona sobre o valor de cada sessão.</p>`;
+  const vai = d => telaComissoes({ de: $('#de').value, ate: $('#ate').value, detalhe: d });
+  $('#de').onchange = () => vai(); $('#ate').onchange = () => vai();
+  $$('[data-d]').forEach(b => b.onclick = () => vai(per && per.detalhe == b.dataset.d ? '' : +b.dataset.d));
+}
+
+// ── RELATÓRIOS ──
+async function telaRelatorios(per) {
+  marcaAba('relatorios', 'Relatórios', `<button class="btn" onclick="print()">${ic('baixar')}<span>Imprimir</span></button>`);
+  const hoje = new Date(EU.hoje + 'T12:00:00');
+  const j = await api('relatorio', per || { de: iso(new Date(hoje.getFullYear(), hoje.getMonth(), 1)), ate: EU.hoje }); if (!j.ok) return aviso(j.erro, true);
+  const lucro = j.total - j.comissoes - j.custo_produtos - j.saidas, maxD = Math.max(1, ...j.por_dia.map(d => Number(d.total)));
+  const hb = (l, chave = 'total') => { const mx = Math.max(1, ...l.map(x => Number(x[chave]))); return l.map(x => `<div class="hbar" style="--c:${esc(x.cor || 'var(--pri)')}"><span class="nm">${esc(x.nome)}</span>
+    <span class="tr"><i style="width:${Number(x[chave]) / mx * 100}%"></i></span><span class="vl">${brl(x[chave])}</span></div>`).join('') || '<p class="mu">Sem dados no período.</p>'; };
+  const atalho = (n, de, ate) => `<button class="btn pq" data-de="${de}" data-ate="${ate}">${n}</button>`;
+  const d7 = new Date(hoje); d7.setDate(d7.getDate() - 6); const m1 = new Date(hoje.getFullYear(), hoje.getMonth() - 1, 1), m1f = new Date(hoje.getFullYear(), hoje.getMonth(), 0);
+  $('#tela').innerHTML = `<div class="linha nao-imprime" style="margin-bottom:14px"><input type="date" id="de" value="${j.de}" style="width:auto"><span>até</span><input type="date" id="ate" value="${j.ate}" style="width:auto">
+      ${atalho('Hoje', EU.hoje, EU.hoje)}${atalho('7 dias', iso(d7), EU.hoje)}${atalho('Este mês', iso(new Date(hoje.getFullYear(), hoje.getMonth(), 1)), EU.hoje)}${atalho('Mês passado', iso(m1), iso(m1f))}</div>
+    <div class="kpis aparece">
+      <div class="kpi" style="--c:#34d399"><div class="bi">${ic('dinheiro')}</div><div><div class="r">Faturamento</div><div class="v">${brl(j.total)}</div></div></div>
+      <div class="kpi"><div class="bi">${ic('doc')}</div><div><div class="r">Atendimentos</div><div class="v">${j.comandas}</div></div></div>
+      <div class="kpi" style="--c:#60a5fa"><div class="bi">${ic('tag')}</div><div><div class="r">Ticket médio</div><div class="v">${brl(j.comandas ? j.total / j.comandas : 0)}</div></div></div>
+      <div class="kpi" style="--c:#f59e0b"><div class="bi">${ic('estrela')}</div><div><div class="r">Comissões</div><div class="v">${brl(j.comissoes)}</div></div></div>
+      <div class="kpi" style="--c:${lucro >= 0 ? '#34d399' : '#f87171'}"><div class="bi">${ic('grafico')}</div><div><div class="r">Sobra estimada</div><div class="v">${brl(lucro)}</div></div></div></div>
+    <p class="mu pq">Sobra = faturamento − comissões − custo dos produtos vendidos (${brl(j.custo_produtos)}) − despesas do caixa (${brl(j.saidas)}). Descontos dados: ${brl(j.descontos)}.</p>
+    <div class="card" style="margin-top:14px"><h3>Faturamento por dia</h3><div class="barras">${j.por_dia.map(d => `<div style="height:${Number(d.total) / maxD * 100}%" data-t="${dataBR(d.dia)}: ${brl(d.total)}"></div>`).join('')}</div>
+      <div class="linha mu pq" style="justify-content:space-between;margin-top:4px"><span>${dataBR(j.de)}</span><span>${dataBR(j.ate)}</span></div></div>
+    <div class="g2" style="margin-top:14px"><div class="card"><h3>Por profissional</h3>${hb(j.por_profissional)}</div>
+      <div class="card"><h3>Formas de pagamento</h3>${hb(Object.entries(j.por_forma).map(([f, v]) => ({ nome: FORMAS[f] || f, total: v })))}</div></div>
+    <div class="g2" style="margin-top:14px"><div class="card"><h3>Serviços e produtos mais vendidos</h3>${hb(j.por_servico)}</div>
+      <div class="card"><h3>Clientes e agenda</h3><div class="tot"><span>Clientes novos</span><b>${j.clientes_novos}</b></div><div class="tot"><span>Agendados pelo link</span><b>${j.online}</b></div>
+        <div class="tot"><span>Faltas</span><b style="color:${j.faltas ? 'var(--er)' : 'inherit'}">${j.faltas}</b></div></div></div>`;
+  const vai = (de, ate) => telaRelatorios({ de, ate });
+  $('#de').onchange = $('#ate').onchange = () => vai($('#de').value, $('#ate').value);
+  $$('[data-de]').forEach(b => b.onclick = () => vai(b.dataset.de, b.dataset.ate));
+}
+
+// ── SERVIÇOS, PRODUTOS E PACOTES ──
+async function telaServicos(sub) {
+  sub = sub || 'servicos';
+  marcaAba('servicos', 'Serviços e produtos', `<button class="btn pri" id="nv">${ic('mais')}<span>Novo</span></button>`);
+  await recarregaEu();
+  const segs = `<div class="seg" style="margin-bottom:14px">${[['servicos', 'Serviços'], ['produtos', 'Produtos'], ['pacotes', 'Pacotes']].map(([k, n]) => `<button data-s="${k}" class="${k === sub ? 'on' : ''}">${n}</button>`).join('')}</div>`;
+  let corpo = '';
+  if (sub === 'servicos') corpo = `<div class="tabela"><table><thead><tr><th>Serviço</th><th>Categoria</th><th class="dir">Duração</th><th class="dir">Preço</th><th class="dir">Comissão</th><th>Online</th></tr></thead><tbody>
+    ${EU.servicos.map(s => `<tr class="clica" data-e="${s.id}" style="${s.ativo ? '' : 'opacity:.5'}"><td><b>${esc(s.nome)}</b>${s.ativo ? '' : ' <span class="selo">inativo</span>'}</td><td>${esc(s.categoria)}</td><td class="dir">${s.duracao_min} min</td>
+      <td class="dir num">${brl(s.preco)}</td><td class="dir">${s.comissao_pct != null ? Number(s.comissao_pct) + '%' : '<span class="mu">do profissional</span>'}</td><td>${s.online ? '<span class="selo ok">sim</span>' : '<span class="selo">não</span>'}</td></tr>`).join('')}</tbody></table></div>`;
+  else if (sub === 'produtos') corpo = `<div class="tabela"><table><thead><tr><th>Produto</th><th class="dir">Preço</th><th class="dir">Custo</th><th class="dir">Estoque</th><th class="dir">Comissão</th></tr></thead><tbody>
+    ${EU.produtos.map(s => `<tr class="clica" data-e="${s.id}" style="${s.ativo ? '' : 'opacity:.5'}"><td><b>${esc(s.nome)}</b></td><td class="dir num">${brl(s.preco)}</td><td class="dir num">${brl(s.custo)}</td>
+      <td class="dir"><span class="selo ${s.estoque <= s.estoque_min ? (s.estoque <= 0 ? 'er' : 'av') : 'ok'}">${s.estoque}</span></td><td class="dir">${Number(s.comissao_pct)}%</td></tr>`).join('') || '<tr><td colspan="5" class="mu">Nenhum produto.</td></tr>'}</tbody></table></div>`;
+  else corpo = `<div class="tabela"><table><thead><tr><th>Pacote</th><th>Serviço</th><th class="dir">Sessões</th><th class="dir">Preço</th><th class="dir">Por sessão</th><th class="dir">Validade</th></tr></thead><tbody>
+    ${EU.pacotes.map(s => { const sv = EU.servicos.find(x => x.id === s.servico_id) || {}; return `<tr class="clica" data-e="${s.id}" style="${s.ativo ? '' : 'opacity:.5'}"><td><b>${esc(s.nome)}</b></td><td>${esc(sv.nome || '')}</td>
+      <td class="dir">${s.sessoes}</td><td class="dir num">${brl(s.preco)}</td><td class="dir num">${brl(s.preco / s.sessoes)}${sv.preco ? `<div class="mu pq">economia ${Math.round((1 - s.preco / s.sessoes / sv.preco) * 100)}%</div>` : ''}</td><td class="dir">${s.validade_dias} dias</td></tr>`; }).join('') || '<tr><td colspan="6" class="mu">Nenhum pacote. Ex.: "4 cortes" com desconto para o cliente voltar.</td></tr>'}</tbody></table></div>`;
+  $('#tela').innerHTML = segs + corpo;
+  $$('[data-s]').forEach(b => b.onclick = () => { location.hash = 'servicos:' + b.dataset.s; telaServicos(b.dataset.s); });
+  const lista = { servicos: EU.servicos, produtos: EU.produtos, pacotes: EU.pacotes }[sub];
+  $$('[data-e]').forEach(e => e.onclick = () => editaItem(sub, lista.find(x => x.id == e.dataset.e)));
+  $('#nv').onclick = () => editaItem(sub, {});
+}
+function editaItem(sub, x) {
+  const ch = (id, v, t) => `<label class="linha" style="margin-top:14px"><span class="chave"><input type="checkbox" id="${id}" ${v !== false ? 'checked' : ''}><span></span></span>${t}</label>`;
+  const num = v => v == null ? '' : String(v).replace('.', ',');
+  let html = `<h3>${x.id ? 'Editar' : 'Novo'} ${sub === 'servicos' ? 'serviço' : sub === 'produtos' ? 'produto' : 'pacote'}</h3><label>Nome</label><input id="n" maxlength="60" value="${esc(x.nome || '')}">`;
+  if (sub === 'servicos') html += `<div class="g2"><div><label>Categoria</label><input id="cat" maxlength="30" value="${esc(x.categoria || 'Cabelo')}" list="cats"><datalist id="cats">${[...new Set(EU.servicos.map(s => s.categoria))].map(c => `<option value="${esc(c)}">`).join('')}</datalist></div>
+      <div><label>Duração (minutos)</label><input id="du" type="number" min="5" step="5" value="${x.duracao_min || 30}"></div></div>
+    <div class="g2"><div><label>Preço</label><input id="pr" inputmode="decimal" value="${num(x.preco)}"></div><div><label>Comissão própria (%)</label><input id="co" inputmode="decimal" value="${num(x.comissao_pct)}" placeholder="vazio = a do profissional"></div></div>
+    ${ch('on', x.online, 'Aparece no agendamento online')}${ch('at', x.ativo, 'Ativo')}`;
+  else if (sub === 'produtos') html += `<div class="g2"><div><label>Preço de venda</label><input id="pr" inputmode="decimal" value="${num(x.preco)}"></div><div><label>Custo</label><input id="cu" inputmode="decimal" value="${num(x.custo)}"></div></div>
+    <div class="g3"><div><label>Estoque</label><input id="es" type="number" value="${x.estoque ?? 0}"></div><div><label>Avisar com</label><input id="em" type="number" value="${x.estoque_min ?? 2}"></div><div><label>Comissão (%)</label><input id="co" inputmode="decimal" value="${num(x.comissao_pct ?? 10)}"></div></div>
+    ${ch('at', x.ativo, 'Ativo')}`;
+  else html += `<label>Serviço</label><select id="sv">${EU.servicos.filter(s => s.ativo).map(s => `<option value="${s.id}" ${s.id === x.servico_id ? 'selected' : ''}>${esc(s.nome)} (${brl(s.preco)})</option>`).join('')}</select>
+    <div class="g3"><div><label>Sessões</label><input id="se" type="number" min="1" value="${x.sessoes || 4}"></div><div><label>Preço do pacote</label><input id="pr" inputmode="decimal" value="${num(x.preco)}"></div><div><label>Validade (dias)</label><input id="va" type="number" value="${x.validade_dias || 90}"></div></div>
+    <div id="eco" class="dica"></div>${ch('at', x.ativo, 'Ativo (aparece na comanda)')}`;
+  const m = modal(html + `<div class="acoes"><button class="btn" data-fechar>Cancelar</button><button class="btn pri" id="ok">Salvar</button></div>`);
+  if (sub === 'pacotes') { const eco = () => { const s = EU.servicos.find(s => s.id == $('#sv', m).value), n = +$('#se', m).value || 1, p = numIn($('#pr', m).value);
+    $('#eco', m).textContent = s && p ? `Cada sessão sai ${brl(p / n)} (avulso: ${brl(s.preco)}, economia de ${Math.round((1 - p / n / s.preco) * 100)}%).` : ''; };
+    ['#sv', '#se', '#pr'].forEach(s => $(s, m).oninput = eco); eco(); }
+  $('#ok', m).onclick = () => ocupado($('#ok', m), async () => {
+    const v = id => $(id, m) ? $(id, m).value : '';
+    const dados = sub === 'servicos' ? { nome: v('#n'), categoria: v('#cat'), duracao_min: v('#du'), preco: numIn(v('#pr')), comissao_pct: v('#co').trim() === '' ? '' : numIn(v('#co')), online: $('#on', m).checked, ativo: $('#at', m).checked }
+      : sub === 'produtos' ? { nome: v('#n'), preco: numIn(v('#pr')), custo: numIn(v('#cu')), estoque: v('#es'), estoque_min: v('#em'), comissao_pct: numIn(v('#co')), ativo: $('#at', m).checked }
+      : { nome: v('#n'), servico_id: +v('#sv'), sessoes: v('#se'), preco: numIn(v('#pr')), validade_dias: v('#va'), ativo: $('#at', m).checked };
+    if (await chama({ servicos: 'servico_salvar', produtos: 'produto_salvar', pacotes: 'pacote_salvar' }[sub], { id: x.id || '', ...dados }, 'Salvo')) { m.fechar(); telaServicos(sub); }
+  });
+}
+
+// ── EQUIPE ──
+async function telaEquipe() {
+  marcaAba('equipe', 'Equipe e acessos', `<button class="btn" id="nu">${ic('mais')}<span>Novo acesso</span></button><button class="btn pri" id="np">${ic('mais')}<span>Novo profissional</span></button>`);
+  await recarregaEu();
+  const j = await api('equipe'); if (!j.ok) return aviso(j.erro, true);
+  $('#tela').innerHTML = `<div class="secao" style="margin-top:0"><h2>✂️ Profissionais</h2></div><div class="gauto aparece">${EU.profissionais.map(p => `<div class="card cmd-card" data-p="${p.id}" style="${p.ativo ? '' : 'opacity:.5'}">
+      <div class="linha"><div class="avatar" style="background:${esc(p.cor)}33;color:${esc(p.cor)}">${esc(iniciais(p.nome))}</div><div class="esp"><b>${esc(p.nome)}</b><div class="mu pq">${esc(p.funcao || '')}</div></div><span class="selo pri">${Number(p.comissao_pct)}%</span></div>
+      <div class="mu pq" style="margin-top:8px">${p.servicos.length ? p.servicos.map(id => (EU.servicos.find(s => s.id === id) || {}).nome).filter(Boolean).join(', ') : 'Faz todos os serviços'}</div>
+      <div class="linha" style="margin-top:8px">${p.online ? '<span class="selo ok">agenda online</span>' : '<span class="selo">só pelo salão</span>'}${p.ativo ? '' : '<span class="selo">inativo</span>'}</div></div>`).join('')}</div>
+    <div class="secao"><h2>🔐 Acessos ao painel</h2></div>
+    <div class="tabela"><table><thead><tr><th>Nome</th><th>Usuário</th><th>Acesso</th><th>Profissional</th><th>Situação</th></tr></thead><tbody>
+      ${j.usuarios.map(u => `<tr class="clica" data-u="${u.id}"><td><b>${esc(u.nome)}</b></td><td><code>${esc(u.login)}</code></td><td><span class="selo ${u.papel === 'dono' ? 'pri' : ''}">${PAPEL[u.papel]}</span></td>
+        <td>${u.profissional_id ? esc(prof(u.profissional_id).nome) : '<span class="mu">—</span>'}</td><td>${u.ativo ? '<span class="selo ok">ativo</span>' : '<span class="selo er">bloqueado</span>'}</td></tr>`).join('')}</tbody></table></div>
+    <div class="nota" style="margin-top:12px">Para entrar, a pessoa usa o código <b>${esc(EU.conta.slug)}</b>, o usuário e a senha. <b>Recepção</b>: agenda, comandas, caixa e clientes. <b>Profissional</b>: só a própria agenda, comandas e comissão.</div>`;
+  $$('[data-p]').forEach(e => e.onclick = () => editaProf(EU.profissionais.find(p => p.id == e.dataset.p)));
+  $$('[data-u]').forEach(e => e.onclick = () => editaUsuario(j.usuarios.find(u => u.id == e.dataset.u)));
+  $('#np').onclick = () => editaProf({}); $('#nu').onclick = () => editaUsuario({});
+}
+function editaProf(p) {
+  const m = modal(`<h3>${p.id ? 'Editar profissional' : 'Novo profissional'}</h3><div class="linha" style="align-items:flex-end"><div class="cr"><label>Nome</label><input id="n" maxlength="60" value="${esc(p.nome || '')}"></div>
+      <div><label>Cor</label><input type="color" id="c" value="${esc(p.cor || '#22c55e')}"></div></div>
+    <div class="g2"><div><label>Função</label><input id="f" maxlength="40" value="${esc(p.funcao || '')}" placeholder="ex.: Cabeleireira, Manicure"></div><div><label>Comissão padrão (%)</label><input id="co" inputmode="decimal" value="${p.comissao_pct != null ? String(p.comissao_pct).replace('.', ',') : '40'}"></div></div>
+    <label>Serviços que faz (nenhum marcado = todos)</label><div class="linha" id="sv">${EU.servicos.filter(s => s.ativo).map(s => `<span class="chip${(p.servicos || []).includes(s.id) ? ' on' : ''}" data-s="${s.id}">${esc(s.nome)}</span>`).join('')}</div>
+    <label class="linha" style="margin-top:14px"><span class="chave"><input type="checkbox" id="on" ${p.online !== false ? 'checked' : ''}><span></span></span>Aparece no agendamento online</label>
+    <label class="linha"><span class="chave"><input type="checkbox" id="at" ${p.ativo !== false ? 'checked' : ''}><span></span></span>Ativo</label>
+    <div class="acoes"><button class="btn" data-fechar>Cancelar</button><button class="btn pri" id="ok">Salvar</button></div>`);
+  $$('[data-s]', m).forEach(c => c.onclick = () => c.classList.toggle('on'));
+  $('#ok', m).onclick = () => ocupado($('#ok', m), async () => {
+    if (await chama('profissional_salvar', { id: p.id || '', nome: $('#n', m).value, cor: $('#c', m).value, funcao: $('#f', m).value, comissao_pct: numIn($('#co', m).value),
+      servicos: $$('[data-s].on', m).map(c => +c.dataset.s), online: $('#on', m).checked, ativo: $('#at', m).checked }, 'Salvo')) { m.fechar(); telaEquipe(); } });
+}
+function editaUsuario(u) {
+  const m = modal(`<h3>${u.id ? 'Editar acesso' : 'Novo acesso'}</h3><div class="g2"><div><label>Nome</label><input id="n" maxlength="40" value="${esc(u.nome || '')}"></div>
+      <div><label>Usuário (para entrar)</label><input id="l" maxlength="30" value="${esc(u.login || '')}" autocapitalize="off" placeholder="ex.: ana"></div></div>
+    <div class="g2"><div><label>Tipo de acesso</label><select id="p">${Object.entries(PAPEL).map(([k, n]) => `<option value="${k}" ${k === (u.papel || 'recepcao') ? 'selected' : ''}>${n}</option>`).join('')}</select></div>
+      <div><label>É o profissional</label><select id="pf"><option value="">— nenhum —</option>${EU.profissionais.map(p => `<option value="${p.id}" ${p.id === u.profissional_id ? 'selected' : ''}>${esc(p.nome)}</option>`).join('')}</select></div></div>
+    <label>${u.id ? 'Nova senha (deixe vazio para manter)' : 'Senha'}</label><input id="s" type="password" placeholder="mínimo 6 caracteres">
+    ${u.id ? `<label class="linha" style="margin-top:14px"><span class="chave"><input type="checkbox" id="at" ${u.ativo !== false ? 'checked' : ''}><span></span></span>Pode entrar</label>` : ''}
+    <div class="acoes"><button class="btn" data-fechar>Cancelar</button><button class="btn pri" id="ok">Salvar</button></div>`);
+  $('#ok', m).onclick = () => ocupado($('#ok', m), async () => {
+    if (await chama('usuario_salvar', { id: u.id || '', nome: $('#n', m).value, login: $('#l', m).value.trim().toLowerCase(), papel: $('#p', m).value, profissional_id: $('#pf', m).value,
+      senha: $('#s', m).value, ativo: $('#at', m) ? $('#at', m).checked : true }, 'Salvo')) { m.fechar(); telaEquipe(); } });
+}
+
+// ── CONFIGURAÇÕES ──
+async function telaConfig() {
+  marcaAba('config', 'Meu salão');
+  await recarregaEu();
+  const c = EU.conta;
+  $('#tela').innerHTML = `<div class="g2 aparece"><div class="card"><h3>${ic('config')} Dados do negócio</h3>
+      <div class="linha" style="align-items:flex-end"><div class="cr"><label>Nome</label><input id="nome" maxlength="60" value="${esc(c.nome)}"></div><div><label>Cor</label><input type="color" id="cor" value="${esc(c.cor)}"></div></div>
+      <label>Tipo</label><select id="tipo">${[['salao', 'Salão'], ['barbearia', 'Barbearia'], ['ambos', 'Salão e barbearia']].map(([k, n]) => `<option value="${k}" ${k === c.tipo ? 'selected' : ''}>${n}</option>`).join('')}</select>
+      <div class="g2"><div><label>WhatsApp</label><input id="whatsapp" value="${esc(c.whatsapp)}"></div><div><label>Instagram</label><input id="instagram" value="${esc(c.instagram)}" placeholder="@seusalao"></div></div>
+      <label>Endereço</label><input id="endereco" maxlength="160" value="${esc(c.endereco)}"><label>Cidade</label><input id="cidade" maxlength="60" value="${esc(c.cidade)}">
+      <label>Sobre (aparece na página de agendamento)</label><textarea id="sobre" maxlength="600">${esc(c.sobre)}</textarea>
+      <label>Chave Pix (para o Pix copia e cola na comanda)</label><input id="pix_chave" maxlength="120" value="${esc(c.pix_chave)}"></div>
+    <div style="display:grid;gap:14px;align-content:start"><div class="card"><h3>${ic('relogio')} Horário de funcionamento</h3><div class="dias-sem">${DSEM.map((n, i) => { const h = c.horario[String(i)];
+        return `<div class="d"><b>${n}</b><span class="chave"><input type="checkbox" data-a="${i}" ${h ? 'checked' : ''}><span></span></span><input type="time" data-i="${i}" value="${h ? h[0] : '09:00'}"><input type="time" data-f="${i}" value="${h ? h[1] : '18:00'}"></div>`; }).join('')}</div>
+      <div class="g2"><div><label>Intervalo da agenda</label><select id="intervalo_min">${[10, 15, 20, 30, 60].map(v => `<option ${v === c.intervalo_min ? 'selected' : ''}>${v}</option>`).join('')}</select></div>
+        <div><label>Antecedência mínima online (horas)</label><input id="antecedencia_h" type="number" min="0" max="72" value="${c.antecedencia_h}"></div></div>
+      <label class="linha" style="margin-top:14px"><span class="chave"><input type="checkbox" id="online" ${c.online ? 'checked' : ''}><span></span></span>Agendamento online ligado</label></div>
+    <div class="card"><h3>⭐ Fidelidade</h3><div class="g3"><div><label>Pontos por R$ 1</label><input id="pontos_por_real" inputmode="decimal" value="${String(c.pontos_por_real).replace('.', ',')}"></div>
+      <div><label>Meta (pontos)</label><input id="fidelidade_meta" type="number" value="${c.fidelidade_meta}"></div><div><label>Prêmio</label><input id="fidelidade_premio" maxlength="80" value="${esc(c.fidelidade_premio)}"></div></div>
+      <div class="dica">Ex.: 1 ponto por real e meta de 300 = a cada R$ 300 gastos, o cliente ganha o prêmio.</div></div></div></div>
+    <div class="linha" style="margin-top:16px;justify-content:flex-end"><button class="btn pri gr" id="sv">Salvar alterações</button></div>`;
+  $('#sv').onclick = () => ocupado($('#sv'), async () => {
+    const horario = {}; DSEM.forEach((_, i) => { horario[i] = $(`[data-a="${i}"]`).checked ? [$(`[data-i="${i}"]`).value, $(`[data-f="${i}"]`).value] : null; });
+    const v = id => $('#' + id).value;
+    const j = await chama('config_salvar', { nome: v('nome'), cor: v('cor'), tipo: v('tipo'), whatsapp: v('whatsapp'), instagram: v('instagram'), endereco: v('endereco'), cidade: v('cidade'), sobre: v('sobre'),
+      pix_chave: v('pix_chave'), horario, intervalo_min: v('intervalo_min'), antecedencia_h: v('antecedencia_h'), online: $('#online').checked,
+      pontos_por_real: numIn(v('pontos_por_real')), fidelidade_meta: v('fidelidade_meta'), fidelidade_premio: v('fidelidade_premio') }, 'Salvo!');
+    if (j) { await recarregaEu(); document.documentElement.style.setProperty('--pri', EU.conta.cor); }
+  });
+}
+
+// ── LINK DE AGENDAMENTO ──
+function telaLink() {
+  marcaAba('link', 'Link de agendamento');
+  const l = linkAgendar(), qr = 'https://api.qrserver.com/v1/create-qr-code/?size=260x260&margin=10&data=' + encodeURIComponent(l);
+  $('#tela').innerHTML = `<div class="g2 aparece"><div class="card"><h3>${ic('link')} Seu link</h3><div class="sub">O cliente escolhe serviço, profissional e horário, e já cai na sua agenda.</div>
+      <div class="link-box"><span class="esp">${esc(l)}</span><button class="btn pq" onclick="copiar(linkAgendar(),'Link copiado!')">${ic('copiar')}</button></div>
+      <div class="linha" style="margin-top:14px"><a class="btn pri" href="${esc(l)}" target="_blank">${ic('olho')} Abrir</a>
+        <a class="btn" target="_blank" href="https://wa.me/?text=${encodeURIComponent('Agende seu horário na ' + EU.conta.nome + ' por aqui: ' + l)}">${ic('whats')} Mandar no WhatsApp</a></div>
+      ${EU.conta.online ? '' : '<div class="alerta" style="margin-top:12px">O agendamento online está desligado em "Meu salão".</div>'}
+      <div class="secao"><h2>Ideias de onde usar</h2></div><div class="mu">📱 Bio do Instagram · 💬 resposta automática do WhatsApp Business · 🪧 QR no espelho e no balcão · 🧾 no fim de cada atendimento</div></div>
+    <div class="card" style="text-align:center"><h3 style="justify-content:center">QR code para imprimir</h3><img src="${qr}" alt="QR" style="width:220px;height:220px;border-radius:14px;background:#fff;margin:8px auto;display:block">
+      <b>${esc(EU.conta.nome)}</b><div class="mu">Aponte a câmera e agende</div><button class="btn nao-imprime" style="margin-top:12px" onclick="print()">${ic('baixar')} Imprimir</button></div></div>`;
+}
+iniciar();
+</script></body></html>

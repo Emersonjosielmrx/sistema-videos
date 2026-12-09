@@ -9023,5 +9023,38 @@
    "fiodameada": 1.0,
    "animenoturno": 0.0
   }
+ },
+ "veo:corpo_humano_20261208_183108": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fatochocante": 10.0,
+   "fiodameada": 4.0,
+   "historiasemframes": 2.0,
+   "animenoturno": 0.0,
+   "cenareact": 0.0,
+   "forjareact": 0.0
+  }
+ },
+ "veo:cerebro_digital_20261208_175148": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fatochocante": 6.0,
+   "fiodameada": 5.0,
+   "animenoturno": 0.0,
+   "cenareact": 0.0,
+   "forjareact": 0.0,
+   "historiasemframes": 0.0
+  }
+ },
+ "veo:corpo_humano_20261208_172257": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fatochocante": 10.0,
+   "fiodameada": 4.0,
+   "historiasemframes": 2.0,
+   "animenoturno": 0.0,
+   "cenareact": 0.0,
+   "forjareact": 0.0
+  }
  }
 }

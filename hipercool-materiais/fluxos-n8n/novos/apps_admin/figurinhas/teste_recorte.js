@@ -1,7 +1,7 @@
 // node teste_recorte.js entrada.png saida.png  — testa o recorte fora do n8n
 const fs = require('fs');
 eval(fs.readFileSync(__dirname + '/recorte.js', 'utf8'));
-const img = pngLe(fs.readFileSync(process.argv[2]));
+const img = bmpLe(fs.readFileSync(process.argv[2]));
 console.time('recorte');
 const r = recorta(img);
 const fig = monta(img, r, { comTexto: true });

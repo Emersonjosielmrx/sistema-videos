@@ -1,5 +1,36 @@
-// ── Recorte da figurinha em JS puro (só zlib do Node): PNG → tira o fundo → borda branca → 512×512 com espaço p/ a frase ──
-const zlib = require('zlib');
+// ── Recorte da figurinha em JS puro (o runner do n8n não deixa usar zlib): BMP → tira o fundo → borda branca → 512×512 → PNG ──
+
+// BMP (o nó "Edit Image" do n8n converte para BMP sem compressão) → {w, h, rgba}
+function bmpLe(buf) {
+  if (buf.toString('ascii', 0, 2) !== 'BM') throw new Error('não é BMP');
+  const off = buf.readUInt32LE(10), w = buf.readInt32LE(18), hh = buf.readInt32LE(22), bpp = buf.readUInt16LE(28), comp = buf.readUInt32LE(30);
+  if (![24, 32].includes(bpp) || ![0, 3].includes(comp)) throw new Error('BMP de ' + bpp + ' bits não suportado');
+  const h = Math.abs(hh), deBaixo = hh > 0, linha = Math.ceil(w * bpp / 32) * 4, rgba = new Uint8Array(w * h * 4);
+  for (let y = 0; y < h; y++) {
+    const o = off + (deBaixo ? h - 1 - y : y) * linha;
+    for (let x = 0; x < w; x++) {
+      const s = o + x * (bpp / 8), i = (y * w + x) * 4;
+      rgba[i] = buf[s + 2]; rgba[i + 1] = buf[s + 1]; rgba[i + 2] = buf[s]; rgba[i + 3] = bpp === 32 && comp === 0 ? 255 : (bpp === 32 ? buf[s + 3] : 255);
+    }
+  }
+  return { w, h, rgba };
+}
+
+// zlib "guardado" (sem compressão): o PNG continua válido e não precisa do módulo zlib
+function zlibGuardado(d) {
+  const partes = [Buffer.from([0x78, 0x01])];
+  for (let p = 0; p < d.length || p === 0; p += 65535) {
+    const n = Math.min(65535, d.length - p), cab = Buffer.alloc(5);
+    cab[0] = p + n >= d.length ? 1 : 0; cab.writeUInt16LE(n, 1); cab.writeUInt16LE(~n & 0xFFFF, 3);
+    partes.push(cab, d.subarray(p, p + n));
+    if (!d.length) break;
+  }
+  let a = 1, b = 0;
+  for (let i = 0; i < d.length; i++) { a = (a + d[i]) % 65521; b = (b + a) % 65521; }
+  const ad = Buffer.alloc(4); ad.writeUInt32BE(((b << 16) | a) >>> 0);
+  partes.push(ad);
+  return Buffer.concat(partes);
+}
 
 function crc32(buf) {
   let c, crc = 0xFFFFFFFF;
@@ -8,44 +39,12 @@ function crc32(buf) {
   return (crc ^ 0xFFFFFFFF) >>> 0;
 }
 
-function pngLe(buf) {
-  if (buf.readUInt32BE(0) !== 0x89504E47) throw new Error('não é PNG');
-  let p = 8, w = 0, h = 0, bd = 8, ct = 2, pal = null, trns = null; const idat = [];
-  while (p < buf.length) {
-    const len = buf.readUInt32BE(p), tipo = buf.toString('ascii', p + 4, p + 8), d = buf.subarray(p + 8, p + 8 + len);
-    if (tipo === 'IHDR') { w = d.readUInt32BE(0); h = d.readUInt32BE(4); bd = d[8]; ct = d[9]; if (d[12]) throw new Error('PNG entrelaçado'); }
-    else if (tipo === 'PLTE') pal = d; else if (tipo === 'tRNS') trns = d; else if (tipo === 'IDAT') idat.push(d); else if (tipo === 'IEND') break;
-    p += 12 + len;
-  }
-  const canais = { 0: 1, 2: 3, 3: 1, 4: 2, 6: 4 }[ct], bpp = Math.max(1, canais * bd / 8), linha = Math.ceil(w * canais * bd / 8);
-  const raw = zlib.inflateSync(Buffer.concat(idat)), px = Buffer.alloc(linha * h);
-  for (let y = 0; y < h; y++) {
-    const f = raw[y * (linha + 1)], s = y * (linha + 1) + 1, o = y * linha;
-    for (let x = 0; x < linha; x++) {
-      const a = x >= bpp ? px[o + x - bpp] : 0, b = y ? px[o - linha + x] : 0, c = x >= bpp && y ? px[o - linha + x - bpp] : 0;
-      let v = raw[s + x];
-      if (f === 1) v += a; else if (f === 2) v += b; else if (f === 3) v += (a + b) >> 1;
-      else if (f === 4) { const q = a + b - c, pa = Math.abs(q - a), pb = Math.abs(q - b), pc = Math.abs(q - c); v += pa <= pb && pa <= pc ? a : pb <= pc ? b : c; }
-      px[o + x] = v & 255;
-    }
-  }
-  const rgba = new Uint8Array(w * h * 4);
-  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
-    const i = (y * w + x) * 4, o = y * linha;
-    const amostra = k => bd === 16 ? px[o + (x * canais + k) * 2] : bd === 8 ? px[o + x * canais + k] : ((px[o + ((x * bd) >> 3)] >> (8 - bd - (x * bd) % 8)) & ((1 << bd) - 1)) * (255 / ((1 << bd) - 1));
-    if (ct === 3) { const ix = amostra(0); rgba[i] = pal[ix * 3]; rgba[i + 1] = pal[ix * 3 + 1]; rgba[i + 2] = pal[ix * 3 + 2]; rgba[i + 3] = trns && ix < trns.length ? trns[ix] : 255; }
-    else if (ct === 0 || ct === 4) { const g = amostra(0); rgba[i] = rgba[i + 1] = rgba[i + 2] = g; rgba[i + 3] = ct === 4 ? amostra(1) : 255; }
-    else { rgba[i] = amostra(0); rgba[i + 1] = amostra(1); rgba[i + 2] = amostra(2); rgba[i + 3] = ct === 6 ? amostra(3) : 255; }
-  }
-  return { w, h, rgba };
-}
-
 function pngGrava(w, h, rgba) {
   const linha = w * 4, raw = Buffer.alloc((linha + 1) * h);
   for (let y = 0; y < h; y++) { raw[y * (linha + 1)] = 0; Buffer.from(rgba.buffer, rgba.byteOffset + y * linha, linha).copy(raw, y * (linha + 1) + 1); }
   const pedaco = (tipo, d) => { const l = Buffer.alloc(4); l.writeUInt32BE(d.length); const td = Buffer.concat([Buffer.from(tipo, 'ascii'), d]); const c = Buffer.alloc(4); c.writeUInt32BE(crc32(td)); return Buffer.concat([l, td, c]); };
   const ihdr = Buffer.alloc(13); ihdr.writeUInt32BE(w, 0); ihdr.writeUInt32BE(h, 4); ihdr[8] = 8; ihdr[9] = 6;
-  return Buffer.concat([Buffer.from([0x89, 0x50, 0x4E, 0x47, 0x0D, 0x0A, 0x1A, 0x0A]), pedaco('IHDR', ihdr), pedaco('IDAT', zlib.deflateSync(raw, { level: 9 })), pedaco('IEND', Buffer.alloc(0))]);
+  return Buffer.concat([Buffer.from([0x89, 0x50, 0x4E, 0x47, 0x0D, 0x0A, 0x1A, 0x0A]), pedaco('IHDR', ihdr), pedaco('IDAT', zlibGuardado(raw)), pedaco('IEND', Buffer.alloc(0))]);
 }
 
 // tira o fundo: inunda a partir das bordas (cor parecida com a do vizinho E com o fundo médio), fica só o personagem
@@ -59,12 +58,31 @@ function recorta(img, opc = {}) {
   const med = k => { const v = bordas.map(i => rgba[i * 4 + k]).sort((a, b) => a - b); return v[v.length >> 1]; };
   const F = [med(0), med(1), med(2)];
   const dist = (i, c) => Math.abs(rgba[i * 4] - c[0]) + Math.abs(rgba[i * 4 + 1] - c[1]) + Math.abs(rgba[i * 4 + 2] - c[2]);
+  // marca d'água do gerador no canto de baixo à direita: pinta com a cor do fundo
+  if (opc.marca !== false) {
+    const x0m = Math.round(w * 0.76), y0m = Math.round(h * 0.945);
+    for (let y = y0m; y < h; y++) for (let x = x0m; x < w; x++) { const i = (y * w + x) * 4; rgba[i] = F[0]; rgba[i + 1] = F[1]; rgba[i + 2] = F[2]; }
+  }
+  // matiz (0-360) e saturação: a sombra no chão tem a MESMA cor do fundo, só mais escura
+  const matiz = (r, g, b) => { const mx = Math.max(r, g, b), mn = Math.min(r, g, b), d = mx - mn; if (!d) return -1;
+    let hh = mx === r ? ((g - b) / d) % 6 : mx === g ? (b - r) / d + 2 : (r - g) / d + 4; return (hh * 60 + 360) % 360; };
+  const hF = matiz(F[0], F[1], F[2]);
+  const mesmaCor = i => { if (hF < 0) return false; const r = rgba[i * 4], g = rgba[i * 4 + 1], b = rgba[i * 4 + 2], mx = Math.max(r, g, b), mn = Math.min(r, g, b);
+    if (mx - mn < 28 || mx < 40) return false; const hh = matiz(r, g, b); const d = Math.abs(hh - hF); return Math.min(d, 360 - d) < 14; };
   const pilha = new Int32Array(N); let topo = 0;
   for (const i of bordas) if (!fundo[i] && (dist(i, F) < tolFundo * 1.6 || rgba[i * 4 + 3] < 30)) { fundo[i] = 1; pilha[topo++] = i; }
+  // fundo em degradê (escuro na borda, claro no meio): segue de vizinho em vizinho enquanto muda pouco E a cor é "de fundo"
+  // (perto da cor da borda, ou pouco saturada se a borda for cinza/branca)
+  const sat = i => Math.max(rgba[i * 4], rgba[i * 4 + 1], rgba[i * 4 + 2]) - Math.min(rgba[i * 4], rgba[i * 4 + 1], rgba[i * 4 + 2]);
+  const satF = Math.max(F[0], F[1], F[2]) - Math.min(F[0], F[1], F[2]);
+  const fundoCinza = satF < 40;
   const tenta = (i, j) => {
     if (fundo[j]) return;
     const dv = Math.abs(rgba[j * 4] - rgba[i * 4]) + Math.abs(rgba[j * 4 + 1] - rgba[i * 4 + 1]) + Math.abs(rgba[j * 4 + 2] - rgba[i * 4 + 2]);
-    if (rgba[j * 4 + 3] < 30 || (dv < tolViz && dist(j, F) < tolFundo)) { fundo[j] = 1; pilha[topo++] = j; }
+    // (regra do cinza desligada: comia roupa branca; o pedido agora manda fundo verde-água liso, fácil de separar)
+    const pareceFundo = dist(j, F) < tolFundo || (opc.cinza && fundoCinza && sat(j) < satF + 22);
+    // sombra/degradê do fundo colorido: mesma matiz, muda devagar (passa mais que a regra de cor)
+    if (rgba[j * 4 + 3] < 30 || (dv < tolViz && pareceFundo) || (!fundoCinza && dv < tolViz * 1.6 && mesmaCor(j))) { fundo[j] = 1; pilha[topo++] = j; }
   };
   while (topo) {
     const i = pilha[--topo], x = i % w;
@@ -96,9 +114,10 @@ function recorta(img, opc = {}) {
 
 // monta a figurinha 512×512: personagem centrado (área de cima se tiver frase), borda branca grossa, bordas suaves
 function monta(img, r, opc = {}) {
-  const S = 512, margem = 14, borda = opc.borda === false ? 0 : (opc.raioBorda || 9), altTexto = opc.comTexto ? (opc.altTexto || 120) : 0;
+  // com frase: o personagem fica de 0 a ~386 (a frase ocupa 394-506)
+  const S = opc.tam || 512, margem = opc.margem ?? 14, borda = opc.borda === false ? 0 : (opc.raioBorda || 9), altTexto = opc.comTexto ? 118 : 0;
   const [x0, y0, x1, y1] = r.caixa, bw = x1 - x0 + 1, bh = y1 - y0 + 1;
-  const caixaW = S - 2 * (margem + borda), caixaH = S - 2 * (margem + borda) - altTexto + (altTexto ? margem : 0);
+  const caixaW = S - 2 * (margem + borda), caixaH = S - 2 * (margem + borda) - altTexto;
   const esc = Math.min(caixaW / bw, caixaH / bh), nw = Math.round(bw * esc), nh = Math.round(bh * esc);
   const ox = Math.round((S - nw) / 2), oy = Math.round(margem + borda + (caixaH - nh) / 2);
   const out = new Uint8Array(S * S * 4), alfa = new Float32Array(S * S);
@@ -181,8 +200,12 @@ function frase(t) {
     for (let i = 0; i < t.length; i++) if (t[i] === ' ' && Math.abs(i - meio) < melhor) { melhor = Math.abs(i - meio); corte = i; }
     if (corte > 0) { l1 = t.slice(0, corte); l2 = t.slice(corte + 1); }
   }
+  // faixa de baixo (do y 394 ao 506) é só da frase; y do gm = linha de BASE do texto (não o topo)
   const maior = Math.max(l1.length, l2.length, 4);
-  const tam = Math.max(26, Math.min(58, Math.floor(470 / (maior * 0.64))));
-  const larg = s => Math.round(s.length * tam * 0.64);
-  return { l1, l2, tam, x1: Math.max(4, Math.round((512 - larg(l1)) / 2)), x2: Math.max(4, Math.round((512 - larg(l2)) / 2)) };
+  const tam = Math.max(26, Math.min(l2 ? 46 : 60, Math.floor(480 / (maior * 0.66))));
+  const larg = s => Math.round(s.length * tam * 0.66);
+  const topo = 394, alt = 112, alturaTexto = l2 ? tam * 2.05 : tam;
+  const base1 = Math.round(topo + (alt - alturaTexto) / 2 + tam * 0.8);
+  return { l1, l2, tam, x1: Math.max(4, Math.round((512 - larg(l1)) / 2)), x2: Math.max(4, Math.round((512 - larg(l2)) / 2)),
+    y1: base1, y2: base1 + Math.round(tam * 1.05) };
 }

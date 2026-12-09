@@ -4583,5 +4583,15 @@
   "em": "2026-12-08T19:18:52",
   "achados": 2,
   "erros": "claude-sonnet: HTTPError HTTP Error 429: Too Many Requests"
+ },
+ "N3DNIHmZtAU_She_tried_to_seduce_the_Marquess__but_th": {
+  "em": "2026-12-08T21:57:21",
+  "achados": 1,
+  "erros": "claude-sonnet: HTTPError HTTP Error 503: Service Unavailable"
+ },
+ "nvh3jQFKwMs_investir__investimento__rendaextra_vive": {
+  "em": "2026-12-08T23:58:48",
+  "achados": 1,
+  "erros": "claude-sonnet: HTTPError HTTP Error 503: Service Unavailable"
  }
 }

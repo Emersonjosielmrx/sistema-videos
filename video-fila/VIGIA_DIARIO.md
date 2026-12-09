@@ -1150,3 +1150,16 @@ STATUS: OK
 - Causa provável: Pausa transitória na descoberta de novos shorts pelos canais monitorados ou espera natural por novas contas/cotas de GPU.
 - CONSERTO PROPOSTO: Nenhum (Modo Só Aviso ativo — nenhuma intervenção ou alteração de código realizada; aguardar renovação de cota ou novos vídeos nos canais).
 - Estado: NADA A FAZER
+
+## 20261208_2016 — recap longo: verificacao do alimentador e PC2 (intermitente, mas operando com ciclos recentes de recuperacao e status monitorados)
+- Motivo / O que achei (trecho de log): anime_health_monitor.log registrou oscilação temporária com PC2 não respondendo em 19:56, porém ciclos anteriores e gerais demonstram operação ativa, com processamento recente normalizado e alimentador do recap longo ativo no PC1 com checagens regulares de fila e parceiro.
+- Causa provável: Oscilação transitória de rede ou carga temporária no PC2, com recuperação automática ou reexecução pelo health monitor.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso ativo — nenhuma intervenção ou alteração de código realizada; monitoramento contínuo mantido).
+- Estado: NADA A FAZER
+
+## 20261208_2156 — Aviso de legenda YT falhou por ProxyError/timeout, mas o disjuntor acionou o Groq com sucesso logo em seguida
+- Motivo / O que achei (_parceiro_20261208.log): [fetch] legenda YT (pt) falhou: TimeoutExpired e ProxyError para 'es', ativando a pausa/disjuntor e alternando para transcrição por Groq com sucesso em 21:44:08.
+- Causa provável: Instabilidade temporária de proxy ou timeout de rede no download de legendas do YouTube, perfeitamente contornada pelo disjuntor interno.
+- CONSERTO PROPOSTO: nenhum
+- Estado: RESOLVIDO
+STATUS: OK

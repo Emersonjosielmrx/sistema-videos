@@ -17,15 +17,15 @@ O dono cria um **pacote de figurinhas** com ele mesmo ou com o mascote da empres
 
 **Links:** 🆕 `/webhook/fig-criar` · 🔐 `/webhook/fig-painel` · 🌐 página pública para os clientes baixarem: `/webhook/fig-ver?c=<código>`
 
-**Como sai cada figurinha:** 🤖 (se mandou foto) a IA descreve o personagem → ⏰ a cada minuto pega **1** da fila → 🎨 o gerador de imagem desenha → 🧩 tira o fundo, põe a **borda branca** e centraliza em 512×512 → 🖌️ escreve a frase → WEBP transparente (o formato do WhatsApp) → 🐘 guarda no banco.
-1 por minuto porque o gerador grátis aceita 1 imagem a cada 45 s. Falhou? tenta de novo até 3 vezes com outra semente.
+**Como sai cada figurinha:** 🤖 (se mandou foto) a IA descreve o personagem → ⏰ a cada 2 minutos pega **1** da fila → 🎨 o gerador de imagem desenha → 🧩 tira o fundo, põe a **borda branca** e centraliza em 512×512 → 🖌️ escreve a frase → WEBP transparente (o formato do WhatsApp) → 🐘 guarda no banco.
+1 a cada 2 minutos porque o gerador grátis aceita 1 imagem a cada 45 s por IP (o Mascote usa os minutos ímpares). Falhou? tenta de novo até 3 vezes com outra semente.
 
 **Pacote:** botão "Baixar pacote" → .zip com os WEBP + ícone 96×96. No celular: app *Sticker Maker* (ou similar) → importar.
 
 **Legenda:** 🔔 gatilho · 📤 resposta · 🐘 banco · 🔀 decisão · 🤖 IA · 🎨 gerador de imagem · 🧩 código · 🖌️ edita a imagem · ⏰ agendado""", [-1300, -700], 780, 700, 6)
 f.nota("## 1️⃣ PÁGINAS 📄\nCriar conta, painel e página pública do pacote.", [-460, -700], 560, 700, 7)
 f.nota("## 2️⃣ API 🔌\n🐘 **fig_api(jsonb)**: login, pacotes, frases, foto, gerar, refazer, pacote .zip.\nAs funções `fig_int_*` só o fluxo chama.", [160, -700], 1500, 700, 4)
-f.nota("## 3️⃣ ⏰ FÁBRICA (1 figurinha por minuto)\n🐘 pega a próxima → 🎨 desenha → 🖌️ vira PNG → 🧩 recorta + borda → 🖌️ frase + WEBP → 🐘 guarda.", [-460, 60], 2400, 520, 5)
+f.nota("## 3️⃣ ⏰ FÁBRICA (1 figurinha a cada 2 minutos)\n🐘 pega a próxima → 🎨 desenha → 🖌️ vira BMP → 🧩 recorta + borda → 🖌️ frase + WEBP → 🐘 guarda.", [-460, 60], 2400, 520, 5)
 f.nota("## 🖼️ IMAGENS\n`/webhook/fig-img?id=...` entrega as figurinhas, ícones, fotos e o .zip guardados no banco.", [-460, 640], 1100, 300, 3)
 
 # ── 1. páginas ──
@@ -57,7 +57,7 @@ corpo = ("={{ JSON.stringify({ model: 'antigravity/gemini-3-flash', max_tokens: 
          ".concat(" + CTX + ".foto ? [{ type: 'image_url', image_url: { url: 'data:image/jpeg;base64,' + " + CTX + ".foto } }] : []) }] }) }}")
 ia = ia_http(f, "🤖 IA descreve o personagem", corpo, [1100, -560], tempo=90000)
 gd = postgres(f, "🐘 Guarda a descrição", "SELECT fig_int_descricao($1::int, $2) AS r",
-              "={{ [" + CTX + ".pacote_id, $json.choices && $json.choices[0] ? String($json.choices[0].message.content || '').replace(/\\s+/g, ' ').trim() : ''] }}", [1320, -560])
+              "={{ [" + CTX + ".pacote_id, $json.choices && $json.choices[0] ? String($json.choices[0].message.content || '').replace(/\\S*\\/\\S*\\.(txt|md|json)\\b/gi, '').replace(/[*#`\"]/g, '').replace(/\\s+/g, ' ').trim() : ''] }}", [1320, -560])
 f.cadeia(ja, ia, gd)
 
 # 📦 pacote .zip (WEBP + ícone da bandeja)
@@ -79,7 +79,8 @@ f.cadeia(pz, zp, gz)
 f.liga(gz, f.responde_json("📤 Pacote pronto", "$json.r", [1540, -420]))
 
 # ── 3. ⏰ fábrica ──
-ag = f.agenda("⏰ A cada minuto", "* * * * *", [-420, 220])
+# minutos pares (o Mascote usa os ímpares): o gerador grátis aceita 1 imagem a cada 45 s por IP
+ag = f.agenda("⏰ A cada 2 minutos (pares)", "*/2 * * * *", [-420, 220])
 px = postgres(f, "🐘 Pega a próxima da fila", "SELECT fig_int_proxima() AS t", "", [-200, 220])
 tem = f.se("🔀 Tem figurinha na fila?", "={{ !!$json.t }}", [20, 220])
 f.cadeia(ag, px, tem)
@@ -87,19 +88,22 @@ gera = f.http("🎨 Gerador desenha (Pollinations)",
               "=https://image.pollinations.ai/prompt/{{ encodeURIComponent($json.t.prompt) }}?model=flux&width=768&height=768&nologo=true&seed={{ $json.t.seed }}",
               [240, 200], formato="file", tempo=150000, nunca_erro=True, continua_no_erro=True)
 f.liga(tem, gera, 0)
-png = f.no("🖌️ Vira PNG", "n8n-nodes-base.editImage", 1, {"operation": "resize", "width": 768, "height": 768, "resizeOption": "onlyIfLarger",
-                                                       "options": {"format": "png"}}, [460, 200], onError="continueRegularOutput")
+png = f.no("🖌️ Vira BMP (para o código ler)", "n8n-nodes-base.editImage", 1, {"operation": "resize", "width": 768, "height": 768, "resizeOption": "onlyIfLarger",
+                                                       "options": {"format": "bmp"}}, [460, 200], onError="continueRegularOutput")
 f.liga(gera, png)
 rc = f.codigo("🧩 Tira o fundo e põe a borda", RECORTE + r"""
-// PNG do gerador → recorta o personagem → 512×512 transparente com borda branca (espaço embaixo para a frase)
+// imagem do gerador (em BMP) → recorta o personagem → 512×512 transparente com borda branca (espaço embaixo para a frase)
 const T = $('🐘 Pega a próxima da fila').first().json.t;
 const it = $input.first();
 let erro = '';
 try {
-  if (!it.binary || !it.binary.data) throw new Error((it.json && it.json.error && (it.json.error.message || it.json.error)) || 'o gerador não devolveu imagem');
+  if (!it.binary || !it.binary.data) {
+    const g = $('🎨 Gerador desenha (Pollinations)').first().json || {};
+    throw new Error(String((g.error && (g.error.message || g.error)) || 'o gerador não devolveu imagem').slice(0, 200));
+  }
   const buf = await this.helpers.getBinaryDataBuffer(0, 'data');
   if (buf.length < 3000) throw new Error('o gerador devolveu: ' + buf.toString('utf8').slice(0, 160));
-  const img = pngLe(buf);
+  const img = bmpLe(buf);
   const r = recorta(img);
   if (r.cobre > 0.97 || r.cobre < 0.06) throw new Error('não consegui separar o personagem do fundo');
   const fig = monta(img, r, { comTexto: T.com_frase, borda: T.borda });
@@ -107,7 +111,7 @@ try {
   const bin = await this.helpers.prepareBinaryData(pngGrava(fig.w, fig.h, fig.rgba), 'fig.png', 'image/png');
   const icone = pngGrava(96, 96, reduz(fig, 96).rgba).toString('base64');
   return [{ json: { ok: true, icone, texto: T.com_frase, l1: fr.l1, l2: fr.l2, tam: fr.tam, x1: fr.x1, x2: fr.x2,
-    y1: fr.l2 ? 404 : 440, y2: 404 + Math.round(fr.tam * 1.05), cor: T.cor }, binary: { data: bin } }];
+    y1: fr.y1, y2: fr.y2, cor: T.cor }, binary: { data: bin } }];
 } catch (e) { erro = String(e.message || e).slice(0, 250); }
 return [{ json: { ok: false, erro } }];""", [680, 200])
 f.liga(png, rc)
@@ -126,9 +130,10 @@ def txt2(dx, dy, cor):
             "positionX": "={{ $json.x2 + " + str(dx) + " }}", "positionY": "={{ $json.y2 + " + str(dy) + " }}", "lineLength": 200}
 
 
-CONT = "={{ $json.cor || '#111111' }}"
+# contorno grosso escuro (12 direções, 5 px) + sombra embaixo + texto branco = lê em qualquer fundo do WhatsApp
+CONT = "#1F2937"
 ops = []
-for dx, dy in [(-4, 0), (4, 0), (0, -4), (0, 4), (-3, -3), (3, -3), (-3, 3), (3, 3)]:
+for dx, dy in [(-5, 0), (5, 0), (0, -5), (0, 5), (-4, -3), (4, -3), (-4, 3), (4, 3), (-3, -4), (3, -4), (-3, 4), (3, 4), (0, 8), (3, 7), (-3, 7)]:
     ops += [txt(dx, dy, CONT), txt2(dx, dy, CONT)]
 ops += [txt(0, 0, "#FFFFFF"), txt2(0, 0, "#FFFFFF")]
 FONTE = "/usr/share/fonts/truetype/msttcorefonts/Verdana_Bold.ttf"

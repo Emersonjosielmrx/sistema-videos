@@ -1,6 +1,6 @@
 # Aprendizado com os parceiros — PARA IMPLEMENTAR (refeito a cada rodada; não editar à mão)
 
-Atualizado 08/12/2026 19:19. Gerado por D:\video-fila\aprendizado.py.
+Atualizado 08/12/2026 23:59. Gerado por D:\video-fila\aprendizado.py.
 
 OBRIGATÓRIO (dona 01/11): ninguém implanta isto sozinho — o chat que for melhorar vídeo analisa estes itens
 ANTES de editar e marca cada um. Passo a passo: D:\video-fila\aprendizado\LEIA_ANTES_DE_MELHORAR.md
@@ -14,7 +14,7 @@ com backup) ou descartar com motivo. Depois:
 Candidato = o dono não respondeu em 24 h e a nota era >= 7: é sugestão, não ordem. Cuidado com o que já existe
 na produção, com humor/visual que derruba monetização e com marca do parceiro (não copiar marca).
 
-## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (3)
+## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (4)
 
 ### 1. [visual] Inclusão de faixa/banner desenhado à mão com texto escriturado ('Shafted Characters') estilo anime/mangá indie sobre fundo dinâmico radicado.
 - visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
@@ -36,6 +36,13 @@ na produção, com humor/visual que derruba monetização e com marca do parceir
 - por que é novo: Adicionar elementos dinâmicos de projeção mágica cortando a tela acima de personagens em cena aberta é um recurso visual de ação imersivo que eleva a produção.
 - exemplos: https://www.youtube.com/watch?v=RhBRl-RgrTU seg 2733.2 (trecho 88194437.mp4)
 - ids: 88194437
+
+### 4. [visual] Uso de estilo de desenho contínuo estilo Whiteboard Animation (mão desenhando em preto e branco com toques pontuais de cor) combinado dinamicamente com ilustrações vetoriais coloridas e capas reais de livros.
+- visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
+- como aplicar: Integrar elementos de assets vetoriais de animação em estilo esboço/desenho com ferramenta de escrita/desenho progressivo nas transições de introdução de conceitos densos.
+- por que é novo: Embora tenhamos memes e imagens estáticas, não utilizamos o formato de transição visual de animação estilo 'Whiteboard Sketch' progressivo com mão desenhando para ilustrar conceitos de finanças em vídeos curtos.
+- exemplos: https://www.youtube.com/watch?v=nvh3jQFKwMs seg 4.1 (trecho 00116b75.mp4)
+- ids: 00116b75
 
 ## B. Candidatos (sem resposta em 24 h): 520 grupo(s), os 40 mais fortes
 

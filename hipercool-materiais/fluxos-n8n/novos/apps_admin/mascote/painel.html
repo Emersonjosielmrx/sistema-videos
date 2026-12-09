@@ -1,0 +1,190 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mascote · Painel</title><meta name="robots" content="noindex"><meta name="theme-color" content="#050507">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>__CSS__
+.xadrez{background-color:#e9edf2;background-image:linear-gradient(45deg,#d5dbe3 25%,transparent 25%,transparent 75%,#d5dbe3 75%),linear-gradient(45deg,#d5dbe3 25%,transparent 25%,transparent 75%,#d5dbe3 75%);background-size:18px 18px;background-position:0 0,9px 9px}
+:root:not([data-theme="light"]) .xadrez{background-color:#1b2029;background-image:linear-gradient(45deg,#232a35 25%,transparent 25%,transparent 75%,#232a35 75%),linear-gradient(45deg,#232a35 25%,transparent 25%,transparent 75%,#232a35 75%)}
+.lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.msc{cursor:pointer;padding:0;overflow:hidden;transition:transform .15s,border-color .15s}.msc:hover{transform:translateY(-2px);border-color:var(--pri)}
+.msc .capa{aspect-ratio:1.2;display:grid;place-items:center;font-size:54px}.msc .capa img{width:70%;height:90%;object-fit:contain}
+.msc .rod{padding:12px 14px}.msc .rod b{display:block;font-size:15px}
+.opcoes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}@media (max-width:760px){.opcoes{grid-template-columns:1fr}}
+.op{border:2px solid var(--borda);border-radius:18px;overflow:hidden;background:var(--card);cursor:pointer;transition:.15s;position:relative}
+.op.on{border-color:var(--pri);box-shadow:var(--glow)}.op .im{aspect-ratio:1;display:grid;place-items:center}.op .im img{width:94%;height:94%;object-fit:contain}
+.op .pe{padding:10px 12px;display:flex;align-items:center;gap:8px;font-weight:700}.op .ok{position:absolute;top:10px;right:10px;background:var(--pri);color:#1a1200;border-radius:99px;padding:3px 10px;font-size:12px;font-weight:800}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+.arte{border:1px solid var(--borda);border-radius:16px;overflow:hidden;background:var(--card)}
+.arte .im{aspect-ratio:1;display:grid;place-items:center;position:relative}.arte .im img{width:94%;height:94%;object-fit:contain}.arte.cena .im img{width:100%;height:100%;object-fit:cover}
+.arte .im .st{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:6px;text-align:center;font-size:12.5px;color:var(--mu);padding:10px}
+.arte .pe{display:flex;align-items:center;gap:4px;padding:7px 8px;border-top:1px solid var(--borda);font-size:12.5px}.arte .pe span{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:650}
+.ficha{display:grid;grid-template-columns:300px minmax(0,1fr);gap:18px}@media (max-width:900px){.ficha{grid-template-columns:1fr}}
+.rosto{aspect-ratio:1;border-radius:20px;display:grid;place-items:center;border:1px solid var(--borda)}.rosto img{width:92%;height:92%;object-fit:contain}
+.cores{display:flex;gap:8px;flex-wrap:wrap}.cor{display:flex;align-items:center;gap:8px;background:var(--card2);border:1px solid var(--borda);border-radius:12px;padding:6px 10px 6px 6px;font-size:12.5px;cursor:pointer}
+.cor i{width:26px;height:26px;border-radius:8px;border:1px solid rgba(255,255,255,.2)}
+.bordao{background:var(--card2);border-left:3px solid var(--pri);border-radius:10px;padding:9px 12px;margin-bottom:8px;font-style:italic}
+.escolhas{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}
+.esc{border:2px solid var(--borda);border-radius:16px;padding:12px;cursor:pointer;background:var(--card2);text-align:center;transition:.15s}
+.esc.on{border-color:var(--pri);background:color-mix(in srgb,var(--pri) 12%,var(--card2))}.esc .e{font-size:28px}.esc b{display:block;margin-top:4px;font-size:13.5px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.prog{display:flex;gap:12px;align-items:center;padding:14px 16px;border-radius:16px;background:color-mix(in srgb,var(--pri) 10%,var(--card2));border:1px solid color-mix(in srgb,var(--pri) 35%,transparent);margin-bottom:14px}
+.etapas{display:flex;gap:6px;margin-bottom:16px;flex-wrap:wrap}.etapas span{padding:6px 12px;border-radius:99px;background:var(--card2);border:1px solid var(--borda);font-size:12.5px;font-weight:700;color:var(--mu)}
+.etapas span.on{background:color-mix(in srgb,var(--pri) 16%,transparent);border-color:var(--pri);color:var(--pri)}.etapas span.ok{color:var(--ok)}
+</style></head><body>
+<div id="app"></div>
+<script>
+const API = location.origin + '/webhook/msc-api';
+const IMG = id => location.origin + '/webhook/msc-img?id=' + id;
+const PUB = c => location.origin + '/webhook/msc-ver?c=' + c;
+__BASE__
+tema();
+const TIPOS = [['animal', '🐻', 'Animal'], ['pessoa', '🧑‍🍳', 'Pessoa'], ['comida', '🍩', 'Comida'], ['objeto', '📦', 'Objeto'], ['criatura', '🐉', 'Criatura'], ['robo', '🤖', 'Robô']];
+const ESTILOS = [['3d', '🧸', '3D fofo'], ['cartoon', '🖍️', 'Desenho'], ['anime', '🌸', 'Anime'], ['pelucia', '🧶', 'Pelúcia'], ['vetor', '🔷', 'Vetor (logo)'], ['aquarela', '🎨', 'Aquarela']];
+const ST = { rascunho: ['📝 Rascunho', ''], pensando: ['🤖 Criando a ficha', 'info'], desenhando: ['🎨 Desenhando', 'av'], pronto: ['✅ Pronto', 'ok'], erro: ['⚠️ Erro', 'er'] };
+let EU = null, TIMER = null;
+const params = new URLSearchParams(location.search);
+window.TOKEN = guarda.ler('msc_token');
+function sair(s) { if (!s) api('sair'); guarda.gravar('msc_token', null); window.TOKEN = ''; clearInterval(TIMER); entrar(); }
+function entrar(msg) {
+  telaEntrar({ titulo: 'Mascote da empresa', emoji: '🐻', erro: msg,
+    campos: `<label>Código da conta</label><input id="ct" value="${esc(params.get('c') || guarda.ler('msc_conta') || '')}" autocapitalize="off">
+      <label>Usuário</label><input id="lg" value="dono" autocapitalize="off"><label>Senha</label><input id="sn" type="password">`,
+    rodape: `Ainda não tem conta? <a href="${location.origin}/webhook/msc-criar">Crie grátis</a>`,
+    aoEntrar: async () => { const j = await api('login', { conta: $('#ct').value.trim(), login: $('#lg').value.trim(), senha: $('#sn').value });
+      if (!j.ok) return aviso(j.erro, true); window.TOKEN = j.token; guarda.gravar('msc_token', j.token); guarda.gravar('msc_conta', $('#ct').value.trim().toLowerCase()); iniciar(); } });
+}
+async function iniciar() {
+  if (!window.TOKEN) return entrar();
+  const j = await api('eu'); if (!j.ok) return entrar(j.sair ? '' : j.erro);
+  EU = j; document.documentElement.style.setProperty('--pri', j.conta.cor || '#F59E0B');
+  casca({ marca: j.conta.nome, sub: 'Mascote', abas: [{ id: 'lista', nome: 'Meus mascotes', icone: 'sorriso' }, { id: 'novo', nome: 'Criar mascote', icone: 'varinha' },
+    { id: 'config', nome: 'Minha empresa', icone: 'config', grupo: 'Ajustes' }], usuario: j.usuario.nome, papel: 'Dono', aoAbrir: abrir });
+  const h = location.hash.slice(1).split(':');
+  abrir(h[0] === 'm' && h[1] ? 'm' : (['lista', 'novo', 'config'].includes(h[0]) ? h[0] : 'lista'), h[1]);
+}
+function abrir(aba, arg) { clearInterval(TIMER); ({ lista: telaLista, novo: () => telaNovo(), config: telaConfig, m: () => telaMascote(arg) })[aba](); }
+const nomeDe = m => (m.ficha && m.ficha.nome) || m.nome_sugerido || 'Mascote';
+
+async function telaLista() {
+  marcaAba('lista', 'Meus mascotes', `<button class="btn pri" onclick="abrir('novo')">${ic('varinha')}<span>Criar mascote</span></button>`);
+  $('#tela').innerHTML = '<div class="lista">' + '<div class="card esqueleto" style="height:250px"></div>'.repeat(3) + '</div>';
+  const j = await chama('mascotes'); if (!j) return;
+  if (!j.mascotes.length) { $('#tela').innerHTML = `<div class="card vazio aparece"><div class="em">🐻</div><b>Nenhum mascote ainda</b>Conte a ideia e a IA cria o personagem completo.<br><br>
+    <button class="btn pri gr" onclick="abrir('novo')">${ic('varinha')} Criar o primeiro</button></div>`; return; }
+  $('#tela').innerHTML = `<div class="lista aparece">${j.mascotes.map(m => `<div class="card msc" onclick="abrir('m','${m.codigo}')">
+    <div class="capa xadrez">${m.principal ? `<img src="${IMG(m.principal)}" alt="">` : (['pensando', 'desenhando'].includes(m.status) ? '<span class="girando" style="width:34px;height:34px"></span>' : '🐻')}</div>
+    <div class="rod"><b>${esc(m.nome)}</b><div class="linha" style="margin-top:6px"><span class="selo ${ST[m.status][1]}">${ST[m.status][0]}</span><span class="mu pq">${m.prontas} imagens</span></div></div></div>`).join('')}</div>`;
+}
+
+function telaNovo(M) {
+  marcaAba(M ? 'lista' : 'novo', M ? 'Recriar mascote' : 'Criar mascote');
+  const D = M ? { codigo: M.codigo, tipo: M.tipo, ideia: M.ideia, personalidade: M.personalidade, cores: M.cores, nome: M.nome_sugerido, estilo: M.estilo } : { tipo: 'animal', estilo: '3d', ideia: '', personalidade: '', cores: '', nome: '' };
+  const desenha = () => {
+    $('#tela').innerHTML = `<div class="aparece" style="max-width:860px">
+      <div class="card"><h3>1. O que ele é?</h3><div class="escolhas">${TIPOS.map(t => `<div class="esc${t[0] === D.tipo ? ' on' : ''}" data-tp="${t[0]}"><div class="e">${t[1]}</div><b>${t[2]}</b></div>`).join('')}</div>
+        <label>A ideia em uma frase</label><textarea id="n-ideia" maxlength="600" placeholder="ex.: um urso padeiro gordinho e simpático, sempre com farinha no nariz">${esc(D.ideia)}</textarea>
+        <div class="g2"><div><label>Personalidade (opcional)</label><input id="n-pers" maxlength="200" value="${esc(D.personalidade)}" placeholder="ex.: brincalhão, acolhedor"></div>
+          <div><label>Cores (opcional)</label><input id="n-cores" maxlength="120" value="${esc(D.cores)}" placeholder="ex.: laranja e marrom, como a logo"></div></div>
+        <label>Nome (opcional — se deixar vazio a IA sugere)</label><input id="n-nome" maxlength="40" value="${esc(D.nome)}"></div>
+      <div class="card" style="margin-top:14px"><h3>2. Estilo do desenho</h3><div class="escolhas">${ESTILOS.map(e => `<div class="esc${e[0] === D.estilo ? ' on' : ''}" data-es="${e[0]}"><div class="e">${e[1]}</div><b>${e[2]}</b></div>`).join('')}</div></div>
+      <div class="linha" style="justify-content:flex-end;margin-top:18px">${M ? '<label class="linha" style="margin:0"><label class="chave"><input type="checkbox" id="n-nova" checked><span></span></label> outras 3 opções</label>' : ''}
+        <button class="btn pri gr" id="n-ok">${ic('varinha')} Criar com IA</button></div>
+      <p class="mu pq" style="text-align:right;margin-top:8px">A ficha sai em ~30 s. As 3 opções de desenho saem 1 a cada 2 minutos.</p></div>`;
+    const ler = () => { D.ideia = $('#n-ideia').value; D.personalidade = $('#n-pers').value; D.cores = $('#n-cores').value; D.nome = $('#n-nome').value; };
+    $$('[data-tp]').forEach(x => x.onclick = () => { ler(); D.tipo = x.dataset.tp; desenha(); });
+    $$('[data-es]').forEach(x => x.onclick = () => { ler(); D.estilo = x.dataset.es; desenha(); });
+    $('#n-ok').onclick = () => ocupado($('#n-ok'), async () => { ler();
+      const j = await chama('criar', { ...D, nova_semente: M ? $('#n-nova').checked : false }); if (j) { aviso('A IA está criando o mascote…'); abrir('m', j.codigo); } });
+  };
+  desenha();
+}
+
+async function telaMascote(cod) {
+  location.hash = 'm:' + cod;
+  const j = await chama('mascote_ver', { codigo: cod }); if (!j) return abrir('lista');
+  const M = j.mascote, F = M.ficha || {}, artes = M.artes, ops = artes.filter(a => a.tipo === 'opcao'), poses = artes.filter(a => a.tipo === 'pose'), cenas = artes.filter(a => a.tipo === 'cena');
+  marcaAba('lista', nomeDe(M), M.principal ? `<button class="btn" onclick="copiar('${PUB(cod)}','Link copiado!')">${ic('link')}<span>Página do mascote</span></button>` : '');
+  const etapa = !M.ficha ? 1 : !M.principal ? 2 : 3;
+  let h = `<div class="etapas"><span class="${etapa === 1 ? 'on' : 'ok'}">1 · Ficha</span><span class="${etapa === 2 ? 'on' : etapa > 2 ? 'ok' : ''}">2 · Escolher o rosto</span><span class="${etapa === 3 ? 'on' : ''}">3 · Poses e artes</span></div>`;
+  if (M.status === 'pensando') h += `<div class="prog"><span class="girando"></span><div class="esp"><b>A IA está criando o mascote…</b><div class="mu pq">Nome, personalidade, história, cores e aparência. Leva uns 30 segundos.</div></div></div>`;
+  if (M.status === 'erro' && M.erro) h += `<div class="alerta">${esc(M.erro)} <button class="btn" style="margin-left:8px" onclick="telaNovoDe('${cod}')">Tentar de novo</button></div>`;
+  if (M.fila) h += `<div class="prog"><span class="girando"></span><div class="esp"><b>Desenhando ${M.fila} imagem(ns)…</b><div class="mu pq">Sai 1 a cada 2 minutos. Pode fechar a página.</div></div></div>`;
+  if (M.ficha) {
+    h += `<div class="ficha"><div><div class="rosto xadrez">${M.principal ? `<img src="${IMG(M.principal)}">` : '<span class="mu">escolha abaixo ⬇️</span>'}</div>
+      <div class="cores" style="margin-top:12px">${(F.cores || []).map(c => `<div class="cor" onclick="copiar('${c.hex}','Cor ${c.hex} copiada')"><i style="background:${c.hex}"></i><span><b>${esc(c.nome)}</b><br><span class="mu">${c.hex}</span></span></div>`).join('')}</div></div>
+      <div class="card"><h3 style="font-size:22px">${esc(F.nome)} <span class="selo pri">${esc(F.especie || '')}</span></h3>
+        <p style="font-size:16px;font-weight:700;color:var(--pri);margin-bottom:10px">“${esc(F.slogan || '')}”</p>
+        <p><b>Personalidade:</b> ${esc(F.personalidade || '')}</p><p style="margin-top:8px">${esc(F.historia || '')}</p>
+        <p style="margin-top:8px"><b>Como ele fala:</b> ${esc(F.voz || '')}</p>
+        <div class="secao" style="margin-top:14px"><h2 style="font-size:14px">💬 Bordões</h2></div>${(F.bordoes || []).map(b => `<div class="bordao">${esc(b)}</div>`).join('')}
+        <div class="g2" style="margin-top:10px"><div><b>💡 Ideias de posts</b><ul style="margin:6px 0 0 18px">${(F.ideias_posts || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
+          <div><b>⚠️ Cuidados</b><ul style="margin:6px 0 0 18px">${(F.nao_fazer || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul></div></div>
+        <div class="linha" style="margin-top:14px"><button class="btn" id="b-ficha">${ic('lapis')} Editar nome e bordões</button><button class="btn fant" onclick="telaNovoDe('${cod}')">${ic('varinha')} Recriar do zero</button></div></div></div>`;
+  }
+  if (ops.length) {
+    h += `<div class="secao"><h2>🎨 ${M.principal ? 'Opções (a escolhida é o rosto oficial)' : 'Escolha a sua preferida'}</h2></div><div class="opcoes">${ops.map(a => `<div class="op${M.principal && a.imagem === M.principal ? ' on' : ''}" data-op="${a.id}" data-ok="${a.status === 'pronta' ? 1 : 0}">
+      ${M.principal && a.imagem === M.principal ? '<span class="ok">✓ escolhida</span>' : ''}<div class="im xadrez">${a.status === 'pronta' ? `<img src="${IMG(a.imagem)}">` : `<div class="mu pq" style="text-align:center">${a.status === 'gerando' ? '<span class="girando"></span><br>na fila' : '⚠️ ' + esc(a.erro)}</div>`}</div>
+      <div class="pe">${esc(a.nome)}<span class="esp"></span>${a.status === 'pronta' ? '<span class="mu pq">tocar para escolher</span>' : ''}</div></div>`).join('')}</div>`;
+  }
+  if (M.principal) {
+    h += `<div class="secao"><h2>🖼️ Poses sem fundo <span class="selo">${poses.length}</span></h2><button class="btn pri" id="b-artes">${ic('mais')} Pedir poses e artes</button></div>`;
+    h += poses.length ? `<div class="grade">${poses.map(cartao).join('')}</div>` : `<div class="card vazio"><div class="em">🖼️</div><b>Nenhuma pose ainda</b>Peça as 10 poses padrão ou escreva as suas.</div>`;
+    if (cenas.length) h += `<div class="secao"><h2>📸 Artes com fundo <span class="selo">${cenas.length}</span></h2></div><div class="grade">${cenas.map(cartao).join('')}</div>`;
+  }
+  $('#tela').innerHTML = `<div class="aparece">${h}</div>`;
+  $$('[data-op]').forEach(x => x.onclick = async () => { if (x.dataset.ok !== '1') return; if (await chama('escolher', { arte: +x.dataset.op }, 'Esse é o rosto oficial!')) telaMascote(cod); });
+  if ($('#b-artes')) $('#b-artes').onclick = () => pedirArtes(cod);
+  if ($('#b-ficha')) $('#b-ficha').onclick = () => editaFicha(cod, F, M.publico);
+  $$('[data-rf]').forEach(b => b.onclick = () => refazer(cod, artes.find(a => a.id === +b.dataset.rf)));
+  $$('[data-rm]').forEach(b => b.onclick = async () => { if (await confirma('Apagar esta imagem?', 'Apagar') && await chama('arte_excluir', { arte: +b.dataset.rm })) telaMascote(cod); });
+  if (['pensando', 'desenhando'].includes(M.status) || M.fila) {
+    const assin = JSON.stringify([M.status, M.fila, artes.map(a => a.status)]);
+    TIMER = setInterval(async () => { const k = await api('mascote_ver', { codigo: cod }); if (k.ok && JSON.stringify([k.mascote.status, k.mascote.fila, k.mascote.artes.map(a => a.status)]) !== assin) { clearInterval(TIMER); telaMascote(cod); } }, 8000);
+  }
+}
+function cartao(a) {
+  return `<div class="arte ${a.tipo}"><div class="im ${a.tipo === 'pose' ? 'xadrez' : ''}">${a.status === 'pronta' ? `<a href="${IMG(a.imagem)}" target="_blank" download><img src="${IMG(a.imagem)}" loading="lazy" alt="${esc(a.nome)}"></a>` :
+    `<div class="st">${a.status === 'gerando' ? '<span class="girando"></span>na fila' : '⚠️ ' + esc(a.erro)}</div>`}</div>
+    <div class="pe"><span title="${esc(a.nome)}">${esc(a.nome)}</span>${a.status === 'pronta' ? `<a class="btn fant ic" title="Baixar" href="${IMG(a.imagem)}" download>${ic('baixar')}</a>` : ''}
+      <button class="btn fant ic" title="Refazer" data-rf="${a.id}" ${a.status === 'gerando' ? 'disabled' : ''}>${ic('varinha')}</button><button class="btn fant ic" title="Apagar" data-rm="${a.id}">${ic('lixo')}</button></div></div>`;
+}
+async function telaNovoDe(cod) { const j = await chama('mascote_ver', { codigo: cod }); if (j) telaNovo(j.mascote); }
+function pedirArtes(cod) {
+  const sel = new Set(EU.poses.map((_, i) => 'p' + i)), selC = new Set();
+  const m = modal(`<h3>${ic('imagem')} Poses e artes</h3><p class="mu">Saem 1 a cada 2 minutos, todas com o mesmo personagem.</p>
+    <b style="display:block;margin-top:12px">Poses sem fundo (PNG transparente)</b><div class="chips" style="margin-top:8px">${EU.poses.map((p, i) => `<span class="chip on" data-p="p${i}">${esc(p.nome)}</span>`).join('')}</div>
+    <b style="display:block;margin-top:14px">Artes com fundo</b><div class="chips" style="margin-top:8px">${EU.cenas.map((c, i) => `<span class="chip" data-c="c${i}">${esc(c.nome)}</span>`).join('')}</div>
+    <label style="margin-top:14px">Pose do seu jeito (opcional, uma por linha)</label><textarea id="a-extra" placeholder="ex.: segurando uma xícara de café&#10;de óculos escuros na praia"></textarea>
+    <div class="acoes"><button class="btn" data-fechar>Cancelar</button><button class="btn pri" id="a-ok">${ic('varinha')} Pedir</button></div>`);
+  $$('[data-p]', m).forEach(x => x.onclick = () => { x.classList.toggle('on'); sel.has(x.dataset.p) ? sel.delete(x.dataset.p) : sel.add(x.dataset.p); });
+  $$('[data-c]', m).forEach(x => x.onclick = () => { x.classList.toggle('on'); selC.has(x.dataset.c) ? selC.delete(x.dataset.c) : selC.add(x.dataset.c); });
+  $('#a-ok', m).onclick = () => ocupado($('#a-ok', m), async () => {
+    const poses = EU.poses.filter((_, i) => sel.has('p' + i)).concat($('#a-extra', m).value.split('\n').map(s => s.trim()).filter(Boolean).map(s => ({ nome: s.slice(0, 60), pedido: s })));
+    const cenas = EU.cenas.filter((_, i) => selC.has('c' + i));
+    if (await chama('gerar_artes', { codigo: cod, poses, cenas }, 'Na fila! Sai 1 a cada 2 minutos.')) { m.fechar(); telaMascote(cod); } });
+}
+function refazer(cod, a) {
+  const m = modal(`<h3>${ic('varinha')} Refazer “${esc(a.nome)}”</h3><label>O que ele está fazendo (português ou inglês)</label><textarea id="r-p" maxlength="300">${esc(a.pedido)}</textarea>
+    <div class="acoes"><button class="btn" data-fechar>Cancelar</button><button class="btn pri" id="r-ok">Refazer</button></div>`);
+  $('#r-ok', m).onclick = () => ocupado($('#r-ok', m), async () => { if (await chama('refazer_arte', { arte: a.id, pedido: $('#r-p', m).value }, 'Na fila!')) { m.fechar(); telaMascote(cod); } });
+}
+function editaFicha(cod, F, publico) {
+  const m = modal(`<h3>${ic('lapis')} Ficha do mascote</h3><label>Nome</label><input id="f-n" maxlength="40" value="${esc(F.nome)}">
+    <label>Personalidade</label><input id="f-p" maxlength="400" value="${esc(F.personalidade)}"><label>História</label><textarea id="f-h" maxlength="1200">${esc(F.historia)}</textarea>
+    <label>Bordões (um por linha)</label><textarea id="f-b">${esc((F.bordoes || []).join('\n'))}</textarea>
+    <div class="linha" style="margin-top:12px"><label class="chave"><input type="checkbox" id="f-pub" ${publico ? 'checked' : ''}><span></span></label> Página pública do mascote ligada</div>
+    <div class="acoes"><button class="btn" data-fechar>Cancelar</button><button class="btn pri" id="f-ok">Salvar</button></div>`);
+  $('#f-ok', m).onclick = () => ocupado($('#f-ok', m), async () => { if (await chama('ficha_salvar', { codigo: cod, nome: $('#f-n', m).value, personalidade: $('#f-p', m).value, historia: $('#f-h', m).value,
+    bordoes: $('#f-b', m).value.split('\n'), publico: $('#f-pub', m).checked }, 'Salvo!')) { m.fechar(); telaMascote(cod); } });
+}
+function telaConfig() {
+  marcaAba('config', 'Minha empresa'); const C = EU.conta;
+  $('#tela').innerHTML = `<div class="card aparece" style="max-width:620px"><label style="margin-top:0">Nome da empresa</label><input id="c-nome" value="${esc(C.nome)}" maxlength="60">
+    <label>Ramo</label><input id="c-ramo" value="${esc(C.ramo)}" maxlength="80"><label>Quem são os clientes</label><input id="c-pub" value="${esc(C.publico_alvo)}" maxlength="200">
+    <div class="g2"><div><label>WhatsApp</label><input id="c-zap" value="${esc(C.whatsapp)}" inputmode="tel"></div><div><label>Instagram</label><input id="c-ig" value="${esc(C.instagram)}" placeholder="@sualoja"></div></div>
+    <label>Cor do painel</label><input id="c-cor" type="color" value="${esc(C.cor)}" style="height:46px"><p class="mu pq" style="margin-top:10px">Código da conta: <b>${esc(C.slug)}</b></p>
+    <div class="linha" style="justify-content:flex-end;margin-top:16px"><button class="btn pri" id="c-ok">Salvar</button></div></div>`;
+  $('#c-ok').onclick = () => ocupado($('#c-ok'), async () => { if (await chama('config_salvar', { nome: $('#c-nome').value, ramo: $('#c-ramo').value, publico: $('#c-pub').value,
+    whatsapp: $('#c-zap').value, instagram: $('#c-ig').value, cor: $('#c-cor').value }, 'Salvo!')) iniciar(); });
+}
+iniciar();
+</script></body></html>

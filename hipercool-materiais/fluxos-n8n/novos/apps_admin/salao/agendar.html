@@ -1,0 +1,144 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Agende seu horário</title><meta name="theme-color" content="#050507">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>__CSS__
+.caixa{max-width:620px;margin:0 auto;padding:22px 16px 80px;position:relative;z-index:1}
+.capa{text-align:center;padding:18px 0 8px}.capa .lg{width:66px;height:66px;border-radius:20px;display:grid;place-items:center;font-size:32px;margin:0 auto 10px;background:linear-gradient(135deg,var(--pri),color-mix(in srgb,var(--pri) 40%,#000));box-shadow:var(--glow)}
+.capa h1{font-size:24px;font-weight:800}.capa p{color:var(--mu);font-size:13.5px}
+.etapas{display:flex;gap:6px;margin:18px 0 14px}.etapas i{flex:1;height:5px;border-radius:9px;background:var(--card3)}.etapas i.on{background:var(--pri)}
+.op{display:flex;align-items:center;gap:12px;border:1px solid var(--borda);background:var(--card);border-radius:16px;padding:14px;cursor:pointer;margin-bottom:9px;transition:border-color .15s,transform .15s}
+.op:hover{border-color:var(--pri);transform:translateY(-1px)}.op .em{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;font-weight:800;flex:none;background:color-mix(in srgb,var(--c,var(--pri)) 18%,transparent);color:var(--c,var(--pri))}
+.op .tx{flex:1;min-width:0}.op .tx b{display:block}.op .tx span{color:var(--mu);font-size:12.5px}.op .pr{font-weight:800;white-space:nowrap}
+.cat{font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--mu);font-weight:750;margin:14px 2px 7px}
+.dias{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px}.dias button{flex:none;width:62px;border:1px solid var(--borda2);background:var(--card2);border-radius:14px;padding:8px 0;cursor:pointer;text-align:center}
+.dias button small{display:block;font-size:11px;color:var(--mu);text-transform:uppercase;font-weight:700}.dias button b{font-size:19px}.dias button.on{border-color:var(--pri);background:color-mix(in srgb,var(--pri) 15%,transparent);color:var(--pri)}
+.dias button:disabled{opacity:.35;cursor:default}
+.horas{display:grid;grid-template-columns:repeat(auto-fill,minmax(78px,1fr));gap:8px;margin-top:14px}
+.horas button{border:1px solid var(--borda2);background:var(--card2);border-radius:12px;padding:10px 0;font-weight:750;cursor:pointer}.horas button:hover{border-color:var(--pri);color:var(--pri)}
+.resumo{background:var(--card2);border-radius:14px;padding:12px 14px;margin:6px 0 4px;font-size:14px}.resumo div{display:flex;justify-content:space-between;gap:10px;padding:3px 0}.resumo span{color:var(--mu)}
+.voltar{background:none;border:0;color:var(--mu);cursor:pointer;font-weight:650;padding:6px 0;margin-bottom:6px}
+.pe-info{margin-top:22px;text-align:center;color:var(--mu);font-size:12.5px}
+</style></head><body>
+<div class="caixa" id="app"><div class="esqueleto" style="height:120px;margin-top:40px"></div></div>
+<script>
+const API = location.origin + '/webhook/sal-api';
+__BASE__
+tema();
+const P = new URLSearchParams(location.search), CONTA = (P.get('c') || '').toLowerCase();
+let I = null, ESC = {};
+const DS = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'];
+const iso = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+const dia = s => new Date(s + 'T12:00:00');
+const durTxt = m => m >= 60 ? Math.floor(m / 60) + 'h' + (m % 60 ? String(m % 60).padStart(2, '0') : '') : m + ' min';
+const zapLink = (n, t) => 'https://wa.me/' + (String(n).length <= 11 ? '55' : '') + n + (t ? '?text=' + encodeURIComponent(t) : '');
+
+function capa() {
+  const c = I.conta;
+  return `<div class="capa aparece"><div class="lg">${c.tipo === 'barbearia' ? '💈' : c.tipo === 'ambos' ? '✂️' : '💇‍♀️'}</div><h1>${esc(c.nome)}</h1>
+    <p>${esc([c.endereco, c.cidade].filter(Boolean).join(' · '))}</p>${c.sobre ? `<p style="margin-top:6px;color:var(--tx2)">${esc(c.sobre)}</p>` : ''}</div>`;
+}
+function etapas(n) { return `<div class="etapas">${[1, 2, 3, 4].map(i => `<i class="${i <= n ? 'on' : ''}"></i>`).join('')}</div>`; }
+function rodape() {
+  const c = I.conta;
+  return `<div class="pe-info">${c.whatsapp ? `<a href="${zapLink(c.whatsapp)}" target="_blank">${ic('whats')} Falar no WhatsApp</a>` : ''}${c.instagram ? ` · <a href="https://instagram.com/${esc(c.instagram)}" target="_blank">@${esc(c.instagram)}</a>` : ''}</div>`;
+}
+function tela(html) { $('#app').innerHTML = capa() + html + rodape(); }
+
+async function inicio() {
+  if (!CONTA) { $('#app').innerHTML = '<div class="vazio"><div class="em">🔗</div><b>Link incompleto</b>Peça o link de agendamento ao salão.</div>'; return; }
+  const j = await api('pub_info', { conta: CONTA });
+  if (!j.ok) { $('#app').innerHTML = `<div class="vazio"><div class="em">😕</div><b>${esc(j.erro)}</b></div>`; return; }
+  I = j; document.documentElement.style.setProperty('--pri', j.conta.cor || '#A855F7'); document.title = 'Agende · ' + j.conta.nome;
+  if (P.get('a')) return meu(P.get('a'));
+  if (!j.online) { tela(`<div class="card" style="text-align:center;margin-top:12px"><div style="font-size:40px">📲</div><h3 style="justify-content:center">Agendamento pelo WhatsApp</h3>
+    <p class="mu">No momento os horários são marcados direto com a gente.</p>${j.conta.whatsapp ? `<a class="btn pri gr bl" style="margin-top:14px" href="${zapLink(j.conta.whatsapp, 'Olá! Quero agendar um horário.')}">${ic('whats')} Chamar no WhatsApp</a>` : ''}</div>`); return; }
+  passo1();
+}
+function passo1() {
+  ESC = {};
+  const cats = {}; I.servicos.forEach(s => (cats[s.categoria] = cats[s.categoria] || []).push(s));
+  tela(etapas(1) + `<h3 style="font-size:17px;margin-bottom:4px">Escolha o serviço</h3>` +
+    (I.servicos.length ? Object.entries(cats).map(([c, l]) => `<div class="cat">${esc(c)}</div>` + l.map(s => `<div class="op" data-s="${s.id}"><div class="em">${ic('tesoura')}</div>
+      <div class="tx"><b>${esc(s.nome)}</b><span>${ic('relogio', 'pq')} ${durTxt(s.duracao_min)}</span></div><div class="pr">${Number(s.preco) ? brl(s.preco) : 'a combinar'}</div></div>`).join('')).join('')
+      : '<div class="vazio"><b>Nenhum serviço disponível online.</b></div>'));
+  $$('[data-s]').forEach(e => e.onclick = () => { ESC.serv = I.servicos.find(s => s.id == e.dataset.s); passo2(); });
+}
+function passo2() {
+  const profs = I.profissionais.filter(p => !p.servicos.length || p.servicos.includes(ESC.serv.id));
+  if (profs.length <= 1) { ESC.prof = profs[0] || null; ESC.qualquer = true; return passo3(); }
+  tela(etapas(2) + `<button class="voltar" id="v">← ${esc(ESC.serv.nome)}</button><h3 style="font-size:17px;margin-bottom:10px">Com quem?</h3>
+    <div class="op" data-p=""><div class="em">${ic('estrela')}</div><div class="tx"><b>Qualquer profissional</b><span>mais horários disponíveis</span></div></div>` +
+    profs.map(p => `<div class="op" data-p="${p.id}" style="--c:${esc(p.cor)}"><div class="em">${esc(iniciais(p.nome))}</div><div class="tx"><b>${esc(p.nome)}</b><span>${esc(p.funcao || '')}</span></div></div>`).join(''));
+  $('#v').onclick = passo1;
+  $$('[data-p]').forEach(e => e.onclick = () => { ESC.prof = I.profissionais.find(p => p.id == e.dataset.p) || null; ESC.qualquer = !ESC.prof; passo3(); });
+}
+function passo3() {
+  const h0 = dia(I.hoje), dias = [];
+  for (let i = 0; i < 21; i++) { const d = new Date(h0); d.setDate(d.getDate() + i); dias.push(d); }
+  const abre = d => { const h = I.conta.horario[String(d.getDay())]; return Array.isArray(h); };
+  tela(etapas(3) + `<button class="voltar" id="v">← ${esc(ESC.serv.nome)}${ESC.prof ? ' · ' + esc(ESC.prof.nome) : ''}</button><h3 style="font-size:17px;margin-bottom:10px">Dia e horário</h3>
+    <div class="dias">${dias.map(d => `<button data-d="${iso(d)}" ${abre(d) ? '' : 'disabled'}><small>${DS[d.getDay()]}</small><b>${d.getDate()}</b><small>${d.toLocaleDateString('pt-BR', { month: 'short' }).replace('.', '')}</small></button>`).join('')}</div>
+    <div id="horas"><p class="mu" style="margin-top:14px">Escolha um dia.</p></div>`);
+  $('#v').onclick = () => (I.profissionais.length > 1 ? passo2() : passo1());
+  $$('[data-d]').forEach(b => b.onclick = () => escolheDia(b));
+  const prim = $$('[data-d]').find(b => !b.disabled); if (prim) escolheDia(prim, 4);
+}
+// auto = quantos dias seguintes tentar sozinho se este não tiver horário (ex.: hoje depois que fechou)
+async function escolheDia(b, auto = 0) {
+  $$('[data-d]').forEach(x => x.classList.toggle('on', x === b)); ESC.dia = b.dataset.d;
+  $('#horas').innerHTML = '<div class="esqueleto" style="height:90px;margin-top:14px"></div>';
+  const j = await api('pub_horarios', { conta: CONTA, servico: ESC.serv.id, profissional: ESC.prof ? ESC.prof.id : '', dia: ESC.dia });
+  if (ESC.dia !== b.dataset.d) return;
+  if (!j.ok) return $('#horas').innerHTML = `<div class="alerta">${esc(j.erro)}</div>`;
+  if (!j.horarios.length && auto > 0) { const bs = $$('[data-d]'), prox = bs.slice(bs.indexOf(b) + 1).find(x => !x.disabled); if (prox) { prox.scrollIntoView({ block: 'nearest', inline: 'center' }); return escolheDia(prox, auto - 1); } }
+  $('#horas').innerHTML = j.horarios.length ? `<div class="horas">${j.horarios.map(h => `<button data-h="${h.hora}">${h.hora}</button>`).join('')}</div>`
+    : '<div class="vazio" style="padding:26px"><b>Sem horários livres nesse dia</b>Tente outro dia.</div>';
+  $$('[data-h]').forEach(x => x.onclick = () => { ESC.hora = x.dataset.h; passo4(); });
+}
+function passo4() {
+  const d = dia(ESC.dia);
+  tela(etapas(4) + `<button class="voltar" id="v">← trocar horário</button><div class="card"><h3>Confirme o agendamento</h3>
+    <div class="resumo"><div><span>Serviço</span><b>${esc(ESC.serv.nome)}</b></div><div><span>Quando</span><b>${DS[d.getDay()]}, ${d.toLocaleDateString('pt-BR')} às ${ESC.hora}</b></div>
+    <div><span>Com</span><b>${ESC.prof ? esc(ESC.prof.nome) : 'Qualquer profissional'}</b></div><div><span>Valor</span><b>${Number(ESC.serv.preco) ? brl(ESC.serv.preco) : 'a combinar'}</b></div></div>
+    <label>Seu nome</label><input id="nm" maxlength="80" value="${esc(guarda.ler('sal_cli_nome') || '')}" autocomplete="name">
+    <label>Seu WhatsApp</label><input id="zp" inputmode="tel" placeholder="(11) 99999-9999" value="${esc(guarda.ler('sal_cli_zap') || '')}" autocomplete="tel">
+    <label>Observação (opcional)</label><input id="ob" maxlength="300" placeholder="ex.: cabelo comprido, alergia...">
+    <button class="btn pri gr bl" style="margin-top:16px" id="ok">Confirmar agendamento</button></div>`);
+  $('#v').onclick = passo3;
+  $('#ok').onclick = () => ocupado($('#ok'), async () => {
+    const j = await api('pub_agendar', { conta: CONTA, servico: ESC.serv.id, profissional: ESC.prof && !ESC.qualquer ? ESC.prof.id : '', dia: ESC.dia, hora: ESC.hora,
+      nome: $('#nm').value, whatsapp: $('#zp').value, obs: $('#ob').value });
+    if (!j.ok) { aviso(j.erro, true); if (/ocupado/.test(j.erro)) setTimeout(passo3, 1200); return; }
+    guarda.gravar('sal_cli_nome', $('#nm').value.trim()); guarda.gravar('sal_cli_zap', $('#zp').value.trim());
+    history.replaceState(null, '', '?c=' + encodeURIComponent(CONTA) + '&a=' + j.agendamento.codigo);
+    feito(j.agendamento, true);
+  });
+}
+function feito(a, novo) {
+  const d = new Date(a.inicio), ativo = ['agendado', 'confirmado'].includes(a.status);
+  const st = { agendado: ['Agendado', 'info'], confirmado: ['Confirmado', 'ok'], atendendo: ['Em atendimento', 'pri'], concluido: ['Concluído', 'ok'], faltou: ['Não compareceu', 'er'], cancelado: ['Cancelado', 'er'] }[a.status] || [a.status, ''];
+  const msg = `Olá! Agendei ${a.servico} para ${d.toLocaleDateString('pt-BR')} às ${d.toTimeString().slice(0, 5)} (código ${a.codigo}).`;
+  tela(`<div class="card aparece" style="text-align:center;margin-top:8px">${novo ? '<div style="font-size:52px">🎉</div><h3 style="justify-content:center;font-size:20px">Horário reservado!</h3>' : '<h3 style="justify-content:center">Seu agendamento</h3>'}
+    <span class="selo ${st[1]}" style="margin:6px 0 10px"><span class="pt"></span>${st[0]}</span>
+    <div class="resumo" style="text-align:left"><div><span>Serviço</span><b>${esc(a.servico)}</b></div><div><span>Quando</span><b>${DS[d.getDay()]}, ${d.toLocaleDateString('pt-BR')} às ${d.toTimeString().slice(0, 5)}</b></div>
+    <div><span>Com</span><b>${esc(a.profissional || '')}</b></div><div><span>Código</span><b>${esc(a.codigo)}</b></div></div>
+    ${novo ? '<p class="mu pq" style="margin-top:10px">Guarde este link: por ele você vê ou cancela o horário.</p>' : ''}
+    <div class="linha" style="margin-top:14px;justify-content:center">
+      ${I.conta.whatsapp ? `<a class="btn pri" href="${zapLink(I.conta.whatsapp, msg)}" target="_blank">${ic('whats')} Avisar no WhatsApp</a>` : ''}
+      <button class="btn" onclick="copiar(location.href,'Link copiado!')">${ic('link')} Copiar link</button>
+      ${ativo ? '<button class="btn er" id="cc">Cancelar</button>' : ''}</div>
+    <button class="btn fant bl" style="margin-top:12px" onclick="history.replaceState(null,'','?c='+encodeURIComponent(CONTA));passo1()">Agendar outro horário</button></div>`);
+  if (ativo) $('#cc').onclick = async () => {
+    if (!await confirma('Cancelar este horário?', 'Cancelar horário')) return;
+    const j = await api('pub_cancelar', { conta: CONTA, codigo: a.codigo });
+    if (!j.ok) return aviso(j.erro, true);
+    aviso('Horário cancelado.'); meu(a.codigo);
+  };
+}
+async function meu(cod) {
+  const j = await api('pub_ver', { conta: CONTA, codigo: cod });
+  if (!j.ok) { aviso(j.erro, true); return passo1(); }
+  feito(j.agendamento, false);
+}
+inicio();
+</script></body></html>

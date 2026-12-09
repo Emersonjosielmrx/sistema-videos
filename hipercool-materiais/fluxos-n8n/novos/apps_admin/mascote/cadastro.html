@@ -1,0 +1,51 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mascote da sua empresa com IA · Criar conta</title><meta name="theme-color" content="#050507">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>__CSS__
+:root{--pri:#F59E0B}
+.hero{max-width:1100px;margin:0 auto;padding:48px 20px 30px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+@media (max-width:900px){.hero{grid-template-columns:1fr;padding-top:28px}}
+.hero h1{font-size:clamp(30px,5vw,48px);line-height:1.08;font-weight:800;letter-spacing:-.02em}
+.hero h1 span{background:linear-gradient(90deg,#F59E0B,#ef4444,#ec4899);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.l{color:var(--tx2);font-size:16.5px;margin:16px 0 22px;max-width:540px}
+.pontos{display:grid;gap:10px}.pontos div{display:flex;gap:10px;align-items:flex-start;color:var(--tx2)}.pontos svg{color:var(--pri);margin-top:2px;flex:none}
+.passos{display:flex;gap:8px;margin-top:22px;flex-wrap:wrap}.passos span{background:var(--card2);border:1px solid var(--borda);border-radius:999px;padding:7px 12px;font-size:13.5px}
+.cod{font-family:ui-monospace,Consolas,monospace;background:var(--card2);border:1px dashed var(--borda2);border-radius:12px;padding:12px;font-size:18px;font-weight:800;margin:10px 0}
+</style></head><body>
+<div class="hero">
+  <div class="aparece">
+    <h1>O mascote da sua empresa <span>criado com IA</span></h1>
+    <p class="l">Conte a ideia em uma frase. A IA cria o personagem com nome, personalidade e história, desenha 3 opções para você escolher e depois faz as poses para posts, stories, vídeos e figurinhas.</p>
+    <div class="pontos">
+      <div>__IC_OK__<span><b>Ficha completa</b>: nome, slogan, história, jeito de falar, bordões e cores</span></div>
+      <div>__IC_OK__<span><b>3 opções</b> do personagem: você escolhe a preferida</span></div>
+      <div>__IC_OK__<span><b>10 poses sem fundo</b> (PNG transparente) prontas para qualquer arte</span></div>
+      <div>__IC_OK__<span><b>Artes com fundo</b>: quadrado do feed, story e banner</span></div>
+      <div>__IC_OK__<span><b>Página do mascote</b> (kit de marca) para a equipe e o designer</span></div>
+    </div>
+    <div class="passos"><span>💡 Ideia</span><span>🤖 Ficha</span><span>🎨 3 opções</span><span>👆 Escolha</span><span>🖼️ Poses e artes</span></div>
+  </div>
+  <div class="card vidro aparece" id="caixa">
+    <h3 style="font-size:19px">Crie a sua conta</h3><div class="sub">Grátis para testar.</div>
+    <label>Nome da empresa</label><input id="nome" maxlength="60" placeholder="ex.: Pet Shop Patinhas">
+    <label>Ramo</label><input id="ramo" maxlength="80" placeholder="ex.: pet shop, açaíteria, escola de inglês">
+    <label>Quem são os clientes</label><input id="pub" maxlength="200" placeholder="ex.: famílias do bairro, jovens, empresas">
+    <label>Seu nome</label><input id="resp" maxlength="40">
+    <label>Crie uma senha</label><input id="senha" type="password" placeholder="mínimo 6 caracteres">
+    <button class="btn pri gr bl" style="margin-top:16px" id="criar">Criar conta</button>
+    <p class="mu pq" style="margin-top:12px;text-align:center">Já tem conta? <a href="msc-painel">Entrar</a></p>
+  </div>
+</div>
+<script>
+const API = location.origin + '/webhook/msc-api';
+__BASE__
+tema();
+$('#criar').onclick = () => ocupado($('#criar'), async () => {
+  const j = await api('cadastro', { nome: $('#nome').value, ramo: $('#ramo').value, publico: $('#pub').value, responsavel: $('#resp').value, senha: $('#senha').value });
+  if (!j.ok) return aviso(j.erro, true);
+  guarda.gravar('msc_conta', j.conta);
+  $('#caixa').innerHTML = `<div style="text-align:center" class="aparece"><div style="font-size:52px">🎉</div><h3 style="justify-content:center;font-size:20px">Conta criada!</h3>
+    <p class="mu">Código da sua conta (use para entrar):</p><div class="cod">${esc(j.conta)}</div><p class="mu pq">Usuário: <b>dono</b></p>
+    <a class="btn pri gr bl" style="margin-top:14px" href="${location.origin}/webhook/msc-painel?c=${encodeURIComponent(j.conta)}">Criar o mascote</a></div>`;
+});
+</script></body></html>

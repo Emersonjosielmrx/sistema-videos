@@ -1,12 +1,12 @@
-# Teste gradual de formatos e vozes — 08/12 17:35
+# Teste gradual de formatos e vozes — 08/12 23:36
 
 Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: recapd `bin\anime_testes.py`, config `config\testes_voz.json` (ligado=True, 15% dos Shorts com clone + 15% pros promovidos).
 
-**Controle (solo):** 1048.5 de 2102 Shorts medidos passaram da mediana do canal (taxa 0.50). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
+**Controle (solo):** 1058.0 de 2131 Shorts medidos passaram da mediana do canal (taxa 0.50). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
 
 | Item | Estado | Produzidos | Refeitos solo | Segurados | Postados | Medidos 48 h | Vitórias | Taxa | Views (mediana) | Continuaram (mediana) | Áudio ok/ruim | Falhas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| voz:cintilante_she_ra_flavia_saddy | testando | 60 | 0 | 0 | 49 | 36 | 23.0/43 | 0.53 | 9 | 49% (12) | 59/0 | 0 |
+| voz:cintilante_she_ra_flavia_saddy | testando | 60 | 0 | 0 | 49 | 36 | 23.0/44 | 0.52 | 9 | 49% (12) | 59/0 | 0 |
 | voz:moana | testando | 13 | 0 | 0 | 8 | 7 | 21.0/38 | 0.55 | 278 | 50% (6) | 13/0 | 0 |
 | voz:chapolin_colorado | testando | 9 | 0 | 0 | 7 | 5 | 12.5/27 | 0.47 | 3 | 53% (2) | 9/0 | 0 |
 | voz:chamber_valorant | promovido | 2 | 0 | 0 | 1 | 1 | 10.0/15 | 0.65 | 1091 | 36% (1) | 2/0 | 0 |
@@ -24,7 +24,7 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | voz:pato_donald | testando | 3 | 0 | 0 | 3 | 3 | 1.0/4 | 0.33 | 9 | - | 3/0 | 0 |
 | formato:cameo_interrupcao | testando | 3 | 0 | 0 | 2 | 2 | 1.0/3 | 0.40 | 31 | - | 2/0 | 0 |
 | formato:madruga_chaves | testando | 11 | 1 | 0 | 3 | 3 | 2.0/3 | 0.60 | 986 | 23% (1) | 6/0 | 0 |
-| voz:aracy_top_therm | testando | 2 | 0 | 0 | 2 | 2 | 1.5/3 | 0.50 | 13 | - | 2/0 | 0 |
+| voz:aracy_top_therm | testando | 2 | 0 | 0 | 2 | 1 | 1.5/3 | 0.50 | 3 | - | 2/0 | 0 |
 | voz:bills | testando | 3 | 0 | 0 | 3 | 3 | 1.0/3 | 0.40 | 6 | 81% (1) | 3/0 | 0 |
 | voz:chico_selton | testando | 3 | 0 | 0 | 3 | 3 | 2.5/3 | 0.70 | 1043 | 44% (2) | 3/0 | 0 |
 | voz:homem_de_ferro_tony_stark | testando | 3 | 0 | 0 | 3 | 3 | 2.0/3 | 0.60 | 1600 | 58% (3) | 3/0 | 0 |
@@ -47,7 +47,7 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | voz:ashe_overwatch | testando | 1 | 0 | 0 | 1 | 0 | 0.0/1 | 0.33 | - | - | 1/0 | 0 |
 | voz:ashley_graham_re4_remake | testando | 3 | 0 | 0 | 1 | 1 | 1.0/1 | 0.67 | 1741 | 61% (1) | 3/0 | 0 |
 | voz:asta | testando | 1 | 0 | 0 | 1 | 1 | 0.0/1 | 0.33 | 0 | - | 1/0 | 0 |
-| voz:bulma | testando | 1 | 0 | 0 | 1 | 1 | 0.0/1 | 0.33 | 108 | 11% (1) | 1/0 | 0 |
+| voz:bulma | testando | 1 | 0 | 0 | 1 | 0 | 0.0/1 | 0.33 | - | 11% (1) | 1/0 | 0 |
 | voz:chopper | testando | 3 | 0 | 0 | 1 | 1 | 0.0/1 | 0.33 | 0 | - | 3/0 | 0 |
 | voz:gru_hassum | testando | 1 | 0 | 0 | 1 | 1 | 0.0/1 | 0.33 | 2 | - | 1/0 | 0 |
 | voz:harry_potter | testando | 2 | 0 | 0 | 2 | 1 | 0.0/1 | 0.33 | 4 | - | 2/0 | 0 |

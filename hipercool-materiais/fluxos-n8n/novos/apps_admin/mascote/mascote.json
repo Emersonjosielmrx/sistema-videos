@@ -1,0 +1,1279 @@
+{
+ "name": "🐻 Mascote da empresa com IA · ficha do personagem, 3 opções, poses sem fundo para posts e vídeos, artes prontas",
+ "nodes": [
+  {
+   "parameters": {
+    "content": "## 🐻 MASCOTE DA EMPRESA — comece aqui\nO dono conta a ideia (\"um urso padeiro simpático\") e a IA cria o **mascote completo**:\n1. 🤖 **Ficha**: nome, slogan, personalidade, história, jeito de falar, cores, bordões e ideias de posts.\n2. 🎨 **3 opções** do personagem → o dono escolhe a preferida (vira o \"rosto oficial\").\n3. 🎨 **Poses** com **fundo transparente** (acenando, joinha, apontando, comemorando...) para posts, stories, vídeos e figurinhas.\n4. 🎨 **Artes com fundo** (quadrado, story, banner) prontas para postar.\n5. 🌐 **Página do mascote** (kit de marca) para mostrar à equipe ou ao designer: `/webhook/msc-ver?c=<código>`.\n\n**Links:** 🆕 `/webhook/msc-criar` · 🔐 `/webhook/msc-painel`\nAs imagens saem **1 a cada 2 minutos** (Figurinhas e Mascote se revezam) (o gerador grátis aceita 1 a cada 45 s). Pose sem fundo: o 🧩 tira o fundo azul e põe borda branca.\n\n**Legenda:** 🔔 gatilho · 📤 resposta · 🐘 banco · 🔀 decisão · 🤖 IA · 🎨 gerador · 🧩 código · 🖌️ edita imagem · ⏰ agendado",
+    "height": 700,
+    "width": 780,
+    "color": 6
+   },
+   "id": "13dcda12-3be3-5c81-a464-4297ae74c09b",
+   "name": "Nota 1",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    -1300,
+    -700
+   ]
+  },
+  {
+   "parameters": {
+    "content": "## 1️⃣ PÁGINAS 📄\nCriar conta, painel e página pública (kit do mascote).",
+    "height": 700,
+    "width": 560,
+    "color": 7
+   },
+   "id": "bfb14319-397a-5688-8978-a4b49295e0af",
+   "name": "Nota 2",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    -460,
+    -700
+   ]
+  },
+  {
+   "parameters": {
+    "content": "## 2️⃣ API 🔌 + 🤖 FICHA\n🐘 **msc_api(jsonb)**. Ao criar, o 📤 responde na hora e a 🤖 escreve a ficha (JSON) → 🐘 guarda e põe as 3 opções na fila.",
+    "height": 700,
+    "width": 1500,
+    "color": 4
+   },
+   "id": "38932cc2-56b5-5c0e-a970-24b2efc13333",
+   "name": "Nota 3",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    160,
+    -700
+   ]
+  },
+  {
+   "parameters": {
+    "content": "## 3️⃣ ⏰ FÁBRICA DE IMAGENS (1 a cada 2 minutos)\n🐘 próxima → 🎨 desenha → (pose) 🖌️ BMP → 🧩 tira o fundo e põe borda → 🖌️ PNG comprimido → 🐘 guarda · (arte com fundo) guarda o JPG direto.",
+    "height": 560,
+    "width": 2400,
+    "color": 5
+   },
+   "id": "f7ea6a45-ea72-51bb-9d4a-de6ab5316f20",
+   "name": "Nota 4",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    -460,
+    60
+   ]
+  },
+  {
+   "parameters": {
+    "content": "## 🖼️ IMAGENS\n`/webhook/msc-img?id=...` entrega as imagens guardadas no banco (cache de 1 dia).",
+    "height": 300,
+    "width": 1100,
+    "color": 3
+   },
+   "id": "87d4d893-78e1-582e-8728-56ab8e365fb7",
+   "name": "Nota 5",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    -460,
+    680
+   ]
+  },
+  {
+   "parameters": {
+    "path": "msc-criar",
+    "responseMode": "responseNode",
+    "options": {}
+   },
+   "id": "d6c5b28d-729c-52ae-8402-fcf9ba95d0dd",
+   "name": "🔔 Criar conta",
+   "type": "n8n-nodes-base.webhook",
+   "typeVersion": 2,
+   "position": [
+    -420,
+    -560
+   ],
+   "webhookId": "7852e8c6-af78-5bce-b217-3441a3215e2c"
+  },
+  {
+   "parameters": {
+    "respondWith": "text",
+    "responseBody": "<!DOCTYPE html><html lang=\"pt-BR\"><head><meta charset=\"UTF-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1,viewport-fit=cover\">\n<title>Mascote da sua empresa com IA · Criar conta</title><meta name=\"theme-color\" content=\"#050507\">\n<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\"><link href=\"https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap\" rel=\"stylesheet\">\n<style>/* Visual dos painéis novos (estilo Hermes Call: escuro, verde-esmeralda, vidro, cantos grandes). #F59E0B = cor da marca. */\n:root{color-scheme:dark;--bg:#050507;--bg2:#0b0b0f;--card:#0e0f13;--card2:#15161c;--card3:#1c1e26;--tx:#f2f3f5;--tx2:#c3c6cf;--mu:#8b8f9c;\n--borda:rgba(255,255,255,.08);--borda2:rgba(255,255,255,.14);--pri:#F59E0B;--pri-tx:#fff;--ok:#34d399;--ok-bg:rgba(52,211,153,.12);--av:#fbbf24;--av-bg:rgba(251,191,36,.12);\n--er:#f87171;--er-bg:rgba(248,113,113,.12);--info:#60a5fa;--info-bg:rgba(96,165,250,.12);--raio:18px;--sombra:0 10px 40px -12px rgba(0,0,0,.6);\n--glow:0 0 24px -6px color-mix(in srgb,var(--pri) 55%,transparent);--fonte:\"Plus Jakarta Sans\",Inter,system-ui,-apple-system,\"Segoe UI\",Roboto,sans-serif}\n:root[data-theme=\"light\"]{color-scheme:light;--bg:#f4f5f7;--bg2:#eceef2;--card:#fff;--card2:#f7f8fa;--card3:#eef0f4;--tx:#0f1115;--tx2:#3b404b;--mu:#6b7180;\n--borda:rgba(15,17,21,.08);--borda2:rgba(15,17,21,.16);--ok:#059669;--ok-bg:#d1fae5;--av:#b45309;--av-bg:#fef3c7;--er:#dc2626;--er-bg:#fee2e2;--info:#2563eb;--info-bg:#dbeafe;\n--sombra:0 6px 24px -10px rgba(15,17,21,.18)}\n*{box-sizing:border-box;margin:0;padding:0}[hidden]{display:none!important}\nhtml{-webkit-text-size-adjust:100%}\nbody{font-family:var(--fonte);background:var(--bg);color:var(--tx);line-height:1.5;font-size:14.5px;-webkit-font-smoothing:antialiased;min-height:100vh}\nbody::before{content:\"\";position:fixed;inset:-20% -10% auto auto;width:60vw;height:60vw;background:radial-gradient(closest-side,color-mix(in srgb,var(--pri) 16%,transparent),transparent);pointer-events:none;z-index:0}\na{color:var(--pri);text-decoration:none}a:hover{text-decoration:underline}\nbutton,input,select,textarea{font:inherit;color:inherit}\n::-webkit-scrollbar{width:7px;height:7px}::-webkit-scrollbar-thumb{background:color-mix(in srgb,var(--mu) 35%,transparent);border-radius:9px}::-webkit-scrollbar-thumb:hover{background:var(--pri)}\nsvg.i{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}\n/* ── botões e campos ── */\n.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--borda2);background:var(--card2);border-radius:12px;padding:9px 15px;cursor:pointer;font-weight:650;min-height:40px;color:var(--tx);transition:transform .15s,background .15s,box-shadow .2s,border-color .15s;white-space:nowrap;text-decoration:none!important}\n.btn:hover{background:var(--card3);border-color:color-mix(in srgb,var(--pri) 40%,var(--borda2))}.btn:active{transform:scale(.97)}.btn:disabled{opacity:.45;cursor:default;transform:none}\n.btn.pri{background:linear-gradient(180deg,color-mix(in srgb,var(--pri) 92%,#fff),var(--pri));border-color:transparent;color:var(--pri-tx);box-shadow:var(--glow)}\n.btn.pri:hover{filter:brightness(1.08)}.btn.ok{background:var(--ok);border-color:transparent;color:#04130d}.btn.er{color:var(--er)}.btn.er:hover{background:var(--er-bg)}\n.btn.fant{background:transparent;border-color:transparent}.btn.fant:hover{background:var(--card2)}\n.btn.pq{padding:6px 11px;min-height:32px;font-size:13px;border-radius:10px}.btn.gr{min-height:48px;padding:12px 22px;font-size:15.5px;border-radius:14px}.btn.bl{width:100%}\n.btn.ic{padding:0;width:38px;min-height:38px}\ninput,select,textarea{width:100%;border:1px solid var(--borda2);background:var(--card2);border-radius:12px;padding:10px 13px;min-height:42px;transition:border-color .15s,box-shadow .15s}\ntextarea{min-height:92px;resize:vertical;line-height:1.5}\ninput:focus,select:focus,textarea:focus{outline:none;border-color:var(--pri);box-shadow:0 0 0 3px color-mix(in srgb,var(--pri) 22%,transparent)}\ninput[type=color]{padding:3px;width:52px;min-height:42px;cursor:pointer}input[type=checkbox]{width:auto;min-height:0;accent-color:var(--pri)}\nlabel{display:block;font-size:12.5px;font-weight:650;color:var(--tx2);margin:12px 0 5px;letter-spacing:.01em}\n.dica{font-size:12.5px;color:var(--mu);margin-top:4px}\n/* ── estrutura (barra lateral) ── */\n.app{display:flex;min-height:100vh;position:relative;z-index:1}\n.side{width:248px;flex:none;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;gap:4px;padding:16px 12px;border-right:1px solid var(--borda);background:color-mix(in srgb,var(--bg2) 82%,transparent);backdrop-filter:blur(14px);z-index:30}\n.marca{display:flex;align-items:center;gap:11px;padding:4px 8px 18px}\n.marca .logo{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;font-size:22px;background:linear-gradient(135deg,var(--pri),color-mix(in srgb,var(--pri) 45%,#000));box-shadow:var(--glow);overflow:hidden;flex:none;color:#fff}\n.marca .logo img{width:100%;height:100%;object-fit:cover}\n.marca .nm{font-weight:800;font-size:16px;line-height:1.15;background:linear-gradient(90deg,var(--tx),color-mix(in srgb,var(--pri) 70%,var(--tx)));-webkit-background-clip:text;background-clip:text;color:transparent;overflow:hidden;text-overflow:ellipsis}\n.marca .sb{font-size:11.5px;color:var(--mu);font-weight:600}\n.nav{display:flex;flex-direction:column;gap:3px;overflow-y:auto;min-height:0;flex:1}\n.nav button{display:flex;align-items:center;gap:11px;border:0;background:none;border-radius:14px;padding:10px 13px;font-weight:600;color:var(--mu);cursor:pointer;text-align:left;transition:background .15s,color .15s,transform .15s;position:relative}\n.nav button:hover{color:var(--tx);background:var(--card2);transform:translateX(3px)}\n.nav button.on{color:var(--pri);background:color-mix(in srgb,var(--pri) 12%,transparent)}\n.nav button.on::before{content:\"\";position:absolute;left:-12px;top:22%;bottom:22%;width:3px;border-radius:9px;background:var(--pri);box-shadow:var(--glow)}\n.nav .bolha{margin-left:auto;background:var(--er);color:#fff;border-radius:99px;font-size:11px;font-weight:800;padding:1px 7px}\n.nav .grupo{font-size:10.5px;text-transform:uppercase;letter-spacing:.12em;color:var(--mu);padding:14px 13px 4px;font-weight:700;opacity:.8}\n.pe{border-top:1px solid var(--borda);padding-top:10px;display:flex;align-items:center;gap:9px}\n.pe .quem{flex:1;min-width:0;font-size:12.5px}.pe .quem b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pe .quem span{color:var(--mu)}\n.avatar{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:800;background:color-mix(in srgb,var(--pri) 20%,var(--card2));color:var(--pri);flex:none;font-size:13px}\n.principal{flex:1;min-width:0;display:flex;flex-direction:column}\n.topo{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:12px;padding:14px 26px;background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--borda)}\n.topo h1{font-size:19px;font-weight:800;letter-spacing:-.01em;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.topo .acoes{display:flex;gap:8px;align-items:center}\n.menu-cel{display:none}\nmain{padding:22px 26px 100px;max-width:1320px;width:100%}\n@media (max-width:900px){\n .side{position:fixed;left:0;top:0;bottom:0;transform:translateX(-105%);transition:transform .25s;box-shadow:var(--sombra)}\n .app.menu-aberto .side{transform:none}.app.menu-aberto::after{content:\"\";position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:25}\n .menu-cel{display:inline-flex}.topo{padding:12px 14px}main{padding:16px 14px 100px}.topo h1{font-size:17px}\n .topo .acoes .btn span{display:none}}\n/* ── blocos ── */\n.card{background:var(--card);border:1px solid var(--borda);border-radius:var(--raio);padding:18px;box-shadow:var(--sombra);position:relative}\n.card.vidro{background:color-mix(in srgb,var(--card) 70%,transparent);backdrop-filter:blur(12px)}\n.card h3{font-size:15.5px;font-weight:750;margin-bottom:10px;display:flex;align-items:center;gap:8px}\n.card .sub{color:var(--mu);font-size:13px;margin:-6px 0 12px}\n.secao{margin:26px 0 12px;display:flex;align-items:center;gap:10px}.secao h2{font-size:16px;font-weight:800;flex:1}\n.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}\n.gauto{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}\n@media (max-width:900px){.g2,.g3{grid-template-columns:1fr}}\n.linha{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.linha>.cr{flex:1 1 160px;min-width:0}\n.esp{flex:1}.mu{color:var(--mu)}.pq{font-size:12.5px}.forte{font-weight:750}.num{font-variant-numeric:tabular-nums}.dir{text-align:right}\n.kpis{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px;margin-bottom:6px}\n.kpi{background:var(--card);border:1px solid var(--borda);border-radius:var(--raio);padding:16px;display:flex;gap:13px;align-items:center;position:relative;overflow:hidden}\n.kpi::after{content:\"\";position:absolute;right:-30px;top:-30px;width:90px;height:90px;border-radius:50%;background:color-mix(in srgb,var(--c,var(--pri)) 10%,transparent)}\n.kpi .bi{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:color-mix(in srgb,var(--c,var(--pri)) 15%,transparent);color:var(--c,var(--pri));flex:none}\n.kpi .r{font-size:11.5px;color:var(--mu);font-weight:700;text-transform:uppercase;letter-spacing:.06em}.kpi .v{font-size:21px;font-weight:800;letter-spacing:-.01em;font-variant-numeric:tabular-nums}\n.selo{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:750;border-radius:99px;padding:3px 10px;background:var(--card3);color:var(--tx2);white-space:nowrap}\n.selo.ok{background:var(--ok-bg);color:var(--ok)}.selo.av{background:var(--av-bg);color:var(--av)}.selo.er{background:var(--er-bg);color:var(--er)}.selo.info{background:var(--info-bg);color:var(--info)}\n.selo.pri{background:color-mix(in srgb,var(--pri) 15%,transparent);color:var(--pri)}\n.selo .pt{width:6px;height:6px;border-radius:50%;background:currentColor}\n.tabela{overflow-x:auto;border:1px solid var(--borda);border-radius:var(--raio);background:var(--card)}\ntable{width:100%;border-collapse:collapse}th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--borda);vertical-align:middle}\nth{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--mu);font-weight:750;background:var(--card2)}\ntr:last-child td{border-bottom:0}tbody tr{transition:background .12s}tbody tr:hover{background:var(--card2)}tr.clica{cursor:pointer}\n.vazio{text-align:center;padding:46px 16px;color:var(--mu)}.vazio .em{font-size:44px;margin-bottom:8px}.vazio b{display:block;color:var(--tx);font-size:15.5px;margin-bottom:4px}\n.chave{position:relative;width:44px;height:25px;flex:none;display:inline-block;margin:0}.chave input{opacity:0;width:0;height:0;position:absolute}\n.chave span{position:absolute;inset:0;background:var(--card3);border:1px solid var(--borda2);border-radius:99px;cursor:pointer;transition:.2s}\n.chave span::before{content:\"\";position:absolute;width:19px;height:19px;left:2px;top:2px;background:#fff;border-radius:50%;transition:.2s}\n.chave input:checked+span{background:var(--pri);border-color:transparent}.chave input:checked+span::before{transform:translateX(19px)}\n.seg{display:inline-flex;background:var(--card2);border:1px solid var(--borda);border-radius:12px;padding:3px;gap:2px;flex-wrap:wrap}\n.seg button{border:0;background:none;padding:7px 13px;border-radius:9px;font-weight:650;color:var(--mu);cursor:pointer;font-size:13px}\n.seg button.on{background:var(--card);color:var(--tx);box-shadow:0 1px 6px rgba(0,0,0,.25)}\n.chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--borda2);border-radius:99px;padding:6px 12px;font-size:13px;font-weight:600;cursor:pointer;background:var(--card2);user-select:none}\n.chip.on{border-color:var(--pri);background:color-mix(in srgb,var(--pri) 14%,transparent);color:var(--pri)}\n.barra-prog{height:8px;border-radius:9px;background:var(--card3);overflow:hidden}.barra-prog i{display:block;height:100%;background:linear-gradient(90deg,var(--pri),color-mix(in srgb,var(--pri) 55%,#fff));border-radius:9px;transition:width .4s}\n.esqueleto{background:linear-gradient(90deg,var(--card2),var(--card3),var(--card2));background-size:200% 100%;animation:brilho 1.2s infinite;border-radius:12px;min-height:16px}\n@keyframes brilho{to{background-position:-200% 0}}\n.girando{width:18px;height:18px;border:2.5px solid color-mix(in srgb,currentColor 25%,transparent);border-top-color:currentColor;border-radius:50%;animation:gira .8s linear infinite;display:inline-block}\n@keyframes gira{to{transform:rotate(360deg)}}\n.pulsa{animation:pulsa 2s infinite}@keyframes pulsa{0%,100%{box-shadow:0 0 0 0 color-mix(in srgb,var(--pri) 45%,transparent)}50%{box-shadow:0 0 0 7px transparent}}\n.aparece{animation:aparece .35s ease both}@keyframes aparece{from{opacity:0;transform:translateY(8px)}}\n/* ── avisos e janelas ── */\n.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--card3);color:var(--tx);border:1px solid var(--borda2);padding:12px 18px;border-radius:14px;font-weight:650;z-index:99;max-width:92vw;box-shadow:var(--sombra);display:flex;gap:9px;align-items:center;animation:aparece .25s}\n.toast::before{content:\"\";width:8px;height:8px;border-radius:50%;background:var(--ok);flex:none}.toast.er::before{background:var(--er)}\n.modal-fundo{position:fixed;inset:0;background:rgba(0,0,0,.62);backdrop-filter:blur(4px);display:flex;align-items:flex-end;justify-content:center;z-index:60;animation:aparece .2s}\n@media (min-width:700px){.modal-fundo{align-items:center;padding:20px}}\n.modal{background:var(--card);border:1px solid var(--borda2);width:100%;max-width:640px;max-height:92vh;overflow:auto;border-radius:22px 22px 0 0;padding:22px;box-shadow:var(--sombra)}\n.modal.larga{max-width:920px}@media (min-width:700px){.modal{border-radius:22px}}\n.modal h3{font-size:18px;font-weight:800;margin-bottom:4px}\n.modal .acoes{display:flex;gap:8px;justify-content:flex-end;margin-top:18px;position:sticky;bottom:-22px;background:var(--card);padding:14px 0 4px;flex-wrap:wrap}\n.login{min-height:100vh;display:grid;place-items:center;padding:20px;position:relative;z-index:1}\n.login .card{width:100%;max-width:410px;padding:28px}\n.login .topo-l{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;margin-bottom:8px}\n.login .topo-l .logo{width:58px;height:58px;border-radius:18px;display:grid;place-items:center;font-size:30px;background:linear-gradient(135deg,var(--pri),color-mix(in srgb,var(--pri) 40%,#000));box-shadow:var(--glow)}\n.login h2{font-size:21px;font-weight:800}\n.alerta{background:var(--er-bg);color:var(--er);border-radius:12px;padding:10px 13px;font-weight:650;margin:10px 0;font-size:13.5px}\n.nota{background:var(--info-bg);color:var(--info);border-radius:12px;padding:10px 13px;font-size:13px;font-weight:600}\n@media print{.side,.topo,.nao-imprime{display:none!important}body::before{display:none}main{padding:0}}\n\n:root{--pri:#F59E0B}\n.hero{max-width:1100px;margin:0 auto;padding:48px 20px 30px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}\n@media (max-width:900px){.hero{grid-template-columns:1fr;padding-top:28px}}\n.hero h1{font-size:clamp(30px,5vw,48px);line-height:1.08;font-weight:800;letter-spacing:-.02em}\n.hero h1 span{background:linear-gradient(90deg,#F59E0B,#ef4444,#ec4899);-webkit-background-clip:text;background-clip:text;color:transparent}\n.hero p.l{color:var(--tx2);font-size:16.5px;margin:16px 0 22px;max-width:540px}\n.pontos{display:grid;gap:10px}.pontos div{display:flex;gap:10px;align-items:flex-start;color:var(--tx2)}.pontos svg{color:var(--pri);margin-top:2px;flex:none}\n.passos{display:flex;gap:8px;margin-top:22px;flex-wrap:wrap}.passos span{background:var(--card2);border:1px solid var(--borda);border-radius:999px;padding:7px 12px;font-size:13.5px}\n.cod{font-family:ui-monospace,Consolas,monospace;background:var(--card2);border:1px dashed var(--borda2);border-radius:12px;padding:12px;font-size:18px;font-weight:800;margin:10px 0}\n</style></head><body>\n<div class=\"hero\">\n  <div class=\"aparece\">\n    <h1>O mascote da sua empresa <span>criado com IA</span></h1>\n    <p class=\"l\">Conte a ideia em uma frase. A IA cria o personagem com nome, personalidade e história, desenha 3 opções para você escolher e depois faz as poses para posts, stories, vídeos e figurinhas.</p>\n    <div class=\"pontos\">\n      <div><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 6 9 17l-5-5\"/></svg><span><b>Ficha completa</b>: nome, slogan, história, jeito de falar, bordões e cores</span></div>\n      <div><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 6 9 17l-5-5\"/></svg><span><b>3 opções</b> do personagem: você escolhe a preferida</span></div>\n      <div><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 6 9 17l-5-5\"/></svg><span><b>10 poses sem fundo</b> (PNG transparente) prontas para qualquer arte</span></div>\n      <div><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 6 9 17l-5-5\"/></svg><span><b>Artes com fundo</b>: quadrado do feed, story e banner</span></div>\n      <div><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 6 9 17l-5-5\"/></svg><span><b>Página do mascote</b> (kit de marca) para a equipe e o designer</span></div>\n    </div>\n    <div class=\"passos\"><span>💡 Ideia</span><span>🤖 Ficha</span><span>🎨 3 opções</span><span>👆 Escolha</span><span>🖼️ Poses e artes</span></div>\n  </div>\n  <div class=\"card vidro aparece\" id=\"caixa\">\n    <h3 style=\"font-size:19px\">Crie a sua conta</h3><div class=\"sub\">Grátis para testar.</div>\n    <label>Nome da empresa</label><input id=\"nome\" maxlength=\"60\" placeholder=\"ex.: Pet Shop Patinhas\">\n    <label>Ramo</label><input id=\"ramo\" maxlength=\"80\" placeholder=\"ex.: pet shop, açaíteria, escola de inglês\">\n    <label>Quem são os clientes</label><input id=\"pub\" maxlength=\"200\" placeholder=\"ex.: famílias do bairro, jovens, empresas\">\n    <label>Seu nome</label><input id=\"resp\" maxlength=\"40\">\n    <label>Crie uma senha</label><input id=\"senha\" type=\"password\" placeholder=\"mínimo 6 caracteres\">\n    <button class=\"btn pri gr bl\" style=\"margin-top:16px\" id=\"criar\">Criar conta</button>\n    <p class=\"mu pq\" style=\"margin-top:12px;text-align:center\">Já tem conta? <a href=\"msc-painel\">Entrar</a></p>\n  </div>\n</div>\n<script>\nconst API = location.origin + '/webhook/msc-api';\n// Funções comuns dos painéis novos (API, avisos, janelas, fotos, ícones, menu lateral). API = endereço do webhook da API.\nconst $ = (s, el = document) => el.querySelector(s);\nconst $$ = (s, el = document) => [...el.querySelectorAll(s)];\nconst esc = s => String(s ?? '').replace(/[&<>\"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '\"': '&quot;', \"'\": '&#39;' }[c]));\nconst brl = v => 'R$ ' + Number(v || 0).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });\nconst brl0 = v => 'R$ ' + Number(v || 0).toLocaleString('pt-BR', { maximumFractionDigits: 0 });\nconst numIn = v => { const s = String(v ?? '').trim(); if (!s) return 0; return s.includes(',') ? Number(s.replace(/\\./g, '').replace(',', '.')) || 0 : Number(s) || 0; };\nconst dataBR = d => d ? new Date(String(d).length === 10 ? d + 'T12:00:00' : d).toLocaleDateString('pt-BR') : '';\nconst horaBR = d => d ? new Date(d).toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }) : '';\nconst guarda = { ler(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, gravar(k, v) { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch (e) {} } };\nconst iniciais = n => String(n || '?').trim().split(/\\s+/).slice(0, 2).map(p => p[0]).join('').toUpperCase();\nfunction quando(iso) { if (!iso) return ''; const s = (Date.now() - new Date(iso)) / 1000; if (s < 60) return 'agora'; if (s < 3600) return Math.floor(s / 60) + ' min'; if (s < 86400) return Math.floor(s / 3600) + ' h'; if (s < 86400 * 7) return Math.floor(s / 86400) + ' d'; return dataBR(iso); }\n\n// ícones (traço, estilo lucide)\nconst ICONES = {\n  inicio: '<rect x=\"3\" y=\"3\" width=\"7\" height=\"9\" rx=\"1.5\"/><rect x=\"14\" y=\"3\" width=\"7\" height=\"5\" rx=\"1.5\"/><rect x=\"14\" y=\"12\" width=\"7\" height=\"9\" rx=\"1.5\"/><rect x=\"3\" y=\"16\" width=\"7\" height=\"5\" rx=\"1.5\"/>',\n  doc: '<path d=\"M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z\"/><path d=\"M14 2v6h6M8 13h8M8 17h5\"/>',\n  caixa: '<path d=\"M21 8 12 3 3 8v8l9 5 9-5z\"/><path d=\"m3 8 9 5 9-5M12 13v8\"/>',\n  pessoas: '<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"/><circle cx=\"9\" cy=\"7\" r=\"4\"/><path d=\"M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75\"/>',\n  config: '<circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z\"/>',\n  link: '<path d=\"M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71\"/><path d=\"M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71\"/>',\n  mais: '<path d=\"M12 5v14M5 12h14\"/>', sair: '<path d=\"M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9\"/>',\n  lua: '<path d=\"M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z\"/>', menu: '<path d=\"M3 6h18M3 12h18M3 18h18\"/>',\n  dinheiro: '<path d=\"M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6\"/>', olho: '<path d=\"M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>',\n  ok: '<path d=\"M20 6 9 17l-5-5\"/>', x: '<path d=\"M18 6 6 18M6 6l12 12\"/>', lapis: '<path d=\"M12 20h9M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4z\"/>',\n  lixo: '<path d=\"M3 6h18M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6M10 11v6M14 11v6M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2\"/>',\n  copiar: '<rect x=\"9\" y=\"9\" width=\"13\" height=\"13\" rx=\"2\"/><path d=\"M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1\"/>',\n  zap: '<path d=\"M13 2 3 14h9l-1 8 10-12h-9z\"/>', estrela: '<path d=\"m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z\"/>',\n  baixar: '<path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3\"/>', whats: '<path d=\"M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z\"/>',\n  calendario: '<rect x=\"3\" y=\"4\" width=\"18\" height=\"18\" rx=\"2\"/><path d=\"M16 2v4M8 2v4M3 10h18\"/>', relogio: '<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 6v6l4 2\"/>',\n  grafico: '<path d=\"M3 3v18h18\"/><path d=\"m19 9-5 5-4-4-3 3\"/>', tesoura: '<circle cx=\"6\" cy=\"6\" r=\"3\"/><circle cx=\"6\" cy=\"18\" r=\"3\"/><path d=\"M20 4 8.12 15.88M14.47 14.48 20 20M8.12 8.12 12 12\"/>',\n  imagem: '<rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"/><circle cx=\"8.5\" cy=\"8.5\" r=\"1.5\"/><path d=\"m21 15-5-5L5 21\"/>', presente: '<path d=\"M20 12v10H4V12M2 7h20v5H2zM12 22V7M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z\"/>',\n  sorriso: '<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01\"/>', varinha: '<path d=\"m15 4 5 5M4 20 15 9M17 2v4M21 6h-4M19 11v2M3 7h2\"/>',\n  busca: '<circle cx=\"11\" cy=\"11\" r=\"8\"/><path d=\"m21 21-4.35-4.35\"/>', alvo: '<circle cx=\"12\" cy=\"12\" r=\"10\"/><circle cx=\"12\" cy=\"12\" r=\"6\"/><circle cx=\"12\" cy=\"12\" r=\"2\"/>',\n  mensagem: '<path d=\"M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z\"/>', tag: '<path d=\"M20.59 13.41 13.42 20.58a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z\"/><path d=\"M7 7h.01\"/>',\n  pix: '<path d=\"m12 2 4 4-4 4-4-4zM12 14l4 4-4 4-4-4zM2 12l4-4 4 4-4 4zM14 12l4-4 4 4-4 4z\"/>', cartao: '<rect x=\"1\" y=\"4\" width=\"22\" height=\"16\" rx=\"2\"/><path d=\"M1 10h22\"/>',\n};\nconst ic = (n, cls = '') => `<svg class=\"i ${cls}\" viewBox=\"0 0 24 24\">${ICONES[n] || ICONES.doc}</svg>`;\n\nasync function api(acao, dados = {}, tentativas = 2) {\n  for (let i = 0; i < tentativas; i++) {\n    try {\n      const r = await fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ acao, token: window.TOKEN || '', ...dados }) });\n      const t = await r.text(); let j;\n      try { j = JSON.parse(t); } catch (e) { throw new Error(r.status >= 500 ? 'O servidor demorou. Tente de novo.' : 'Resposta inválida do servidor.'); }\n      if (j && j.sair && typeof sair === 'function') { sair(true); throw new Error(j.erro); }\n      return j;\n    } catch (e) {\n      if (i === tentativas - 1) return { ok: false, erro: e.message && e.message !== 'Failed to fetch' ? e.message : 'Sem conexão. Tente de novo.' };\n      await new Promise(r => setTimeout(r, 900));\n    }\n  }\n}\nfunction aviso(msg, erro = false) {\n  $$('.toast').forEach(x => x.remove());\n  const t = document.createElement('div'); t.className = 'toast' + (erro ? ' er' : ''); t.textContent = msg;\n  document.body.appendChild(t); setTimeout(() => t.remove(), erro ? 5000 : 2800);\n}\nasync function chama(acao, dados, ok) { const j = await api(acao, dados); if (!j.ok) { aviso(j.erro || 'Algo deu errado.', true); return null; } if (ok) aviso(ok); return j; }\nasync function ocupado(botao, fn) { const o = botao.innerHTML; botao.disabled = true; botao.innerHTML = '<span class=\"girando\"></span>'; try { return await fn(); } finally { botao.disabled = false; botao.innerHTML = o; } }\nfunction modal(html, aoAbrir, larga = false) {\n  const f = document.createElement('div'); f.className = 'modal-fundo';\n  f.innerHTML = `<div class=\"modal${larga ? ' larga' : ''}\" role=\"dialog\">${html}</div>`;\n  f.addEventListener('mousedown', e => { if (e.target === f) f.remove(); });\n  document.body.appendChild(f);\n  const m = f.firstChild; m.fechar = () => f.remove();\n  $$('[data-fechar]', m).forEach(b => b.onclick = m.fechar);\n  if (aoAbrir) aoAbrir(m);\n  return m;\n}\nfunction confirma(msg, sim = 'Sim') { return new Promise(res => { const m = modal(`<h3>${esc(msg)}</h3><div class=\"acoes\"><button class=\"btn\" data-n>Cancelar</button><button class=\"btn pri\" data-s>${esc(sim)}</button></div>`);\n  $('[data-n]', m).onclick = () => { m.fechar(); res(false); }; $('[data-s]', m).onclick = () => { m.fechar(); res(true); }; }); }\nfunction copiar(t, msg = 'Copiado!') { (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => aviso(msg)).catch(() => { const a = document.createElement('textarea'); a.value = t; document.body.appendChild(a); a.select(); document.execCommand('copy'); a.remove(); aviso(msg); }); }\nfunction reduzFoto(arquivo, max = 1400, qual = 0.85, tipo = 'image/jpeg') {\n  return new Promise((res, rej) => {\n    const url = URL.createObjectURL(arquivo); const img = new Image();\n    img.onload = () => { const k = Math.min(1, max / Math.max(img.width, img.height)); const c = document.createElement('canvas');\n      c.width = Math.round(img.width * k); c.height = Math.round(img.height * k); const g = c.getContext('2d');\n      if (tipo === 'image/jpeg') { g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); }\n      g.drawImage(img, 0, 0, c.width, c.height); URL.revokeObjectURL(url); res(c.toDataURL(tipo, qual).split(',')[1]); };\n    img.onerror = () => { URL.revokeObjectURL(url); rej(new Error('Não consegui abrir essa foto (use JPG ou PNG).')); };\n    img.src = url;\n  });\n}\nfunction tema() { const s = guarda.ler('tema'); if (s) document.documentElement.dataset.theme = s; }\nfunction trocaTema() { const n = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light'; document.documentElement.dataset.theme = n; guarda.gravar('tema', n); }\nfunction bipe() { try { const c = new (window.AudioContext || window.webkitAudioContext)(); const o = c.createOscillator(); const g = c.createGain();\n  o.connect(g); g.connect(c.destination); o.frequency.value = 880; g.gain.value = .12; o.start(); setTimeout(() => { o.frequency.value = 1320; }, 140); setTimeout(() => { o.stop(); c.close(); }, 320); } catch (e) {} }\nfunction pixCopiaECola({ chave, nome, cidade, valor, txid }) {\n  const emv = (id, v) => id + String(String(v).length).padStart(2, '0') + v;\n  const ascii = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^A-Za-z0-9 ]/g, '').trim().toUpperCase();\n  let s = emv('00', '01') + emv('26', emv('00', 'br.gov.bcb.pix') + emv('01', chave)) + emv('52', '0000') + emv('53', '986');\n  if (valor > 0) s += emv('54', Number(valor).toFixed(2));\n  s += emv('58', 'BR') + emv('59', ascii(nome).slice(0, 25) || 'LOJA') + emv('60', ascii(cidade).slice(0, 15) || 'BRASIL');\n  s += emv('62', emv('05', String(txid || '***').replace(/[^A-Za-z0-9]/g, '').slice(0, 25) || '***')) + '6304';\n  let crc = 0xFFFF;\n  for (let i = 0; i < s.length; i++) { crc ^= s.charCodeAt(i) << 8; for (let j = 0; j < 8; j++) { crc = (crc & 0x8000) ? ((crc << 1) ^ 0x1021) : (crc << 1); crc &= 0xFFFF; } }\n  return s + crc.toString(16).toUpperCase().padStart(4, '0');\n}\n// monta a casca do painel: barra lateral + topo. abas = [{id, nome, icone, grupo?}]\nfunction casca({ marca, sub, logo, abas, usuario, papel, aoAbrir }) {\n  $('#app').innerHTML = `<div class=\"app\" id=\"casca\"><aside class=\"side\">\n      <div class=\"marca\"><div class=\"logo\">${logo ? `<img src=\"${esc(logo)}\" alt=\"\">` : esc(marca.slice(0, 1))}</div><div style=\"min-width:0\"><div class=\"nm\">${esc(marca)}</div><div class=\"sb\">${esc(sub || '')}</div></div></div>\n      <nav class=\"nav\">${abas.map(a => (a.grupo ? `<div class=\"grupo\">${esc(a.grupo)}</div>` : '') + `<button data-aba=\"${a.id}\">${ic(a.icone)}<span>${esc(a.nome)}</span><span class=\"bolha\" hidden></span></button>`).join('')}</nav>\n      <div class=\"pe\"><div class=\"avatar\">${esc(iniciais(usuario))}</div><div class=\"quem\"><b>${esc(usuario)}</b><span>${esc(papel)}</span></div>\n        <button class=\"btn fant ic\" title=\"Tema claro/escuro\" onclick=\"trocaTema()\">${ic('lua')}</button><button class=\"btn fant ic\" title=\"Sair\" onclick=\"sair()\">${ic('sair')}</button></div>\n    </aside><div class=\"principal\"><header class=\"topo\"><button class=\"btn fant ic menu-cel\" id=\"abre-menu\">${ic('menu')}</button><h1 id=\"titulo\"></h1><div class=\"acoes\" id=\"acoes-topo\"></div></header><main id=\"tela\"></main></div></div>`;\n  $('#abre-menu').onclick = () => $('#casca').classList.toggle('menu-aberto');\n  $('#casca').addEventListener('click', e => { if (e.target.id === 'casca') $('#casca').classList.remove('menu-aberto'); });\n  $$('[data-aba]').forEach(b => b.onclick = () => { $('#casca').classList.remove('menu-aberto'); aoAbrir(b.dataset.aba); });\n}\nfunction marcaAba(id, titulo, acoesHtml = '') {\n  $$('[data-aba]').forEach(b => b.classList.toggle('on', b.dataset.aba === id));\n  $('#titulo').textContent = titulo; $('#acoes-topo').innerHTML = acoesHtml; location.hash = id; window.scrollTo(0, 0);\n}\nfunction bolha(aba, n) { const b = $(`[data-aba=\"${aba}\"] .bolha`); if (b) { b.hidden = !n; b.textContent = n; } }\nfunction telaEntrar({ titulo, emoji, campos, rodape, aoEntrar, erro }) {\n  $('#app').innerHTML = `<div class=\"login\"><div class=\"card aparece\"><div class=\"topo-l\"><div class=\"logo\">${emoji}</div><h2>${esc(titulo)}</h2></div>\n    ${erro ? `<div class=\"alerta\">${esc(erro)}</div>` : ''}${campos}<button class=\"btn pri gr bl\" style=\"margin-top:18px\" id=\"entrar\">Entrar</button>\n    <p class=\"mu pq\" style=\"margin-top:14px;text-align:center\">${rodape || ''}</p></div></div>`;\n  const ir = () => ocupado($('#entrar'), aoEntrar);\n  $('#entrar').onclick = ir; $$('.login input').forEach(i => i.onkeydown = e => { if (e.key === 'Enter') ir(); });\n}\n\ntema();\n$('#criar').onclick = () => ocupado($('#criar'), async () => {\n  const j = await api('cadastro', { nome: $('#nome').value, ramo: $('#ramo').value, publico: $('#pub').value, responsavel: $('#resp').value, senha: $('#senha').value });\n  if (!j.ok) return aviso(j.erro, true);\n  guarda.gravar('msc_conta', j.conta);\n  $('#caixa').innerHTML = `<div style=\"text-align:center\" class=\"aparece\"><div style=\"font-size:52px\">🎉</div><h3 style=\"justify-content:center;font-size:20px\">Conta criada!</h3>\n    <p class=\"mu\">Código da sua conta (use para entrar):</p><div class=\"cod\">${esc(j.conta)}</div><p class=\"mu pq\">Usuário: <b>dono</b></p>\n    <a class=\"btn pri gr bl\" style=\"margin-top:14px\" href=\"${location.origin}/webhook/msc-painel?c=${encodeURIComponent(j.conta)}\">Criar o mascote</a></div>`;\n});\n</script></body></html>\n",
+    "options": {
+     "responseHeaders": {
+      "entries": [
+       {
+        "name": "Content-Type",
+        "value": "text/html; charset=UTF-8"
+       },
+       {
+        "name": "Cache-Control",
+        "value": "no-store"
+       },
+       {
+        "name": "Access-Control-Allow-Origin",
+        "value": "*"
+       }
+      ]
+     }
+    }
+   },
+   "id": "09b54ba8-8195-5e25-bd9e-781bcc88c0cf",
+   "name": "📤 Criar conta",
+   "type": "n8n-nodes-base.respondToWebhook",
+   "typeVersion": 1.1,
+   "position": [
+    -180,
+    -560
+   ]
+  },
+  {
+   "parameters": {
+    "path": "msc-painel",
+    "responseMode": "responseNode",
+    "options": {}
+   },
+   "id": "a3e973ed-bd49-5bf9-bad5-1a9eebeedbd2",
+   "name": "🔔 Painel",
+   "type": "n8n-nodes-base.webhook",
+   "typeVersion": 2,
+   "position": [
+    -420,
+    -340
+   ],
+   "webhookId": "1b3ce7d2-5673-56ec-bede-d4299ec9feb3"
+  },
+  {
+   "parameters": {
+    "respondWith": "text",
+    "responseBody": "<!DOCTYPE html><html lang=\"pt-BR\"><head><meta charset=\"UTF-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1,viewport-fit=cover\">\n<title>Mascote · Painel</title><meta name=\"robots\" content=\"noindex\"><meta name=\"theme-color\" content=\"#050507\">\n<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\"><link href=\"https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap\" rel=\"stylesheet\">\n<style>/* Visual dos painéis novos (estilo Hermes Call: escuro, verde-esmeralda, vidro, cantos grandes). #F59E0B = cor da marca. */\n:root{color-scheme:dark;--bg:#050507;--bg2:#0b0b0f;--card:#0e0f13;--card2:#15161c;--card3:#1c1e26;--tx:#f2f3f5;--tx2:#c3c6cf;--mu:#8b8f9c;\n--borda:rgba(255,255,255,.08);--borda2:rgba(255,255,255,.14);--pri:#F59E0B;--pri-tx:#fff;--ok:#34d399;--ok-bg:rgba(52,211,153,.12);--av:#fbbf24;--av-bg:rgba(251,191,36,.12);\n--er:#f87171;--er-bg:rgba(248,113,113,.12);--info:#60a5fa;--info-bg:rgba(96,165,250,.12);--raio:18px;--sombra:0 10px 40px -12px rgba(0,0,0,.6);\n--glow:0 0 24px -6px color-mix(in srgb,var(--pri) 55%,transparent);--fonte:\"Plus Jakarta Sans\",Inter,system-ui,-apple-system,\"Segoe UI\",Roboto,sans-serif}\n:root[data-theme=\"light\"]{color-scheme:light;--bg:#f4f5f7;--bg2:#eceef2;--card:#fff;--card2:#f7f8fa;--card3:#eef0f4;--tx:#0f1115;--tx2:#3b404b;--mu:#6b7180;\n--borda:rgba(15,17,21,.08);--borda2:rgba(15,17,21,.16);--ok:#059669;--ok-bg:#d1fae5;--av:#b45309;--av-bg:#fef3c7;--er:#dc2626;--er-bg:#fee2e2;--info:#2563eb;--info-bg:#dbeafe;\n--sombra:0 6px 24px -10px rgba(15,17,21,.18)}\n*{box-sizing:border-box;margin:0;padding:0}[hidden]{display:none!important}\nhtml{-webkit-text-size-adjust:100%}\nbody{font-family:var(--fonte);background:var(--bg);color:var(--tx);line-height:1.5;font-size:14.5px;-webkit-font-smoothing:antialiased;min-height:100vh}\nbody::before{content:\"\";position:fixed;inset:-20% -10% auto auto;width:60vw;height:60vw;background:radial-gradient(closest-side,color-mix(in srgb,var(--pri) 16%,transparent),transparent);pointer-events:none;z-index:0}\na{color:var(--pri);text-decoration:none}a:hover{text-decoration:underline}\nbutton,input,select,textarea{font:inherit;color:inherit}\n::-webkit-scrollbar{width:7px;height:7px}::-webkit-scrollbar-thumb{background:color-mix(in srgb,var(--mu) 35%,transparent);border-radius:9px}::-webkit-scrollbar-thumb:hover{background:var(--pri)}\nsvg.i{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}\n/* ── botões e campos ── */\n.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--borda2);background:var(--card2);border-radius:12px;padding:9px 15px;cursor:pointer;font-weight:650;min-height:40px;color:var(--tx);transition:transform .15s,background .15s,box-shadow .2s,border-color .15s;white-space:nowrap;text-decoration:none!important}\n.btn:hover{background:var(--card3);border-color:color-mix(in srgb,var(--pri) 40%,var(--borda2))}.btn:active{transform:scale(.97)}.btn:disabled{opacity:.45;cursor:default;transform:none}\n.btn.pri{background:linear-gradient(180deg,color-mix(in srgb,var(--pri) 92%,#fff),var(--pri));border-color:transparent;color:var(--pri-tx);box-shadow:var(--glow)}\n.btn.pri:hover{filter:brightness(1.08)}.btn.ok{background:var(--ok);border-color:transparent;color:#04130d}.btn.er{color:var(--er)}.btn.er:hover{background:var(--er-bg)}\n.btn.fant{background:transparent;border-color:transparent}.btn.fant:hover{background:var(--card2)}\n.btn.pq{padding:6px 11px;min-height:32px;font-size:13px;border-radius:10px}.btn.gr{min-height:48px;padding:12px 22px;font-size:15.5px;border-radius:14px}.btn.bl{width:100%}\n.btn.ic{padding:0;width:38px;min-height:38px}\ninput,select,textarea{width:100%;border:1px solid var(--borda2);background:var(--card2);border-radius:12px;padding:10px 13px;min-height:42px;transition:border-color .15s,box-shadow .15s}\ntextarea{min-height:92px;resize:vertical;line-height:1.5}\ninput:focus,select:focus,textarea:focus{outline:none;border-color:var(--pri);box-shadow:0 0 0 3px color-mix(in srgb,var(--pri) 22%,transparent)}\ninput[type=color]{padding:3px;width:52px;min-height:42px;cursor:pointer}input[type=checkbox]{width:auto;min-height:0;accent-color:var(--pri)}\nlabel{display:block;font-size:12.5px;font-weight:650;color:var(--tx2);margin:12px 0 5px;letter-spacing:.01em}\n.dica{font-size:12.5px;color:var(--mu);margin-top:4px}\n/* ── estrutura (barra lateral) ── */\n.app{display:flex;min-height:100vh;position:relative;z-index:1}\n.side{width:248px;flex:none;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;gap:4px;padding:16px 12px;border-right:1px solid var(--borda);background:color-mix(in srgb,var(--bg2) 82%,transparent);backdrop-filter:blur(14px);z-index:30}\n.marca{display:flex;align-items:center;gap:11px;padding:4px 8px 18px}\n.marca .logo{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;font-size:22px;background:linear-gradient(135deg,var(--pri),color-mix(in srgb,var(--pri) 45%,#000));box-shadow:var(--glow);overflow:hidden;flex:none;color:#fff}\n.marca .logo img{width:100%;height:100%;object-fit:cover}\n.marca .nm{font-weight:800;font-size:16px;line-height:1.15;background:linear-gradient(90deg,var(--tx),color-mix(in srgb,var(--pri) 70%,var(--tx)));-webkit-background-clip:text;background-clip:text;color:transparent;overflow:hidden;text-overflow:ellipsis}\n.marca .sb{font-size:11.5px;color:var(--mu);font-weight:600}\n.nav{display:flex;flex-direction:column;gap:3px;overflow-y:auto;min-height:0;flex:1}\n.nav button{display:flex;align-items:center;gap:11px;border:0;background:none;border-radius:14px;padding:10px 13px;font-weight:600;color:var(--mu);cursor:pointer;text-align:left;transition:background .15s,color .15s,transform .15s;position:relative}\n.nav button:hover{color:var(--tx);background:var(--card2);transform:translateX(3px)}\n.nav button.on{color:var(--pri);background:color-mix(in srgb,var(--pri) 12%,transparent)}\n.nav button.on::before{content:\"\";position:absolute;left:-12px;top:22%;bottom:22%;width:3px;border-radius:9px;background:var(--pri);box-shadow:var(--glow)}\n.nav .bolha{margin-left:auto;background:var(--er);color:#fff;border-radius:99px;font-size:11px;font-weight:800;padding:1px 7px}\n.nav .grupo{font-size:10.5px;text-transform:uppercase;letter-spacing:.12em;color:var(--mu);padding:14px 13px 4px;font-weight:700;opacity:.8}\n.pe{border-top:1px solid var(--borda);padding-top:10px;display:flex;align-items:center;gap:9px}\n.pe .quem{flex:1;min-width:0;font-size:12.5px}.pe .quem b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pe .quem span{color:var(--mu)}\n.avatar{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:800;background:color-mix(in srgb,var(--pri) 20%,var(--card2));color:var(--pri);flex:none;font-size:13px}\n.principal{flex:1;min-width:0;display:flex;flex-direction:column}\n.topo{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:12px;padding:14px 26px;background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--borda)}\n.topo h1{font-size:19px;font-weight:800;letter-spacing:-.01em;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.topo .acoes{display:flex;gap:8px;align-items:center}\n.menu-cel{display:none}\nmain{padding:22px 26px 100px;max-width:1320px;width:100%}\n@media (max-width:900px){\n .side{position:fixed;left:0;top:0;bottom:0;transform:translateX(-105%);transition:transform .25s;box-shadow:var(--sombra)}\n .app.menu-aberto .side{transform:none}.app.menu-aberto::after{content:\"\";position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:25}\n .menu-cel{display:inline-flex}.topo{padding:12px 14px}main{padding:16px 14px 100px}.topo h1{font-size:17px}\n .topo .acoes .btn span{display:none}}\n/* ── blocos ── */\n.card{background:var(--card);border:1px solid var(--borda);border-radius:var(--raio);padding:18px;box-shadow:var(--sombra);position:relative}\n.card.vidro{background:color-mix(in srgb,var(--card) 70%,transparent);backdrop-filter:blur(12px)}\n.card h3{font-size:15.5px;font-weight:750;margin-bottom:10px;display:flex;align-items:center;gap:8px}\n.card .sub{color:var(--mu);font-size:13px;margin:-6px 0 12px}\n.secao{margin:26px 0 12px;display:flex;align-items:center;gap:10px}.secao h2{font-size:16px;font-weight:800;flex:1}\n.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}\n.gauto{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}\n@media (max-width:900px){.g2,.g3{grid-template-columns:1fr}}\n.linha{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.linha>.cr{flex:1 1 160px;min-width:0}\n.esp{flex:1}.mu{color:var(--mu)}.pq{font-size:12.5px}.forte{font-weight:750}.num{font-variant-numeric:tabular-nums}.dir{text-align:right}\n.kpis{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px;margin-bottom:6px}\n.kpi{background:var(--card);border:1px solid var(--borda);border-radius:var(--raio);padding:16px;display:flex;gap:13px;align-items:center;position:relative;overflow:hidden}\n.kpi::after{content:\"\";position:absolute;right:-30px;top:-30px;width:90px;height:90px;border-radius:50%;background:color-mix(in srgb,var(--c,var(--pri)) 10%,transparent)}\n.kpi .bi{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:color-mix(in srgb,var(--c,var(--pri)) 15%,transparent);color:var(--c,var(--pri));flex:none}\n.kpi .r{font-size:11.5px;color:var(--mu);font-weight:700;text-transform:uppercase;letter-spacing:.06em}.kpi .v{font-size:21px;font-weight:800;letter-spacing:-.01em;font-variant-numeric:tabular-nums}\n.selo{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:750;border-radius:99px;padding:3px 10px;background:var(--card3);color:var(--tx2);white-space:nowrap}\n.selo.ok{background:var(--ok-bg);color:var(--ok)}.selo.av{background:var(--av-bg);color:var(--av)}.selo.er{background:var(--er-bg);color:var(--er)}.selo.info{background:var(--info-bg);color:var(--info)}\n.selo.pri{background:color-mix(in srgb,var(--pri) 15%,transparent);color:var(--pri)}\n.selo .pt{width:6px;height:6px;border-radius:50%;background:currentColor}\n.tabela{overflow-x:auto;border:1px solid var(--borda);border-radius:var(--raio);background:var(--card)}\ntable{width:100%;border-collapse:collapse}th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--borda);vertical-align:middle}\nth{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--mu);font-weight:750;background:var(--card2)}\ntr:last-child td{border-bottom:0}tbody tr{transition:background .12s}tbody tr:hover{background:var(--card2)}tr.clica{cursor:pointer}\n.vazio{text-align:center;padding:46px 16px;color:var(--mu)}.vazio .em{font-size:44px;margin-bottom:8px}.vazio b{display:block;color:var(--tx);font-size:15.5px;margin-bottom:4px}\n.chave{position:relative;width:44px;height:25px;flex:none;display:inline-block;margin:0}.chave input{opacity:0;width:0;height:0;position:absolute}\n.chave span{position:absolute;inset:0;background:var(--card3);border:1px solid var(--borda2);border-radius:99px;cursor:pointer;transition:.2s}\n.chave span::before{content:\"\";position:absolute;width:19px;height:19px;left:2px;top:2px;background:#fff;border-radius:50%;transition:.2s}\n.chave input:checked+span{background:var(--pri);border-color:transparent}.chave input:checked+span::before{transform:translateX(19px)}\n.seg{display:inline-flex;background:var(--card2);border:1px solid var(--borda);border-radius:12px;padding:3px;gap:2px;flex-wrap:wrap}\n.seg button{border:0;background:none;padding:7px 13px;border-radius:9px;font-weight:650;color:var(--mu);cursor:pointer;font-size:13px}\n.seg button.on{background:var(--card);color:var(--tx);box-shadow:0 1px 6px rgba(0,0,0,.25)}\n.chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--borda2);border-radius:99px;padding:6px 12px;font-size:13px;font-weight:600;cursor:pointer;background:var(--card2);user-select:none}\n.chip.on{border-color:var(--pri);background:color-mix(in srgb,var(--pri) 14%,transparent);color:var(--pri)}\n.barra-prog{height:8px;border-radius:9px;background:var(--card3);overflow:hidden}.barra-prog i{display:block;height:100%;background:linear-gradient(90deg,var(--pri),color-mix(in srgb,var(--pri) 55%,#fff));border-radius:9px;transition:width .4s}\n.esqueleto{background:linear-gradient(90deg,var(--card2),var(--card3),var(--card2));background-size:200% 100%;animation:brilho 1.2s infinite;border-radius:12px;min-height:16px}\n@keyframes brilho{to{background-position:-200% 0}}\n.girando{width:18px;height:18px;border:2.5px solid color-mix(in srgb,currentColor 25%,transparent);border-top-color:currentColor;border-radius:50%;animation:gira .8s linear infinite;display:inline-block}\n@keyframes gira{to{transform:rotate(360deg)}}\n.pulsa{animation:pulsa 2s infinite}@keyframes pulsa{0%,100%{box-shadow:0 0 0 0 color-mix(in srgb,var(--pri) 45%,transparent)}50%{box-shadow:0 0 0 7px transparent}}\n.aparece{animation:aparece .35s ease both}@keyframes aparece{from{opacity:0;transform:translateY(8px)}}\n/* ── avisos e janelas ── */\n.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--card3);color:var(--tx);border:1px solid var(--borda2);padding:12px 18px;border-radius:14px;font-weight:650;z-index:99;max-width:92vw;box-shadow:var(--sombra);display:flex;gap:9px;align-items:center;animation:aparece .25s}\n.toast::before{content:\"\";width:8px;height:8px;border-radius:50%;background:var(--ok);flex:none}.toast.er::before{background:var(--er)}\n.modal-fundo{position:fixed;inset:0;background:rgba(0,0,0,.62);backdrop-filter:blur(4px);display:flex;align-items:flex-end;justify-content:center;z-index:60;animation:aparece .2s}\n@media (min-width:700px){.modal-fundo{align-items:center;padding:20px}}\n.modal{background:var(--card);border:1px solid var(--borda2);width:100%;max-width:640px;max-height:92vh;overflow:auto;border-radius:22px 22px 0 0;padding:22px;box-shadow:var(--sombra)}\n.modal.larga{max-width:920px}@media (min-width:700px){.modal{border-radius:22px}}\n.modal h3{font-size:18px;font-weight:800;margin-bottom:4px}\n.modal .acoes{display:flex;gap:8px;justify-content:flex-end;margin-top:18px;position:sticky;bottom:-22px;background:var(--card);padding:14px 0 4px;flex-wrap:wrap}\n.login{min-height:100vh;display:grid;place-items:center;padding:20px;position:relative;z-index:1}\n.login .card{width:100%;max-width:410px;padding:28px}\n.login .topo-l{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;margin-bottom:8px}\n.login .topo-l .logo{width:58px;height:58px;border-radius:18px;display:grid;place-items:center;font-size:30px;background:linear-gradient(135deg,var(--pri),color-mix(in srgb,var(--pri) 40%,#000));box-shadow:var(--glow)}\n.login h2{font-size:21px;font-weight:800}\n.alerta{background:var(--er-bg);color:var(--er);border-radius:12px;padding:10px 13px;font-weight:650;margin:10px 0;font-size:13.5px}\n.nota{background:var(--info-bg);color:var(--info);border-radius:12px;padding:10px 13px;font-size:13px;font-weight:600}\n@media print{.side,.topo,.nao-imprime{display:none!important}body::before{display:none}main{padding:0}}\n\n.xadrez{background-color:#e9edf2;background-image:linear-gradient(45deg,#d5dbe3 25%,transparent 25%,transparent 75%,#d5dbe3 75%),linear-gradient(45deg,#d5dbe3 25%,transparent 25%,transparent 75%,#d5dbe3 75%);background-size:18px 18px;background-position:0 0,9px 9px}\n:root:not([data-theme=\"light\"]) .xadrez{background-color:#1b2029;background-image:linear-gradient(45deg,#232a35 25%,transparent 25%,transparent 75%,#232a35 75%),linear-gradient(45deg,#232a35 25%,transparent 25%,transparent 75%,#232a35 75%)}\n.lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}\n.msc{cursor:pointer;padding:0;overflow:hidden;transition:transform .15s,border-color .15s}.msc:hover{transform:translateY(-2px);border-color:var(--pri)}\n.msc .capa{aspect-ratio:1.2;display:grid;place-items:center;font-size:54px}.msc .capa img{width:70%;height:90%;object-fit:contain}\n.msc .rod{padding:12px 14px}.msc .rod b{display:block;font-size:15px}\n.opcoes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}@media (max-width:760px){.opcoes{grid-template-columns:1fr}}\n.op{border:2px solid var(--borda);border-radius:18px;overflow:hidden;background:var(--card);cursor:pointer;transition:.15s;position:relative}\n.op.on{border-color:var(--pri);box-shadow:var(--glow)}.op .im{aspect-ratio:1;display:grid;place-items:center}.op .im img{width:94%;height:94%;object-fit:contain}\n.op .pe{padding:10px 12px;display:flex;align-items:center;gap:8px;font-weight:700}.op .ok{position:absolute;top:10px;right:10px;background:var(--pri);color:#1a1200;border-radius:99px;padding:3px 10px;font-size:12px;font-weight:800}\n.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}\n.arte{border:1px solid var(--borda);border-radius:16px;overflow:hidden;background:var(--card)}\n.arte .im{aspect-ratio:1;display:grid;place-items:center;position:relative}.arte .im img{width:94%;height:94%;object-fit:contain}.arte.cena .im img{width:100%;height:100%;object-fit:cover}\n.arte .im .st{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:6px;text-align:center;font-size:12.5px;color:var(--mu);padding:10px}\n.arte .pe{display:flex;align-items:center;gap:4px;padding:7px 8px;border-top:1px solid var(--borda);font-size:12.5px}.arte .pe span{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:650}\n.ficha{display:grid;grid-template-columns:300px minmax(0,1fr);gap:18px}@media (max-width:900px){.ficha{grid-template-columns:1fr}}\n.rosto{aspect-ratio:1;border-radius:20px;display:grid;place-items:center;border:1px solid var(--borda)}.rosto img{width:92%;height:92%;object-fit:contain}\n.cores{display:flex;gap:8px;flex-wrap:wrap}.cor{display:flex;align-items:center;gap:8px;background:var(--card2);border:1px solid var(--borda);border-radius:12px;padding:6px 10px 6px 6px;font-size:12.5px;cursor:pointer}\n.cor i{width:26px;height:26px;border-radius:8px;border:1px solid rgba(255,255,255,.2)}\n.bordao{background:var(--card2);border-left:3px solid var(--pri);border-radius:10px;padding:9px 12px;margin-bottom:8px;font-style:italic}\n.escolhas{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}\n.esc{border:2px solid var(--borda);border-radius:16px;padding:12px;cursor:pointer;background:var(--card2);text-align:center;transition:.15s}\n.esc.on{border-color:var(--pri);background:color-mix(in srgb,var(--pri) 12%,var(--card2))}.esc .e{font-size:28px}.esc b{display:block;margin-top:4px;font-size:13.5px}\n.chips{display:flex;flex-wrap:wrap;gap:8px}\n.prog{display:flex;gap:12px;align-items:center;padding:14px 16px;border-radius:16px;background:color-mix(in srgb,var(--pri) 10%,var(--card2));border:1px solid color-mix(in srgb,var(--pri) 35%,transparent);margin-bottom:14px}\n.etapas{display:flex;gap:6px;margin-bottom:16px;flex-wrap:wrap}.etapas span{padding:6px 12px;border-radius:99px;background:var(--card2);border:1px solid var(--borda);font-size:12.5px;font-weight:700;color:var(--mu)}\n.etapas span.on{background:color-mix(in srgb,var(--pri) 16%,transparent);border-color:var(--pri);color:var(--pri)}.etapas span.ok{color:var(--ok)}\n</style></head><body>\n<div id=\"app\"></div>\n<script>\nconst API = location.origin + '/webhook/msc-api';\nconst IMG = id => location.origin + '/webhook/msc-img?id=' + id;\nconst PUB = c => location.origin + '/webhook/msc-ver?c=' + c;\n// Funções comuns dos painéis novos (API, avisos, janelas, fotos, ícones, menu lateral). API = endereço do webhook da API.\nconst $ = (s, el = document) => el.querySelector(s);\nconst $$ = (s, el = document) => [...el.querySelectorAll(s)];\nconst esc = s => String(s ?? '').replace(/[&<>\"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '\"': '&quot;', \"'\": '&#39;' }[c]));\nconst brl = v => 'R$ ' + Number(v || 0).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });\nconst brl0 = v => 'R$ ' + Number(v || 0).toLocaleString('pt-BR', { maximumFractionDigits: 0 });\nconst numIn = v => { const s = String(v ?? '').trim(); if (!s) return 0; return s.includes(',') ? Number(s.replace(/\\./g, '').replace(',', '.')) || 0 : Number(s) || 0; };\nconst dataBR = d => d ? new Date(String(d).length === 10 ? d + 'T12:00:00' : d).toLocaleDateString('pt-BR') : '';\nconst horaBR = d => d ? new Date(d).toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }) : '';\nconst guarda = { ler(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, gravar(k, v) { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch (e) {} } };\nconst iniciais = n => String(n || '?').trim().split(/\\s+/).slice(0, 2).map(p => p[0]).join('').toUpperCase();\nfunction quando(iso) { if (!iso) return ''; const s = (Date.now() - new Date(iso)) / 1000; if (s < 60) return 'agora'; if (s < 3600) return Math.floor(s / 60) + ' min'; if (s < 86400) return Math.floor(s / 3600) + ' h'; if (s < 86400 * 7) return Math.floor(s / 86400) + ' d'; return dataBR(iso); }\n\n// ícones (traço, estilo lucide)\nconst ICONES = {\n  inicio: '<rect x=\"3\" y=\"3\" width=\"7\" height=\"9\" rx=\"1.5\"/><rect x=\"14\" y=\"3\" width=\"7\" height=\"5\" rx=\"1.5\"/><rect x=\"14\" y=\"12\" width=\"7\" height=\"9\" rx=\"1.5\"/><rect x=\"3\" y=\"16\" width=\"7\" height=\"5\" rx=\"1.5\"/>',\n  doc: '<path d=\"M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z\"/><path d=\"M14 2v6h6M8 13h8M8 17h5\"/>',\n  caixa: '<path d=\"M21 8 12 3 3 8v8l9 5 9-5z\"/><path d=\"m3 8 9 5 9-5M12 13v8\"/>',\n  pessoas: '<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"/><circle cx=\"9\" cy=\"7\" r=\"4\"/><path d=\"M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75\"/>',\n  config: '<circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z\"/>',\n  link: '<path d=\"M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71\"/><path d=\"M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71\"/>',\n  mais: '<path d=\"M12 5v14M5 12h14\"/>', sair: '<path d=\"M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9\"/>',\n  lua: '<path d=\"M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z\"/>', menu: '<path d=\"M3 6h18M3 12h18M3 18h18\"/>',\n  dinheiro: '<path d=\"M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6\"/>', olho: '<path d=\"M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>',\n  ok: '<path d=\"M20 6 9 17l-5-5\"/>', x: '<path d=\"M18 6 6 18M6 6l12 12\"/>', lapis: '<path d=\"M12 20h9M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4z\"/>',\n  lixo: '<path d=\"M3 6h18M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6M10 11v6M14 11v6M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2\"/>',\n  copiar: '<rect x=\"9\" y=\"9\" width=\"13\" height=\"13\" rx=\"2\"/><path d=\"M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1\"/>',\n  zap: '<path d=\"M13 2 3 14h9l-1 8 10-12h-9z\"/>', estrela: '<path d=\"m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z\"/>',\n  baixar: '<path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3\"/>', whats: '<path d=\"M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z\"/>',\n  calendario: '<rect x=\"3\" y=\"4\" width=\"18\" height=\"18\" rx=\"2\"/><path d=\"M16 2v4M8 2v4M3 10h18\"/>', relogio: '<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 6v6l4 2\"/>',\n  grafico: '<path d=\"M3 3v18h18\"/><path d=\"m19 9-5 5-4-4-3 3\"/>', tesoura: '<circle cx=\"6\" cy=\"6\" r=\"3\"/><circle cx=\"6\" cy=\"18\" r=\"3\"/><path d=\"M20 4 8.12 15.88M14.47 14.48 20 20M8.12 8.12 12 12\"/>',\n  imagem: '<rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"/><circle cx=\"8.5\" cy=\"8.5\" r=\"1.5\"/><path d=\"m21 15-5-5L5 21\"/>', presente: '<path d=\"M20 12v10H4V12M2 7h20v5H2zM12 22V7M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z\"/>',\n  sorriso: '<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01\"/>', varinha: '<path d=\"m15 4 5 5M4 20 15 9M17 2v4M21 6h-4M19 11v2M3 7h2\"/>',\n  busca: '<circle cx=\"11\" cy=\"11\" r=\"8\"/><path d=\"m21 21-4.35-4.35\"/>', alvo: '<circle cx=\"12\" cy=\"12\" r=\"10\"/><circle cx=\"12\" cy=\"12\" r=\"6\"/><circle cx=\"12\" cy=\"12\" r=\"2\"/>',\n  mensagem: '<path d=\"M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z\"/>', tag: '<path d=\"M20.59 13.41 13.42 20.58a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z\"/><path d=\"M7 7h.01\"/>',\n  pix: '<path d=\"m12 2 4 4-4 4-4-4zM12 14l4 4-4 4-4-4zM2 12l4-4 4 4-4 4zM14 12l4-4 4 4-4 4z\"/>', cartao: '<rect x=\"1\" y=\"4\" width=\"22\" height=\"16\" rx=\"2\"/><path d=\"M1 10h22\"/>',\n};\nconst ic = (n, cls = '') => `<svg class=\"i ${cls}\" viewBox=\"0 0 24 24\">${ICONES[n] || ICONES.doc}</svg>`;\n\nasync function api(acao, dados = {}, tentativas = 2) {\n  for (let i = 0; i < tentativas; i++) {\n    try {\n      const r = await fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ acao, token: window.TOKEN || '', ...dados }) });\n      const t = await r.text(); let j;\n      try { j = JSON.parse(t); } catch (e) { throw new Error(r.status >= 500 ? 'O servidor demorou. Tente de novo.' : 'Resposta inválida do servidor.'); }\n      if (j && j.sair && typeof sair === 'function') { sair(true); throw new Error(j.erro); }\n      return j;\n    } catch (e) {\n      if (i === tentativas - 1) return { ok: false, erro: e.message && e.message !== 'Failed to fetch' ? e.message : 'Sem conexão. Tente de novo.' };\n      await new Promise(r => setTimeout(r, 900));\n    }\n  }\n}\nfunction aviso(msg, erro = false) {\n  $$('.toast').forEach(x => x.remove());\n  const t = document.createElement('div'); t.className = 'toast' + (erro ? ' er' : ''); t.textContent = msg;\n  document.body.appendChild(t); setTimeout(() => t.remove(), erro ? 5000 : 2800);\n}\nasync function chama(acao, dados, ok) { const j = await api(acao, dados); if (!j.ok) { aviso(j.erro || 'Algo deu errado.', true); return null; } if (ok) aviso(ok); return j; }\nasync function ocupado(botao, fn) { const o = botao.innerHTML; botao.disabled = true; botao.innerHTML = '<span class=\"girando\"></span>'; try { return await fn(); } finally { botao.disabled = false; botao.innerHTML = o; } }\nfunction modal(html, aoAbrir, larga = false) {\n  const f = document.createElement('div'); f.className = 'modal-fundo';\n  f.innerHTML = `<div class=\"modal${larga ? ' larga' : ''}\" role=\"dialog\">${html}</div>`;\n  f.addEventListener('mousedown', e => { if (e.target === f) f.remove(); });\n  document.body.appendChild(f);\n  const m = f.firstChild; m.fechar = () => f.remove();\n  $$('[data-fechar]', m).forEach(b => b.onclick = m.fechar);\n  if (aoAbrir) aoAbrir(m);\n  return m;\n}\nfunction confirma(msg, sim = 'Sim') { return new Promise(res => { const m = modal(`<h3>${esc(msg)}</h3><div class=\"acoes\"><button class=\"btn\" data-n>Cancelar</button><button class=\"btn pri\" data-s>${esc(sim)}</button></div>`);\n  $('[data-n]', m).onclick = () => { m.fechar(); res(false); }; $('[data-s]', m).onclick = () => { m.fechar(); res(true); }; }); }\nfunction copiar(t, msg = 'Copiado!') { (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => aviso(msg)).catch(() => { const a = document.createElement('textarea'); a.value = t; document.body.appendChild(a); a.select(); document.execCommand('copy'); a.remove(); aviso(msg); }); }\nfunction reduzFoto(arquivo, max = 1400, qual = 0.85, tipo = 'image/jpeg') {\n  return new Promise((res, rej) => {\n    const url = URL.createObjectURL(arquivo); const img = new Image();\n    img.onload = () => { const k = Math.min(1, max / Math.max(img.width, img.height)); const c = document.createElement('canvas');\n      c.width = Math.round(img.width * k); c.height = Math.round(img.height * k); const g = c.getContext('2d');\n      if (tipo === 'image/jpeg') { g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); }\n      g.drawImage(img, 0, 0, c.width, c.height); URL.revokeObjectURL(url); res(c.toDataURL(tipo, qual).split(',')[1]); };\n    img.onerror = () => { URL.revokeObjectURL(url); rej(new Error('Não consegui abrir essa foto (use JPG ou PNG).')); };\n    img.src = url;\n  });\n}\nfunction tema() { const s = guarda.ler('tema'); if (s) document.documentElement.dataset.theme = s; }\nfunction trocaTema() { const n = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light'; document.documentElement.dataset.theme = n; guarda.gravar('tema', n); }\nfunction bipe() { try { const c = new (window.AudioContext || window.webkitAudioContext)(); const o = c.createOscillator(); const g = c.createGain();\n  o.connect(g); g.connect(c.destination); o.frequency.value = 880; g.gain.value = .12; o.start(); setTimeout(() => { o.frequency.value = 1320; }, 140); setTimeout(() => { o.stop(); c.close(); }, 320); } catch (e) {} }\nfunction pixCopiaECola({ chave, nome, cidade, valor, txid }) {\n  const emv = (id, v) => id + String(String(v).length).padStart(2, '0') + v;\n  const ascii = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^A-Za-z0-9 ]/g, '').trim().toUpperCase();\n  let s = emv('00', '01') + emv('26', emv('00', 'br.gov.bcb.pix') + emv('01', chave)) + emv('52', '0000') + emv('53', '986');\n  if (valor > 0) s += emv('54', Number(valor).toFixed(2));\n  s += emv('58', 'BR') + emv('59', ascii(nome).slice(0, 25) || 'LOJA') + emv('60', ascii(cidade).slice(0, 15) || 'BRASIL');\n  s += emv('62', emv('05', String(txid || '***').replace(/[^A-Za-z0-9]/g, '').slice(0, 25) || '***')) + '6304';\n  let crc = 0xFFFF;\n  for (let i = 0; i < s.length; i++) { crc ^= s.charCodeAt(i) << 8; for (let j = 0; j < 8; j++) { crc = (crc & 0x8000) ? ((crc << 1) ^ 0x1021) : (crc << 1); crc &= 0xFFFF; } }\n  return s + crc.toString(16).toUpperCase().padStart(4, '0');\n}\n// monta a casca do painel: barra lateral + topo. abas = [{id, nome, icone, grupo?}]\nfunction casca({ marca, sub, logo, abas, usuario, papel, aoAbrir }) {\n  $('#app').innerHTML = `<div class=\"app\" id=\"casca\"><aside class=\"side\">\n      <div class=\"marca\"><div class=\"logo\">${logo ? `<img src=\"${esc(logo)}\" alt=\"\">` : esc(marca.slice(0, 1))}</div><div style=\"min-width:0\"><div class=\"nm\">${esc(marca)}</div><div class=\"sb\">${esc(sub || '')}</div></div></div>\n      <nav class=\"nav\">${abas.map(a => (a.grupo ? `<div class=\"grupo\">${esc(a.grupo)}</div>` : '') + `<button data-aba=\"${a.id}\">${ic(a.icone)}<span>${esc(a.nome)}</span><span class=\"bolha\" hidden></span></button>`).join('')}</nav>\n      <div class=\"pe\"><div class=\"avatar\">${esc(iniciais(usuario))}</div><div class=\"quem\"><b>${esc(usuario)}</b><span>${esc(papel)}</span></div>\n        <button class=\"btn fant ic\" title=\"Tema claro/escuro\" onclick=\"trocaTema()\">${ic('lua')}</button><button class=\"btn fant ic\" title=\"Sair\" onclick=\"sair()\">${ic('sair')}</button></div>\n    </aside><div class=\"principal\"><header class=\"topo\"><button class=\"btn fant ic menu-cel\" id=\"abre-menu\">${ic('menu')}</button><h1 id=\"titulo\"></h1><div class=\"acoes\" id=\"acoes-topo\"></div></header><main id=\"tela\"></main></div></div>`;\n  $('#abre-menu').onclick = () => $('#casca').classList.toggle('menu-aberto');\n  $('#casca').addEventListener('click', e => { if (e.target.id === 'casca') $('#casca').classList.remove('menu-aberto'); });\n  $$('[data-aba]').forEach(b => b.onclick = () => { $('#casca').classList.remove('menu-aberto'); aoAbrir(b.dataset.aba); });\n}\nfunction marcaAba(id, titulo, acoesHtml = '') {\n  $$('[data-aba]').forEach(b => b.classList.toggle('on', b.dataset.aba === id));\n  $('#titulo').textContent = titulo; $('#acoes-topo').innerHTML = acoesHtml; location.hash = id; window.scrollTo(0, 0);\n}\nfunction bolha(aba, n) { const b = $(`[data-aba=\"${aba}\"] .bolha`); if (b) { b.hidden = !n; b.textContent = n; } }\nfunction telaEntrar({ titulo, emoji, campos, rodape, aoEntrar, erro }) {\n  $('#app').innerHTML = `<div class=\"login\"><div class=\"card aparece\"><div class=\"topo-l\"><div class=\"logo\">${emoji}</div><h2>${esc(titulo)}</h2></div>\n    ${erro ? `<div class=\"alerta\">${esc(erro)}</div>` : ''}${campos}<button class=\"btn pri gr bl\" style=\"margin-top:18px\" id=\"entrar\">Entrar</button>\n    <p class=\"mu pq\" style=\"margin-top:14px;text-align:center\">${rodape || ''}</p></div></div>`;\n  const ir = () => ocupado($('#entrar'), aoEntrar);\n  $('#entrar').onclick = ir; $$('.login input').forEach(i => i.onkeydown = e => { if (e.key === 'Enter') ir(); });\n}\n\ntema();\nconst TIPOS = [['animal', '🐻', 'Animal'], ['pessoa', '🧑‍🍳', 'Pessoa'], ['comida', '🍩', 'Comida'], ['objeto', '📦', 'Objeto'], ['criatura', '🐉', 'Criatura'], ['robo', '🤖', 'Robô']];\nconst ESTILOS = [['3d', '🧸', '3D fofo'], ['cartoon', '🖍️', 'Desenho'], ['anime', '🌸', 'Anime'], ['pelucia', '🧶', 'Pelúcia'], ['vetor', '🔷', 'Vetor (logo)'], ['aquarela', '🎨', 'Aquarela']];\nconst ST = { rascunho: ['📝 Rascunho', ''], pensando: ['🤖 Criando a ficha', 'info'], desenhando: ['🎨 Desenhando', 'av'], pronto: ['✅ Pronto', 'ok'], erro: ['⚠️ Erro', 'er'] };\nlet EU = null, TIMER = null;\nconst params = new URLSearchParams(location.search);\nwindow.TOKEN = guarda.ler('msc_token');\nfunction sair(s) { if (!s) api('sair'); guarda.gravar('msc_token', null); window.TOKEN = ''; clearInterval(TIMER); entrar(); }\nfunction entrar(msg) {\n  telaEntrar({ titulo: 'Mascote da empresa', emoji: '🐻', erro: msg,\n    campos: `<label>Código da conta</label><input id=\"ct\" value=\"${esc(params.get('c') || guarda.ler('msc_conta') || '')}\" autocapitalize=\"off\">\n      <label>Usuário</label><input id=\"lg\" value=\"dono\" autocapitalize=\"off\"><label>Senha</label><input id=\"sn\" type=\"password\">`,\n    rodape: `Ainda não tem conta? <a href=\"${location.origin}/webhook/msc-criar\">Crie grátis</a>`,\n    aoEntrar: async () => { const j = await api('login', { conta: $('#ct').value.trim(), login: $('#lg').value.trim(), senha: $('#sn').value });\n      if (!j.ok) return aviso(j.erro, true); window.TOKEN = j.token; guarda.gravar('msc_token', j.token); guarda.gravar('msc_conta', $('#ct').value.trim().toLowerCase()); iniciar(); } });\n}\nasync function iniciar() {\n  if (!window.TOKEN) return entrar();\n  const j = await api('eu'); if (!j.ok) return entrar(j.sair ? '' : j.erro);\n  EU = j; document.documentElement.style.setProperty('--pri', j.conta.cor || '#F59E0B');\n  casca({ marca: j.conta.nome, sub: 'Mascote', abas: [{ id: 'lista', nome: 'Meus mascotes', icone: 'sorriso' }, { id: 'novo', nome: 'Criar mascote', icone: 'varinha' },\n    { id: 'config', nome: 'Minha empresa', icone: 'config', grupo: 'Ajustes' }], usuario: j.usuario.nome, papel: 'Dono', aoAbrir: abrir });\n  const h = location.hash.slice(1).split(':');\n  abrir(h[0] === 'm' && h[1] ? 'm' : (['lista', 'novo', 'config'].includes(h[0]) ? h[0] : 'lista'), h[1]);\n}\nfunction abrir(aba, arg) { clearInterval(TIMER); ({ lista: telaLista, novo: () => telaNovo(), config: telaConfig, m: () => telaMascote(arg) })[aba](); }\nconst nomeDe = m => (m.ficha && m.ficha.nome) || m.nome_sugerido || 'Mascote';\n\nasync function telaLista() {\n  marcaAba('lista', 'Meus mascotes', `<button class=\"btn pri\" onclick=\"abrir('novo')\">${ic('varinha')}<span>Criar mascote</span></button>`);\n  $('#tela').innerHTML = '<div class=\"lista\">' + '<div class=\"card esqueleto\" style=\"height:250px\"></div>'.repeat(3) + '</div>';\n  const j = await chama('mascotes'); if (!j) return;\n  if (!j.mascotes.length) { $('#tela').innerHTML = `<div class=\"card vazio aparece\"><div class=\"em\">🐻</div><b>Nenhum mascote ainda</b>Conte a ideia e a IA cria o personagem completo.<br><br>\n    <button class=\"btn pri gr\" onclick=\"abrir('novo')\">${ic('varinha')} Criar o primeiro</button></div>`; return; }\n  $('#tela').innerHTML = `<div class=\"lista aparece\">${j.mascotes.map(m => `<div class=\"card msc\" onclick=\"abrir('m','${m.codigo}')\">\n    <div class=\"capa xadrez\">${m.principal ? `<img src=\"${IMG(m.principal)}\" alt=\"\">` : (['pensando', 'desenhando'].includes(m.status) ? '<span class=\"girando\" style=\"width:34px;height:34px\"></span>' : '🐻')}</div>\n    <div class=\"rod\"><b>${esc(m.nome)}</b><div class=\"linha\" style=\"margin-top:6px\"><span class=\"selo ${ST[m.status][1]}\">${ST[m.status][0]}</span><span class=\"mu pq\">${m.prontas} imagens</span></div></div></div>`).join('')}</div>`;\n}\n\nfunction telaNovo(M) {\n  marcaAba(M ? 'lista' : 'novo', M ? 'Recriar mascote' : 'Criar mascote');\n  const D = M ? { codigo: M.codigo, tipo: M.tipo, ideia: M.ideia, personalidade: M.personalidade, cores: M.cores, nome: M.nome_sugerido, estilo: M.estilo } : { tipo: 'animal', estilo: '3d', ideia: '', personalidade: '', cores: '', nome: '' };\n  const desenha = () => {\n    $('#tela').innerHTML = `<div class=\"aparece\" style=\"max-width:860px\">\n      <div class=\"card\"><h3>1. O que ele é?</h3><div class=\"escolhas\">${TIPOS.map(t => `<div class=\"esc${t[0] === D.tipo ? ' on' : ''}\" data-tp=\"${t[0]}\"><div class=\"e\">${t[1]}</div><b>${t[2]}</b></div>`).join('')}</div>\n        <label>A ideia em uma frase</label><textarea id=\"n-ideia\" maxlength=\"600\" placeholder=\"ex.: um urso padeiro gordinho e simpático, sempre com farinha no nariz\">${esc(D.ideia)}</textarea>\n        <div class=\"g2\"><div><label>Personalidade (opcional)</label><input id=\"n-pers\" maxlength=\"200\" value=\"${esc(D.personalidade)}\" placeholder=\"ex.: brincalhão, acolhedor\"></div>\n          <div><label>Cores (opcional)</label><input id=\"n-cores\" maxlength=\"120\" value=\"${esc(D.cores)}\" placeholder=\"ex.: laranja e marrom, como a logo\"></div></div>\n        <label>Nome (opcional — se deixar vazio a IA sugere)</label><input id=\"n-nome\" maxlength=\"40\" value=\"${esc(D.nome)}\"></div>\n      <div class=\"card\" style=\"margin-top:14px\"><h3>2. Estilo do desenho</h3><div class=\"escolhas\">${ESTILOS.map(e => `<div class=\"esc${e[0] === D.estilo ? ' on' : ''}\" data-es=\"${e[0]}\"><div class=\"e\">${e[1]}</div><b>${e[2]}</b></div>`).join('')}</div></div>\n      <div class=\"linha\" style=\"justify-content:flex-end;margin-top:18px\">${M ? '<label class=\"linha\" style=\"margin:0\"><label class=\"chave\"><input type=\"checkbox\" id=\"n-nova\" checked><span></span></label> outras 3 opções</label>' : ''}\n        <button class=\"btn pri gr\" id=\"n-ok\">${ic('varinha')} Criar com IA</button></div>\n      <p class=\"mu pq\" style=\"text-align:right;margin-top:8px\">A ficha sai em ~30 s. As 3 opções de desenho saem 1 a cada 2 minutos.</p></div>`;\n    const ler = () => { D.ideia = $('#n-ideia').value; D.personalidade = $('#n-pers').value; D.cores = $('#n-cores').value; D.nome = $('#n-nome').value; };\n    $$('[data-tp]').forEach(x => x.onclick = () => { ler(); D.tipo = x.dataset.tp; desenha(); });\n    $$('[data-es]').forEach(x => x.onclick = () => { ler(); D.estilo = x.dataset.es; desenha(); });\n    $('#n-ok').onclick = () => ocupado($('#n-ok'), async () => { ler();\n      const j = await chama('criar', { ...D, nova_semente: M ? $('#n-nova').checked : false }); if (j) { aviso('A IA está criando o mascote…'); abrir('m', j.codigo); } });\n  };\n  desenha();\n}\n\nasync function telaMascote(cod) {\n  location.hash = 'm:' + cod;\n  const j = await chama('mascote_ver', { codigo: cod }); if (!j) return abrir('lista');\n  const M = j.mascote, F = M.ficha || {}, artes = M.artes, ops = artes.filter(a => a.tipo === 'opcao'), poses = artes.filter(a => a.tipo === 'pose'), cenas = artes.filter(a => a.tipo === 'cena');\n  marcaAba('lista', nomeDe(M), M.principal ? `<button class=\"btn\" onclick=\"copiar('${PUB(cod)}','Link copiado!')\">${ic('link')}<span>Página do mascote</span></button>` : '');\n  const etapa = !M.ficha ? 1 : !M.principal ? 2 : 3;\n  let h = `<div class=\"etapas\"><span class=\"${etapa === 1 ? 'on' : 'ok'}\">1 · Ficha</span><span class=\"${etapa === 2 ? 'on' : etapa > 2 ? 'ok' : ''}\">2 · Escolher o rosto</span><span class=\"${etapa === 3 ? 'on' : ''}\">3 · Poses e artes</span></div>`;\n  if (M.status === 'pensando') h += `<div class=\"prog\"><span class=\"girando\"></span><div class=\"esp\"><b>A IA está criando o mascote…</b><div class=\"mu pq\">Nome, personalidade, história, cores e aparência. Leva uns 30 segundos.</div></div></div>`;\n  if (M.status === 'erro' && M.erro) h += `<div class=\"alerta\">${esc(M.erro)} <button class=\"btn\" style=\"margin-left:8px\" onclick=\"telaNovoDe('${cod}')\">Tentar de novo</button></div>`;\n  if (M.fila) h += `<div class=\"prog\"><span class=\"girando\"></span><div class=\"esp\"><b>Desenhando ${M.fila} imagem(ns)…</b><div class=\"mu pq\">Sai 1 a cada 2 minutos. Pode fechar a página.</div></div></div>`;\n  if (M.ficha) {\n    h += `<div class=\"ficha\"><div><div class=\"rosto xadrez\">${M.principal ? `<img src=\"${IMG(M.principal)}\">` : '<span class=\"mu\">escolha abaixo ⬇️</span>'}</div>\n      <div class=\"cores\" style=\"margin-top:12px\">${(F.cores || []).map(c => `<div class=\"cor\" onclick=\"copiar('${c.hex}','Cor ${c.hex} copiada')\"><i style=\"background:${c.hex}\"></i><span><b>${esc(c.nome)}</b><br><span class=\"mu\">${c.hex}</span></span></div>`).join('')}</div></div>\n      <div class=\"card\"><h3 style=\"font-size:22px\">${esc(F.nome)} <span class=\"selo pri\">${esc(F.especie || '')}</span></h3>\n        <p style=\"font-size:16px;font-weight:700;color:var(--pri);margin-bottom:10px\">“${esc(F.slogan || '')}”</p>\n        <p><b>Personalidade:</b> ${esc(F.personalidade || '')}</p><p style=\"margin-top:8px\">${esc(F.historia || '')}</p>\n        <p style=\"margin-top:8px\"><b>Como ele fala:</b> ${esc(F.voz || '')}</p>\n        <div class=\"secao\" style=\"margin-top:14px\"><h2 style=\"font-size:14px\">💬 Bordões</h2></div>${(F.bordoes || []).map(b => `<div class=\"bordao\">${esc(b)}</div>`).join('')}\n        <div class=\"g2\" style=\"margin-top:10px\"><div><b>💡 Ideias de posts</b><ul style=\"margin:6px 0 0 18px\">${(F.ideias_posts || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>\n          <div><b>⚠️ Cuidados</b><ul style=\"margin:6px 0 0 18px\">${(F.nao_fazer || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul></div></div>\n        <div class=\"linha\" style=\"margin-top:14px\"><button class=\"btn\" id=\"b-ficha\">${ic('lapis')} Editar nome e bordões</button><button class=\"btn fant\" onclick=\"telaNovoDe('${cod}')\">${ic('varinha')} Recriar do zero</button></div></div></div>`;\n  }\n  if (ops.length) {\n    h += `<div class=\"secao\"><h2>🎨 ${M.principal ? 'Opções (a escolhida é o rosto oficial)' : 'Escolha a sua preferida'}</h2></div><div class=\"opcoes\">${ops.map(a => `<div class=\"op${M.principal && a.imagem === M.principal ? ' on' : ''}\" data-op=\"${a.id}\" data-ok=\"${a.status === 'pronta' ? 1 : 0}\">\n      ${M.principal && a.imagem === M.principal ? '<span class=\"ok\">✓ escolhida</span>' : ''}<div class=\"im xadrez\">${a.status === 'pronta' ? `<img src=\"${IMG(a.imagem)}\">` : `<div class=\"mu pq\" style=\"text-align:center\">${a.status === 'gerando' ? '<span class=\"girando\"></span><br>na fila' : '⚠️ ' + esc(a.erro)}</div>`}</div>\n      <div class=\"pe\">${esc(a.nome)}<span class=\"esp\"></span>${a.status === 'pronta' ? '<span class=\"mu pq\">tocar para escolher</span>' : ''}</div></div>`).join('')}</div>`;\n  }\n  if (M.principal) {\n    h += `<div class=\"secao\"><h2>🖼️ Poses sem fundo <span class=\"selo\">${poses.length}</span></h2><button class=\"btn pri\" id=\"b-artes\">${ic('mais')} Pedir poses e artes</button></div>`;\n    h += poses.length ? `<div class=\"grade\">${poses.map(cartao).join('')}</div>` : `<div class=\"card vazio\"><div class=\"em\">🖼️</div><b>Nenhuma pose ainda</b>Peça as 10 poses padrão ou escreva as suas.</div>`;\n    if (cenas.length) h += `<div class=\"secao\"><h2>📸 Artes com fundo <span class=\"selo\">${cenas.length}</span></h2></div><div class=\"grade\">${cenas.map(cartao).join('')}</div>`;\n  }\n  $('#tela').innerHTML = `<div class=\"aparece\">${h}</div>`;\n  $$('[data-op]').forEach(x => x.onclick = async () => { if (x.dataset.ok !== '1') return; if (await chama('escolher', { arte: +x.dataset.op }, 'Esse é o rosto oficial!')) telaMascote(cod); });\n  if ($('#b-artes')) $('#b-artes').onclick = () => pedirArtes(cod);\n  if ($('#b-ficha')) $('#b-ficha').onclick = () => editaFicha(cod, F, M.publico);\n  $$('[data-rf]').forEach(b => b.onclick = () => refazer(cod, artes.find(a => a.id === +b.dataset.rf)));\n  $$('[data-rm]').forEach(b => b.onclick = async () => { if (await confirma('Apagar esta imagem?', 'Apagar') && await chama('arte_excluir', { arte: +b.dataset.rm })) telaMascote(cod); });\n  if (['pensando', 'desenhando'].includes(M.status) || M.fila) {\n    const assin = JSON.stringify([M.status, M.fila, artes.map(a => a.status)]);\n    TIMER = setInterval(async () => { const k = await api('mascote_ver', { codigo: cod }); if (k.ok && JSON.stringify([k.mascote.status, k.mascote.fila, k.mascote.artes.map(a => a.status)]) !== assin) { clearInterval(TIMER); telaMascote(cod); } }, 8000);\n  }\n}\nfunction cartao(a) {\n  return `<div class=\"arte ${a.tipo}\"><div class=\"im ${a.tipo === 'pose' ? 'xadrez' : ''}\">${a.status === 'pronta' ? `<a href=\"${IMG(a.imagem)}\" target=\"_blank\" download><img src=\"${IMG(a.imagem)}\" loading=\"lazy\" alt=\"${esc(a.nome)}\"></a>` :\n    `<div class=\"st\">${a.status === 'gerando' ? '<span class=\"girando\"></span>na fila' : '⚠️ ' + esc(a.erro)}</div>`}</div>\n    <div class=\"pe\"><span title=\"${esc(a.nome)}\">${esc(a.nome)}</span>${a.status === 'pronta' ? `<a class=\"btn fant ic\" title=\"Baixar\" href=\"${IMG(a.imagem)}\" download>${ic('baixar')}</a>` : ''}\n      <button class=\"btn fant ic\" title=\"Refazer\" data-rf=\"${a.id}\" ${a.status === 'gerando' ? 'disabled' : ''}>${ic('varinha')}</button><button class=\"btn fant ic\" title=\"Apagar\" data-rm=\"${a.id}\">${ic('lixo')}</button></div></div>`;\n}\nasync function telaNovoDe(cod) { const j = await chama('mascote_ver', { codigo: cod }); if (j) telaNovo(j.mascote); }\nfunction pedirArtes(cod) {\n  const sel = new Set(EU.poses.map((_, i) => 'p' + i)), selC = new Set();\n  const m = modal(`<h3>${ic('imagem')} Poses e artes</h3><p class=\"mu\">Saem 1 a cada 2 minutos, todas com o mesmo personagem.</p>\n    <b style=\"display:block;margin-top:12px\">Poses sem fundo (PNG transparente)</b><div class=\"chips\" style=\"margin-top:8px\">${EU.poses.map((p, i) => `<span class=\"chip on\" data-p=\"p${i}\">${esc(p.nome)}</span>`).join('')}</div>\n    <b style=\"display:block;margin-top:14px\">Artes com fundo</b><div class=\"chips\" style=\"margin-top:8px\">${EU.cenas.map((c, i) => `<span class=\"chip\" data-c=\"c${i}\">${esc(c.nome)}</span>`).join('')}</div>\n    <label style=\"margin-top:14px\">Pose do seu jeito (opcional, uma por linha)</label><textarea id=\"a-extra\" placeholder=\"ex.: segurando uma xícara de café&#10;de óculos escuros na praia\"></textarea>\n    <div class=\"acoes\"><button class=\"btn\" data-fechar>Cancelar</button><button class=\"btn pri\" id=\"a-ok\">${ic('varinha')} Pedir</button></div>`);\n  $$('[data-p]', m).forEach(x => x.onclick = () => { x.classList.toggle('on'); sel.has(x.dataset.p) ? sel.delete(x.dataset.p) : sel.add(x.dataset.p); });\n  $$('[data-c]', m).forEach(x => x.onclick = () => { x.classList.toggle('on'); selC.has(x.dataset.c) ? selC.delete(x.dataset.c) : selC.add(x.dataset.c); });\n  $('#a-ok', m).onclick = () => ocupado($('#a-ok', m), async () => {\n    const poses = EU.poses.filter((_, i) => sel.has('p' + i)).concat($('#a-extra', m).value.split('\\n').map(s => s.trim()).filter(Boolean).map(s => ({ nome: s.slice(0, 60), pedido: s })));\n    const cenas = EU.cenas.filter((_, i) => selC.has('c' + i));\n    if (await chama('gerar_artes', { codigo: cod, poses, cenas }, 'Na fila! Sai 1 a cada 2 minutos.')) { m.fechar(); telaMascote(cod); } });\n}\nfunction refazer(cod, a) {\n  const m = modal(`<h3>${ic('varinha')} Refazer “${esc(a.nome)}”</h3><label>O que ele está fazendo (português ou inglês)</label><textarea id=\"r-p\" maxlength=\"300\">${esc(a.pedido)}</textarea>\n    <div class=\"acoes\"><button class=\"btn\" data-fechar>Cancelar</button><button class=\"btn pri\" id=\"r-ok\">Refazer</button></div>`);\n  $('#r-ok', m).onclick = () => ocupado($('#r-ok', m), async () => { if (await chama('refazer_arte', { arte: a.id, pedido: $('#r-p', m).value }, 'Na fila!')) { m.fechar(); telaMascote(cod); } });\n}\nfunction editaFicha(cod, F, publico) {\n  const m = modal(`<h3>${ic('lapis')} Ficha do mascote</h3><label>Nome</label><input id=\"f-n\" maxlength=\"40\" value=\"${esc(F.nome)}\">\n    <label>Personalidade</label><input id=\"f-p\" maxlength=\"400\" value=\"${esc(F.personalidade)}\"><label>História</label><textarea id=\"f-h\" maxlength=\"1200\">${esc(F.historia)}</textarea>\n    <label>Bordões (um por linha)</label><textarea id=\"f-b\">${esc((F.bordoes || []).join('\\n'))}</textarea>\n    <div class=\"linha\" style=\"margin-top:12px\"><label class=\"chave\"><input type=\"checkbox\" id=\"f-pub\" ${publico ? 'checked' : ''}><span></span></label> Página pública do mascote ligada</div>\n    <div class=\"acoes\"><button class=\"btn\" data-fechar>Cancelar</button><button class=\"btn pri\" id=\"f-ok\">Salvar</button></div>`);\n  $('#f-ok', m).onclick = () => ocupado($('#f-ok', m), async () => { if (await chama('ficha_salvar', { codigo: cod, nome: $('#f-n', m).value, personalidade: $('#f-p', m).value, historia: $('#f-h', m).value,\n    bordoes: $('#f-b', m).value.split('\\n'), publico: $('#f-pub', m).checked }, 'Salvo!')) { m.fechar(); telaMascote(cod); } });\n}\nfunction telaConfig() {\n  marcaAba('config', 'Minha empresa'); const C = EU.conta;\n  $('#tela').innerHTML = `<div class=\"card aparece\" style=\"max-width:620px\"><label style=\"margin-top:0\">Nome da empresa</label><input id=\"c-nome\" value=\"${esc(C.nome)}\" maxlength=\"60\">\n    <label>Ramo</label><input id=\"c-ramo\" value=\"${esc(C.ramo)}\" maxlength=\"80\"><label>Quem são os clientes</label><input id=\"c-pub\" value=\"${esc(C.publico_alvo)}\" maxlength=\"200\">\n    <div class=\"g2\"><div><label>WhatsApp</label><input id=\"c-zap\" value=\"${esc(C.whatsapp)}\" inputmode=\"tel\"></div><div><label>Instagram</label><input id=\"c-ig\" value=\"${esc(C.instagram)}\" placeholder=\"@sualoja\"></div></div>\n    <label>Cor do painel</label><input id=\"c-cor\" type=\"color\" value=\"${esc(C.cor)}\" style=\"height:46px\"><p class=\"mu pq\" style=\"margin-top:10px\">Código da conta: <b>${esc(C.slug)}</b></p>\n    <div class=\"linha\" style=\"justify-content:flex-end;margin-top:16px\"><button class=\"btn pri\" id=\"c-ok\">Salvar</button></div></div>`;\n  $('#c-ok').onclick = () => ocupado($('#c-ok'), async () => { if (await chama('config_salvar', { nome: $('#c-nome').value, ramo: $('#c-ramo').value, publico: $('#c-pub').value,\n    whatsapp: $('#c-zap').value, instagram: $('#c-ig').value, cor: $('#c-cor').value }, 'Salvo!')) iniciar(); });\n}\niniciar();\n</script></body></html>\n",
+    "options": {
+     "responseHeaders": {
+      "entries": [
+       {
+        "name": "Content-Type",
+        "value": "text/html; charset=UTF-8"
+       },
+       {
+        "name": "Cache-Control",
+        "value": "no-store"
+       },
+       {
+        "name": "Access-Control-Allow-Origin",
+        "value": "*"
+       }
+      ]
+     }
+    }
+   },
+   "id": "ef24ce4e-9d02-57b0-9539-579ef02a9921",
+   "name": "📤 Painel",
+   "type": "n8n-nodes-base.respondToWebhook",
+   "typeVersion": 1.1,
+   "position": [
+    -180,
+    -340
+   ]
+  },
+  {
+   "parameters": {
+    "path": "msc-ver",
+    "responseMode": "responseNode",
+    "options": {}
+   },
+   "id": "a1bbfb63-9790-5ee5-8676-f8d9513b1018",
+   "name": "🔔 Página do mascote",
+   "type": "n8n-nodes-base.webhook",
+   "typeVersion": 2,
+   "position": [
+    -420,
+    -120
+   ],
+   "webhookId": "f8a2eb64-e9d5-5345-bfb0-679147f7c059"
+  },
+  {
+   "parameters": {
+    "respondWith": "text",
+    "responseBody": "<!DOCTYPE html><html lang=\"pt-BR\"><head><meta charset=\"UTF-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1,viewport-fit=cover\">\n<title>Mascote · Kit de marca</title><meta name=\"theme-color\" content=\"#050507\">\n<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\"><link href=\"https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap\" rel=\"stylesheet\">\n<style>/* Visual dos painéis novos (estilo Hermes Call: escuro, verde-esmeralda, vidro, cantos grandes). #F59E0B = cor da marca. */\n:root{color-scheme:dark;--bg:#050507;--bg2:#0b0b0f;--card:#0e0f13;--card2:#15161c;--card3:#1c1e26;--tx:#f2f3f5;--tx2:#c3c6cf;--mu:#8b8f9c;\n--borda:rgba(255,255,255,.08);--borda2:rgba(255,255,255,.14);--pri:#F59E0B;--pri-tx:#fff;--ok:#34d399;--ok-bg:rgba(52,211,153,.12);--av:#fbbf24;--av-bg:rgba(251,191,36,.12);\n--er:#f87171;--er-bg:rgba(248,113,113,.12);--info:#60a5fa;--info-bg:rgba(96,165,250,.12);--raio:18px;--sombra:0 10px 40px -12px rgba(0,0,0,.6);\n--glow:0 0 24px -6px color-mix(in srgb,var(--pri) 55%,transparent);--fonte:\"Plus Jakarta Sans\",Inter,system-ui,-apple-system,\"Segoe UI\",Roboto,sans-serif}\n:root[data-theme=\"light\"]{color-scheme:light;--bg:#f4f5f7;--bg2:#eceef2;--card:#fff;--card2:#f7f8fa;--card3:#eef0f4;--tx:#0f1115;--tx2:#3b404b;--mu:#6b7180;\n--borda:rgba(15,17,21,.08);--borda2:rgba(15,17,21,.16);--ok:#059669;--ok-bg:#d1fae5;--av:#b45309;--av-bg:#fef3c7;--er:#dc2626;--er-bg:#fee2e2;--info:#2563eb;--info-bg:#dbeafe;\n--sombra:0 6px 24px -10px rgba(15,17,21,.18)}\n*{box-sizing:border-box;margin:0;padding:0}[hidden]{display:none!important}\nhtml{-webkit-text-size-adjust:100%}\nbody{font-family:var(--fonte);background:var(--bg);color:var(--tx);line-height:1.5;font-size:14.5px;-webkit-font-smoothing:antialiased;min-height:100vh}\nbody::before{content:\"\";position:fixed;inset:-20% -10% auto auto;width:60vw;height:60vw;background:radial-gradient(closest-side,color-mix(in srgb,var(--pri) 16%,transparent),transparent);pointer-events:none;z-index:0}\na{color:var(--pri);text-decoration:none}a:hover{text-decoration:underline}\nbutton,input,select,textarea{font:inherit;color:inherit}\n::-webkit-scrollbar{width:7px;height:7px}::-webkit-scrollbar-thumb{background:color-mix(in srgb,var(--mu) 35%,transparent);border-radius:9px}::-webkit-scrollbar-thumb:hover{background:var(--pri)}\nsvg.i{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}\n/* ── botões e campos ── */\n.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--borda2);background:var(--card2);border-radius:12px;padding:9px 15px;cursor:pointer;font-weight:650;min-height:40px;color:var(--tx);transition:transform .15s,background .15s,box-shadow .2s,border-color .15s;white-space:nowrap;text-decoration:none!important}\n.btn:hover{background:var(--card3);border-color:color-mix(in srgb,var(--pri) 40%,var(--borda2))}.btn:active{transform:scale(.97)}.btn:disabled{opacity:.45;cursor:default;transform:none}\n.btn.pri{background:linear-gradient(180deg,color-mix(in srgb,var(--pri) 92%,#fff),var(--pri));border-color:transparent;color:var(--pri-tx);box-shadow:var(--glow)}\n.btn.pri:hover{filter:brightness(1.08)}.btn.ok{background:var(--ok);border-color:transparent;color:#04130d}.btn.er{color:var(--er)}.btn.er:hover{background:var(--er-bg)}\n.btn.fant{background:transparent;border-color:transparent}.btn.fant:hover{background:var(--card2)}\n.btn.pq{padding:6px 11px;min-height:32px;font-size:13px;border-radius:10px}.btn.gr{min-height:48px;padding:12px 22px;font-size:15.5px;border-radius:14px}.btn.bl{width:100%}\n.btn.ic{padding:0;width:38px;min-height:38px}\ninput,select,textarea{width:100%;border:1px solid var(--borda2);background:var(--card2);border-radius:12px;padding:10px 13px;min-height:42px;transition:border-color .15s,box-shadow .15s}\ntextarea{min-height:92px;resize:vertical;line-height:1.5}\ninput:focus,select:focus,textarea:focus{outline:none;border-color:var(--pri);box-shadow:0 0 0 3px color-mix(in srgb,var(--pri) 22%,transparent)}\ninput[type=color]{padding:3px;width:52px;min-height:42px;cursor:pointer}input[type=checkbox]{width:auto;min-height:0;accent-color:var(--pri)}\nlabel{display:block;font-size:12.5px;font-weight:650;color:var(--tx2);margin:12px 0 5px;letter-spacing:.01em}\n.dica{font-size:12.5px;color:var(--mu);margin-top:4px}\n/* ── estrutura (barra lateral) ── */\n.app{display:flex;min-height:100vh;position:relative;z-index:1}\n.side{width:248px;flex:none;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;gap:4px;padding:16px 12px;border-right:1px solid var(--borda);background:color-mix(in srgb,var(--bg2) 82%,transparent);backdrop-filter:blur(14px);z-index:30}\n.marca{display:flex;align-items:center;gap:11px;padding:4px 8px 18px}\n.marca .logo{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;font-size:22px;background:linear-gradient(135deg,var(--pri),color-mix(in srgb,var(--pri) 45%,#000));box-shadow:var(--glow);overflow:hidden;flex:none;color:#fff}\n.marca .logo img{width:100%;height:100%;object-fit:cover}\n.marca .nm{font-weight:800;font-size:16px;line-height:1.15;background:linear-gradient(90deg,var(--tx),color-mix(in srgb,var(--pri) 70%,var(--tx)));-webkit-background-clip:text;background-clip:text;color:transparent;overflow:hidden;text-overflow:ellipsis}\n.marca .sb{font-size:11.5px;color:var(--mu);font-weight:600}\n.nav{display:flex;flex-direction:column;gap:3px;overflow-y:auto;min-height:0;flex:1}\n.nav button{display:flex;align-items:center;gap:11px;border:0;background:none;border-radius:14px;padding:10px 13px;font-weight:600;color:var(--mu);cursor:pointer;text-align:left;transition:background .15s,color .15s,transform .15s;position:relative}\n.nav button:hover{color:var(--tx);background:var(--card2);transform:translateX(3px)}\n.nav button.on{color:var(--pri);background:color-mix(in srgb,var(--pri) 12%,transparent)}\n.nav button.on::before{content:\"\";position:absolute;left:-12px;top:22%;bottom:22%;width:3px;border-radius:9px;background:var(--pri);box-shadow:var(--glow)}\n.nav .bolha{margin-left:auto;background:var(--er);color:#fff;border-radius:99px;font-size:11px;font-weight:800;padding:1px 7px}\n.nav .grupo{font-size:10.5px;text-transform:uppercase;letter-spacing:.12em;color:var(--mu);padding:14px 13px 4px;font-weight:700;opacity:.8}\n.pe{border-top:1px solid var(--borda);padding-top:10px;display:flex;align-items:center;gap:9px}\n.pe .quem{flex:1;min-width:0;font-size:12.5px}.pe .quem b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pe .quem span{color:var(--mu)}\n.avatar{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:800;background:color-mix(in srgb,var(--pri) 20%,var(--card2));color:var(--pri);flex:none;font-size:13px}\n.principal{flex:1;min-width:0;display:flex;flex-direction:column}\n.topo{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:12px;padding:14px 26px;background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--borda)}\n.topo h1{font-size:19px;font-weight:800;letter-spacing:-.01em;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.topo .acoes{display:flex;gap:8px;align-items:center}\n.menu-cel{display:none}\nmain{padding:22px 26px 100px;max-width:1320px;width:100%}\n@media (max-width:900px){\n .side{position:fixed;left:0;top:0;bottom:0;transform:translateX(-105%);transition:transform .25s;box-shadow:var(--sombra)}\n .app.menu-aberto .side{transform:none}.app.menu-aberto::after{content:\"\";position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:25}\n .menu-cel{display:inline-flex}.topo{padding:12px 14px}main{padding:16px 14px 100px}.topo h1{font-size:17px}\n .topo .acoes .btn span{display:none}}\n/* ── blocos ── */\n.card{background:var(--card);border:1px solid var(--borda);border-radius:var(--raio);padding:18px;box-shadow:var(--sombra);position:relative}\n.card.vidro{background:color-mix(in srgb,var(--card) 70%,transparent);backdrop-filter:blur(12px)}\n.card h3{font-size:15.5px;font-weight:750;margin-bottom:10px;display:flex;align-items:center;gap:8px}\n.card .sub{color:var(--mu);font-size:13px;margin:-6px 0 12px}\n.secao{margin:26px 0 12px;display:flex;align-items:center;gap:10px}.secao h2{font-size:16px;font-weight:800;flex:1}\n.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}\n.gauto{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}\n@media (max-width:900px){.g2,.g3{grid-template-columns:1fr}}\n.linha{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.linha>.cr{flex:1 1 160px;min-width:0}\n.esp{flex:1}.mu{color:var(--mu)}.pq{font-size:12.5px}.forte{font-weight:750}.num{font-variant-numeric:tabular-nums}.dir{text-align:right}\n.kpis{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px;margin-bottom:6px}\n.kpi{background:var(--card);border:1px solid var(--borda);border-radius:var(--raio);padding:16px;display:flex;gap:13px;align-items:center;position:relative;overflow:hidden}\n.kpi::after{content:\"\";position:absolute;right:-30px;top:-30px;width:90px;height:90px;border-radius:50%;background:color-mix(in srgb,var(--c,var(--pri)) 10%,transparent)}\n.kpi .bi{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:color-mix(in srgb,var(--c,var(--pri)) 15%,transparent);color:var(--c,var(--pri));flex:none}\n.kpi .r{font-size:11.5px;color:var(--mu);font-weight:700;text-transform:uppercase;letter-spacing:.06em}.kpi .v{font-size:21px;font-weight:800;letter-spacing:-.01em;font-variant-numeric:tabular-nums}\n.selo{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:750;border-radius:99px;padding:3px 10px;background:var(--card3);color:var(--tx2);white-space:nowrap}\n.selo.ok{background:var(--ok-bg);color:var(--ok)}.selo.av{background:var(--av-bg);color:var(--av)}.selo.er{background:var(--er-bg);color:var(--er)}.selo.info{background:var(--info-bg);color:var(--info)}\n.selo.pri{background:color-mix(in srgb,var(--pri) 15%,transparent);color:var(--pri)}\n.selo .pt{width:6px;height:6px;border-radius:50%;background:currentColor}\n.tabela{overflow-x:auto;border:1px solid var(--borda);border-radius:var(--raio);background:var(--card)}\ntable{width:100%;border-collapse:collapse}th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--borda);vertical-align:middle}\nth{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--mu);font-weight:750;background:var(--card2)}\ntr:last-child td{border-bottom:0}tbody tr{transition:background .12s}tbody tr:hover{background:var(--card2)}tr.clica{cursor:pointer}\n.vazio{text-align:center;padding:46px 16px;color:var(--mu)}.vazio .em{font-size:44px;margin-bottom:8px}.vazio b{display:block;color:var(--tx);font-size:15.5px;margin-bottom:4px}\n.chave{position:relative;width:44px;height:25px;flex:none;display:inline-block;margin:0}.chave input{opacity:0;width:0;height:0;position:absolute}\n.chave span{position:absolute;inset:0;background:var(--card3);border:1px solid var(--borda2);border-radius:99px;cursor:pointer;transition:.2s}\n.chave span::before{content:\"\";position:absolute;width:19px;height:19px;left:2px;top:2px;background:#fff;border-radius:50%;transition:.2s}\n.chave input:checked+span{background:var(--pri);border-color:transparent}.chave input:checked+span::before{transform:translateX(19px)}\n.seg{display:inline-flex;background:var(--card2);border:1px solid var(--borda);border-radius:12px;padding:3px;gap:2px;flex-wrap:wrap}\n.seg button{border:0;background:none;padding:7px 13px;border-radius:9px;font-weight:650;color:var(--mu);cursor:pointer;font-size:13px}\n.seg button.on{background:var(--card);color:var(--tx);box-shadow:0 1px 6px rgba(0,0,0,.25)}\n.chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--borda2);border-radius:99px;padding:6px 12px;font-size:13px;font-weight:600;cursor:pointer;background:var(--card2);user-select:none}\n.chip.on{border-color:var(--pri);background:color-mix(in srgb,var(--pri) 14%,transparent);color:var(--pri)}\n.barra-prog{height:8px;border-radius:9px;background:var(--card3);overflow:hidden}.barra-prog i{display:block;height:100%;background:linear-gradient(90deg,var(--pri),color-mix(in srgb,var(--pri) 55%,#fff));border-radius:9px;transition:width .4s}\n.esqueleto{background:linear-gradient(90deg,var(--card2),var(--card3),var(--card2));background-size:200% 100%;animation:brilho 1.2s infinite;border-radius:12px;min-height:16px}\n@keyframes brilho{to{background-position:-200% 0}}\n.girando{width:18px;height:18px;border:2.5px solid color-mix(in srgb,currentColor 25%,transparent);border-top-color:currentColor;border-radius:50%;animation:gira .8s linear infinite;display:inline-block}\n@keyframes gira{to{transform:rotate(360deg)}}\n.pulsa{animation:pulsa 2s infinite}@keyframes pulsa{0%,100%{box-shadow:0 0 0 0 color-mix(in srgb,var(--pri) 45%,transparent)}50%{box-shadow:0 0 0 7px transparent}}\n.aparece{animation:aparece .35s ease both}@keyframes aparece{from{opacity:0;transform:translateY(8px)}}\n/* ── avisos e janelas ── */\n.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--card3);color:var(--tx);border:1px solid var(--borda2);padding:12px 18px;border-radius:14px;font-weight:650;z-index:99;max-width:92vw;box-shadow:var(--sombra);display:flex;gap:9px;align-items:center;animation:aparece .25s}\n.toast::before{content:\"\";width:8px;height:8px;border-radius:50%;background:var(--ok);flex:none}.toast.er::before{background:var(--er)}\n.modal-fundo{position:fixed;inset:0;background:rgba(0,0,0,.62);backdrop-filter:blur(4px);display:flex;align-items:flex-end;justify-content:center;z-index:60;animation:aparece .2s}\n@media (min-width:700px){.modal-fundo{align-items:center;padding:20px}}\n.modal{background:var(--card);border:1px solid var(--borda2);width:100%;max-width:640px;max-height:92vh;overflow:auto;border-radius:22px 22px 0 0;padding:22px;box-shadow:var(--sombra)}\n.modal.larga{max-width:920px}@media (min-width:700px){.modal{border-radius:22px}}\n.modal h3{font-size:18px;font-weight:800;margin-bottom:4px}\n.modal .acoes{display:flex;gap:8px;justify-content:flex-end;margin-top:18px;position:sticky;bottom:-22px;background:var(--card);padding:14px 0 4px;flex-wrap:wrap}\n.login{min-height:100vh;display:grid;place-items:center;padding:20px;position:relative;z-index:1}\n.login .card{width:100%;max-width:410px;padding:28px}\n.login .topo-l{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;margin-bottom:8px}\n.login .topo-l .logo{width:58px;height:58px;border-radius:18px;display:grid;place-items:center;font-size:30px;background:linear-gradient(135deg,var(--pri),color-mix(in srgb,var(--pri) 40%,#000));box-shadow:var(--glow)}\n.login h2{font-size:21px;font-weight:800}\n.alerta{background:var(--er-bg);color:var(--er);border-radius:12px;padding:10px 13px;font-weight:650;margin:10px 0;font-size:13.5px}\n.nota{background:var(--info-bg);color:var(--info);border-radius:12px;padding:10px 13px;font-size:13px;font-weight:600}\n@media print{.side,.topo,.nao-imprime{display:none!important}body::before{display:none}main{padding:0}}\n\n.pag{max-width:1040px;margin:0 auto;padding:30px 18px 80px;position:relative;z-index:1}\n.xadrez{background-color:#e9edf2;background-image:linear-gradient(45deg,#d5dbe3 25%,transparent 25%,transparent 75%,#d5dbe3 75%),linear-gradient(45deg,#d5dbe3 25%,transparent 25%,transparent 75%,#d5dbe3 75%);background-size:18px 18px;background-position:0 0,9px 9px}\n.topo-m{display:grid;grid-template-columns:360px minmax(0,1fr);gap:26px;align-items:center}@media (max-width:860px){.topo-m{grid-template-columns:1fr}}\n.rosto{aspect-ratio:1;border-radius:28px;display:grid;place-items:center;background:radial-gradient(circle at 50% 40%,color-mix(in srgb,var(--pri) 35%,transparent),transparent 70%)}\n.rosto img{width:94%;height:94%;object-fit:contain;filter:drop-shadow(0 18px 28px rgba(0,0,0,.35))}\n.topo-m h1{font-size:clamp(34px,6vw,58px);font-weight:800;letter-spacing:-.03em;line-height:1}.slogan{font-size:20px;font-weight:700;color:var(--pri);margin:10px 0 14px}\n.cores{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.cor{display:flex;align-items:center;gap:8px;background:var(--card2);border:1px solid var(--borda);border-radius:12px;padding:6px 12px 6px 6px;cursor:pointer;font-size:13px}\n.cor i{width:30px;height:30px;border-radius:9px}\n.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}\n.pose{border-radius:18px;aspect-ratio:1;display:grid;place-items:center;border:1px solid var(--borda);overflow:hidden}.pose img{width:92%;height:92%;object-fit:contain}\n.cena img{width:100%;height:100%;object-fit:cover}\n.bordao{background:var(--card2);border-left:3px solid var(--pri);border-radius:10px;padding:10px 14px;margin-bottom:8px;font-style:italic}\n.rod{text-align:center;color:var(--mu);font-size:12.5px;margin-top:34px}\n</style></head><body>\n<div class=\"pag\" id=\"app\"><div class=\"esqueleto\" style=\"height:360px\"></div></div>\n<script>\nconst API = location.origin + '/webhook/msc-api';\nconst IMG = id => location.origin + '/webhook/msc-img?id=' + id;\n// Funções comuns dos painéis novos (API, avisos, janelas, fotos, ícones, menu lateral). API = endereço do webhook da API.\nconst $ = (s, el = document) => el.querySelector(s);\nconst $$ = (s, el = document) => [...el.querySelectorAll(s)];\nconst esc = s => String(s ?? '').replace(/[&<>\"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '\"': '&quot;', \"'\": '&#39;' }[c]));\nconst brl = v => 'R$ ' + Number(v || 0).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });\nconst brl0 = v => 'R$ ' + Number(v || 0).toLocaleString('pt-BR', { maximumFractionDigits: 0 });\nconst numIn = v => { const s = String(v ?? '').trim(); if (!s) return 0; return s.includes(',') ? Number(s.replace(/\\./g, '').replace(',', '.')) || 0 : Number(s) || 0; };\nconst dataBR = d => d ? new Date(String(d).length === 10 ? d + 'T12:00:00' : d).toLocaleDateString('pt-BR') : '';\nconst horaBR = d => d ? new Date(d).toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }) : '';\nconst guarda = { ler(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, gravar(k, v) { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch (e) {} } };\nconst iniciais = n => String(n || '?').trim().split(/\\s+/).slice(0, 2).map(p => p[0]).join('').toUpperCase();\nfunction quando(iso) { if (!iso) return ''; const s = (Date.now() - new Date(iso)) / 1000; if (s < 60) return 'agora'; if (s < 3600) return Math.floor(s / 60) + ' min'; if (s < 86400) return Math.floor(s / 3600) + ' h'; if (s < 86400 * 7) return Math.floor(s / 86400) + ' d'; return dataBR(iso); }\n\n// ícones (traço, estilo lucide)\nconst ICONES = {\n  inicio: '<rect x=\"3\" y=\"3\" width=\"7\" height=\"9\" rx=\"1.5\"/><rect x=\"14\" y=\"3\" width=\"7\" height=\"5\" rx=\"1.5\"/><rect x=\"14\" y=\"12\" width=\"7\" height=\"9\" rx=\"1.5\"/><rect x=\"3\" y=\"16\" width=\"7\" height=\"5\" rx=\"1.5\"/>',\n  doc: '<path d=\"M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z\"/><path d=\"M14 2v6h6M8 13h8M8 17h5\"/>',\n  caixa: '<path d=\"M21 8 12 3 3 8v8l9 5 9-5z\"/><path d=\"m3 8 9 5 9-5M12 13v8\"/>',\n  pessoas: '<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"/><circle cx=\"9\" cy=\"7\" r=\"4\"/><path d=\"M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75\"/>',\n  config: '<circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z\"/>',\n  link: '<path d=\"M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71\"/><path d=\"M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71\"/>',\n  mais: '<path d=\"M12 5v14M5 12h14\"/>', sair: '<path d=\"M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9\"/>',\n  lua: '<path d=\"M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z\"/>', menu: '<path d=\"M3 6h18M3 12h18M3 18h18\"/>',\n  dinheiro: '<path d=\"M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6\"/>', olho: '<path d=\"M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>',\n  ok: '<path d=\"M20 6 9 17l-5-5\"/>', x: '<path d=\"M18 6 6 18M6 6l12 12\"/>', lapis: '<path d=\"M12 20h9M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4z\"/>',\n  lixo: '<path d=\"M3 6h18M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6M10 11v6M14 11v6M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2\"/>',\n  copiar: '<rect x=\"9\" y=\"9\" width=\"13\" height=\"13\" rx=\"2\"/><path d=\"M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1\"/>',\n  zap: '<path d=\"M13 2 3 14h9l-1 8 10-12h-9z\"/>', estrela: '<path d=\"m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z\"/>',\n  baixar: '<path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3\"/>', whats: '<path d=\"M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z\"/>',\n  calendario: '<rect x=\"3\" y=\"4\" width=\"18\" height=\"18\" rx=\"2\"/><path d=\"M16 2v4M8 2v4M3 10h18\"/>', relogio: '<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 6v6l4 2\"/>',\n  grafico: '<path d=\"M3 3v18h18\"/><path d=\"m19 9-5 5-4-4-3 3\"/>', tesoura: '<circle cx=\"6\" cy=\"6\" r=\"3\"/><circle cx=\"6\" cy=\"18\" r=\"3\"/><path d=\"M20 4 8.12 15.88M14.47 14.48 20 20M8.12 8.12 12 12\"/>',\n  imagem: '<rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"/><circle cx=\"8.5\" cy=\"8.5\" r=\"1.5\"/><path d=\"m21 15-5-5L5 21\"/>', presente: '<path d=\"M20 12v10H4V12M2 7h20v5H2zM12 22V7M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z\"/>',\n  sorriso: '<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01\"/>', varinha: '<path d=\"m15 4 5 5M4 20 15 9M17 2v4M21 6h-4M19 11v2M3 7h2\"/>',\n  busca: '<circle cx=\"11\" cy=\"11\" r=\"8\"/><path d=\"m21 21-4.35-4.35\"/>', alvo: '<circle cx=\"12\" cy=\"12\" r=\"10\"/><circle cx=\"12\" cy=\"12\" r=\"6\"/><circle cx=\"12\" cy=\"12\" r=\"2\"/>',\n  mensagem: '<path d=\"M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z\"/>', tag: '<path d=\"M20.59 13.41 13.42 20.58a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z\"/><path d=\"M7 7h.01\"/>',\n  pix: '<path d=\"m12 2 4 4-4 4-4-4zM12 14l4 4-4 4-4-4zM2 12l4-4 4 4-4 4zM14 12l4-4 4 4-4 4z\"/>', cartao: '<rect x=\"1\" y=\"4\" width=\"22\" height=\"16\" rx=\"2\"/><path d=\"M1 10h22\"/>',\n};\nconst ic = (n, cls = '') => `<svg class=\"i ${cls}\" viewBox=\"0 0 24 24\">${ICONES[n] || ICONES.doc}</svg>`;\n\nasync function api(acao, dados = {}, tentativas = 2) {\n  for (let i = 0; i < tentativas; i++) {\n    try {\n      const r = await fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ acao, token: window.TOKEN || '', ...dados }) });\n      const t = await r.text(); let j;\n      try { j = JSON.parse(t); } catch (e) { throw new Error(r.status >= 500 ? 'O servidor demorou. Tente de novo.' : 'Resposta inválida do servidor.'); }\n      if (j && j.sair && typeof sair === 'function') { sair(true); throw new Error(j.erro); }\n      return j;\n    } catch (e) {\n      if (i === tentativas - 1) return { ok: false, erro: e.message && e.message !== 'Failed to fetch' ? e.message : 'Sem conexão. Tente de novo.' };\n      await new Promise(r => setTimeout(r, 900));\n    }\n  }\n}\nfunction aviso(msg, erro = false) {\n  $$('.toast').forEach(x => x.remove());\n  const t = document.createElement('div'); t.className = 'toast' + (erro ? ' er' : ''); t.textContent = msg;\n  document.body.appendChild(t); setTimeout(() => t.remove(), erro ? 5000 : 2800);\n}\nasync function chama(acao, dados, ok) { const j = await api(acao, dados); if (!j.ok) { aviso(j.erro || 'Algo deu errado.', true); return null; } if (ok) aviso(ok); return j; }\nasync function ocupado(botao, fn) { const o = botao.innerHTML; botao.disabled = true; botao.innerHTML = '<span class=\"girando\"></span>'; try { return await fn(); } finally { botao.disabled = false; botao.innerHTML = o; } }\nfunction modal(html, aoAbrir, larga = false) {\n  const f = document.createElement('div'); f.className = 'modal-fundo';\n  f.innerHTML = `<div class=\"modal${larga ? ' larga' : ''}\" role=\"dialog\">${html}</div>`;\n  f.addEventListener('mousedown', e => { if (e.target === f) f.remove(); });\n  document.body.appendChild(f);\n  const m = f.firstChild; m.fechar = () => f.remove();\n  $$('[data-fechar]', m).forEach(b => b.onclick = m.fechar);\n  if (aoAbrir) aoAbrir(m);\n  return m;\n}\nfunction confirma(msg, sim = 'Sim') { return new Promise(res => { const m = modal(`<h3>${esc(msg)}</h3><div class=\"acoes\"><button class=\"btn\" data-n>Cancelar</button><button class=\"btn pri\" data-s>${esc(sim)}</button></div>`);\n  $('[data-n]', m).onclick = () => { m.fechar(); res(false); }; $('[data-s]', m).onclick = () => { m.fechar(); res(true); }; }); }\nfunction copiar(t, msg = 'Copiado!') { (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => aviso(msg)).catch(() => { const a = document.createElement('textarea'); a.value = t; document.body.appendChild(a); a.select(); document.execCommand('copy'); a.remove(); aviso(msg); }); }\nfunction reduzFoto(arquivo, max = 1400, qual = 0.85, tipo = 'image/jpeg') {\n  return new Promise((res, rej) => {\n    const url = URL.createObjectURL(arquivo); const img = new Image();\n    img.onload = () => { const k = Math.min(1, max / Math.max(img.width, img.height)); const c = document.createElement('canvas');\n      c.width = Math.round(img.width * k); c.height = Math.round(img.height * k); const g = c.getContext('2d');\n      if (tipo === 'image/jpeg') { g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); }\n      g.drawImage(img, 0, 0, c.width, c.height); URL.revokeObjectURL(url); res(c.toDataURL(tipo, qual).split(',')[1]); };\n    img.onerror = () => { URL.revokeObjectURL(url); rej(new Error('Não consegui abrir essa foto (use JPG ou PNG).')); };\n    img.src = url;\n  });\n}\nfunction tema() { const s = guarda.ler('tema'); if (s) document.documentElement.dataset.theme = s; }\nfunction trocaTema() { const n = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light'; document.documentElement.dataset.theme = n; guarda.gravar('tema', n); }\nfunction bipe() { try { const c = new (window.AudioContext || window.webkitAudioContext)(); const o = c.createOscillator(); const g = c.createGain();\n  o.connect(g); g.connect(c.destination); o.frequency.value = 880; g.gain.value = .12; o.start(); setTimeout(() => { o.frequency.value = 1320; }, 140); setTimeout(() => { o.stop(); c.close(); }, 320); } catch (e) {} }\nfunction pixCopiaECola({ chave, nome, cidade, valor, txid }) {\n  const emv = (id, v) => id + String(String(v).length).padStart(2, '0') + v;\n  const ascii = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^A-Za-z0-9 ]/g, '').trim().toUpperCase();\n  let s = emv('00', '01') + emv('26', emv('00', 'br.gov.bcb.pix') + emv('01', chave)) + emv('52', '0000') + emv('53', '986');\n  if (valor > 0) s += emv('54', Number(valor).toFixed(2));\n  s += emv('58', 'BR') + emv('59', ascii(nome).slice(0, 25) || 'LOJA') + emv('60', ascii(cidade).slice(0, 15) || 'BRASIL');\n  s += emv('62', emv('05', String(txid || '***').replace(/[^A-Za-z0-9]/g, '').slice(0, 25) || '***')) + '6304';\n  let crc = 0xFFFF;\n  for (let i = 0; i < s.length; i++) { crc ^= s.charCodeAt(i) << 8; for (let j = 0; j < 8; j++) { crc = (crc & 0x8000) ? ((crc << 1) ^ 0x1021) : (crc << 1); crc &= 0xFFFF; } }\n  return s + crc.toString(16).toUpperCase().padStart(4, '0');\n}\n// monta a casca do painel: barra lateral + topo. abas = [{id, nome, icone, grupo?}]\nfunction casca({ marca, sub, logo, abas, usuario, papel, aoAbrir }) {\n  $('#app').innerHTML = `<div class=\"app\" id=\"casca\"><aside class=\"side\">\n      <div class=\"marca\"><div class=\"logo\">${logo ? `<img src=\"${esc(logo)}\" alt=\"\">` : esc(marca.slice(0, 1))}</div><div style=\"min-width:0\"><div class=\"nm\">${esc(marca)}</div><div class=\"sb\">${esc(sub || '')}</div></div></div>\n      <nav class=\"nav\">${abas.map(a => (a.grupo ? `<div class=\"grupo\">${esc(a.grupo)}</div>` : '') + `<button data-aba=\"${a.id}\">${ic(a.icone)}<span>${esc(a.nome)}</span><span class=\"bolha\" hidden></span></button>`).join('')}</nav>\n      <div class=\"pe\"><div class=\"avatar\">${esc(iniciais(usuario))}</div><div class=\"quem\"><b>${esc(usuario)}</b><span>${esc(papel)}</span></div>\n        <button class=\"btn fant ic\" title=\"Tema claro/escuro\" onclick=\"trocaTema()\">${ic('lua')}</button><button class=\"btn fant ic\" title=\"Sair\" onclick=\"sair()\">${ic('sair')}</button></div>\n    </aside><div class=\"principal\"><header class=\"topo\"><button class=\"btn fant ic menu-cel\" id=\"abre-menu\">${ic('menu')}</button><h1 id=\"titulo\"></h1><div class=\"acoes\" id=\"acoes-topo\"></div></header><main id=\"tela\"></main></div></div>`;\n  $('#abre-menu').onclick = () => $('#casca').classList.toggle('menu-aberto');\n  $('#casca').addEventListener('click', e => { if (e.target.id === 'casca') $('#casca').classList.remove('menu-aberto'); });\n  $$('[data-aba]').forEach(b => b.onclick = () => { $('#casca').classList.remove('menu-aberto'); aoAbrir(b.dataset.aba); });\n}\nfunction marcaAba(id, titulo, acoesHtml = '') {\n  $$('[data-aba]').forEach(b => b.classList.toggle('on', b.dataset.aba === id));\n  $('#titulo').textContent = titulo; $('#acoes-topo').innerHTML = acoesHtml; location.hash = id; window.scrollTo(0, 0);\n}\nfunction bolha(aba, n) { const b = $(`[data-aba=\"${aba}\"] .bolha`); if (b) { b.hidden = !n; b.textContent = n; } }\nfunction telaEntrar({ titulo, emoji, campos, rodape, aoEntrar, erro }) {\n  $('#app').innerHTML = `<div class=\"login\"><div class=\"card aparece\"><div class=\"topo-l\"><div class=\"logo\">${emoji}</div><h2>${esc(titulo)}</h2></div>\n    ${erro ? `<div class=\"alerta\">${esc(erro)}</div>` : ''}${campos}<button class=\"btn pri gr bl\" style=\"margin-top:18px\" id=\"entrar\">Entrar</button>\n    <p class=\"mu pq\" style=\"margin-top:14px;text-align:center\">${rodape || ''}</p></div></div>`;\n  const ir = () => ocupado($('#entrar'), aoEntrar);\n  $('#entrar').onclick = ir; $$('.login input').forEach(i => i.onkeydown = e => { if (e.key === 'Enter') ir(); });\n}\n\ntema();\n(async () => {\n  const j = await api('pub_mascote', { codigo: new URLSearchParams(location.search).get('c') || '' });\n  if (!j.ok) { $('#app').innerHTML = `<div class=\"card vazio\"><div class=\"em\">🔎</div><b>Mascote não encontrado</b>Confira o link.</div>`; return; }\n  const M = j.mascote, F = M.ficha || {}, C = M.conta || {}, artes = M.artes || [];\n  document.documentElement.style.setProperty('--pri', (F.cores && F.cores[0] && F.cores[0].hex) || C.cor || '#F59E0B');\n  document.title = F.nome + ' · mascote de ' + C.nome;\n  const poses = artes.filter(a => a.tipo === 'pose'), cenas = artes.filter(a => a.tipo === 'cena');\n  $('#app').innerHTML = `<div class=\"aparece\">\n    <div class=\"topo-m\"><div class=\"rosto\"><img src=\"${IMG(M.principal)}\" alt=\"${esc(F.nome)}\"></div>\n      <div><span class=\"selo pri\">Mascote oficial de ${esc(C.nome)}</span><h1 style=\"margin-top:12px\">${esc(F.nome)}</h1><div class=\"slogan\">“${esc(F.slogan || '')}”</div>\n        <p class=\"mu\">${esc(F.especie || '')} · ${esc(F.personalidade || '')}</p><p style=\"margin-top:10px\">${esc(F.historia || '')}</p>\n        <div class=\"cores\">${(F.cores || []).map(c => `<div class=\"cor\" onclick=\"copiar('${c.hex}','Cor ${c.hex} copiada')\"><i style=\"background:${c.hex}\"></i><span><b>${esc(c.nome)}</b> ${c.hex}</span></div>`).join('')}</div></div></div>\n    <div class=\"g2\" style=\"margin-top:26px\"><div class=\"card\"><h3>🗣️ Como ele fala</h3><p>${esc(F.voz || '')}</p><div style=\"margin-top:12px\">${(F.bordoes || []).map(b => `<div class=\"bordao\">${esc(b)}</div>`).join('')}</div></div>\n      <div class=\"card\"><h3>📌 Regras de uso</h3><ul style=\"margin-left:18px\">${(F.nao_fazer || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>\n        <h3 style=\"margin-top:14px\">💡 Ideias de posts</h3><ul style=\"margin-left:18px\">${(F.ideias_posts || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul></div></div>\n    ${poses.length ? `<div class=\"secao\"><h2>🖼️ Poses (PNG sem fundo — toque para baixar)</h2></div><div class=\"grade\">${poses.map(a => `<a class=\"pose xadrez\" href=\"${IMG(a.imagem)}\" download=\"${esc(F.nome)} - ${esc(a.nome)}.png\" title=\"${esc(a.nome)}\"><img src=\"${IMG(a.imagem)}\" loading=\"lazy\" alt=\"${esc(a.nome)}\"></a>`).join('')}</div>` : ''}\n    ${cenas.length ? `<div class=\"secao\"><h2>📸 Artes</h2></div><div class=\"grade\">${cenas.map(a => `<a class=\"pose cena\" href=\"${IMG(a.imagem)}\" download title=\"${esc(a.nome)}\"><img src=\"${IMG(a.imagem)}\" loading=\"lazy\" alt=\"${esc(a.nome)}\"></a>`).join('')}</div>` : ''}\n    <div class=\"rod\">${C.instagram ? `<a href=\"https://instagram.com/${esc(C.instagram)}\" target=\"_blank\" rel=\"noopener\">@${esc(C.instagram)}</a> · ` : ''}Kit do mascote criado com IA</div></div>`;\n})();\n</script></body></html>\n",
+    "options": {
+     "responseHeaders": {
+      "entries": [
+       {
+        "name": "Content-Type",
+        "value": "text/html; charset=UTF-8"
+       },
+       {
+        "name": "Cache-Control",
+        "value": "no-store"
+       },
+       {
+        "name": "Access-Control-Allow-Origin",
+        "value": "*"
+       }
+      ]
+     }
+    }
+   },
+   "id": "b3f8a44b-09e0-5506-8607-140cc6e36722",
+   "name": "📤 Página do mascote",
+   "type": "n8n-nodes-base.respondToWebhook",
+   "typeVersion": 1.1,
+   "position": [
+    -180,
+    -120
+   ]
+  },
+  {
+   "parameters": {
+    "path": "msc-api",
+    "responseMode": "responseNode",
+    "options": {},
+    "httpMethod": "POST"
+   },
+   "id": "2070b74c-e655-5b58-bfb0-fe9c2e949444",
+   "name": "🔔 API (POST)",
+   "type": "n8n-nodes-base.webhook",
+   "typeVersion": 2,
+   "position": [
+    200,
+    -560
+   ],
+   "webhookId": "badf1685-5a2d-5bae-ab14-abc66d308ae3"
+  },
+  {
+   "parameters": {
+    "operation": "executeQuery",
+    "query": "SELECT msc_api($1::jsonb) AS r",
+    "options": {
+     "queryReplacement": "={{ JSON.stringify(Object.assign({}, (typeof $json.body === 'object' && $json.body) || {}, { ip: ($json.headers['x-real-ip'] || String($json.headers['x-forwarded-for'] || '').split(',')[0] || '').trim() })) }}"
+    }
+   },
+   "id": "4639a111-3d1a-5151-9279-d928f136a56a",
+   "name": "🐘 msc_api",
+   "type": "n8n-nodes-base.postgres",
+   "typeVersion": 2.6,
+   "position": [
+    420,
+    -560
+   ],
+   "credentials": {
+    "postgres": {
+     "id": "iG55YIDJm3Q0HLuz",
+     "name": "Postgres apps_aulas (painéis das aulas)"
+    }
+   },
+   "alwaysOutputData": true
+  },
+  {
+   "parameters": {
+    "rules": {
+     "values": [
+      {
+       "conditions": {
+        "options": {
+         "caseSensitive": true,
+         "leftValue": "",
+         "typeValidation": "loose",
+         "version": 2
+        },
+        "conditions": [
+         {
+          "id": "7394b211-4043-5861-8cd8-71cc6caa73ef",
+          "leftValue": "={{ $json.r && $json.r.ok && $json.r.ia === 'ficha' }}",
+          "rightValue": "",
+          "operator": {
+           "type": "boolean",
+           "operation": "true",
+           "singleValue": true
+          }
+         }
+        ],
+        "combinator": "and"
+       },
+       "renameOutput": true,
+       "outputKey": "ficha"
+      }
+     ]
+    },
+    "options": {
+     "fallbackOutput": "extra",
+     "renameFallbackOutput": "resto"
+    }
+   },
+   "id": "8ed9fd83-9a6c-59d1-99a0-4bd6deb128a0",
+   "name": "🔀 Precisa da IA?",
+   "type": "n8n-nodes-base.switch",
+   "typeVersion": 3.2,
+   "position": [
+    640,
+    -560
+   ]
+  },
+  {
+   "parameters": {
+    "respondWith": "text",
+    "responseBody": "={{ JSON.stringify($json.r || { ok: false, erro: 'Sem resposta do banco' }) }}",
+    "options": {
+     "responseHeaders": {
+      "entries": [
+       {
+        "name": "Content-Type",
+        "value": "application/json; charset=UTF-8"
+       },
+       {
+        "name": "Cache-Control",
+        "value": "no-store"
+       },
+       {
+        "name": "Access-Control-Allow-Origin",
+        "value": "*"
+       }
+      ]
+     }
+    }
+   },
+   "id": "90ff4a13-fc95-5db6-a8f0-2f2f41efab28",
+   "name": "📤 Responde",
+   "type": "n8n-nodes-base.respondToWebhook",
+   "typeVersion": 1.1,
+   "position": [
+    880,
+    -680
+   ]
+  },
+  {
+   "parameters": {
+    "respondWith": "text",
+    "responseBody": "={{ JSON.stringify({ ok: true, codigo: $json.r.codigo, pensando: true }) }}",
+    "options": {
+     "responseHeaders": {
+      "entries": [
+       {
+        "name": "Content-Type",
+        "value": "application/json; charset=UTF-8"
+       },
+       {
+        "name": "Cache-Control",
+        "value": "no-store"
+       },
+       {
+        "name": "Access-Control-Allow-Origin",
+        "value": "*"
+       }
+      ]
+     }
+    }
+   },
+   "id": "ddcf2729-254e-572c-af91-94bb88ba828f",
+   "name": "📤 Já responde (pensando)",
+   "type": "n8n-nodes-base.respondToWebhook",
+   "typeVersion": 1.1,
+   "position": [
+    880,
+    -560
+   ]
+  },
+  {
+   "parameters": {
+    "method": "POST",
+    "url": "http://157.173.207.22:20128/v1/chat/completions",
+    "authentication": "predefinedCredentialType",
+    "nodeCredentialType": "openAiApi",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ model: 'antigravity/gemini-3-flash', max_tokens: 2500, temperature: 0.8, messages: [{ role: 'system', content: \"Você é diretor de criação de mascotes de marca para pequenos negócios brasileiros. Recebe a empresa, o ramo, o público e a ideia do dono.\\nCrie UM mascote memorável, simpático e fácil de desenhar, que combine com o ramo. Se o dono sugeriu nome, cores ou personalidade, respeite.\\nDevolva SOMENTE um JSON válido (sem markdown) com estas chaves:\\n\\u007b\\\"nome\\\":\\\"nome curto e fácil de falar (pt-BR)\\\",\\\"slogan\\\":\\\"frase curta do mascote (até 50 caracteres)\\\",\\\"especie\\\":\\\"o que ele é (pt-BR, ex.: urso padeiro)\\\",\\n\\\"personalidade\\\":\\\"3 a 5 traços (pt-BR)\\\",\\\"historia\\\":\\\"3 a 4 frases sobre quem ele é e por que trabalha nessa empresa (pt-BR)\\\",\\n\\\"voz\\\":\\\"como ele fala nos posts: tom, gírias, emojis preferidos (pt-BR, 1 a 2 frases)\\\",\\n\\\"bordoes\\\":[\\\"5 frases que ele diria nos posts/atendimento (pt-BR)\\\"],\\\"cores\\\":[\\u007b\\\"hex\\\":\\\"#RRGGBB\\\",\\\"nome\\\":\\\"nome da cor (pt-BR)\\\"\\u007d] (3 a 4 cores),\\n\\\"ideias_posts\\\":[\\\"6 ideias de posts/vídeos curtos com o mascote (pt-BR)\\\"],\\\"nao_fazer\\\":[\\\"3 cuidados ao usar o mascote (pt-BR)\\\"],\\n\\\"aparencia\\\":\\\"descrição VISUAL em INGLÊS para o gerador de imagem, até 70 palavras: espécie/forma, corpo, rosto, olhos, cores exatas, roupa e acessórios marcantes. NÃO fale de pose, vista (front view), fundo (background), estilo de render nem texto: só o personagem.\\\"\\u007d\" }, { role: 'user', content: JSON.stringify($('🐘 msc_api').first().json.r.contexto) }] }) }}",
+    "options": {
+     "timeout": 120000,
+     "response": {
+      "response": {
+       "neverError": true
+      }
+     }
+    }
+   },
+   "id": "b60ce71e-0b5e-5a0f-9260-76fd5bd78133",
+   "name": "🤖 IA cria a ficha do mascote",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    1100,
+    -560
+   ],
+   "credentials": {
+    "openAiApi": {
+     "id": "9L3A8W0GrI5kEyTG",
+     "name": "roteador 20128 (rápido)"
+    }
+   },
+   "onError": "continueRegularOutput",
+   "retryOnFail": true,
+   "maxTries": 2,
+   "waitBetweenTries": 2000
+  },
+  {
+   "parameters": {
+    "jsCode": "// A IA devolve JSON (às vezes dentro de ```). Confere o principal; sem aparência = erro (o painel deixa tentar de novo).\nconst r = $input.first().json || {};\nlet t = r.choices && r.choices[0] ? String(r.choices[0].message.content || '') : '';\nt = t.replace(/^```(json)?/i, '').replace(/```\\s*$/, '').trim();\nlet F = null, erro = '';\ntry { F = JSON.parse(t.slice(t.indexOf('{'), t.lastIndexOf('}') + 1)); } catch (e) { erro = r.error ? 'A IA não respondeu agora. Tente de novo.' : 'A IA respondeu fora do formato. Tente de novo.'; }\nif (F) {\n  F.aparencia = String(F.aparencia || '').replace(/\\s+/g, ' ').trim().slice(0, 700);\n  if (!F.nome || F.aparencia.length < 20) { erro = 'A IA respondeu incompleto. Tente de novo.'; F = null; }\n}\nif (F) {\n  const arr = v => Array.isArray(v) ? v.filter(Boolean) : [];\n  ['bordoes', 'ideias_posts', 'nao_fazer'].forEach(k => F[k] = arr(F[k]).map(String).slice(0, 8));\n  F.cores = arr(F.cores).filter(c => /^#[0-9a-fA-F]{6}$/.test(c && c.hex)).slice(0, 5);\n}\nreturn [{ json: { id: $('🐘 msc_api').first().json.r.contexto.mascote_id, ficha: F ? JSON.stringify(F) : null, erro } }];"
+   },
+   "id": "6cca4d41-279e-550d-8508-14f4941d250a",
+   "name": "🧩 Lê a ficha",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    1320,
+    -560
+   ]
+  },
+  {
+   "parameters": {
+    "operation": "executeQuery",
+    "query": "SELECT msc_int_ficha($1::int, $2::jsonb, $3) AS r",
+    "options": {
+     "queryReplacement": "={{ [$json.id, $json.ficha, $json.erro] }}"
+    }
+   },
+   "id": "8fb034b7-305f-5198-9c34-be41f99c31b2",
+   "name": "🐘 Guarda a ficha (e põe as 3 opções na fila)",
+   "type": "n8n-nodes-base.postgres",
+   "typeVersion": 2.6,
+   "position": [
+    1540,
+    -560
+   ],
+   "credentials": {
+    "postgres": {
+     "id": "iG55YIDJm3Q0HLuz",
+     "name": "Postgres apps_aulas (painéis das aulas)"
+    }
+   },
+   "alwaysOutputData": true
+  },
+  {
+   "parameters": {
+    "rule": {
+     "interval": [
+      {
+       "field": "cronExpression",
+       "expression": "1-59/2 * * * *"
+      }
+     ]
+    }
+   },
+   "id": "357909e9-3e23-50d3-93bb-56b7e4337a7b",
+   "name": "⏰ A cada 2 minutos (ímpares)",
+   "type": "n8n-nodes-base.scheduleTrigger",
+   "typeVersion": 1.2,
+   "position": [
+    -420,
+    220
+   ]
+  },
+  {
+   "parameters": {
+    "operation": "executeQuery",
+    "query": "SELECT msc_int_proxima() AS t",
+    "options": {
+     "queryReplacement": ""
+    }
+   },
+   "id": "b304efe6-8981-5767-a530-3c79f85542b1",
+   "name": "🐘 Pega a próxima da fila",
+   "type": "n8n-nodes-base.postgres",
+   "typeVersion": 2.6,
+   "position": [
+    -200,
+    220
+   ],
+   "credentials": {
+    "postgres": {
+     "id": "iG55YIDJm3Q0HLuz",
+     "name": "Postgres apps_aulas (painéis das aulas)"
+    }
+   },
+   "alwaysOutputData": true
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "df0aba54-5a34-545d-96ed-978c69088147",
+       "leftValue": "={{ !!$json.t }}",
+       "rightValue": "",
+       "operator": {
+        "type": "boolean",
+        "operation": "true",
+        "singleValue": true
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "options": {}
+   },
+   "id": "7994b0f0-2efd-5924-8e71-e3a24602760b",
+   "name": "🔀 Tem imagem na fila?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    20,
+    220
+   ]
+  },
+  {
+   "parameters": {
+    "url": "=https://image.pollinations.ai/prompt/{{ encodeURIComponent($json.t.prompt) }}?model=flux&width={{ $json.t.largura }}&height={{ $json.t.altura }}&nologo=true&seed={{ $json.t.seed }}",
+    "options": {
+     "timeout": 150000,
+     "response": {
+      "response": {
+       "responseFormat": "file",
+       "neverError": true
+      }
+     }
+    }
+   },
+   "id": "02107a70-4c78-5413-821b-3db73ac4fd5a",
+   "name": "🎨 Gerador desenha (Pollinations)",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    240,
+    200
+   ],
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "jsCode": "// imagem do gerador (JPG) → base64 do original (as poses também guardam o original, com fundo)\nconst it = $input.first();\nlet orig = '', erro = '';\ntry {\n  if (!it.binary || !it.binary.data) throw new Error(String((it.json && it.json.error && (it.json.error.message || it.json.error)) || 'o gerador não devolveu imagem').slice(0, 200));\n  const buf = await this.helpers.getBinaryDataBuffer(0, 'data');\n  if (buf.length < 3000) throw new Error('o gerador devolveu: ' + buf.toString('utf8').slice(0, 160));\n  orig = buf.toString('base64');\n} catch (e) { erro = String(e.message || e).slice(0, 250); }\nreturn [{ json: { orig, erro, recortar: $('🐘 Pega a próxima da fila').first().json.t.recortar }, binary: it.binary }];"
+   },
+   "id": "83fbdd13-baa6-5ecb-967f-eefc7912f273",
+   "name": "🧩 Guarda o original",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    460,
+    200
+   ]
+  },
+  {
+   "parameters": {
+    "rules": {
+     "values": [
+      {
+       "conditions": {
+        "options": {
+         "caseSensitive": true,
+         "leftValue": "",
+         "typeValidation": "loose",
+         "version": 2
+        },
+        "conditions": [
+         {
+          "id": "76fa785f-8f8c-53eb-ab46-79d8fd3971b6",
+          "leftValue": "={{ !$json.erro && $json.recortar }}",
+          "rightValue": "",
+          "operator": {
+           "type": "boolean",
+           "operation": "true",
+           "singleValue": true
+          }
+         }
+        ],
+        "combinator": "and"
+       },
+       "renameOutput": true,
+       "outputKey": "recortar"
+      },
+      {
+       "conditions": {
+        "options": {
+         "caseSensitive": true,
+         "leftValue": "",
+         "typeValidation": "loose",
+         "version": 2
+        },
+        "conditions": [
+         {
+          "id": "1f84684c-e643-5865-8a52-40441fc7cc4c",
+          "leftValue": "={{ !$json.erro && !$json.recortar }}",
+          "rightValue": "",
+          "operator": {
+           "type": "boolean",
+           "operation": "true",
+           "singleValue": true
+          }
+         }
+        ],
+        "combinator": "and"
+       },
+       "renameOutput": true,
+       "outputKey": "com_fundo"
+      }
+     ]
+    },
+    "options": {
+     "fallbackOutput": "extra",
+     "renameFallbackOutput": "resto"
+    }
+   },
+   "id": "4c62ea08-d417-5198-a553-c9f9276b71d6",
+   "name": "🔀 Saiu? Recorta?",
+   "type": "n8n-nodes-base.switch",
+   "typeVersion": 3.2,
+   "position": [
+    680,
+    200
+   ]
+  },
+  {
+   "parameters": {
+    "operation": "resize",
+    "width": 768,
+    "height": 768,
+    "resizeOption": "onlyIfLarger",
+    "options": {
+     "format": "bmp"
+    }
+   },
+   "id": "37bc4f28-93e5-58b9-9b0c-630d20dec465",
+   "name": "🖌️ Vira BMP (para o código ler)",
+   "type": "n8n-nodes-base.editImage",
+   "typeVersion": 1,
+   "position": [
+    900,
+    80
+   ],
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "jsCode": "// ── Recorte da figurinha em JS puro (o runner do n8n não deixa usar zlib): BMP → tira o fundo → borda branca → 512×512 → PNG ──\n\n// BMP (o nó \"Edit Image\" do n8n converte para BMP sem compressão) → {w, h, rgba}\nfunction bmpLe(buf) {\n  if (buf.toString('ascii', 0, 2) !== 'BM') throw new Error('não é BMP');\n  const off = buf.readUInt32LE(10), w = buf.readInt32LE(18), hh = buf.readInt32LE(22), bpp = buf.readUInt16LE(28), comp = buf.readUInt32LE(30);\n  if (![24, 32].includes(bpp) || ![0, 3].includes(comp)) throw new Error('BMP de ' + bpp + ' bits não suportado');\n  const h = Math.abs(hh), deBaixo = hh > 0, linha = Math.ceil(w * bpp / 32) * 4, rgba = new Uint8Array(w * h * 4);\n  for (let y = 0; y < h; y++) {\n    const o = off + (deBaixo ? h - 1 - y : y) * linha;\n    for (let x = 0; x < w; x++) {\n      const s = o + x * (bpp / 8), i = (y * w + x) * 4;\n      rgba[i] = buf[s + 2]; rgba[i + 1] = buf[s + 1]; rgba[i + 2] = buf[s]; rgba[i + 3] = bpp === 32 && comp === 0 ? 255 : (bpp === 32 ? buf[s + 3] : 255);\n    }\n  }\n  return { w, h, rgba };\n}\n\n// zlib \"guardado\" (sem compressão): o PNG continua válido e não precisa do módulo zlib\nfunction zlibGuardado(d) {\n  const partes = [Buffer.from([0x78, 0x01])];\n  for (let p = 0; p < d.length || p === 0; p += 65535) {\n    const n = Math.min(65535, d.length - p), cab = Buffer.alloc(5);\n    cab[0] = p + n >= d.length ? 1 : 0; cab.writeUInt16LE(n, 1); cab.writeUInt16LE(~n & 0xFFFF, 3);\n    partes.push(cab, d.subarray(p, p + n));\n    if (!d.length) break;\n  }\n  let a = 1, b = 0;\n  for (let i = 0; i < d.length; i++) { a = (a + d[i]) % 65521; b = (b + a) % 65521; }\n  const ad = Buffer.alloc(4); ad.writeUInt32BE(((b << 16) | a) >>> 0);\n  partes.push(ad);\n  return Buffer.concat(partes);\n}\n\nfunction crc32(buf) {\n  let c, crc = 0xFFFFFFFF;\n  if (!crc32.t) { crc32.t = []; for (let n = 0; n < 256; n++) { c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; crc32.t[n] = c >>> 0; } }\n  for (let i = 0; i < buf.length; i++) crc = crc32.t[(crc ^ buf[i]) & 0xFF] ^ (crc >>> 8);\n  return (crc ^ 0xFFFFFFFF) >>> 0;\n}\n\nfunction pngGrava(w, h, rgba) {\n  const linha = w * 4, raw = Buffer.alloc((linha + 1) * h);\n  for (let y = 0; y < h; y++) { raw[y * (linha + 1)] = 0; Buffer.from(rgba.buffer, rgba.byteOffset + y * linha, linha).copy(raw, y * (linha + 1) + 1); }\n  const pedaco = (tipo, d) => { const l = Buffer.alloc(4); l.writeUInt32BE(d.length); const td = Buffer.concat([Buffer.from(tipo, 'ascii'), d]); const c = Buffer.alloc(4); c.writeUInt32BE(crc32(td)); return Buffer.concat([l, td, c]); };\n  const ihdr = Buffer.alloc(13); ihdr.writeUInt32BE(w, 0); ihdr.writeUInt32BE(h, 4); ihdr[8] = 8; ihdr[9] = 6;\n  return Buffer.concat([Buffer.from([0x89, 0x50, 0x4E, 0x47, 0x0D, 0x0A, 0x1A, 0x0A]), pedaco('IHDR', ihdr), pedaco('IDAT', zlibGuardado(raw)), pedaco('IEND', Buffer.alloc(0))]);\n}\n\n// tira o fundo: inunda a partir das bordas (cor parecida com a do vizinho E com o fundo médio), fica só o personagem\nfunction recorta(img, opc = {}) {\n  const { w, h, rgba } = img, N = w * h, fundo = new Uint8Array(N);\n  const tolViz = opc.tolViz || 18, tolFundo = opc.tolFundo || 62;\n  // cor média do fundo = mediana das bordas\n  const bordas = [];\n  for (let x = 0; x < w; x += 2) bordas.push(x, (h - 1) * w + x);\n  for (let y = 0; y < h; y += 2) bordas.push(y * w, y * w + w - 1);\n  const med = k => { const v = bordas.map(i => rgba[i * 4 + k]).sort((a, b) => a - b); return v[v.length >> 1]; };\n  const F = [med(0), med(1), med(2)];\n  const dist = (i, c) => Math.abs(rgba[i * 4] - c[0]) + Math.abs(rgba[i * 4 + 1] - c[1]) + Math.abs(rgba[i * 4 + 2] - c[2]);\n  // marca d'água do gerador no canto de baixo à direita: pinta com a cor do fundo\n  if (opc.marca !== false) {\n    const x0m = Math.round(w * 0.76), y0m = Math.round(h * 0.945);\n    for (let y = y0m; y < h; y++) for (let x = x0m; x < w; x++) { const i = (y * w + x) * 4; rgba[i] = F[0]; rgba[i + 1] = F[1]; rgba[i + 2] = F[2]; }\n  }\n  // matiz (0-360) e saturação: a sombra no chão tem a MESMA cor do fundo, só mais escura\n  const matiz = (r, g, b) => { const mx = Math.max(r, g, b), mn = Math.min(r, g, b), d = mx - mn; if (!d) return -1;\n    let hh = mx === r ? ((g - b) / d) % 6 : mx === g ? (b - r) / d + 2 : (r - g) / d + 4; return (hh * 60 + 360) % 360; };\n  const hF = matiz(F[0], F[1], F[2]);\n  const mesmaCor = i => { if (hF < 0) return false; const r = rgba[i * 4], g = rgba[i * 4 + 1], b = rgba[i * 4 + 2], mx = Math.max(r, g, b), mn = Math.min(r, g, b);\n    if (mx - mn < 28 || mx < 40) return false; const hh = matiz(r, g, b); const d = Math.abs(hh - hF); return Math.min(d, 360 - d) < 14; };\n  const pilha = new Int32Array(N); let topo = 0;\n  for (const i of bordas) if (!fundo[i] && (dist(i, F) < tolFundo * 1.6 || rgba[i * 4 + 3] < 30)) { fundo[i] = 1; pilha[topo++] = i; }\n  // fundo em degradê (escuro na borda, claro no meio): segue de vizinho em vizinho enquanto muda pouco E a cor é \"de fundo\"\n  // (perto da cor da borda, ou pouco saturada se a borda for cinza/branca)\n  const sat = i => Math.max(rgba[i * 4], rgba[i * 4 + 1], rgba[i * 4 + 2]) - Math.min(rgba[i * 4], rgba[i * 4 + 1], rgba[i * 4 + 2]);\n  const satF = Math.max(F[0], F[1], F[2]) - Math.min(F[0], F[1], F[2]);\n  const fundoCinza = satF < 40;\n  const tenta = (i, j) => {\n    if (fundo[j]) return;\n    const dv = Math.abs(rgba[j * 4] - rgba[i * 4]) + Math.abs(rgba[j * 4 + 1] - rgba[i * 4 + 1]) + Math.abs(rgba[j * 4 + 2] - rgba[i * 4 + 2]);\n    // (regra do cinza desligada: comia roupa branca; o pedido agora manda fundo verde-água liso, fácil de separar)\n    const pareceFundo = dist(j, F) < tolFundo || (opc.cinza && fundoCinza && sat(j) < satF + 22);\n    // sombra/degradê do fundo colorido: mesma matiz, muda devagar (passa mais que a regra de cor)\n    if (rgba[j * 4 + 3] < 30 || (dv < tolViz && pareceFundo) || (!fundoCinza && dv < tolViz * 1.6 && mesmaCor(j))) { fundo[j] = 1; pilha[topo++] = j; }\n  };\n  while (topo) {\n    const i = pilha[--topo], x = i % w;\n    if (x > 0) tenta(i, i - 1); if (x < w - 1) tenta(i, i + 1); if (i >= w) tenta(i, i - w); if (i < N - w) tenta(i, i + w);\n  }\n  // pedaços soltos: fica o maior e os que tiverem pelo menos 4% dele (some a marca d'água e sujeira)\n  const rot = new Int32Array(N).fill(-1), areas = [];\n  for (let s = 0; s < N; s++) {\n    if (fundo[s] || rot[s] >= 0) continue;\n    const id = areas.length; let a = 0; rot[s] = id; pilha[topo++] = s;\n    while (topo) {\n      const i = pilha[--topo], x = i % w; a++;\n      if (x > 0 && !fundo[i - 1] && rot[i - 1] < 0) { rot[i - 1] = id; pilha[topo++] = i - 1; }\n      if (x < w - 1 && !fundo[i + 1] && rot[i + 1] < 0) { rot[i + 1] = id; pilha[topo++] = i + 1; }\n      if (i >= w && !fundo[i - w] && rot[i - w] < 0) { rot[i - w] = id; pilha[topo++] = i - w; }\n      if (i < N - w && !fundo[i + w] && rot[i + w] < 0) { rot[i + w] = id; pilha[topo++] = i + w; }\n    }\n    areas.push(a);\n  }\n  const maior = Math.max(0, ...areas), fica = areas.map(a => a >= maior * 0.04);\n  // furos internos pequenos de fundo (entre braço e corpo) também saem: já saíram se ligados à borda; os presos ficam (normal)\n  const masc = new Uint8Array(N);\n  let x0 = w, y0 = h, x1 = -1, y1 = -1;\n  for (let i = 0; i < N; i++) if (!fundo[i] && fica[rot[i]]) { masc[i] = 1; const x = i % w, y = (i / w) | 0; if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }\n  if (x1 < 0) throw new Error('não achei o personagem na imagem');\n  const cobre = (x1 - x0 + 1) * (y1 - y0 + 1) / N;\n  return { masc, caixa: [x0, y0, x1, y1], cobre, fundo: F, pedacos: areas.length };\n}\n\n// monta a figurinha 512×512: personagem centrado (área de cima se tiver frase), borda branca grossa, bordas suaves\nfunction monta(img, r, opc = {}) {\n  // com frase: o personagem fica de 0 a ~386 (a frase ocupa 394-506)\n  const S = opc.tam || 512, margem = opc.margem ?? 14, borda = opc.borda === false ? 0 : (opc.raioBorda || 9), altTexto = opc.comTexto ? 118 : 0;\n  const [x0, y0, x1, y1] = r.caixa, bw = x1 - x0 + 1, bh = y1 - y0 + 1;\n  const caixaW = S - 2 * (margem + borda), caixaH = S - 2 * (margem + borda) - altTexto;\n  const esc = Math.min(caixaW / bw, caixaH / bh), nw = Math.round(bw * esc), nh = Math.round(bh * esc);\n  const ox = Math.round((S - nw) / 2), oy = Math.round(margem + borda + (caixaH - nh) / 2);\n  const out = new Uint8Array(S * S * 4), alfa = new Float32Array(S * S);\n  // reamostra (bilinear) cor e máscara\n  for (let y = 0; y < nh; y++) for (let x = 0; x < nw; x++) {\n    const sx = x0 + (x + 0.5) / esc - 0.5, sy = y0 + (y + 0.5) / esc - 0.5;\n    const ax = Math.max(0, Math.min(img.w - 1, Math.floor(sx))), ay = Math.max(0, Math.min(img.h - 1, Math.floor(sy)));\n    const bx = Math.min(img.w - 1, ax + 1), by = Math.min(img.h - 1, ay + 1), fx = Math.max(0, Math.min(1, sx - ax)), fy = Math.max(0, Math.min(1, sy - ay));\n    let m = 0, cr = 0, cg = 0, cb = 0, pm = 0;\n    const soma = (i, p) => { if (r.masc[i]) { m += p; cr += img.rgba[i * 4] * p; cg += img.rgba[i * 4 + 1] * p; cb += img.rgba[i * 4 + 2] * p; pm += p; } };\n    soma(ay * img.w + ax, (1 - fx) * (1 - fy)); soma(ay * img.w + bx, fx * (1 - fy)); soma(by * img.w + ax, (1 - fx) * fy); soma(by * img.w + bx, fx * fy);\n    const o = ((oy + y) * S + ox + x);\n    alfa[o] = m;\n    if (pm) { out[o * 4] = cr / pm; out[o * 4 + 1] = cg / pm; out[o * 4 + 2] = cb / pm; }\n  }\n  // borda branca: dilata a máscara em disco (com borda suave)\n  const fundoBranco = new Float32Array(S * S);\n  if (borda) {\n    const R = borda, offs = [];\n    for (let dy = -R - 1; dy <= R + 1; dy++) for (let dx = -R - 1; dx <= R + 1; dx++) { const d = Math.hypot(dx, dy); if (d <= R + 1) offs.push([dx, dy, Math.max(0, Math.min(1, R + 1 - d))]); }\n    const solido = [];  // só a beirada do personagem (o miolo já está coberto)\n    for (let i = 0; i < S * S; i++) {\n      if (alfa[i] <= 0.5) continue;\n      const x = i % S;\n      if (x === 0 || x === S - 1 || i < S || i >= S * S - S || alfa[i - 1] <= 0.5 || alfa[i + 1] <= 0.5 || alfa[i - S] <= 0.5 || alfa[i + S] <= 0.5) solido.push(i);\n    }\n    for (const i of solido) {\n      const x = i % S, y = (i / S) | 0;\n      for (const [dx, dy, p] of offs) { const xx = x + dx, yy = y + dy; if (xx < 0 || yy < 0 || xx >= S || yy >= S) continue; const j = yy * S + xx; if (p > fundoBranco[j]) fundoBranco[j] = p; }\n    }\n  }\n  for (let i = 0; i < S * S; i++) {\n    const a = Math.min(1, alfa[i]), b = fundoBranco[i];\n    const A = a + b * (1 - a);\n    if (A <= 0) { out[i * 4 + 3] = 0; continue; }\n    for (let k = 0; k < 3; k++) out[i * 4 + k] = Math.round((out[i * 4 + k] * a + 255 * b * (1 - a)) / A);\n    out[i * 4 + 3] = Math.round(A * 255);\n  }\n  return { w: S, h: S, rgba: out, topoTexto: S - altTexto - 6 };\n}\n\n// reduz (média de caixa) — ícone da bandeja 96×96\nfunction reduz(img, T) {\n  const out = new Uint8Array(T * T * 4), f = img.w / T;\n  for (let y = 0; y < T; y++) for (let x = 0; x < T; x++) {\n    let s = [0, 0, 0, 0], n = 0;\n    for (let yy = Math.floor(y * f); yy < Math.floor((y + 1) * f); yy++) for (let xx = Math.floor(x * f); xx < Math.floor((x + 1) * f); xx++) {\n      const i = (yy * img.w + xx) * 4, a = img.rgba[i + 3] / 255; s[0] += img.rgba[i] * a; s[1] += img.rgba[i + 1] * a; s[2] += img.rgba[i + 2] * a; s[3] += a; n++;\n    }\n    const o = (y * T + x) * 4; out[o + 3] = Math.round(s[3] / n * 255);\n    if (s[3]) { out[o] = s[0] / s[3]; out[o + 1] = s[1] / s[3]; out[o + 2] = s[2] / s[3]; }\n  }\n  return { w: T, h: T, rgba: out };\n}\n\n// ZIP simples (sem compressão: webp/png já são comprimidos)\nfunction zipa(arquivos) {\n  const partes = [], central = []; let off = 0;\n  for (const a of arquivos) {\n    const nome = Buffer.from(a.nome, 'utf8'), d = a.dados, crc = crc32(d);\n    const lh = Buffer.alloc(30); lh.writeUInt32LE(0x04034b50, 0); lh.writeUInt16LE(20, 4); lh.writeUInt16LE(0x0800, 6); lh.writeUInt16LE(0, 8);\n    lh.writeUInt32LE(crc, 14); lh.writeUInt32LE(d.length, 18); lh.writeUInt32LE(d.length, 22); lh.writeUInt16LE(nome.length, 26);\n    partes.push(lh, nome, d);\n    const ch = Buffer.alloc(46); ch.writeUInt32LE(0x02014b50, 0); ch.writeUInt16LE(20, 4); ch.writeUInt16LE(20, 6); ch.writeUInt16LE(0x0800, 8);\n    ch.writeUInt32LE(crc, 16); ch.writeUInt32LE(d.length, 20); ch.writeUInt32LE(d.length, 24); ch.writeUInt16LE(nome.length, 28); ch.writeUInt32LE(off, 42);\n    central.push(ch, nome);\n    off += 30 + nome.length + d.length;\n  }\n  const cd = Buffer.concat(central), fim = Buffer.alloc(22);\n  fim.writeUInt32LE(0x06054b50, 0); fim.writeUInt16LE(arquivos.length, 8); fim.writeUInt16LE(arquivos.length, 10); fim.writeUInt32LE(cd.length, 12); fim.writeUInt32LE(off, 16);\n  return Buffer.concat([...partes, cd, fim]);\n}\n\n// frase em até 2 linhas + tamanho da letra para caber em ~470 px (Verdana Bold ≈ 0,64 da altura por letra)\nfunction frase(t) {\n  t = String(t || '').trim();\n  let l1 = t, l2 = '';\n  if (t.length > 13) {\n    const meio = t.length / 2; let corte = -1, melhor = 1e9;\n    for (let i = 0; i < t.length; i++) if (t[i] === ' ' && Math.abs(i - meio) < melhor) { melhor = Math.abs(i - meio); corte = i; }\n    if (corte > 0) { l1 = t.slice(0, corte); l2 = t.slice(corte + 1); }\n  }\n  // faixa de baixo (do y 394 ao 506) é só da frase; y do gm = linha de BASE do texto (não o topo)\n  const maior = Math.max(l1.length, l2.length, 4);\n  const tam = Math.max(26, Math.min(l2 ? 46 : 60, Math.floor(480 / (maior * 0.66))));\n  const larg = s => Math.round(s.length * tam * 0.66);\n  const topo = 394, alt = 112, alturaTexto = l2 ? tam * 2.05 : tam;\n  const base1 = Math.round(topo + (alt - alturaTexto) / 2 + tam * 0.8);\n  return { l1, l2, tam, x1: Math.max(4, Math.round((512 - larg(l1)) / 2)), x2: Math.max(4, Math.round((512 - larg(l2)) / 2)),\n    y1: base1, y2: base1 + Math.round(tam * 1.05) };\n}\n\n// pose: tira o fundo azul, borda branca fina, 768×768 transparente (sem frase)\nconst it = $input.first();\nlet erro = '';\ntry {\n  if (!it.binary || !it.binary.data) throw new Error('não consegui abrir a imagem');\n  const img = bmpLe(await this.helpers.getBinaryDataBuffer(0, 'data'));\n  const r = recorta(img);\n  if (r.cobre > 0.97 || r.cobre < 0.06) throw new Error('não consegui separar o mascote do fundo');\n  const fig = monta(img, r, { tam: 768, margem: 24, raioBorda: 7 });\n  const bin = await this.helpers.prepareBinaryData(pngGrava(fig.w, fig.h, fig.rgba), 'pose.png', 'image/png');\n  return [{ json: { ok: true }, binary: { data: bin } }];\n} catch (e) { erro = String(e.message || e).slice(0, 250); }\nreturn [{ json: { ok: false, erro } }];"
+   },
+   "id": "d069a80d-1443-5d4e-a037-f4b6d04b19d4",
+   "name": "🧩 Tira o fundo e põe a borda",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    1120,
+    80
+   ]
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "a4bb7985-58c1-570b-be98-ff459d2b2ec4",
+       "leftValue": "={{ $json.ok }}",
+       "rightValue": "",
+       "operator": {
+        "type": "boolean",
+        "operation": "true",
+        "singleValue": true
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "options": {}
+   },
+   "id": "5f969160-0995-52bc-a5d5-0fcf761630e6",
+   "name": "🔀 Recortou?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    1340,
+    80
+   ]
+  },
+  {
+   "parameters": {
+    "operation": "resize",
+    "width": 768,
+    "height": 768,
+    "resizeOption": "onlyIfLarger",
+    "options": {
+     "format": "png",
+     "fileName": "pose.png"
+    }
+   },
+   "id": "dc9f197a-993a-5f3d-93dd-25e83bc5a684",
+   "name": "🖌️ Comprime o PNG",
+   "type": "n8n-nodes-base.editImage",
+   "typeVersion": 1,
+   "position": [
+    1560,
+    40
+   ],
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "jsCode": "const it = $input.first();\nlet b = '';\ntry { b = it.binary && it.binary.data ? (await this.helpers.getBinaryDataBuffer(0, 'data')).toString('base64') : ''; } catch (e) {}\nreturn [{ json: { img: b, mime: 'image/png', orig: $('🧩 Guarda o original').first().json.orig, erro: b ? '' : 'não consegui gravar o PNG' } }];"
+   },
+   "id": "f297a7eb-51ed-537c-a31a-6463a7ae73b8",
+   "name": "🧩 Lê o PNG",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    1780,
+    40
+   ]
+  },
+  {
+   "parameters": {
+    "operation": "executeQuery",
+    "query": "SELECT msc_int_resultado($1::int, $2, $3, $4, $5) AS r",
+    "options": {
+     "queryReplacement": "={{ [$('🐘 Pega a próxima da fila').first().json.t.id, $json.img, $json.mime, $json.orig, $json.erro] }}"
+    }
+   },
+   "id": "e5c986f5-343f-55e5-8abe-465e60270e23",
+   "name": "🐘 Guarda a imagem",
+   "type": "n8n-nodes-base.postgres",
+   "typeVersion": 2.6,
+   "position": [
+    2000,
+    200
+   ],
+   "credentials": {
+    "postgres": {
+     "id": "iG55YIDJm3Q0HLuz",
+     "name": "Postgres apps_aulas (painéis das aulas)"
+    }
+   },
+   "alwaysOutputData": true
+  },
+  {
+   "parameters": {
+    "jsCode": "return [{ json: { img: $json.orig, mime: 'image/jpeg', orig: '', erro: '' } }];"
+   },
+   "id": "ed668a91-80d0-543f-920c-73a609d0f78c",
+   "name": "🧩 Arte com fundo (JPG)",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    1120,
+    300
+   ]
+  },
+  {
+   "parameters": {
+    "jsCode": "return [{ json: { img: '', mime: '', orig: '', erro: $json.erro || 'não saiu' } }];"
+   },
+   "id": "9f0ae51d-9755-5844-841d-035c9155f0be",
+   "name": "🧩 Motivo da falha",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    1560,
+    300
+   ]
+  },
+  {
+   "parameters": {
+    "path": "msc-img",
+    "responseMode": "responseNode",
+    "options": {}
+   },
+   "id": "b2a945cf-a346-5175-8268-bc9cbddb7fd7",
+   "name": "🔔 Imagem (GET)",
+   "type": "n8n-nodes-base.webhook",
+   "typeVersion": 2,
+   "position": [
+    -420,
+    820
+   ],
+   "webhookId": "369fdea0-18f4-5122-8bcc-341b1182f74f"
+  },
+  {
+   "parameters": {
+    "operation": "executeQuery",
+    "query": "SELECT mime, b64 FROM msc_img($1)",
+    "options": {
+     "queryReplacement": "={{ String($json.query.id || '').replace(/[^0-9a-f-]/g, '').slice(0, 36) || '0' }}"
+    }
+   },
+   "id": "b8777c1d-0c8b-5200-8467-4724462dc0a2",
+   "name": "🐘 Lê a imagem",
+   "type": "n8n-nodes-base.postgres",
+   "typeVersion": 2.6,
+   "position": [
+    -200,
+    820
+   ],
+   "credentials": {
+    "postgres": {
+     "id": "iG55YIDJm3Q0HLuz",
+     "name": "Postgres apps_aulas (painéis das aulas)"
+    }
+   },
+   "alwaysOutputData": true
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "70dbf9d7-5a9e-53d0-932d-984357109762",
+       "leftValue": "={{ !!$json.b64 }}",
+       "rightValue": "",
+       "operator": {
+        "type": "boolean",
+        "operation": "true",
+        "singleValue": true
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "options": {}
+   },
+   "id": "84fcb54e-6c20-5068-b120-0df109aca165",
+   "name": "🔀 Achou?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    20,
+    820
+   ]
+  },
+  {
+   "parameters": {
+    "operation": "toBinary",
+    "sourceProperty": "b64",
+    "binaryPropertyName": "data",
+    "options": {
+     "mimeType": "={{ $json.mime }}",
+     "fileName": "={{ 'mascote.' + ($json.mime === 'image/png' ? 'png' : 'jpg') }}"
+    }
+   },
+   "id": "1ff4600e-8e32-5c64-9532-c49787ef17ad",
+   "name": "🧩 Vira arquivo",
+   "type": "n8n-nodes-base.convertToFile",
+   "typeVersion": 1.1,
+   "position": [
+    240,
+    760
+   ]
+  },
+  {
+   "parameters": {
+    "respondWith": "binary",
+    "options": {
+     "responseHeaders": {
+      "entries": [
+       {
+        "name": "Cache-Control",
+        "value": "public, max-age=86400"
+       },
+       {
+        "name": "Access-Control-Allow-Origin",
+        "value": "*"
+       },
+       {
+        "name": "Access-Control-Expose-Headers",
+        "value": "*"
+       }
+      ]
+     }
+    }
+   },
+   "id": "425a8b23-efce-5d31-8d91-a954e0d25af7",
+   "name": "📤 Entrega a imagem",
+   "type": "n8n-nodes-base.respondToWebhook",
+   "typeVersion": 1.1,
+   "position": [
+    460,
+    760
+   ]
+  },
+  {
+   "parameters": {
+    "respondWith": "text",
+    "responseBody": "não encontrada",
+    "options": {
+     "responseHeaders": {
+      "entries": [
+       {
+        "name": "Content-Type",
+        "value": "text/plain; charset=UTF-8"
+       },
+       {
+        "name": "Cache-Control",
+        "value": "no-store"
+       },
+       {
+        "name": "Access-Control-Allow-Origin",
+        "value": "*"
+       }
+      ]
+     },
+     "responseCode": 404
+    }
+   },
+   "id": "c412d7ff-a225-5e5b-b640-404b55af3cd3",
+   "name": "📤 Sem imagem",
+   "type": "n8n-nodes-base.respondToWebhook",
+   "typeVersion": 1.1,
+   "position": [
+    240,
+    900
+   ]
+  }
+ ],
+ "connections": {
+  "🔔 Criar conta": {
+   "main": [
+    [
+     {
+      "node": "📤 Criar conta",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🔔 Painel": {
+   "main": [
+    [
+     {
+      "node": "📤 Painel",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🔔 Página do mascote": {
+   "main": [
+    [
+     {
+      "node": "📤 Página do mascote",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🔔 API (POST)": {
+   "main": [
+    [
+     {
+      "node": "🐘 msc_api",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🐘 msc_api": {
+   "main": [
+    [
+     {
+      "node": "🔀 Precisa da IA?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🔀 Precisa da IA?": {
+   "main": [
+    [
+     {
+      "node": "📤 Já responde (pensando)",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "📤 Responde",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "📤 Já responde (pensando)": {
+   "main": [
+    [
+     {
+      "node": "🤖 IA cria a ficha do mascote",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🤖 IA cria a ficha do mascote": {
+   "main": [
+    [
+     {
+      "node": "🧩 Lê a ficha",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🧩 Lê a ficha": {
+   "main": [
+    [
+     {
+      "node": "🐘 Guarda a ficha (e põe as 3 opções na fila)",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "⏰ A cada 2 minutos (ímpares)": {
+   "main": [
+    [
+     {
+      "node": "🐘 Pega a próxima da fila",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🐘 Pega a próxima da fila": {
+   "main": [
+    [
+     {
+      "node": "🔀 Tem imagem na fila?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🔀 Tem imagem na fila?": {
+   "main": [
+    [
+     {
+      "node": "🎨 Gerador desenha (Pollinations)",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🎨 Gerador desenha (Pollinations)": {
+   "main": [
+    [
+     {
+      "node": "🧩 Guarda o original",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🧩 Guarda o original": {
+   "main": [
+    [
+     {
+      "node": "🔀 Saiu? Recorta?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🔀 Saiu? Recorta?": {
+   "main": [
+    [
+     {
+      "node": "🖌️ Vira BMP (para o código ler)",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "🧩 Arte com fundo (JPG)",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "🧩 Motivo da falha",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🖌️ Vira BMP (para o código ler)": {
+   "main": [
+    [
+     {
+      "node": "🧩 Tira o fundo e põe a borda",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🧩 Tira o fundo e põe a borda": {
+   "main": [
+    [
+     {
+      "node": "🔀 Recortou?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🔀 Recortou?": {
+   "main": [
+    [
+     {
+      "node": "🖌️ Comprime o PNG",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "🧩 Motivo da falha",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🖌️ Comprime o PNG": {
+   "main": [
+    [
+     {
+      "node": "🧩 Lê o PNG",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🧩 Lê o PNG": {
+   "main": [
+    [
+     {
+      "node": "🐘 Guarda a imagem",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🧩 Arte com fundo (JPG)": {
+   "main": [
+    [
+     {
+      "node": "🐘 Guarda a imagem",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🧩 Motivo da falha": {
+   "main": [
+    [
+     {
+      "node": "🐘 Guarda a imagem",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🔔 Imagem (GET)": {
+   "main": [
+    [
+     {
+      "node": "🐘 Lê a imagem",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🐘 Lê a imagem": {
+   "main": [
+    [
+     {
+      "node": "🔀 Achou?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🔀 Achou?": {
+   "main": [
+    [
+     {
+      "node": "🧩 Vira arquivo",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "📤 Sem imagem",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🧩 Vira arquivo": {
+   "main": [
+    [
+     {
+      "node": "📤 Entrega a imagem",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "settings": {
+  "executionOrder": "v1",
+  "saveManualExecutions": true,
+  "executionTimeout": 600,
+  "saveDataErrorExecution": "all",
+  "saveDataSuccessExecution": "all"
+ },
+ "pinData": {},
+ "meta": {
+  "templateCredsSetupCompleted": true
+ }
+}

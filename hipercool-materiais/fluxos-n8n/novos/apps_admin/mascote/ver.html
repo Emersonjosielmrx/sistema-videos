@@ -1,0 +1,44 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mascote · Kit de marca</title><meta name="theme-color" content="#050507">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>__CSS__
+.pag{max-width:1040px;margin:0 auto;padding:30px 18px 80px;position:relative;z-index:1}
+.xadrez{background-color:#e9edf2;background-image:linear-gradient(45deg,#d5dbe3 25%,transparent 25%,transparent 75%,#d5dbe3 75%),linear-gradient(45deg,#d5dbe3 25%,transparent 25%,transparent 75%,#d5dbe3 75%);background-size:18px 18px;background-position:0 0,9px 9px}
+.topo-m{display:grid;grid-template-columns:360px minmax(0,1fr);gap:26px;align-items:center}@media (max-width:860px){.topo-m{grid-template-columns:1fr}}
+.rosto{aspect-ratio:1;border-radius:28px;display:grid;place-items:center;background:radial-gradient(circle at 50% 40%,color-mix(in srgb,var(--pri) 35%,transparent),transparent 70%)}
+.rosto img{width:94%;height:94%;object-fit:contain;filter:drop-shadow(0 18px 28px rgba(0,0,0,.35))}
+.topo-m h1{font-size:clamp(34px,6vw,58px);font-weight:800;letter-spacing:-.03em;line-height:1}.slogan{font-size:20px;font-weight:700;color:var(--pri);margin:10px 0 14px}
+.cores{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.cor{display:flex;align-items:center;gap:8px;background:var(--card2);border:1px solid var(--borda);border-radius:12px;padding:6px 12px 6px 6px;cursor:pointer;font-size:13px}
+.cor i{width:30px;height:30px;border-radius:9px}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+.pose{border-radius:18px;aspect-ratio:1;display:grid;place-items:center;border:1px solid var(--borda);overflow:hidden}.pose img{width:92%;height:92%;object-fit:contain}
+.cena img{width:100%;height:100%;object-fit:cover}
+.bordao{background:var(--card2);border-left:3px solid var(--pri);border-radius:10px;padding:10px 14px;margin-bottom:8px;font-style:italic}
+.rod{text-align:center;color:var(--mu);font-size:12.5px;margin-top:34px}
+</style></head><body>
+<div class="pag" id="app"><div class="esqueleto" style="height:360px"></div></div>
+<script>
+const API = location.origin + '/webhook/msc-api';
+const IMG = id => location.origin + '/webhook/msc-img?id=' + id;
+__BASE__
+tema();
+(async () => {
+  const j = await api('pub_mascote', { codigo: new URLSearchParams(location.search).get('c') || '' });
+  if (!j.ok) { $('#app').innerHTML = `<div class="card vazio"><div class="em">🔎</div><b>Mascote não encontrado</b>Confira o link.</div>`; return; }
+  const M = j.mascote, F = M.ficha || {}, C = M.conta || {}, artes = M.artes || [];
+  document.documentElement.style.setProperty('--pri', (F.cores && F.cores[0] && F.cores[0].hex) || C.cor || '#F59E0B');
+  document.title = F.nome + ' · mascote de ' + C.nome;
+  const poses = artes.filter(a => a.tipo === 'pose'), cenas = artes.filter(a => a.tipo === 'cena');
+  $('#app').innerHTML = `<div class="aparece">
+    <div class="topo-m"><div class="rosto"><img src="${IMG(M.principal)}" alt="${esc(F.nome)}"></div>
+      <div><span class="selo pri">Mascote oficial de ${esc(C.nome)}</span><h1 style="margin-top:12px">${esc(F.nome)}</h1><div class="slogan">“${esc(F.slogan || '')}”</div>
+        <p class="mu">${esc(F.especie || '')} · ${esc(F.personalidade || '')}</p><p style="margin-top:10px">${esc(F.historia || '')}</p>
+        <div class="cores">${(F.cores || []).map(c => `<div class="cor" onclick="copiar('${c.hex}','Cor ${c.hex} copiada')"><i style="background:${c.hex}"></i><span><b>${esc(c.nome)}</b> ${c.hex}</span></div>`).join('')}</div></div></div>
+    <div class="g2" style="margin-top:26px"><div class="card"><h3>🗣️ Como ele fala</h3><p>${esc(F.voz || '')}</p><div style="margin-top:12px">${(F.bordoes || []).map(b => `<div class="bordao">${esc(b)}</div>`).join('')}</div></div>
+      <div class="card"><h3>📌 Regras de uso</h3><ul style="margin-left:18px">${(F.nao_fazer || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+        <h3 style="margin-top:14px">💡 Ideias de posts</h3><ul style="margin-left:18px">${(F.ideias_posts || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul></div></div>
+    ${poses.length ? `<div class="secao"><h2>🖼️ Poses (PNG sem fundo — toque para baixar)</h2></div><div class="grade">${poses.map(a => `<a class="pose xadrez" href="${IMG(a.imagem)}" download="${esc(F.nome)} - ${esc(a.nome)}.png" title="${esc(a.nome)}"><img src="${IMG(a.imagem)}" loading="lazy" alt="${esc(a.nome)}"></a>`).join('')}</div>` : ''}
+    ${cenas.length ? `<div class="secao"><h2>📸 Artes</h2></div><div class="grade">${cenas.map(a => `<a class="pose cena" href="${IMG(a.imagem)}" download title="${esc(a.nome)}"><img src="${IMG(a.imagem)}" loading="lazy" alt="${esc(a.nome)}"></a>`).join('')}</div>` : ''}
+    <div class="rod">${C.instagram ? `<a href="https://instagram.com/${esc(C.instagram)}" target="_blank" rel="noopener">@${esc(C.instagram)}</a> · ` : ''}Kit do mascote criado com IA</div></div>`;
+})();
+</script></body></html>

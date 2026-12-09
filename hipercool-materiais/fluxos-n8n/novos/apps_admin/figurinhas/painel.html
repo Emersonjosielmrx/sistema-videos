@@ -81,7 +81,7 @@ async function telaPacote(cod) {
     <button class="btn pri" id="bz">${ic('baixar')}<span>Baixar pacote</span></button>`;
   const falta = figs.filter(f => f.ativa && f.status !== 'pronta' && f.status !== 'gerando').length;
   $('#tela').innerHTML = `<div class="aparece">
-    ${ger ? `<div class="prog"><span class="girando"></span><div class="esp"><b>Gerando ${ger} figurinha(s)…</b><div class="mu pq">Sai 1 por minuto. Pode fechar esta página: elas continuam saindo.</div>
+    ${ger ? `<div class="prog"><span class="girando"></span><div class="esp"><b>Gerando ${ger} figurinha(s)…</b><div class="mu pq">Sai 1 a cada 2 minutos. Pode fechar esta página: elas continuam saindo.</div>
       <div class="barra-prog" style="margin-top:8px"><i style="width:${Math.round(100 * P.prontas / Math.max(1, P.total))}%"></i></div></div><b class="num">${P.prontas}/${P.total}</b></div>` : ''}
     ${!ger && falta ? `<div class="prog"><div class="esp"><b>${falta} figurinha(s) para gerar</b><div class="mu pq">As que já estão prontas não são refeitas.</div></div><button class="btn pri" id="bg">${ic('varinha')} Gerar agora</button></div>` : ''}
     <div class="grade">${figs.map(f => `<div class="fig${f.ativa ? '' : ' off'}">
@@ -92,7 +92,7 @@ async function telaPacote(cod) {
         <button class="btn fant ic" title="Refazer esta" data-rf="${f.id}" ${f.status === 'gerando' ? 'disabled' : ''}>${ic('varinha')}</button></div></div>`).join('')}</div>
     <p class="mu pq" style="margin-top:16px">💡 <b>Como pôr no WhatsApp:</b> baixe o pacote (.zip), abra um app de figurinhas (ex.: <i>Sticker Maker</i>), crie um pacote e importe os arquivos. Ou mande o link da página para os clientes.</p></div>`;
   $('#bz').onclick = () => ocupado($('#bz'), async () => { const k = await chama('pacote_zip', { codigo: cod }); if (k && k.ok) { aviso('Pacote pronto!'); location.href = IMG(k.zip); } });
-  if ($('#bg')) $('#bg').onclick = () => ocupado($('#bg'), async () => { if (await chama('pacote_gerar', { codigo: cod }, 'Na fila! Sai 1 por minuto.')) telaPacote(cod); });
+  if ($('#bg')) $('#bg').onclick = () => ocupado($('#bg'), async () => { if (await chama('pacote_gerar', { codigo: cod }, 'Na fila! Sai 1 a cada 2 minutos.')) telaPacote(cod); });
   $$('[data-at]').forEach(c => c.onchange = async () => { await chama('figurinha_ativa', { id: +c.dataset.at, ativa: c.checked }); c.closest('.fig').classList.toggle('off', !c.checked); });
   $$('[data-rf]').forEach(b => b.onclick = () => refazer(cod, figs.find(f => f.id === +b.dataset.rf)));
   if (ger) TIMER = setInterval(async () => { const k = await api('pacote_ver', { codigo: cod }); if (k.ok && (k.pacote.prontas !== P.prontas || !k.pacote.figurinhas.some(f => f.status === 'gerando'))) { clearInterval(TIMER); telaPacote(cod); } }, 12000);
@@ -151,7 +151,7 @@ function desenhaEditar() {
     const j = await chama('pacote_salvar', { codigo: ED.codigo || '', nome: ED.nome, personagem: ED.personagem, descricao: ED.descricao, referencia: ED.referencia, estilo: ED.estilo,
       com_frase: ED.com_frase, borda: ED.borda, refazer: !!mudou, frases: ED.frases.filter(f => f.frase.trim()) });
     if (!j) return;
-    if (gerar) { const g = await api('pacote_gerar', { codigo: j.codigo }); aviso(g.ok ? 'Na fila! Sai 1 figurinha por minuto.' : g.erro, !g.ok); } else aviso('Salvo!');
+    if (gerar) { const g = await api('pacote_gerar', { codigo: j.codigo }); aviso(g.ok ? 'Na fila! Sai 1 figurinha a cada 2 minutos.' : g.erro, !g.ok); } else aviso('Salvo!');
     abrir('pacote', j.codigo); };
   $('#e-salva').onclick = () => ocupado($('#e-salva'), () => salvar(false));
   $('#e-gera').onclick = () => ocupado($('#e-gera'), () => salvar(true));

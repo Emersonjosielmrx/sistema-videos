@@ -12039,6 +12039,14 @@
    "config": "2",
    "quando": "25/11 10:23",
    "nicho": "juridico"
+  },
+  "hinata_hyuga:kokoro:r1": {
+   "video": "D:\\hipercool-materiais\\animes recap\\shorts\\she-tried-to-seduce-the-marquess_cap1_20261208\\video.mp4",
+   "txt": "D:\\hipercool-materiais\\videos_voz_clonada\\hinata_hyuga\\v2_r1_kokoro_config1_08-12_2340_she-tried-to-seduce-the-marquess_cap1_20261208.txt",
+   "postagem": "D:\\hipercool-materiais\\animes recap\\shorts\\she-tried-to-seduce-the-marquess_cap1_20261208",
+   "config": "1",
+   "quando": "08/12 23:40",
+   "nicho": "anime"
   }
  },
  "falhas": {
@@ -12048,7 +12056,7 @@
   "homem_de_ferro_tony_stark:kokoro:r1": 1,
   "julius:kokoro:r1": 2
  },
- "proxima_config": "1",
+ "proxima_config": "2",
  "falhas_em": {
   "thomas_shelby_peaky_blinders:kokoro:r1": "2026-11-02T19:30:51",
   "thomas_shelby_peaky_blinders:francisca:r1": "2026-10-22T05:36:33",
