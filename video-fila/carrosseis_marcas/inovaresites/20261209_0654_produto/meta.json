@@ -1,0 +1,22 @@
+{
+ "conta": "inovaresites",
+ "marca": "Inovare Sites",
+ "capa": "Cliente olha sua página e não entende o que você vende?",
+ "origem": "roteiro do vídeo de produto",
+ "slides": [
+  {
+   "titulo": "O problema",
+   "texto": "Eu explicava o produto por texto, mas o cliente não conseguia imaginar como ele funcionava na prática."
+  },
+  {
+   "titulo": "Como funciona",
+   "texto": "O vídeo de demonstração fica dentro da página de vendas pronta e mostra o produto funcionando. A dúvida visual some."
+  },
+  {
+   "titulo": "O resultado",
+   "texto": "Hoje o cliente vê o produto em ação, entende rápido e a visita na página vira cliente."
+  }
+ ],
+ "legenda": "Quando o cliente vê o produto funcionando, a dúvida some e a decisão fica mais fácil. Página de vendas pronta com vídeo de demonstração integrado. Link no perfil.\n\n👉 Chame no direct • link no perfil",
+ "gerado_em": "2026-12-09T06:54:37"
+}

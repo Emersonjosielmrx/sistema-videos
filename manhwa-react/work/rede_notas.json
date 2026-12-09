@@ -9056,5 +9056,38 @@
    "cenareact": 0.0,
    "forjareact": 0.0
   }
+ },
+ "veo:alucinaai_20261208_235238": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fatochocante": 7.0,
+   "fiodameada": 5.0,
+   "animenoturno": 3.0,
+   "cenareact": 2.0,
+   "historiasemframes": 2.0,
+   "codigobilhao3d": 1.0
+  }
+ },
+ "veo:alienigenas_20261208_212556": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fatochocante": 6.0,
+   "fiodameada": 5.0,
+   "cenareact": 3.0,
+   "animenoturno": 2.0,
+   "historiasemframes": 2.0,
+   "codigobilhao3d": 1.0
+  }
+ },
+ "veo:danca_e_musica__20261208_161758": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "cenareact": 4.0,
+   "fatochocante": 3.0,
+   "animenoturno": 2.0,
+   "fiodameada": 2.0,
+   "historiasemframes": 1.0,
+   "vendasqueescalam": 1.0
+  }
  }
 }

@@ -1,37 +1,35 @@
-# Vigilância 24 h — 2026-12-09T03:51:21
+# Vigilância 24 h — 2026-12-09T07:50:54
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (27)
+## Alarmes desta volta (25)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
 - tarefa GloboSolar_Carrossel terminou com erro 267014
-- tiktok: 3 posts até 03:50, normal ~20
-- tiktok: mesmo erro 46x em 6 h
-- tiktok: mesmo erro 30x em 6 h
-- tiktok: mesmo erro 16x em 6 h
-- facebook: mesmo erro 10x em 6 h
-- facebook: mesmo erro 6x em 6 h
-- facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 114 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 112 h (limite 30 h)
-- Longos no YouTube: sem sucesso há 199 h (limite 36 h)
+- tiktok: 5 posts até 07:50, normal ~34
+- tiktok: mesmo erro 69x em 6 h
+- tiktok: mesmo erro 48x em 6 h
+- tiktok: mesmo erro 24x em 6 h
+- Carrossel Advance Solar: sem sucesso há 118 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 33 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 116 h (limite 30 h)
+- Longos no YouTube: sem sucesso há 203 h (limite 36 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
-- celulares: 7 vídeos esperando conferência da troca da @
+- celulares: 6 vídeos esperando conferência da troca da @
 - celulares: 4 celulares fora do adb
-- [ronda] TAREFAS COM ERRO: BackupCachesHipercool (0x1, 08 06:10)
-- [ronda] TAREFAS COM ERRO: BackupDriveVideos (0x1, 09 02:40)
-- [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 08 06:10)
-- [ronda] TAREFAS COM ERRO: DriveChaveRenovar (0x1, 08 04:20)
+- [ronda] MAQUINA: !! DISCO C QUASE CHEIO
+- [ronda] TAREFAS COM ERRO: BackupCachesHipercool (0x1, 09 06:10)
+- [ronda] TAREFAS COM ERRO: BackupDriveVideos (0x1, 09 06:40)
+- [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 09 06:10)
+- [ronda] TAREFAS COM ERRO: DriveChaveRenovar (0x1, 09 04:20)
 - [ronda] TAREFAS COM ERRO: GloboSolar_Carrossel (0x41306, 08 23:20)
+- [ronda] TAREFAS COM ERRO: ParceiroRvcHibrido (0x1, 09 07:05)
 - [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 09 01:30)
-- [ronda] TAREFAS COM ERRO: RecapAlimentar (0x1, 09 03:15)
-- [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
-- [ronda] sti: !! DISCO ACIMA DE 85% (86%)
+- [ronda] TAREFAS COM ERRO: VigiaCelularesIA (0x41306, 09 04:35)
 - [ronda] x200ma: [x200ma] !! FORA
 
-## Casos abertos (126)
+## Casos abertos (128)
 - [revisar] [ronda] ESTADO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min) (gemini-4-argon)
 - [consertar] Facebook Invento React: 0 Reels hoje (gemini-4-argon)
 - [consertar] [ronda] TAREFAS COM ERRO: ProxiesGratisTeste (0x41306, 30 00:00) (-)
@@ -158,9 +156,10 @@
 - [consertar] [ronda] TAREFAS COM ERRO: GloboSolar_Carrossel (0x41306, 08 23:20) (-)
 - [consertar] [ronda] TAREFAS COM ERRO: RecapAlimentar (0x1, 09 02:15) (-)
 - [consertar] [ronda] x200ma: [x200ma] !! FORA (-)
+- [consertar] Carrossel Globo Solar: sem sucesso há 30 h (limite 30 h) (-)
+- [consertar] [ronda] MAQUINA: !! DISCO C QUASE CHEIO (-)
 
 ## Últimos fechados
-- [falso] [ronda] TAREFAS COM ERRO: AbrirAdvance_tmp (0x1, 05 15:06) — - / -
 - [falso] [ronda] ESTADO: !! ESTADO QUEBRADO (pode travar o projeto; restaurar de .bak/.anterior): D:\video-fila\estado\vitrine_pendentes.json (0 byte) — - / -
 - [falso] [ronda] ESTADO: !! ESTADO QUEBRADO (pode travar o projeto; restaurar de .bak/.anterior): D:\recap_central_casa\estado.json (0 byte) — - / -
 - [falso] [ronda] TAREFAS COM ERRO: PainelClientes_Coletar (0x1, 06 15:02) — - / -
@@ -175,6 +174,7 @@
 - [dona] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): MusicasRVC — gemini-4-argon / -
 - [sem_mudanca] Facebook Forja React: 0 Reels hoje — gemini-4-argon / -
 - [sem_mudanca] [ronda] TAREFAS COM ERRO: FacebookVigia (0x1, 30 00:20) — gemini-4-argon / -
+- [falso] [ronda] TAREFAS COM ERRO: VigiaChats (0x41306, 09 05:10) — - / -
 
 ## Placar dos consertadores
 - **gemini-4-argon**: 116 casos, nota 3% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/24 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/3 (voltou 0), sem-sucesso-longos: 0/2 (voltou 0), sem-sucesso-msenergy: 0/3 (voltou 0), postagem-celulares: 0/9 (voltou 0), ronda-tarefa: 0/45 (voltou 0), ronda-producao-de-video: 0/4 (voltou 0), sem-sucesso-cortes: 0/3 (voltou 0), ronda-asusx: 0/5 (voltou 0), ronda-maquinas: 0/2 (voltou 0), ronda-sti: 0/2 (voltou 0), ronda-estado: 0/1 (voltou 0), postagem-facebook: 0/1 (voltou 0)

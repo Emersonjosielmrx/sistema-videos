@@ -1,0 +1,131 @@
+{
+ "conta": "inovaresites",
+ "produto": "landing_page",
+ "marca": "Inovare Sites",
+ "titulo": "Vídeo de demonstração que resolve a dúvida do cliente",
+ "legenda": "Quando o cliente vê o produto funcionando, a dúvida some e a decisão fica mais fácil. Página de vendas pronta com vídeo de demonstração integrado. Link no perfil.\n\n👉 Chame no direct • link no perfil",
+ "roteiro": {
+  "gancho_tela": "Cliente não entende seu produto?",
+  "pergunta_cliente": "Cliente olha sua página e não entende o que você vende?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Eu explicava o produto por texto, mas o cliente não conseguia imaginar como ele funcionava na prática.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "standing at a tidy, well lit counter of a small Brazilian shop, clean and professional",
+    "real_tema": "dono explica a dor do cliente que não entende o produto",
+    "destaques": [],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261208_175623_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "O vídeo de demonstração fica dentro da página de vendas pronta e mostra o produto funcionando. A dúvida visual some.",
+    "visual": "conversa",
+    "prompt_en": "",
+    "cenario_en": "",
+    "real_tema": "vídeo de demonstração integrado à página de vendas",
+    "destaques": [
+     "mostra o produto funcionando",
+     "dúvida visual some"
+    ],
+    "conversa": [
+     {
+      "de": "cliente",
+      "texto": "Como esse produto funciona de verdade?"
+     },
+     {
+      "de": "empresa",
+      "texto": "Veja o vídeo de demonstração na nossa página."
+     },
+     {
+      "de": "cliente",
+      "texto": "Ah, agora entendi o que ele faz."
+     },
+     {
+      "de": "empresa",
+      "texto": "Qualquer dúvida, é só chamar por aqui."
+     }
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Hoje o cliente vê o produto em ação, entende rápido e a visita na página vira cliente.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "standing in a bright, tidy small business office, well lit, professional",
+    "real_tema": "dono conta o resultado: visita vira cliente",
+    "destaques": [],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261208_175623_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261208_175623_1.png"
+   }
+  ],
+  "legenda": "Quando o cliente vê o produto funcionando, a dúvida some e a decisão fica mais fácil. Página de vendas pronta com vídeo de demonstração integrado. Link no perfil.",
+  "titulo": "Vídeo de demonstração que resolve a dúvida do cliente",
+  "modelo_roteiro": "gemini-4-argon",
+  "pauta_id": "apresentacao_visual_produto",
+  "pauta_tipo": "como_funciona",
+  "tempo_roteiro_s": 102,
+  "tentativas_roteiro": 4
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "fatos_desconhecidos",
+ "efeito_transicao": "glitch",
+ "trilha": "calm_chill.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\inovaresites_20261209_045653\\dono_3.mp4",
+ "duracao_s": 31.67,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-09T06:39:43",
+ "variante": "dono_abre_fecha",
+ "cenas_dono_feitas": [
+  1,
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [],
+ "veo_extra_feitos": [],
+ "veo_total": 2,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.39,
+   "fala": "Cliente olha sua página e não entende o que você vende?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.39,
+   "fim": 11.64,
+   "fala": "Eu explicava o produto por texto, mas o cliente não conseguia imaginar como ele funcionava na prática.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 11.64,
+   "fim": 19.89,
+   "fala": "O vídeo de demonstração fica dentro da página de vendas pronta e mostra o produto funcionando. A dúvida visual some.",
+   "tipo": "conversa"
+  },
+  {
+   "n": 3,
+   "ini": 19.89,
+   "fim": 27.72,
+   "fala": "Hoje o cliente vê o produto em ação, entende rápido e a visita na página vira cliente.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 27.72,
+   "fim": 31.67,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ]
+}

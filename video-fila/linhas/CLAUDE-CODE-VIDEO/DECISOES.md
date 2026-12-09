@@ -1,5 +1,6 @@
 # CLAUDE-CODE-VIDEO — DECISÕES (mais nova em cima)
 
+- 09/12 04:07 [melhorador] DESFEITO — NÃO REPROPOR: Gancho inicial e narração dinâmica — 1ª versão caiu 7.5 → 7.0
 - 08/12 14:36 [melhorador] APLICADO: Gancho inicial e narração dinâmica (remotion/EDITOR.md) — hipótese: Ajustar o gancho inicial para ser mais dinâmico e impactante, combinando com a aceleração da narração, deve aumentar a retenção inicial do espectador.; base 1ª versão 7.5; julga em 2 vídeo(s) de anuncio; desfazer: copiar 20261208_143602_EDITOR.md de volta. Modelos: {'analista': 'agy/gemini-3.8-flash-high', 'propositor': 'agy/gemini-3.8-flash-high', 'critico': 'agy/gemini-3.8-flash-high'}
 - 08/12 10:41 [melhorador] ficou: transicoes_palavra_chave — 1ª versão 7.25 → 7.5
 - 07/12 12:06 [melhorador] APLICADO: transicoes_palavra_chave (remotion/EDITOR.md) — hipótese: Aplica transições temáticas baseadas nas palavras-chave emocionais do roteiro (fogo, água, raio, impacto, glitch) além dos rasgos, aumentando o movimento, a dinâmica e a variação visual entre as cenas conforme pedido da dona.; base 1ª versão 7.25; julga em 2 vídeo(s) de anuncio; desfazer: copiar 20261207_120657_EDITOR.md de volta. Modelos: {'analista': 'agy/gemini-3.8-flash-high', 'propositor': 'agy/gemini-3.8-flash-high', 'critico': 'agy/gemini-3.8-flash-high'}

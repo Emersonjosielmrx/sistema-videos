@@ -1178,3 +1178,27 @@ STATUS: OK
 - Causa provável: Oscilação temporária de rede/daemon no PC2 já estabilizada automaticamente, e limites de cota/envio de plataformas.
 - CONSERTO PROPOSTO: Nenhum (Modo Só Aviso ativo — nenhuma intervenção ou alteração de código realizada; monitoramento e ciclos automáticos mantidos).
 - Estado: NADA A FAZER
+
+## 20261209_0455 — Guarda do disco D: com 3.44 GB livres, backup_drive e cache acionados, WiseMemoryOptimizer ativo
+- Motivo / O que achei (trecho de log): D: com 3.44 GB livres (abaixo de 8 GB). WiseMemoryOptimizer ativo (PID 33356, ~5.2 MB WS). Processos e filas operando normalmente, com backup_drive e cache já atuando no guardião.
+- Causa provável: Acúmulo natural de arquivos de trabalho, cache de navegador e geração de vídeos no disco D.
+- CONSERTO PROPOSTO: Nenhum (Modo só aviso ativo — aguardando liberação autônoma).
+- Estado: NADA A FAZER
+
+## 20261209_0535 — Alerta de disco C com 4.58 GB e D com 5.80 GB livres; modo só aviso ativo sem limpeza de arquivos.
+- Motivo / O que achei (trecho de log): C com 4.58 GB livres (abaixo de 5 GB), D com 5.80 GB livres. WiseMemoryOptimizer em execução (PID 33356). Sem travamentos críticos ou processos parados indevidamente.
+- Causa provável: Acúmulo natural de arquivos em cache/workspace e uso geral do sistema operacional.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso: proibido apagar arquivos ou fazer limpeza de workspace/materiais).
+- Estado: NADA A FAZER
+
+## 20261209_0616 — vigia geral: espaço em D: em 4.73 GB livres e WiseMemoryOptimizer ativo
+- Motivo / O que achei (trecho de log): Disco D: com 4.73 GB livres (abaixo do mínimo de 8 GB). Unidade D: com 161.29 GB usados de 166.02 GB total. WiseMemoryOptimizer em execução. Processos de produção e portas operando normalmente sem travamentos, com processos órfãos e remotion controlados.
+- Causa provável: Acúmulo natural de arquivos de produção, workspaces e caches de vídeo no disco D:.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso: proibido apagar arquivos de workspace/materiais ou fazer limpeza de disco).
+- Estado: NADA A FAZER
+
+## 20261209_0735 — recap longo: 19 de 19 GPUs sem conta (contas verificadas: 5 de 90)
+- Motivo / O que achei (trecho de log): anime_health_monitor.log / anime_ocioso.log indicam que o recap longo está pausado porque todas as 19 GPUs estão sem conta livre ou verificada, com um total de 5 contas verificadas de 90.
+- Causa provável: Esgotamento temporário das cotas das contas livres/verificadas disponíveis nas plataformas de geração para o lote atual de recaps longos.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso / Esgotamento temporário de cotas exige renovação natural ou intervenção externa).
+- Estado: NADA A FAZER
