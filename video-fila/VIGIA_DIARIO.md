@@ -5,6 +5,12 @@ Formato: data_hora — resumo / motivo / achei / fiz / como desfazer / estado.
 
 ---
 
+## 20261209_0915 — Atualização de modelos de texto descontinuados (agy/gemini-3.8-flash-high -> antigravity/gemini-3-flash)
+- Motivo / O que achei: Prompt do vigia relatou que o modelo agy/gemini-3.8-flash-high (em claude_client.py, cortes_juri.py, cortes_melhorador.json e cortes_ajustes.json) não existe mais no gateway OmniRoute.
+- Causa provável: Descontinuação do alias antigo no gateway de IA, gerando recusas textuais e falhas no roteiro/júri.
+- CONSERTO PROPOSTO / O que fez: Substituição de todas as referências restantes ao modelo descontinuado agy/gemini-3.8-flash-high por antigravity/gemini-3-flash nos arquivos claude_client.py, cortes_juri.py, cortes_melhorador.json e cortes_ajustes.json. Backup salvo em D:\video-fila\vigia_backups\20261209_0915\.
+- Estado: RESOLVIDO
+
 
 ## 20261115_0036 — recap longo: alimentador parou e GPUs sem conta livre
 - Motivo / O que achei (logs/parceiro_postar_auto.log / cliente.py): Recap longo com alimentador (cliente.py alimentar) parado e 14 de 20 GPUs sem conta livre (contas verificadas: 6 de 61). Wise Memory Optimizer ativo.
@@ -1201,4 +1207,15 @@ STATUS: OK
 - Motivo / O que achei (trecho de log): anime_health_monitor.log / anime_ocioso.log indicam que o recap longo está pausado porque todas as 19 GPUs estão sem conta livre ou verificada, com um total de 5 contas verificadas de 90.
 - Causa provável: Esgotamento temporário das cotas das contas livres/verificadas disponíveis nas plataformas de geração para o lote atual de recaps longos.
 - CONSERTO PROPOSTO: Nenhum (Modo Só Aviso / Esgotamento temporário de cotas exige renovação natural ou intervenção externa).
+- Estado: NADA A FAZER
+## 20261209_0835 — recap longo: alimentador (cliente.py alimentar) rodando regularmente no PC1
+- Motivo / O que achei (trecho de log): alimentar_pc2.log mostra que o alimentador (cliente.py alimentar) e o PC2 estão ativos, com disparos regulares e controle de filas de shorts e recaps (ex: [09/12 08:33:25] PC2 livre -> PC2 faz o Short LR66b8176Sk). O anime_health_monitor.log relata produção de anime ligada e 121 recaps gerados nas últimas 12h.
+- Causa provável: Funcionamento normal e contínuo do sistema de filas e do alimentador de recaps/shorts.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso: nenhuma intervenção ou alteração de código necessária, sistema estável).
+- Estado: NADA A FAZER
+
+## 20261209_1055 — parceiro-render: anime_auto.py rodando normalmente, log atualizou após processar short com sucesso
+- Motivo / O que achei (trecho de log): _parceiro_20261209.log mostrava última modificação às 01:36 (aguardando novos shorts / candidatos após concluir o vídeo 'nvh3jQFKwMs' às 01:34). Processo python ativo e funcionando corretamente.
+- Causa provável: Intervalo normal de verificação entre canais/shorts ou ausência de novos candidatos imediatos.
+- CONSERTO PROPOSTO: nenhum
 - Estado: NADA A FAZER

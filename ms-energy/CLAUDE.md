@@ -66,3 +66,8 @@ Instagram MS: Reel 08:40, 11:40, 14:40, 17:40, 20:40 (`MSEnergy_PostarInsta`) e 
 - 06/12: o ssh do pc1 entrega a resposta mas nao fecha a conexao (por isso falhava 5 de 7). voz_rvc_clone.py agora
   usa _ssh(): le a saida ate a marca "__FIM__" e encerra o ssh. Teste real 13:22: voz aplicada em 193 s.
   Bak: voz_rvc_clone.py.bak-20261206-marca. As 2 tentativas de 05/12 (retry, -n) foram desfeitas.
+
+- 09/12 (aba melhorias views): cache de cookies da MS renovado pelo Chrome do cofre (estava sem sessionid ->
+  placar_estilos da MS falhava com missing_required_variable_value desde nov e a MS nunca entrou no placar).
+  Bak: nsn\projeto-navegador-sem-navegador\cookies\cofre_ig_msenergycap.json.bak-20261209. Prova: linha
+  "[placar] msenergycap: mediana" em logs\vigia_pastas.log.

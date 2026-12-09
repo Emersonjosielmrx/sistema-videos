@@ -1,4 +1,4 @@
 import {registerRoot} from 'remotion';
-import {Raiz} from './videos/msenergycap_20261208_154047/index';
+import {Raiz} from './src/videos/advance_novoestrela_20261209_092049/Video';
 
 registerRoot(Raiz);

@@ -47,7 +47,7 @@
    "nome": "Instagram (contas de vídeo)",
    "log": "D:\\postador-de-videos\\logs\\instagram_{hoje}.log",
    "sucesso": "postados [1-9]",
-   "max_h": 14,
+   "max_h": 17, "_por_que_17": "09/12: janela 11:00-22:30; com 14 h alarmava toda manha antes da janela abrir (falso)",
    "projeto": "postador"
   },
   {

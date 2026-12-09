@@ -1,35 +1,39 @@
-# Vigilância 24 h — 2026-12-09T07:50:54
+# Vigilância 24 h — 2026-12-09T11:50:57
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (25)
+## Alarmes desta volta (29)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
-- tarefa GloboSolar_Carrossel terminou com erro 267014
-- tiktok: 5 posts até 07:50, normal ~34
-- tiktok: mesmo erro 69x em 6 h
-- tiktok: mesmo erro 48x em 6 h
-- tiktok: mesmo erro 24x em 6 h
-- Carrossel Advance Solar: sem sucesso há 118 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 33 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 116 h (limite 30 h)
-- Longos no YouTube: sem sucesso há 203 h (limite 36 h)
+- tiktok: 7 posts até 11:50, normal ~35
+- instagram: 0 posts até 11:50, normal ~5
+- tiktok: mesmo erro 50x em 6 h
+- tiktok: mesmo erro 43x em 6 h
+- tiktok: mesmo erro 17x em 6 h
+- facebook: mesmo erro 10x em 6 h
+- facebook: mesmo erro 6x em 6 h
+- facebook: mesmo erro 6x em 6 h
+- Carrossel Advance Solar: sem sucesso há 122 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 37 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 120 h (limite 30 h)
+- Longos no YouTube: sem sucesso há 207 h (limite 36 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
+- celulares: nenhum post OK há 3 h+ (5 ok de 6 hoje, 65 na fila)
 - celulares: 6 vídeos esperando conferência da troca da @
 - celulares: 4 celulares fora do adb
-- [ronda] MAQUINA: !! DISCO C QUASE CHEIO
 - [ronda] TAREFAS COM ERRO: BackupCachesHipercool (0x1, 09 06:10)
-- [ronda] TAREFAS COM ERRO: BackupDriveVideos (0x1, 09 06:40)
+- [ronda] TAREFAS COM ERRO: BackupDriveVideos (0x1, 09 10:40)
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 09 06:10)
 - [ronda] TAREFAS COM ERRO: DriveChaveRenovar (0x1, 09 04:20)
-- [ronda] TAREFAS COM ERRO: GloboSolar_Carrossel (0x41306, 08 23:20)
-- [ronda] TAREFAS COM ERRO: ParceiroRvcHibrido (0x1, 09 07:05)
+- [ronda] TAREFAS COM ERRO: ParceiroRvcHibrido (0x1, 09 11:05)
 - [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 09 01:30)
-- [ronda] TAREFAS COM ERRO: VigiaCelularesIA (0x41306, 09 04:35)
+- [ronda] TAREFAS COM ERRO: ShortsNoASUSX (0x1, 09 11:16)
+- [ronda] TAREFAS COM ERRO: ShortsNoITAU (0x1, 09 11:11)
+- [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 - [ronda] x200ma: [x200ma] !! FORA
 
-## Casos abertos (128)
+## Casos abertos (129)
 - [revisar] [ronda] ESTADO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min) (gemini-4-argon)
 - [consertar] Facebook Invento React: 0 Reels hoje (gemini-4-argon)
 - [consertar] [ronda] TAREFAS COM ERRO: ProxiesGratisTeste (0x41306, 30 00:00) (-)
@@ -158,6 +162,7 @@
 - [consertar] [ronda] x200ma: [x200ma] !! FORA (-)
 - [consertar] Carrossel Globo Solar: sem sucesso há 30 h (limite 30 h) (-)
 - [consertar] [ronda] MAQUINA: !! DISCO C QUASE CHEIO (-)
+- [vigia_rodando] instagram: 0 posts até 11:50, normal ~5 (-)
 
 ## Últimos fechados
 - [falso] [ronda] ESTADO: !! ESTADO QUEBRADO (pode travar o projeto; restaurar de .bak/.anterior): D:\video-fila\estado\vitrine_pendentes.json (0 byte) — - / -

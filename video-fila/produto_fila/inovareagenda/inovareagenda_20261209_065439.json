@@ -1,0 +1,118 @@
+{
+ "conta": "inovareagenda",
+ "produto": "agenda_ia",
+ "marca": "Inovare Agenda",
+ "titulo": "Como automatizar o WhatsApp da sua barbearia sem parar o atendimento",
+ "legenda": "Quem vive de horário marcado não pode parar o atendimento para responder mensagens. Automatize sua recepção e foque no seu trabalho.\n\nLink no perfil.\n\n👉 Chame no direct • link no perfil\n\n#agendamentoonline #clinica #salaodebeleza #barbearia #inteligenciaartificial",
+ "roteiro": {
+  "gancho_tela": "Atendimento no WhatsApp",
+  "pergunta_cliente": "Preciso parar o meu atendimento para responder o WhatsApp?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Com a mão cheia de cabelo, eu precisava parar o atendimento para mexer no celular.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "a clean and modern barber shop counter, tidy and well lit, professional atmosphere, cinematic",
+    "destaques": [
+     "parar o atendimento",
+     "mexer no celular"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovareagenda_20261209_070219_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "A Agenda IA assume os agendamentos automáticos no WhatsApp e evita interrupções no serviço.",
+    "visual": "veo",
+    "prompt_en": "a busy Brazilian barber cutting a client hair with complete focus, clean professional barbershop, warm lighting, cinematic shot",
+    "cenario_en": "",
+    "destaques": [
+     "agendamentos automáticos",
+     "evita interrupções"
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Agora meu serviço flui sem pausas, com atendimento vinte e quatro horas por dia.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "a clean and modern barber shop counter, tidy and well lit, professional atmosphere, cinematic",
+    "destaques": [
+     "serviço flui sem pausas",
+     "vinte e quatro horas"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovareagenda_20261209_070219_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovareagenda_20261209_070219_1.png"
+   }
+  ],
+  "legenda": "Quem vive de horário marcado não pode parar o atendimento para responder mensagens. Automatize sua recepção e foque no seu trabalho.\n\nLink no perfil.",
+  "titulo": "Como automatizar o WhatsApp da sua barbearia sem parar o atendimento",
+  "modelo_roteiro": "antigravity/gemini-3.8-flash-tiered (Argon falhou)",
+  "pauta_id": "barbeiro_sujo",
+  "pauta_tipo": "dor",
+  "tempo_roteiro_s": 460,
+  "tentativas_roteiro": 3
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "moana",
+ "efeito_transicao": "eletrico",
+ "trilha": "Beyond - Patrick Patrikios.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\inovareagenda_20261209_065439\\dono_3.mp4",
+ "duracao_s": 30.88,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-09T08:45:37",
+ "variante": "cinco_veo",
+ "cenas_dono_feitas": [
+  1,
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [],
+ "veo_extra_feitos": [
+  "abertura"
+ ],
+ "veo_total": 3,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.63,
+   "fala": "Preciso parar o meu atendimento para responder o WhatsApp?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.63,
+   "fim": 11.26,
+   "fala": "Com a mão cheia de cabelo, eu precisava parar o atendimento para mexer no celular.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 11.26,
+   "fim": 19.1,
+   "fala": "A Agenda IA assume os agendamentos automáticos no WhatsApp e evita interrupções no serviço.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 3,
+   "ini": 19.1,
+   "fim": 26.94,
+   "fala": "Agora meu serviço flui sem pausas, com atendimento vinte e quatro horas por dia.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 26.94,
+   "fim": 30.88,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ]
+}

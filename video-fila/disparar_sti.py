@@ -340,7 +340,14 @@ def buscar():
             log(f"[!] postagem não disparada ({type(e).__name__}) — a tarefa de 30 min pega")
     else:
         rc2, cauda = _ssh(f"tail -c 600 ~/{R_BASE}/logs/sti_short_{shlex.quote(vid)}.log", 60)
-        _falhou(vid, f"terminou (rc {fim}) sem ficha: {' '.join(cauda.split())[-220:]}")
+        # 09/12 (aba SAUDE): fonte SEM FALA (roteiro com 0/1 frase, transcricao LIXO/vazia) e defeito do VIDEO, nao da
+        # maquina — igual ao PC3 desde 12/11. asusx/itau/STI pausavam 2 h a cada 3 fontes mudas. STI_FALHA_VIDEO_NAO_CONTA=0 volta.
+        if os.environ.get("STI_FALHA_VIDEO_NAO_CONTA", "1") != "0" and any(
+                k in cauda for k in ("roteiro com 0 frase", "roteiro com 1 frase", "sem transcrição disponível",
+                                     "transcrição como LIXO", "transcrição parece vazia")):
+            log(f"STI: o Short {vid} não saiu por causa do VÍDEO (sem fala) — não conta como falha da máquina")
+        else:
+            _falhou(vid, f"terminou (rc {fim}) sem ficha: {' '.join(cauda.split())[-220:]}")
     _ssh(f"rm -rf ~/{R_BASE}/workspace/anime/{shlex.quote(vid)}_* ; "
          f"find ~/{R_BASE}/logs -name 'sti_short_*' -mtime +3 -delete", 120)
     EST.unlink(missing_ok=True)
@@ -376,7 +383,9 @@ def _sti_livre():
     # Short = 4 de 261 min. O que derruba o STI é os DOIS juntos. A conta antiga somava os processos-filho do Chrome
     # (1 navegador = "4") e o limite 5 nunca barrava. Agora conta navegadores de verdade e não aceita nenhum
     # (STI_CHROMES_MAX, padrão 0) — fora o telão (porta 9470), que é só o painel parado.
-    if chromes > int(os.environ.get("STI_CHROMES_MAX", "0")):
+    # 09/12 (aba SAUDE): o limite 0 foi medido no STI (superaquecia). Os clones asusx/itau ficam 43-52 °C com 1 navegador
+    # e passavam horas parados por ele (itau 9 Shorts em 09/12). Nos clones o padrão é 1; a trava de 70 °C acima continua.
+    if chromes > int(os.environ.get("STI_CHROMES_MAX", "0" if ALVO == "sti" else "1")):
         return False, f"STI com {chromes} navegador(es) de upload/Veo aberto(s) — Short junto superaquece (espera fechar)"
     vez = _vez_do_sti()
     if vez and vez != VEZ_SHORT:
