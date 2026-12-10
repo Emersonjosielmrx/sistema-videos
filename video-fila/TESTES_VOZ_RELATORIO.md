@@ -1,13 +1,13 @@
-# Teste gradual de formatos e vozes — 09/12 23:35
+# Teste gradual de formatos e vozes — 10/12 02:35
 
 Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: recapd `bin\anime_testes.py`, config `config\testes_voz.json` (ligado=True, 15% dos Shorts com clone + 15% pros promovidos).
 
-**Controle (solo):** 1078.0 de 2185 Shorts medidos passaram da mediana do canal (taxa 0.49). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
+**Controle (solo):** 1081.0 de 2190 Shorts medidos passaram da mediana do canal (taxa 0.49). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
 
 | Item | Estado | Produzidos | Refeitos solo | Segurados | Postados | Medidos 48 h | Vitórias | Taxa | Views (mediana) | Continuaram (mediana) | Áudio ok/ruim | Falhas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| voz:cintilante_she_ra_flavia_saddy | testando | 60 | 0 | 0 | 49 | 36 | 23.0/44 | 0.52 | 9 | 49% (12) | 59/0 | 0 |
-| voz:moana | testando | 13 | 0 | 0 | 8 | 7 | 21.0/38 | 0.55 | 278 | 50% (6) | 13/0 | 0 |
+| voz:cintilante_she_ra_flavia_saddy | testando | 60 | 0 | 0 | 49 | 36 | 23.0/44 | 0.52 | 9 | 49% (11) | 59/0 | 0 |
+| voz:moana | testando | 13 | 0 | 0 | 8 | 7 | 21.0/38 | 0.55 | 278 | 50% (5) | 13/0 | 0 |
 | voz:chapolin_colorado | testando | 9 | 0 | 0 | 7 | 6 | 13.5/29 | 0.47 | 6 | 53% (2) | 9/0 | 0 |
 | voz:chamber_valorant | promovido | 2 | 0 | 0 | 1 | 1 | 10.0/15 | 0.65 | 1091 | 36% (1) | 2/0 | 0 |
 | formato:chaves_chiquinha | testando | 24 | 0 | 0 | 14 | 10 | 5.5/13 | 0.43 | 53 | 47% (5) | 22/0 | 0 |
@@ -39,7 +39,7 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | voz:kratos_god_of_war_2018 | testando | 2 | 0 | 0 | 2 | 2 | 1.5/2 | 0.62 | 1537 | 53% (1) | 2/0 | 0 |
 | voz:mulher_maravilha | testando | 2 | 0 | 0 | 2 | 2 | 1.0/2 | 0.50 | 1003 | 21% (1) | 2/0 | 0 |
 | voz:pan_dbz | testando | 2 | 0 | 0 | 1 | 1 | 1.0/2 | 0.50 | 0 | - | 2/0 | 0 |
-| voz:puss_in_boots_gato_de_botas_portuguese_d | testando | 2 | 0 | 0 | 2 | 2 | 1.0/2 | 0.50 | 2007 | 56% (2) | 2/0 | 0 |
+| voz:puss_in_boots_gato_de_botas_portuguese_d | testando | 2 | 0 | 0 | 2 | 2 | 1.0/2 | 0.50 | 2007 | 23% (1) | 2/0 | 0 |
 | voz:ram | testando | 2 | 0 | 0 | 1 | 1 | 0.5/2 | 0.38 | 0 | - | 2/0 | 0 |
 | voz:seu_madruga | testando | 2 | 0 | 0 | 1 | 1 | 1.0/2 | 0.50 | 83 | 35% (1) | 2/0 | 0 |
 | formato:trio_chaves | testando | 4 | 0 | 0 | 2 | 1 | 0.5/1 | 0.50 | 0 | - | 2/0 | 0 |

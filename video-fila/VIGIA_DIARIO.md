@@ -1264,3 +1264,21 @@ STATUS: OK
 - CONSERTO PROPOSTO: nenhum
 - Estado: NADA A FAZER
 
+## 20261210_0037 — Vigia geral: D: com 3.40 GB livres, WiseMemoryOptimizer ativo e processos operando normalmente
+- Motivo / O que achei (trecho de log): D: com 3.40 GB livres (abaixo de 8 GB). Processo WiseMemoryOptimizer ativo (PID 33356, ~10.6 MB WS). Fila e processos python/pythonw operando normalmente sem travamentos, com backup_drive e cache já atuando no guardião.
+- Causa provável: Acúmulo natural de arquivos de trabalho, cache de navegador e geração de vídeos no disco D.
+- CONSERTO PROPOSTO: Nenhum (Modo só aviso ativo — aguardando liberação autônoma).
+- Estado: NADA A FAZER
+
+
+## 20261210_0157 — recap longo: PC2 (worker) offline/inacessível ou timeout em requisição
+- Motivo / O que achei (trecho de log): anime_health_monitor.log indica que o worker PC2 não responde em [('100.125.7.77', 8772), ('192.168.18.7', 8771)] e anime_ocioso mostra [worker] /run-anime falhou (1/3): HTTPError: HTTP Error 408: Request Timeout.
+- Causa provável: Segundo computador (PC2) desligado ou daemon do worker inativo / sem comunicação de rede.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso). Ligar o PC2 e iniciar o daemon do worker se necessário.
+- Estado: NADA A FAZER
+
+## 20261210_0235 — recap longo: alimentador (cliente.py alimentar) não está rodando no PC1 — religando RecapAlimentar
+- Motivo / O que achei: O `anime_health_monitor.log` reporta periodicamente `worker PC2 NAO responde em [('100.125.7.77', 8772), ('192.168.18.7', 8771)] — cheque se o PC2 esta ligado e o daemon rodando`, indicando que o PC2 / alimentador não está ativo ou respondendo na rede.
+- Causa provável: O PC2 ou o daemon alimentador correspondente está offline ou sem comunicação na rede local/Tailscale.
+- CONSERTO PROPOSTO: Nenhum (Modo só aviso ativo — nenhuma intervenção ou alteração de código ou processo foi feita).
+- Estado: PRECISA REVISÃO

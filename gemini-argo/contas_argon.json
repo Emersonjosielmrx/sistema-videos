@@ -4,34 +4,37 @@
    "email": "emersonjosiel2029@gmail.com",
    "apelido": "emersonjosiel2029",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-10T00:02",
+   "ultimo_uso": "2026-12-10T03:47",
    "erros_seguidos": 0,
-   "volta_exata": true,
+   "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 3812,
+    "ok": 3892,
     "erros": 554,
-    "seg_total": 128896.2
+    "seg_total": 132658.0
    },
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
-   "voltou_em": "2026-12-09T20:16",
-   "cookies_novos_em": "<SEGREDO_REMOVIDO>"
+   "voltou_em": "2026-12-10T03:20",
+   "cookies_novos_em": "<SEGREDO_REMOVIDO>",
+   "confirmar_volta": true,
+   "espera_min": 14,
+   "sem_cota_ate": "2026-12-10T04:02"
   },
   {
    "email": "emersonjosiel2030@gmail.com",
    "apelido": "emersonjosiel2030",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-09T23:44",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-10T03:59",
+   "erros_seguidos": 1,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 2221,
-    "erros": 497,
-    "seg_total": 88431.9
+    "ok": 2265,
+    "erros": 500,
+    "seg_total": 90414.4
    },
-   "voltou_em": "2026-12-09T22:01",
-   "ultimo_erro": "HTTPSConnectionPool(host='gemini.google.com', port=443): Max retries exceeded with url: /app (Caused by SSLError(SSLEOFE",
+   "voltou_em": "2026-12-10T02:19",
+   "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
   {
@@ -98,18 +101,22 @@
    "email": "inovaremanhwaversethai@gmail.com",
    "apelido": "inovaremanhwaversethai",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-09T21:46",
+   "ultimo_uso": "2026-12-10T01:32",
    "erros_seguidos": 0,
-   "volta_exata": false,
+   "volta_exata": true,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1516,
-    "erros": 582,
-    "seg_total": 60782.5
+    "ok": 1536,
+    "erros": 583,
+    "seg_total": 61954.9
    },
    "ultimo_erro": "resposta vazia",
-   "voltou_em": "2026-12-09T08:11",
-   "cookies_novos_em": "<SEGREDO_REMOVIDO>"
+   "voltou_em": "2026-12-10T01:27",
+   "cookies_novos_em": "<SEGREDO_REMOVIDO>",
+   "confirmar_volta": true,
+   "espera_min": 14,
+   "sem_cota_ate": "2026-12-10T04:43",
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "solarmundo195@gmail.com",
@@ -136,30 +143,33 @@
    "email": "inovaremanhwabr@gmail.com",
    "apelido": "inovaremanhwabr",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-09T13:26",
+   "ultimo_uso": "2026-12-10T03:54",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1480,
+    "ok": 1510,
     "erros": 426,
-    "seg_total": 52112.3
+    "seg_total": 53663.5
    },
    "ultimo_erro": "resposta vazia",
    "volta_exata": false,
-   "voltou_em": "2026-12-09T13:26",
-   "cookies_novos_em": "<SEGREDO_REMOVIDO>"
+   "voltou_em": "2026-12-10T00:48",
+   "cookies_novos_em": "<SEGREDO_REMOVIDO>",
+   "confirmar_volta": true,
+   "espera_min": 14,
+   "sem_cota_ate": "2026-12-10T04:13"
   },
   {
    "email": "inovaremanhwaverseing@gmail.com",
    "apelido": "inovaremanhwaverseing",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-09T13:32",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-10T04:00",
+   "erros_seguidos": 1,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1391,
-    "erros": 466,
-    "seg_total": 53611.3
+    "ok": 1401,
+    "erros": 467,
+    "seg_total": 54610.8
    },
    "volta_exata": false,
    "voltou_em": "2026-12-09T13:32",
@@ -528,12 +538,12 @@
    "email": "entrevistacomia@gmail.com",
    "apelido": "entrevistacomia",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-08T08:28",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-12-10T02:28",
+   "erros_seguidos": 2,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 30,
-    "erros": 144,
+    "erros": 145,
     "seg_total": 1313.3
    },
    "ultimo_erro": "entrevistacomia: ressincronização pelo cofre falhou (conta deslogada?)",
