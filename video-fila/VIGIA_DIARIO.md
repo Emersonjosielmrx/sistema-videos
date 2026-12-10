@@ -1308,3 +1308,18 @@ STATUS: OK
 - Causa provável: Acúmulo natural de arquivos temporários e caches de produção no disco D:.
 - CONSERTO PROPOSTO: Nenhum (Modo Só Aviso, espaço gerenciado automaticamente pelo sistema de limpeza e caches).
 - Estado: NADA A FAZER
+## 20261210_1315 — Vigia geral: disco D: com 1.83 GB livres e WiseMemoryOptimizer ativo
+- Motivo / O que achei (trecho de log): Disco D: com ~1.83 GB livres (abaixo de 5 GB), guardião do disco acionando backup_drive e cache do navegador. WiseMemoryOptimizer ativo (PID 33356). Worker PC2 online e processando filas.
+- Causa provável: Geração contínua de vídeos e acúmulo normal de materiais temporários e caches de navegador no disco D.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso — limpeza e caches já acionados pelo guardião do disco).
+- Estado: NADA A FAZER
+## 20261210_1415 — recap longo: PC2 (worker) offline/inacessível na porta 8772
+- Motivo / O que achei (trecho de log): `anime_health_monitor.log` indica `worker PC2 NAO responde em [('100.125.7.77', 8772), ('192.168.18.7', 8771)]`
+- Causa provável: PC2 desligado, sem rede ou com o daemon/serviço inativo.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso) — verificar se o PC2 está ligado na tomada/rede e religar o daemon worker se necessário.
+- Estado: PRECISA REVISÃO
+## 20261210_1515 — recap longo: alimentador (cliente.py alimentar) não está rodando no PC1 — religando RecapAlimentar
+- Motivo / O que achei (trecho de log): anime_health_monitor.log relata "worker PC2 NAO responde em [('100.125.7.77', 8772), ('192.168.18.7', 8771)] — cheque se o PC2 esta ligado e o daemon rodando", e alimentar_pc2.log mostra que a comunicação e disparos estão suspensos pela ausência de resposta do PC2.
+- Causa provável: PC2 offline ou daemon alimentador/worker parado na rede/Tailscale.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso ativo — nenhuma intervenção ou alteração de código ou processo foi feita). Verificar fisicamente o PC2 e garantir que o worker/daemon esteja ativo.
+- Estado: PRECISA REVISÃO

@@ -2335,3 +2335,5 @@
 - 2026-12-10 01:26 | propor | OK | CONSERTO PEDIDO PELA VIGILÂNCIA. PROBLEMA: [ronda] TAREFAS COM ERRO: LongoHibrido_Etapa1 (0x1, 30 16:20) EVIDÊNCIA: Acha → [20261210_000214_5bed.md](20261210_000214_5bed.md)
 - 2026-12-10 03:33 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: ControladorVideos (0x1, 10 03:20) EVIDÊNCIA: Achado pel → [20261210_033115_fe09.md](20261210_033115_fe09.md)
 - 2026-12-10 11:32 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): DSnap → [20261210_113101_188b.md](20261210_113101_188b.md)
+- 2026-12-10 14:32 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] x200ma: !! RAM LIVRE ABAIXO DE 500 MB (487 MB) EVIDÊNCIA: Achado pela RON → [20261210_143140_42fc.md](20261210_143140_42fc.md)
+- 2026-12-10 14:51 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): celulares: nenhum post OK há 3 h+ (2 ok de 4 hoje, 64 na fila) EVIDÊNCIA: último  → [20261210_145101_d2d9.md](20261210_145101_d2d9.md)

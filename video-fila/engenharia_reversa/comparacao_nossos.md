@@ -1,12 +1,12 @@
-# Os nossos Shorts medidos — 10/12 11:21
+# Os nossos Shorts medidos — 10/12 15:21
 
-Gerado por `medir_nossos.py` (sem IA). Medidos 760: elegíveis 263, não elegíveis 455, sem dado 42. Elegível = o feed deu o lote de teste (Fable ER_01).
+Gerado por `medir_nossos.py` (sem IA). Medidos 761: elegíveis 263, não elegíveis 456, sem dado 42. Elegível = o feed deu o lote de teste (Fable ER_01).
 
 ## 1. O feed mostrou x não mostrou
 
 ### Geral
 
-| medida | elegível (n 263) | não elegível (n 455) |
+| medida | elegível (n 263) | não elegível (n 456) |
 |---|---|---|
 | dur | 38.90 | 46.70 |
 | cortes_s | 0.51 | 0.45 |
@@ -16,7 +16,7 @@ Gerado por `medir_nossos.py` (sem IA). Medidos 760: elegíveis 263, não elegív
 | vol_2s | -16.40 | -16.60 |
 | vol_dif | 0.40 | 0.30 |
 | silencio_ini_s | 0.00 | 0.00 |
-| pct_media | 54.00 | 51.06 |
+| pct_media | 53.95 | 51.06 |
 
 ### Elegível (A) x não elegível (B) — no MESMO canal (23 canais)
 
@@ -36,39 +36,39 @@ Gerado por `medir_nossos.py` (sem IA). Medidos 760: elegíveis 263, não elegív
 
 ### Geral
 
-| medida | 2º lote (n 102) | 1º lote (n 161) |
+| medida | 2º lote (n 101) | 1º lote (n 162) |
 |---|---|---|
-| dur | 28.40 | 48.10 |
-| cortes_s | 0.41 | 0.55 |
+| dur | 28.30 | 48.00 |
+| cortes_s | 0.41 | 0.54 |
 | cortes_2s | 0.00 | 1.00 |
-| primeiro_corte | 2.04 | 1.77 |
+| primeiro_corte | 2.07 | 1.75 |
 | maior_plano_s | 7.00 | 6.00 |
-| vol_2s | -16.55 | -16.40 |
+| vol_2s | -16.60 | -16.40 |
 | vol_dif | 0.40 | 0.40 |
 | silencio_ini_s | 0.00 | 0.00 |
-| pct_media | 85.75 | 39.08 |
+| pct_media | 85.67 | 39.12 |
 
 ### 2º lote (A) x 1º lote (B) — no MESMO canal (19 canais)
 
 | medida | mediana da diferença (A − B) | canais A maior / A menor |
 |---|---|---|
 | dur | -11.80 | 2 / 17 |
-| cortes_s | -0.12 | 6 / 13 |
+| cortes_s | -0.22 | 6 / 13 |
 | cortes_2s | +0.00 | 3 / 9 |
 | primeiro_corte | +0.35 | 11 / 8 |
 | maior_plano_s | +2.05 | 13 / 6 |
-| vol_2s | +0.05 | 10 / 7 |
+| vol_2s | +0.00 | 9 / 8 |
 | vol_dif | +0.10 | 10 / 9 |
 | silencio_ini_s | +0.00 | 0 / 0 |
-| pct_media | +41.68 | 19 / 0 |
+| pct_media | +40.11 | 19 / 0 |
 
 ## 3. Duração
 
 | duração | n | % elegível | mediana % assistido (elegíveis) |
 |---|---|---|---|
-| 0–20 s | 64 | 40% | 105.14 |
+| 0–20 s | 65 | 40% | 105.14 |
 | 20–30 s | 166 | 39% | 66.23 |
-| 30–45 s | 165 | 45% | 53.32 |
+| 30–45 s | 165 | 45% | 52.95 |
 | 45–60 s | 106 | 35% | 45.64 |
-| 60–90 s | 149 | 35% | 36.97 |
+| 60–90 s | 149 | 35% | 36.83 |
 | 90–999 s | 110 | 23% | 27.96 |

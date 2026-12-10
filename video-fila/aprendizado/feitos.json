@@ -4613,5 +4613,10 @@
   "em": "2026-12-09T23:56:15",
   "achados": 1,
   "erros": "claude-sonnet: HTTPError HTTP Error 503: Service Unavailable"
+ },
+ "pUhYcGLQM9I_THE_ENTIRE_CHAINSAW_MAN_ANIME_STORY_RECA": {
+  "em": "2026-12-10T12:36:33",
+  "achados": 1,
+  "erros": "claude-sonnet: HTTPError HTTP Error 503: Service Unavailable"
  }
 }

@@ -162,8 +162,8 @@
   ]
  },
  "misterios_noturnos": {
-  "degrau": 2,
-  "mudou_em": "2026-12-04T08:30:49",
+  "degrau": 3,
+  "mudou_em": "2026-12-10T14:30:49",
   "historico": [
    {
     "quando": "2026-11-28T20:01:54",
@@ -172,6 +172,11 @@
    },
    {
     "quando": "2026-12-04T08:30:49",
+    "delta": 1,
+    "motivo": "encheu o teto, sem bloqueio"
+   },
+   {
+    "quando": "2026-12-10T14:30:49",
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }

@@ -1,38 +1,35 @@
-# Vigilância 24 h — 2026-12-10T11:51:00
+# Vigilância 24 h — 2026-12-10T15:50:57
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (28)
+## Alarmes desta volta (25)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
 - tarefa GloboSolar_Reel terminou com erro 267014
-- tiktok: mesmo erro 18x em 6 h
-- tiktok: mesmo erro 14x em 6 h
-- tiktok: mesmo erro 10x em 6 h
+- solares: 2 posts até 15:50, normal ~5
 - facebook: mesmo erro 10x em 6 h
 - facebook: mesmo erro 6x em 6 h
 - facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 146 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 61 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 144 h (limite 30 h)
-- Longos no YouTube: sem sucesso há 231 h (limite 36 h)
+- Carrossel Advance Solar: sem sucesso há 150 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 65 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 148 h (limite 30 h)
+- Longos no YouTube: sem sucesso há 235 h (limite 36 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - celulares: 6 vídeos esperando conferência da troca da @
-- celulares: 4 celulares fora do adb
-- [ronda] MAQUINA: !! DISCO C QUASE CHEIO
 - [ronda] TAREFAS COM ERRO: BackupCachesHipercool (0x1, 10 06:10)
-- [ronda] TAREFAS COM ERRO: BackupDriveVideos (0x1, 10 10:40)
+- [ronda] TAREFAS COM ERRO: BackupDriveVideos (0x1, 10 14:40)
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 10 06:10)
 - [ronda] TAREFAS COM ERRO: DriveChaveRenovar (0x1, 10 04:20)
-- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 10 09:20)
+- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 10 13:20)
 - [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 10 01:30)
-- [ronda] TAREFAS COM ERRO: RecapAlimentar (0x1, 10 11:15)
-- [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): DSnapAvulso
+- [ronda] TAREFAS COM ERRO: RecapAlimentar (0x1, 10 15:15)
+- [ronda] TAREFAS COM ERRO: ShortsNoASUSX (0x1, 10 15:16)
+- [ronda] TAREFAS COM ERRO: ShortsNoITAU (0x1, 10 15:11)
+- [ronda] PRODUCAO DE VIDEO: !! ia-midia parado ha 13 h (limite 12 h)
 - [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
-- [ronda] x200ma: [x200ma] !! FORA
 
-## Casos abertos (127)
+## Casos abertos (128)
 - [revisar] [ronda] ESTADO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min) (gemini-4-argon)
 - [consertar] Facebook Invento React: 0 Reels hoje (gemini-4-argon)
 - [consertar] canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (gemini-4-argon)
@@ -160,9 +157,9 @@
 - [consertar] [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 09 21:20) (-)
 - [consertar] [ronda] TAREFAS COM ERRO: ControladorVideos (0x1, 10 03:20) (-)
 - [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): DSnapAvulso (-)
+- [consertar] celulares: nenhum post OK há 3 h+ (2 ok de 4 hoje, 64 na fila) (-)
 
 ## Últimos fechados
-- [dona] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): MusicasRVC — gemini-4-argon / -
 - [sem_mudanca] Facebook Forja React: 0 Reels hoje — gemini-4-argon / -
 - [sem_mudanca] [ronda] TAREFAS COM ERRO: FacebookVigia (0x1, 30 00:20) — gemini-4-argon / -
 - [falso] [ronda] TAREFAS COM ERRO: VigiaChats (0x41306, 09 05:10) — - / -
@@ -177,6 +174,7 @@
 - [sem_mudanca] [ronda] TAREFAS COM ERRO: ColabVoz_filmescomia1 (0x1, 30 17:14) — gemini-4-argon / -
 - [sem_mudanca] [ronda] TAREFAS COM ERRO: LongoHibrido_Etapa1 (0x1, 30 16:20) — gemini-4-argon / -
 - [sem_mudanca] [ronda] TAREFAS COM ERRO: PararQR_G20_tmp (0x1, 30 17:45) — gemini-4-argon / -
+- [falso] [ronda] x200ma: !! RAM LIVRE ABAIXO DE 500 MB (487 MB) — - / -
 
 ## Placar dos consertadores
 - **gemini-4-argon**: 119 casos, nota 3% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/25 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/3 (voltou 0), sem-sucesso-longos: 0/2 (voltou 0), sem-sucesso-msenergy: 0/3 (voltou 0), postagem-celulares: 0/9 (voltou 0), ronda-tarefa: 0/46 (voltou 0), ronda-producao-de-video: 0/4 (voltou 0), sem-sucesso-cortes: 0/3 (voltou 0), ronda-asusx: 0/5 (voltou 0), ronda-maquinas: 0/2 (voltou 0), ronda-sti: 0/2 (voltou 0), ronda-estado: 0/1 (voltou 0), postagem-facebook: 0/2 (voltou 0)
