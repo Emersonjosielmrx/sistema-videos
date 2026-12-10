@@ -1245,3 +1245,22 @@ STATUS: OK
 - CONSERTO PROPOSTO: Nenhum (Modo Só Aviso: sistema operando perfeitamente dentro da normalidade).
 - Estado: NADA A FAZER
 STATUS: OK
+## 20261209_2035 — recap longo: alimentador (cliente.py alimentar) rodando regularmente no PC1
+- Motivo / O que achei: O log `alimentar_pc2.log` mostra disparos regulares (`parceiro: filas cheias — PC2 sem Short pra fazer`) e o `anime_health_monitor.log` confirmou que o worker do PC2 voltou a responder online às 19:55:13 (`ALERTA: ✅ Vídeos de anime voltaram ao normal`).
+- Causa provável: Funcionamento normal e contínuo do sistema de filas e recuperação automática do PC2.
+- CONSERTO PROPOSTO: Nenhum (Modo só aviso ativo — nenhuma intervenção ou alteração de código necessária).
+- Estado: NADA A FAZER
+
+## 20261209_2116 — vigia geral: verificação de rotina, produção e parceiros operando normalmente, sem Shorts pendentes bloqueados
+- Motivo / O que achei (trecho de log): parceiro_postar.log confirma que os canais estão com Shorts agendados ou pulados por cota/pausa/bloqueio do YouTube (já tratados pelas regras do sistema). WiseMemoryOptimizer ativo (PID 33356).
+- Causa provável: Funcionamento autônomo e regular dos scripts de produção e postagem.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso: sistema estável e operando dentro da normalidade).
+- Estado: NADA A FAZER
+STATUS: OK
+
+## 20261209_2255 — parceiro-render: anime_auto.py rodando normalmente
+- Motivo / O que achei (trecho de log): _parceiro_20261209.log atualizado às 21:16 com verificação de shorts e ausência de candidatos novos no momento. Processos Python (PID 8280, 28864) ativos e funcionando.
+- Causa provável: Intervalo normal de verificação entre canais e ausência de novos candidatos de shorts no momento.
+- CONSERTO PROPOSTO: nenhum
+- Estado: NADA A FAZER
+

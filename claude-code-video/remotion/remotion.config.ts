@@ -1,11 +1,3 @@
-import {
-  Config
-} from '@remotion/cli';
-
-Config.setVideoConfiguration({
-  fps: 30,
-  width: 1080,
-  height: 1920,
-});
+import {Config} from '@remotion/cli/config';
 
 Config.setEntryPoint(`src/index.ts`);

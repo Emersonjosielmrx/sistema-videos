@@ -4,41 +4,35 @@
    "email": "emersonjosiel2029@gmail.com",
    "apelido": "emersonjosiel2029",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-09T18:44",
+   "ultimo_uso": "2026-12-10T00:02",
    "erros_seguidos": 0,
    "volta_exata": true,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 3743,
-    "erros": 553,
-    "seg_total": 126895.3
+    "ok": 3812,
+    "erros": 554,
+    "seg_total": 128896.2
    },
-   "ultimo_erro": "resposta vazia",
-   "voltou_em": "2026-12-09T16:33",
-   "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true,
-   "espera_min": 14,
-   "sem_cota_ate": "2026-12-09T20:16"
+   "ultimo_erro": "passou de 580s (a VPS já desistiu)",
+   "voltou_em": "2026-12-09T20:16",
+   "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "emersonjosiel2030@gmail.com",
    "apelido": "emersonjosiel2030",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-09T20:02",
+   "ultimo_uso": "2026-12-09T23:44",
    "erros_seguidos": 0,
-   "volta_exata": true,
+   "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 2201,
+    "ok": 2221,
     "erros": 497,
-    "seg_total": 87691.5
+    "seg_total": 88431.9
    },
-   "voltou_em": "2026-12-09T11:11",
+   "voltou_em": "2026-12-09T22:01",
    "ultimo_erro": "HTTPSConnectionPool(host='gemini.google.com', port=443): Max retries exceeded with url: /app (Caused by SSLError(SSLEOFE",
-   "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true,
-   "espera_min": 14,
-   "sem_cota_ate": "2026-12-09T20:18"
+   "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "comoseriasecomia@gmail.com",
@@ -104,14 +98,14 @@
    "email": "inovaremanhwaversethai@gmail.com",
    "apelido": "inovaremanhwaversethai",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-09T20:03",
+   "ultimo_uso": "2026-12-09T21:46",
    "erros_seguidos": 0,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1509,
+    "ok": 1516,
     "erros": 582,
-    "seg_total": 60645.0
+    "seg_total": 60782.5
    },
    "ultimo_erro": "resposta vazia",
    "voltou_em": "2026-12-09T08:11",
@@ -233,12 +227,12 @@
    "email": "filmescomia1@gmail.com",
    "apelido": "filmescomia1",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-08T16:47",
-   "erros_seguidos": 2,
+   "ultimo_uso": "2026-12-09T22:49",
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 450,
-    "erros": 257,
+    "erros": 258,
     "seg_total": 19723.0
    },
    "volta_exata": false,

@@ -1,16 +1,16 @@
-# 📦 Inventário de vídeos — 09/12 19:53
+# 📦 Inventário de vídeos — 09/12 23:53
 
-Disco D livre: **4.3 GB**. Gerado por `video-fila\gerente_videos.py` (tarefa GerenteVideos, 2 em 2 h). Log do que foi apagado/movido: `video-fila\logs\gerente_videos.jsonl`.
+Disco D livre: **3.4 GB**. Gerado por `video-fila\gerente_videos.py` (tarefa GerenteVideos, 2 em 2 h). Log do que foi apagado/movido: `video-fila\logs\gerente_videos.jsonl`.
 
 ## Pastas de produção (com regra)
 
 | Onde | Tipo | Regra | Arquivos | GB |
 |---|---|---|---:|---:|
-| shorts | video.mp4 | FILA (não postado) | 226 | 5.58 |
-| shorts | video_sem_capa.mp4 | fica (refazer capa antes de postar) | 74 | 1.80 |
-| shorts | video.mp4 | R4 Drive+apagar | 67 | 1.47 |
-| shorts | video_versao_hoje.mp4 | fica (outro) | 24 | 0.63 |
-| shorts | video_sem_capa_versao_hoje.mp4 | fica (outro) | 13 | 0.40 |
+| shorts | video.mp4 | FILA (não postado) | 227 | 5.61 |
+| shorts | video_sem_capa.mp4 | fica (refazer capa antes de postar) | 77 | 1.86 |
+| shorts | video.mp4 | R4 Drive+apagar | 72 | 1.55 |
+| shorts | video_versao_hoje.mp4 | fica (outro) | 27 | 0.70 |
+| shorts | video_sem_capa_versao_hoje.mp4 | fica (outro) | 15 | 0.45 |
 | fila_celulares | fila_celulares | fica (pedido pendente) | 14 | 0.30 |
 | shorts | video_1080p.mp4 | fica | 2 | 0.08 |
 
@@ -19,8 +19,8 @@ Disco D livre: **4.3 GB**. Gerado por `video-fila\gerente_videos.py` (tarefa Ger
 | Pasta | Vídeos | GB |
 |---|---:|---:|
 | `D:\hipercool-materiais\assets` | 551 | 5.79 |
-| `D:\veo\beta\videos` | 453 | 2.11 |
-| `D:\veo\beta\videos_pos` | 144 | 1.35 |
+| `D:\veo\beta\videos` | 461 | 2.14 |
+| `D:\veo\beta\videos_pos` | 151 | 1.41 |
 | `D:\video-fila\produto_fila` | 54 | 0.91 |
 | `D:\hipercool-materiais\historias-em-frames` | 22 | 0.53 |
 | `D:\tmp` | 20 | 0.18 |
@@ -30,4 +30,5 @@ Disco D livre: **4.3 GB**. Gerado por `video-fila\gerente_videos.py` (tarefa Ger
 
 ## Última limpeza
 
+- R1 apagar: 1 arquivo(s), 0.01 GB
 - R4 Drive+apagar (mover_shorts_postados): 0 arquivo(s), 0.00 GB

@@ -1,41 +1,61 @@
-# Vigilância 24 h — 2026-12-09T19:51:04
+# Vigilância 24 h — 2026-12-09T23:50:54
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (31)
+## Alarmes desta volta (51)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
-- tiktok: 7 posts até 19:50, normal ~35
-- tiktok: mesmo erro 66x em 6 h
-- tiktok: mesmo erro 66x em 6 h
-- tiktok: mesmo erro 22x em 6 h
+- tarefa GloboSolar_Reel terminou com erro 267014
+- tiktok: 7 posts até 23:50, normal ~35
+- tiktok: mesmo erro 72x em 6 h
+- tiktok: mesmo erro 72x em 6 h
+- tiktok: mesmo erro 24x em 6 h
 - facebook: mesmo erro 10x em 6 h
 - facebook: mesmo erro 6x em 6 h
 - facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 130 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 45 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 128 h (limite 30 h)
-- Longos no YouTube: sem sucesso há 215 h (limite 36 h)
+- Facebook Anime Noturno: 0 Reels hoje
+- Facebook Assist-IA Investimentos: 0 Reels hoje
+- Facebook Curiosidades Noturnas: 0 Reels hoje
+- Facebook Dorama Noturno: 0 Reels hoje
+- Facebook Filme Noturno: 0 Reels hoje
+- Facebook Bicho Noturno: 0 Reels hoje
+- Facebook Invento React: 0 Reels hoje
+- Facebook Comédia Noturna: 0 Reels hoje
+- Facebook Esporte Noturno: 0 Reels hoje
+- Facebook Cartucho React: 0 Reels hoje
+- Facebook Inovare Manhwa BR: 0 Reels hoje
+- Facebook Forja React: 0 Reels hoje
+- Facebook Mundo Que Não Existe: 0 Reels hoje
+- Facebook Tech Noturno: 0 Reels hoje
+- Facebook Inovare Manhwa Hindi: 0 Reels hoje
+- Facebook Inovare Manhwa Thai: 0 Reels hoje
+- Facebook Inovare Manga Indonesia: 0 Reels hoje
+- Facebook Jornal com IA: 0 Reels hoje
+- Facebook Entrevista com IA: 0 Reels hoje
+- Facebook Alucina AI: 0 Reels hoje
+- Facebook Mentoria com IA: 0 Reels hoje
+- Facebook Fatos e Curiosidades IA: 0 Reels hoje
+- Carrossel Advance Solar: sem sucesso há 134 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 49 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 132 h (limite 30 h)
+- Longos no YouTube: sem sucesso há 219 h (limite 36 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
-- celulares: nenhum post OK há 3 h+ (5 ok de 6 hoje, 65 na fila)
 - celulares: 6 vídeos esperando conferência da troca da @
 - celulares: 4 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: BackupCachesHipercool (0x1, 09 06:10)
-- [ronda] TAREFAS COM ERRO: BackupDriveVideos (0x1, 09 18:40)
+- [ronda] TAREFAS COM ERRO: BackupDriveVideos (0x1, 09 22:40)
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 09 06:10)
 - [ronda] TAREFAS COM ERRO: DriveChaveRenovar (0x1, 09 04:20)
-- [ronda] TAREFAS COM ERRO: ParceiroRvcHibrido (0x1, 09 19:05)
+- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 09 21:20)
 - [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 09 01:30)
-- [ronda] TAREFAS COM ERRO: RecapAlimentar (0x1, 09 19:15)
-- [ronda] TAREFAS COM ERRO: ShortsNoASUSX (0x1, 09 19:16)
-- [ronda] TAREFAS COM ERRO: ShortsNoITAU (0x1, 09 19:11)
+- [ronda] TAREFAS COM ERRO: ShortsNoASUSX (0x1, 09 23:16)
 - [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 - [ronda] asusx: [asusx] !! FORA
 - [ronda] hp: [hp] !! FORA
 - [ronda] x200ma: [x200ma] !! FORA
 
-## Casos abertos (131)
+## Casos abertos (134)
 - [revisar] [ronda] ESTADO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min) (gemini-4-argon)
 - [consertar] Facebook Invento React: 0 Reels hoje (gemini-4-argon)
 - [consertar] [ronda] TAREFAS COM ERRO: ProxiesGratisTeste (0x41306, 30 00:00) (-)
@@ -167,13 +187,16 @@
 - [consertar] [ronda] PRODUCAO DE VIDEO: !! ia-midia parado ha 12 h (limite 12 h) (-)
 - [consertar] [ronda] asusx: [asusx] !! FORA (-)
 - [consertar] [ronda] hp: [hp] !! FORA (-)
+- [consertar] Facebook Forja React: 0 Reels hoje (-)
+- [consertar] tarefa GloboSolar_Reel terminou com erro 267014 (-)
+- [consertar] [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 09 21:20) (-)
 
 ## Últimos fechados
+- [falso] [ronda] ESTADO: !! ESTADO QUEBRADO (pode travar o projeto; restaurar de .bak/.anterior): D:\recap_central_casa\estado.json (0 byte) — - / -
 - [falso] [ronda] TAREFAS COM ERRO: PainelClientes_Coletar (0x1, 06 15:02) — - / -
 - [falso] instagram: 0 posts até 11:30, normal ~5 — - / -
 - [falso] instagram: 0 posts até 11:50, normal ~5 — - / -
 - [sem_mudanca] [ronda] sti: !! TEMPERATURA ACIMA DE 90 C (93 C) — gemini-4-argon / -
-- [sem_mudanca] [ronda] TAREFAS COM ERRO: AplicarNobre28nov (0x1, 28 10:05) — gemini-4-argon / -
 - [sem_mudanca] [ronda] TAREFAS COM ERRO: SalvarGithub (0x1, 29 08:00) — gemini-4-argon / -
 - [sem_mudanca] [ronda] asusx: !! servicos falhos: bluetooth.service testes-mint.service — gemini-4-argon / -
 - [sem_mudanca] [ronda] MAQUINAS: !! ssh config diferente da lista unica: asusx: user emerson-asusx (deveria ser emerson) — gemini-4-argon / -

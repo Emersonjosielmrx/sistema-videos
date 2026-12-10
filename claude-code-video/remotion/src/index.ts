@@ -1,4 +1,4 @@
-import {registerRoot} from 'remotion';
-import {Raiz} from '../trabalhos/globosolarenergiag_20261209_192102/src/videos/globosolarenergiag_20261209_192102/index';
+import { registerRoot } from 'remotion';
+import { Raiz } from './videos/fabricademarketing_ia_20261209_222047/Video';
 
 registerRoot(Raiz);

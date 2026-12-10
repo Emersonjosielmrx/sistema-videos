@@ -2318,3 +2318,6 @@
 - 2026-12-09 12:34 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] PRODUCAO DE VIDEO: !! ia-midia parado ha 12 h (limite 12 h) EVIDÊNCIA: Ac → [20261209_123105_545e.md](20261209_123105_545e.md)
 - 2026-12-09 19:31 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] hp: [hp] !! FORA EVIDÊNCIA: Achado pela RONDA GERAL (D:\video-fila\ronda\ → [20261209_193056_7faf.md](20261209_193056_7faf.md)
 - 2026-12-09 19:33 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] asusx: [asusx] !! FORA EVIDÊNCIA: Achado pela RONDA GERAL (D:\video-fila\ → [20261209_193056_57b4.md](20261209_193056_57b4.md)
+- 2026-12-09 22:01 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): Facebook Forja React: 0 Reels hoje EVIDÊNCIA: logs\facebook_paginas.json sem post → [20261209_220056_e084.md](20261209_220056_e084.md)
+- 2026-12-09 22:23 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): tarefa GloboSolar_Reel terminou com erro 267014 EVIDÊNCIA: última rodada 2026-12- → [20261209_222113_b953.md](20261209_222113_b953.md)
+- 2026-12-09 22:33 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 09 21:20) EVIDÊNCIA: Achado p → [20261209_223118_e6eb.md](20261209_223118_e6eb.md)
