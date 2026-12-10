@@ -4,33 +4,33 @@
    "email": "emersonjosiel2029@gmail.com",
    "apelido": "emersonjosiel2029",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-10T07:53",
+   "ultimo_uso": "2026-12-10T11:19",
    "erros_seguidos": 0,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 3932,
-    "erros": 556,
-    "seg_total": 134878.1
+    "ok": 3971,
+    "erros": 561,
+    "seg_total": 136231.3
    },
-   "ultimo_erro": "resposta vazia",
-   "voltou_em": "2026-12-10T07:37",
+   "ultimo_erro": "passou de 580s (a VPS já desistiu)",
+   "voltou_em": "2026-12-10T09:06",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "emersonjosiel2030@gmail.com",
    "apelido": "emersonjosiel2030",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-10T07:54",
+   "ultimo_uso": "2026-12-10T12:03",
    "erros_seguidos": 0,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 2301,
-    "erros": 504,
-    "seg_total": 91785.2
+    "ok": 2327,
+    "erros": 508,
+    "seg_total": 92574.9
    },
-   "voltou_em": "2026-12-10T06:51",
+   "voltou_em": "2026-12-10T11:28",
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
@@ -98,16 +98,16 @@
    "email": "inovaremanhwaversethai@gmail.com",
    "apelido": "inovaremanhwaversethai",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-10T08:01",
+   "ultimo_uso": "2026-12-10T11:12",
    "erros_seguidos": 0,
    "volta_exata": true,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1557,
-    "erros": 586,
-    "seg_total": 62452.6
+    "ok": 1594,
+    "erros": 592,
+    "seg_total": 63658.1
    },
-   "ultimo_erro": "passou de 580s (a VPS já desistiu)",
+   "ultimo_erro": "resposta vazia",
    "voltou_em": "2026-12-10T04:51",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
@@ -136,36 +136,34 @@
    "email": "inovaremanhwabr@gmail.com",
    "apelido": "inovaremanhwabr",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-10T07:23",
+   "ultimo_uso": "2026-12-10T11:00",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1516,
-    "erros": 429,
-    "seg_total": 54026.2
+    "ok": 1527,
+    "erros": 430,
+    "seg_total": 54366.2
    },
-   "ultimo_erro": "resposta vazia",
+   "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "volta_exata": false,
-   "voltou_em": "2026-12-10T05:02",
+   "voltou_em": "2026-12-10T10:31",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true,
-   "espera_min": 28,
-   "sem_cota_ate": "2026-12-10T08:12"
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "inovaremanhwaverseing@gmail.com",
    "apelido": "inovaremanhwaverseing",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-10T07:24",
+   "ultimo_uso": "2026-12-10T11:18",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1404,
+    "ok": 1418,
     "erros": 467,
-    "seg_total": 54659.7
+    "seg_total": 55327.8
    },
    "volta_exata": false,
-   "voltou_em": "2026-12-10T05:01",
+   "voltou_em": "2026-12-10T09:13",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "ultimo_erro": "passou de 580s (a VPS já desistiu)"
   },
@@ -272,13 +270,13 @@
    "email": "murilodoctor192@gmail.com",
    "apelido": "murilodoctor192",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-09T14:55",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-10T08:57",
+   "erros_seguidos": 1,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "volta_exata": false,
    "stats": {
     "ok": 17,
-    "erros": 52,
+    "erros": 53,
     "seg_total": 508.1
    },
    "ultimo_erro": "murilodoctor192: ressincronização pelo cofre falhou (conta deslogada?)",
@@ -291,12 +289,12 @@
    "email": "emersonjosiel1995@gmail.com",
    "apelido": "emersonjosiel1995",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-09T14:55",
-   "erros_seguidos": 2,
+   "ultimo_uso": "2026-12-10T08:57",
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 477,
-    "erros": 247,
+    "erros": 248,
     "seg_total": 15323.8
    },
    "volta_exata": false,

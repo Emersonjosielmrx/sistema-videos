@@ -162,8 +162,18 @@ def escolher(candidatas, conta, formato):
         sys.path.append(r"D:\postador-de-videos\bin")
     import placar_titulos
     tx = placar_titulos.taxas("insta_pautas", f"{conta}:{formato}")
-    return max(candidatas, key=lambda p: random.betavariate(tx.get(p[0], (0, 0))[1] + 1,
-                                                            tx.get(p[0], (0, 0))[0] - tx.get(p[0], (0, 0))[1] + 1))
+    # 10/12/2026 (aba melhorias views): ponto de partida tirado das views reais de 174 Reels Globo+Advance
+    # (indice views/mediana: calor_ar 2,49 n9; clientes 1,73; quantas_placas 1,33; empresa_local 1,30;
+    # valorizacao 0,76; monitoramento 0,67). O placar insta_pautas parou em 20/11 (token Meta) e nao tem Globo.
+    # Soma (vitorias, derrotas) de mentira so em Reel; o rodizio (5 mais frias) continua mandando.
+    pr = PRIOR_REEL if formato == "reel" else {}
+    return max(candidatas, key=lambda p: random.betavariate(
+        tx.get(p[0], (0, 0))[1] + pr.get(p[0], (0, 0))[0] + 1,
+        tx.get(p[0], (0, 0))[0] - tx.get(p[0], (0, 0))[1] + pr.get(p[0], (0, 0))[1] + 1))
+
+
+PRIOR_REEL = {"calor_ar": (3, 0), "clientes": (2, 0), "quantas_placas": (1, 0), "empresa_local": (1, 0),
+              "valorizacao": (0, 1), "monitoramento": (0, 2)}
 
 
 if __name__ == "__main__":

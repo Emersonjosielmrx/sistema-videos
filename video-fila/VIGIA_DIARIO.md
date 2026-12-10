@@ -1293,3 +1293,18 @@ STATUS: OK
 - Causa provável: Acúmulo de arquivos de trabalho no disco D e PC2 desligado ou com daemon inativo na rede local/Tailscale.
 - CONSERTO PROPOSTO: Nenhum (Modo Só Aviso — nenhuma alteração realizada). Verificar se o PC2 está ligado e o daemon do worker em execução para retomar a produção de recaps longos.
 - Estado: NADA A FAZER
+## 20261210_0815 — Recap longo: worker PC2 online e operacional, processando recaps com sucesso (111 recaps nas ultimas 12h)
+- Motivo / O que achei (trecho de log): anime_health_monitor.log confirma "worker online 100.125.7.77:8772" e "111 recap(s) nas ultimas 12h". Ocorrem avisos pontuais de proxy no groq e arquivos que não voltaram do Drive (esperado/rotina), sem bloqueios críticos.
+- Causa provável: Funcionamento normal após o restabelecimento da comunicação com o PC2.
+- CONSERTO PROPOSTO: Nenhum.
+- Estado: NADA A FAZER
+## 20261210_0855 — Recap longo: worker PC2 online e operacional, processando recaps com sucesso (133 recaps nas ultimas 12h)
+- Motivo / O que achei (trecho de log): anime_health_monitor.log relata "worker online 100.125.7.77:8772" e "133 recap(s) nas ultimas 12h", indicando que o alimentador e o PC2 estão plenamente operacionais e recuperados de intermitências anteriores.
+- Causa provável: Normalização automática da conexão e fluxo contínuo das filas no PC2.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso — nenhuma intervenção necessária).
+- Estado: NADA A FAZER
+## 20261210_1135 — Vigia geral: disco D: com 1.93 GB livres e WiseMemoryOptimizer ativo
+- Motivo / O que achei (trecho de log): Disco D: com apenas 1.93 GB livres (abaixo do limite crítico de 5 GB). WiseMemoryOptimizer ativo (PID 33356). Worker PC2 online e filas operando, com avisos normais de proxy do Groq.
+- Causa provável: Acúmulo natural de arquivos temporários e caches de produção no disco D:.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso, espaço gerenciado automaticamente pelo sistema de limpeza e caches).
+- Estado: NADA A FAZER
