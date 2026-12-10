@@ -1,0 +1,11 @@
+git : To https://github.com/Emersonjosielmrx/jb.git
+No D:\logins-google\push_jb_menu.ps1:2 caractere:1
++ git push origin main 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (To https://gith...osielmrx/jb.git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   3f556d7..fa81a0c  main -> main
+fa81a0c Menu em telas: Ver erros (foto), Instalar pelo PC, Atualizar 12.02, Ajuda; sem baixar log
+3f556d7 Fix PS4: foco visivel + autofocus + atalho Enter/X nos botoes do controle
+49490f9 Rebrand Inovare Desbloqueio: UI PT-BR neutra, Modo Completo/Modo Leve, bins renomeados

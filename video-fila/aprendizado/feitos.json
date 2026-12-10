@@ -4618,5 +4618,10 @@
   "em": "2026-12-10T12:36:33",
   "achados": 1,
   "erros": "claude-sonnet: HTTPError HTTP Error 503: Service Unavailable"
+ },
+ "dTu64XyrXLM_ENTIRE_STORYLINE_OF_ANIME_JUJUTSU_KAISEN": {
+  "em": "2026-12-10T16:41:28",
+  "achados": 0,
+  "erros": "claude-sonnet: HTTPError HTTP Error 503: Service Unavailable"
  }
 }

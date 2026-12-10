@@ -1,0 +1,138 @@
+{
+ "conta": "futebolcom.ia2",
+ "produto": "cardapio_digital",
+ "marca": "Cardápio Digital",
+ "titulo": "Cardápio com fotos e IA no WhatsApp para sua loja",
+ "legenda": "Seu cliente escolhe vendo fotos reais dos produtos e tira dúvidas na hora com a inteligência artificial.\nO pedido chega pronto direto no seu WhatsApp, sem você precisar parar o atendimento. 📲\nConheça o Cardápio Digital pelo link no perfil.\n\n👉 Chame no direct • link no perfil\n\n#cardapiodigital #delivery #restaurante #lanchonete #gestaoderestaurante",
+ "roteiro": {
+  "gancho_tela": "Cardápio com fotos no WhatsApp",
+  "pergunta_cliente": "Cansado de explicar cada acompanhamento por áudio no WhatsApp?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Na minha açaiteria, eu perdia tempo mandando foto solta de cada copo e adicional no WhatsApp.",
+    "visual": "imagem",
+    "prompt_en": "standing at the clean, tidy, well lit counter of a modern Brazilian acai shop, no people in focus",
+    "cenario_en": "standing at the clean, tidy, well lit counter of a modern Brazilian acai shop",
+    "real_tema": "acaiteria",
+    "destaques": [
+     "perdia tempo",
+     "foto solta"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261206_050249_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "Ao mostrar cada copo e complemento em fotos reais, a IA esclarece os detalhes na hora para o cliente escolher.",
+    "visual": "veo",
+    "prompt_en": "a clean modern Brazilian acai shop counter, an employee seen from the side preparing fresh acai bowls with fruit toppings, warm natural lighting, commercial photography, no text or logos",
+    "cenario_en": "",
+    "real_tema": "acaiteria",
+    "destaques": [
+     "fotos reais",
+     "esclarece os detalhes"
+    ],
+    "conversa": [
+     {
+      "de": "cliente",
+      "texto": "Olá! O açaí com morango já vem com leite condensado?"
+     },
+     {
+      "de": "empresa",
+      "texto": "Olá! Você escolhe os acompanhamentos e caldas direto pelas fotos no cardápio digital."
+     },
+     {
+      "de": "cliente",
+      "texto": "Que prático, já vi as opções aqui. Vou enviar meu pedido."
+     },
+     {
+      "de": "empresa",
+      "texto": "Perfeito! Assim que confirmar, o pedido chega direto aqui no nosso WhatsApp."
+     }
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Hoje o cliente monta o açaí vendo tudo no cardápio digital e o pedido chega certinho no WhatsApp.",
+    "visual": "imagem",
+    "prompt_en": "standing behind the tidy, well lit counter of a modern Brazilian acai shop, calm expression, no people in focus",
+    "cenario_en": "standing behind the tidy, well lit counter of a modern Brazilian acai shop, calm expression",
+    "real_tema": "acaiteria",
+    "destaques": [
+     "monta o açaí",
+     "chega certinho"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261206_050249_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261206_050249_1.png"
+   }
+  ],
+  "legenda": "Seu cliente escolhe vendo fotos reais dos produtos e tira dúvidas na hora com a inteligência artificial.\nO pedido chega pronto direto no seu WhatsApp, sem você precisar parar o atendimento. 📲\nConheça o Cardápio Digital pelo link no perfil.",
+  "titulo": "Cardápio com fotos e IA no WhatsApp para sua loja",
+  "modelo_roteiro": "gemini-4-argon",
+  "pauta_id": "atualizacao_de_fotos",
+  "pauta_tipo": "como_funciona",
+  "tempo_roteiro_s": 80,
+  "tentativas_roteiro": 2
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "fatos_desconhecidos",
+ "efeito_transicao": "eletrico",
+ "trilha": "Beyond - Patrick Patrikios.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\futebolcom.ia2_20261210_134321\\veo_2.mp4",
+ "duracao_s": 29.73,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-10T16:21:26",
+ "variante": "cinco_veo",
+ "cenas_dono_feitas": [],
+ "mesma_foto": false,
+ "veo_broll_feitos": [
+  2
+ ],
+ "veo_extra_feitos": [
+  "cartao"
+ ],
+ "veo_total": 2,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.65,
+   "fala": "Cansado de explicar cada acompanhamento por áudio no WhatsApp?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.65,
+   "fim": 11.1,
+   "fala": "Na minha açaiteria, eu perdia tempo mandando foto solta de cada copo e adicional no WhatsApp.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 2,
+   "ini": 11.1,
+   "fim": 19.12,
+   "fala": "Ao mostrar cada copo e complemento em fotos reais, a IA esclarece os detalhes na hora para o cliente escolher.",
+   "tipo": "veo"
+  },
+  {
+   "n": 3,
+   "ini": 19.12,
+   "fim": 25.88,
+   "fala": "Hoje o cliente monta o açaí vendo tudo no cardápio digital e o pedido chega certinho no WhatsApp.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 4,
+   "ini": 25.88,
+   "fim": 29.73,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ]
+}

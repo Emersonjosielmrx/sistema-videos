@@ -1,0 +1,11 @@
+git : To https://github.com/Emersonjosielmrx/jb.git
+No D:\logins-google\push_jb_fix.ps1:2 caractere:1
++ git push origin main 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (To https://gith...osielmrx/jb.git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   49490f9..3f556d7  main -> main
+3f556d7 Fix PS4: foco visivel + autofocus + atalho Enter/X nos botoes do controle
+49490f9 Rebrand Inovare Desbloqueio: UI PT-BR neutra, Modo Completo/Modo Leve, bins renomeados
+1a8a40c Melhorias v2: painel de log, botao baixar log, dicionario PT-BR de erros, Tentar de novo, secao Remote PKG

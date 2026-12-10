@@ -1,0 +1,15 @@
+== push
+git : To https://github.com/Emersonjosielmrx/jb.git
+No D:\logins-google\push_jb_v2.ps1:3 caractere:1
++ git push origin main 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (To https://gith...osielmrx/jb.git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   7a8227f..1a8a40c  main -> main
+== log
+1a8a40c Melhorias v2: painel de log, botao baixar log, dicionario PT-BR de erros, Tentar de novo, secao Remote PKG
+7a8227f Remover backup .bak do repo e adicionar .gitignore
+f9576eb CorreÃ§Ãµes Opus: PT-BR em L2474/L3059 do 1150_1202.js e aceitar PS4 12.00 (mesmo exploit)
+d79b928 PT-BR: traduz mensagens 'Failed to Load' e 'No offsets' no 1150_1202.js
+c0b1e26 Host PS4 12.02 offline (GoldHEN + nexHEN) em PT-BR

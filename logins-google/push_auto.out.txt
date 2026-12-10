@@ -1,0 +1,11 @@
+git : To https://github.com/Emersonjosielmrx/jb.git
+No D:\logins-google\push_auto.ps1:2 caractere:1
++ git push origin main 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (To https://gith...osielmrx/jb.git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   ad53c53..6385d44  main -> main
+6385d44 Auto: roda Modo Completo direto ao abrir, sem botoes/menu
+ad53c53 Fix X em cima: botoes principais iguais aos de baixo + pulso visivel ao clicar
+dce0dc9 Fix X nos botoes Modo Completo/Leve: onkeydown direto + pointer-events nos spans

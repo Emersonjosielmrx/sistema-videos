@@ -1,0 +1,11 @@
+git : To https://github.com/Emersonjosielmrx/jb.git
+No D:\logins-google\push_jb_fix2.ps1:2 caractere:1
++ git push origin main 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (To https://gith...osielmrx/jb.git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   fa81a0c..dce0dc9  main -> main
+dce0dc9 Fix X nos botoes Modo Completo/Leve: onkeydown direto + pointer-events nos spans
+fa81a0c Menu em telas: Ver erros (foto), Instalar pelo PC, Atualizar 12.02, Ajuda; sem baixar log
+3f556d7 Fix PS4: foco visivel + autofocus + atalho Enter/X nos botoes do controle

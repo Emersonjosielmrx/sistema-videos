@@ -1,0 +1,22 @@
+== check repo
+{"url":"https://github.com/Emersonjosielmrx/jb"}
+== push existing
+branch 'main' set up to track 'origin/main'.
+git : To https://github.com/Emersonjosielmrx/jb.git
+No D:\logins-google\push_jb.ps1:12 caractere:3
++   git push -u origin main --force 2>&1
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (To https://gith...osielmrx/jb.git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   2410e1f..c0b1e26  main -> main
+== enable pages
+{"message":"GitHub Pages is already enabled.","documentation_url":"https://docs.github.com/rest/pages/pages#create-a-apiname-pages-site","status":"409"}gh.exe : gh: GitHub Pages is already enabled. (HTTP 409)
+No D:\logins-google\push_jb.ps1:15 caractere:1
++ & $gh api -X POST repos/Emersonjosielmrx/jb/pages -f 'source[branch]= ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (gh: GitHub Page...led. (HTTP 409):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+== pages status
+{"status":"building","url":"https://emersonjosielmrx.github.io/jb/"}

@@ -1,0 +1,21 @@
+=== estado atual ===
+f9576eb CorreÃ§Ãµes Opus: PT-BR em L2474/L3059 do 1150_1202.js e aceitar PS4 12.00 (mesmo exploit)
+d79b928 PT-BR: traduz mensagens 'Failed to Load' e 'No offsets' no 1150_1202.js
+c0b1e26 Host PS4 12.02 offline (GoldHEN + nexHEN) em PT-BR
+2410e1f PS4 12.02 offline host (GoldHEN + nexHEN PT-BR)
+=== remoto ===
+f9576ebd2a6aa8d408fff6826db72cc3d662c026	refs/heads/main
+rm '1150_1202.js.bak-revisao-opus-20261210'
+warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it
+[main 7a8227f] Remover backup .bak do repo e adicionar .gitignore
+ 2 files changed, 2 insertions(+), 6275 deletions(-)
+ create mode 100644 .gitignore
+ delete mode 100644 1150_1202.js.bak-revisao-opus-20261210
+=== push ===
+git : To https://github.com/Emersonjosielmrx/jb.git
+No D:\logins-google\cleanup_jb.ps1:20 caractere:1
++ git push origin main 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (To https://gith...osielmrx/jb.git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

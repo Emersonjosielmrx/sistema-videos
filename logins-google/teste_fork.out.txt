@@ -1,0 +1,34 @@
+== auth
+github.com
+  ✓ Logged in to github.com account Emersonjosielmrx (keyring)
+  - Active account: true
+  - Git operations protocol: https
+  - Token: gho_************************************
+  - Token scopes: 'gist', 'read:org', 'repo'
+== fork
+https://github.com/Emersonjosielmrx/Spoon-Knife
+== view
+{"isFork":true,"nameWithOwner":"Emersonjosielmrx/Spoon-Knife","parent":{"id":"MDEwOlJlcG9zaXRvcnkxMzAwMTky","name":"Spoon-Knife","owner":{"id":"MDQ6VXNlcjU4MzIzMQ==","login":"octocat"}},"url":"https://github.com/Emersonjosielmrx/Spoon-Knife"}
+== clone
+git : Cloning into 'D:\teste-fork\Spoon-Knife'...
+No D:\logins-google\teste_fork.ps1:8 caractere:1
++ git clone https://github.com/Emersonjosielmrx/Spoon-Knife.git D:\test ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Cloning into 'D...Spoon-Knife'...:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+== remote
+origin	https://github.com/Emersonjosielmrx/Spoon-Knife.git (fetch)
+origin	https://github.com/Emersonjosielmrx/Spoon-Knife.git (push)
+== log
+d0dd1f6 Pointing to the guide for forking
+bb4cc8d Create styles.css and updated README
+a30c19e Created index page for future collaborative edits
+== push dry-run
+git : Everything up-to-date
+No D:\logins-google\teste_fork.ps1:11 caractere:20
++ ... h dry-run"; git -C D:\teste-fork\Spoon-Knife push --dry-run origin HE ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Everything up-to-date:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

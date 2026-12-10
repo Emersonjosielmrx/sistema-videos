@@ -1,0 +1,22 @@
+index.html: 12.00 adicionado
+=== git status ===
+ M index.html
+?? 1150_1202.js.bak-revisao-opus-20261210
+=== git diff stat ===
+warning: in the working copy of 'index.html', LF will be replaced by CRLF the next time Git touches it
+ index.html | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+=== commit ===
+warning: in the working copy of 'index.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '1150_1202.js.bak-revisao-opus-20261210', LF will be replaced by CRLF the next time Git touches it
+[main f9576eb] CorreÃ§Ãµes Opus: PT-BR em L2474/L3059 do 1150_1202.js e aceitar PS4 12.00 (mesmo exploit)
+ 2 files changed, 6276 insertions(+), 1 deletion(-)
+ create mode 100644 1150_1202.js.bak-revisao-opus-20261210
+=== push ===
+git : To https://github.com/Emersonjosielmrx/jb.git
+No D:\logins-google\finalize_jb.ps1:27 caractere:1
++ git push origin main 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (To https://gith...osielmrx/jb.git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
