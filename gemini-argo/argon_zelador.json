@@ -1,31 +1,31 @@
 {
  "contas": 29,
- "prontas": 2,
- "cookies_mortos": 25,
- "sem_cota": 3,
+ "prontas": 4,
+ "cookies_mortos": 24,
+ "sem_cota": 1,
  "bloqueadas": 0,
- "aguardando_oi": 13,
- "proxima_volta": "2026-12-10T04:02",
+ "aguardando_oi": 11,
+ "proxima_volta": "2026-12-10T08:12",
  "ultimas_voltas": [
   [
-   "2026-12-10T03:20",
+   "2026-12-10T07:37",
    "emersonjosiel2029"
   ],
   [
-   "2026-12-10T02:19",
+   "2026-12-10T06:51",
    "emersonjosiel2030"
   ],
   [
-   "2026-12-10T01:27",
-   "inovaremanhwaversethai"
-  ],
-  [
-   "2026-12-10T00:48",
+   "2026-12-10T05:02",
    "inovaremanhwabr"
   ],
   [
-   "2026-12-09T13:32",
+   "2026-12-10T05:01",
    "inovaremanhwaverseing"
+  ],
+  [
+   "2026-12-10T04:51",
+   "inovaremanhwaversethai"
   ],
   [
    "2026-12-07T18:28",
@@ -40,14 +40,13 @@
    "emersongencshin"
   ]
  ],
- "em": "2026-12-10T04:01:42",
- "duracao_s": 221,
- "conferidas": 0,
+ "em": "2026-12-10T08:01:31",
+ "duracao_s": 211,
+ "conferidas": 1,
  "mortas_vistas": [
   "comoseriasecomia",
   "emersonjosiel2033",
   "inovaremanhwaverseesp",
-  "inovaremanhwaversethai",
   "solarmundo195",
   "aulacomia",
   "aulasrevolution",

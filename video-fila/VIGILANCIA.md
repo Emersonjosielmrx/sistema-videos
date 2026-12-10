@@ -1,38 +1,33 @@
-# Vigilância 24 h — 2026-12-10T03:51:31
+# Vigilância 24 h — 2026-12-10T07:51:19
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (33)
+## Alarmes desta volta (28)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
 - tarefa GloboSolar_Reel terminou com erro 267014
 - tarefa GloboSolar_Carrossel terminou com erro 267014
-- tiktok: mesmo erro 29x em 6 h
 - tiktok: mesmo erro 26x em 6 h
-- tiktok: mesmo erro 17x em 6 h
-- facebook: mesmo erro 10x em 6 h
-- facebook: mesmo erro 6x em 6 h
-- facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 138 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 53 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 136 h (limite 30 h)
-- Longos no YouTube: sem sucesso há 223 h (limite 36 h)
+- tiktok: mesmo erro 24x em 6 h
+- tiktok: mesmo erro 16x em 6 h
+- Carrossel Advance Solar: sem sucesso há 142 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 57 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 140 h (limite 30 h)
+- Longos no YouTube: sem sucesso há 227 h (limite 36 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - celulares: 6 vídeos esperando conferência da troca da @
 - celulares: 4 celulares fora do adb
-- [ronda] TAREFAS COM ERRO: BackupCachesHipercool (0x1, 09 06:10)
-- [ronda] TAREFAS COM ERRO: BackupDriveVideos (0x1, 10 02:40)
-- [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 09 06:10)
-- [ronda] TAREFAS COM ERRO: ControladorVideos (0x1, 10 03:20)
-- [ronda] TAREFAS COM ERRO: DriveChaveRenovar (0x1, 09 04:20)
+- [ronda] TAREFAS COM ERRO: BackupCachesHipercool (0x1, 10 06:10)
+- [ronda] TAREFAS COM ERRO: BackupDriveVideos (0x1, 10 06:40)
+- [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 10 06:10)
+- [ronda] TAREFAS COM ERRO: DriveChaveRenovar (0x1, 10 04:20)
 - [ronda] TAREFAS COM ERRO: GloboSolar_Carrossel (0x41306, 09 23:20)
 - [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 09 21:20)
-- [ronda] TAREFAS COM ERRO: ParceiroRvcHibrido (0x1, 10 03:05)
+- [ronda] TAREFAS COM ERRO: ParceiroRvcHibrido (0x1, 10 07:05)
 - [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 10 01:30)
-- [ronda] TAREFAS COM ERRO: RecapAlimentar (0x1, 10 03:07)
-- [ronda] TAREFAS COM ERRO: ShortsNoASUSX (0x1, 10 03:16)
-- [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
+- [ronda] TAREFAS COM ERRO: RecapAlimentar (0x1, 10 07:15)
+- [ronda] TAREFAS COM ERRO: ShortsNoASUSX (0x1, 10 07:16)
 - [ronda] asusx: [asusx] !! FORA
 - [ronda] hp: [hp] !! FORA
 - [ronda] x200ma: [x200ma] !! FORA

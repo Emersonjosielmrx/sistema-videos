@@ -1282,3 +1282,14 @@ STATUS: OK
 - Causa provável: O PC2 ou o daemon alimentador correspondente está offline ou sem comunicação na rede local/Tailscale.
 - CONSERTO PROPOSTO: Nenhum (Modo só aviso ativo — nenhuma intervenção ou alteração de código ou processo foi feita).
 - Estado: PRECISA REVISÃO
+
+## 20261210_0535 — Vigia geral: D: com 3.40 GB livres, WiseMemoryOptimizer ativo e PC2 offline/aguardando retomada
+- Motivo / O que achei (trecho de log): Disco D com 3.40 GB livres (abaixo do limiar de 8 GB), WiseMemoryOptimizer rodando ativamente (PID 33356), e worker do PC2 offline / inacessível (timeout de requisição e worker PC2 não responde), mantendo o recap longo aguardando conexão.
+- Causa provável: Acúmulo natural de arquivos e arquivos de cache/render no disco D; PC2 do worker desligado ou sem conexão de rede/Tailscale.
+- CONSERTO PROPOSTO: Nenhum (Modo Sório Aviso / Manutenção Preventiva). Nenhuma alteração de código ou processo acionada.
+- Estado: NADA A FAZER
+## 20261210_0655 — Vigia geral: D: com 2.76 GB livres e PC2 offline/sem resposta
+- Motivo / O que achei: O disco D: possui apenas 2.76 GB livres (abaixo do limite mínimo de 8 GB), acionando o guardião (backup_drive e limpeza de cache). Além disso, os logs de saúde (`anime_health_monitor.log`) mostram que o trabalhador do segundo computador (PC2) está offline/sem responder nas portas configuradas (Tailscale IP/porta). Processo WiseMemoryOptimizer ativo.
+- Causa provável: Acúmulo de arquivos de trabalho no disco D e PC2 desligado ou com daemon inativo na rede local/Tailscale.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso — nenhuma alteração realizada). Verificar se o PC2 está ligado e o daemon do worker em execução para retomar a produção de recaps longos.
+- Estado: NADA A FAZER

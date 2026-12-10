@@ -1,9 +1,9 @@
-Último vídeo do Claude Code Video: Fábrica de Conteúdo (fabricademarketing.ia) — 10/12 02:20
-Título: Sua marca no Google e nas redes no piloto automático
-Arquivo original: D:\sistema\1-VIDEO\1-producao\anuncios\claude-code-video\saida\fabricademarketing.ia\fabricademarketing_ia_20261209_222047.mp4
-Nota dos verificadores (melhor versão): 8.5
-  rodada 1: 8.5 {'legibilidade': 10.0, 'movimento': 7.0, 'roteiro_marca': 10.0, 'diretor': 7.0}
-  rodada 2: 7.75 {'legibilidade': 9.0, 'movimento': 6.0, 'roteiro_marca': 9.0, 'diretor': 7.0}
-  rodada 3: 8.38 {'legibilidade': 8.0, 'movimento': 8.5, 'roteiro_marca': 10.0, 'diretor': 7.0}
+Último vídeo do Claude Code Video: MS Energy (msenergycap) — 10/12 06:08
+Título: Energia solar no Pará para diminuir a conta de luz
+Arquivo original: D:\sistema\1-VIDEO\1-producao\anuncios\claude-code-video\saida\msenergycap\msenergycap_20261210_022106.mp4
+Nota dos verificadores (melhor versão): 8.25
+  rodada 1: 8.25 {'legibilidade': 9.0, 'movimento': 7.0, 'roteiro_marca': 10.0, 'diretor': 7.0}
+  rodada 2: 8.25 {'legibilidade': 8.0, 'movimento': 8.0, 'roteiro_marca': 10.0, 'diretor': 7.0}
+  rodada 3: 7.25 {'legibilidade': 10.0, 'movimento': 4.0, 'roteiro_marca': 8.0, 'diretor': 7.0}
 
 Quer opinar? Escreva em SUA_OPINIAO.txt (abaixo da linha). O próximo vídeo já usa a sua opinião como regra mais forte que a dos verificadores.
