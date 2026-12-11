@@ -1,0 +1,11 @@
+git : To https://github.com/Emersonjosielmrx/jb.git
+No D:\logins-google\push_cache.ps1:2 caractere:1
++ git push origin main 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (To https://gith...osielmrx/jb.git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   62e190b..6f44ff9  main -> main
+6f44ff9 Forca refresh do AppCache + log FORCE_FW visivel
+62e190b Fix firmware sem suporte: parse robusto do UA + window.FORCE_FW do index
+6385d44 Auto: roda Modo Completo direto ao abrir, sem botoes/menu

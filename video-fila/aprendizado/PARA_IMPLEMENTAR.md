@@ -1,6 +1,6 @@
 # Aprendizado com os parceiros — PARA IMPLEMENTAR (refeito a cada rodada; não editar à mão)
 
-Atualizado 10/12/2026 16:57. Gerado por D:\video-fila\aprendizado.py.
+Atualizado 10/12/2026 23:03. Gerado por D:\video-fila\aprendizado.py.
 
 OBRIGATÓRIO (dona 01/11): ninguém implanta isto sozinho — o chat que for melhorar vídeo analisa estes itens
 ANTES de editar e marca cada um. Passo a passo: D:\video-fila\aprendizado\LEIA_ANTES_DE_MELHORAR.md
@@ -14,14 +14,9 @@ com backup) ou descartar com motivo. Depois:
 Candidato = o dono não respondeu em 24 h e a nota era >= 7: é sugestão, não ordem. Cuidado com o que já existe
 na produção, com humor/visual que derruba monetização e com marca do parceiro (não copiar marca).
 
-## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (1)
+## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (0)
 
-### 1. [visual] Monochrome / desaturated dark anime aesthetic grading with high contrast
-- visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
-- como aplicar: Aplicar filtro de dessaturação pesada com contraste elevado em cenas de tensão ou flashback inspiradas em Chainsaw Man.
-- por que é novo: Usamos cores vibrantes padrão e nossa paleta não foca em estilo mangá monocromático sombrio com granulação cinematográfica.
-- exemplos: https://www.youtube.com/watch?v=pUhYcGLQM9I seg 208.8 (trecho 0e070d06.mp4)
-- ids: 0e070d06
+(nenhum)
 
 ## B. Candidatos (sem resposta em 24 h): 520 grupo(s), os 40 mais fortes
 

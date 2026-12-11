@@ -2340,3 +2340,6 @@
 - 2026-12-10 17:32 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: FacebookPaginas (0x1, 10 17:20) EVIDÊNCIA: Achado pela  → [20261210_173104_9d5b.md](20261210_173104_9d5b.md)
 - 2026-12-10 17:37 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] FACEBOOK: !! travas mortas: fb_postando_mundosolar1995.lock EVIDÊNCIA: Ac → [20261210_173104_39b2.md](20261210_173104_39b2.md)
 - 2026-12-10 17:43 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): tarefa ClaudeCodeVideo SUMIU EVIDÊNCIA: Get-ScheduledTask ClaudeCodeVideo: SUMIU  → [20261210_174148_5536.md](20261210_174148_5536.md)
+- 2026-12-10 20:32 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] x200ma: !! RAM LIVRE ABAIXO DE 500 MB (405 MB) EVIDÊNCIA: Achado pela RON → [20261210_203118_3c19.md](20261210_203118_3c19.md)
+- 2026-12-10 21:34 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): celulares: mesmo erro 4x em 6 h EVIDÊNCIA: postagens_celular.jsonl motivo: não co → [20261210_213150_d471.md](20261210_213150_d471.md)
+- 2026-12-10 23:21 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): Reel Globo Solar: sem sucesso há 30 h (limite 30 h) EVIDÊNCIA: D:\ms-energy\logs\ → [20261210_232125_f34d.md](20261210_232125_f34d.md)

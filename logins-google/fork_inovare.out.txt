@@ -1,0 +1,51 @@
+== apagar jb (quieto se nao existir)
+gh.exe : HTTP 403: Must have admin rights to Repository. (https://api.github.com/repos/Emersonjosielmrx/jb)
+No D:\logins-google\fork_inovare.ps1:6 caractere:1
++ & $gh repo delete Emersonjosielmrx/jb --yes 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (HTTP 403: Must ...onjosielmrx/jb):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+This API operation needs the "delete_repo" scope. To request it, run:  gh auth refresh -h github.com -s delete_repo
+== arquivos copiados
+
+Name            Length
+----            ------
+.nojekyll            0
+1150_1202.js    271995
+cache.html        1875
+Cache.manifest     274
+index.html        5522
+payload.bin    1706816
+rpc_worker.js     5581
+style.css         3836
+worker.js        95475
+
+
+Initialized empty Git repository in D:/jb-work/inovare/.git/
+[main (root-commit) 6eec35a] Baseline: copia exata do nexHEN do Karo (funciona antes de qualquer mudanca)
+ 9 files changed, 10036 insertions(+)
+ create mode 100644 .nojekyll
+ create mode 100644 1150_1202.js
+ create mode 100644 Cache.manifest
+ create mode 100644 cache.html
+ create mode 100644 index.html
+ create mode 100644 payload.bin
+ create mode 100644 rpc_worker.js
+ create mode 100644 style.css
+ create mode 100644 worker.js
+== criar repo inovare
+https://github.com/Emersonjosielmrx/inovare
+gh.exe : To https://github.com/Emersonjosielmrx/inovare.git
+No D:\logins-google\fork_inovare.ps1:36 caractere:1
++ & $gh repo create Emersonjosielmrx/inovare --public --source=. --remo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (To https://gith...mrx/inovare.git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+branch 'main' set up to track 'origin/main'.
+ * [new branch]      HEAD -> main
+== habilitar pages
+{"url":"https://api.github.com/repos/Emersonjosielmrx/inovare/pages","status":null,"cname":null,"custom_404":false,"html_url":"https://emersonjosielmrx.github.io/inovare/","build_type":"legacy","source":{"branch":"main","path":"/"},"public":true,"protected_domain_state":null,"pending_domain_unverified_at":null,"https_enforced":true}== estado
+{"status":"building","url":"https://emersonjosielmrx.github.io/inovare/"}
+6eec35a Baseline: copia exata do nexHEN do Karo (funciona antes de qualquer mudanca)

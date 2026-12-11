@@ -4,43 +4,35 @@
    "email": "emersonjosiel2029@gmail.com",
    "apelido": "emersonjosiel2029",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-10T17:22",
+   "ultimo_uso": "2026-12-10T23:49",
    "erros_seguidos": 0,
-   "volta_exata": true,
+   "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 4050,
+    "ok": 4125,
     "erros": 565,
-    "seg_total": 140744.5
+    "seg_total": 142652.5
    },
    "ultimo_erro": "resposta vazia",
-   "voltou_em": "2026-12-10T16:40",
-   "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true,
-   "espera_min": 14,
-   "sem_cota_ate": "2026-12-10T21:16",
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "voltou_em": "2026-12-10T23:08",
+   "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "emersonjosiel2030@gmail.com",
    "apelido": "emersonjosiel2030",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-10T17:31",
+   "ultimo_uso": "2026-12-10T23:35",
    "erros_seguidos": 0,
-   "volta_exata": true,
+   "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 2430,
+    "ok": 2454,
     "erros": 511,
-    "seg_total": 95790.8
+    "seg_total": 96281.1
    },
-   "voltou_em": "2026-12-10T11:28",
+   "voltou_em": "2026-12-10T23:08",
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
-   "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true,
-   "sem_cota_ate": "2026-12-10T21:18",
-   "espera_min": 14,
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "comoseriasecomia@gmail.com",
@@ -106,18 +98,22 @@
    "email": "inovaremanhwaversethai@gmail.com",
    "apelido": "inovaremanhwaversethai",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-10T20:07",
+   "ultimo_uso": "2026-12-10T22:42",
    "erros_seguidos": 0,
    "volta_exata": true,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1669,
+    "ok": 1693,
     "erros": 596,
-    "seg_total": 66146.9
+    "seg_total": 66768.0
    },
    "ultimo_erro": "resposta vazia",
    "voltou_em": "2026-12-10T19:44",
-   "cookies_novos_em": "<SEGREDO_REMOVIDO>"
+   "cookies_novos_em": "<SEGREDO_REMOVIDO>",
+   "confirmar_volta": true,
+   "espera_min": 14,
+   "sem_cota_ate": "2026-12-11T00:43",
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "solarmundo195@gmail.com",
@@ -162,13 +158,13 @@
    "email": "inovaremanhwaverseing@gmail.com",
    "apelido": "inovaremanhwaverseing",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-10T19:54",
+   "ultimo_uso": "2026-12-10T22:58",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1556,
+    "ok": 1573,
     "erros": 468,
-    "seg_total": 57907.6
+    "seg_total": 58371.2
    },
    "volta_exata": false,
    "voltou_em": "2026-12-10T19:54",

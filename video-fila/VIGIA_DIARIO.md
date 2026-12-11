@@ -1323,3 +1323,8 @@ STATUS: OK
 - Causa provável: PC2 offline ou daemon alimentador/worker parado na rede/Tailscale.
 - CONSERTO PROPOSTO: Nenhum (Modo Só Aviso ativo — nenhuma intervenção ou alteração de código ou processo foi feita). Verificar fisicamente o PC2 e garantir que o worker/daemon esteja ativo.
 - Estado: PRECISA REVISÃO
+## 20261210_2015 — recap longo: 18 de 19 GPUs sem conta livre/verificada (4 de 90 contas verificadas)
+- Motivo / O que achei (trecho de log): `vigia_geral.log` indica `PROBLEMAS: recap longo: 18 de 19 GPUs sem conta (sem conta livre/verificada); contas verificadas: 4 de 90`.
+- Causa provável: Esgotamento temporário das cotas das contas livres/verificadas nas plataformas de geração para o lote atual de recaps longos.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso — aguardar a renovação natural das cotas e liberação das contas).
+- Estado: NADA A FAZER

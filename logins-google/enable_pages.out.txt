@@ -1,0 +1,21 @@
+== ativar pages inovare
+{"message":"GitHub Pages is already enabled.","documentation_url":"https://docs.github.com/rest/pages/pages#create-a-apiname-pages-site","status":"409"}gh.exe : gh: GitHub Pages is already enabled. (HTTP 409)
+No D:\logins-google\enable_pages.ps1:3 caractere:1
++ & $gh api -X POST repos/Emersonjosielmrx/inovare/pages -f 'source[bra ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (gh: GitHub Page...led. (HTTP 409):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+== status pages
+{"status":"built","url":"https://emersonjosielmrx.github.io/inovare/"}
+== delete scope para jb
+gh.exe : 
+No D:\logins-google\enable_pages.ps1:7 caractere:1
++ & $gh auth refresh -h github.com -s delete_repo 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+! One-time code (2945-607D) copied to clipboard
+Open this URL to continue in your web browser: https://github.com/login/device
+context deadline exceeded

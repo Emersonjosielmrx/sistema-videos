@@ -1,0 +1,128 @@
+{
+ "conta": "inovareagenda",
+ "produto": "agenda_ia",
+ "marca": "Inovare Agenda",
+ "titulo": "Atenda vários pacientes ao mesmo tempo no WhatsApp",
+ "legenda": "No horário de pico, uma linha ocupada pode significar um paciente a menos na sua clínica.\nCom a Agenda IA, seu WhatsApp atende vários pedidos ao mesmo tempo, 24 horas por dia, sem conflito de horários. 📅\nConheça como funciona no link no perfil.\n\n👉 Chame no direct • link no perfil\n\n#agendamentoonline #clinica #salaodebeleza #barbearia #inteligenciaartificial",
+ "roteiro": {
+  "gancho_tela": "Telefone ocupado perde pacientes",
+  "pergunta_cliente": "E se muitas pessoas mandarem mensagem ao mesmo tempo?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "No horário de pico, o telefone só dá ocupado e o paciente acaba procurando outro consultório.",
+    "visual": "imagem",
+    "prompt_en": "A tidy, well-lit Brazilian medical clinic reception desk during a busy afternoon, receptionist seen from the side holding a telephone, warm natural commercial lighting, shallow depth of field, no text, no logos, no readable screens",
+    "cenario_en": "",
+    "real_tema": "",
+    "destaques": [
+     "telefone só dá ocupado",
+     "procurando outro consultório"
+    ],
+    "conversa": []
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "A Agenda IA atende vários pacientes ao mesmo tempo no WhatsApp e marca os horários sozinha, sem conflito.",
+    "visual": "conversa",
+    "prompt_en": "",
+    "cenario_en": "",
+    "real_tema": "",
+    "destaques": [],
+    "conversa": [
+     {
+      "de": "cliente",
+      "texto": "Boa tarde! Tem horário para consulta amanhã de manhã?"
+     },
+     {
+      "de": "empresa",
+      "texto": "Boa tarde! Tenho disponível às 9h e às 10h30. Qual prefere?"
+     },
+     {
+      "de": "cliente",
+      "texto": "Pode marcar às 10h30, por favor."
+     },
+     {
+      "de": "empresa",
+      "texto": "Combinado! Sua consulta está agendada para amanhã às 10h30."
+     }
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Nenhum contato fica sem resposta, mesmo nos momentos de maior movimento, com atendimento automático vinte e quatro horas.",
+    "visual": "imagem",
+    "prompt_en": "A calm, well-lit Brazilian medical clinic waiting room, a patient seated comfortably seen from the side, clean modern decor, warm natural sunlight, commercial photography, no text, no logos, no readable screens",
+    "cenario_en": "",
+    "real_tema": "",
+    "destaques": [
+     "fica sem resposta",
+     "vinte e quatro horas"
+    ],
+    "conversa": []
+   }
+  ],
+  "legenda": "No horário de pico, uma linha ocupada pode significar um paciente a menos na sua clínica.\nCom a Agenda IA, seu WhatsApp atende vários pedidos ao mesmo tempo, 24 horas por dia, sem conflito de horários. 📅\nConheça como funciona no link no perfil.",
+  "titulo": "Atenda vários pacientes ao mesmo tempo no WhatsApp",
+  "modelo_roteiro": "gemini-4-argon",
+  "pauta_id": "faturamento_perdido",
+  "pauta_tipo": "dor",
+  "tempo_roteiro_s": 51,
+  "tentativas_roteiro": 1
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "moana",
+ "efeito_transicao": "eletrico",
+ "trilha": "Beyond - Patrick Patrikios.mp3",
+ "veo": null,
+ "duracao_s": 32.06,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo",
+ "gerado_em": "2026-12-10T22:16:28",
+ "variante": "sem_dono",
+ "cenas_dono_feitas": [],
+ "mesma_foto": false,
+ "veo_broll_feitos": [],
+ "veo_extra_feitos": [],
+ "veo_total": 0,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.36,
+   "fala": "E se muitas pessoas mandarem mensagem ao mesmo tempo?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.36,
+   "fim": 10.94,
+   "fala": "No horário de pico, o telefone só dá ocupado e o paciente acaba procurando outro consultório.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 2,
+   "ini": 10.94,
+   "fim": 19.64,
+   "fala": "A Agenda IA atende vários pacientes ao mesmo tempo no WhatsApp e marca os horários sozinha, sem conflito.",
+   "tipo": "conversa"
+  },
+  {
+   "n": 3,
+   "ini": 19.64,
+   "fim": 28.11,
+   "fala": "Nenhum contato fica sem resposta, mesmo nos momentos de maior movimento, com atendimento automático vinte e quatro horas.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 4,
+   "ini": 28.11,
+   "fim": 32.06,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ]
+}
