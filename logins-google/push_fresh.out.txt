@@ -1,0 +1,12 @@
+[main dd208ca] Baseline atualizada: arquivos baixados direto do Karo no ar (payload.bin agora bate)
+ 2 files changed, 1 insertion(+), 1 deletion(-)
+git : To https://github.com/Emersonjosielmrx/inovare.git
+No D:\logins-google\push_fresh.ps1:4 caractere:1
++ git push origin main 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (To https://gith...mrx/inovare.git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   6eec35a..dd208ca  main -> main
+dd208ca Baseline atualizada: arquivos baixados direto do Karo no ar (payload.bin agora bate)
+6eec35a Baseline: copia exata do nexHEN do Karo (funciona antes de qualquer mudanca)

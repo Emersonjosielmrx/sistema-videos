@@ -1,44 +1,38 @@
-# Vigilância 24 h — 2026-12-11T03:50:57
+# Vigilância 24 h — 2026-12-11T07:51:21
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (26)
+## Alarmes desta volta (20)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
 - tarefa GloboSolar_Reel terminou com erro 267014
 - tarefa GloboSolar_Carrossel terminou com erro 267014
-- tiktok: mesmo erro 12x em 6 h
-- tiktok: mesmo erro 12x em 6 h
-- facebook: mesmo erro 10x em 6 h
-- facebook: mesmo erro 6x em 6 h
-- facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 162 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 77 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 160 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 35 h (limite 30 h)
-- Longos no YouTube: sem sucesso há 247 h (limite 36 h)
+- Carrossel Advance Solar: sem sucesso há 166 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 81 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 164 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 39 h (limite 30 h)
+- Longos no YouTube: sem sucesso há 251 h (limite 36 h)
+- Instagram (contas de vídeo): sem sucesso há 20 h (limite 17 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - celulares: 6 vídeos esperando conferência da troca da @
 - celulares: 3 celulares fora do adb
-- [ronda] TAREFAS COM ERRO: BackupCachesHipercool (0x1, 10 06:10)
-- [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 10 06:10)
-- [ronda] TAREFAS COM ERRO: DriveChaveRenovar (0x1, 10 04:20)
+- [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 11 06:10)
+- [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 11 06:20)
 - [ronda] TAREFAS COM ERRO: GloboSolar_Carrossel (0x41306, 10 23:20)
 - [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 10 21:20)
 - [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 11 01:30)
-- [ronda] TAREFAS COM ERRO: ShortsNoASUSX (0x1, 11 03:16)
 - [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 
-## Casos abertos (131)
+## Casos abertos (132)
 - [revisar] [ronda] ESTADO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min) (gemini-4-argon)
 - [consertar] canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (gemini/gemini-4-hydrogen)
-- [consertando] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): RepostarVel80_27_29 (gemini/gemini-4-hydrogen)
+- [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): RepostarVel80_27_29 (gemini/gemini-4-hydrogen)
 - [consertar] [ronda] TAREFAS COM ERRO: ShortsNoASUSX (0x1, 30 18:16) (gemini/gemini-4-hydrogen)
 - [consertar] [ronda] TAREFAS COM ERRO: ShortsNoITAU (0x1, 30 18:21) (gemini/gemini-4-hydrogen)
-- [consertando] celulares: 6 vídeos esperando conferência da troca da @ (gemini/gemini-4-hydrogen)
-- [consertando] celulares: mesmo erro 4x em 6 h (gemini/gemini-4-hydrogen)
-- [consertando] Vídeos Claude Code (gerar.py - Advance/Globo/MS e produtos): sem sucesso há 114 h (limite 36 h) (gemini/gemini-4-hydrogen)
+- [consertar] celulares: 6 vídeos esperando conferência da troca da @ (gemini/gemini-4-hydrogen)
+- [consertar] celulares: mesmo erro 4x em 6 h (gemini/gemini-4-hydrogen)
+- [consertar] Vídeos Claude Code (gerar.py - Advance/Globo/MS e produtos): sem sucesso há 114 h (limite 36 h) (gemini/gemini-4-hydrogen)
 - [consertar] [ronda] TAREFAS COM ERRO: LongoHibrido_Noite (0xFFFFFFFF, 01 03:16) (gemini/gemini-4-hydrogen)
 - [consertar] facebook: mesmo erro 5x em 6 h (gemini/gemini-4-hydrogen)
 - [consertar] [ronda] TAREFAS COM ERRO: MoverShortsPostadosDrive (0x1, 01 14:03) (gemini/gemini-4-hydrogen)
@@ -162,6 +156,7 @@
 - [consertar] [ronda] FACEBOOK: !! travas mortas: fb_postando_mundosolar1995.lock (-)
 - [consertar] celulares: mesmo erro 4x em 6 h (-)
 - [consertar] Reel Globo Solar: sem sucesso há 30 h (limite 30 h) (-)
+- [consertar] [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 11 06:20) (-)
 
 ## Últimos fechados
 - [falso] instagram: 0 posts até 11:50, normal ~5 — - / -

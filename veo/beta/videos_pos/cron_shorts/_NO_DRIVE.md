@@ -506,3 +506,13 @@ Trazer de volta: `D:\tools\rclone.exe copyto "<no Drive>" "<esta pasta>\<arquivo
 | 2026-12-10 15:38 | transformacao_20261208_085949.mp4 | 8.2 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/transformacao_20261208_085949.mp4` |
 | 2026-12-10 15:42 | corpo_humano_20261209_193730.mp4 | 12.0 | R11 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/corpo_humano_20261209_193730.mp4` |
 | 2026-12-10 15:42 | corpo_humano_20261209_215006.mp4 | 7.5 | R11 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/corpo_humano_20261209_215006.mp4` |
+| 2026-12-11 05:12 | alucinaai_20261209_153726.mp4 | 9.1 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/alucinaai_20261209_153726.mp4` |
+| 2026-12-11 05:12 | alucinaai_20261209_221107.mp4 | 9.8 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/alucinaai_20261209_221107.mp4` |
+| 2026-12-11 05:12 | aulas_ia_20261209_210801.mp4 | 9.2 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/aulas_ia_20261209_210801.mp4` |
+| 2026-12-11 05:12 | cerebro_digital_20261209_162138.mp4 | 9.3 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/cerebro_digital_20261209_162138.mp4` |
+| 2026-12-11 05:12 | corpo_humano_20261210_022032.mp4 | 8.5 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/corpo_humano_20261210_022032.mp4` |
+| 2026-12-11 05:12 | curiosidades_ia_20261209_204821.mp4 | 7.4 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/curiosidades_ia_20261209_204821.mp4` |
+| 2026-12-11 05:12 | dicas_financeir_20261209_212725.mp4 | 7.2 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/dicas_financeir_20261209_212725.mp4` |
+| 2026-12-11 05:12 | ilusoes_de_otic_20261209_175858.mp4 | 7.6 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/ilusoes_de_otic_20261209_175858.mp4` |
+| 2026-12-11 05:12 | motivacao_ia_20261209_213714.mp4 | 9.9 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/motivacao_ia_20261209_213714.mp4` |
+| 2026-12-11 05:13 | ilusoes_de_otic_20261210_153413.mp4 | 10.9 | R11 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/ilusoes_de_otic_20261210_153413.mp4` |

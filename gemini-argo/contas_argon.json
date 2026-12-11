@@ -4,33 +4,33 @@
    "email": "emersonjosiel2029@gmail.com",
    "apelido": "emersonjosiel2029",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-11T04:08",
+   "ultimo_uso": "2026-12-11T08:03",
    "erros_seguidos": 0,
-   "volta_exata": true,
+   "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 4232,
-    "erros": 567,
-    "seg_total": 144326.7
+    "ok": 4334,
+    "erros": 569,
+    "seg_total": 145889.1
    },
-   "ultimo_erro": "Response ended prematurely",
-   "voltou_em": "2026-12-11T02:23",
+   "ultimo_erro": "passou de 580s (a VPS já desistiu)",
+   "voltou_em": "2026-12-11T08:02",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "emersonjosiel2030@gmail.com",
    "apelido": "emersonjosiel2030",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-11T03:47",
+   "ultimo_uso": "2026-12-11T07:57",
    "erros_seguidos": 0,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 2480,
+    "ok": 2508,
     "erros": 511,
-    "seg_total": 96919.0
+    "seg_total": 97655.4
    },
-   "voltou_em": "2026-12-10T23:08",
+   "voltou_em": "2026-12-11T07:53",
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
@@ -98,21 +98,18 @@
    "email": "inovaremanhwaversethai@gmail.com",
    "apelido": "inovaremanhwaversethai",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-11T02:37",
+   "ultimo_uso": "2026-12-11T07:33",
    "erros_seguidos": 0,
    "volta_exata": true,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1703,
-    "erros": 599,
-    "seg_total": 67116.4
+    "ok": 1704,
+    "erros": 610,
+    "seg_total": 67238.0
    },
    "ultimo_erro": "resposta vazia",
-   "voltou_em": "2026-12-11T02:35",
-   "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true,
-   "espera_min": 14,
-   "sem_cota_ate": "2026-12-11T05:43"
+   "voltou_em": "2026-12-11T06:46",
+   "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "solarmundo195@gmail.com",
@@ -157,16 +154,16 @@
    "email": "inovaremanhwaverseing@gmail.com",
    "apelido": "inovaremanhwaverseing",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-11T03:29",
+   "ultimo_uso": "2026-12-11T07:53",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1578,
+    "ok": 1580,
     "erros": 468,
-    "seg_total": 58438.9
+    "seg_total": 58540.8
    },
    "volta_exata": false,
-   "voltou_em": "2026-12-10T19:54",
+   "voltou_em": "2026-12-11T07:53",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "ultimo_erro": "passou de 580s (a VPS já desistiu): corto para não gastar cota"
   },

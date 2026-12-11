@@ -21,7 +21,7 @@
 | A | **vozes** — Vozes (Fish, voz clonada, narradores, XTTS) | ativo | 4/6 | — | 0 | Vozes de personagens para vídeos |
 | B | **celulares** — Postagem pelos celulares (canal_pronto) | ativo | 7/9 | parado > 8 h | 1 | Erro Couldn't connect no WhatsApp |
 | B | **facebook** — Facebook páginas (monetização) | ativo | 6/6 | — | 1 | Facebook monetização com Google |
-| B | **instagram** — Instagram (contas de vídeo) | ativo | 2/2 | — | 1 | — |
+| B | **instagram** — Instagram (contas de vídeo) | ativo | 1/2 | — | 1 | — |
 | B | **tiktok** — TikTok | ativo | 3/3 | — | 1 | — |
 | B | **youtube** — Postagem YouTube (Shorts e longos, recuperação dos canais) | ativo | 9/9 | — | 1 | Melhoria de vídeos longos |
 | C | **chats-claude** — Chats do Claude (sentinela continue, arquivo, prioridade VS Code) | ativo | 5/5 | — | 0 | — |

@@ -1,4 +1,4 @@
-# Os nossos Shorts medidos — 11/12 03:27
+# Os nossos Shorts medidos — 11/12 07:23
 
 Gerado por `medir_nossos.py` (sem IA). Medidos 761: elegíveis 263, não elegíveis 455, sem dado 43. Elegível = o feed deu o lote de teste (Fable ER_01).
 
@@ -16,7 +16,7 @@ Gerado por `medir_nossos.py` (sem IA). Medidos 761: elegíveis 263, não elegív
 | vol_2s | -16.40 | -16.60 |
 | vol_dif | 0.40 | 0.30 |
 | silencio_ini_s | 0.00 | 0.00 |
-| pct_media | 53.56 | 50.55 |
+| pct_media | 53.68 | 50.55 |
 
 ### Elegível (A) x não elegível (B) — no MESMO canal (23 canais)
 
@@ -36,24 +36,24 @@ Gerado por `medir_nossos.py` (sem IA). Medidos 761: elegíveis 263, não elegív
 
 ### Geral
 
-| medida | 2º lote (n 100) | 1º lote (n 163) |
+| medida | 2º lote (n 101) | 1º lote (n 162) |
 |---|---|---|
-| dur | 27.55 | 47.90 |
+| dur | 26.80 | 48.15 |
 | cortes_s | 0.41 | 0.54 |
 | cortes_2s | 0.00 | 1.00 |
-| primeiro_corte | 2.04 | 1.77 |
-| maior_plano_s | 7.00 | 6.00 |
+| primeiro_corte | 2.07 | 1.75 |
+| maior_plano_s | 7.00 | 6.02 |
 | vol_2s | -16.60 | -16.40 |
-| vol_dif | 0.35 | 0.40 |
+| vol_dif | 0.40 | 0.40 |
 | silencio_ini_s | 0.00 | 0.00 |
-| pct_media | 85.59 | 39.06 |
+| pct_media | 85.35 | 38.78 |
 
 ### 2º lote (A) x 1º lote (B) — no MESMO canal (19 canais)
 
 | medida | mediana da diferença (A − B) | canais A maior / A menor |
 |---|---|---|
-| dur | -11.80 | 1 / 18 |
-| cortes_s | -0.22 | 5 / 14 |
+| dur | -12.35 | 1 / 18 |
+| cortes_s | -0.22 | 4 / 15 |
 | cortes_2s | +0.00 | 3 / 9 |
 | primeiro_corte | +0.35 | 11 / 8 |
 | maior_plano_s | +1.54 | 11 / 8 |
@@ -67,8 +67,8 @@ Gerado por `medir_nossos.py` (sem IA). Medidos 761: elegíveis 263, não elegív
 | duração | n | % elegível | mediana % assistido (elegíveis) |
 |---|---|---|---|
 | 0–20 s | 65 | 40% | 105.14 |
-| 20–30 s | 166 | 39% | 66.23 |
-| 30–45 s | 165 | 45% | 51.4 |
-| 45–60 s | 106 | 35% | 45.64 |
+| 20–30 s | 166 | 39% | 67.5 |
+| 30–45 s | 165 | 45% | 51.83 |
+| 45–60 s | 106 | 35% | 44.3 |
 | 60–90 s | 149 | 35% | 36.83 |
 | 90–999 s | 110 | 23% | 27.96 |

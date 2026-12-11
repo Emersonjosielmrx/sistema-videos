@@ -1,31 +1,31 @@
-# Inteligência dos Shorts — 10/12/2026 05:40
+# Inteligência dos Shorts — 11/12/2026 05:40
 
-2825 Shorts de parceiro com 48 h+ (Studio). Gerado por `video-fila/inteligencia_ajustada.py` (tarefa FocoShorts, 05:40).
+2886 Shorts de parceiro com 48 h+ (Studio). Gerado por `video-fila/inteligencia_ajustada.py` (tarefa FocoShorts, 05:40).
 
 ## Horário nobre (21-23 h de Brasília) x resto do dia — mediana de views no MESMO canal
 
 | Canal | Noite | n | Resto | n | Noite ÷ resto |
 |---|---|---|---|---|---|
-| filmenoturno | 11 | 55 | 22 | 100 | 0.5x |
-| inovareq8l | 273 | 52 | 420 | 138 | 0.7x |
-| inovareu8b | 992 | 41 | 359 | 143 | 2.8x |
-| fiodameada | 5 | 37 | 357 | 75 | 0.0x |
-| inovaremanhwabr | 1000 | 34 | 658 | 163 | 1.5x |
-| vendasqueescalam | 44 | 33 | 2 | 27 | 15.0x |
-| historiasemframes | 2 | 31 | 342 | 125 | 0.0x |
-| cenareact | 2 | 30 | 394 | 137 | 0.0x |
-| imovelemfoco | 76 | 28 | 1 | 36 | 38.8x |
-| leielucro | 71 | 27 | 1 | 30 | 36.0x |
-| curiosidadesnoturnas | 166 | 26 | 1 | 94 | 83.5x |
+| filmenoturno | 9 | 57 | 22 | 100 | 0.4x |
+| inovareq8l | 273 | 54 | 436 | 143 | 0.6x |
+| inovareu8b | 970 | 43 | 374 | 148 | 2.6x |
+| fiodameada | 4 | 39 | 357 | 75 | 0.0x |
+| inovaremanhwabr | 1000 | 35 | 608 | 169 | 1.6x |
+| vendasqueescalam | 44 | 35 | 2 | 27 | 15.0x |
+| historiasemframes | 2 | 32 | 342 | 125 | 0.0x |
+| cenareact | 2 | 31 | 394 | 137 | 0.0x |
+| imovelemfoco | 71 | 30 | 1 | 36 | 36.0x |
+| curiosidadesnoturnas | 66 | 28 | 1 | 94 | 33.8x |
+| leielucro | 59 | 28 | 1 | 36 | 30.0x |
+| empresariointeligenteia | 26 | 27 | 3 | 32 | 6.8x |
 | gamenoturno | 284 | 26 | 7 | 46 | 35.6x |
-| empresariointeligenteia | 33 | 25 | 3 | 32 | 8.5x |
-| forjareact | 0 | 24 | 0 | 44 | 1.0x |
+| forjareact | 0 | 25 | 0 | 46 | 1.0x |
+| assistiainvestimentos | 1 | 24 | 3 | 125 | 0.5x |
 | bichonoturno | 1259 | 23 | 11 | 72 | 105.0x |
-| assistiainvestimentos | 1 | 22 | 3 | 123 | 0.5x |
 | esportenoturno | 1292 | 22 | 1216 | 97 | 1.1x |
-| clinicalucrativaia | 282 | 20 | 5 | 66 | 47.2x |
+| clinicalucrativaia | 247 | 21 | 4 | 73 | 49.6x |
+| animenoturno | 686 | 19 | 28 | 78 | 23.7x |
 | doramanoturno | 5 | 18 | 4 | 70 | 1.2x |
-| animenoturno | 820 | 18 | 30 | 76 | 26.9x |
 | cartuchoreact | 1223 | 13 | 6 | 68 | 174.9x |
 | animescomia | 1149 | 11 | 6 | 63 | 164.3x |
 | inventoreact | 1083 | 11 | 1004 | 32 | 1.1x |
@@ -37,13 +37,13 @@
 
 ## Fontes (nota sem o efeito do horário; 1,00 = normal do canal)
 
-Melhores: richan 2.21 (22), xiuliamelo 1.79 (56), gplottwist09 1.75 (10), oalfredo 1.67 (19), Migalhas 1.61 (6), Acordo Certo 1.61 (10), digofatos 1.57 (10), ultravoxfilmes01 1.56 (33), neithkpop 1.55 (22), fatoviralof 1.5 (26), avidamaravilha 1.49 (6), sobanalisee 1.45 (22)
+Melhores: richan 2.22 (22), Migalhas 1.77 (6), xiuliamelo 1.76 (57), gplottwist09 1.75 (10), oalfredo 1.69 (19), Acordo Certo 1.6 (11), digofatos 1.59 (10), kaiquebelgames 1.51 (10), Minuto da Terra 1.5 (25), avidamaravilha 1.49 (6), neithkpop 1.48 (25), sobanalisee 1.46 (22)
 
-Piores: conspiracoessecretas 0.4 (18), RecapandoManhwa 0.4 (35), spotniks 0.4 (7), FocanaHistória 0.4 (4), entendenciabr 0.44 (23), king_chan01 0.45 (23), OssosPerdidos 0.45 (4), grananerd-k3r 0.46 (44), ddedits5 0.5 (4), edumontalvao4665 0.5 (7), nucleotech_ofc 0.5 (23), fabioindaia2006 0.52 (13)
+Piores: conspiracoessecretas 0.4 (18), spotniks 0.4 (7), FocanaHistória 0.4 (4), RecapandoManhwa 0.41 (38), entendenciabr 0.44 (23), king_chan01 0.45 (23), grananerd-k3r 0.46 (44), nucleotech_ofc 0.49 (23), ddedits5 0.5 (4), edumontalvao4665 0.5 (7), OssosPerdidos 0.5 (5), eduardoflix 0.51 (16)
 
 ## Narradores (log2 da razão ajustada; 0 = normal, +1 = dobro, -1 = metade; entre parênteses, vídeos)
 
-Melhores: ilulu_kobayashi_san_dragon_maid +1.06 (12), jett_valorant +1.01 (11), mei_overwatch +0.74 (16), cell +0.56 (5), kratos_god_of_war_2018 +0.54 (7), julius +0.52 (56), pato_donald +0.52 (6), ashley_graham_re4_remake +0.43 (15), ei_nerd +0.39 (35)
+Melhores: ilulu_kobayashi_san_dragon_maid +1.10 (12), jett_valorant +1.01 (11), mei_overwatch +0.84 (16), cell +0.56 (5), kratos_god_of_war_2018 +0.54 (7), julius +0.51 (57), pato_donald +0.51 (6), ashley_graham_re4_remake +0.43 (15), ei_nerd +0.39 (35)
 
-Piores: barba_branca -1.50 (5), mc_melody_brazilian_singer_v2_500 -1.07 (15), chico_selton -0.80 (13), chapolin_colorado -0.79 (59)
+Piores: barba_branca -1.50 (5), mc_melody_brazilian_singer_v2_500 -1.07 (15), chapolin_colorado -0.80 (60), chico_selton -0.80 (13)
 
