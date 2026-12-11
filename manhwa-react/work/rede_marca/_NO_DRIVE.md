@@ -228,3 +228,7 @@ Trazer de volta um arquivo: `D:\tools\rclone.exe copyto "<no Drive>" "<esta past
 | 2026-12-10 15:45 | veo_segredos_do_oce_20261206_235801__fatochocante.png | 0.0 | `manhwa-drive:videos-backup/manhwa-react/_copias_rede/veo_segredos_do_oce_20261206_235801__fatochocante.png` | backup_drive.py |
 | 2026-12-10 16:39 | veo_corpo_humano_20261209_193730__fatochocante.mp4 | 7.2 | `manhwa-drive:videos-backup/manhwa-react/_copias_rede/veo_corpo_humano_20261209_193730__fatochocante.mp4` | backup_drive.py |
 | 2026-12-10 16:39 | veo_corpo_humano_20261209_193730__fatochocante.png | 0.0 | `manhwa-drive:videos-backup/manhwa-react/_copias_rede/veo_corpo_humano_20261209_193730__fatochocante.png` | backup_drive.py |
+| 2026-12-11 00:41 | hist_3d-estalar-os-dedos__clinicalucrativaia.mp4 | 19.8 | `manhwa-drive:videos-backup/manhwa-react/_copias_rede/hist_3d-estalar-os-dedos__clinicalucrativaia.mp4` | backup_drive.py |
+| 2026-12-11 00:41 | hist_3d-estalar-os-dedos__clinicalucrativaia.png | 0.0 | `manhwa-drive:videos-backup/manhwa-react/_copias_rede/hist_3d-estalar-os-dedos__clinicalucrativaia.png` | backup_drive.py |
+| 2026-12-11 01:41 | veo_corpo_humano_20261210_022032__fatochocante.mp4 | 6.1 | `manhwa-drive:videos-backup/manhwa-react/_copias_rede/veo_corpo_humano_20261210_022032__fatochocante.mp4` | backup_drive.py |
+| 2026-12-11 01:41 | veo_corpo_humano_20261210_022032__fatochocante.png | 0.0 | `manhwa-drive:videos-backup/manhwa-react/_copias_rede/veo_corpo_humano_20261210_022032__fatochocante.png` | backup_drive.py |

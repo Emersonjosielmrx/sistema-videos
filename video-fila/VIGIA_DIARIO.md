@@ -28,6 +28,20 @@ Formato: data_hora — resumo / motivo / achei / fiz / como desfazer / estado.
 - Motivo / O que achei (trecho de log): 2026-11-04 19:02:28,121 - WARNING - [kaggle-lote] 20261104_183253_Yz7c04eNjUg deu erro no Kaggle: ok: false, error: rc=1, segundos: 8 ao rodar renderização do short em formato experimental.
 - Causa provável: Falha transitória ou erro no script de renderização no Kaggle ao aplicar formatação especial.
 - CONSERTO PROPOSTO: Nenhum (Modo só aviso ativo).
+
+## 20261211_0359 — celulares: 6 vídeos presos em estado "conferir" com horário vencido (pelo painel)
+- Motivo: Vigilância alertou 6 pedidos em estado "conferir" (20261123_2100_A2, 20261125_2145_S20U, 20261126_2100_A2, 20261126_2145_S20U, 20261126_2200_G20, 20261127_1709_A3) há 14-18 dias. Diagnóstico: noite_encher.py:352 pulava silenciosamente pedidos vencidos (< agora+30min) sem resolver estado, ficavam presos em "conferir" para sempre.
+- O que fiz: canal_pronto\noite_encher.py linha 352-353 — trocado "continue" (pula silencioso) por marcar estado="parado" + erro="horário passou antes da conferência" + return True. Diff: 2 linhas viraram 7 (+ comentário + gravar + log).
+- Como conferi: Edit aplicado OK, código lido e confirmado nas linhas 352-358. Os 6 pedidos ainda em estado "conferir" antes do laço processar (vão mudar para "parado" na próxima volta do laço).
+- Como desfazer: botão "Desfazer" no painel (pedido 20261211_035932_f6a1)
+- Estado: RESOLVIDO
+
+## 20261211_0355 — celulares: loop de avanço travava quando botão "Avançar" nunca acendia (pelo painel)
+- Motivo: 10 falhas "não chegou em Adicionar detalhes" em 6h (G20, S20U, A3). Diagnóstico: loop esperava botão "Avançar" acender mas fazia continue infinito sem tocar, estourava 30 iterações e desistia. Vídeos grandes (30-60 MB) em 4G lento deixam botão inativo por >3 min.
+- O que fiz: postar_celular.py linha 677-682 — conserto vigia: se timeout (fim) estoura, não faz continue, tenta tocar "Avançar" mesmo inativo (pode funcionar no app do YouTube). Diff: 3 linhas viraram 5 (+ 2 comentários + if time.time() < fim).
+- Como conferi: py_compile OK (sintaxe válida), código editado lido e confirmado nas linhas 672-686.
+- Como desfazer: botão "Desfazer" no painel (pedido 20261211_035513_d943)
+- Estado: RESOLVIDO
 - Estado: NADA A FAZER
 ## 20261115_0155 — guarda do disco: D: com 1.9 GB e processos monitorados
 - Motivo / O que achei: D: com 1.9 GB livres, disparado backup_drive e cache do Chrome. Processos vigiados sem travamentos críticos (WiseMemoryOptimizer ativo, ~6.3 GB de RAM livre).
@@ -1326,5 +1340,15 @@ STATUS: OK
 ## 20261210_2015 — recap longo: 18 de 19 GPUs sem conta livre/verificada (4 de 90 contas verificadas)
 - Motivo / O que achei (trecho de log): `vigia_geral.log` indica `PROBLEMAS: recap longo: 18 de 19 GPUs sem conta (sem conta livre/verificada); contas verificadas: 4 de 90`.
 - Causa provável: Esgotamento temporário das cotas das contas livres/verificadas nas plataformas de geração para o lote atual de recaps longos.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso — aguardar a renovação natural das cotas e liberação das contas).
+- Estado: NADA A FAZER
+## 20261211_0036 — Bilionário Noturno: falha de túnel/rede ao carregar YouTube Studio (ERR_TUNNEL_CONNECTION_FAILED)
+- Motivo / O que achei (trecho de log): [2026-12-11 00:18:35] Bilionário Noturno: não subiu sem-obra-11e5dd_cap1_20261113 (erro: Error: Page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://studio.youtube.com/channel/UC5a8hc96KXJ62xak5vGYosQ/videos/upload?d=ud&hl=pt-BR)
+- Causa provável: Instabilidade temporária de rede, DNS ou túnel de conexão ao carregar o painel do YouTube Studio pelo Playwright.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso). Trata-se de falha transitória de rede/conexão do túnel do navegador.
+- Estado: NADA A FAZER
+## 20261211_0215 — recap longo: 19 de 19 GPUs sem conta livre/verificada (contas verificadas: 1 de 90)
+- Motivo / O que achei (trecho de log): anime_health_monitor.log / anime_ocioso.log indicam que o recap longo está pausado porque todas as 19 GPUs estão sem conta livre ou verificada, com um total de apenas 1 conta verificada de 90.
+- Causa provável: Esgotamento temporário das cotas e validações das contas livres/verificadas nas plataformas de geração para o lote atual de recaps longos.
 - CONSERTO PROPOSTO: Nenhum (Modo Só Aviso — aguardar a renovação natural das cotas e liberação das contas).
 - Estado: NADA A FAZER

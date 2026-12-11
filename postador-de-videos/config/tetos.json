@@ -1074,7 +1074,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-11-15T05:08:39",
     "ultimo_sinal": {
-     "em": "2026-12-10T21:18:17",
+     "em": "2026-12-11T02:17:57",
      "tipo": "saude_morto",
      "maquina": "acer"
     },
@@ -1519,7 +1519,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-30T23:07:57",
     "ultimo_sinal": {
-     "em": "2026-12-10T15:19:57",
+     "em": "2026-12-11T02:21:41",
      "tipo": "saude_morto",
      "maquina": "pc2"
     },
@@ -1809,7 +1809,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-31T00:08:01",
     "ultimo_sinal": {
-     "em": "2026-12-10T17:20:57",
+     "em": "2026-12-10T23:23:28",
      "tipo": "saude_morto",
      "maquina": "pc2"
     },
@@ -1838,11 +1838,11 @@
    },
    "maiteanajessicajesus": {
     "base": 90,
-    "nivel": 3,
-    "teto": 135,
+    "nivel": 4,
+    "teto": 150,
     "estado": "subindo",
     "desde": "2026-10-29T22:09:34",
-    "ultimo_degrau": "2026-12-10T02:07:57",
+    "ultimo_degrau": "2026-12-11T02:08:01",
     "ultimo_sinal": {
      "em": "2026-12-09T02:00:45",
      "tipo": "sessao_expirada",
@@ -1883,6 +1883,11 @@
       "em": "2026-12-10T02:07:57",
       "o_que": "24 h sem sinal: sobe 1 degrau (120 → 135)",
       "teto": 135
+     },
+     {
+      "em": "2026-12-11T02:08:01",
+      "o_que": "24 h sem sinal: sobe 1 degrau (135 → 150)",
+      "teto": 150
      }
     ]
    },
@@ -2129,7 +2134,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-29T22:09:34",
     "ultimo_sinal": {
-     "em": "2026-12-10T20:20:58",
+     "em": "2026-12-11T02:21:41",
      "tipo": "saude_morto",
      "maquina": "pc2"
     },
@@ -4542,9 +4547,9 @@
    "desde": "2026-10-29T22:09:34",
    "ultimo_degrau": "2026-10-29T22:09:34",
    "ultimo_sinal": {
-    "em": "2026-12-10T21:18:17",
+    "em": "2026-12-11T02:21:41",
     "tipo": "saude_morto",
-    "conta": "emersonjosiel2030"
+    "conta": "revolutionemerson3"
    },
    "historico": [
     {

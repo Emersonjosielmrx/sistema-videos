@@ -4,31 +4,31 @@
    "email": "emersonjosiel2029@gmail.com",
    "apelido": "emersonjosiel2029",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-10T23:49",
+   "ultimo_uso": "2026-12-11T04:08",
    "erros_seguidos": 0,
-   "volta_exata": false,
+   "volta_exata": true,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 4125,
-    "erros": 565,
-    "seg_total": 142652.5
+    "ok": 4232,
+    "erros": 567,
+    "seg_total": 144326.7
    },
-   "ultimo_erro": "resposta vazia",
-   "voltou_em": "2026-12-10T23:08",
+   "ultimo_erro": "Response ended prematurely",
+   "voltou_em": "2026-12-11T02:23",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "emersonjosiel2030@gmail.com",
    "apelido": "emersonjosiel2030",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-10T23:35",
+   "ultimo_uso": "2026-12-11T03:47",
    "erros_seguidos": 0,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 2454,
+    "ok": 2480,
     "erros": 511,
-    "seg_total": 96281.1
+    "seg_total": 96919.0
    },
    "voltou_em": "2026-12-10T23:08",
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
@@ -98,22 +98,21 @@
    "email": "inovaremanhwaversethai@gmail.com",
    "apelido": "inovaremanhwaversethai",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-10T22:42",
+   "ultimo_uso": "2026-12-11T02:37",
    "erros_seguidos": 0,
    "volta_exata": true,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1693,
-    "erros": 596,
-    "seg_total": 66768.0
+    "ok": 1703,
+    "erros": 599,
+    "seg_total": 67116.4
    },
    "ultimo_erro": "resposta vazia",
-   "voltou_em": "2026-12-10T19:44",
+   "voltou_em": "2026-12-11T02:35",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "confirmar_volta": true,
    "espera_min": 14,
-   "sem_cota_ate": "2026-12-11T00:43",
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "sem_cota_ate": "2026-12-11T05:43"
   },
   {
    "email": "solarmundo195@gmail.com",
@@ -158,13 +157,13 @@
    "email": "inovaremanhwaverseing@gmail.com",
    "apelido": "inovaremanhwaverseing",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-10T22:58",
+   "ultimo_uso": "2026-12-11T03:29",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1573,
+    "ok": 1578,
     "erros": 468,
-    "seg_total": 58371.2
+    "seg_total": 58438.9
    },
    "volta_exata": false,
    "voltou_em": "2026-12-10T19:54",

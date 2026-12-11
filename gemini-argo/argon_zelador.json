@@ -5,23 +5,23 @@
  "sem_cota": 1,
  "bloqueadas": 0,
  "aguardando_oi": 11,
- "proxima_volta": "2026-12-11T00:43",
+ "proxima_volta": "2026-12-11T05:43",
  "ultimas_voltas": [
+  [
+   "2026-12-11T02:35",
+   "inovaremanhwaversethai"
+  ],
+  [
+   "2026-12-11T02:23",
+   "emersonjosiel2029"
+  ],
   [
    "2026-12-10T23:08",
    "emersonjosiel2030"
   ],
   [
-   "2026-12-10T23:08",
-   "emersonjosiel2029"
-  ],
-  [
    "2026-12-10T19:54",
    "inovaremanhwaverseing"
-  ],
-  [
-   "2026-12-10T19:44",
-   "inovaremanhwaversethai"
   ],
   [
    "2026-12-10T10:31",
@@ -40,9 +40,9 @@
    "emersongencshin"
   ]
  ],
- "em": "2026-12-11T00:02:47",
- "duracao_s": 286,
- "conferidas": 0,
+ "em": "2026-12-11T04:09:58",
+ "duracao_s": 417,
+ "conferidas": 3,
  "mortas_vistas": [
   "comoseriasecomia",
   "emersonjosiel2033",

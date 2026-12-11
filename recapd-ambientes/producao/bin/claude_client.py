@@ -1,18 +1,18 @@
-"""claude_client.py — cliente Claude via base URL do settings (proxy kr/).
+﻿"""claude_client.py â€” cliente Claude via base URL do settings (proxy kr/).
 
 
 
-Usado como AUDITOR de fidelidade da narração às imagens e como gerador alternativo
+Usado como AUDITOR de fidelidade da narraÃ§Ã£o Ã s imagens e como gerador alternativo
 
 no ensemble. RESILIENTE: a API key do proxy expira em dias; qualquer falha retorna
 
-None em vez de explodir, pra o pipeline seguir só com Gemini.
+None em vez de explodir, pra o pipeline seguir sÃ³ com Gemini.
 
 
 
-Lê credenciais de settings.json (env.ANTHROPIC_*). Não usa SDK — urllib puro pra
+LÃª credenciais de settings.json (env.ANTHROPIC_*). NÃ£o usa SDK â€” urllib puro pra
 
-não depender de versão de pacote.
+nÃ£o depender de versÃ£o de pacote.
 
 """
 
@@ -36,13 +36,13 @@ from pathlib import Path
 
 
 
-# ─── GATEWAY OmniRoute (substitui o Claude Haiku/Anthropic) ──────────────────
+# â”€â”€â”€ GATEWAY OmniRoute (substitui o Claude Haiku/Anthropic) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 
-# Endpoint próprio compatível com a API Anthropic (/v1/messages), com fila de
+# Endpoint prÃ³prio compatÃ­vel com a API Anthropic (/v1/messages), com fila de
 
-# fallback automática entre modelos. Todo o tráfego de "Haiku" passa por aqui —
+# fallback automÃ¡tica entre modelos. Todo o trÃ¡fego de "Haiku" passa por aqui â€”
 
-# não chamamos mais api.anthropic.com. Override por secrets/omniroute.json
+# nÃ£o chamamos mais api.anthropic.com. Override por secrets/omniroute.json
 
 # (base_url/api_key/model) ou pelas envs OMNIROUTE_* / GATEWAY_*.
 
@@ -52,7 +52,7 @@ _GATEWAY_DEFAULT = {
 
     "key": "<SEGREDO_REMOVIDO>",
 
-    "model": "antigravity/gemini-3-flash",  # (2.5-pro saiu do catálogo 16/10) substitui haiku (rápido/barato)
+    "model": "antigravity/gemini-3-flash",  # (2.5-pro saiu do catÃ¡logo 16/10) substitui haiku (rÃ¡pido/barato)
 
     "fast": "antigravity/gemini-3-flash",
 
@@ -64,7 +64,7 @@ _OMNIROUTE_JSON = Path(__file__).resolve().parent.parent / "secrets" / "omnirout
 
 _cfg = None
 
-_disabled = False  # vira True após falha de auth — para de tentar nesta sessão
+_disabled = False  # vira True apÃ³s falha de auth â€” para de tentar nesta sessÃ£o
 
 
 
@@ -80,7 +80,7 @@ def _load_cfg():
 
     cfg = dict(_GATEWAY_DEFAULT)
 
-    # 1) override por arquivo secrets/omniroute.json (não versionado)
+    # 1) override por arquivo secrets/omniroute.json (nÃ£o versionado)
 
     try:
 
@@ -104,7 +104,7 @@ def _load_cfg():
 
         pass
 
-    # 2) override por env (tem prioridade — facilita trocar sem editar arquivo)
+    # 2) override por env (tem prioridade â€” facilita trocar sem editar arquivo)
 
     base = os.environ.get("OMNIROUTE_BASE_URL") or os.environ.get("GATEWAY_BASE_URL")
 
@@ -176,7 +176,7 @@ def _extract_json(text):
 
         pass
 
-    # acha o trecho entre a primeira { e a última } balanceada
+    # acha o trecho entre a primeira { e a Ãºltima } balanceada
 
     start = t.find("{")
 
@@ -216,7 +216,7 @@ def _extract_json(text):
 
 def is_available():
 
-    """True se há credencial e ainda não falhou auth nesta sessão."""
+    """True se hÃ¡ credencial e ainda nÃ£o falhou auth nesta sessÃ£o."""
 
     return bool(_load_cfg()) and not _disabled
 
@@ -232,7 +232,7 @@ _MORTOS = Path(__file__).resolve().parent.parent / "estado" / "modelos_mortos.js
 
 def _modelo_morto(modelo, marcar=False, minutos=15):
 
-    """09/11: modelo que falhou (timeout/vazio) fica 15 min fora da cadeia, em todos os processos — sem isso cada
+    """09/11: modelo que falhou (timeout/vazio) fica 15 min fora da cadeia, em todos os processos â€” sem isso cada
 
     roteiro esperava 3 min (2 Geminis mortos x 30 s + retries) antes de chegar no Sonnet web."""
 
@@ -324,15 +324,15 @@ def _post(messages, max_tokens=1024, temperature=0.3, model=None, timeout=90,
 
             text = "".join(p.get("text", "") for p in parts if p.get("type") == "text")
 
-            # 07/11: o Antigravity responde 200 com o TEXTO "This version of Antigravity is no longer supported" — virava
+            # 07/11: o Antigravity responde 200 com o TEXTO "This version of Antigravity is no longer supported" â€” virava
 
-            # "roteiro" com 0 frases e o Short morria ("não narra": 29 só hoje, 128 disparos -> 24 Shorts). Troca pelo
+            # "roteiro" com 0 frases e o Short morria ("nÃ£o narra": 29 sÃ³ hoje, 128 disparos -> 24 Shorts). Troca pelo
 
-            # Gemini 3.5 do AI Studio (mesmo gateway) uma vez; se ele também falhar, volta None como antes.
+            # Gemini 3.5 do AI Studio (mesmo gateway) uma vez; se ele tambÃ©m falhar, volta None como antes.
 
             if "Antigravity is no longer supported" in text[:200]:
 
-                # 07/11 teste: 2.5 e 3.6 respondem em 3 s; o 3.5 dá timeout (cota disputada)
+                # 07/11 teste: 2.5 e 3.6 respondem em 3 s; o 3.5 dÃ¡ timeout (cota disputada)
 
                 for alt in os.environ.get("GEMINI_SEM_ANTIGRAVITY",
 
@@ -344,7 +344,7 @@ def _post(messages, max_tokens=1024, temperature=0.3, model=None, timeout=90,
 
                         continue
 
-                    print(f"  [claude] {body['model']}: Antigravity fora — tento {alt}", flush=True)
+                    print(f"  [claude] {body['model']}: Antigravity fora â€” tento {alt}", flush=True)
 
                     r2 = _post(messages, max_tokens, temperature, alt, min(timeout, 40), 1)
 
@@ -374,11 +374,11 @@ def _post(messages, max_tokens=1024, temperature=0.3, model=None, timeout=90,
 
             if code in (401, 403):
 
-                # key expirou/inválida — desliga Claude pra esta sessão
+                # key expirou/invÃ¡lida â€” desliga Claude pra esta sessÃ£o
 
                 _disabled = True
 
-                print(f"  [claude] auth falhou ({code}) — Claude DESATIVADO nesta sessão. {msg}", flush=True)
+                print(f"  [claude] auth falhou ({code}) â€” Claude DESATIVADO nesta sessÃ£o. {msg}", flush=True)
 
                 return None
 
@@ -422,13 +422,13 @@ _ARGON_PAUSA = Path(__file__).resolve().parent.parent / "workspace" / "argon_pau
 
 def _texto_video(content, max_tokens, temperature, timeout):
 
-    """27/10 (dona: "mude o gemini pelo Argon para vídeo, não para o melhorador"; depois "Argon curto, se demorar
+    """27/10 (dona: "mude o gemini pelo Argon para vÃ­deo, nÃ£o para o melhorador"; depois "Argon curto, se demorar
 
-    troca pro Gemini 3.8"): texto do Short (roteiro, título, gancho) no Argon pelo proxy :20133 com teto
+    troca pro Gemini 3.8"): texto do Short (roteiro, tÃ­tulo, gancho) no Argon pelo proxy :20133 com teto
 
     TEXTO_VIDEO_TIMEOUT (120 s); falhou/demorou = TEXTO_VIDEO_RESERVA (Gemini 3.8) e o Argon descansa 15 min. Cada
 
-    chamada vai pro modelo_texto.jsonl (medir a diferença). TEXTO_VIDEO_MODELO vazio = como antes."""
+    chamada vai pro modelo_texto.jsonl (medir a diferenÃ§a). TEXTO_VIDEO_MODELO vazio = como antes."""
 
     modelo = os.environ.get("TEXTO_VIDEO_MODELO", "")
 
@@ -462,7 +462,7 @@ def _texto_video(content, max_tokens, temperature, timeout):
 
                                                          "anthropic-version": "2023-06-01"})
 
-        # 27/10 (dona: "Argon curto; se começar a demorar troca pro Gemini 3.8"): teto curto (mediana medida 71 s)
+        # 27/10 (dona: "Argon curto; se comeÃ§ar a demorar troca pro Gemini 3.8"): teto curto (mediana medida 71 s)
 
         with urllib.request.urlopen(req, timeout=float(os.environ.get("TEXTO_VIDEO_TIMEOUT") or 120)) as r:
 
@@ -480,7 +480,7 @@ def _texto_video(content, max_tokens, temperature, timeout):
 
             texto = None
 
-    except Exception as e:  # noqa: BLE001 — qualquer falha = Gemini; nunca desliga o claude_client
+    except Exception as e:  # noqa: BLE001 â€” qualquer falha = Gemini; nunca desliga o claude_client
 
         erro = f"{type(e).__name__}: {str(e)[:120]}"
 
@@ -516,9 +516,9 @@ def _texto_video(content, max_tokens, temperature, timeout):
 
 # 28/10: "[EMPTY RESPONSE]" chegou como TEXTO e foi queimado no topo de 2 Shorts como gancho (sem-obra-5119c9/918e98).
 
-# Resposta que é só um aviso de vazio/erro do gateway = falha (vai pra reserva / volta vazio). "[ERRO: LIXO]" do
+# Resposta que Ã© sÃ³ um aviso de vazio/erro do gateway = falha (vai pra reserva / volta vazio). "[ERRO: LIXO]" do
 
-# anime_script é recusa de propósito e continua passando.
+# anime_script Ã© recusa de propÃ³sito e continua passando.
 
 _PLACEHOLDER = re.compile(r"^\s*[\[(<]?\s*(empty( response)?|no response|null|none|undefined|nan|error|erro)\s*[\])>]?\s*$",
 
@@ -533,11 +533,11 @@ def _placeholder(texto):
     return bool(texto) and bool(_PLACEHOLDER.match(str(texto)))
 
 
-# 02/12: gemini-4-argon no STI devolvia recusa curta ("Não fui programado...", "Sou apenas uma IA...") com HTTP 200;
-# _texto_video marcava ok=True e não caía na reserva (agy/gemini-3.8-flash-high). "[ERRO: LIXO]" continua passando.
+# 02/12: gemini-4-argon no STI devolvia recusa curta ("NÃ£o fui programado...", "Sou apenas uma IA...") com HTTP 200;
+# _texto_video marcava ok=True e nÃ£o caÃ­a na reserva (antigravity/gemini-3-flash). "[ERRO: LIXO]" continua passando.
 _RECUSA_IA = re.compile(
-    r"(?:não fui programad[oa]|sou (?:apenas|só) (?:uma ia|um modelo de linguagem)|"
-    r"não (?:tenho como|consigo|posso) (?:te )?ajudar|como modelo de linguagem|"
+    r"(?:nÃ£o fui programad[oa]|sou (?:apenas|sÃ³) (?:uma ia|um modelo de linguagem)|"
+    r"nÃ£o (?:tenho como|consigo|posso) (?:te )?ajudar|como modelo de linguagem|"
     r"as an? (?:ai|language model)|i can(?:'|no)t (?:help|assist))",
     re.IGNORECASE,
 )
@@ -569,7 +569,7 @@ def generate_text(prompt, system=None, max_tokens=2048, temperature=0.4, model=N
 
 def _generate_text(prompt, system=None, max_tokens=2048, temperature=0.4, model=None, timeout=90, video=False):
 
-    # timeout: o anime_script passa 300 s (bloco grande); sem o parâmetro todo roteiro de anime quebrava (16/10)
+    # timeout: o anime_script passa 300 s (bloco grande); sem o parÃ¢metro todo roteiro de anime quebrava (16/10)
 
     content = prompt if system is None else f"{system}\n\n{prompt}"
 
@@ -681,7 +681,7 @@ def _saude_marcar(modelo, ok, segundos, erro=None):
 
 def modelo_descansando(modelo):
 
-    """True se o modelo falhou/travou há menos de SAUDE_PAUSA_S (e não voltou a responder depois)."""
+    """True se o modelo falhou/travou hÃ¡ menos de SAUDE_PAUSA_S (e nÃ£o voltou a responder depois)."""
 
     e = _saude_ler().get(modelo) or {}
 
@@ -695,9 +695,9 @@ def generate_text_vivo(prompt, modelos, system=None, max_tokens=2048, temperatur
 
                        pausa=180):
 
-    """rodadas > 1 (29/10, sessão LONGOS): a cadeia inteira falhou = espera `pausa` s e passa por ela de novo. No Top
+    """rodadas > 1 (29/10, sessÃ£o LONGOS): a cadeia inteira falhou = espera `pausa` s e passa por ela de novo. No Top
 
-    Fighter (29/10 13:51–14:03) a OmniRoute caiu ~12 min (3 timeouts + HTTP 500) e o longo saiu sem resumo e sem
+    Fighter (29/10 13:51â€“14:03) a OmniRoute caiu ~12 min (3 timeouts + HTTP 500) e o longo saiu sem resumo e sem
 
     falas; 1 h depois os 3 modelos respondiam em 5 s com o roteiro inteiro."""
 
@@ -705,7 +705,7 @@ def generate_text_vivo(prompt, modelos, system=None, max_tokens=2048, temperatur
 
         if r:
 
-            logging.warning(f"[claude_client] cadeia inteira falhou — nova rodada em {pausa} s ({r + 1}/{rodadas})")
+            logging.warning(f"[claude_client] cadeia inteira falhou â€” nova rodada em {pausa} s ({r + 1}/{rodadas})")
 
             time.sleep(pausa)
 
@@ -727,15 +727,15 @@ def _cadeia_uma_vez(prompt, modelos, system=None, max_tokens=2048, temperature=0
 
                     ignorar_descanso=False):
 
-    """29/10 (Fable, LONGOS_07 — ver FABLE_DECISOES.md D7): texto por uma CADEIA de modelos. 28/10 o
+    """29/10 (Fable, LONGOS_07 â€” ver FABLE_DECISOES.md D7): texto por uma CADEIA de modelos. 28/10 o
 
-    'antigravity/gemini-3.8-flash-tiered' parou de responder (120–150 s sem nem um "ok") e o longo saiu SEM resumo e
+    'antigravity/gemini-3.8-flash-tiered' parou de responder (120â€“150 s sem nem um "ok") e o longo saiu SEM resumo e
 
-    SEM falas, sem aviso. Aqui: 1 tentativa por modelo (o _post sozinho repetia 3× o timeout = 12 min por modelo
+    SEM falas, sem aviso. Aqui: 1 tentativa por modelo (o _post sozinho repetia 3Ã— o timeout = 12 min por modelo
 
     travado), pula por 15 min quem acabou de falhar (ia_saude.json), e devolve (texto, modelo_usado, tentativas).
 
-    tentativas = [{modelo, ok, s, erro}] para o chamador registrar o que faltou. Texto vazio em todos = ("", None, …)."""
+    tentativas = [{modelo, ok, s, erro}] para o chamador registrar o que faltou. Texto vazio em todos = ("", None, â€¦)."""
 
     content = prompt if system is None else f"{system}\n\n{prompt}"
 
@@ -747,7 +747,7 @@ def _cadeia_uma_vez(prompt, modelos, system=None, max_tokens=2048, temperature=0
 
         if not ignorar_descanso and modelo_descansando(modelo) and i < len(modelos) - 1:
 
-            tentativas.append({"modelo": modelo, "ok": False, "s": 0, "erro": "descansando (falhou há < 15 min)"})
+            tentativas.append({"modelo": modelo, "ok": False, "s": 0, "erro": "descansando (falhou hÃ¡ < 15 min)"})
 
             continue
 
@@ -785,7 +785,7 @@ def _cadeia_uma_vez(prompt, modelos, system=None, max_tokens=2048, temperature=0
 
             return texto, modelo, tentativas
 
-        logging.warning(f"[claude_client] {modelo} falhou em {time.time() - t:.0f} s ({tentativas[-1]['erro']}) — próximo da cadeia")
+        logging.warning(f"[claude_client] {modelo} falhou em {time.time() - t:.0f} s ({tentativas[-1]['erro']}) â€” prÃ³ximo da cadeia")
 
     return "", None, tentativas
 
@@ -803,11 +803,11 @@ CADEIA_TEXTO_LONGO = [os.environ.get("GEMINI_TEXTO_VIDEO") or "antigravity/gemin
 
 def registrar_faltou(pasta, parte, motivo, tentativas=()):
 
-    """O vídeo saiu SEM uma parte (resumo, falas…) porque a IA falhou: grava faltou.json na pasta do vídeo (o painel e
+    """O vÃ­deo saiu SEM uma parte (resumo, falasâ€¦) porque a IA falhou: grava faltou.json na pasta do vÃ­deo (o painel e
 
-    o publish leem) e avisa no Telegram (avisos.py, importante). Não trava a produção (dona: nenhum canal 1 dia sem
+    o publish leem) e avisa no Telegram (avisos.py, importante). NÃ£o trava a produÃ§Ã£o (dona: nenhum canal 1 dia sem
 
-    postar) — só deixa de ser silencioso."""
+    postar) â€” sÃ³ deixa de ser silencioso."""
 
     pasta = Path(pasta)
 
@@ -837,13 +837,13 @@ def registrar_faltou(pasta, parte, motivo, tentativas=()):
 
         modelos = ", ".join(f"{t.get('modelo')} ({t.get('erro') or 'ok'}, {t.get('s')}s)" for t in tentativas) or "-"
 
-        avisos.enviar(f"⚠️ Longo {pasta.name}: saiu SEM {parte} — {motivo}. IA: {modelos}", origem="longo",
+        avisos.enviar(f"âš ï¸ Longo {pasta.name}: saiu SEM {parte} â€” {motivo}. IA: {modelos}", origem="longo",
 
                       importante=True, chave=f"faltou:{pasta.name}:{parte}")
 
     except Exception as e:  # noqa: BLE001
 
-        logging.warning(f"[claude_client] aviso de 'faltou {parte}' não saiu ({type(e).__name__})")
+        logging.warning(f"[claude_client] aviso de 'faltou {parte}' nÃ£o saiu ({type(e).__name__})")
 
 
 
@@ -859,17 +859,17 @@ def _img_block(image_bytes, mime="image/jpeg"):
 
 
 
-# Frases de RECUSA/ERRO da IA (pt+en) que NÃO são balões e jamais devem virar
+# Frases de RECUSA/ERRO da IA (pt+en) que NÃƒO sÃ£o balÃµes e jamais devem virar
 
-# narração. Quando a leitura de balões devolve isso, descartamos e tentamos de novo.
+# narraÃ§Ã£o. Quando a leitura de balÃµes devolve isso, descartamos e tentamos de novo.
 
 _REFUSAL_PATTERNS = re.compile(
 
-    r"(não consigo ler|nao consigo ler|não posso (ler|transcrever)|nao posso (ler|transcrever)|"
+    r"(nÃ£o consigo ler|nao consigo ler|nÃ£o posso (ler|transcrever)|nao posso (ler|transcrever)|"
 
-    r"clareza suficiente|resolução (e|do|não|nao)|resolucao (e|do)|imagem fornecida|"
+    r"clareza suficiente|resoluÃ§Ã£o (e|do|nÃ£o|nao)|resolucao (e|do)|imagem fornecida|"
 
-    r"qualidade (da|de) (imagem|resolução)|poderia fornecer|forneça uma imagem|"
+    r"qualidade (da|de) (imagem|resoluÃ§Ã£o)|poderia fornecer|forneÃ§a uma imagem|"
 
     r"i can see this is|i'?m (unable|having difficulty)|i am unable|i can'?t (read|make out|transcribe)|"
 
@@ -889,9 +889,9 @@ _REFUSAL_PATTERNS = re.compile(
 
 def is_refusal(text):
 
-    """True se o texto é uma recusa/erro da IA (não conteúdo útil).
+    """True se o texto Ã© uma recusa/erro da IA (nÃ£o conteÃºdo Ãºtil).
 
-    Reusável: qualquer chamada de visão pode validar a resposta com isto."""
+    ReusÃ¡vel: qualquer chamada de visÃ£o pode validar a resposta com isto."""
 
     if not text:
 
@@ -905,33 +905,33 @@ def is_refusal(text):
 
 def read_balloons(image_bytes, mime="image/jpeg", max_attempts=3):
 
-    """Retorna o texto dos balões de fala de UM painel, em ordem, ou '' em falha.
+    """Retorna o texto dos balÃµes de fala de UM painel, em ordem, ou '' em falha.
 
-    É o núcleo da auditoria: o que ESTE painel realmente diz.
+    Ã‰ o nÃºcleo da auditoria: o que ESTE painel realmente diz.
 
 
 
-    Se a IA devolver uma RECUSA/erro ('não consigo ler', 'i'm unable to read'...),
+    Se a IA devolver uma RECUSA/erro ('nÃ£o consigo ler', 'i'm unable to read'...),
 
-    descarta e tenta de novo (até max_attempts) — esse texto nunca pode virar
+    descarta e tenta de novo (atÃ© max_attempts) â€” esse texto nunca pode virar
 
-    narração. Se todas as tentativas recusarem, retorna '' (painel sem balões)."""
+    narraÃ§Ã£o. Se todas as tentativas recusarem, retorna '' (painel sem balÃµes)."""
 
     content = [_img_block(image_bytes, mime),
 
                {"type": "text", "text":
 
-                "Liste APENAS o texto dentro dos balões de fala deste painel de manhwa, "
+                "Liste APENAS o texto dentro dos balÃµes de fala deste painel de manhwa, "
 
-                "um por linha, de cima para baixo. Se for narração/legenda solta, marque "
+                "um por linha, de cima para baixo. Se for narraÃ§Ã£o/legenda solta, marque "
 
-                "com [N]. Se não houver texto, responda exatamente 'SEM TEXTO'. "
+                "com [N]. Se nÃ£o houver texto, responda exatamente 'SEM TEXTO'. "
 
-                "Não comente, não explique, não justifique, não numere, só o texto. "
+                "NÃ£o comente, nÃ£o explique, nÃ£o justifique, nÃ£o numere, sÃ³ o texto. "
 
-                "NUNCA escreva frases como 'não consigo ler' ou 'I can't read' — "
+                "NUNCA escreva frases como 'nÃ£o consigo ler' ou 'I can't read' â€” "
 
-                "se não der pra ler, responda só 'SEM TEXTO'."}]
+                "se nÃ£o der pra ler, responda sÃ³ 'SEM TEXTO'."}]
 
     for attempt in range(max_attempts):
 
@@ -947,7 +947,7 @@ def read_balloons(image_bytes, mime="image/jpeg", max_attempts=3):
 
         print(f"  [balloons] recusa da IA (tent {attempt+1}/{max_attempts}), refazendo: {out[:60]}...", flush=True)
 
-    return ""  # todas recusaram → painel tratado como sem balões
+    return ""  # todas recusaram â†’ painel tratado como sem balÃµes
 
 
 
@@ -969,9 +969,9 @@ def _balloon_lines(text):
 
         ln = ln.strip()
 
-        # só marcador de lista ("- ", "1. ", "2) ", "..."): o padrão antigo comia o número do balão ("100 anos" -> "anos")
+        # sÃ³ marcador de lista ("- ", "1. ", "2) ", "..."): o padrÃ£o antigo comia o nÃºmero do balÃ£o ("100 anos" -> "anos")
 
-        ln = re.sub(r"^(?:(?:[-*•]+|\d{1,3}[.)])\s+|[-*•]+(?=\S)|\.{2,}\s*)+", "", ln)
+        ln = re.sub(r"^(?:(?:[-*â€¢]+|\d{1,3}[.)])\s+|[-*â€¢]+(?=\S)|\.{2,}\s*)+", "", ln)
 
         if ln and ln.upper() != "SEM TEXTO" and not is_refusal(ln):
 
@@ -985,11 +985,11 @@ def _balloon_lines(text):
 
 def _norm(s):
 
-    """Normaliza p/ comparar balões: minúsculo, sem pontuação/acentos repetidos/espaços."""
+    """Normaliza p/ comparar balÃµes: minÃºsculo, sem pontuaÃ§Ã£o/acentos repetidos/espaÃ§os."""
 
     s = re.sub(r"\[n\]", "", s.lower())
 
-    s = re.sub(r"[^\wà-ÿ ]", "", s)
+    s = re.sub(r"[^\wÃ -Ã¿ ]", "", s)
 
     s = re.sub(r"\s+", " ", s).strip()
 
@@ -1001,15 +1001,15 @@ def _norm(s):
 
 def merge_balloons(readers_outputs):
 
-    """Recebe lista de saídas de leitores (cada uma é o texto bruto de read_balloons
+    """Recebe lista de saÃ­das de leitores (cada uma Ã© o texto bruto de read_balloons
 
-    OU equivalente de outro modelo) para UM painel. UNE os balões: mantém a ordem do
+    OU equivalente de outro modelo) para UM painel. UNE os balÃµes: mantÃ©m a ordem do
 
-    leitor que viu mais balões e ACRESCENTA balões que outros viram e ele não (dedup
+    leitor que viu mais balÃµes e ACRESCENTA balÃµes que outros viram e ele nÃ£o (dedup
 
-    por similaridade). Assim, se o leitor A viu balões 1,3,5 e B viu 1,2,4, o resultado
+    por similaridade). Assim, se o leitor A viu balÃµes 1,3,5 e B viu 1,2,4, o resultado
 
-    tem 1,2,3,4,5. Retorna lista de strings (balões) na ordem mais completa."""
+    tem 1,2,3,4,5. Retorna lista de strings (balÃµes) na ordem mais completa."""
 
     import difflib
 
@@ -1021,7 +1021,7 @@ def merge_balloons(readers_outputs):
 
         return []
 
-    # base = leitor que viu mais balões
+    # base = leitor que viu mais balÃµes
 
     base = max(lists, key=len)[:]
 
@@ -1037,7 +1037,7 @@ def merge_balloons(readers_outputs):
 
                 continue
 
-            # já presente (igual ou muito parecido)?
+            # jÃ¡ presente (igual ou muito parecido)?
 
             dup = any(ni == bn or difflib.SequenceMatcher(None, ni, bn).ratio() > 0.8
 
@@ -1059,17 +1059,17 @@ def audit_narration(image_bytes_list, candidatos, mime="image/jpeg",
 
                     max_tokens=4096):
 
-    """Recebe os painéis (imagens) e N roteiros candidatos (cada um é lista de
+    """Recebe os painÃ©is (imagens) e N roteiros candidatos (cada um Ã© lista de
 
-    strings, uma locução por painel). Retorna dict:
+    strings, uma locuÃ§Ã£o por painel). Retorna dict:
 
       {"melhor_indice": int, "locucoes_finais": [str,...], "notas": [int,...]}
 
-    onde locucoes_finais é o roteiro editado/escolhido mais fiel às imagens, e
+    onde locucoes_finais Ã© o roteiro editado/escolhido mais fiel Ã s imagens, e
 
-    notas dá uma nota 0-10 de fidelidade pra CADA candidato (pra alimentar o placar).
+    notas dÃ¡ uma nota 0-10 de fidelidade pra CADA candidato (pra alimentar o placar).
 
-    Retorna None se Claude indisponível."""
+    Retorna None se Claude indisponÃ­vel."""
 
     if not is_available():
 
@@ -1093,27 +1093,27 @@ def audit_narration(image_bytes_list, candidatos, mime="image/jpeg",
 
     instr = (
 
-        "Você é auditor de roteiros de narração de manhwa. Acima estão os PAINÉIS "
+        "VocÃª Ã© auditor de roteiros de narraÃ§Ã£o de manhwa. Acima estÃ£o os PAINÃ‰IS "
 
-        "(imagens, em ordem) e abaixo ROTEIROS CANDIDATOS — cada um tem UMA locução "
+        "(imagens, em ordem) e abaixo ROTEIROS CANDIDATOS â€” cada um tem UMA locuÃ§Ã£o "
 
         "por painel.\n\n" + "\n\n".join(cand_txt) + "\n\n"
 
         "Tarefa:\n"
 
-        "1. Para CADA candidato, dê uma nota 0-10 de FIDELIDADE: a locução de cada "
+        "1. Para CADA candidato, dÃª uma nota 0-10 de FIDELIDADE: a locuÃ§Ã£o de cada "
 
         "painel corresponde ao que aquele painel mostra/diz? Penalize falas trocadas "
 
-        "de painel, balões ignorados, ou texto inventado.\n"
+        "de painel, balÃµes ignorados, ou texto inventado.\n"
 
-        "2. Produza o ROTEIRO FINAL: uma locução por painel, na ordem, escolhendo "
+        "2. Produza o ROTEIRO FINAL: uma locuÃ§Ã£o por painel, na ordem, escolhendo "
 
         "do melhor candidato e CORRIGINDO onde algum errou (a fala deve bater com o "
 
-        "balão/ação DAQUELE painel). Mantenha tom de recap dramático, 8-40 palavras.\n"
+        "balÃ£o/aÃ§Ã£o DAQUELE painel). Mantenha tom de recap dramÃ¡tico, 8-40 palavras.\n"
 
-        "3. Cada locução começa com 'persona:' (Narrador ou nome do personagem).\n\n"
+        "3. Cada locuÃ§Ã£o comeÃ§a com 'persona:' (Narrador ou nome do personagem).\n\n"
 
         "Responda em JSON estrito:\n"
 
@@ -1139,7 +1139,7 @@ def audit_narration(image_bytes_list, candidatos, mime="image/jpeg",
 
     if d is None:
 
-        print("  [claude audit] JSON inválido", flush=True)
+        print("  [claude audit] JSON invÃ¡lido", flush=True)
 
     return d
 
@@ -1149,15 +1149,15 @@ def audit_narration(image_bytes_list, candidatos, mime="image/jpeg",
 
 def audit_with_truth(balloons_per_panel, candidatos, max_tokens=8192):
 
-    """Auditoria por TEXTO (não reenvia as 30 imagens — bem mais leve, sem timeout).
+    """Auditoria por TEXTO (nÃ£o reenvia as 30 imagens â€” bem mais leve, sem timeout).
 
-    `balloons_per_panel`: lista (por painel) das listas de balões já lidos/merged das
+    `balloons_per_panel`: lista (por painel) das listas de balÃµes jÃ¡ lidos/merged das
 
-    imagens — é a VERDADE de cada painel. `candidatos`: lista de roteiros (cada um é
+    imagens â€” Ã© a VERDADE de cada painel. `candidatos`: lista de roteiros (cada um Ã©
 
     lista de 'persona|texto' por painel). Claude escolhe o melhor, edita e GARANTE que
 
-    cada locução cobre os balões daquele painel. Retorna mesmo formato de audit_narration."""
+    cada locuÃ§Ã£o cobre os balÃµes daquele painel. Retorna mesmo formato de audit_narration."""
 
     if not is_available():
 
@@ -1169,7 +1169,7 @@ def audit_with_truth(balloons_per_panel, candidatos, max_tokens=8192):
 
     for i, bs in enumerate(balloons_per_panel):
 
-        txt = " / ".join(bs) if bs else "(sem texto — só ação)"
+        txt = " / ".join(bs) if bs else "(sem texto â€” sÃ³ aÃ§Ã£o)"
 
         verdade.append(f"P{i+1}: {txt}")
 
@@ -1183,53 +1183,53 @@ def audit_with_truth(balloons_per_panel, candidatos, max_tokens=8192):
 
     prompt = (
 
-        "Você é o agente REVISOR de um pipeline de narração de manhwa.\n\n"
+        "VocÃª Ã© o agente REVISOR de um pipeline de narraÃ§Ã£o de manhwa.\n\n"
 
-        "VERDADE DOS PAINÉIS (texto realmente lido dos balões de cada painel, em ordem):\n"
+        "VERDADE DOS PAINÃ‰IS (texto realmente lido dos balÃµes de cada painel, em ordem):\n"
 
         + "\n".join(verdade) + "\n\n"
 
-        "ROTEIROS CANDIDATOS (cada um tem uma locução por painel):\n"
+        "ROTEIROS CANDIDATOS (cada um tem uma locuÃ§Ã£o por painel):\n"
 
         + "\n\n".join(cand_txt) + "\n\n"
 
-        "Tarefa (faça nesta ordem):\n"
+        "Tarefa (faÃ§a nesta ordem):\n"
 
-        "1. Nota 0-10 de FIDELIDADE de cada candidato: a locução de cada painel bate "
+        "1. Nota 0-10 de FIDELIDADE de cada candidato: a locuÃ§Ã£o de cada painel bate "
 
-        "com a VERDADE daquele painel? Penalize falas trocadas de painel, balões "
+        "com a VERDADE daquele painel? Penalize falas trocadas de painel, balÃµes "
 
-        "ignorados e texto inventado. Penalize TAMBÉM transformar em narração um painel "
+        "ignorados e texto inventado. Penalize TAMBÃ‰M transformar em narraÃ§Ã£o um painel "
 
-        "que tem balão de diálogo (devia ser o PERSONAGEM falando).\n"
+        "que tem balÃ£o de diÃ¡logo (devia ser o PERSONAGEM falando).\n"
 
-        "2. Monte o ROTEIRO FINAL: uma locução por painel. Escolha o melhor candidato "
+        "2. Monte o ROTEIRO FINAL: uma locuÃ§Ã£o por painel. Escolha o melhor candidato "
 
-        "por painel e CORRIJA usando a VERDADE — cada locução DEVE cobrir o que aquele "
+        "por painel e CORRIJA usando a VERDADE â€” cada locuÃ§Ã£o DEVE cobrir o que aquele "
 
-        "painel diz (todos os balões relevantes daquele painel), sem puxar fala de "
+        "painel diz (todos os balÃµes relevantes daquele painel), sem puxar fala de "
 
-        "outro painel. Tom de recap dramático BR, 8-40 palavras. Não narre onomatopeias "
+        "outro painel. Tom de recap dramÃ¡tico BR, 8-40 palavras. NÃ£o narre onomatopeias "
 
         "como fala.\n"
 
-        "REGRA DE VOZ (CRÍTICA — a maioria das locuções deve ser de PERSONAGEM):\n"
+        "REGRA DE VOZ (CRÃTICA â€” a maioria das locuÃ§Ãµes deve ser de PERSONAGEM):\n"
 
-        "  - Se a VERDADE do painel tem QUALQUER fala/diálogo (não-onomatopeia), a "
+        "  - Se a VERDADE do painel tem QUALQUER fala/diÃ¡logo (nÃ£o-onomatopeia), a "
 
-        "locução é do PERSONAGEM que fala, dita em 1ª pessoa com a fala dele. NUNCA "
+        "locuÃ§Ã£o Ã© do PERSONAGEM que fala, dita em 1Âª pessoa com a fala dele. NUNCA "
 
-        "transforme diálogo em narração ('ele disse que...'). Diga a fala direto.\n"
+        "transforme diÃ¡logo em narraÃ§Ã£o ('ele disse que...'). Diga a fala direto.\n"
 
-        "  - Use Narrador SÓ quando o painel é puro ação/cenário SEM diálogo, OU num "
+        "  - Use Narrador SÃ“ quando o painel Ã© puro aÃ§Ã£o/cenÃ¡rio SEM diÃ¡logo, OU num "
 
-        "momento-chave de virada/gancho pra costurar a história. O narrador é a minoria.\n"
+        "momento-chave de virada/gancho pra costurar a histÃ³ria. O narrador Ã© a minoria.\n"
 
-        "  - Identifique o personagem por nome quando der; senão use rótulo estável "
+        "  - Identifique o personagem por nome quando der; senÃ£o use rÃ³tulo estÃ¡vel "
 
-        "(ex: 'Rapaz', 'Garota', 'Velho'). NUNCA o rótulo genérico 'Personagem'.\n"
+        "(ex: 'Rapaz', 'Garota', 'Velho'). NUNCA o rÃ³tulo genÃ©rico 'Personagem'.\n"
 
-        "3. Cada locução começa com 'persona|' (Narrador, ou o nome/rótulo do personagem).\n\n"
+        "3. Cada locuÃ§Ã£o comeÃ§a com 'persona|' (Narrador, ou o nome/rÃ³tulo do personagem).\n\n"
 
         "Responda em JSON estrito:\n"
 
@@ -1251,7 +1251,8 @@ def audit_with_truth(balloons_per_panel, candidatos, max_tokens=8192):
 
     if d is None:
 
-        print("  [claude audit_truth] JSON inválido", flush=True)
+        print("  [claude audit_truth] JSON invÃ¡lido", flush=True)
 
     return d
+
 
