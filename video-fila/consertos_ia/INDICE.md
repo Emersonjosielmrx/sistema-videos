@@ -2360,3 +2360,4 @@
 - 2026-12-11 06:33 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 11 06:20) EVIDÊNCIA: Achado pela RONDA  → [20261211_063115_56f4.md](20261211_063115_56f4.md)
 - 2026-12-11 08:42 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] asus: !! RAM LIVRE ABAIXO DE 500 MB (448 MB) EVIDÊNCIA: Achado pela RONDA → [20261211_083114_bde3.md](20261211_083114_bde3.md)
 - 2026-12-11 08:43 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] asus: !! TEMPERATURA ACIMA DE 90 C (91 C) EVIDÊNCIA: Achado pela RONDA GE → [20261211_083114_2611.md](20261211_083114_2611.md)
+- 2026-12-11 16:32 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] PRODUCAO DE VIDEO: !! empresas parado ha 12 h (limite 12 h) EVIDÊNCIA: Ac → [20261211_163113_2e74.md](20261211_163113_2e74.md)

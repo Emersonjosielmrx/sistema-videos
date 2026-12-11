@@ -1,0 +1,22 @@
+{
+ "conta": "inovareagenda",
+ "marca": "Inovare Agenda",
+ "capa": "O que acontece se o cliente desmarcar o horário?",
+ "origem": "roteiro do vídeo de produto",
+ "slides": [
+  {
+   "titulo": "O problema",
+   "texto": "Cliente cancelou de última hora e eu ficava no prejuízo com horário vazio."
+  },
+  {
+   "titulo": "Como funciona",
+   "texto": "A IA assume o reagendamento automático direto pelo WhatsApp e preenche a vaga rapidamente."
+  },
+  {
+   "titulo": "O resultado",
+   "texto": "Minha agenda recuperou o horário vago e o atendimento funciona vinte e quatro horas por dia."
+  }
+ ],
+ "legenda": "Horário cancelado não precisa virar prejuízo no seu negócio. Deixe a tecnologia cuidar dos encaixes no WhatsApp.\n\nLink no perfil.\n\n👉 Chame no direct • link no perfil\n\n#agendamentoonline #clinica #salaodebeleza #barbearia #inteligenciaartificial",
+ "gerado_em": "2026-12-11T17:51:28"
+}

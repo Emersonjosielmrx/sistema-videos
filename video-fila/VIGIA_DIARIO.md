@@ -1363,3 +1363,8 @@ STATUS: OK
 - Causa provável: Instabilidade temporária de rede ou PC2 offline/fora de alcance momentâneo.
 - CONSERTO PROPOSTO: Nenhum (Modo Sócio-Aviso / falha transiente de rede/conexão com PC2).
 - Estado: NADA A FAZER
+## 20261211_1655 — recap longo: 25 de 25 GPUs sem conta (contas verificadas: 1 de 90)
+- Motivo / O que achei (trecho de log): `anime_health_monitor.log` / `anime_ocioso.log` indicam que o recap longo está pausado porque as 25 GPUs estão sem conta livre ou verificada, com 1 conta verificada de 90.
+- Causa provável: Esgotamento temporário das cotas e validações das contas livres/verificadas nas plataformas de geração para o lote atual de recaps longos.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso — aguardar a renovação natural das cotas e liberação das contas).
+- Estado: NADA A FAZER

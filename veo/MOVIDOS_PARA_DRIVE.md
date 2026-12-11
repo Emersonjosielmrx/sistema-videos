@@ -4105,3 +4105,32 @@ Não mexido: `assets\overlays\elemental`, `mascote_mov`, `memes_img`, `_download
   - transformacao_20261208_085949_intro.mp4
   - transformacao_20261208_085949_prop.mp4
   - transformacao_20261208_085949_punch.mp4
+
+## 2026-12-11 17:10 — 110 MB movidos
+
+- **D:\veo\beta\pos_producao\tmp\_montar_final** -> `manhwa-drive:veo_backups/render_tmp` (110 MB) — 25 arquivos:
+  - cassetadas_ia_20261210_013533_final.mp4
+  - cassetadas_ia_20261210_013533_imp.mp4
+  - cassetadas_ia_20261210_013533_intro.mp4
+  - cassetadas_ia_20261210_013533_prop.mp4
+  - cassetadas_ia_20261210_013533_punch.mp4
+  - dicas_financeir_20261209_212725_final.mp4
+  - dicas_financeir_20261209_212725_imp.mp4
+  - dicas_financeir_20261209_212725_intro.mp4
+  - dicas_financeir_20261209_212725_prop.mp4
+  - dicas_financeir_20261209_212725_punch.mp4
+  - mitos_vs_verdad_20261211_025821_final.mp4
+  - mitos_vs_verdad_20261211_025821_imp.mp4
+  - mitos_vs_verdad_20261211_025821_intro.mp4
+  - mitos_vs_verdad_20261211_025821_prop.mp4
+  - mitos_vs_verdad_20261211_025821_punch.mp4
+  - motivacao_ia_20261209_235104_final.mp4
+  - motivacao_ia_20261209_235104_imp.mp4
+  - motivacao_ia_20261209_235104_intro.mp4
+  - motivacao_ia_20261209_235104_prop.mp4
+  - motivacao_ia_20261209_235104_punch.mp4
+  - recordes_mundia_20261120_051050_final.mp4
+  - recordes_mundia_20261120_051050_imp.mp4
+  - recordes_mundia_20261120_051050_intro.mp4
+  - recordes_mundia_20261120_051050_prop.mp4
+  - recordes_mundia_20261120_051050_punch.mp4

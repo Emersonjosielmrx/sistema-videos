@@ -26,6 +26,7 @@ LOG = BIN.parent / "logs" / "fb_vigia.log"
 EST = BIN.parent / "logs" / "fb_vigia.json"
 PY = r"D:\veo\venv\Scripts\python.exe"
 TRAVADA_MIN = 45  # 21/11: rodada com várias Páginas leva 25+ min postando de verdade; 18 matava rodada viva
+RODADA_VIVA_MAX_MIN = 70  # 11/12: teto para rodada de postagem que ainda escreve no log (ela mesma se encerra aos 55 min)
 SIMULAR = "--simular" in sys.argv
 
 
@@ -100,6 +101,16 @@ def main():
             continue  # é o lançador do venv (o filho é quem trabalha); mata pela árvore do filho
         if (agora - criado) > timedelta(minutes=TRAVADA_MIN) and ("postar_facebook_paginas" in cmd or "fb_criar_fila" in cmd
                                                                   or "postar_ms_energy" in cmd or "fb_rodada_todas" in cmd):
+            # 11/12 (dona 18h: "deixe postando no máximo"): rodada de postagem com 7 Páginas e 15 min de intervalo
+            # entre elas passa de 45 min postando de verdade ("ok api") e era morta antes de se encerrar sozinha aos
+            # 55 min. Rodada cujo facebook_paginas.log mexeu há menos de 20 min = viva: não mata até RODADA_VIVA_MAX_MIN.
+            if "postar_facebook_paginas" in cmd and (agora - criado) < timedelta(minutes=RODADA_VIVA_MAX_MIN):
+                try:
+                    viva = (time.time() - (BIN.parent / "logs" / "facebook_paginas.log").stat().st_mtime) < 20 * 60
+                except OSError:
+                    viva = False
+                if viva:
+                    continue
             log(f"TRAVADA há {int((agora - criado).total_seconds() // 60)} min: pid {pid} {cmd[-80:]} -> mato")
             matar(pai if any(pai == q[0] for q in py) else pid)
             acoes += 1

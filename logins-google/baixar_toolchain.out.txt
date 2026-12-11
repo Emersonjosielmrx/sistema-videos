@@ -1,0 +1,43 @@
+=== 1) Baixar OpenOrbis Toolchain v0.5.4 (.tar.gz, ~250MB) ===
+baixando de https://github.com/OpenOrbis/OpenOrbis-PS4-Toolchain/releases/download/v0.5.4/toolchain-llvm-18.tar.gz ...
+baixado: 151.3 MB
+=== 2) Extrair com tar nativo do Windows 10 ===
+extraido
+=== 3) Conteudo extraido (primeiros niveis) ===
+
+FullName                                                         
+--------                                                         
+D:\ps4-dev\OpenOrbis-PS4-Toolchain\OpenOrbis                     
+D:\ps4-dev\OpenOrbis-PS4-Toolchain\OpenOrbis\PS4Toolchain        
+D:\ps4-dev\OpenOrbis-PS4-Toolchain\OpenOrbis\PS4Toolchain\bin    
+D:\ps4-dev\OpenOrbis-PS4-Toolchain\OpenOrbis\PS4Toolchain\build  
+D:\ps4-dev\OpenOrbis-PS4-Toolchain\OpenOrbis\PS4Toolchain\docs   
+D:\ps4-dev\OpenOrbis-PS4-Toolchain\OpenOrbis\PS4Toolchain\extra  
+D:\ps4-dev\OpenOrbis-PS4-Toolchain\OpenOrbis\PS4Toolchain\include
+D:\ps4-dev\OpenOrbis-PS4-Toolchain\OpenOrbis\PS4Toolchain\lib    
+D:\ps4-dev\OpenOrbis-PS4-Toolchain\OpenOrbis\PS4Toolchain\samples
+D:\ps4-dev\OpenOrbis-PS4-Toolchain\OpenOrbis\PS4Toolchain\scripts
+D:\ps4-dev\OpenOrbis-PS4-Toolchain\OpenOrbis\PS4Toolchain\src    
+D:\ps4-dev\OpenOrbis-PS4-Toolchain\OpenOrbis\PS4Toolchain\tests  
+
+
+=== 4) procurar clang e create-fself ===
+
+FullName                                                                              
+--------                                                                              
+D:\ps4-dev\OpenOrbis-PS4-Toolchain\OpenOrbis\PS4Toolchain\bin\linux\create-fself      
+D:\ps4-dev\OpenOrbis-PS4-Toolchain\OpenOrbis\PS4Toolchain\bin\macos\create-fself-macos
+D:\ps4-dev\OpenOrbis-PS4-Toolchain\OpenOrbis\PS4Toolchain\bin\windows\create-fself.exe
+
+
+
+FullName                                                                                             
+--------                                                                                             
+D:\ps4-dev\OpenOrbis-PS4-Toolchain\OpenOrbis\PS4Toolchain\bin\windows\create-fself.exe               
+D:\ps4-dev\OpenOrbis-PS4-Toolchain\OpenOrbis\PS4Toolchain\bin\windows\create-gp4.exe                 
+D:\ps4-dev\OpenOrbis-PS4-Toolchain\OpenOrbis\PS4Toolchain\bin\windows\PkgEditor.exe                  
+D:\ps4-dev\OpenOrbis-PS4-Toolchain\OpenOrbis\PS4Toolchain\bin\windows\PkgTool.Core.exe               
+D:\ps4-dev\OpenOrbis-PS4-Toolchain\OpenOrbis\PS4Toolchain\bin\windows\readoelf.exe                   
+D:\ps4-dev\OpenOrbis-PS4-Toolchain\OpenOrbis\PS4Toolchain\include\stb\tests\oversample\oversample.exe
+
+

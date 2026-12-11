@@ -1,0 +1,265 @@
+=== 1) Limpar tentativa anterior ===
+=== 2) Clonar nexHEN de ItsJokerZz (tem Source Release de dez/2026) ===
+git : Cloning into 'D:\ps4-dev\nexHEN'...
+No D:\logins-google\clone_nexhen.ps1:9 caractere:1
++ git clone https://github.com/ItsJokerZz/nexHEN.git 'D:\ps4-dev\nexHEN ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Cloning into 'D:\ps4-dev\nexHEN'...:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+=== 3) Estrutura do repo ===
+
+Name         Length
+----         ------
+.git               
+.github            
+docs               
+LICENSES           
+source             
+tools              
+.gitignore   711   
+CHANGELOG.md 4917  
+LICENSE      35823 
+README.md    11464 
+REUSE.toml   1524  
+
+
+=== Pastas internas ===
+
+FullName                                     
+--------                                     
+D:\ps4-dev\nexHEN\.github                    
+D:\ps4-dev\nexHEN\docs                       
+D:\ps4-dev\nexHEN\LICENSES                   
+D:\ps4-dev\nexHEN\source                     
+D:\ps4-dev\nexHEN\tools                      
+D:\ps4-dev\nexHEN\.github\ISSUE_TEMPLATE     
+D:\ps4-dev\nexHEN\.github\workflows          
+D:\ps4-dev\nexHEN\source\bootstrapper        
+D:\ps4-dev\nexHEN\source\common              
+D:\ps4-dev\nexHEN\source\daemon              
+D:\ps4-dev\nexHEN\source\PS4                 
+D:\ps4-dev\nexHEN\source\shellui             
+D:\ps4-dev\nexHEN\source\bootstrapper\assets 
+D:\ps4-dev\nexHEN\source\bootstrapper\headers
+D:\ps4-dev\nexHEN\source\bootstrapper\source 
+D:\ps4-dev\nexHEN\source\common\assets       
+D:\ps4-dev\nexHEN\source\common\headers      
+D:\ps4-dev\nexHEN\source\common\source       
+D:\ps4-dev\nexHEN\source\daemon\assets       
+D:\ps4-dev\nexHEN\source\daemon\headers      
+D:\ps4-dev\nexHEN\source\daemon\source       
+D:\ps4-dev\nexHEN\source\PS4\bootstrapper    
+D:\ps4-dev\nexHEN\source\PS4\common          
+D:\ps4-dev\nexHEN\source\shellui\features    
+D:\ps4-dev\nexHEN\source\shellui\folders     
+D:\ps4-dev\nexHEN\source\shellui\hbc         
+D:\ps4-dev\nexHEN\source\shellui\headers     
+D:\ps4-dev\nexHEN\source\shellui\home        
+D:\ps4-dev\nexHEN\source\shellui\mono        
+D:\ps4-dev\nexHEN\source\shellui\source      
+D:\ps4-dev\nexHEN\source\shellui\toolbox     
+
+
+=== 4) Arquivos .c e .h ===
+
+FullName                                                             Length
+--------                                                             ------
+D:\ps4-dev\nexHEN\source\bootstrapper\headers\elf_exec.h               5336
+D:\ps4-dev\nexHEN\source\bootstrapper\headers\xz_unpack.h              1354
+D:\ps4-dev\nexHEN\source\bootstrapper\source\bootstrap_elf_xz.c        5342
+D:\ps4-dev\nexHEN\source\bootstrapper\source\main.cpp                 29625
+D:\ps4-dev\nexHEN\source\common\headers\config.h                       2034
+D:\ps4-dev\nexHEN\source\common\headers\globals.h                      3454
+D:\ps4-dev\nexHEN\source\common\headers\hooks.h                        2138
+D:\ps4-dev\nexHEN\source\common\headers\ipc.h                          3821
+D:\ps4-dev\nexHEN\source\common\headers\log.h                          3480
+D:\ps4-dev\nexHEN\source\common\headers\payload.h                      4178
+D:\ps4-dev\nexHEN\source\common\headers\payload_internal.h              913
+D:\ps4-dev\nexHEN\source\common\headers\process.h                      1716
+D:\ps4-dev\nexHEN\source\common\headers\sdk_defs.h                     8285
+D:\ps4-dev\nexHEN\source\common\headers\shellui.h                     13390
+D:\ps4-dev\nexHEN\source\common\headers\system.h                       4334
+D:\ps4-dev\nexHEN\source\common\headers\system_includes.h              1741
+D:\ps4-dev\nexHEN\source\common\headers\version.h                       760
+D:\ps4-dev\nexHEN\source\common\headers\xml.h                           742
+D:\ps4-dev\nexHEN\source\common\source\config.cpp                      4943
+D:\ps4-dev\nexHEN\source\common\source\config_template.cpp             4165
+D:\ps4-dev\nexHEN\source\common\source\hooks.cpp                      27846
+D:\ps4-dev\nexHEN\source\common\source\ipc.cpp                         2977
+D:\ps4-dev\nexHEN\source\common\source\kernel_lock.c                   4774
+D:\ps4-dev\nexHEN\source\common\source\log.cpp                         8905
+D:\ps4-dev\nexHEN\source\common\source\payload.cpp                     8823
+D:\ps4-dev\nexHEN\source\common\source\payload_spawn.cpp              14025
+D:\ps4-dev\nexHEN\source\common\source\plugin_bindings.cpp             7847
+D:\ps4-dev\nexHEN\source\common\source\process.cpp                     9766
+D:\ps4-dev\nexHEN\source\common\source\system.cpp                     16216
+D:\ps4-dev\nexHEN\source\common\source\version.cpp                      970
+D:\ps4-dev\nexHEN\source\daemon\headers\daemon.h                       5581
+D:\ps4-dev\nexHEN\source\daemon\headers\mounts.h                       1585
+D:\ps4-dev\nexHEN\source\daemon\headers\pkg.h                          1807
+D:\ps4-dev\nexHEN\source\daemon\headers\plugins_internal.h             1496
+D:\ps4-dev\nexHEN\source\daemon\source\cheats.cpp                     34099
+D:\ps4-dev\nexHEN\source\daemon\source\crypto.cpp                      6795
+D:\ps4-dev\nexHEN\source\daemon\source\etahen_ipc.cpp                 16359
+D:\ps4-dev\nexHEN\source\daemon\source\fan.cpp                         4579
+D:\ps4-dev\nexHEN\source\daemon\source\fps.cpp                        11843
+D:\ps4-dev\nexHEN\source\daemon\source\headset.cpp                     4365
+D:\ps4-dev\nexHEN\source\daemon\source\http.cpp                       16824
+D:\ps4-dev\nexHEN\source\daemon\source\ipc_server.cpp                 21710
+D:\ps4-dev\nexHEN\source\daemon\source\jail.cpp                        5722
+D:\ps4-dev\nexHEN\source\daemon\source\main.cpp                       21898
+D:\ps4-dev\nexHEN\source\daemon\source\mounts.cpp                     24994
+D:\ps4-dev\nexHEN\source\daemon\source\payloads.cpp                   16335
+D:\ps4-dev\nexHEN\source\daemon\source\pkg_install.cpp                25529
+D:\ps4-dev\nexHEN\source\daemon\source\pkg_server.cpp                 30093
+D:\ps4-dev\nexHEN\source\daemon\source\platform.cpp                    9422
+D:\ps4-dev\nexHEN\source\daemon\source\plugins.cpp                    20295
+D:\ps4-dev\nexHEN\source\daemon\source\plugin_early_load.cpp          28109
+D:\ps4-dev\nexHEN\source\daemon\source\rest.cpp                        7114
+D:\ps4-dev\nexHEN\source\daemon\source\self_decrypt.cpp               10040
+D:\ps4-dev\nexHEN\source\daemon\source\services.cpp                    8444
+D:\ps4-dev\nexHEN\source\daemon\source\storage.cpp                    13163
+D:\ps4-dev\nexHEN\source\PS4\bootstrapper\source\bootstrap_bin_xz.c    9588
+D:\ps4-dev\nexHEN\source\PS4\common\source\shellui_control.cpp         3568
+D:\ps4-dev\nexHEN\source\PS4\common\source\shellui_worker.cpp         35220
+D:\ps4-dev\nexHEN\source\shellui\features\headers\overlay.h            3911
+D:\ps4-dev\nexHEN\source\shellui\features\headers\overlay_internal.h   2473
+D:\ps4-dev\nexHEN\source\shellui\features\source\clock.cpp             5025
+D:\ps4-dev\nexHEN\source\shellui\features\source\disc_player.cpp       1940
+D:\ps4-dev\nexHEN\source\shellui\features\source\info_panel.cpp       19866
+D:\ps4-dev\nexHEN\source\shellui\features\source\overlay.cpp          30219
+D:\ps4-dev\nexHEN\source\shellui\features\source\readings.cpp         12645
+D:\ps4-dev\nexHEN\source\shellui\features\source\remote_play.cpp       8075
+D:\ps4-dev\nexHEN\source\shellui\folders\headers\folders.h             3107
+D:\ps4-dev\nexHEN\source\shellui\folders\source\folders.cpp           42511
+D:\ps4-dev\nexHEN\source\shellui\folders\source\icon.cpp              21515
+D:\ps4-dev\nexHEN\source\shellui\folders\source\picker.cpp             3663
+D:\ps4-dev\nexHEN\source\shellui\folders\source\scripts.cpp           16969
+D:\ps4-dev\nexHEN\source\shellui\hbc\headers\hbc.h                     8897
+D:\ps4-dev\nexHEN\source\shellui\hbc\source\buffer.cpp                 6366
+D:\ps4-dev\nexHEN\source\shellui\hbc\source\bundle.cpp                 3342
+D:\ps4-dev\nexHEN\source\shellui\hbc\source\image.cpp                 11778
+D:\ps4-dev\nexHEN\source\shellui\hbc\source\nav.cpp                   12470
+D:\ps4-dev\nexHEN\source\shellui\hbc\source\quick_entry.cpp           41064
+D:\ps4-dev\nexHEN\source\shellui\hbc\source\settings.cpp              14503
+D:\ps4-dev\nexHEN\source\shellui\headers\core.h                        1544
+D:\ps4-dev\nexHEN\source\shellui\home\headers\nav_patch.h              1604
+D:\ps4-dev\nexHEN\source\shellui\home\source\nav_patch.cpp             4553
+D:\ps4-dev\nexHEN\source\shellui\home\source\psn_tiles.cpp            15969
+D:\ps4-dev\nexHEN\source\shellui\home\source\shortcut.cpp              2662
+D:\ps4-dev\nexHEN\source\shellui\home\source\source_patch.cpp         27423
+D:\ps4-dev\nexHEN\source\shellui\home\source\title_ids.cpp             8787
+D:\ps4-dev\nexHEN\source\shellui\mono\headers\defs.h                  15148
+D:\ps4-dev\nexHEN\source\shellui\mono\headers\funcs.h                 10274
+D:\ps4-dev\nexHEN\source\shellui\mono\headers\helpers.h                8105
+D:\ps4-dev\nexHEN\source\shellui\mono\headers\hooks_internal.h         3720
+D:\ps4-dev\nexHEN\source\shellui\mono\headers\shellui_hooks.h          6116
+D:\ps4-dev\nexHEN\source\shellui\mono\headers\utilities.h              8476
+D:\ps4-dev\nexHEN\source\shellui\mono\source\frame.cpp                 9685
+D:\ps4-dev\nexHEN\source\shellui\mono\source\helpers.cpp               2578
+D:\ps4-dev\nexHEN\source\shellui\mono\source\hooks.cpp                16487
+D:\ps4-dev\nexHEN\source\shellui\mono\source\options.cpp              11642
+D:\ps4-dev\nexHEN\source\shellui\mono\source\shortcuts.cpp             8399
+D:\ps4-dev\nexHEN\source\shellui\mono\source\system.cpp                5113
+D:\ps4-dev\nexHEN\source\shellui\mono\source\utilities.cpp            26605
+D:\ps4-dev\nexHEN\source\shellui\source\catalogues.cpp                17779
+D:\ps4-dev\nexHEN\source\shellui\source\daemon_ipc.cpp                 5322
+D:\ps4-dev\nexHEN\source\shellui\source\detours.cpp                   11100
+D:\ps4-dev\nexHEN\source\shellui\source\guard.cpp                      9689
+D:\ps4-dev\nexHEN\source\shellui\source\log.cpp                        1666
+D:\ps4-dev\nexHEN\source\shellui\source\main.cpp                       6924
+D:\ps4-dev\nexHEN\source\shellui\source\settings.cpp                   8835
+D:\ps4-dev\nexHEN\source\shellui\source\unload.cpp                     3395
+D:\ps4-dev\nexHEN\source\shellui\toolbox\headers\toolbox_internal.h   20151
+D:\ps4-dev\nexHEN\source\shellui\toolbox\headers\ui.h                  4899
+D:\ps4-dev\nexHEN\source\shellui\toolbox\source\about.cpp              4658
+D:\ps4-dev\nexHEN\source\shellui\toolbox\source\builder.cpp            7471
+D:\ps4-dev\nexHEN\source\shellui\toolbox\source\cheats.cpp             5702
+D:\ps4-dev\nexHEN\source\shellui\toolbox\source\debug_settings.cpp     4172
+D:\ps4-dev\nexHEN\source\shellui\toolbox\source\hints.cpp              6656
+D:\ps4-dev\nexHEN\source\shellui\toolbox\source\items.cpp              3963
+D:\ps4-dev\nexHEN\source\shellui\toolbox\source\menu.cpp              15108
+D:\ps4-dev\nexHEN\source\shellui\toolbox\source\packages.cpp          14063
+D:\ps4-dev\nexHEN\source\shellui\toolbox\source\pages.cpp             39630
+D:\ps4-dev\nexHEN\source\shellui\toolbox\source\page_detours.cpp      23222
+D:\ps4-dev\nexHEN\source\shellui\toolbox\source\payloads.cpp           7483
+D:\ps4-dev\nexHEN\source\shellui\toolbox\source\plugins.cpp           11861
+D:\ps4-dev\nexHEN\source\shellui\toolbox\source\qr.cpp                 5476
+D:\ps4-dev\nexHEN\source\shellui\toolbox\source\quick_menu.cpp        13571
+D:\ps4-dev\nexHEN\source\shellui\toolbox\source\row_detours.cpp       23523
+D:\ps4-dev\nexHEN\source\shellui\toolbox\source\settings.cpp           5433
+D:\ps4-dev\nexHEN\source\shellui\toolbox\source\sliders.cpp           17019
+
+
+=== 5) Makefile / build system ===
+
+FullName                                                    
+--------                                                    
+D:\ps4-dev\nexHEN\.github\ISSUE_TEMPLATE\accessibility.yml  
+D:\ps4-dev\nexHEN\.github\ISSUE_TEMPLATE\bug_report.yml     
+D:\ps4-dev\nexHEN\.github\ISSUE_TEMPLATE\config.yml         
+D:\ps4-dev\nexHEN\.github\ISSUE_TEMPLATE\feature_request.yml
+D:\ps4-dev\nexHEN\.github\ISSUE_TEMPLATE\question.yml       
+D:\ps4-dev\nexHEN\.github\workflows\build.yml               
+D:\ps4-dev\nexHEN\source\bootstrapper\Makefile              
+D:\ps4-dev\nexHEN\source\common\Makefile                    
+D:\ps4-dev\nexHEN\source\daemon\Makefile                    
+D:\ps4-dev\nexHEN\source\shellui\Makefile                   
+D:\ps4-dev\nexHEN\source\build_project.sh                   
+D:\ps4-dev\nexHEN\tools\format_c_cxx.sh                     
+D:\ps4-dev\nexHEN\tools\log_handler.sh                      
+D:\ps4-dev\nexHEN\tools\prerequisites.sh                    
+
+
+=== 6) README ===
+<!--
+Copyright (C) 2026 ItsJokerZz
+
+This program is free software; you can redistribute it and/or modify it
+under the terms of the GNU General Public License as published by the
+Free Software Foundation; either version 3, or (at your option) any
+later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License
+along with this program; see the file COPYING. If not, see
+<http://www.gnu.org/licenses/>.
+-->
+
+<p align="center">
+  <img src="source/bootstrapper/assets/images/icons/logo.png" alt="nexHEN logo" width="180">
+</p>
+
+<h1 align="center">nexHEN</h1>
+
+<p align="center">
+  One homebrew enabler for PS4 and PS5: a native toolbox, instant plugins and everything else you need, on both consoles.
+</p>
+
+<p align="center">
+  <a href="https://github.com/ItsJokerZz/nexHEN/releases/latest"><img src="https://img.shields.io/github/v/release/ItsJokerZz/nexHEN?include_prereleases&style=flat-square&label=version&color=8957e5" alt="Latest version"></a>
+  <a href="https://github.com/ItsJokerZz/nexHEN/releases"><img src="https://img.shields.io/github/downloads/ItsJokerZz/nexHEN/total?style=flat-square&label=downloads&color=2ea44f" alt="Downloads"></a>
+  <a href="https://github.com/ItsJokerZz/nexHEN/actions/workflows/build.yml"><img src="https://img.shields.io/github/actions/workflow/status/ItsJokerZz/nexHEN/build.yml?branch=main&style=flat-square&label=build" alt="Build status"></a>
+  <img src="https://img.shields.io/badge/PS4-003791?style=flat-square" alt="PS4">
+  <img src="https://img.shields.io/badge/PS5-0070d1?style=flat-square" alt="PS5">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/GPLv3%2B-d73a49?style=flat-square" alt="License: GPLv3+"></a>
+  <a href="https://discord.gg/RjG4Whf"><img src="https://img.shields.io/badge/Discord-5865f2?style=flat-square&logo=discord&logoColor=white" alt="Discord"></a>
+</p>
+
+---
+
+## Contents
+
+- [Getting started](#getting-started)
+- [Why nexHEN](#why-nexhen)
+- [Switching to nexHEN](#switching-to-nexhen)
+- [Features](#features)
+  - [Toolbox](#toolbox)
+  - [Home screen and library](#home-screen-and-library)
+  - [Game overlay](#game-overlay)
+  - [Payloads and plugins](#payloads-and-plugins)

@@ -1,5 +1,6 @@
 # CLAUDE-CODE-VIDEO — DECISÕES (mais nova em cima)
 
+- 11/12 19:09 [melhorador] APLICADO: evitar_poluicao_visual_cartoes_legenda (remotion/EDITOR.md) — hipótese: Elimina a poluição visual e conflitos de elementos textuais simultâneos na tela, impedindo que títulos, subtítulos, legendas e cards ocupem o mesmo espaço e tempo sem checar a área.; base 1ª versão 7.92; julga em 2 vídeo(s) de anuncio; desfazer: copiar 20261211_190934_EDITOR.md de volta. Modelos: {'analista': 'agy/gemini-3.8-flash-high', 'propositor': 'agy/gemini-3.8-flash-high', 'critico': 'agy/gemini-3.8-flash-high'}
 - 10/12 06:08 [melhorador] ficou: Movimento contínuo em 100% das cenas e elementos — 1ª versão 7.0 → 8.38
 - 09/12 13:45 [melhorador] APLICADO: Movimento contínuo em 100% das cenas e elementos (remotion/EDITOR.md) — hipótese: Garantir que 100% das cenas e elementos visuais tenham movimento contínuo e variado, com uma variação mínima de 5% entre os quadros, para aumentar o dinamismo e a retenção do espectador.; base 1ª versão 7.0; julga em 2 vídeo(s) de anuncio; desfazer: copiar 20261209_134529_EDITOR.md de volta. Modelos: {'analista': 'agy/gemini-3.8-flash-high', 'propositor': 'agy/gemini-3.8-flash-high', 'critico': 'agy/gemini-3.8-flash-high'}
 - 09/12 04:07 [melhorador] DESFEITO — NÃO REPROPOR: Gancho inicial e narração dinâmica — 1ª versão caiu 7.5 → 7.0
