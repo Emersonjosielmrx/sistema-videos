@@ -79,3 +79,5 @@ Instagram MS: Reel 08:40, 11:40, 14:40, 17:40, 20:40 (`MSEnergy_PostarInsta`) e 
 - 10/12/2026: dona ouviu o Reel MS com voz real emerson_ms (09/12 06:36) e aprovou para producao. Ja ligado em voz_rvc_clone.py (VOZES). Precisa da asusx online.
 
 - 10/12 (aba melhorias views): funil_insta.escolher tem PRIOR_REEL (so Reel): calor_ar +3, clientes +2, quantas_placas/empresa_local +1, valorizacao -1, monitoramento -2, tirado das views de 174 Reels Globo+Advance (placar insta_pautas parado desde 20/11). Bak: funil_insta.py.bak-20261210-prior.
+
+- 11/12 (aba melhorias views): placar da MS preso em 2 Reels com 48 h porque InstagramWeb.reels() traz so 1 pagina (12) e a MS posta 5 Reels/dia. Tentei data pelo codigo no placar_estilos -> sem efeito, desfeito (.desfeito-20261211). Conserto certo: paginar reels() no web.py.

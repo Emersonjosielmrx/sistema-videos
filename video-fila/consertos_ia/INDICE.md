@@ -2358,3 +2358,5 @@
 - 2026-12-11 04:00 | aplicar | CONSERTEI | CONSERTO PEDIDO PELA VIGILÂNCIA. PROBLEMA: celulares: 6 vídeos esperando conferência da troca da @ EVIDÊNCIA: pedidos em → [20261211_035932_f6a1.md](20261211_035932_f6a1.md)
 - 2026-12-11 04:02 | propor | REVISAR | CONSERTO PEDIDO PELA VIGILÂNCIA. PROBLEMA: Vídeos Claude Code (gerar.py - Advance/Globo/MS e produtos): sem sucesso há 1 → [20261211_000152_3086.md](20261211_000152_3086.md)
 - 2026-12-11 06:33 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 11 06:20) EVIDÊNCIA: Achado pela RONDA  → [20261211_063115_56f4.md](20261211_063115_56f4.md)
+- 2026-12-11 08:42 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] asus: !! RAM LIVRE ABAIXO DE 500 MB (448 MB) EVIDÊNCIA: Achado pela RONDA → [20261211_083114_bde3.md](20261211_083114_bde3.md)
+- 2026-12-11 08:43 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] asus: !! TEMPERATURA ACIMA DE 90 C (91 C) EVIDÊNCIA: Achado pela RONDA GE → [20261211_083114_2611.md](20261211_083114_2611.md)

@@ -1,13 +1,13 @@
-# Teste gradual de formatos e vozes — 11/12 05:35
+# Teste gradual de formatos e vozes — 11/12 11:35
 
 Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: recapd `bin\anime_testes.py`, config `config\testes_voz.json` (ligado=True, 15% dos Shorts com clone + 15% pros promovidos).
 
-**Controle (solo):** 1100.0 de 2252 Shorts medidos passaram da mediana do canal (taxa 0.49). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
+**Controle (solo):** 1101.0 de 2258 Shorts medidos passaram da mediana do canal (taxa 0.49). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
 
 | Item | Estado | Produzidos | Refeitos solo | Segurados | Postados | Medidos 48 h | Vitórias | Taxa | Views (mediana) | Continuaram (mediana) | Áudio ok/ruim | Falhas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | voz:cintilante_she_ra_flavia_saddy | testando | 60 | 0 | 0 | 51 | 36 | 23.0/44 | 0.52 | 9 | 49% (9) | 59/0 | 0 |
-| voz:moana | testando | 13 | 0 | 0 | 8 | 7 | 21.0/38 | 0.55 | 278 | 54% (5) | 13/0 | 0 |
+| voz:moana | testando | 13 | 0 | 0 | 8 | 7 | 21.0/38 | 0.55 | 278 | 61% (4) | 13/0 | 0 |
 | voz:chapolin_colorado | testando | 9 | 0 | 0 | 7 | 7 | 14.5/31 | 0.47 | 3 | 53% (2) | 9/0 | 0 |
 | voz:chamber_valorant | promovido | 2 | 0 | 0 | 1 | 1 | 10.0/15 | 0.65 | 1091 | 36% (1) | 2/0 | 0 |
 | formato:chaves_chiquinha | testando | 24 | 0 | 0 | 15 | 10 | 5.5/13 | 0.43 | 53 | 47% (5) | 22/0 | 0 |
@@ -29,7 +29,7 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | voz:chico_selton | testando | 3 | 0 | 0 | 3 | 2 | 2.5/3 | 0.70 | 1451 | 44% (2) | 3/0 | 0 |
 | voz:homem_de_ferro_tony_stark | testando | 3 | 0 | 0 | 3 | 3 | 2.0/3 | 0.60 | 1600 | 58% (3) | 3/0 | 0 |
 | voz:husk_hazbin_hotel | testando | 6 | 0 | 0 | 4 | 3 | 2.0/3 | 0.60 | 1272 | 58% (2) | 6/0 | 0 |
-| voz:mestre_kame | testando | 3 | 0 | 0 | 3 | 3 | 2.0/3 | 0.60 | 17 | 44% (1) | 3/0 | 0 |
+| voz:mestre_kame | testando | 3 | 0 | 0 | 3 | 3 | 2.0/3 | 0.60 | 17 | 68% (1) | 3/0 | 0 |
 | voz:quico | testando | 5 | 0 | 0 | 5 | 2 | 2.5/3 | 0.70 | 1783 | 56% (3) | 5/0 | 0 |
 | formato:chaves_quico | testando | 7 | 0 | 0 | 2 | 2 | 2.0/2 | 0.75 | 1145 | 47% (1) | 3/0 | 0 |
 | formato:transmissao | testando | 1 | 0 | 0 | 1 | 1 | 0.0/2 | 0.25 | 3 | - | 1/0 | 0 |
@@ -37,6 +37,7 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | voz:jett_valorant | testando | 2 | 0 | 0 | 2 | 2 | 1.0/2 | 0.50 | 1317 | 58% (1) | 2/0 | 0 |
 | voz:joao_grilo | testando | 4 | 0 | 0 | 4 | 3 | 2.0/2 | 0.75 | 1796 | 47% (3) | 4/0 | 0 |
 | voz:kratos_god_of_war_2018 | testando | 2 | 0 | 0 | 2 | 1 | 1.5/2 | 0.62 | 1537 | 53% (1) | 2/0 | 0 |
+| voz:magneto_santa_cruz | testando | 0 | 0 | 0 | 0 | 0 | 0.5/2 | 0.38 | - | - | 0/0 | 0 |
 | voz:mulher_maravilha | testando | 2 | 0 | 0 | 2 | 2 | 1.0/2 | 0.50 | 1003 | 22% (1) | 2/0 | 0 |
 | voz:pan_dbz | testando | 2 | 0 | 0 | 1 | 1 | 1.0/2 | 0.50 | 0 | - | 2/0 | 0 |
 | voz:puss_in_boots_gato_de_botas_portuguese_d | testando | 2 | 0 | 0 | 2 | 2 | 1.0/2 | 0.50 | 2007 | 23% (1) | 2/0 | 0 |
@@ -53,7 +54,6 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | voz:gru_hassum | testando | 1 | 0 | 0 | 1 | 1 | 0.0/1 | 0.33 | 2 | - | 1/0 | 0 |
 | voz:harry_potter | testando | 2 | 0 | 0 | 2 | 1 | 0.0/1 | 0.33 | 4 | - | 2/0 | 0 |
 | voz:jessie_toy_story | testando | 2 | 0 | 0 | 1 | 1 | 0.0/1 | 0.33 | 0 | - | 2/0 | 0 |
-| voz:magneto_santa_cruz | testando | 0 | 0 | 0 | 0 | 0 | 0.0/1 | 0.33 | - | - | 0/0 | 0 |
 | voz:mei_overwatch | testando | 1 | 0 | 0 | 1 | 1 | 0.0/1 | 0.33 | 0 | - | 1/0 | 0 |
 | voz:professor_girafales | testando | 1 | 0 | 0 | 1 | 1 | 0.0/1 | 0.33 | 3 | - | 1/0 | 0 |
 | voz:rem | testando | 1 | 0 | 0 | 1 | 1 | 1.0/1 | 0.67 | 2 | - | 1/0 | 0 |

@@ -1352,3 +1352,8 @@ STATUS: OK
 - Causa provável: Esgotamento temporário das cotas e validações das contas livres/verificadas nas plataformas de geração para o lote atual de recaps longos.
 - CONSERTO PROPOSTO: Nenhum (Modo Só Aviso — aguardar a renovação natural das cotas e liberação das contas).
 - Estado: NADA A FAZER
+## 20261211_0835 — Recap longo aguardando liberação de contas/GPUs; PC2 offline e proxy groq intermitente.
+- Motivo / O que achei (trecho de log): anime_health_monitor.log / anime_ocioso.log indicam que o recap longo está pausado por falta de contas livres/verificadas nas GPUs, além de alertas sobre o PC2 não responder e erro temporário de proxy no groq.
+- Causa provável: Esgotamento temporário de cotas nas plataformas de geração e queda transitória de conectividade/worker no PC2.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso — aguardar renovação natural das cotas, verificação do PC2 e reconexão do proxy).
+- Estado: NADA A FAZER

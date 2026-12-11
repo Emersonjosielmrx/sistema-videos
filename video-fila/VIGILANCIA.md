@@ -1,30 +1,32 @@
-# Vigilância 24 h — 2026-12-11T07:51:21
+# Vigilância 24 h — 2026-12-11T11:51:10
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (20)
+## Alarmes desta volta (22)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
 - tarefa GloboSolar_Reel terminou com erro 267014
-- tarefa GloboSolar_Carrossel terminou com erro 267014
-- Carrossel Advance Solar: sem sucesso há 166 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 81 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 164 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 39 h (limite 30 h)
-- Longos no YouTube: sem sucesso há 251 h (limite 36 h)
-- Instagram (contas de vídeo): sem sucesso há 20 h (limite 17 h)
+- facebook: mesmo erro 10x em 6 h
+- facebook: mesmo erro 6x em 6 h
+- facebook: mesmo erro 6x em 6 h
+- Carrossel Advance Solar: sem sucesso há 170 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 85 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 168 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 43 h (limite 30 h)
+- Longos no YouTube: sem sucesso há 255 h (limite 36 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - celulares: 6 vídeos esperando conferência da troca da @
 - celulares: 3 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 11 06:10)
 - [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 11 06:20)
-- [ronda] TAREFAS COM ERRO: GloboSolar_Carrossel (0x41306, 10 23:20)
-- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 10 21:20)
+- [ronda] TAREFAS COM ERRO: FacebookPaginas (0x1, 11 11:20)
+- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 11 09:20)
 - [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 11 01:30)
+- [ronda] FACEBOOK: !! travas mortas: fb_postando_mundosolar1995.lock
 - [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 
-## Casos abertos (132)
+## Casos abertos (133)
 - [revisar] [ronda] ESTADO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min) (gemini-4-argon)
 - [consertar] canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (gemini/gemini-4-hydrogen)
 - [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): RepostarVel80_27_29 (gemini/gemini-4-hydrogen)
@@ -157,9 +159,9 @@
 - [consertar] celulares: mesmo erro 4x em 6 h (-)
 - [consertar] Reel Globo Solar: sem sucesso há 30 h (limite 30 h) (-)
 - [consertar] [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 11 06:20) (-)
+- [consertar] [ronda] asus: !! RAM LIVRE ABAIXO DE 500 MB (448 MB) (-)
 
 ## Últimos fechados
-- [falso] instagram: 0 posts até 11:50, normal ~5 — - / -
 - [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): ViewsCelularesDiario — - / -
 - [sem_mudanca] celulares: mesmo erro 4x em 6 h — gemini-4-argon / -
 - [sem_mudanca] [ronda] TAREFAS COM ERRO: ColabVoz_fabricadeautomacoes0 (0x1, 30 16:15) — gemini-4-argon / -
@@ -174,6 +176,7 @@
 - [falso] tarefa ClaudeCodeVideo SUMIU — - / -
 - [falso] [ronda] x200ma: !! RAM LIVRE ABAIXO DE 500 MB (405 MB) — - / -
 - [dona] Facebook Invento React: 0 Reels hoje — gemini/gemini-4-hydrogen / -
+- [falso] [ronda] asus: !! TEMPERATURA ACIMA DE 90 C (91 C) — - / -
 
 ## Placar dos consertadores
 - **gemini-4-argon**: 119 casos, nota 3% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/25 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/3 (voltou 0), sem-sucesso-longos: 0/2 (voltou 0), sem-sucesso-msenergy: 0/3 (voltou 0), postagem-celulares: 0/9 (voltou 0), ronda-tarefa: 0/46 (voltou 0), ronda-producao-de-video: 0/4 (voltou 0), sem-sucesso-cortes: 0/3 (voltou 0), ronda-asusx: 0/5 (voltou 0), ronda-maquinas: 0/2 (voltou 0), ronda-sti: 0/2 (voltou 0), ronda-estado: 0/1 (voltou 0), postagem-facebook: 0/2 (voltou 0)

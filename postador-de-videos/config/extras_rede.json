@@ -618,8 +618,8 @@
    "comentario": {
     "texto": "Você estala os dedos: A) Direto, várias vezes ao dia ou B) Nunca, tenho medo de dar problema?",
     "status": "aviso: o comentário não apareceu depois de enviar",
-    "em": "2026-12-11T05:26:45",
-    "tentativas": 3
+    "em": "2026-12-11T09:19:15",
+    "tentativas": 4
    }
   }
  },
@@ -632,6 +632,19 @@
     "texto": "Seu cérebro tá se comendo agora: ASSUSTADOR ou FASCINANTE? 🧠",
     "status": "pendente: comentário postado; fixar libera depois da verificação do canal",
     "em": "2026-12-10T23:17:39",
+    "tentativas": 1
+   }
+  }
+ },
+ "7AeMTUwv7hA": {
+  "canal": "novo_fatochocante",
+  "titulo": "NINGUÉM REPARA no ERRO desta IMAGEM e seu cérebro TRAVA 🧠 #shorts #ilusao",
+  "publish_at": "2026-12-11T12:00:00.000Z",
+  "extras": {
+   "comentario": {
+    "texto": "Eu demorei uns 5 segundos pra achar… e você, conseguiu na primeira?",
+    "status": "pendente: comentário postado; fixar libera depois da verificação do canal",
+    "em": "2026-12-11T09:19:15",
     "tentativas": 1
    }
   }

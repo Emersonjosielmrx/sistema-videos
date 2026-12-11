@@ -1,0 +1,17 @@
+index.html: traduzido
+cache.html: traduzido
+Cache.manifest: timestamp novo
+warning: in the working copy of 'Cache.manifest', LF will be replaced by CRLF the next time Git touches it
+[main 18babea] Traducao PT-BR dos textos visiveis (sem mudar logica)
+ 3 files changed, 20 insertions(+), 20 deletions(-)
+git : To https://github.com/Emersonjosielmrx/inovare.git
+No D:\logins-google\traducao_v1.ps1:82 caractere:1
++ git push origin main 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (To https://gith...mrx/inovare.git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   7a3509b..18babea  main -> main
+18babea Traducao PT-BR dos textos visiveis (sem mudar logica)
+7a3509b Adiciona todos os scripts de firmware (igual Karo) para suportar qualquer PS4
+ff43fe1 Cache.manifest: so arquivos que existem (sem os outros firmwares)
