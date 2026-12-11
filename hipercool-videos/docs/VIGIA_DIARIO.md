@@ -748,3 +748,9 @@ efazer_caps.log mostra histórico recente de processamento de capítulos. Nenhum
 - O que fiz (comandos e arquivos mexidos, com caminho do backup): Nenhum código alterado (Modo Só Aviso). Apenas consulta de logs e processos (`Get-Content`, `Get-Process`).
 - CONSERTO PROPOSTO: Nenhum. A fila automática está rodando normalmente nos ciclos esperados.
 - Estado: NADA A FAZER
+## 20261211_1355 — Ronda de rotina e verificação da fila automática (Modo Só Aviso)
+- Motivo: Ronda de rotina do vigia para verificar se a fila está andando de verdade, checar travamentos e relatar o estado da produção.
+- O que achei (com trecho de log): O arquivo `fila_postagem.log` registra ciclos contínuos e regulares a cada 20 minutos (último às 13:46:25 "Shorts em pt: canal parado, sai já"). O Wise Memory Optimizer está rodando (PID 33356) e os ciclos automáticos executam normalmente sem travamentos.
+- O que fiz (comandos e arquivos mexidos, com caminho do backup): Nenhum arquivo alterado (Modo Só Aviso). Executados apenas comandos de leitura e consulta de logs e processos.
+- CONSERTO PROPOSTO: nenhum
+- Estado: NADA A FAZER

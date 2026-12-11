@@ -1,0 +1,40 @@
+=== 1) Baixando OpenOrbis Toolchain (release mais recente) ===
+URL: https://github.com/OpenOrbis/OpenOrbis-PS4-Toolchain/releases/download/v0.5.4/toolchain-llvm-18.tar.gz
+Baixado: 151.33730506897 MB
+ERRO baixar OpenOrbis: Exce�ao ao chamar ".ctor" com "3" argumento(s): "O registro Final de Diret�rio Central nao foi localizado."
+=== 2) Clonando repo do nexHEN (SiSTR0) ===
+tentando: https://github.com/SiSTR0/PS4-nexHEN.git
+git : Cloning into 'D:\ps4-dev\nexHEN'...
+No D:\logins-google\setup_nexhen_build.ps1:30 caractere:5
++     git clone $r 'D:\ps4-dev\nexHEN' 2>&1
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Cloning into 'D:\ps4-dev\nexHEN'...:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+remote: Repository not found.
+fatal: repository 'https://github.com/SiSTR0/PS4-nexHEN.git/' not found
+Test-Path : Nao � poss�vel localizar um par�metro que coincida com o nome de par�metro 'or'.
+No D:\logins-google\setup_nexhen_build.ps1:31 caractere:48
++     if (Test-Path 'D:\ps4-dev\nexHEN\Makefile' -or (Test-Path 'D:\ps4 ...
++                                                ~~~
+    + CategoryInfo          : InvalidArgument: (:) [Test-Path], ParameterBindingException
+    + FullyQualifiedErrorId : NamedParameterNotFound,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+tentando: https://github.com/SiSTR0/nexHEN.git
+git : Cloning into 'D:\ps4-dev\nexHEN'...
+No D:\logins-google\setup_nexhen_build.ps1:30 caractere:5
++     git clone $r 'D:\ps4-dev\nexHEN' 2>&1
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Cloning into 'D:\ps4-dev\nexHEN'...:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+remote: Repository not found.
+fatal: repository 'https://github.com/SiSTR0/nexHEN.git/' not found
+Test-Path : Nao � poss�vel localizar um par�metro que coincida com o nome de par�metro 'or'.
+No D:\logins-google\setup_nexhen_build.ps1:31 caractere:48
++     if (Test-Path 'D:\ps4-dev\nexHEN\Makefile' -or (Test-Path 'D:\ps4 ...
++                                                ~~~
+    + CategoryInfo          : InvalidArgument: (:) [Test-Path], ParameterBindingException
+    + FullyQualifiedErrorId : NamedParameterNotFound,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+=== 3) Buscando strings do menu em arquivos .c ===

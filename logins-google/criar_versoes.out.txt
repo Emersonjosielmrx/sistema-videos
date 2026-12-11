@@ -1,0 +1,122 @@
+=== criando /v1 (so traducao) ===
+=== criando /v2 (travado em 12.02) ===
+=== criando /v3 (2 botoes GoldHEN + nexHEN) ===
+  baixando goldhen.bin de g2allpro...
+=== criando /v4 (nomes PT-BR) ===
+=== estrutura final ===
+
+FullName                              Length
+--------                              ------
+D:\jb-work\inovare\v1\.nojekyll            0
+D:\jb-work\inovare\v1\1150_1202.js    271995
+D:\jb-work\inovare\v1\1250_13.js      190747
+D:\jb-work\inovare\v1\1302_1352.js    189306
+D:\jb-work\inovare\v1\1400_1402.js    229121
+D:\jb-work\inovare\v1\cache.html        1812
+D:\jb-work\inovare\v1\Cache.manifest     218
+D:\jb-work\inovare\v1\exploit10.js    153812
+D:\jb-work\inovare\v1\exploit5.js     887606
+D:\jb-work\inovare\v1\exploit6.js    1422442
+D:\jb-work\inovare\v1\exploit7_9.js   157003
+D:\jb-work\inovare\v1\index.html        5466
+D:\jb-work\inovare\v1\payload.bin    1720384
+D:\jb-work\inovare\v1\rpc_worker.js     5581
+D:\jb-work\inovare\v1\style.css         3836
+D:\jb-work\inovare\v1\worker.js        95475
+D:\jb-work\inovare\v2\.nojekyll            0
+D:\jb-work\inovare\v2\1150_1202.js    271995
+D:\jb-work\inovare\v2\cache.html        1812
+D:\jb-work\inovare\v2\Cache.manifest     130
+D:\jb-work\inovare\v2\index.html        1872
+D:\jb-work\inovare\v2\payload.bin    1720384
+D:\jb-work\inovare\v2\rpc_worker.js     5581
+D:\jb-work\inovare\v2\style.css         3836
+D:\jb-work\inovare\v2\worker.js        95475
+D:\jb-work\inovare\v3\.nojekyll            0
+D:\jb-work\inovare\v3\1150_1202.js    272018
+D:\jb-work\inovare\v3\cache.html        1812
+D:\jb-work\inovare\v3\Cache.manifest     141
+D:\jb-work\inovare\v3\goldhen.bin     298776
+D:\jb-work\inovare\v3\index.html        2565
+D:\jb-work\inovare\v3\nexhen.bin     1720384
+D:\jb-work\inovare\v3\payload.bin    1720384
+D:\jb-work\inovare\v3\rpc_worker.js     5581
+D:\jb-work\inovare\v3\style.css         3836
+D:\jb-work\inovare\v3\worker.js        95475
+D:\jb-work\inovare\v4\.nojekyll            0
+D:\jb-work\inovare\v4\1150_1202.js    272018
+D:\jb-work\inovare\v4\cache.html        1812
+D:\jb-work\inovare\v4\Cache.manifest     141
+D:\jb-work\inovare\v4\goldhen.bin     298776
+D:\jb-work\inovare\v4\index.html        2583
+D:\jb-work\inovare\v4\nexhen.bin     1720384
+D:\jb-work\inovare\v4\payload.bin    1720384
+D:\jb-work\inovare\v4\rpc_worker.js     5581
+D:\jb-work\inovare\v4\style.css         3836
+D:\jb-work\inovare\v4\worker.js        95475
+
+
+warning: in the working copy of 'Cache.manifest', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'v1/Cache.manifest', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'v2/Cache.manifest', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'v2/index.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'v3/Cache.manifest', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'v3/index.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'v4/Cache.manifest', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'v4/index.html', LF will be replaced by CRLF the next time Git touches it
+[main 1b75932] Versoes de teste: /v1 traducao, /v2 travado 12.02, /v3 2 botoes, /v4 nomes PT-BR
+ 47 files changed, 66289 insertions(+)
+ create mode 100644 v1/.nojekyll
+ create mode 100644 v1/1150_1202.js
+ create mode 100644 v1/1250_13.js
+ create mode 100644 v1/1302_1352.js
+ create mode 100644 v1/1400_1402.js
+ create mode 100644 v1/Cache.manifest
+ create mode 100644 v1/cache.html
+ create mode 100644 v1/exploit10.js
+ create mode 100644 v1/exploit5.js
+ create mode 100644 v1/exploit6.js
+ create mode 100644 v1/exploit7_9.js
+ create mode 100644 v1/index.html
+ create mode 100644 v1/payload.bin
+ create mode 100644 v1/rpc_worker.js
+ create mode 100644 v1/style.css
+ create mode 100644 v1/worker.js
+ create mode 100644 v2/.nojekyll
+ create mode 100644 v2/1150_1202.js
+ create mode 100644 v2/Cache.manifest
+ create mode 100644 v2/cache.html
+ create mode 100644 v2/index.html
+ create mode 100644 v2/payload.bin
+ create mode 100644 v2/rpc_worker.js
+ create mode 100644 v2/style.css
+ create mode 100644 v2/worker.js
+ create mode 100644 v3/.nojekyll
+ create mode 100644 v3/1150_1202.js
+ create mode 100644 v3/Cache.manifest
+ create mode 100644 v3/cache.html
+ create mode 100644 v3/goldhen.bin
+ create mode 100644 v3/index.html
+ create mode 100644 v3/nexhen.bin
+ create mode 100644 v3/payload.bin
+ create mode 100644 v3/rpc_worker.js
+ create mode 100644 v3/style.css
+ create mode 100644 v3/worker.js
+ create mode 100644 v4/.nojekyll
+ create mode 100644 v4/1150_1202.js
+ create mode 100644 v4/Cache.manifest
+ create mode 100644 v4/cache.html
+ create mode 100644 v4/goldhen.bin
+ create mode 100644 v4/index.html
+ create mode 100644 v4/nexhen.bin
+ create mode 100644 v4/payload.bin
+ create mode 100644 v4/rpc_worker.js
+ create mode 100644 v4/style.css
+ create mode 100644 v4/worker.js
+git : To https://github.com/Emersonjosielmrx/inovare.git
+No D:\logins-google\criar_versoes.ps1:342 caractere:1
++ git push origin main 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (To https://gith...mrx/inovare.git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

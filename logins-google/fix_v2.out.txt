@@ -1,0 +1,32 @@
+=== files v2 ===
+
+Name            Length
+----            ------
+.nojekyll            0
+1150_1202.js    271995
+1400_1402.js    229121
+cache.html        1812
+Cache.manifest     143
+index.html        2024
+payload.bin    1720384
+rpc_worker.js     5581
+style.css         3836
+worker.js        95475
+
+
+warning: in the working copy of 'v2/Cache.manifest', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'v2/index.html', LF will be replaced by CRLF the next time Git touches it
+[main a7a95c7] v2: aceita tambem 14.00-14.02
+ 3 files changed, 6509 insertions(+), 5 deletions(-)
+ create mode 100644 v2/1400_1402.js
+git : To https://github.com/Emersonjosielmrx/inovare.git
+No D:\logins-google\fix_v2.ps1:102 caractere:1
++ git push origin main 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (To https://gith...mrx/inovare.git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   1b75932..a7a95c7  main -> main
+a7a95c7 v2: aceita tambem 14.00-14.02
+1b75932 Versoes de teste: /v1 traducao, /v2 travado 12.02, /v3 2 botoes, /v4 nomes PT-BR
+18babea Traducao PT-BR dos textos visiveis (sem mudar logica)

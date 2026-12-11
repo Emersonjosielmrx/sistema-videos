@@ -618,8 +618,8 @@
    "comentario": {
     "texto": "Você estala os dedos: A) Direto, várias vezes ao dia ou B) Nunca, tenho medo de dar problema?",
     "status": "aviso: o comentário não apareceu depois de enviar",
-    "em": "2026-12-11T09:19:15",
-    "tentativas": 4
+    "em": "2026-12-11T12:20:25",
+    "tentativas": 5
    }
   }
  },
@@ -645,6 +645,19 @@
     "texto": "Eu demorei uns 5 segundos pra achar… e você, conseguiu na primeira?",
     "status": "pendente: comentário postado; fixar libera depois da verificação do canal",
     "em": "2026-12-11T09:19:15",
+    "tentativas": 1
+   }
+  }
+ },
+ "qJJWSho50tw": {
+  "canal": "novo_fatochocante",
+  "titulo": "Essa ILUSÃO vai QUEBRAR sua cabeça 🤯 #shorts #curiosidades",
+  "publish_at": "2026-12-11T17:00:00.000Z",
+  "extras": {
+   "comentario": {
+    "texto": "Você conseguiu encarar por quanto tempo sem ficar confuso? A) Menos de 5 segundos ou B) Mais de 10 segundos?",
+    "status": "pendente: comentário postado; fixar libera depois da verificação do canal",
+    "em": "2026-12-11T14:39:11",
     "tentativas": 1
    }
   }

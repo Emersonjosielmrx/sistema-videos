@@ -1,0 +1,13 @@
+restaurados os .js originais na v3
+1150_1202.js: so patch do payload
+1400_1402.js: fetch do payload nao encontrado em formato direto, mantido original
+warning: in the working copy of 'v3/Cache.manifest', LF will be replaced by CRLF the next time Git touches it
+[main 07f232c] v3 corrigida: exploit original (sem traducao interna), so patch do payload
+ 3 files changed, 32 insertions(+), 32 deletions(-)
+git : To https://github.com/Emersonjosielmrx/inovare.git
+No D:\logins-google\fix_v3.ps1:37 caractere:1
++ git push origin main 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (To https://gith...mrx/inovare.git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

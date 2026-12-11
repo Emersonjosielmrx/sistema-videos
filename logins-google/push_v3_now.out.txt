@@ -1,0 +1,18 @@
+=== antes do push ===
+fe30f15 v3: botoes responsivos ao controle PS4 (href link, foco, D-pad, X)
+07f232c v3 corrigida: exploit original (sem traducao interna), so patch do payload
+feff74b v3: 2 botoes GoldHEN/nexHEN + firmware 11.50-12.02 e 14.00-14.02 + mensagens do exploit em PT-BR
+=== push ===
+git : Everything up-to-date
+No D:\logins-google\push_v3_now.ps1:5 caractere:1
++ git push origin main 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Everything up-to-date:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+=== depois ===
+fe30f15 v3: botoes responsivos ao controle PS4 (href link, foco, D-pad, X)
+07f232c v3 corrigida: exploit original (sem traducao interna), so patch do payload
+feff74b v3: 2 botoes GoldHEN/nexHEN + firmware 11.50-12.02 e 14.00-14.02 + mensagens do exploit em PT-BR
+fe30f1521ac235ba3aa91a3b7cfb8e2bf66f420f
+fe30f1521ac235ba3aa91a3b7cfb8e2bf66f420f	refs/heads/main

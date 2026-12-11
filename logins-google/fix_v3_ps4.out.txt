@@ -1,0 +1,16 @@
+v3 index.html: responsivo p/ controle PS4
+warning: in the working copy of 'v3/Cache.manifest', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'v3/index.html', LF will be replaced by CRLF the next time Git touches it
+[main fe30f15] v3: botoes responsivos ao controle PS4 (href link, foco, D-pad, X)
+ 2 files changed, 60 insertions(+), 28 deletions(-)
+git : To https://github.com/Emersonjosielmrx/inovare.git
+No D:\logins-google\fix_v3_ps4.ps1:123 caractere:1
++ git push origin main 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (To https://gith...mrx/inovare.git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   07f232c..fe30f15  main -> main
+fe30f15 v3: botoes responsivos ao controle PS4 (href link, foco, D-pad, X)
+07f232c v3 corrigida: exploit original (sem traducao interna), so patch do payload
+feff74b v3: 2 botoes GoldHEN/nexHEN + firmware 11.50-12.02 e 14.00-14.02 + mensagens do exploit em PT-BR

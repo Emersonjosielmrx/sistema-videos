@@ -1,0 +1,33 @@
+=== criando /v3 ===
+1150_1202.js: traduzido + patch payload
+1400_1402.js: traduzido
+=== files v3 ===
+
+Name            Length
+----            ------
+.nojekyll            0
+1150_1202.js    272012
+1400_1402.js    229241
+cache.html        1812
+Cache.manifest     154
+goldhen.bin     298776
+index.html        2716
+nexhen.bin     1720384
+rpc_worker.js     5581
+style.css         3836
+worker.js        95475
+
+
+warning: in the working copy of 'v3/Cache.manifest', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'v3/index.html', LF will be replaced by CRLF the next time Git touches it
+[main feff74b] v3: 2 botoes GoldHEN/nexHEN + firmware 11.50-12.02 e 14.00-14.02 + mensagens do exploit em PT-BR
+ 5 files changed, 6531 insertions(+), 30 deletions(-)
+ create mode 100644 v3/1400_1402.js
+ delete mode 100644 v3/payload.bin
+git : To https://github.com/Emersonjosielmrx/inovare.git
+No D:\logins-google\criar_v3.ps1:175 caractere:1
++ git push origin main 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (To https://gith...mrx/inovare.git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

@@ -1,0 +1,138 @@
+{
+ "conta": "sintetizerisada",
+ "produto": "agenda_ia",
+ "marca": "Agenda IA",
+ "titulo": "Como automatizar a confirmação de horários no WhatsApp",
+ "legenda": "Deixe a inteligência artificial cuidar das confirmações de horários e ganhe tempo livre para o seu negócio. Link no perfil\n\n👉 Chame no direct • link no perfil\n\n#agendamentoonline #clinica #salaodebeleza #barbearia #inteligenciaartificial",
+ "roteiro": {
+  "gancho_tela": "Chega de perder tempo",
+  "pergunta_cliente": "Como parar de perder tempo confirmando horários?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Eu perdia horas preciosas ligando para cada cliente só para confirmar a presença no consultório.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "a tidy and well lit modern Brazilian dental clinic reception desk, professional look, soft daylight",
+    "real_tema": "antes",
+    "destaques": [
+     "horas preciosas",
+     "confirmar a presença"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_sintetizerisada_20261211_134628_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "Agora a inteligência artificial envia as mensagens e gerencia a confirmação direto no WhatsApp.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "a tidy and well lit modern Brazilian dental clinic reception desk, professional look, soft daylight",
+    "real_tema": "depois",
+    "destaques": [
+     "envia as mensagens",
+     "direto no WhatsApp"
+    ],
+    "conversa": [
+     {
+      "de": "empresa",
+      "texto": "Olá! Confirmando seu horário para amanhã às 14h. Pode ser?"
+     },
+     {
+      "de": "cliente",
+      "texto": "Sim, tudo confirmado!"
+     },
+     {
+      "de": "empresa",
+      "texto": "Perfeito, aguardo você."
+     }
+    ],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_sintetizerisada_20261211_134628_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_sintetizerisada_20261211_134628_1.png"
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Minha agenda fica organizada sem esforço e eu foco no atendimento aos meus pacientes.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "a tidy and well lit modern Brazilian dental clinic reception desk, professional look, soft daylight",
+    "real_tema": "resultado",
+    "destaques": [
+     "organizada sem esforço",
+     "foco no atendimento"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_sintetizerisada_20261211_134628_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_sintetizerisada_20261211_134628_1.png"
+   }
+  ],
+  "legenda": "Deixe a inteligência artificial cuidar das confirmações de horários e ganhe tempo livre para o seu negócio. Link no perfil",
+  "titulo": "Como automatizar a confirmação de horários no WhatsApp",
+  "modelo_roteiro": "antigravity/gemini-3.8-flash-tiered (Argon falhou)",
+  "pauta_id": "antes_depois_esquecimento",
+  "pauta_tipo": "antes_depois",
+  "tempo_roteiro_s": 78,
+  "tentativas_roteiro": 4
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "moana",
+ "efeito_transicao": "fogo",
+ "trilha": "Beyond - Patrick Patrikios.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\sintetizerisada_20261211_134509\\dono_3.mp4",
+ "duracao_s": 30.47,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-11T14:31:36",
+ "variante": "dono_tres_veo_final",
+ "cenas_dono_feitas": [
+  1,
+  2,
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [],
+ "veo_extra_feitos": [
+  "cartao"
+ ],
+ "veo_total": 4,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.15,
+   "fala": "Como parar de perder tempo confirmando horários?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.15,
+   "fim": 11.98,
+   "fala": "Eu perdia horas preciosas ligando para cada cliente só para confirmar a presença no consultório.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 11.98,
+   "fim": 18.64,
+   "fala": "Agora a inteligência artificial envia as mensagens e gerencia a confirmação direto no WhatsApp.",
+   "tipo": "dono"
+  },
+  {
+   "n": 3,
+   "ini": 18.64,
+   "fim": 26.47,
+   "fala": "Minha agenda fica organizada sem esforço e eu foco no atendimento aos meus pacientes.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 26.47,
+   "fim": 30.47,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ]
+}

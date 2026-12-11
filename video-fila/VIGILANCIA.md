@@ -1,4 +1,4 @@
-# Vigilância 24 h — 2026-12-11T11:51:10
+# Vigilância 24 h — 2026-12-11T15:51:05
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
@@ -6,24 +6,24 @@
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
 - tarefa GloboSolar_Reel terminou com erro 267014
+- solares: 2 posts até 15:50, normal ~5
 - facebook: mesmo erro 10x em 6 h
 - facebook: mesmo erro 6x em 6 h
 - facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 170 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 85 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 168 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 43 h (limite 30 h)
-- Longos no YouTube: sem sucesso há 255 h (limite 36 h)
+- Carrossel Advance Solar: sem sucesso há 174 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 89 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 172 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 47 h (limite 30 h)
+- Longos no YouTube: sem sucesso há 259 h (limite 36 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
+- celulares: nenhum post OK há 3 h+ (10 ok de 10 hoje, 52 na fila)
 - celulares: 6 vídeos esperando conferência da troca da @
 - celulares: 3 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 11 06:10)
 - [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 11 06:20)
-- [ronda] TAREFAS COM ERRO: FacebookPaginas (0x1, 11 11:20)
-- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 11 09:20)
+- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 11 13:20)
 - [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 11 01:30)
-- [ronda] FACEBOOK: !! travas mortas: fb_postando_mundosolar1995.lock
 - [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 
 ## Casos abertos (133)
