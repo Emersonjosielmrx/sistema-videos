@@ -1389,3 +1389,13 @@ STATUS: OK
 - Causa provável: Esgotamento temporário das cotas e validações das contas livres/verificadas nas plataformas de geração para o lote atual de recaps longos.
 - CONSERTO PROPOSTO: Nenhum (Modo Só Aviso — aguardar a renovação natural das cotas e liberação das contas).
 - Estado: NADA A FAZER
+## 20261212_1755 — Recap longo: 24 de 25 GPUs sem conta (contas verificadas: 1 de 90)
+- Motivo / O que achei (trecho de log): `anime_health_monitor.log` / `anime_ocioso.log` indicam que o recap longo está pausado porque 24 de 25 GPUs estão sem conta livre ou verificada, com apenas 1 conta verificada de 90 disponíveis.
+- Causa provável: Esgotamento temporário das cotas e validações das contas livres/verificadas nas plataformas de geração para o lote atual de recaps longos.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso — aguardar a renovação natural das cotas e liberação das contas).
+- Estado: NADA A FAZER
+## 20261212_1815 — Verificado modelo agy/gemini-3.8-flash-high e gateway OmniRoute
+- Motivo / O que achei: Alerta indicou que o modelo agy/gemini-3.8-flash-high (em claude_client.py) não existe mais no gateway. Varredura completa no código ativo em D:\recapd-ambientes\producao\bin mostrou que o modelo já foi atualizado para antigravity/gemini-3-flash anteriormente.
+- Causa provável: Alerta recorrente baseado em histórico ou resquício em arquivos desativados/logs.
+- CONSERTO PROPOSTO / O que fez: Validação exaustiva e backup preventivo dos arquivos críticos em D:\video-fila\vigia_backups\20261212_1815\. Nenhuma ocorrência ativa encontrada em bin/.
+- Estado: RESOLVIDO

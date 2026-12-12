@@ -144,6 +144,18 @@ PERFIS = {
                     "ou console com defeito: anote defeitos e preco_real.",
         "grupo": lambda v: v.get("versao") or "?",
     },
+    "ps4pro": {
+        "url": "https://www.olx.com.br/games/consoles-de-video-game?q=ps4%20pro&opst=2&sp=1&pe={teto}",
+        "teto": 2500,
+        "o_que": "console PlayStation 4 PRO (CUH-7xxx) inteiro",
+        "lixo": r"^\s*(controle|manete|jogo|jogos|cabo|fonte|hd\b|leitor|placa|carca[çc]a|cooler|volante|"
+                r"headset|fone|suporte|base|case|capa|dualshock|carregador|skin|adesivo)",
+        "triagem_extra": "Mantenha SÓ PS4 Pro. Descarte PS4 Fat/Slim, PS5, PS3, Xbox, jogos/controles/acessórios avulsos.",
+        "json": CONSOLE_JSON,
+        "contexto": "Só serve PS4 PRO (modelo CUH-7xxx, 1 TB, 4K). Se o anúncio for de PS4 Fat ou Slim, e_o_console = false. "
+                    "Anote a versão do sistema (até 11.00 destrava com GoldHEN).",
+        "grupo": lambda v: v.get("modelo") or "?",
+    },
     "ps3": {
         "url": "https://www.olx.com.br/games/consoles-de-video-game?q=ps3&opst=2&sp=1&pe={teto}",
         "teto": 1000,

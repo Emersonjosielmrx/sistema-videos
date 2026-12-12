@@ -4,33 +4,33 @@
    "email": "emersonjosiel2029@gmail.com",
    "apelido": "emersonjosiel2029",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-12T16:04",
+   "ultimo_uso": "2026-12-12T19:50",
    "erros_seguidos": 0,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 5060,
+    "ok": 5120,
     "erros": 577,
-    "seg_total": 155338.2
+    "seg_total": 157872.1
    },
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
-   "voltou_em": "2026-12-12T14:44",
+   "voltou_em": "2026-12-12T19:26",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "emersonjosiel2030@gmail.com",
    "apelido": "emersonjosiel2030",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-12T14:55",
+   "ultimo_uso": "2026-12-12T19:57",
    "erros_seguidos": 0,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 2686,
+    "ok": 2727,
     "erros": 513,
-    "seg_total": 100289.4
+    "seg_total": 101430.2
    },
-   "voltou_em": "2026-12-12T06:07",
+   "voltou_em": "2026-12-12T19:01",
    "ultimo_erro": "resposta vazia",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
@@ -98,14 +98,14 @@
    "email": "inovaremanhwaversethai@gmail.com",
    "apelido": "inovaremanhwaversethai",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-12T14:31",
-   "erros_seguidos": 2,
+   "ultimo_uso": "2026-12-12T19:10",
+   "erros_seguidos": 0,
    "volta_exata": true,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1739,
+    "ok": 1762,
     "erros": 621,
-    "seg_total": 68051.4
+    "seg_total": 68826.8
    },
    "ultimo_erro": "resposta vazia",
    "voltou_em": "2026-12-12T01:52",
@@ -154,13 +154,13 @@
    "email": "inovaremanhwaverseing@gmail.com",
    "apelido": "inovaremanhwaverseing",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-12T14:31",
+   "ultimo_uso": "2026-12-12T18:56",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1631,
+    "ok": 1633,
     "erros": 468,
-    "seg_total": 59241.5
+    "seg_total": 59303.9
    },
    "volta_exata": false,
    "voltou_em": "2026-12-11T14:29",

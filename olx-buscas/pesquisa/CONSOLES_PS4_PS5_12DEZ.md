@@ -32,3 +32,19 @@ Nenhum anúncio informa a versão do sistema (firmware): perguntar ao vendedor a
 | R$ 3.540 | 3.500 + 40 | OLX, usado | PS5 Slim Digital, com nota fiscal | | https://pr.olx.com.br/regiao-de-curitiba-e-paranagua/games/consoles-de-video-game/playstation-5-slim-novo-impecavel-nf-1559666459 |
 | R$ 3.585 | 3.550 + 35 | OLX, usado | PS5 Fat com leitor + GTA VI e FC 25 | | https://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/ps5-fat-com-leitor-dualsense-gta-vi-e-fc-25-excelente-estado-aceito-trocas-1559570729 |
 Entre R$ 1.000 e R$ 2.500 no ML só aparece PlayStation Portal (só joga ligado a um PS5), PS3 e PS Vita — não é PS5.
+
+## PS4 Pro (12/12) â€” usado custa a partir de R$ 1.485 com frete
+| Total | PreÃ§o + frete | Onde | Obs. | Link |
+|---|---|---|---|---|
+| R$ 1.485 | 1.450 + 35 | OLX | 1 TB, 2 controles | https://sp.olx.com.br/sao-paulo-e-regiao/games/consoles-de-video-game/ps4-pro-1tb-1553870519 |
+| R$ 1.535 | 1.500 + 35 | OLX | 1 controle + FIFA 20 (borracha do analÃ³gico gasta) | https://rj.olx.com.br/rio-de-janeiro-e-regiao/games/consoles-de-video-game/ps4-pro-controle-fifa-20-midia-fisica-1557003522 |
+| R$ 1.535 | 1.500 + 35 | OLX | 1 controle | https://sp.olx.com.br/sao-paulo-e-regiao/games/consoles-de-video-game/playstation-4-pro-1560339582 |
+| R$ 1.540 | 1.500 + 40 | OLX | 1 TB | https://rs.olx.com.br/regioes-de-caxias-do-sul-e-passo-fundo/games/consoles-de-video-game/playstation-4-pro-1tb-1555185357 |
+| R$ 1.635 | 1.600 + 35 | OLX | jÃ¡ destravado, 1 controle | https://es.olx.com.br/norte-do-espirito-santo/games/consoles-de-video-game/ps4-pro-1t-1-controle-1554790811 |
+| R$ 1.640 | 1.600 + 40 | OLX | 3 controles + 4 jogos + base | https://rs.olx.com.br/regioes-de-porto-alegre-torres-e-santa-cruz-do-sul/games/consoles-de-video-game/ps4-pro-com-3-controles-4-jogos-e-base-1559991446 |
+| R$ 1.640 | 1.600 + 40 | OLX | jÃ¡ destravado | https://sc.olx.com.br/florianopolis-e-regiao/games/consoles-de-video-game/ps4-pro-desbloqueado-1554228359 |
+| R$ 1.700 | 1.700 (BelÃ©m, frete ~0) | OLX | 2 controles | https://pa.olx.com.br/regiao-de-belem/games/consoles-de-video-game/ps4-pro-1tb-1560452168 |
+| R$ 1.700 | 1.700 | Mercado Livre, usado | sem frete grÃ¡tis | https://www.mercadolivre.com.br/sony-playstation-4-pro-usado/up/MLBU6134079558 |
+| R$ 1.960 | 1.960, frete grÃ¡tis | Mercado Livre, usado | ediÃ§Ã£o Star Wars | https://www.mercadolivre.com.br/playstation-4-pro-1tb-edicao-limitada-star-wars-battlefront/up/MLBU5641002548 |
+| R$ 1.999 | 1.999, frete grÃ¡tis | Mercado Livre, usado | 1 TB | https://www.mercadolivre.com.br/playstation-4-pro-1tb/up/MLBU5103498755 |
+| R$ 2.100 | 2.100 | Mercado Livre, recondicionado | com garantia | https://www.mercadolivre.com.br/console-playstation-4-pro-1tb-4k-hdr-excelente-recondicionado/p/MLB2014100978 |

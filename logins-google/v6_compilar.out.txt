@@ -1,0 +1,45 @@
+=== 1) voltar para o ramo ptbr (ja tem a traducao principal) ===
+git : Switched to branch 'ptbr'
+No D:\logins-google\v6_compilar.ps1:6 caractere:1
++ git checkout ptbr 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Switched to branch 'ptbr':String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+=== 2) aplicar patches da v6 ===
+FALTOU  toolbox/source/about.cpp: 'constexpr const char *credit_lines[] = {\n    "LightningMods '
+FALTOU  toolbox/headers/toolbox_internal.h: '    {"", "id_button_update_toolbox", "Atualizar " NAME_SYM, '
+ok x1  toolbox/source/quick_menu.cpp: ...{"nexhen_quickmenu_pkg", "Package Installer", "pkg...
+ok x1  toolbox/source/quick_menu.cpp: ...{"nexhen_quickmenu_config", "Configuration", "conf...
+
+=== fim ===
+=== 3) status das mudancas ===
+ M source/shellui/toolbox/source/quick_menu.cpp
+?? source/shellui/toolbox/source/quick_menu.cpp.v6.bak
+=== 4) criar ramo v6 e push ===
+M	source/shellui/toolbox/source/quick_menu.cpp
+git : Switched to a new branch 'v6'
+No D:\logins-google\v6_compilar.ps1:16 caractere:1
++ git checkout -B v6 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Switched to a new branch 'v6':String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[v6 1461574] v6: Sobre com contato Emerson Dev + remover botao atualizar + quick menu PT-BR
+ 2 files changed, 437 insertions(+), 2 deletions(-)
+ create mode 100644 source/shellui/toolbox/source/quick_menu.cpp.v6.bak
+git : remote: 
+No D:\logins-google\v6_compilar.ps1:20 caractere:1
++ git push fork v6:v6 --force 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (remote: :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+remote: Create a pull request for 'v6' on GitHub by visiting:        
+remote:      https://github.com/Emersonjosielmrx/nexHEN/pull/new/v6        
+remote: 
+To https://github.com/Emersonjosielmrx/nexHEN.git
+ * [new branch]      v6 -> v6
+=== 5) runs ===
+in_progress		v6: Sobre com contato Emerson Dev + remover botao atualizar + quick m…	Build	v6	push	49029381050	18s	2026-12-12T21:37:05Z
+completed	success	Menu e avisos do shellui traduzidos para PT-BR	Build	ptbr	push	48905593460	3m28s	2026-12-12T00:25:12Z
