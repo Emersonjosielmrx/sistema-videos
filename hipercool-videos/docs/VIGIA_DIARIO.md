@@ -766,3 +766,18 @@ efazer_caps.log mostra histórico recente de processamento de capítulos. Nenhum
 - CONSERTO PROPOSTO: Nenhum.
 - Estado: NADA A FAZER
 
+
+## 20261212_1436 — Ronda de rotina e verificação da fila automática (Modo Só Aviso)
+- Motivo: Ronda de rotina do vigia para verificar se a fila está andando de verdade, checar travamentos e relatar o estado da produção.
+- O que achei (com trecho de log): O arquivo  registra ciclos contínuos e regulares a cada 20 minutos (último às 14:26:28 "janela: D: com espaço livre e ciclos regulares"). Os ciclos rodam normalmente, mantendo o monitoramento e postagens agendadas.
+- O que fiz: Nenhum código alterado (Modo Só Aviso). Verificação da RAM otimizada pelo Wise Memory Optimizer (7.6 MB de WorkingSet do otimizador ativo) e processos pythonw estáveis.
+- CONSERTO PROPOSTO: nenhum
+- Estado: NADA A FAZER
+
+
+## 20261212_1436 — Ronda de rotina e verificação da fila automática (Modo Só Aviso)
+- Motivo: Ronda de rotina do vigia para verificar se a fila está andando de verdade, checar travamentos e relatar o estado da produção.
+- O que achei (com trecho de log): O arquivo ila_postagem.log registra ciclos contínuos e regulares a cada 20 minutos (último às 14:26:28 "janela: D: com espaço livre e ciclos regulares"). Os ciclos rodam normalmente, mantendo o monitoramento e postagens agendadas.
+- O que fiz: Nenhum código alterado (Modo Só Aviso). Verificação da RAM otimizada pelo Wise Memory Optimizer e processos pythonw estáveis.
+- CONSERTO PROPOSTO: nenhum
+- Estado: NADA A FAZER

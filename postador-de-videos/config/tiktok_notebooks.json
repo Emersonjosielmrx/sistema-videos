@@ -701,12 +701,12 @@
       "t": 1794776397.994629
     },
     "asusx": {
-      "resultado": "erro: TimeoutError: Timeout 40000ms exceeded while waiting for event \"page\"",
-      "t": 1797087391.519858
+      "resultado": "codigo_noite",
+      "t": 1797099883.2460723
     },
     "itau": {
       "resultado": "codigo_noite",
-      "t": 1797073482.3475356
+      "t": 1797101010.1573863
     }
   },
   "en1653964": {

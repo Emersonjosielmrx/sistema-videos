@@ -1,0 +1,69 @@
+=== arquivos da raiz antes ===
+
+Name            Length
+----            ------
+.nojekyll            0
+1150_1202.js    272018
+1250_13.js      190747
+1302_1352.js    189306
+1400_1402.js    229121
+cache.html        1812
+Cache.manifest     151
+exploit10.js    153812
+exploit5.js     887606
+exploit6.js    1422442
+exploit7_9.js   157003
+goldhen.bin     298776
+index.html        7921
+nexhen.bin     1717920
+payload.bin    1720384
+rpc_worker.js     5581
+style.css         3836
+worker.js        95475
+
+
+=== remover arquivos antigos que sobraram (nao sao usados pelo novo index) ===
+removido: payload.bin
+removido: exploit5.js
+removido: exploit6.js
+removido: exploit7_9.js
+removido: exploit10.js
+removido: 1250_13.js
+removido: 1302_1352.js
+=== arquivos da raiz depois ===
+
+Name            Length
+----            ------
+.nojekyll            0
+1150_1202.js    272018
+1400_1402.js    229121
+cache.html        1812
+Cache.manifest     151
+goldhen.bin     298776
+index.html        7921
+nexhen.bin     1717920
+rpc_worker.js     5581
+style.css         3836
+worker.js        95475
+
+
+=== commit + push ===
+[main 919acdd] raiz: remover exploits antigos que nao sao mais usados
+ 7 files changed, 19922 deletions(-)
+ delete mode 100644 1250_13.js
+ delete mode 100644 1302_1352.js
+ delete mode 100644 exploit10.js
+ delete mode 100644 exploit5.js
+ delete mode 100644 exploit6.js
+ delete mode 100644 exploit7_9.js
+ delete mode 100644 payload.bin
+git : To https://github.com/Emersonjosielmrx/inovare.git
+No D:\logins-google\limpar_raiz.ps1:23 caractere:1
++ git push origin main 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (To https://gith...mrx/inovare.git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   cef91c5..919acdd  main -> main
+919acdd raiz: remover exploits antigos que nao sao mais usados
+cef91c5 raiz: promover v5 (aprovada) como versao estavel sem numeracao

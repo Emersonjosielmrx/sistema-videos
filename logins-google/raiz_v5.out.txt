@@ -1,0 +1,91 @@
+=== 1) arquivos atuais na raiz ===
+
+Name            Length
+----            ------
+.nojekyll            0
+1150_1202.js    271995
+1250_13.js      190747
+1302_1352.js    189306
+1400_1402.js    229121
+cache.html        1812
+Cache.manifest     218
+exploit10.js    153812
+exploit5.js     887606
+exploit6.js    1422442
+exploit7_9.js   157003
+index.html        5466
+payload.bin    1720384
+rpc_worker.js     5581
+style.css         3836
+worker.js        95475
+
+
+=== 2) arquivos da v5 ===
+
+Name            Length
+----            ------
+.nojekyll            0
+1150_1202.js    272018
+1400_1402.js    229121
+cache.html        1812
+Cache.manifest     154
+goldhen.bin     298776
+index.html        7943
+nexhen.bin     1717920
+rpc_worker.js     5581
+style.css         3836
+worker.js        95475
+
+
+=== 3) substituir arquivos da raiz pelos da v5 ===
+ok: .nojekyll
+ok: 1150_1202.js
+ok: 1400_1402.js
+ok: cache.html
+ok: Cache.manifest
+ok: goldhen.bin
+ok: index.html
+ok: nexhen.bin
+ok: rpc_worker.js
+ok: style.css
+ok: worker.js
+=== 4) ajustar o Cache.manifest da raiz (sem '/v5' no comentario) ===
+CACHE MANIFEST
+# Inovare - 1797081997
+
+CACHE:
+index.html
+style.css
+1150_1202.js
+1400_1402.js
+worker.js
+rpc_worker.js
+goldhen.bin
+nexhen.bin
+
+NETWORK:
+*
+=== 5) ajustar o index.html da raiz: tirar 'v5' do rodape ===
+=== 6) confirmar hashes raiz == v5 ===
+index.html         raiz=81438FAA1CEB9D8F  v5=61F2133D43C66822  (index mudou - rodape tirou v5)
+nexhen.bin         raiz=5812E01E31C54DD2  v5=5812E01E31C54DD2  IGUAL
+goldhen.bin        raiz=C5480587D99EFC2E  v5=C5480587D99EFC2E  IGUAL
+1400_1402.js       raiz=5B10713FBA77F29C  v5=5B10713FBA77F29C  IGUAL
+=== 7) commit + push ===
+warning: in the working copy of 'Cache.manifest', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'index.html', LF will be replaced by CRLF the next time Git touches it
+[main cef91c5] raiz: promover v5 (aprovada) como versao estavel sem numeracao
+ 5 files changed, 189 insertions(+), 132 deletions(-)
+ create mode 100644 goldhen.bin
+ create mode 100644 nexhen.bin
+git : To https://github.com/Emersonjosielmrx/inovare.git
+No D:\logins-google\raiz_v5.ps1:49 caractere:1
++ git push origin main 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (To https://gith...mrx/inovare.git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   e67c472..cef91c5  main -> main
+cef91c5 raiz: promover v5 (aprovada) como versao estavel sem numeracao
+e67c472 v5: tela de erro que ensina, log na tela, nexHEN->Modo Leve, sem creditos
+5a0730b v4: testar de novo nexhen.bin traduzido (pode ter sido azar do kernel exploit)

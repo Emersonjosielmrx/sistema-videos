@@ -1,0 +1,63 @@
+=== 1) novo index.html da raiz (todos firmwares + visual v5) ===
+index.html: 9454 bytes
+=== 2) Cache.manifest com TODOS os exploits ===
+CACHE MANIFEST
+# Inovare - 1797082765
+
+CACHE:
+index.html
+style.css
+exploit5.js
+exploit6.js
+exploit7_9.js
+exploit10.js
+1150_1202.js
+1250_13.js
+1302_1352.js
+1400_1402.js
+worker.js
+rpc_worker.js
+goldhen.bin
+nexhen.bin
+payload.bin
+
+NETWORK:
+*
+=== 3) arquivos presentes na raiz (conferir que todos do manifest existem) ===
+ok   index.html  (9454 bytes)
+ok   style.css  (3836 bytes)
+ok   exploit5.js  (887606 bytes)
+ok   exploit6.js  (1422442 bytes)
+ok   exploit7_9.js  (157003 bytes)
+ok   exploit10.js  (153812 bytes)
+ok   1150_1202.js  (272018 bytes)
+ok   1250_13.js  (190747 bytes)
+ok   1302_1352.js  (189306 bytes)
+ok   1400_1402.js  (229121 bytes)
+ok   worker.js  (95475 bytes)
+ok   rpc_worker.js  (5581 bytes)
+ok   goldhen.bin  (298776 bytes)
+ok   nexhen.bin  (1717920 bytes)
+ok   payload.bin  (1720384 bytes)
+=== 4) commit + push ===
+warning: in the working copy of 'Cache.manifest', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'index.html', LF will be replaced by CRLF the next time Git touches it
+[main a9c8aed] raiz: suporte a TODOS os firmwares (5.05 ate 14.02) com visual v5
+ 9 files changed, 19981 insertions(+), 20 deletions(-)
+ create mode 100644 1250_13.js
+ create mode 100644 1302_1352.js
+ create mode 100644 exploit10.js
+ create mode 100644 exploit5.js
+ create mode 100644 exploit6.js
+ create mode 100644 exploit7_9.js
+ create mode 100644 payload.bin
+git : To https://github.com/Emersonjosielmrx/inovare.git
+No D:\logins-google\raiz_todos_fw.ps1:48 caractere:1
++ git push origin main 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (To https://gith...mrx/inovare.git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   919acdd..a9c8aed  main -> main
+a9c8aed raiz: suporte a TODOS os firmwares (5.05 ate 14.02) com visual v5
+919acdd raiz: remover exploits antigos que nao sao mais usados

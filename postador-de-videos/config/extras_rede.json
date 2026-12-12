@@ -713,5 +713,31 @@
     "tentativas": 1
    }
   }
+ },
+ "j2YgQC8otig": {
+  "canal": "novo_fatochocante",
+  "titulo": "A VERDADE que NINGUÉM te conta sobre DESISTIR 😱 #shorts #motivacao",
+  "publish_at": "2026-12-12T15:00:00.000Z",
+  "extras": {
+   "comentario": {
+    "texto": "Você escolheria: A) Continuar mesmo cansado ou B) Parar e tentar outro dia?",
+    "status": "aviso: o comentário não apareceu depois de enviar",
+    "em": "2026-12-12T12:30:53",
+    "tentativas": 1
+   }
+  }
+ },
+ "FDiGKf_NaDQ": {
+  "canal": "novo_fatochocante",
+  "titulo": "ELE ESTÁ NO FUNDO DO MAR e TE OBSERVA NO ESCURO 😱 #shorts #oceano",
+  "publish_at": "2026-12-12T17:15:00.000Z",
+  "extras": {
+   "comentario": {
+    "texto": "Qual criatura do fundo do mar te assusta mais?",
+    "status": "pendente: comentário postado; fixar libera depois da verificação do canal",
+    "em": "2026-12-12T14:41:02",
+    "tentativas": 1
+   }
+  }
  }
 }

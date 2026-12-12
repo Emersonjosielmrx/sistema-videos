@@ -2384,3 +2384,4 @@
 - 2026-12-12 06:13 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia s → [20261212_061130_9b49.md](20261212_061130_9b49.md)
 - 2026-12-12 09:32 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): Pesqu → [20261212_093118_af97.md](20261212_093118_af97.md)
 - 2026-12-12 10:34 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: PesquisaPS5_12dez EVIDÊNCIA: A → [20261212_103144_dcf5.md](20261212_103144_dcf5.md)
+- 2026-12-12 13:23 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): Short sem-obra-af7a08_cap1_20261212 saiu com problema de qualidade EVIDÊNCIA: D:\ → [20261212_132114_46af.md](20261212_132114_46af.md)

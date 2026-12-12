@@ -244,3 +244,5 @@
 2026-12-12T00:42:20-03:00  hist_3d-pontos-cirurgia__clinicalucrativaia.png  (0 MB)  ->  manhwa-drive:videos-backup/manhwa-react/_copias_rede/hist_3d-pontos-cirurgia__clinicalucrativaia.png
 2026-12-12T11:40:46-03:00  veo_recordes_mundia_20261211_211125__fatochocante.mp4  (10 MB)  ->  manhwa-drive:videos-backup/manhwa-react/_copias_rede/veo_recordes_mundia_20261211_211125__fatochocante.mp4
 2026-12-12T11:40:46-03:00  veo_recordes_mundia_20261211_211125__fatochocante.png  (0 MB)  ->  manhwa-drive:videos-backup/manhwa-react/_copias_rede/veo_recordes_mundia_20261211_211125__fatochocante.png
+2026-12-12T14:40:44-03:00  veo_motivacao_ia_20261209_213714__fatochocante.mp4  (8 MB)  ->  manhwa-drive:videos-backup/manhwa-react/_copias_rede/veo_motivacao_ia_20261209_213714__fatochocante.mp4
+2026-12-12T14:40:44-03:00  veo_motivacao_ia_20261209_213714__fatochocante.png  (0 MB)  ->  manhwa-drive:videos-backup/manhwa-react/_copias_rede/veo_motivacao_ia_20261209_213714__fatochocante.png

@@ -1809,7 +1809,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-31T00:08:01",
     "ultimo_sinal": {
-     "em": "2026-12-12T09:19:36",
+     "em": "2026-12-12T11:20:01",
      "tipo": "saude_morto",
      "maquina": "pc2"
     },
@@ -2139,7 +2139,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-29T22:09:34",
     "ultimo_sinal": {
-     "em": "2026-12-12T04:21:54",
+     "em": "2026-12-12T11:20:01",
      "tipo": "saude_morto",
      "maquina": "pc2"
     },
@@ -2584,7 +2584,7 @@
     "desde": "2026-10-30T10:07:57",
     "ultimo_degrau": "2026-11-05T13:08:06",
     "ultimo_sinal": {
-     "em": "2026-12-12T10:18:14",
+     "em": "2026-12-12T13:19:12",
      "tipo": "saude_morto",
      "maquina": "acer"
     },
@@ -2989,31 +2989,11 @@
     "desde": "2026-11-20T08:07:58",
     "ultimo_degrau": "2026-12-12T09:07:58",
     "ultimo_sinal": {
-     "em": "2026-12-12T09:19:36",
+     "em": "2026-12-12T14:22:29",
      "tipo": "saude_morto",
      "maquina": "pc2"
     },
     "historico": [
-     {
-      "em": "2026-12-02T21:07:59",
-      "o_que": "24 h sem sinal: sobe 1 degrau (105 → 120)",
-      "teto": 120
-     },
-     {
-      "em": "2026-12-03T06:08:00",
-      "o_que": "sinal de login/recusa: segurando (não sobe nesta janela)",
-      "teto": 120
-     },
-     {
-      "em": "2026-12-09T13:07:58",
-      "o_que": "24 h sem sinal: sobe 1 degrau (120 → 135)",
-      "teto": 135
-     },
-     {
-      "em": "2026-12-09T15:07:58",
-      "o_que": "sinal de login/recusa: segurando (não sobe nesta janela)",
-      "teto": 135
-     },
      {
       "em": "2026-12-09T20:07:57",
       "o_que": "janela limpa: volta a subir",
@@ -3091,6 +3071,26 @@
      },
      {
       "em": "2026-12-12T10:07:57",
+      "o_que": "sinal de login/recusa: segurando (não sobe nesta janela)",
+      "teto": 165
+     },
+     {
+      "em": "2026-12-12T12:07:57",
+      "o_que": "janela limpa: volta a subir",
+      "teto": 165
+     },
+     {
+      "em": "2026-12-12T13:07:56",
+      "o_que": "sinal de login/recusa: segurando (não sobe nesta janela)",
+      "teto": 165
+     },
+     {
+      "em": "2026-12-12T14:07:57",
+      "o_que": "janela limpa: volta a subir",
+      "teto": 165
+     },
+     {
+      "em": "2026-12-12T15:07:58",
       "o_que": "sinal de login/recusa: segurando (não sobe nesta janela)",
       "teto": 165
      }
@@ -4592,9 +4592,9 @@
    "desde": "2026-10-29T22:09:34",
    "ultimo_degrau": "2026-10-29T22:09:34",
    "ultimo_sinal": {
-    "em": "2026-12-12T10:18:14",
+    "em": "2026-12-12T14:22:29",
     "tipo": "saude_morto",
-    "conta": "filmescomia00"
+    "conta": "inovaremanhwaverse6"
    },
    "historico": [
     {
