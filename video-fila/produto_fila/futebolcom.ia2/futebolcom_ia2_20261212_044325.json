@@ -1,0 +1,134 @@
+{
+ "conta": "futebolcom.ia2",
+ "produto": "cardapio_digital",
+ "marca": "Cardápio Digital",
+ "titulo": "Como responder clientes no WhatsApp com inteligência artificial",
+ "legenda": "Automatize as respostas no WhatsApp e mostre seu cardápio digital com fotos para os clientes.\n\nSaiba mais no link no perfil\n\n👉 Chame no direct • link no perfil\n\n#cardapiodigital #delivery #restaurante #lanchonete #gestaoderestaurante",
+ "roteiro": {
+  "gancho_tela": "Dúvidas no WhatsApp",
+  "pergunta_cliente": "A inteligência artificial realmente responde as dúvidas que os clientes costumam mandar?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Respondendo perguntas repetidas o dia todo, eu não conseguia focar no atendimento do balcão.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "tidy and well lit small Brazilian restaurant counter, professional owner talking to camera",
+    "destaques": [
+     "perguntas repetidas",
+     "atendimento do balcão"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261212_044432_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "A inteligência artificial esclarece os detalhes na hora e direciona a escolha com o cardápio digital.",
+    "visual": "imagem",
+    "prompt_en": "tidy and well lit small Brazilian restaurant counter, professional owner talking to camera, no people in focus",
+    "cenario_en": "tidy and well lit small Brazilian restaurant counter, professional owner talking to camera",
+    "destaques": [
+     "esclarece os detalhes",
+     "cardápio digital"
+    ],
+    "conversa": [
+     {
+      "de": "cliente",
+      "texto": "Tem opção vegetariana hoje?"
+     },
+     {
+      "de": "empresa",
+      "texto": "Olá! Temos sim, veja as opções com fotos no nosso cardápio digital."
+     },
+     {
+      "de": "cliente",
+      "texto": "Já vi aqui, vou pedir por aqui mesmo!"
+     }
+    ],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261212_044432_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261212_044432_1.png"
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Com o suporte imediato, o cliente vê as fotos no celular e faz o pedido direto.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "tidy and well lit small Brazilian restaurant counter, professional owner talking to camera",
+    "destaques": [
+     "suporte imediato",
+     "pedido direto"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261212_044432_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261212_044432_1.png"
+   }
+  ],
+  "legenda": "Automatize as respostas no WhatsApp e mostre seu cardápio digital com fotos para os clientes.\n\nSaiba mais no link no perfil",
+  "titulo": "Como responder clientes no WhatsApp com inteligência artificial",
+  "modelo_roteiro": "antigravity/gemini-3.8-flash-tiered (Argon falhou)",
+  "pauta_id": "ia_da_conta_sozinha",
+  "pauta_tipo": "pergunta_frequente",
+  "tempo_roteiro_s": 66,
+  "tentativas_roteiro": 3
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "fatos_desconhecidos",
+ "efeito_transicao": "fogo",
+ "trilha": "calm_chill.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\futebolcom.ia2_20261212_044325\\dono_3.mp4",
+ "duracao_s": 30.11,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-12T07:04:33",
+ "variante": "dono_tres_veo_final",
+ "cenas_dono_feitas": [
+  1,
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [],
+ "veo_extra_feitos": [
+  "cartao"
+ ],
+ "veo_total": 3,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 5.73,
+   "fala": "A inteligência artificial realmente responde as dúvidas que os clientes costumam mandar?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 5.73,
+   "fim": 12.71,
+   "fala": "Respondendo perguntas repetidas o dia todo, eu não conseguia focar no atendimento do balcão.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 12.71,
+   "fim": 19.28,
+   "fala": "A inteligência artificial esclarece os detalhes na hora e direciona a escolha com o cardápio digital.",
+   "tipo": "conversa"
+  },
+  {
+   "n": 3,
+   "ini": 19.28,
+   "fim": 26.26,
+   "fala": "Com o suporte imediato, o cliente vê as fotos no celular e faz o pedido direto.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 26.26,
+   "fim": 30.11,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ]
+}

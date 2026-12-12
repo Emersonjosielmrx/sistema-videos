@@ -516,3 +516,17 @@ Trazer de volta: `D:\tools\rclone.exe copyto "<no Drive>" "<esta pasta>\<arquivo
 | 2026-12-11 05:12 | ilusoes_de_otic_20261209_175858.mp4 | 7.6 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/ilusoes_de_otic_20261209_175858.mp4` |
 | 2026-12-11 05:12 | motivacao_ia_20261209_213714.mp4 | 9.9 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/motivacao_ia_20261209_213714.mp4` |
 | 2026-12-11 05:13 | ilusoes_de_otic_20261210_153413.mp4 | 10.9 | R11 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/ilusoes_de_otic_20261210_153413.mp4` |
+| 2026-12-12 05:10 | alucinaai_20261211_040924.mp4 | 12.5 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/alucinaai_20261211_040924.mp4` |
+| 2026-12-12 05:10 | cassetadas_ia_20261210_013533.mp4 | 7.7 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/cassetadas_ia_20261210_013533.mp4` |
+| 2026-12-12 05:10 | cassetadas_ia_20261210_015837.mp4 | 10.0 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/cassetadas_ia_20261210_015837.mp4` |
+| 2026-12-12 05:10 | mitos_vs_verdad_20261211_025821.mp4 | 5.9 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/mitos_vs_verdad_20261211_025821.mp4` |
+| 2026-12-12 05:10 | motivacao_ia_20261209_235104.mp4 | 10.4 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/motivacao_ia_20261209_235104.mp4` |
+| 2026-12-12 05:10 | motivacao_ia_20261211_033415.mp4 | 9.8 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/motivacao_ia_20261211_033415.mp4` |
+| 2026-12-12 05:10 | noticias_de_ia_20261210_023658.mp4 | 9.5 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/noticias_de_ia_20261210_023658.mp4` |
+| 2026-12-12 05:10 | stand-up_ia_20261208_220422.mp4 | 5.2 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/stand-up_ia_20261208_220422.mp4` |
+| 2026-12-12 05:10 | transformacao_20261209_202853.mp4 | 8.8 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/transformacao_20261209_202853.mp4` |
+| 2026-12-12 05:11 | alienigenas_20261211_224641.mp4 | 8.9 | R11 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/alienigenas_20261211_224641.mp4` |
+| 2026-12-12 05:11 | alucinaai_20261211_230655.mp4 | 9.9 | R11 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/alucinaai_20261211_230655.mp4` |
+| 2026-12-12 05:11 | recordes_mundia_20261211_173541.mp4 | 9.9 | R11 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/recordes_mundia_20261211_173541.mp4` |
+| 2026-12-12 05:11 | recordes_mundia_20261211_211125.mp4 | 11.9 | R11 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/recordes_mundia_20261211_211125.mp4` |
+| 2026-12-12 05:11 | segredos_do_oce_20261211_221842.mp4 | 7.3 | R11 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/segredos_do_oce_20261211_221842.mp4` |

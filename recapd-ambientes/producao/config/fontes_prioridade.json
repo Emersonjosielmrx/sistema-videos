@@ -2,6 +2,18 @@
  "_leia": "09/11 dona: 'prioridade aos vídeos que dão mais visualizações, independente do canal' + autorização dos canais novos (8 escolhidos pela dona 09/11 21h30 (lista colada), pesquisa de 09/11, conferida na página). O alimentador (cliente.py alimentar) pega DESTA lista primeiro, do mais visto pro menos, 1 por vez; vídeo já feito/enviado é pulado; lista vazia = só o canal normal. FONTES_PRIORIDADE=0 desliga. tipo: anime | manhwa.",
  "videos": [
   {
+   "id": "cTQF3rj4zMk",
+   "canal": "KenRecaps",
+   "views": 916912,
+   "min": 165,
+   "titulo": "1-44 - My Childhood Friend Cheated On Me and Wants Me Dead - Manga Recap",
+   "tipo": "manhwa",
+   "canal_destino": "novo_ia_agora_h3n",
+   "tema": "ex_arrependida",
+   "garimpado": "2026-12-12",
+   "parecido": true
+  },
+  {
    "id": "VOKnyuvibII",
    "canal": "Stiles Manhwa",
    "views": 229707,
@@ -2255,6 +2267,7 @@
   "aP1ef7wJYmU",
   "acD-WG3069o",
   "bawu9hZLPow",
+  "cTQF3rj4zMk",
   "cikGBcVCTPI",
   "dD2Mo-TqB40",
   "dJdgIKl8SWM",

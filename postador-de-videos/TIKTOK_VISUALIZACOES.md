@@ -1,66 +1,66 @@
-# TikTok — visualizações por conta (11/12/2026 07:54)
+# TikTok — visualizações por conta (12/12/2026 07:49)
 
-58 contas lidas | 30672 views no total | **-1246 desde 2026-12-10** | 33 com todos os vídeos em 0 | 0 não abriram
+58 contas lidas | 33561 views no total | **+2889 desde 2026-12-11** | 32 com todos os vídeos em 0 | 0 não abriram
 
 | Conta (cofre) | @ | seguidores | vídeos | views | ganho | maior vídeo | vídeos em 0 |
 |---|---|---|---|---|---|---|---|
-| aulasrevolution | @mentoria.com.ia | 9 | 48 | 4462 | +154 | 164 | 0 |
-| inovaremanhwaversehindi | @inovaremanhwavers2 | 4 | 42 | 3756 | +0 | 271 | 24 |
-| filmenoturno | @user5680256157009 | 30 | 48 | 3628 | -178 | 156 | 10 |
-| seebotsia | @re.cenas.ia | 3 | 48 | 3124 | +0 | 423 | 29 |
-| fabricadeautomacoes0 | @fbrica.de.automae | 4 | 24 | 2779 | +68 | 456 | 4 |
-| empressinovare | @dicas.financeiras77 | 0 | 48 | 2713 | +11 | 569 | 26 |
-| doramanoturno | @user6824946137963 | 102 | 47 | 2692 | +172 | 158 | 12 |
+| fabricadeautomacoes0 | @fbrica.de.automae | 4 | 54 | 6281 | +3502 | 598 | 10 |
+| aulasrevolution | @mentoria.com.ia | 9 | 61 | 5589 | +1127 | 187 | 3 |
+| seebotsia | @re.cenas.ia | 3 | 72 | 4973 | +1849 | 423 | 29 |
+| empressinovare | @dicas.financeiras77 | 0 | 48 | 2714 | +1 | 569 | 25 |
+| doramanoturno | @user6824946137963 | 102 | 47 | 2576 | -116 | 158 | 12 |
+| filmenoturno | @user5680256157009 | 30 | 24 | 1945 | -1683 | 156 | 3 |
 | emersonjosiel1995 | @motivao.ia74 | 0 | 41 | 1851 | +0 | 934 | 28 |
-| mundosolar1995 | @video.cassetadas0 | 3 | 48 | 774 | +40 | 144 | 41 |
+| inovaremanhwaversehindi | @inovaremanhwavers2 | 4 | 24 | 1584 | -2172 | 263 | 16 |
+| inovarecap | @inovare.cap | 4 | 48 | 779 | +433 | 214 | 41 |
+| mundosolar1995 | @video.cassetadas0 | 3 | 48 | 774 | +0 | 144 | 41 |
+| emersonjosiel649 | @emerson.josiel | 6 | 48 | 757 | +105 | 114 | 38 |
 | emersonjosielmrx1995 | @fatos.e.curiosida65 | 1 | 23 | 700 | +0 | 205 | 17 |
-| emersonjosiel649 | @emerson.josiel | 6 | 48 | 652 | +122 | 114 | 40 |
-| fabricadeautomacoesia | @fabricadeautomacoesia | 44 | 24 | 602 | -1245 | 129 | 11 |
-| emersonjosiel2029 | @emerson2029452 | 15 | 46 | 570 | +1 | 133 | 38 |
-| inovaremanhwaverseita | @emerson.cunha52 | 5 | 48 | 463 | +29 | 194 | 43 |
-| inovaremanhwaverserussian | @emerson.josiel.cu | 1 | 48 | 461 | +1 | 88 | 42 |
-| e4487017 | @msica.e.dana.ia | 0 | 34 | 458 | +0 | 145 | 30 |
-| inovaremanhwabr | @inovaremanhwabr4 | 0 | 24 | 373 | -95 | 192 | 22 |
-| inovarecap | @inovare.cap | 4 | 24 | 346 | -223 | 214 | 20 |
-| jogoscomia | @jogos.com.ia8 | 0 | 48 | 176 | +0 | 175 | 46 |
-| filmescomia1 | @filmescomia7 | 0 | 35 | 86 | +0 | 86 | 34 |
-| inovaremanhwaverseviet | @inovaremanhwavers83 | 0 | 48 | 2 | +0 | 1 | 46 |
+| fabricadeautomacoesia | @fabricadeautomacoesia | 44 | 24 | 602 | +0 | 129 | 11 |
+| emersonjosiel2029 | @emerson2029452 | 15 | 46 | 570 | +0 | 133 | 38 |
+| inovaremanhwaverseita | @emerson.cunha52 | 5 | 72 | 463 | +0 | 194 | 67 |
+| e4487017 | @msica.e.dana.ia | 0 | 35 | 458 | +0 | 145 | 31 |
+| inovaremanhwabr | @inovaremanhwabr4 | 0 | 24 | 373 | +0 | 192 | 22 |
+| emersonjosiel2027 | @emerson2026586 | 5 | 71 | 255 | +255 | 147 | 69 |
+| inovaremanhwaverserussian | @emerson.josiel.cu | 1 | 24 | 207 | -254 | 85 | 21 |
+| inovaremanhwaverseind | @inovaremanga325 | 0 | 50 | 103 | +103 | 103 | 49 |
+| inovaremanhwaverseviet | @inovaremanhwavers83 | 0 | 54 | 2 | +0 | 1 | 52 |
+| emersonjosiel2030 | @emerson20308 | 0 | 95 | 1 | +1 | 1 | 94 |
 | inovaremultiatendimento | @plataforma.multia | 0 | 17 | 1 | +0 | 1 | 16 |
-| fabiovideoseducativos | @fabioyoutube | 0 | 24 | 1 | +0 | 1 | 23 |
-| canalanimescomia | @animescomia | 0 | 48 | 1 | +0 | 1 | 47 |
-| aulacomia | @aulacomia | 0 | 20 | 1 | +0 | 1 | 19 |
+| fabiovideoseducativos | @fabioyoutube | 0 | 26 | 1 | +0 | 1 | 25 |
+| canalanimescomia | @animescomia | 0 | 24 | 1 | +0 | 1 | 23 |
+| aulacomia | @aulacomia | 0 | 22 | 1 | +0 | 1 | 21 |
 | jornalcomia | @jornal.ia3 | 1 | 48 | 0 | +0 | 0 | 48 |
 | canalhistoriacomia | @histria.com.ia35 | 0 | 48 | 0 | +0 | 0 | 48 |
-| emersonjosiel2026 | @emerson202686 | 0 | 24 | 0 | +0 | 0 | 24 |
-| emersonjosiel2027 | @emerson2026586 | 5 | 48 | 0 | +0 | 0 | 48 |
-| emersonjosiel2030 | @emerson20308 | 0 | 24 | 0 | +0 | 0 | 24 |
-| emersonjosiel2033 | @emerson20332 | 0 | 23 | 0 | +0 | 0 | 23 |
+| emersonjosiel2026 | @emerson202686 | 0 | 48 | 0 | +0 | 0 | 48 |
+| emersonjosiel2033 | @emerson20332 | 0 | 95 | 0 | +0 | 0 | 95 |
 | inovaremanhwaverse2 | @inovaremanhwavers5 | 0 | 48 | 0 | +0 | 0 | 48 |
-| entrevistacomia | @entrevista.com.ia | 0 | 45 | 0 | +0 | 0 | 45 |
-| canalalucinaai | @alucinaai8 | 0 | 48 | 0 | +0 | 0 | 48 |
-| curiosidadesnoturnas | @user6683121267961 | 0 | 48 | 0 | +0 | 0 | 48 |
+| entrevistacomia | @entrevista.com.ia | 0 | 46 | 0 | +0 | 0 | 46 |
+| canalalucinaai | @alucinaai8 | 0 | 24 | 0 | +0 | 0 | 24 |
+| curiosidadesnoturnas | @user6683121267961 | 0 | 72 | 0 | +0 | 0 | 72 |
 | emersonjosiel2032 | @emerson20324 | 0 | 24 | 0 | +0 | 0 | 24 |
 | emersonjosiel2031 | @emerson203184 | 0 | 48 | 0 | +0 | 0 | 48 |
 | inovaremanhwaversethai | @inovaremanhwavers6 | 0 | 24 | 0 | +0 | 0 | 24 |
-| inovaremanhwaverse | @inovaremanhwavers | 0 | 25 | 0 | +0 | 0 | 25 |
-| inovaremanhwaversefrench | @inovare.frech | 0 | 29 | 0 | +0 | 0 | 29 |
+| inovaremanhwaverse | @inovaremanhwavers | 0 | 24 | 0 | +0 | 0 | 24 |
+| inovaremanhwaversefrench | @inovare.frech | 0 | 32 | 0 | +0 | 0 | 32 |
 | inovaremanhwaverseesp | @inovaremanhwaverseesp | 0 | 23 | 0 | +0 | 0 | 23 |
 | gameoftroneskingsroadbrasil | @gameoftroneskings | 0 | 24 | 0 | +0 | 0 | 24 |
-| en1653964 | @emersonn598 | 0 | 24 | 0 | +0 | 0 | 24 |
-| vendeafiliados3 | @vendeafiliados | 0 | 47 | 0 | +0 | 0 | 47 |
+| filmescomia1 | @filmescomia7 | 0 | 24 | 0 | -86 | 0 | 24 |
+| en1653964 | @emersonn598 | 0 | 28 | 0 | +0 | 0 | 28 |
+| vendeafiliados3 | @vendeafiliados | 0 | 24 | 0 | +0 | 0 | 24 |
 | murilodoctor192 | @doctor19252 | 0 | 12 | 0 | +0 | 0 | 12 |
 | emersongencshin | @emersonjosiel105 | 0 | 19 | 0 | +0 | 0 | 19 |
-| solarmundo195 | @mundosolar8 | 0 | 22 | 0 | +0 | 0 | 22 |
-| revolutionemerson1 | @revolutionemerson | 0 | 48 | 0 | +0 | 0 | 48 |
+| solarmundo195 | @mundosolar8 | 0 | 24 | 0 | +0 | 0 | 24 |
+| revolutionemerson1 | @revolutionemerson | 0 | 24 | 0 | +0 | 0 | 24 |
 | revolutionemerson2 | @revolutionemerso9 | 0 | 48 | 0 | +0 | 0 | 48 |
-| revolutionemerson3 | @revolutionemerso8 | 0 | 35 | 0 | +0 | 0 | 35 |
-| emersongenc | @emersonjosiel378 | 0 | 48 | 0 | +0 | 0 | 48 |
-| mentoriaiapro | @iapro518 | 0 | 23 | 0 | +0 | 0 | 23 |
+| revolutionemerson3 | @revolutionemerso8 | 0 | 24 | 0 | +0 | 0 | 24 |
+| jogoscomia | @jogos.com.ia8 | 0 | 24 | 0 | -176 | 0 | 24 |
+| emersongenc | @emersonjosiel378 | 0 | 24 | 0 | +0 | 0 | 24 |
+| mentoriaiapro | @iapro518 | 0 | 24 | 0 | +0 | 0 | 24 |
 | comoseriasecomia | @comoseriasecomia | 0 | 38 | 0 | +0 | 0 | 38 |
 | rezaulkarimul355 | @rezaulkarimul | 0 | 7 | 0 | +0 | 0 | 7 |
-| emersonjosiel0 | @emersonjosiel2027 | 0 | 22 | 0 | +0 | 0 | 22 |
-| inovaremanhwaverseind | @inovaremanga325 | 0 | 24 | 0 | -103 | 0 | 24 |
+| emersonjosiel0 | @emersonjosiel2027 | 0 | 23 | 0 | +0 | 0 | 23 |
 | inovaremanhwaverseing | @emersoncunha2737 | 0 | 17 | 0 | +0 | 0 | 17 |
-| msenergypara (MS Energy) | @energia.solar.da | 0 | 48 | 0 | +0 | 0 | 48 |
+| msenergypara (MS Energy) | @energia.solar.da | 0 | 24 | 0 | +0 | 0 | 24 |
 
 Sem @ anotado em `config/reuso_plataformas.json` (não medidas): 3dfabricadeautomacoesia

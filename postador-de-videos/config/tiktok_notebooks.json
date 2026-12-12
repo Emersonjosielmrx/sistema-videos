@@ -701,8 +701,8 @@
       "t": 1794776397.994629
     },
     "asusx": {
-      "resultado": "codigo_noite",
-      "t": 1797043455.9496264
+      "resultado": "erro: TimeoutError: Timeout 40000ms exceeded while waiting for event \"page\"",
+      "t": 1797072985.011248
     },
     "itau": {
       "resultado": "codigo_noite",

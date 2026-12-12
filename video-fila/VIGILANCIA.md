@@ -1,36 +1,32 @@
-# Vigilância 24 h — 2026-12-12T03:51:19
+# Vigilância 24 h — 2026-12-12T07:51:01
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (26)
+## Alarmes desta volta (22)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
 - tarefa GloboSolar_Reel terminou com erro 267014
 - tarefa GloboSolar_Carrossel terminou com erro 267014
-- facebook: mesmo erro 10x em 6 h
-- facebook: mesmo erro 6x em 6 h
-- facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 186 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 101 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 184 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 59 h (limite 30 h)
-- Longos no YouTube: sem sucesso há 271 h (limite 36 h)
+- Carrossel Advance Solar: sem sucesso há 190 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 105 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 188 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 63 h (limite 30 h)
+- Longos no YouTube: sem sucesso há 275 h (limite 36 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
-- celulares: mesmo erro 5x em 6 h
-- celulares: 7 vídeos esperando conferência da troca da @
+- celulares: 6 vídeos esperando conferência da troca da @
 - celulares: 3 celulares fora do adb
-- [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 11 06:10)
-- [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 11 06:20)
+- [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 12 06:10)
+- [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 12 06:20)
 - [ronda] TAREFAS COM ERRO: FacebookPaginas (0x41306, 11 23:20)
 - [ronda] TAREFAS COM ERRO: GloboSolar_Carrossel (0x41306, 11 23:20)
 - [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 11 21:20)
 - [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 12 01:30)
 - [ronda] TAREFAS COM ERRO: RecapCentralCasaLiberar (0x1, 11 21:05)
-- [ronda] TAREFAS COM ERRO: ShortsNoITAU (0x1, 12 03:11)
 - [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
+- [ronda] hp: !! servicos falhos: systemd-coredump@0-379137-0.service
 
-## Casos abertos (134)
+## Casos abertos (136)
 - [consertar] [ronda] TAREFAS COM ERRO: ShortsNoASUSX (0x1, 30 18:16) (gemini-4-argon)
 - [consertar] [ronda] TAREFAS COM ERRO: ShortsNoITAU (0x1, 30 18:21) (gemini-4-argon)
 - [consertar] celulares: 6 vídeos esperando conferência da troca da @ (gemini-4-argon)
@@ -165,6 +161,8 @@
 - [consertar] Facebook Invento React: 0 Reels hoje (-)
 - [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: RelatorioAvulso (-)
 - [consertar] celulares: mesmo erro 4x em 6 h (-)
+- [consertar] [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min) (-)
+- [consertar] canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
 
 ## Últimos fechados
 - [sem_mudanca] [ronda] TAREFAS COM ERRO: MonitorArgon (0x41306, 30 05:14) — gemini-4-argon / -

@@ -2380,3 +2380,5 @@
 - 2026-12-12 00:59 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): Claud → [20261212_003129_6f53.md](20261212_003129_6f53.md)
 - 2026-12-12 01:32 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: ClaudeInterativo EVIDÊNCIA: Ac → [20261212_013118_134e.md](20261212_013118_134e.md)
 - 2026-12-12 02:04 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): celulares: mesmo erro 4x em 6 h EVIDÊNCIA: postagens_celular.jsonl motivo: não vi → [20261212_020120_3203.md](20261212_020120_3203.md)
+- 2026-12-12 05:48 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min) EV → [20261212_054128_fb95.md](20261212_054128_fb95.md)
+- 2026-12-12 06:13 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia s → [20261212_061130_9b49.md](20261212_061130_9b49.md)

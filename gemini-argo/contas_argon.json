@@ -4,33 +4,33 @@
    "email": "emersonjosiel2029@gmail.com",
    "apelido": "emersonjosiel2029",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-12T04:06",
+   "ultimo_uso": "2026-12-12T08:00",
    "erros_seguidos": 0,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 4794,
+    "ok": 4910,
     "erros": 576,
-    "seg_total": 152966.2
+    "seg_total": 153707.1
    },
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
-   "voltou_em": "2026-12-12T03:33",
+   "voltou_em": "2026-12-12T06:12",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "emersonjosiel2030@gmail.com",
    "apelido": "emersonjosiel2030",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-12T03:19",
+   "ultimo_uso": "2026-12-12T07:57",
    "erros_seguidos": 0,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 2636,
+    "ok": 2656,
     "erros": 513,
-    "seg_total": 100054.3
+    "seg_total": 100153.8
    },
-   "voltou_em": "2026-12-11T23:26",
+   "voltou_em": "2026-12-12T06:07",
    "ultimo_erro": "resposta vazia",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
@@ -98,13 +98,13 @@
    "email": "inovaremanhwaversethai@gmail.com",
    "apelido": "inovaremanhwaversethai",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-12T01:52",
+   "ultimo_uso": "2026-12-12T05:51",
    "erros_seguidos": 0,
    "volta_exata": true,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 1737,
-    "erros": 615,
+    "erros": 618,
     "seg_total": 67946.9
    },
    "ultimo_erro": "resposta vazia",
@@ -154,13 +154,13 @@
    "email": "inovaremanhwaverseing@gmail.com",
    "apelido": "inovaremanhwaverseing",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-12T00:57",
+   "ultimo_uso": "2026-12-12T06:06",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1610,
+    "ok": 1628,
     "erros": 468,
-    "seg_total": 59079.9
+    "seg_total": 59146.0
    },
    "volta_exata": false,
    "voltou_em": "2026-12-11T14:29",
