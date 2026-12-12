@@ -1,0 +1,119 @@
+{
+ "conta": "inovarecrm",
+ "produto": "crm_chatwoot",
+ "marca": "Inovare CRM",
+ "titulo": "Como unificar atendimento e tickets no seu negócio",
+ "legenda": "Unificar atendimento e suporte em uma única tela traz clareza para a equipe e agilidade para o cliente. Conheça o CRM Chatwoot IA.\n\nLink no perfil.\n\n👉 Chame no direct • link no perfil",
+ "roteiro": {
+  "gancho_tela": "Telas diferentes, equipe perdida?",
+  "pergunta_cliente": "Dá para parar de usar um programa para suporte e outro para mensagens?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Minha equipe perdia muito tempo alternando entre o aplicativo de mensagens e o sistema de tickets.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "a clean and modern small business office in Brazil, tidy desk, bright natural light, professional consultant speaking calmly to camera",
+    "destaques": [
+     "sistema de tickets"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261212_072037_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "Centralizamos o atendimento e os chamados no CRM Chatwoot IA, reunindo todo o histórico do cliente.",
+    "visual": "imagem",
+    "prompt_en": "a clean and modern small business office in Brazil, tidy desk, bright natural light, professional consultant speaking calmly to camera, no people in focus",
+    "cenario_en": "a clean and modern small business office in Brazil, tidy desk, bright natural light, professional consultant speaking calmly to camera",
+    "destaques": [
+     "Centralizamos o atendimento",
+     "todo o histórico"
+    ],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261212_072037_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261212_072037_1.png"
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Agora resolvemos cada solicitação com agilidade, sem aba aberta em dobro e com total organização.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "a clean and modern small business office in Brazil, tidy desk, bright natural light, professional consultant speaking calmly to camera",
+    "destaques": [
+     "com agilidade",
+     "total organização"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261212_072037_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261212_072037_1.png"
+   }
+  ],
+  "legenda": "Unificar atendimento e suporte em uma única tela traz clareza para a equipe e agilidade para o cliente. Conheça o CRM Chatwoot IA.\n\nLink no perfil.",
+  "titulo": "Como unificar atendimento e tickets no seu negócio",
+  "modelo_roteiro": "antigravity/gemini-3.8-flash-tiered (Argon falhou)",
+  "pauta_id": "muitas_telas_abertas",
+  "pauta_tipo": "dor",
+  "tempo_roteiro_s": 12,
+  "tentativas_roteiro": 2
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "fatos_desconhecidos",
+ "efeito_transicao": "eletrico",
+ "trilha": "Beyond - Patrick Patrikios.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\inovarecrm_20261212_072024\\dono_3.mp4",
+ "duracao_s": 33.33,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-12T08:31:38",
+ "variante": "dono_tres_veo_final",
+ "cenas_dono_feitas": [
+  1,
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [],
+ "veo_extra_feitos": [
+  "cartao"
+ ],
+ "veo_total": 3,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 5.3,
+   "fala": "Dá para parar de usar um programa para suporte e outro para mensagens?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 5.3,
+   "fim": 12.75,
+   "fala": "Minha equipe perdia muito tempo alternando entre o aplicativo de mensagens e o sistema de tickets.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 12.75,
+   "fim": 21.55,
+   "fala": "Centralizamos o atendimento e os chamados no CRM Chatwoot IA, reunindo todo o histórico do cliente.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 3,
+   "ini": 21.55,
+   "fim": 29.39,
+   "fala": "Agora resolvemos cada solicitação com agilidade, sem aba aberta em dobro e com total organização.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 29.39,
+   "fim": 33.33,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ]
+}

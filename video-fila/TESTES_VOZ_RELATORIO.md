@@ -1,8 +1,8 @@
-# Teste gradual de formatos e vozes — 12/12 05:35
+# Teste gradual de formatos e vozes — 12/12 11:35
 
 Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: recapd `bin\anime_testes.py`, config `config\testes_voz.json` (ligado=True, 15% dos Shorts com clone + 15% pros promovidos).
 
-**Controle (solo):** 1128.5 de 2319 Shorts medidos passaram da mediana do canal (taxa 0.49). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
+**Controle (solo):** 1129.5 de 2323 Shorts medidos passaram da mediana do canal (taxa 0.49). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
 
 | Item | Estado | Produzidos | Refeitos solo | Segurados | Postados | Medidos 48 h | Vitórias | Taxa | Views (mediana) | Continuaram (mediana) | Áudio ok/ruim | Falhas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -20,7 +20,7 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | formato:escolinha | testando | 5 | 0 | 0 | 4 | 2 | 3.0/4 | 0.67 | 317 | 28% (1) | 5/0 | 0 |
 | formato:videocassetadas | testando | 2 | 0 | 0 | 2 | 2 | 1.5/4 | 0.42 | 9 | - | 2/0 | 0 |
 | voz:cell | testando | 3 | 0 | 0 | 3 | 3 | 4.0/4 | 0.83 | 1204 | 45% (3) | 3/0 | 0 |
-| voz:naruto | testando | 7 | 0 | 0 | 4 | 4 | 4.0/4 | 0.83 | 1097 | 67% (4) | 6/0 | 0 |
+| voz:naruto | testando | 7 | 0 | 0 | 4 | 4 | 4.0/4 | 0.83 | 1097 | 67% (3) | 6/0 | 0 |
 | voz:pato_donald | testando | 3 | 0 | 0 | 3 | 3 | 1.0/4 | 0.33 | 9 | - | 3/0 | 0 |
 | formato:cameo_interrupcao | testando | 3 | 0 | 0 | 2 | 2 | 1.0/3 | 0.40 | 31 | - | 2/0 | 0 |
 | formato:madruga_chaves | testando | 11 | 1 | 0 | 3 | 3 | 2.0/3 | 0.60 | 986 | 23% (1) | 6/0 | 0 |

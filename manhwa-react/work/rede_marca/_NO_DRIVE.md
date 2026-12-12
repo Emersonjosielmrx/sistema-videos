@@ -242,3 +242,5 @@ Trazer de volta um arquivo: `D:\tools\rclone.exe copyto "<no Drive>" "<esta past
 | 2026-12-12 00:45 | veo_recordes_mundia_20261211_173541__fatochocante.mp4 | 6.5 | `manhwa-drive:videos-backup/manhwa-react/_copias_rede/veo_recordes_mundia_20261211_173541__fatochocante.mp4` | backup_drive.py |
 | 2026-12-12 00:45 | veo_recordes_mundia_20261211_173541__fatochocante.png | 0.0 | `manhwa-drive:videos-backup/manhwa-react/_copias_rede/veo_recordes_mundia_20261211_173541__fatochocante.png` | backup_drive.py |
 | 2026-12-12 00:45 | hist_3d-pontos-cirurgia__clinicalucrativaia.png | 0.0 | `manhwa-drive:videos-backup/manhwa-react/_copias_rede/hist_3d-pontos-cirurgia__clinicalucrativaia.png` | backup_drive.py |
+| 2026-12-12 11:40 | veo_recordes_mundia_20261211_211125__fatochocante.mp4 | 9.8 | `manhwa-drive:videos-backup/manhwa-react/_copias_rede/veo_recordes_mundia_20261211_211125__fatochocante.mp4` | backup_drive.py |
+| 2026-12-12 11:40 | veo_recordes_mundia_20261211_211125__fatochocante.png | 0.0 | `manhwa-drive:videos-backup/manhwa-react/_copias_rede/veo_recordes_mundia_20261211_211125__fatochocante.png` | backup_drive.py |
