@@ -1,0 +1,46 @@
+=== 1) remover payload.bin extra (v3 nao tem) ===
+removido
+=== 2) confirmar nexhen.bin = o original que funciona ===
+nexhen.bin: 1720384 bytes SHA=D871344BE1FEE78C (deve ser 1720384 / D871344BE1FEE78C)
+=== 3) forcar cache totalmente novo (data nova no manifest) ===
+CACHE MANIFEST
+# Inovare v4 - 1797035525
+
+CACHE:
+index.html
+style.css
+1150_1202.js
+1400_1402.js
+worker.js
+rpc_worker.js
+goldhen.bin
+nexhen.bin
+
+NETWORK:
+*
+=== 4) arquivos finais (devem bater com a v3) ===
+.nojekyll                   0
+1150_1202.js           272018
+1400_1402.js           229121
+cache.html               1812
+Cache.manifest            154
+goldhen.bin            298776
+index.html               4002
+nexhen.bin            1720384
+rpc_worker.js            5581
+style.css                3836
+worker.js               95475
+=== 5) publicar ===
+warning: in the working copy of 'v4/Cache.manifest', LF will be replaced by CRLF the next time Git touches it
+[main c34fa75] v4: remover payload.bin extra e forcar cache novo (ficar identica a v3)
+ 2 files changed, 1 insertion(+), 1 deletion(-)
+ delete mode 100644 v4/payload.bin
+git : To https://github.com/Emersonjosielmrx/inovare.git
+No D:\logins-google\v4_limpar.ps1:24 caractere:1
++ git push origin main 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (To https://gith...mrx/inovare.git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   5f676a0..c34fa75  main -> main
+c34fa75 v4: remover payload.bin extra e forcar cache novo (ficar identica a v3)

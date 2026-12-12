@@ -1,0 +1,28 @@
+=== hashes v3 ===
+.nojekyll                   0  E3B0C44298FC1C14
+1150_1202.js           272018  F07FD3370E73BA7A
+1400_1402.js           229121  5B10713FBA77F29C
+cache.html               1812  8A5A2B598C605DEE
+Cache.manifest            154  5291931073F93543
+goldhen.bin            298776  C5480587D99EFC2E
+index.html               4002  B43FD951E9930AFB
+nexhen.bin            1720384  D871344BE1FEE78C
+rpc_worker.js            5581  0249CF021D31FD07
+style.css                3836  01CF2A5F5075F573
+worker.js               95475  1A1A29861F1DC021
+=== hashes v4 ===
+.nojekyll                   0  E3B0C44298FC1C14
+1150_1202.js           272018  F07FD3370E73BA7A
+1400_1402.js           229121  5B10713FBA77F29C
+cache.html               1812  8A5A2B598C605DEE
+Cache.manifest            154  C69FAB18EF66814F
+goldhen.bin            298776  C5480587D99EFC2E
+index.html               4002  B43FD951E9930AFB
+nexhen.bin            1720384  D871344BE1FEE78C
+payload.bin           1720384  D871344BE1FEE78C
+rpc_worker.js            5581  0249CF021D31FD07
+style.css                3836  01CF2A5F5075F573
+worker.js               95475  1A1A29861F1DC021
+=== diferencas ===
+DIFERENTE: Cache.manifest (v3=154 v4=154)
+SO NA V4: payload.bin

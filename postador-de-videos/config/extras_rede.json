@@ -682,9 +682,9 @@
   "extras": {
    "comentario": {
     "texto": "Eu achava que o fio que fechava... e você?",
-    "status": "pendente: a caixa de comentário não apareceu",
-    "em": "2026-12-11T22:31:36",
-    "tentativas": 1
+    "status": "pendente: comentário postado; fixar libera depois da verificação do canal",
+    "em": "2026-12-12T02:22:51",
+    "tentativas": 2
    }
   }
  },

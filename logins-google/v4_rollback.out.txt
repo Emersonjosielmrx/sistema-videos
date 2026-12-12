@@ -1,0 +1,21 @@
+=== 1) comparar os dois binarios ===
+novo (traduzido):  1717920 bytes  SHA=5812E01E31C54DD2
+antigo (Karo):     1720384 bytes  SHA=D871344BE1FEE78C
+=== 2) primeiros 64 bytes de cada (hex) ===
+antigo: 55 48 89 e5 41 57 41 56 41 55 41 54 53 48 83 e4 f0 48 83 ec 40 4c 8d 3d 24 40 1a 00 4d 89 fd 4c 2b 2d 2a 41 1a 00 49 8d 9d ff 3f 00 00 48 81 e3 00 c0 ff ff 6a 03 5e 48 89 df e8 02 07 00 00 48
+novo:   55 48 89 e5 41 57 41 56 41 55 41 54 53 48 83 e4 f0 48 83 ec 40 4c 8d 3d 84 36 1a 00 4d 89 fd 4c 2b 2d 8a 37 1a 00 49 8d 9d ff 3f 00 00 48 81 e3 00 c0 ff ff 6a 03 5e 48 89 df e8 fa 06 00 00 48
+=== 3) voltar a v4 para o nexhen.bin antigo (o que ja funcionou) ===
+nexhen.bin agora: 1720384 bytes (deve ser 1720384)
+warning: in the working copy of 'v4/Cache.manifest', LF will be replaced by CRLF the next time Git touches it
+[main 5f676a0] v4: voltar o nexhen.bin original (o traduzido deu kernel exploit not confirmed)
+ 3 files changed, 1 insertion(+), 1 deletion(-)
+git : To https://github.com/Emersonjosielmrx/inovare.git
+No D:\logins-google\v4_rollback.ps1:29 caractere:1
++ git push origin main 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (To https://gith...mrx/inovare.git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   fc583e0..5f676a0  main -> main
+5f676a0 v4: voltar o nexhen.bin original (o traduzido deu kernel exploit not confirmed)
+fc583e0 v4: usar a pagina da v3 (aceita 14.02) mantendo o nexhen.bin em PT-BR

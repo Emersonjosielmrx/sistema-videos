@@ -1,0 +1,14 @@
+=== 1) por o traduzido de volta ===
+nexhen.bin: 1717920 bytes (traduzido - deve ser 1717920)
+warning: in the working copy of 'v4/Cache.manifest', LF will be replaced by CRLF the next time Git touches it
+[main 5a0730b] v4: testar de novo nexhen.bin traduzido (pode ter sido azar do kernel exploit)
+ 2 files changed, 1 insertion(+), 1 deletion(-)
+git : To https://github.com/Emersonjosielmrx/inovare.git
+No D:\logins-google\v4_teste_traduzido.ps1:16 caractere:1
++ git push origin main 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (To https://gith...mrx/inovare.git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   c34fa75..5a0730b  main -> main
+5a0730b v4: testar de novo nexhen.bin traduzido (pode ter sido azar do kernel exploit)

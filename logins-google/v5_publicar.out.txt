@@ -1,0 +1,76 @@
+=== 1) criar v5 como copia da v4 (que esta funcionando com o nexhen.bin TRADUZIDO) ===
+arquivos copiados:
+
+Name            Length
+----            ------
+.nojekyll            0
+1150_1202.js    272018
+1400_1402.js    229121
+cache.html        1812
+Cache.manifest     154
+goldhen.bin     298776
+index.html        4002
+nexhen.bin     1717920
+rpc_worker.js     5581
+style.css         3836
+worker.js        95475
+
+
+=== 2) substituir o index.html com as melhorias ===
+index.html: 7943 bytes
+=== 3) atualizar manifest com data nova (versao V5) ===
+CACHE MANIFEST
+# Inovare v5 - 1797046496
+
+CACHE:
+index.html
+style.css
+1150_1202.js
+1400_1402.js
+worker.js
+rpc_worker.js
+goldhen.bin
+nexhen.bin
+
+NETWORK:
+*
+=== 4) confirmar nexhen.bin = o traduzido (1717920) ===
+v5 nexhen.bin: 1717920 bytes SHA=5812E01E31C54DD2
+=== 5) commit + push ===
+warning: in the working copy of 'v5/Cache.manifest', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'v5/index.html', LF will be replaced by CRLF the next time Git touches it
+[main e67c472] v5: tela de erro que ensina, log na tela, nexHEN->Modo Leve, sem creditos
+ 11 files changed, 16587 insertions(+)
+ create mode 100644 v5/.nojekyll
+ create mode 100644 v5/1150_1202.js
+ create mode 100644 v5/1400_1402.js
+ create mode 100644 v5/Cache.manifest
+ create mode 100644 v5/cache.html
+ create mode 100644 v5/goldhen.bin
+ create mode 100644 v5/index.html
+ create mode 100644 v5/nexhen.bin
+ create mode 100644 v5/rpc_worker.js
+ create mode 100644 v5/style.css
+ create mode 100644 v5/worker.js
+git : To https://github.com/Emersonjosielmrx/inovare.git
+No D:\logins-google\v5_publicar.ps1:32 caractere:1
++ git push origin main 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (To https://gith...mrx/inovare.git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   5a0730b..e67c472  main -> main
+e67c472 v5: tela de erro que ensina, log na tela, nexHEN->Modo Leve, sem creditos
+5a0730b v4: testar de novo nexhen.bin traduzido (pode ter sido azar do kernel exploit)
+c34fa75 v4: remover payload.bin extra e forcar cache novo (ficar identica a v3)
+=== 6) marcar v4 como estavel (criar tag) ===
+git : To https://github.com/Emersonjosielmrx/inovare.git
+No D:\logins-google\v5_publicar.ps1:37 caractere:1
++ git push origin v4-estavel 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (To https://gith...mrx/inovare.git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ * [new tag]         v4-estavel -> v4-estavel
+tags:
+v4-estavel

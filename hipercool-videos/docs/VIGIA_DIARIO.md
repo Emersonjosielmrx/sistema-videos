@@ -754,3 +754,15 @@ efazer_caps.log mostra histórico recente de processamento de capítulos. Nenhum
 - O que fiz (comandos e arquivos mexidos, com caminho do backup): Nenhum arquivo alterado (Modo Só Aviso). Executados apenas comandos de leitura e consulta de logs e processos.
 - CONSERTO PROPOSTO: nenhum
 - Estado: NADA A FAZER
+## 20261212_0215 — Ronda de rotina e verificação da fila automática (Modo Só Aviso)
+- Motivo: Ronda de rotina do vigia para verificar se a fila está andando de verdade, checar travamentos e relatar o estado da produção.
+- O que achei (com trecho de log): O arquivo  registra ciclos contínuos e regulares a cada 20 minutos (último às 02:06:24 com checagem de Shorts e métricas do YouTube Studio). Os processos rodam de forma estável.
+- CONSERTO PROPOSTO: Nenhum.
+- Estado: NADA A FAZER
+
+## 20261212_0215 — Ronda de rotina e verificação da fila automática (Modo Só Aviso)
+- Motivo: Ronda de rotina do vigia para verificar se a fila está andando de verdade, checar travamentos e relatar o estado da produção.
+- O que achei (com trecho de log): O arquivo `fila_postagem.log` registra ciclos contínuos e regulares a cada 20 minutos (último às 02:06:24 com checagem de Shorts e métricas do YouTube Studio). Os processos rodam de forma estável.
+- CONSERTO PROPOSTO: Nenhum.
+- Estado: NADA A FAZER
+

@@ -117,6 +117,33 @@ PERFIS = {
  "resumo": "1 frase com o que importa citando o vendedor" """,
         "grupo": lambda v: v.get("wifi"),
     },
+    "ps4": {
+        "url": "https://www.olx.com.br/games/consoles-de-video-game?q=ps4&opst=2&sp=1&pe={teto}",
+        "teto": 1000,
+        "o_que": "console PlayStation 4 (PS4 Fat, Slim ou Pro) inteiro",
+        "lixo": r"^\s*(controle|manete|jogo|jogos|cabo|fonte|hd\b|leitor|placa|carca[çc]a|cooler|volante|"
+                r"headset|fone|suporte|base|case|capa|dualshock|carregador|skin|adesivo)",
+        "triagem_extra": "Descarte PS3, PS5, PS2, Xbox, Switch, PS4 só em foto/caixa, jogos/controles/acessórios avulsos.",
+        "json": CONSOLE_JSON,
+        "contexto": "Para PS4 o que importa para destravar é a VERSÃO DO FIRMWARE (até 9.00 ou 11.00 destrava com "
+                    "GoldHEN). Anote exatamente a versão dita (ex.: 9.00, 11.00, 12.02) ou que aparece nas fotos.",
+        "grupo": lambda v: v.get("modelo") or "?",
+    },
+    "ps5b": {
+        "url": "https://www.olx.com.br/games/consoles-de-video-game?q=ps5&opst=2&sp=1&pe={teto}",
+        "teto": 1000,
+        "o_que": "console PlayStation 5 (PS5) inteiro",
+        "lixo": r"^\s*(controle|manete|jogo|jogos|cabo|fonte|ssd|leitor|placa|carca[çc]a|cooler|volante|"
+                r"headset|fone|pulse|suporte|base|dock|case|capa|dualsense|carregador|tampa|faceplate|skin|"
+                r"adesivo)",
+        "triagem_extra": "Descarte PS4, PS3, Xbox, Switch, PS5 só em foto/caixa, jogos/controles/acessórios avulsos, "
+                         "e anúncio 'sinal'/'reserva'/'a partir de' onde o preço não é o do console.",
+        "json": CONSOLE_JSON,
+        "contexto": "Para PS5 o que importa para destravar é a VERSÃO DO FIRMWARE: quanto mais baixa, melhor. "
+                    "Anote exatamente a versão dita ou que aparece nas fotos. Preço baixo demais pode ser golpe "
+                    "ou console com defeito: anote defeitos e preco_real.",
+        "grupo": lambda v: v.get("versao") or "?",
+    },
     "ps3": {
         "url": "https://www.olx.com.br/games/consoles-de-video-game?q=ps3&opst=2&sp=1&pe={teto}",
         "teto": 1000,

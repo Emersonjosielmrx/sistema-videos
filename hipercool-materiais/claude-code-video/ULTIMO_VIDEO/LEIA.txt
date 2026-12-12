@@ -1,9 +1,9 @@
-Último vídeo do Claude Code Video: MS Energy (msenergycap) — 11/12 04:31
-Título: Conta de luz alta no Pará? Use o sol a seu favor
-Arquivo original: D:\sistema\1-VIDEO\1-producao\anuncios\claude-code-video\saida\msenergycap\msenergycap_20261211_012057.mp4
+Último vídeo do Claude Code Video: MS Energy (msenergycap) — 12/12 03:22
+Título: Energia solar no Pará para casa, comércio e campo
+Arquivo original: D:\sistema\1-VIDEO\1-producao\anuncios\claude-code-video\saida\msenergycap\msenergycap_20261212_012047.mp4
 Nota dos verificadores (melhor versão): 8.25
-  rodada 1: 7.75 {'legibilidade': 7.0, 'movimento': 7.0, 'roteiro_marca': 10.0, 'diretor': 7.0}
-  rodada 2: 8.0 {'legibilidade': 8.0, 'movimento': 7.0, 'roteiro_marca': 10.0, 'diretor': 7.0}
-  rodada 3: 8.25 {'legibilidade': 10.0, 'movimento': 7.0, 'roteiro_marca': 9.0, 'diretor': 7.0}
+  rodada 1: 8.25 {'legibilidade': 9.0, 'movimento': 7.0, 'roteiro_marca': 10.0, 'diretor': 7.0}
+  rodada 2: 8.25 {'legibilidade': 9.0, 'movimento': 7.0, 'roteiro_marca': 10.0, 'diretor': 7.0}
+  rodada 3: 8.0 {'legibilidade': 8.0, 'movimento': 8.0, 'roteiro_marca': 9.0, 'diretor': 7.0}
 
 Quer opinar? Escreva em SUA_OPINIAO.txt (abaixo da linha). O próximo vídeo já usa a sua opinião como regra mais forte que a dos verificadores.

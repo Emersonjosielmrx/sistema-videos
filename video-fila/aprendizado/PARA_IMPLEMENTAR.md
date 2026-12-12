@@ -1,6 +1,6 @@
 # Aprendizado com os parceiros — PARA IMPLEMENTAR (refeito a cada rodada; não editar à mão)
 
-Atualizado 11/12/2026 12:36. Gerado por D:\video-fila\aprendizado.py.
+Atualizado 12/12/2026 01:16. Gerado por D:\video-fila\aprendizado.py.
 
 OBRIGATÓRIO (dona 01/11): ninguém implanta isto sozinho — o chat que for melhorar vídeo analisa estes itens
 ANTES de editar e marca cada um. Passo a passo: D:\video-fila\aprendizado\LEIA_ANTES_DE_MELHORAR.md
@@ -14,7 +14,7 @@ com backup) ou descartar com motivo. Depois:
 Candidato = o dono não respondeu em 24 h e a nota era >= 7: é sugestão, não ordem. Cuidado com o que já existe
 na produção, com humor/visual que derruba monetização e com marca do parceiro (não copiar marca).
 
-## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (1)
+## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (2)
 
 ### 1. [visual] Estilo visual Cyberpunk Edgerunners com iluminação de alto contraste neon (azul/magenta) e sobreposição de HUDs/interfaces digitais translúcidas sobre os personagens.
 - visto em 1 vídeo(s) · nota máx. 9 · modelos: gemini
@@ -22,6 +22,13 @@ na produção, com humor/visual que derruba monetização e com marca do parceir
 - por que é novo: Ainda não utilizamos paletas completas com estética de anime sci-fi cyberpunk combinadas com elementos de UI holográfica de rastreamento.
 - exemplos: https://www.youtube.com/watch?v=yioucDQDAXg seg 151.6 (trecho e78ea76f.mp4)
 - ids: e78ea76f
+
+### 2. [visual] Corte dinâmico combinando tom misterioso/fantástico com transição de cenários escuros e peculiares (ex: crianças mascaradas, esqueletos correndo).
+- visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
+- como aplicar: Usar em introduções de vídeos de mistério ou ficção científica para prender a atenção nos primeiros segundos com cortes secos em momentos de ação forte.
+- por que é novo: Foco estético em cenas de atmosfera sombria/cinematográfica com personagens mascarados que difere do nosso padrão atual de memes e vídeos genéricos.
+- exemplos: https://www.youtube.com/watch?v=i0G seg 73.3 (trecho 2e195ed2.mp4)
+- ids: 2e195ed2
 
 ## B. Candidatos (sem resposta em 24 h): 520 grupo(s), os 40 mais fortes
 

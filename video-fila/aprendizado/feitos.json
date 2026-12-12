@@ -4638,5 +4638,10 @@
   "em": "2026-12-11T12:36:42",
   "achados": 2,
   "erros": "claude-sonnet: HTTPError HTTP Error 503: Service Unavailable"
+ },
+ "i0G_8OjfTmw_Mysterious_Creatures_Rise_From_The_Water": {
+  "em": "2026-12-12T01:16:23",
+  "achados": 1,
+  "erros": "claude-sonnet: HTTPError HTTP Error 503: Service Unavailable"
  }
 }
