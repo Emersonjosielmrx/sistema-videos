@@ -1,0 +1,50 @@
+=== 1) baixar artefato ===
+
+FullName                              Length
+--------                              ------
+D:\ps4-dev\build-ptbr\nexHEN-PS4.elf 1804888
+D:\ps4-dev\build-ptbr\payload.bin    1717920
+
+
+=== 2) os textos traduzidos estao no binario? (pode estar comprimido) ===
+Instalador de Pacotes  False
+Configura              False
+Package Installer      False
+ELF Instalador de Pacotes  False
+ELF Package Installer      False
+=== 3) copiar para v4 ===
+
+Name            Length
+----            ------
+.nojekyll            0
+1150_1202.js    272018
+cache.html        1812
+Cache.manifest     141
+goldhen.bin     298776
+index.html        2583
+nexhen.bin     1720384
+payload.bin    1720384
+rpc_worker.js     5581
+style.css         3836
+worker.js        95475
+
+
+novo nexhen.bin: 1717920 bytes
+5812E01E31C54DD2D15F59187F7E4DFF4206B9C9214217304E4306F433A47A0C
+CACHE MANIFEST
+# Inovare v4 - 1797024635
+
+=== 4) commit e push ===
+warning: in the working copy of 'v4/Cache.manifest', LF will be replaced by CRLF the next time Git touches it
+[main b829bb6] v4: nexHEN compilado com menu em PT-BR
+ 2 files changed, 1 insertion(+), 1 deletion(-)
+git : To https://github.com/Emersonjosielmrx/inovare.git
+No D:\logins-google\nexhen_publicar.ps1:40 caractere:1
++ git push origin main 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (To https://gith...mrx/inovare.git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   db00116..b829bb6  main -> main
+b829bb6 v4: nexHEN compilado com menu em PT-BR
+db00116 v3: setar sessionStorage.payload_path antes do exploit (fix carregamento do payload no 14.02)

@@ -1368,3 +1368,13 @@ STATUS: OK
 - Causa provável: Esgotamento temporário das cotas e validações das contas livres/verificadas nas plataformas de geração para o lote atual de recaps longos.
 - CONSERTO PROPOSTO: Nenhum (Modo Só Aviso — aguardar a renovação natural das cotas e liberação das contas).
 - Estado: NADA A FAZER
+## 20261211_2155 — Atualização de modelos de texto descontinuados (agy/gemini-3.8-flash-high -> antigravity/gemini-3-flash)
+- Motivo / O que achei: Prompt do vigia relatou que o modelo agy/gemini-3.8-flash-high (em juri_longo.py e caixa_gemini.py) não existe mais no gateway OmniRoute.
+- Causa provável: Descontinuação do alias antigo no gateway de IA, gerando falhas em scripts auxiliares.
+- CONSERTO PROPOSTO / O que fez: Substituição de todas as referências ao modelo descontinuado agy/gemini-3.8-flash-high por antigravity/gemini-3-flash em D:\recapd-ambientes\producao\colab\juri_longo.py e D:\recapd-ambientes\producao\colab\caixa_gemini.py. Backup criado em D:\video-fila\vigia_backups\20261211_2155\.
+- Estado: RESOLVIDO
+## 20261211_2315 — recap longo: 25 de 25 GPUs sem conta (contas verificadas: 0 de 90)
+- Motivo / O que achei (trecho de log): anime_health_monitor.log / anime_ocioso.log indicam que o recap longo está pausado porque todas as 25 GPUs estão sem conta livre ou verificada, com 0 de 90 contas verificadas disponíveis.
+- Causa provável: Esgotamento temporário das cotas, banimentos ou necessidade de revalidação das contas livres nas plataformas de geração para os recaps longos.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso — aguardar a renovação natural das cotas e liberação das contas).
+- Estado: NADA A FAZER

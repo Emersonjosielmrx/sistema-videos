@@ -1,14 +1,14 @@
-# Teste gradual de formatos e vozes — 11/12 17:35
+# Teste gradual de formatos e vozes — 11/12 23:35
 
 Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: recapd `bin\anime_testes.py`, config `config\testes_voz.json` (ligado=True, 15% dos Shorts com clone + 15% pros promovidos).
 
-**Controle (solo):** 1109.0 de 2274 Shorts medidos passaram da mediana do canal (taxa 0.49). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
+**Controle (solo):** 1121.5 de 2308 Shorts medidos passaram da mediana do canal (taxa 0.49). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
 
 | Item | Estado | Produzidos | Refeitos solo | Segurados | Postados | Medidos 48 h | Vitórias | Taxa | Views (mediana) | Continuaram (mediana) | Áudio ok/ruim | Falhas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| voz:cintilante_she_ra_flavia_saddy | testando | 60 | 0 | 0 | 51 | 36 | 23.0/44 | 0.52 | 9 | 49% (9) | 59/0 | 0 |
+| voz:cintilante_she_ra_flavia_saddy | testando | 60 | 0 | 0 | 52 | 36 | 23.0/44 | 0.52 | 9 | 49% (9) | 59/0 | 0 |
 | voz:moana | testando | 13 | 0 | 0 | 8 | 7 | 21.0/38 | 0.55 | 278 | 61% (4) | 13/0 | 0 |
-| voz:chapolin_colorado | testando | 9 | 0 | 0 | 7 | 7 | 14.5/31 | 0.47 | 3 | 53% (2) | 9/0 | 0 |
+| voz:chapolin_colorado | testando | 9 | 0 | 0 | 7 | 7 | 14.5/32 | 0.46 | 3 | 53% (2) | 9/0 | 0 |
 | voz:chamber_valorant | promovido | 2 | 0 | 0 | 1 | 1 | 10.0/15 | 0.65 | 1091 | 36% (1) | 2/0 | 0 |
 | formato:chaves_chiquinha | testando | 24 | 0 | 0 | 15 | 10 | 5.5/13 | 0.43 | 53 | 47% (5) | 22/0 | 0 |
 | formato:joao_chico | testando | 7 | 0 | 0 | 4 | 4 | 3.5/7 | 0.50 | 13 | - | 4/0 | 0 |
@@ -34,7 +34,7 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | formato:chaves_quico | testando | 7 | 0 | 0 | 2 | 2 | 2.0/2 | 0.75 | 1145 | 47% (1) | 3/0 | 0 |
 | formato:transmissao | testando | 1 | 0 | 0 | 1 | 1 | 0.0/2 | 0.25 | 3 | - | 1/0 | 0 |
 | voz:cassidy_overwatch | testando | 3 | 0 | 0 | 3 | 2 | 1.0/2 | 0.50 | 10 | - | 3/0 | 0 |
-| voz:jett_valorant | testando | 2 | 0 | 0 | 2 | 2 | 1.0/2 | 0.50 | 1317 | 58% (1) | 2/0 | 0 |
+| voz:jett_valorant | testando | 2 | 0 | 0 | 2 | 2 | 1.0/2 | 0.50 | 1317 | 56% (1) | 2/0 | 0 |
 | voz:joao_grilo | testando | 4 | 0 | 0 | 4 | 3 | 2.0/2 | 0.75 | 1796 | 47% (3) | 4/0 | 0 |
 | voz:kratos_god_of_war_2018 | testando | 2 | 0 | 0 | 2 | 1 | 1.5/2 | 0.62 | 1537 | 53% (1) | 2/0 | 0 |
 | voz:magneto_santa_cruz | testando | 0 | 0 | 0 | 0 | 0 | 0.5/2 | 0.38 | - | - | 0/0 | 0 |

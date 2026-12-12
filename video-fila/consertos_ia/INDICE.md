@@ -2361,3 +2361,6 @@
 - 2026-12-11 08:42 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] asus: !! RAM LIVRE ABAIXO DE 500 MB (448 MB) EVIDÊNCIA: Achado pela RONDA → [20261211_083114_bde3.md](20261211_083114_bde3.md)
 - 2026-12-11 08:43 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] asus: !! TEMPERATURA ACIMA DE 90 C (91 C) EVIDÊNCIA: Achado pela RONDA GE → [20261211_083114_2611.md](20261211_083114_2611.md)
 - 2026-12-11 16:32 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] PRODUCAO DE VIDEO: !! empresas parado ha 12 h (limite 12 h) EVIDÊNCIA: Ac → [20261211_163113_2e74.md](20261211_163113_2e74.md)
+- 2026-12-11 21:32 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): Claud → [20261211_213112_9dd1.md](20261211_213112_9dd1.md)
+- 2026-12-11 22:02 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): Facebook Invento React: 0 Reels hoje EVIDÊNCIA: logs\facebook_paginas.json sem po → [20261211_220106_149e.md](20261211_220106_149e.md)
+- 2026-12-11 22:32 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: RelatorioAvulso EVIDÊNCIA: Ach → [20261211_223126_d1fb.md](20261211_223126_d1fb.md)

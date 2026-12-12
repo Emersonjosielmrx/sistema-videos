@@ -1,0 +1,69 @@
+=== 1) guardar o nexhen.bin traduzido ===
+guardado: 1717920 bytes
+=== 2) copiar TUDO da v3 para a v4 ===
+  <- .nojekyll
+  <- 1150_1202.js
+  <- 1400_1402.js
+  <- cache.html
+  <- Cache.manifest
+  <- goldhen.bin
+  <- index.html
+  <- nexhen.bin
+  <- rpc_worker.js
+  <- style.css
+  <- worker.js
+=== 3) por de volta o nexhen.bin traduzido ===
+=== 4) manifest da v4 com data nova ===
+=== 5) o index.html da v4 aceita 14.02 e tem o payload_path? ===
+aceita 14.0x : True
+payload_path : True
+1400_1402    : True
+=== 6) arquivos finais da v4 ===
+
+Name            Length
+----            ------
+.nojekyll            0
+1150_1202.js    272018
+1400_1402.js    229121
+cache.html        1812
+Cache.manifest     154
+goldhen.bin     298776
+index.html        4002
+nexhen.bin     1717920
+payload.bin    1717920
+rpc_worker.js     5581
+style.css         3836
+worker.js        95475
+
+
+CACHE MANIFEST
+# Inovare v4 - 1797033901
+
+CACHE:
+index.html
+style.css
+1150_1202.js
+1400_1402.js
+worker.js
+rpc_worker.js
+goldhen.bin
+nexhen.bin
+
+NETWORK:
+*
+=== 7) publicar ===
+warning: in the working copy of 'v4/Cache.manifest', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'v4/index.html', LF will be replaced by CRLF the next time Git touches it
+[main fc583e0] v4: usar a pagina da v3 (aceita 14.02) mantendo o nexhen.bin em PT-BR
+ 4 files changed, 6568 insertions(+), 30 deletions(-)
+ create mode 100644 v4/1400_1402.js
+git : To https://github.com/Emersonjosielmrx/inovare.git
+No D:\logins-google\v4_fix.ps1:36 caractere:1
++ git push origin main 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (To https://gith...mrx/inovare.git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   b829bb6..fc583e0  main -> main
+fc583e0 v4: usar a pagina da v3 (aceita 14.02) mantendo o nexhen.bin em PT-BR
+b829bb6 v4: nexHEN compilado com menu em PT-BR

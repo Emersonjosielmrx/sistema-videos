@@ -1,0 +1,17 @@
+gh : 
+No D:\logins-google\gh_refresh.ps1:2 caractere:6
++ "" | gh auth refresh -h github.com -s workflow 2>&1
++      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+! One-time code (E633-8357) copied to clipboard
+Open this URL to continue in your web browser: https://github.com/login/device
+context deadline exceeded
+=== FIM refresh ===
+github.com
+  ✓ Logged in to github.com account Emersonjosielmrx (keyring)
+  - Active account: true
+  - Git operations protocol: https
+  - Token: gho_************************************
+  - Token scopes: 'gist', 'read:org', 'repo'

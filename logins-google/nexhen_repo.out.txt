@@ -1,0 +1,66 @@
+=== git status ===
+origin	https://github.com/ItsJokerZz/nexHEN.git (fetch)
+origin	https://github.com/ItsJokerZz/nexHEN.git (push)
+main
+=== workflow so PS4 ===
+Exce�ao ao chamar "ReadAllText" com "1" argumento(s): "Nao foi poss�vel localizar uma parte do caminho 
+'C:\Windows\system32\.github\workflows\build.yml'."
+No D:\logins-google\nexhen_repo.ps1:10 caractere:1
++ $t = [IO.File]::ReadAllText($wf)
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
+    + FullyQualifiedErrorId : DirectoryNotFoundException
+ 
+Nao � poss�vel chamar um m�todo em uma expressao de valor nulo.
+No D:\logins-google\nexhen_repo.ps1:12 caractere:1
++ $t = $t.Replace("`r`n", "`n")
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (:) [], RuntimeException
+    + FullyQualifiedErrorId : InvokeMethodOnNull
+ 
+Nao � poss�vel chamar um m�todo em uma expressao de valor nulo.
+No D:\logins-google\nexhen_repo.ps1:13 caractere:5
++ if ($t.Contains($ps5)) { $t = $t.Replace($ps5, ''); "ps5 removido" }  ...
++     ~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (:) [], RuntimeException
+    + FullyQualifiedErrorId : InvokeMethodOnNull
+ 
+Nao � poss�vel chamar um m�todo em uma expressao de valor nulo.
+No D:\logins-google\nexhen_repo.ps1:14 caractere:1
++ $t = $t.Replace("on:`n  push:", "on:`n  workflow_dispatch:`n  push:")
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (:) [], RuntimeException
+    + FullyQualifiedErrorId : InvokeMethodOnNull
+ 
+Exce�ao ao chamar "WriteAllText" com "3" argumento(s): "Nao foi poss�vel localizar uma parte do caminho 
+'C:\Windows\system32\.github\workflows\build.yml'."
+No D:\logins-google\nexhen_repo.ps1:15 caractere:1
++ [IO.File]::WriteAllText($wf, $t, (New-Object Text.UTF8Encoding $false ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
+    + FullyQualifiedErrorId : DirectoryNotFoundException
+ 
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+=== criar repo privado e push ===
+gh : GraphQL: Could not resolve to a Repository with the name 'Emersonjosielmrx/nexhen-ptbr'. (repository)
+No D:\logins-google\nexhen_repo.ps1:20 caractere:1
++ gh repo view Emersonjosielmrx/nexhen-ptbr 2>&1 | Select-Object -First ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (GraphQL: Could ...'. (repository):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+https://github.com/Emersonjosielmrx/nexhen-ptbr
+git : To https://github.com/Emersonjosielmrx/nexhen-ptbr.git
+No D:\logins-google\nexhen_repo.ps1:26 caractere:1
++ git push meu "${br}:main" 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (To https://gith...nexhen-ptbr.git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ ! [remote rejected] main -> main (refusing to allow an OAuth App to create or update workflow 
+`.github/workflows/build.yml` without `workflow` scope)
+error: failed to push some refs to 'https://github.com/Emersonjosielmrx/nexhen-ptbr.git'
+=== runs ===

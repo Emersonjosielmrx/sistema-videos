@@ -1,12 +1,12 @@
-"""juri_longo.py — júri Gemini + movimento medido no recap LONGO, POR AMOSTRA (dona 26/10: "adicione estrategicamente
-em trechos; o vídeo longo inteiro na IA seria muito consumo de tokens e demora").
+﻿"""juri_longo.py â€” jÃºri Gemini + movimento medido no recap LONGO, POR AMOSTRA (dona 26/10: "adicione estrategicamente
+em trechos; o vÃ­deo longo inteiro na IA seria muito consumo de tokens e demora").
 
-Peças copiadas do sistema Claude Code Video (D:\\claude-code-video; não entra no sys.path):
+PeÃ§as copiadas do sistema Claude Code Video (D:\\claude-code-video; nÃ£o entra no sys.path):
   executar/chamar/chamar_json      # veio de claude-code-video/motor.py v1.1
   quadros_e_movimento, VERIFICADORES_ENTRETENIMENTO, verificar_generico   # veio de claude-code-video/gerar.py v1.1
-Adaptado ao deitado (16:9) e ao longo: 1 trecho na abertura, 1 por capítulo (até 8) e o final. Movimento medido
-em todo trecho (sem IA, < 4% = parado). 4 verificadores em paralelo (agy/gemini-3.8-flash-high, reserva tiered).
-Saída: <pasta>/juri.json + 1 linha em D:\\video-fila\\linhas\\LONGOS\\evolucao.jsonl.
+Adaptado ao deitado (16:9) e ao longo: 1 trecho na abertura, 1 por capÃ­tulo (atÃ© 8) e o final. Movimento medido
+em todo trecho (sem IA, < 4% = parado). 4 verificadores em paralelo (antigravity/gemini-3-flash, reserva tiered).
+SaÃ­da: <pasta>/juri.json + 1 linha em D:\\video-fila\\linhas\\LONGOS\\evolucao.jsonl.
 
     python juri_longo.py <video.mp4> [--ficha <pasta na_nuvem>] [--so-movimento]
 """
@@ -28,10 +28,10 @@ if sys.platform == "win32":  # rclone/ffmpeg/claude filhos sem janela (dona 26/1
             break
 
 AQUI = Path(__file__).resolve().parent
-CCV_CONFIG = Path(r"D:\claude-code-video\config.json")  # só lê gateway/chave
+CCV_CONFIG = Path(r"D:\claude-code-video\config.json")  # sÃ³ lÃª gateway/chave
 EVOLUCAO = Path(r"D:\video-fila\linhas\LONGOS\evolucao.jsonl")
 CONSUMO = AQUI / "juri_consumo.jsonl"
-MODELO = "agy/gemini-3.8-flash-high"
+MODELO = "antigravity/gemini-3-flash"
 MODELO_RESERVA = "antigravity/gemini-3.8-flash-tiered"
 MOV_MIN = 4
 EXT = Path.home() / ".vscode" / "extensions"
@@ -41,9 +41,9 @@ class MotorErro(Exception):
     pass
 
 
-# ── veio de claude-code-video/motor.py v1.1 ──────────────────────────────────────────────────────────────────────
+# â”€â”€ veio de claude-code-video/motor.py v1.1 â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 def executar(cmd, cwd, timeout, env=None, entrada=None):
-    """Saída em ARQUIVO e morte da ÁRVORE de processos no tempo limite (26/10: 2h20 parado com capture_output)."""
+    """SaÃ­da em ARQUIVO e morte da ÃRVORE de processos no tempo limite (26/10: 2h20 parado com capture_output)."""
     import psutil
     with tempfile.TemporaryFile() as out:
         p = subprocess.Popen(cmd, cwd=str(cwd), env=env, stdin=subprocess.PIPE if entrada is not None else None,
@@ -68,7 +68,7 @@ def _exe():
     achados = sorted(EXT.glob("anthropic.claude-code-*/resources/native-binary/claude.exe"),
                      key=lambda p: p.stat().st_mtime, reverse=True)
     if not achados:
-        raise MotorErro("claude.exe não encontrado")
+        raise MotorErro("claude.exe nÃ£o encontrado")
     return str(achados[0])
 
 
@@ -100,33 +100,33 @@ def chamar(prompt, pasta, etapa, timeout=900, max_turnos=30, modelo=MODELO):
 def chamar_json(prompt, pasta, etapa, **kw):
     txt = ""
     for tentativa in range(2):
-        txt = chamar(prompt if not tentativa else prompt + "\n\nIMPORTANTE: responda SÓ o JSON válido.", pasta, etapa, **kw)
+        txt = chamar(prompt if not tentativa else prompt + "\n\nIMPORTANTE: responda SÃ“ o JSON vÃ¡lido.", pasta, etapa, **kw)
         m = re.search(r"\{.*\}", txt, re.S)
         if m:
             try:
                 return json.loads(m.group(0))
             except ValueError:
                 pass
-    raise MotorErro(f"JSON inválido: {txt[:200]}")
+    raise MotorErro(f"JSON invÃ¡lido: {txt[:200]}")
 
 
-# ── veio de claude-code-video/gerar.py v1.1 (adaptado ao deitado) ─────────────────────────────────────────────────
+# â”€â”€ veio de claude-code-video/gerar.py v1.1 (adaptado ao deitado) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 VERIFICADORES_ENTRETENIMENTO = {
-    "legibilidade": """LEGIBILIDADE E ENQUADRAMENTO (vídeo DEITADO 16:9). Procure: texto/legenda cortado ou saindo da
-tela; letra pequena demais para ler no celular; pouco contraste; legenda/tarja/elemento cobrindo rosto ou balão
-importante; legenda quebrando palavra; legenda queimada da fonte aparecendo junto com a nossa; borrão fixo sem motivo.
-PRECISÃO: antes de dizer que palavras "grudaram", amplie o quadro e diga se o espaço está AUSENTE ou só ESTREITO.""",
-    "movimento": """RITMO E MOVIMENTO. Procure: imagem/painel parado com a narração andando (veja o MOVIMENTO MEDIDO);
-cena que dura demais para o que conta; corte seco sem intenção; zoom/pan que não segue o foco da ação; troca de
-cena que não bate com a mudança da narração; final parado ou cortado no meio da frase.""",
-    "historia": """HISTÓRIA E SINCRONIA. Procure: imagem que não mostra o que a narração diz NAQUELE momento
+    "legibilidade": """LEGIBILIDADE E ENQUADRAMENTO (vÃ­deo DEITADO 16:9). Procure: texto/legenda cortado ou saindo da
+tela; letra pequena demais para ler no celular; pouco contraste; legenda/tarja/elemento cobrindo rosto ou balÃ£o
+importante; legenda quebrando palavra; legenda queimada da fonte aparecendo junto com a nossa; borrÃ£o fixo sem motivo.
+PRECISÃƒO: antes de dizer que palavras "grudaram", amplie o quadro e diga se o espaÃ§o estÃ¡ AUSENTE ou sÃ³ ESTREITO.""",
+    "movimento": """RITMO E MOVIMENTO. Procure: imagem/painel parado com a narraÃ§Ã£o andando (veja o MOVIMENTO MEDIDO);
+cena que dura demais para o que conta; corte seco sem intenÃ§Ã£o; zoom/pan que nÃ£o segue o foco da aÃ§Ã£o; troca de
+cena que nÃ£o bate com a mudanÃ§a da narraÃ§Ã£o; final parado ou cortado no meio da frase.""",
+    "historia": """HISTÃ“RIA E SINCRONIA. Procure: imagem que nÃ£o mostra o que a narraÃ§Ã£o diz NAQUELE momento
 (personagem errado, cena de outro momento); legenda diferente da fala; nome de personagem trocado; erro de
-português; gancho que só entende quem já conhece a obra; spoiler do final logo no começo sem intenção; marca d'água
-de site/scan ou legenda queimada da fonte visível.""",
-    "retencao": """DIRETOR DE RETENÇÃO (YouTube, vídeo longo). O gancho dos primeiros segundos faz a pessoa ficar?
-Há um motivo para continuar assistindo a cada trecho (pergunta aberta, virada, revelação)? A tarja de capítulo, o
-CTA e o nome do narrador (quando há revezamento) ajudam ou atrapalham? Há sangue/gore em excesso (risco de
-desmonetização)? Aparece a mascote/CTA no meio? Diga as 3 mudanças de MAIOR impacto na retenção (concretas: o quê,
+portuguÃªs; gancho que sÃ³ entende quem jÃ¡ conhece a obra; spoiler do final logo no comeÃ§o sem intenÃ§Ã£o; marca d'Ã¡gua
+de site/scan ou legenda queimada da fonte visÃ­vel.""",
+    "retencao": """DIRETOR DE RETENÃ‡ÃƒO (YouTube, vÃ­deo longo). O gancho dos primeiros segundos faz a pessoa ficar?
+HÃ¡ um motivo para continuar assistindo a cada trecho (pergunta aberta, virada, revelaÃ§Ã£o)? A tarja de capÃ­tulo, o
+CTA e o nome do narrador (quando hÃ¡ revezamento) ajudam ou atrapalham? HÃ¡ sangue/gore em excesso (risco de
+desmonetizaÃ§Ã£o)? Aparece a mascote/CTA no meio? Diga as 3 mudanÃ§as de MAIOR impacto na retenÃ§Ã£o (concretas: o quÃª,
 em qual trecho, como).""",
 }
 
@@ -136,7 +136,7 @@ def _ff(args):
 
 
 def quadros_e_movimento(mp4, pasta, cenas):
-    """3 quadros por cena (20/50/80%) + folha.jpg; devolve (itens para o júri, % de movimento por cena)."""
+    """3 quadros por cena (20/50/80%) + folha.jpg; devolve (itens para o jÃºri, % de movimento por cena)."""
     from PIL import Image, ImageChops, ImageStat
     pasta.mkdir(parents=True, exist_ok=True)
     itens, ims, mov, pcts = [], [], [], []
@@ -146,12 +146,12 @@ def quadros_e_movimento(mp4, pasta, cenas):
             nome = f"q{len(itens) + 1:02d}.jpg"
             _ff(["-ss", f"{seg}", "-i", str(mp4), "-frames:v", "1", "-vf", "scale='min(960,iw)':-2", "-q:v", "3",
                  str(pasta / nome)])
-            itens.append(f"{nome}: trecho {c['n']} ({c.get('rotulo', '')}), {seg}s, fala/capítulo: \"{c.get('fala', '')}\"")
+            itens.append(f"{nome}: trecho {c['n']} ({c.get('rotulo', '')}), {seg}s, fala/capÃ­tulo: \"{c.get('fala', '')}\"")
             im = Image.open(pasta / nome).convert("RGB")
             ims.append(im.resize((480, round(480 * im.height / im.width))))
         dif = sum(ImageStat.Stat(ImageChops.difference(ims[-3].convert("L"), ims[-1].convert("L"))).mean) / 2.55
         pcts.append(round(dif, 1))
-        mov.append(f"trecho {c['n']}: mudança de imagem entre 20% e 80% = {dif:.1f}%"
+        mov.append(f"trecho {c['n']}: mudanÃ§a de imagem entre 20% e 80% = {dif:.1f}%"
                    + (" -> PARADA (medido)" if dif < MOV_MIN else ""))
     itens.append(f"MOVIMENTO MEDIDO POR TRECHO (abaixo de {MOV_MIN}% = parado):\n" + "\n".join(mov))
     w, h = ims[0].size
@@ -163,17 +163,17 @@ def quadros_e_movimento(mp4, pasta, cenas):
 
 
 def verificar_generico(pasta, itens, foco, texto_foco, descricao, regras_extra="", modelos=None):
-    prompt = f"""Você é um VERIFICADOR exigente de {descricao}. Seu foco único: {texto_foco}
+    prompt = f"""VocÃª Ã© um VERIFICADOR exigente de {descricao}. Seu foco Ãºnico: {texto_foco}
 
-Use Read para OLHAR folha.jpg (visão geral, cada linha = um trecho) e depois abra os quadros que precisar em tamanho
+Use Read para OLHAR folha.jpg (visÃ£o geral, cada linha = um trecho) e depois abra os quadros que precisar em tamanho
 maior. Quadros:
 {chr(10).join(itens)}
 {regras_extra}
 
-Pense com calma e a fundo antes de responder. Seja duro: nota 10 = nível profissional top, sem nenhum defeito do
-seu foco. Aponte só problemas reais que você VIU, com o quadro.
-Responda SÓ JSON: {{"nota": 0-10, "problemas": [{{"quadro": "q03.jpg", "cena": 1, "gravidade": "grave|media|leve",
-"problema": "...", "como_corrigir": "instrução concreta"}}], "elogios": ["o que está bom e deve ficar"]}}"""
+Pense com calma e a fundo antes de responder. Seja duro: nota 10 = nÃ­vel profissional top, sem nenhum defeito do
+seu foco. Aponte sÃ³ problemas reais que vocÃª VIU, com o quadro.
+Responda SÃ“ JSON: {{"nota": 0-10, "problemas": [{{"quadro": "q03.jpg", "cena": 1, "gravidade": "grave|media|leve",
+"problema": "...", "como_corrigir": "instruÃ§Ã£o concreta"}}], "elogios": ["o que estÃ¡ bom e deve ficar"]}}"""
     for m, turnos in (modelos or ((MODELO, 30), (MODELO_RESERVA, 40))):
         try:
             r = chamar_json(prompt, pasta, f"verificar_{foco}", max_turnos=turnos, modelo=m)
@@ -184,7 +184,7 @@ Responda SÓ JSON: {{"nota": 0-10, "problemas": [{{"quadro": "q03.jpg", "cena": 
     return None
 
 
-# ── amostra do longo ──────────────────────────────────────────────────────────────────────────────────────────────
+# â”€â”€ amostra do longo â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 def _dur(mp4):
     r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(mp4)],
                        capture_output=True, text=True)
@@ -192,25 +192,25 @@ def _dur(mp4):
 
 
 def amostra(mp4, ficha=None, max_caps=8, janela=15.0):
-    """Trechos: abertura (0–8 s), 1 por capítulo (30 s depois do começo dele) e o final (últimos 12 s)."""
+    """Trechos: abertura (0â€“8 s), 1 por capÃ­tulo (30 s depois do comeÃ§o dele) e o final (Ãºltimos 12 s)."""
     dur = _dur(mp4)
     caps = []
     if ficha and (Path(ficha) / "capitulos.json").exists():
         caps = json.loads((Path(ficha) / "capitulos.json").read_text(encoding="utf-8"))
-    if len(caps) < 2:  # sem capítulos: divide em 6 partes iguais
+    if len(caps) < 2:  # sem capÃ­tulos: divide em 6 partes iguais
         caps = [[dur * i / 7, f"parte {i}"] for i in range(1, 7)]
     passo = max(1, -(-len(caps) // max_caps))
     cenas = [{"n": 1, "ini": 0.5, "fim": 8.0, "rotulo": "abertura", "fala": "gancho de abertura"}]
     for t, titulo in caps[::passo][:max_caps]:
         ini = min(float(t) + 30, dur - janela - 15)
         if ini > cenas[-1]["fim"]:
-            cenas.append({"n": len(cenas) + 1, "ini": ini, "fim": ini + janela, "rotulo": "capítulo", "fala": titulo})
-    cenas.append({"n": len(cenas) + 1, "ini": dur - 12, "fim": dur - 0.5, "rotulo": "final", "fala": "fim do vídeo"})
+            cenas.append({"n": len(cenas) + 1, "ini": ini, "fim": ini + janela, "rotulo": "capÃ­tulo", "fala": titulo})
+    cenas.append({"n": len(cenas) + 1, "ini": dur - 12, "fim": dur - 0.5, "rotulo": "final", "fala": "fim do vÃ­deo"})
     return cenas, dur
 
 
 def julgar(mp4, ficha=None, so_movimento=False, modelos=None):
-    """modelos = [(id, max_turnos), ...] em ordem (melhorador_longo passa o Argon primeiro); padrão = 3.8 high + reserva."""
+    """modelos = [(id, max_turnos), ...] em ordem (melhorador_longo passa o Argon primeiro); padrÃ£o = 3.8 high + reserva."""
     mp4 = Path(mp4)
     pasta = Path(tempfile.mkdtemp(prefix="juri_longo_", dir=str(AQUI)))
     cenas, dur = amostra(mp4, ficha)
@@ -221,9 +221,9 @@ def julgar(mp4, ficha=None, so_movimento=False, modelos=None):
         render = {}
         if ficha and (Path(ficha) / "render.json").exists():
             render = json.loads((Path(ficha) / "render.json").read_text(encoding="utf-8"))
-        extra = (f"Contexto: recap LONGO de manhwa em português ({dur / 60:.0f} min), narrado com voz clonada"
+        extra = (f"Contexto: recap LONGO de manhwa em portuguÃªs ({dur / 60:.0f} min), narrado com voz clonada"
                  + (f"; revezamento de narradores: {render.get('vozes_lista')}" if render.get("vozes_lista") else "")
-                 + ". Os quadros são uma AMOSTRA (abertura, 1 trecho por capítulo e o final), não o vídeo inteiro.")
+                 + ". Os quadros sÃ£o uma AMOSTRA (abertura, 1 trecho por capÃ­tulo e o final), nÃ£o o vÃ­deo inteiro.")
         with ThreadPoolExecutor(4) as ex:
             votos = list(ex.map(lambda kv: verificar_generico(pasta, itens, kv[0], kv[1],
                                                               "um recap LONGO de manhwa no YouTube (16:9)", extra,
@@ -252,3 +252,4 @@ if __name__ == "__main__":
                      ensure_ascii=False))
     for v in r.get("juri", []):
         print(f"- {v['foco']}: {v['nota']}  " + " | ".join(p.get("problema", "")[:90] for p in v["problemas"][:3]))
+

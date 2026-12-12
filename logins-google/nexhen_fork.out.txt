@@ -1,0 +1,75 @@
+=== 1) fork ===
+https://github.com/Emersonjosielmrx/nexHEN
+{"defaultBranchRef":{"name":"main"},"isFork":true,"name":"nexHEN"}
+=== 2) liberar Actions no fork ===
+gh : could not find any workflows named Build
+No D:\logins-google\nexhen_fork.ps1:11 caractere:1
++ gh workflow enable Build -R Emersonjosielmrx/nexHEN 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (could not find any workflows named Build:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Build	active	450539780
+=== 3) ramo original e ramo ptbr ===
+git : Switched to a new branch 'ptbr'
+No D:\logins-google\nexhen_fork.ps1:19 caractere:1
++ git checkout -B ptbr 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Switched to a new branch 'ptbr':String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ M source/shellui/features/source/clock.cpp
+ M source/shellui/features/source/remote_play.cpp
+ M source/shellui/mono/headers/defs.h
+ M source/shellui/source/guard.cpp
+ M source/shellui/source/main.cpp
+ M source/shellui/toolbox/headers/toolbox_internal.h
+ M source/shellui/toolbox/source/about.cpp
+ M source/shellui/toolbox/source/cheats.cpp
+ M source/shellui/toolbox/source/debug_settings.cpp
+ M source/shellui/toolbox/source/hints.cpp
+ M source/shellui/toolbox/source/menu.cpp
+ M source/shellui/toolbox/source/packages.cpp
+ M source/shellui/toolbox/source/page_detours.cpp
+ M source/shellui/toolbox/source/pages.cpp
+ M source/shellui/toolbox/source/payloads.cpp
+ M source/shellui/toolbox/source/plugins.cpp
+ M source/shellui/toolbox/source/qr.cpp
+ M source/shellui/toolbox/source/row_detours.cpp
+ M source/shellui/toolbox/source/settings.cpp
+[ptbr 12fc9a0] Menu e avisos do shellui traduzidos para PT-BR
+ 19 files changed, 308 insertions(+), 308 deletions(-)
+git : remote: 
+No D:\logins-google\nexhen_fork.ps1:24 caractere:1
++ git push fork main:refs/heads/original 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (remote: :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+remote: Create a pull request for 'original' on GitHub by visiting:        
+remote:      https://github.com/Emersonjosielmrx/nexHEN/pull/new/original        
+remote: 
+To https://github.com/Emersonjosielmrx/nexHEN.git
+ * [new branch]      main -> original
+git : remote: 
+No D:\logins-google\nexhen_fork.ps1:25 caractere:1
++ git push -f fork ptbr:refs/heads/ptbr 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (remote: :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+remote: Create a pull request for 'ptbr' on GitHub by visiting:        
+remote:      https://github.com/Emersonjosielmrx/nexHEN/pull/new/ptbr        
+remote: 
+To https://github.com/Emersonjosielmrx/nexHEN.git
+ * [new branch]      ptbr -> ptbr
+git : Switched to branch 'main'
+No D:\logins-google\nexhen_fork.ps1:26 caractere:1
++ git checkout main 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Switched to branch 'main':String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Your branch is up to date with 'origin/main'.
+=== 4) runs ===
+in_progress		Menu e avisos do shellui traduzidos para PT-BR	Build	ptbr	push	48905593460	18s	2026-12-12T00:25:12Z
