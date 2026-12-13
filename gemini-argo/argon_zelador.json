@@ -1,19 +1,19 @@
 {
  "contas": 29,
- "prontas": 2,
- "cookies_mortos": 27,
- "sem_cota": 2,
+ "prontas": 1,
+ "cookies_mortos": 28,
+ "sem_cota": 3,
  "bloqueadas": 0,
- "aguardando_oi": 12,
+ "aguardando_oi": 13,
  "proxima_volta": "2026-12-14T21:16",
  "ultimas_voltas": [
   [
-   "2026-12-13T07:46",
-   "inovaremanhwaversethai"
+   "2026-12-13T11:20",
+   "inovaremanhwaverseing"
   ],
   [
-   "2026-12-13T07:01",
-   "inovaremanhwaverseing"
+   "2026-12-13T07:46",
+   "inovaremanhwaversethai"
   ],
   [
    "2026-12-13T04:21",
@@ -40,8 +40,8 @@
    "emersongencshin"
   ]
  ],
- "em": "2026-12-13T08:01:16",
- "duracao_s": 196,
+ "em": "2026-12-13T12:01:24",
+ "duracao_s": 203,
  "conferidas": 0,
  "mortas_vistas": [
   "emersonjosiel2029",
@@ -49,6 +49,7 @@
   "comoseriasecomia",
   "emersonjosiel2033",
   "inovaremanhwaverseesp",
+  "inovaremanhwaversethai",
   "solarmundo195",
   "inovaremanhwabr",
   "aulacomia",

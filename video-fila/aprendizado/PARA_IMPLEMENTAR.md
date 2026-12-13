@@ -1,6 +1,6 @@
 # Aprendizado com os parceiros — PARA IMPLEMENTAR (refeito a cada rodada; não editar à mão)
 
-Atualizado 13/12/2026 07:17. Gerado por D:\video-fila\aprendizado.py.
+Atualizado 13/12/2026 11:17. Gerado por D:\video-fila\aprendizado.py.
 
 OBRIGATÓRIO (dona 01/11): ninguém implanta isto sozinho — o chat que for melhorar vídeo analisa estes itens
 ANTES de editar e marca cada um. Passo a passo: D:\video-fila\aprendizado\LEIA_ANTES_DE_MELHORAR.md
@@ -14,7 +14,7 @@ com backup) ou descartar com motivo. Depois:
 Candidato = o dono não respondeu em 24 h e a nota era >= 7: é sugestão, não ordem. Cuidado com o que já existe
 na produção, com humor/visual que derruba monetização e com marca do parceiro (não copiar marca).
 
-## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (4)
+## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (9)
 
 ### 1. [visual] Estilo visual Cyberpunk Edgerunners com iluminação de alto contraste neon (azul/magenta) e sobreposição de HUDs/interfaces digitais translúcidas sobre os personagens.
 - visto em 1 vídeo(s) · nota máx. 9 · modelos: gemini
@@ -43,6 +43,41 @@ na produção, com humor/visual que derruba monetização e com marca do parceir
 - por que é novo: Pouco exploramos ângulos de câmera puramente verticais (top-down) dramáticos para estabelecer cenários complexos.
 - exemplos: https://www.youtube.com/watch?v=rQH0g3U4mjc seg 83.7 (trecho 120dfee9.mp4)
 - ids: 120dfee9
+
+### 5. [visual] Uso de números gigantes com fundo de cor vibrante e chanfrado estilo countdown estilo anime
+- visto em 1 vídeo(s) · nota máx. 7 · modelos: gemini
+- como aplicar: Usar em contagens regressivas ou ranking de cenas dramáticas usando o template de contagem com chanfro e fundo contrastante.
+- por que é novo: Nosso sistema possui hyperframes de números, mas este estilo específico de contagem regressiva em painel escuro chanfrado com fonte pesada branca em contraste com fundo rosa pastel anime traz um ar dramático único.
+- exemplos: https://www.youtube.com/watch?v=LigNYQ0zQ2E seg 101.0 (trecho 267fccf9.mp4)
+- ids: 267fccf9
+
+### 6. [visual] Inserção de balões de diálogo estilo chibi no topo com reações dinâmicas e texto estilizado em caixa baixa
+- visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
+- como aplicar: Integrar os avatares chibi existentes com falas cômicas curtas em formato de comentário rápido no topo da tela.
+- por que é novo: Utiliza avatares chibi flutuantes com expressões faciais exageradas e legendas coloridas com bordas grossas logo abaixo.
+- exemplos: https://www.youtube.com/watch?v=LigNYQ0zQ2E seg 1120.0 (trecho 63b8ebeb.mp4)
+- ids: 63b8ebeb
+
+### 7. [visual] Página de caderno aberta (Ending Note) com texto bilíngue simulando caligrafia manuscrita real
+- visto em 1 vídeo(s) · nota máx. 9 · modelos: gemini
+- como aplicar: Aplicar overlay de diário ou carta com fonte manuscrita e efeito de luz solar para momentos de plot twist ou encerramento emocional.
+- por que é novo: Recurso narrativo emocionante onde cartas ou notas manuscritas aparecem com efeito de luz lateral dourada (sunflare).
+- exemplos: https://www.youtube.com/watch?v=LigNYQ0zQ2E seg 1731.0 (trecho 8652f465.mp4)
+- ids: 8652f465
+
+### 8. [visual] Grade quadriculada vermelha transparente simulando escaneamento digital/campo de força sobre a cena
+- visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
+- como aplicar: Aplicar como overlay translúcido com linhas neon vermelhas e nós brilhantes nas intersecções para cenas de análise ou scaneamento em vídeos de ação/ficção.
+- por que é novo: Cria um visual tecnológico de interface de HUD/escanear ambiente que não utilizamos nos nossos recursos atuais de quadriculados.
+- exemplos: https://www.youtube.com/watch?v=Qvsg-wX seg 7155.9 (trecho 943eedd7.mp4)
+- ids: 943eedd7
+
+### 9. [efeito] Raio de energia/elétrico azul em formato de teia ou feixes cruzados sobre o corpo de um personagem deitado
+- visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
+- como aplicar: Usar em cenas de transição de cura, upgrade ou análise corporal com partículas elétricas e linhas de laser azul.
+- por que é novo: Efeito de raio médico/tecnológico em múltiplos ângulos cruzados que adiciona um aspecto de diagnóstico futurista.
+- exemplos: https://www.youtube.com/watch?v=Qvsg-wX seg 7997.7 (trecho 288200de.mp4)
+- ids: 288200de
 
 ## B. Candidatos (sem resposta em 24 h): 520 grupo(s), os 40 mais fortes
 

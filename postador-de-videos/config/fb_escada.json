@@ -32,8 +32,8 @@
   ]
  },
  "assistia": {
-  "degrau": 2,
-  "mudou_em": "2026-12-08T08:30:34",
+  "degrau": 3,
+  "mudou_em": "2026-12-13T08:32:15",
   "segurar_ate": "2026-11-27T12:08:05",
   "historico": [
    {
@@ -53,6 +53,11 @@
    },
    {
     "quando": "2026-12-08T08:30:34",
+    "delta": 1,
+    "motivo": "encheu o teto, sem bloqueio"
+   },
+   {
+    "quando": "2026-12-13T08:32:15",
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }

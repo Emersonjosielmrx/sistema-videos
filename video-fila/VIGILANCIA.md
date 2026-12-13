@@ -1,4 +1,4 @@
-# Vigilância 24 h — 2026-12-13T07:50:57
+# Vigilância 24 h — 2026-12-13T11:51:06
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
@@ -6,23 +6,23 @@
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
 - tarefa GloboSolar_Reel terminou com erro 267014
-- tarefa GloboSolar_Carrossel terminou com erro 267014
-- Carrossel Advance Solar: sem sucesso há 214 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 129 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 212 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 87 h (limite 30 h)
-- Longos no YouTube: sem sucesso há 299 h (limite 36 h)
+- facebook: mesmo erro 10x em 6 h
+- facebook: mesmo erro 6x em 6 h
+- facebook: mesmo erro 6x em 6 h
+- Carrossel Advance Solar: sem sucesso há 218 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 133 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 216 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 91 h (limite 30 h)
+- Longos no YouTube: sem sucesso há 303 h (limite 36 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal imovelemfoco com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
+- celulares: nenhum post OK há 3 h+ (5 ok de 9 hoje, 82 na fila)
 - celulares: 6 vídeos esperando conferência da troca da @
 - celulares: 3 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 13 06:10)
 - [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 13 06:20)
-- [ronda] TAREFAS COM ERRO: FacebookPaginas (0x41306, 12 23:20)
-- [ronda] TAREFAS COM ERRO: GloboSolar_Carrossel (0x41306, 12 23:20)
-- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 12 21:20)
-- [ronda] TAREFAS COM ERRO: PainelExterno (0x1, 13 07:19)
+- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 13 09:20)
 - [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 13 01:30)
 - [ronda] TAREFAS COM ERRO: RecapCentralCasaLiberar (0x1, 11 21:05)
 - [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
@@ -164,7 +164,6 @@
 - [consertar] [ronda] TAREFAS COM ERRO: PainelExterno (0x1, 13 07:19) (-)
 
 ## Últimos fechados
-- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): ClaudeGhRefresh — - / -
 - [sem_mudanca] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): RepostarVel80_27_29 — gemini-4-argon / -
 - [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): ClaudeInterativo — - / -
 - [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: ClaudeInterativo — - / -
@@ -178,6 +177,7 @@
 - [sem_mudanca] facebook: mesmo erro 5x em 6 h — gemini-4-argon / -
 - [sem_mudanca] Facebook Fio da Meada: mesmo erro 3x em 6 h — gemini-4-argon / -
 - [dona] canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) — gemini-4-argon / -
+- [falso] facebook: mesmo erro 6x em 6 h — - / -
 - [falso] facebook: mesmo erro 6x em 6 h — - / -
 
 ## Placar dos consertadores

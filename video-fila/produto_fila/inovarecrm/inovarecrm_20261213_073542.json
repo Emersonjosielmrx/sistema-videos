@@ -1,0 +1,150 @@
+{
+ "conta": "inovarecrm",
+ "produto": "crm_chatwoot",
+ "marca": "Inovare CRM",
+ "titulo": "Chatwoot é só chat? Conheça o CRM com tickets",
+ "legenda": "O Chatwoot pode ir muito além de responder mensagens soltas no dia a dia.\nCom a nossa versão personalizada com IA, você une atendimento, tickets e histórico de cada cliente em um só lugar. 💼\nQuer conhecer como funciona para o seu negócio? Acesse o link no perfil.\n\n👉 Chame no direct • link no perfil",
+ "roteiro": {
+  "gancho_tela": "Chatwoot é só chat?",
+  "pergunta_cliente": "O Chatwoot não serve só para responder mensagens soltas?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Eu também achava que chat comum bastava, mas as solicitações se misturavam e eu perdia o controle.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "standing in a clean, modern small Brazilian business office, tidy desk, well lit, natural light",
+    "real_tema": "gestor explicando a limitação de usar apenas um chat comum",
+    "destaques": [
+     "chat comum bastava",
+     "perdia o controle"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261213_073925_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "O CRM Chatwoot IA transforma esse chat em um sistema personalizado com tickets, inteligência artificial e histórico integrado.",
+    "visual": "veo",
+    "prompt_en": "a modern small Brazilian office during the day, team members viewed from the side working calmly at tidy desks, warm natural light, cinematic commercial style, no readable screens or text",
+    "cenario_en": "",
+    "real_tema": "equipe trabalhando de forma organizada em um escritório moderno",
+    "destaques": [
+     "sistema personalizado",
+     "histórico integrado"
+    ],
+    "conversa": [
+     {
+      "de": "cliente",
+      "texto": "Olá, preciso acompanhar o chamado do meu pedido."
+     },
+     {
+      "de": "empresa",
+      "texto": "Olá! Já localizei seu ticket e todo o histórico de atendimento aqui no sistema."
+     },
+     {
+      "de": "cliente",
+      "texto": "Que ótimo, achei que teria que explicar tudo de novo."
+     },
+     {
+      "de": "empresa",
+      "texto": "Fica tudo salvo no seu cadastro. Vou atualizar o andamento agora mesmo."
+     }
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Hoje atendo os clientes e gerencio cada ticket no mesmo lugar, com uma operação muito mais organizada.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "standing in a clean, modern small Brazilian business office, tidy desk, well lit, natural light",
+    "real_tema": "gestor satisfeito com a organização do atendimento e tickets",
+    "destaques": [
+     "cada ticket",
+     "muito mais organizada"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261213_073925_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261213_073925_1.png"
+   }
+  ],
+  "legenda": "O Chatwoot pode ir muito além de responder mensagens soltas no dia a dia.\nCom a nossa versão personalizada com IA, você une atendimento, tickets e histórico de cada cliente em um só lugar. 💼\nQuer conhecer como funciona para o seu negócio? Acesse o link no perfil.",
+  "titulo": "Chatwoot é só chat? Conheça o CRM com tickets",
+  "modelo_roteiro": "gemini-4-argon",
+  "pauta_id": "chatwoot_comum_vs_crm",
+  "pauta_tipo": "objecao",
+  "tempo_roteiro_s": 221,
+  "tentativas_roteiro": 1
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "moana",
+ "efeito_transicao": "glitch",
+ "trilha": "Beyond - Patrick Patrikios.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\inovarecrm_20261213_073542\\dono_3.mp4",
+ "duracao_s": 34.46,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-13T08:49:59",
+ "variante": "dono_abre_fecha_veo_meio",
+ "cenas_dono_feitas": [
+  1,
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [
+  2
+ ],
+ "veo_extra_feitos": [],
+ "veo_total": 3,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.63,
+   "fala": "O Chatwoot não serve só para responder mensagens soltas?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.63,
+   "fim": 12.46,
+   "fala": "Eu também achava que chat comum bastava, mas as solicitações se misturavam e eu perdia o controle.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 12.46,
+   "fim": 22.68,
+   "fala": "O CRM Chatwoot IA transforma esse chat em um sistema personalizado com tickets, inteligência artificial e histórico integrado.",
+   "tipo": "veo"
+  },
+  {
+   "n": 3,
+   "ini": 22.68,
+   "fim": 30.51,
+   "fala": "Hoje atendo os clientes e gerencio cada ticket no mesmo lugar, com uma operação muito mais organizada.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 30.51,
+   "fim": 34.46,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ],
+ "lapidar": {
+  "nota": 6.33,
+  "notas": {
+   "movimento": 4.0,
+   "roteiro_marca": 10.0,
+   "diretor": 5.0
+  },
+  "graves": 4,
+  "reprovar": false,
+  "motivo": ""
+ }
+}

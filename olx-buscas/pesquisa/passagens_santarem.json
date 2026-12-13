@@ -1,0 +1,933 @@
+{
+ "BEL-STM 2027-01-01": {
+  "voos": [
+   {
+    "sai": "13:00",
+    "chega": "14:20",
+    "cia": "Azul",
+    "duracao": "1h 20 min",
+    "escalas": "Sem escalas",
+    "preco": 978
+   },
+   {
+    "sai": "04:45",
+    "chega": "00:25+1",
+    "cia": "LATAMOperado por Latam Airline",
+    "duracao": "19h 40 min",
+    "escalas": "1 parada",
+    "preco": 2843
+   },
+   {
+    "sai": "12:40",
+    "chega": "14:00",
+    "cia": "Gol",
+    "duracao": "1h 20 min",
+    "escalas": "Sem escalas",
+    "preco": 2845
+   },
+   {
+    "sai": "18:35",
+    "chega": "13:45+1",
+    "cia": "Gol",
+    "duracao": "19h 10 min",
+    "escalas": "3 paradas",
+    "preco": 2845
+   },
+   {
+    "sai": "16:55",
+    "chega": "00:25+1",
+    "cia": "LATAMOperado por Latam Airline",
+    "duracao": "7h 30 min",
+    "escalas": "1 parada",
+    "preco": 3033
+   }
+  ],
+  "min": 978,
+  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=voos%20s%C3%B3%20ida%20de%20BEL%20para%20STM%20em%202027-01-01",
+  "consultado": "13/12/2026 11:39"
+ },
+ "BEL-STM 2027-01-02": {
+  "voos": [
+   {
+    "sai": "13:10",
+    "chega": "14:30",
+    "cia": "Gol",
+    "duracao": "1h 20 min",
+    "escalas": "Sem escalas",
+    "preco": 1017
+   },
+   {
+    "sai": "13:00",
+    "chega": "14:20",
+    "cia": "Azul",
+    "duracao": "1h 20 min",
+    "escalas": "Sem escalas",
+    "preco": 1746
+   },
+   {
+    "sai": "03:05",
+    "chega": "13:45",
+    "cia": "Gol",
+    "duracao": "10h 40 min",
+    "escalas": "2 paradas",
+    "preco": 2845
+   }
+  ],
+  "min": 1017,
+  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=voos%20s%C3%B3%20ida%20de%20BEL%20para%20STM%20em%202027-01-02",
+  "consultado": "13/12/2026 11:39"
+ },
+ "BEL-STM 2027-01-03": {
+  "voos": [
+   {
+    "sai": "13:00",
+    "chega": "14:20",
+    "cia": "Azul",
+    "duracao": "1h 20 min",
+    "escalas": "Sem escalas",
+    "preco": 1774
+   },
+   {
+    "sai": "12:45",
+    "chega": "14:05",
+    "cia": "Gol",
+    "duracao": "1h 20 min",
+    "escalas": "Sem escalas",
+    "preco": 2145
+   },
+   {
+    "sai": "20:45",
+    "chega": "13:35+1",
+    "cia": "Gol",
+    "duracao": "16h 50 min",
+    "escalas": "2 paradas",
+    "preco": 2845
+   }
+  ],
+  "min": 1774,
+  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=voos%20s%C3%B3%20ida%20de%20BEL%20para%20STM%20em%202027-01-03",
+  "consultado": "13/12/2026 11:39"
+ },
+ "BEL-STM 2027-01-04": {
+  "voos": [
+   {
+    "sai": "02:00",
+    "chega": "03:25",
+    "cia": "Azul",
+    "duracao": "1h 25 min",
+    "escalas": "Sem escalas",
+    "preco": 1746
+   },
+   {
+    "sai": "12:45",
+    "chega": "14:05",
+    "cia": "Gol",
+    "duracao": "1h 20 min",
+    "escalas": "Sem escalas",
+    "preco": 2845
+   },
+   {
+    "sai": "16:55",
+    "chega": "00:25+1",
+    "cia": "LATAMOperado por Latam Airline",
+    "duracao": "7h 30 min",
+    "escalas": "1 parada",
+    "preco": 4875
+   }
+  ],
+  "min": 1746,
+  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=voos%20s%C3%B3%20ida%20de%20BEL%20para%20STM%20em%202027-01-04",
+  "consultado": "13/12/2026 11:40"
+ },
+ "BEL-STM 2027-01-05": {
+  "voos": [
+   {
+    "sai": "13:00",
+    "chega": "14:20",
+    "cia": "Azul",
+    "duracao": "1h 20 min",
+    "escalas": "Sem escalas",
+    "preco": 674
+   },
+   {
+    "sai": "02:00",
+    "chega": "03:25",
+    "cia": "Azul",
+    "duracao": "1h 25 min",
+    "escalas": "Sem escalas",
+    "preco": 945
+   },
+   {
+    "sai": "12:40",
+    "chega": "14:00",
+    "cia": "Gol",
+    "duracao": "1h 20 min",
+    "escalas": "Sem escalas",
+    "preco": 1069
+   },
+   {
+    "sai": "05:00",
+    "chega": "13:35",
+    "cia": "Gol",
+    "duracao": "8h 35 min",
+    "escalas": "2 paradas",
+    "preco": 2845
+   },
+   {
+    "sai": "18:35",
+    "chega": "13:35+1",
+    "cia": "Gol",
+    "duracao": "19h",
+    "escalas": "3 paradas",
+    "preco": 2845
+   },
+   {
+    "sai": "17:00",
+    "chega": "00:25+1",
+    "cia": "LATAMOperado por Latam Airline",
+    "duracao": "7h 25 min",
+    "escalas": "1 parada",
+    "preco": 2866
+   }
+  ],
+  "min": 674,
+  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=voos%20s%C3%B3%20ida%20de%20BEL%20para%20STM%20em%202027-01-05",
+  "consultado": "13/12/2026 11:40"
+ },
+ "BEL-STM 2027-01-06": {
+  "voos": [
+   {
+    "sai": "02:00",
+    "chega": "03:25",
+    "cia": "Azul",
+    "duracao": "1h 25 min",
+    "escalas": "Sem escalas",
+    "preco": 674
+   },
+   {
+    "sai": "13:00",
+    "chega": "14:20",
+    "cia": "Azul",
+    "duracao": "1h 20 min",
+    "escalas": "Sem escalas",
+    "preco": 679
+   },
+   {
+    "sai": "12:40",
+    "chega": "14:00",
+    "cia": "Gol",
+    "duracao": "1h 20 min",
+    "escalas": "Sem escalas",
+    "preco": 1851
+   },
+   {
+    "sai": "18:35",
+    "chega": "13:35+1",
+    "cia": "Gol",
+    "duracao": "19h",
+    "escalas": "3 paradas",
+    "preco": 2280
+   },
+   {
+    "sai": "16:55",
+    "chega": "00:25+1",
+    "cia": "LATAMOperado por Latam Airline",
+    "duracao": "7h 30 min",
+    "escalas": "1 parada",
+    "preco": 2775
+   },
+   {
+    "sai": "03:05",
+    "chega": "13:35",
+    "cia": "Gol",
+    "duracao": "10h 30 min",
+    "escalas": "2 paradas",
+    "preco": 2845
+   }
+  ],
+  "min": 674,
+  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=voos%20s%C3%B3%20ida%20de%20BEL%20para%20STM%20em%202027-01-06",
+  "consultado": "13/12/2026 11:40"
+ },
+ "BEL-STM 2027-01-07": {
+  "voos": [
+   {
+    "sai": "02:00",
+    "chega": "03:25",
+    "cia": "Azul",
+    "duracao": "1h 25 min",
+    "escalas": "Sem escalas",
+    "preco": 571
+   },
+   {
+    "sai": "13:00",
+    "chega": "14:20",
+    "cia": "Azul",
+    "duracao": "1h 20 min",
+    "escalas": "Sem escalas",
+    "preco": 648
+   },
+   {
+    "sai": "12:40",
+    "chega": "14:00",
+    "cia": "Gol",
+    "duracao": "1h 20 min",
+    "escalas": "Sem escalas",
+    "preco": 909
+   },
+   {
+    "sai": "03:05",
+    "chega": "13:35",
+    "cia": "Gol",
+    "duracao": "10h 30 min",
+    "escalas": "2 paradas",
+    "preco": 2145
+   },
+   {
+    "sai": "05:00",
+    "chega": "13:35",
+    "cia": "Gol",
+    "duracao": "8h 35 min",
+    "escalas": "2 paradas",
+    "preco": 2280
+   },
+   {
+    "sai": "20:50",
+    "chega": "13:35+1",
+    "cia": "Gol",
+    "duracao": "16h 45 min",
+    "escalas": "3 paradas",
+    "preco": 2280
+   },
+   {
+    "sai": "20:50",
+    "chega": "13:35+1",
+    "cia": "Gol",
+    "duracao": "16h 45 min",
+    "escalas": "2 paradas",
+    "preco": 2280
+   },
+   {
+    "sai": "11:30",
+    "chega": "00:25+1",
+    "cia": "LATAMOperado por Latam Airline",
+    "duracao": "12h 55 min",
+    "escalas": "2 paradas",
+    "preco": 3383
+   }
+  ],
+  "min": 571,
+  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=voos%20s%C3%B3%20ida%20de%20BEL%20para%20STM%20em%202027-01-07",
+  "consultado": "13/12/2026 11:40"
+ },
+ "STM-BEL 2027-01-07": {
+  "voos": [
+   {
+    "sai": "04:05",
+    "chega": "05:30",
+    "cia": "Azul",
+    "duracao": "1h 25 min",
+    "escalas": "Sem escalas",
+    "preco": 660
+   },
+   {
+    "sai": "15:00",
+    "chega": "16:30",
+    "cia": "Azul",
+    "duracao": "1h 30 min",
+    "escalas": "Sem escalas",
+    "preco": 986
+   },
+   {
+    "sai": "14:40",
+    "chega": "02:35+1",
+    "cia": "Gol",
+    "duracao": "11h 55 min",
+    "escalas": "2 paradas",
+    "preco": 1347
+   },
+   {
+    "sai": "01:15",
+    "chega": "10:40",
+    "cia": "LATAMOperado por Latam Airline",
+    "duracao": "9h 25 min",
+    "escalas": "1 parada",
+    "preco": 2219
+   },
+   {
+    "sai": "15:10",
+    "chega": "16:35",
+    "cia": "Gol",
+    "duracao": "1h 25 min",
+    "escalas": "Sem escalas",
+    "preco": 2266
+   }
+  ],
+  "min": 660,
+  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=voos%20s%C3%B3%20ida%20de%20STM%20para%20BEL%20em%202027-01-07",
+  "consultado": "13/12/2026 11:41"
+ },
+ "STM-BEL 2027-01-08": {
+  "voos": [
+   {
+    "sai": "23:35",
+    "chega": "01:00+1",
+    "cia": "Azul",
+    "duracao": "1h 25 min",
+    "escalas": "Sem escalas",
+    "preco": 556
+   },
+   {
+    "sai": "04:05",
+    "chega": "05:30",
+    "cia": "Azul",
+    "duracao": "1h 25 min",
+    "escalas": "Sem escalas",
+    "preco": 639
+   },
+   {
+    "sai": "15:00",
+    "chega": "16:30",
+    "cia": "Azul",
+    "duracao": "1h 30 min",
+    "escalas": "Sem escalas",
+    "preco": 639
+   },
+   {
+    "sai": "14:40",
+    "chega": "23:40",
+    "cia": "Gol",
+    "duracao": "9h",
+    "escalas": "2 paradas",
+    "preco": 2428
+   },
+   {
+    "sai": "15:10",
+    "chega": "16:35",
+    "cia": "Gol",
+    "duracao": "1h 25 min",
+    "escalas": "Sem escalas",
+    "preco": 2831
+   },
+   {
+    "sai": "01:15",
+    "chega": "10:40",
+    "cia": "LATAMOperado por Latam Airline",
+    "duracao": "9h 25 min",
+    "escalas": "1 parada",
+    "preco": 3046
+   }
+  ],
+  "min": 556,
+  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=voos%20s%C3%B3%20ida%20de%20STM%20para%20BEL%20em%202027-01-08",
+  "consultado": "13/12/2026 11:41"
+ },
+ "STM-BEL 2027-01-09": {
+  "voos": [
+   {
+    "sai": "04:05",
+    "chega": "05:30",
+    "cia": "Azul",
+    "duracao": "1h 25 min",
+    "escalas": "Sem escalas",
+    "preco": 1254
+   },
+   {
+    "sai": "15:00",
+    "chega": "16:30",
+    "cia": "Azul",
+    "duracao": "1h 30 min",
+    "escalas": "Sem escalas",
+    "preco": 1436
+   },
+   {
+    "sai": "14:40",
+    "chega": "02:35+1",
+    "cia": "Gol",
+    "duracao": "11h 55 min",
+    "escalas": "2 paradas",
+    "preco": 2131
+   },
+   {
+    "sai": "01:15",
+    "chega": "10:40",
+    "cia": "LATAMOperado por Latam Airline",
+    "duracao": "9h 25 min",
+    "escalas": "1 parada",
+    "preco": 2792
+   },
+   {
+    "sai": "15:15",
+    "chega": "16:35",
+    "cia": "Gol",
+    "duracao": "1h 20 min",
+    "escalas": "Sem escalas",
+    "preco": 2831
+   }
+  ],
+  "min": 1254,
+  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=voos%20s%C3%B3%20ida%20de%20STM%20para%20BEL%20em%202027-01-09",
+  "consultado": "13/12/2026 11:41"
+ },
+ "STM-BEL 2027-01-10": {
+  "voos": [
+   {
+    "sai": "04:05",
+    "chega": "05:30",
+    "cia": "Azul",
+    "duracao": "1h 25 min",
+    "escalas": "Sem escalas",
+    "preco": 833
+   },
+   {
+    "sai": "15:00",
+    "chega": "16:30",
+    "cia": "Azul",
+    "duracao": "1h 30 min",
+    "escalas": "Sem escalas",
+    "preco": 833
+   },
+   {
+    "sai": "01:15",
+    "chega": "10:40",
+    "cia": "LATAMOperado por Latam Airline",
+    "duracao": "9h 25 min",
+    "escalas": "1 parada",
+    "preco": 1618
+   },
+   {
+    "sai": "14:40",
+    "chega": "02:35+1",
+    "cia": "Gol",
+    "duracao": "11h 55 min",
+    "escalas": "2 paradas",
+    "preco": 2266
+   },
+   {
+    "sai": "15:15",
+    "chega": "16:35",
+    "cia": "Gol",
+    "duracao": "1h 20 min",
+    "escalas": "Sem escalas",
+    "preco": 2428
+   }
+  ],
+  "min": 833,
+  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=voos%20s%C3%B3%20ida%20de%20STM%20para%20BEL%20em%202027-01-10",
+  "consultado": "13/12/2026 11:41"
+ },
+ "STM-BEL 2027-01-11": {
+  "voos": [
+   {
+    "sai": "04:05",
+    "chega": "05:30",
+    "cia": "Azul",
+    "duracao": "1h 25 min",
+    "escalas": "Sem escalas",
+    "preco": 554
+   },
+   {
+    "sai": "15:00",
+    "chega": "16:30",
+    "cia": "Azul",
+    "duracao": "1h 30 min",
+    "escalas": "Sem escalas",
+    "preco": 657
+   },
+   {
+    "sai": "01:15",
+    "chega": "10:40",
+    "cia": "LATAMOperado por Latam Airline",
+    "duracao": "9h 25 min",
+    "escalas": "1 parada",
+    "preco": 1695
+   },
+   {
+    "sai": "14:40",
+    "chega": "23:40",
+    "cia": "Gol",
+    "duracao": "9h",
+    "escalas": "2 paradas",
+    "preco": 2266
+   },
+   {
+    "sai": "15:10",
+    "chega": "16:35",
+    "cia": "Gol",
+    "duracao": "1h 25 min",
+    "escalas": "Sem escalas",
+    "preco": 2428
+   }
+  ],
+  "min": 554,
+  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=voos%20s%C3%B3%20ida%20de%20STM%20para%20BEL%20em%202027-01-11",
+  "consultado": "13/12/2026 11:42"
+ },
+ "STM-BEL 2027-01-12": {
+  "voos": [
+   {
+    "sai": "04:05",
+    "chega": "05:30",
+    "cia": "Azul",
+    "duracao": "1h 25 min",
+    "escalas": "Sem escalas",
+    "preco": 554
+   },
+   {
+    "sai": "15:00",
+    "chega": "16:30",
+    "cia": "Azul",
+    "duracao": "1h 30 min",
+    "escalas": "Sem escalas",
+    "preco": 631
+   },
+   {
+    "sai": "01:15",
+    "chega": "10:40",
+    "cia": "LATAMOperado por Latam Airline",
+    "duracao": "9h 25 min",
+    "escalas": "1 parada",
+    "preco": 1377
+   },
+   {
+    "sai": "14:40",
+    "chega": "23:10",
+    "cia": "Gol",
+    "duracao": "8h 30 min",
+    "escalas": "2 paradas",
+    "preco": 2266
+   },
+   {
+    "sai": "15:10",
+    "chega": "16:35",
+    "cia": "Gol",
+    "duracao": "1h 25 min",
+    "escalas": "Sem escalas",
+    "preco": 2428
+   }
+  ],
+  "min": 554,
+  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=voos%20s%C3%B3%20ida%20de%20STM%20para%20BEL%20em%202027-01-12",
+  "consultado": "13/12/2026 11:42"
+ },
+ "STM-BEL 2027-01-13": {
+  "voos": [
+   {
+    "sai": "15:10",
+    "chega": "16:35",
+    "cia": "Gol",
+    "duracao": "1h 25 min",
+    "escalas": "Sem escalas",
+    "preco": 503
+   },
+   {
+    "sai": "04:05",
+    "chega": "05:30",
+    "cia": "Azul",
+    "duracao": "1h 25 min",
+    "escalas": "Sem escalas",
+    "preco": 554
+   },
+   {
+    "sai": "15:00",
+    "chega": "16:30",
+    "cia": "Azul",
+    "duracao": "1h 30 min",
+    "escalas": "Sem escalas",
+    "preco": 559
+   },
+   {
+    "sai": "01:15",
+    "chega": "10:40",
+    "cia": "LATAMOperado por Latam Airline",
+    "duracao": "9h 25 min",
+    "escalas": "1 parada",
+    "preco": 2129
+   }
+  ],
+  "min": 503,
+  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=voos%20s%C3%B3%20ida%20de%20STM%20para%20BEL%20em%202027-01-13",
+  "consultado": "13/12/2026 11:42"
+ },
+ "STM-BEL 2027-01-14": {
+  "voos": [
+   {
+    "sai": "15:10",
+    "chega": "16:35",
+    "cia": "Gol",
+    "duracao": "1h 25 min",
+    "escalas": "Sem escalas",
+    "preco": 503
+   },
+   {
+    "sai": "04:05",
+    "chega": "05:30",
+    "cia": "Azul",
+    "duracao": "1h 25 min",
+    "escalas": "Sem escalas",
+    "preco": 554
+   },
+   {
+    "sai": "15:00",
+    "chega": "16:30",
+    "cia": "Azul",
+    "duracao": "1h 30 min",
+    "escalas": "Sem escalas",
+    "preco": 554
+   },
+   {
+    "sai": "01:15",
+    "chega": "10:40",
+    "cia": "LATAMOperado por Latam Airline",
+    "duracao": "9h 25 min",
+    "escalas": "1 parada",
+    "preco": 1377
+   }
+  ],
+  "min": 503,
+  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=voos%20s%C3%B3%20ida%20de%20STM%20para%20BEL%20em%202027-01-14",
+  "consultado": "13/12/2026 11:42"
+ },
+ "STM-BEL 2027-01-15": {
+  "voos": [
+   {
+    "sai": "15:10",
+    "chega": "16:35",
+    "cia": "Gol",
+    "duracao": "1h 25 min",
+    "escalas": "Sem escalas",
+    "preco": 503
+   },
+   {
+    "sai": "15:00",
+    "chega": "16:30",
+    "cia": "Azul",
+    "duracao": "1h 30 min",
+    "escalas": "Sem escalas",
+    "preco": 554
+   },
+   {
+    "sai": "04:05",
+    "chega": "05:30",
+    "cia": "Azul",
+    "duracao": "1h 25 min",
+    "escalas": "Sem escalas",
+    "preco": 652
+   },
+   {
+    "sai": "01:15",
+    "chega": "10:40",
+    "cia": "LATAMOperado por Latam Airline",
+    "duracao": "9h 25 min",
+    "escalas": "1 parada",
+    "preco": 1377
+   }
+  ],
+  "min": 503,
+  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=voos%20s%C3%B3%20ida%20de%20STM%20para%20BEL%20em%202027-01-15",
+  "consultado": "13/12/2026 11:43"
+ },
+ "STM-BEL 2027-01-16": {
+  "voos": [
+   {
+    "sai": "04:05",
+    "chega": "05:30",
+    "cia": "Azul",
+    "duracao": "1h 25 min",
+    "escalas": "Sem escalas",
+    "preco": 554
+   },
+   {
+    "sai": "15:00",
+    "chega": "16:30",
+    "cia": "Azul",
+    "duracao": "1h 30 min",
+    "escalas": "Sem escalas",
+    "preco": 631
+   },
+   {
+    "sai": "14:40",
+    "chega": "23:40",
+    "cia": "Gol",
+    "duracao": "9h",
+    "escalas": "2 paradas",
+    "preco": 1347
+   },
+   {
+    "sai": "01:15",
+    "chega": "10:40",
+    "cia": "LATAMOperado por Latam Airline",
+    "duracao": "9h 25 min",
+    "escalas": "1 parada",
+    "preco": 1377
+   },
+   {
+    "sai": "15:15",
+    "chega": "16:35",
+    "cia": "Gol",
+    "duracao": "1h 20 min",
+    "escalas": "Sem escalas",
+    "preco": 2266
+   }
+  ],
+  "min": 554,
+  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=voos%20s%C3%B3%20ida%20de%20STM%20para%20BEL%20em%202027-01-16",
+  "consultado": "13/12/2026 11:43"
+ },
+ "STM-BEL 2027-01-17": {
+  "voos": [
+   {
+    "sai": "15:15",
+    "chega": "16:35",
+    "cia": "Gol",
+    "duracao": "1h 20 min",
+    "escalas": "Sem escalas",
+    "preco": 503
+   },
+   {
+    "sai": "04:05",
+    "chega": "05:30",
+    "cia": "Azul",
+    "duracao": "1h 25 min",
+    "escalas": "Sem escalas",
+    "preco": 554
+   },
+   {
+    "sai": "15:00",
+    "chega": "16:30",
+    "cia": "Azul",
+    "duracao": "1h 30 min",
+    "escalas": "Sem escalas",
+    "preco": 554
+   },
+   {
+    "sai": "01:15",
+    "chega": "10:40",
+    "cia": "LATAMOperado por Latam Airline",
+    "duracao": "9h 25 min",
+    "escalas": "1 parada",
+    "preco": 1377
+   }
+  ],
+  "min": 503,
+  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=voos%20s%C3%B3%20ida%20de%20STM%20para%20BEL%20em%202027-01-17",
+  "consultado": "13/12/2026 11:43"
+ },
+ "STM-BEL 2027-01-18": {
+  "voos": [
+   {
+    "sai": "15:10",
+    "chega": "16:35",
+    "cia": "Gol",
+    "duracao": "1h 25 min",
+    "escalas": "Sem escalas",
+    "preco": 503
+   },
+   {
+    "sai": "04:05",
+    "chega": "05:30",
+    "cia": "Azul",
+    "duracao": "1h 25 min",
+    "escalas": "Sem escalas",
+    "preco": 554
+   },
+   {
+    "sai": "15:00",
+    "chega": "16:30",
+    "cia": "Azul",
+    "duracao": "1h 30 min",
+    "escalas": "Sem escalas",
+    "preco": 554
+   },
+   {
+    "sai": "01:15",
+    "chega": "10:40",
+    "cia": "LATAMOperado por Latam Airline",
+    "duracao": "9h 25 min",
+    "escalas": "1 parada",
+    "preco": 1377
+   }
+  ],
+  "min": 503,
+  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=voos%20s%C3%B3%20ida%20de%20STM%20para%20BEL%20em%202027-01-18",
+  "consultado": "13/12/2026 11:43"
+ },
+ "STM-BEL 2027-01-19": {
+  "voos": [
+   {
+    "sai": "15:10",
+    "chega": "16:35",
+    "cia": "Gol",
+    "duracao": "1h 25 min",
+    "escalas": "Sem escalas",
+    "preco": 503
+   },
+   {
+    "sai": "04:05",
+    "chega": "05:30",
+    "cia": "Azul",
+    "duracao": "1h 25 min",
+    "escalas": "Sem escalas",
+    "preco": 554
+   },
+   {
+    "sai": "15:00",
+    "chega": "16:30",
+    "cia": "Azul",
+    "duracao": "1h 30 min",
+    "escalas": "Sem escalas",
+    "preco": 554
+   },
+   {
+    "sai": "01:15",
+    "chega": "10:40",
+    "cia": "LATAMOperado por Latam Airline",
+    "duracao": "9h 25 min",
+    "escalas": "1 parada",
+    "preco": 2072
+   }
+  ],
+  "min": 503,
+  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=voos%20s%C3%B3%20ida%20de%20STM%20para%20BEL%20em%202027-01-19",
+  "consultado": "13/12/2026 11:44"
+ },
+ "STM-BEL 2027-01-20": {
+  "voos": [
+   {
+    "sai": "15:10",
+    "chega": "16:35",
+    "cia": "Gol",
+    "duracao": "1h 25 min",
+    "escalas": "Sem escalas",
+    "preco": 503
+   },
+   {
+    "sai": "04:05",
+    "chega": "05:30",
+    "cia": "Azul",
+    "duracao": "1h 25 min",
+    "escalas": "Sem escalas",
+    "preco": 554
+   },
+   {
+    "sai": "15:00",
+    "chega": "16:30",
+    "cia": "Azul",
+    "duracao": "1h 30 min",
+    "escalas": "Sem escalas",
+    "preco": 554
+   },
+   {
+    "sai": "01:15",
+    "chega": "10:40",
+    "cia": "LATAMOperado por Latam Airline",
+    "duracao": "9h 25 min",
+    "escalas": "1 parada",
+    "preco": 1377
+   }
+  ],
+  "min": 503,
+  "link": "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=voos%20s%C3%B3%20ida%20de%20STM%20para%20BEL%20em%202027-01-20",
+  "consultado": "13/12/2026 11:44"
+ }
+}

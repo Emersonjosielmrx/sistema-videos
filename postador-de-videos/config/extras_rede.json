@@ -761,8 +761,8 @@
    "comentario": {
     "texto": "A) Meus pacientes adoram saber disso na consulta | B) Prefiro focar só no diagnóstico e tratamento",
     "status": "aviso: Error: Page.goto: net::ERR_TIMED_OUT at https://www.youtube.com/watch?v=ZFhEb4ToRyI\nCall log:\n  - navigating to \"https://www.yo",
-    "em": "2026-12-13T05:17:48",
-    "tentativas": 3
+    "em": "2026-12-13T11:20:02",
+    "tentativas": 5
    }
   }
  },
@@ -775,6 +775,19 @@
     "texto": "Comenta aqui: qual parte do corpo humano você acha mais impressionante?",
     "status": "pendente: comentário postado; fixar libera depois da verificação do canal",
     "em": "2026-12-12T23:17:27",
+    "tentativas": 1
+   }
+  }
+ },
+ "5n3_Xr4FDzI": {
+  "canal": "novo_fatochocante",
+  "titulo": "O que acontece quando um ROBÔ tenta SORRIR? 🤖😱 #shorts #tecnologia",
+  "publish_at": "2026-12-13T12:15:00.000Z",
+  "extras": {
+   "comentario": {
+    "texto": "Será que um dia a gente não vai mais conseguir diferenciar o sorriso de um robô do de uma pessoa?",
+    "status": "pendente: comentário postado; fixar libera depois da verificação do canal",
+    "em": "2026-12-13T10:18:24",
     "tentativas": 1
    }
   }
