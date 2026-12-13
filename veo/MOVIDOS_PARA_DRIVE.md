@@ -4258,3 +4258,32 @@ Não mexido: `assets\overlays\elemental`, `mascote_mov`, `memes_img`, `_download
   - transformacao_20261120_234347_intro.mp4
   - transformacao_20261120_234347_prop.mp4
   - transformacao_20261120_234347_punch.mp4
+
+## 2026-12-13 17:10 — 127 MB movidos
+
+- **D:\veo\beta\pos_producao\tmp\_montar_final** -> `manhwa-drive:veo_backups/render_tmp` (127 MB) — 25 arquivos:
+  - aulas_ia_20261122_234929_final.mp4
+  - aulas_ia_20261122_234929_imp.mp4
+  - aulas_ia_20261122_234929_intro.mp4
+  - aulas_ia_20261122_234929_prop.mp4
+  - aulas_ia_20261122_234929_punch.mp4
+  - aulas_ia_20261125_083856_final.mp4
+  - aulas_ia_20261125_083856_imp.mp4
+  - aulas_ia_20261125_083856_intro.mp4
+  - aulas_ia_20261125_083856_prop.mp4
+  - aulas_ia_20261125_083856_punch.mp4
+  - corpo_humano_20261122_154215_final.mp4
+  - corpo_humano_20261122_154215_imp.mp4
+  - corpo_humano_20261122_154215_intro.mp4
+  - corpo_humano_20261122_154215_prop.mp4
+  - corpo_humano_20261122_154215_punch.mp4
+  - danca_e_musica__20261124_222202_final.mp4
+  - danca_e_musica__20261124_222202_imp.mp4
+  - danca_e_musica__20261124_222202_intro.mp4
+  - danca_e_musica__20261124_222202_prop.mp4
+  - danca_e_musica__20261124_222202_punch.mp4
+  - transformacao_20261122_074842_final.mp4
+  - transformacao_20261122_074842_imp.mp4
+  - transformacao_20261122_074842_intro.mp4
+  - transformacao_20261122_074842_prop.mp4
+  - transformacao_20261122_074842_punch.mp4
