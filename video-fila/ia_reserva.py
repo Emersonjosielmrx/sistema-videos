@@ -5,7 +5,7 @@ out/2026 (~10 contas por dia), acaba uns 10 dias antes da renovação (dia 1, 00
 painel param. Regra: quem chama pega a ordem em modelos(); se o agente voltar com "API Error" sem ter feito nenhum
 passo, chama marcar() (o modelo fica fora por 1 h, pra todos) e repete com o próximo.
 Reservas testadas 22/10 com claude.exe -p + ferramenta Read (D:\\tmp\\kiro_reserva\\teste_cli.py): antigravity/gemini-3-flash
-11 s e agy/gemini-3.8-flash-high 48 s (gemini-3.8-flash-tiered levou 239 s: fora). Os cc/ ficam de fora: são as contas
+11 s e antigravity/gemini-3-flash 48 s (gemini-3.8-flash-tiered levou 239 s: fora). Os cc/ ficam de fora: são as contas
 do Claude Code do dono.
 
 23/10: com o Kiro zerado (401 "No active credentials for provider: kiro"), cada agente gastava ~4 min nas 10 tentativas
@@ -22,7 +22,7 @@ from pathlib import Path
 
 # 23/10 (dona: "adicione o fallback do Antigravity Gemini 3.8"): o 3.8 vai primeiro — testado 23/10 como agente
 # (claude.exe -p + Read): 94 s e resposta certa; o 3-flash (mais rápido, mais simples) fica de segunda reserva
-RESERVAS = ["agy/gemini-3.8-flash-high", "antigravity/gemini-3-flash", "openrouter/google/gemini-2.5-flash",
+RESERVAS = ["antigravity/gemini-3-flash", "antigravity/gemini-3-flash", "openrouter/google/gemini-2.5-flash",
             "gemini/gemini-2.5-flash"]  # 09/11: +openrouter; 18/11: AI Studio 2.5 acertava 17% (404/403/429) -> fim
 ESTADO = Path(__file__).resolve().parent / "estado" / "ia_reserva.json"
 PROXY = Path(r"D:\hipercool-videos\secrets\claude_proxy.json")

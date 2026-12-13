@@ -7,7 +7,7 @@
  "dias_feed": 7,
  "ram_min_gb": 2.5,
  "modelos_teste": [
-  "agy/gemini-3.8-flash-high",
+  "antigravity/gemini-3-flash",
   "antigravity/gemini-3-flash"
  ],
  "linhas": {

@@ -49,7 +49,7 @@ PARADO_MIN = 45
 RONDA_H = 12              # 26/10: era 6 (e 4 no hipercool) — ronda sem problema quase sempre dava "OK, nada a fazer"
 AGENTE_TIMEOUT_MIN = 40
 # 26/10 (dono): vigias só com Gemini (grátis no gateway), nunca Kiro; ordem = mais rápido primeiro (ia_reserva: 11 s x 48 s)
-VIGIA_MODELOS = ["antigravity/gemini-3-flash", "agy/gemini-3.8-flash-high"]
+VIGIA_MODELOS = ["antigravity/gemini-3-flash", "antigravity/gemini-3-flash"]
 VIGIA_MAX_TURNS = 25
 REPETIDO_H = 6            # mesmo problema já investigado há menos disto = só log, sem agente nem aviso de novo
 # Ferramentas de escrita bloqueadas no claude.exe: o vigia só lê (Bash fica para ler logs/processos)

@@ -68,15 +68,15 @@ MODELOS_PADRAO = {
     "modo": "argon",
     "chat_min": 30,
     "conjuntos": {
-        "argon": {"analista": ["agy/gemini-3.8-flash-high", "antigravity/gemini-3-flash"],
-                  "decisor": ["gemini-4-argon", "argon-pro", "agy/gemini-3.8-flash-high"],
-                  "revisor": ["agy/gemini-3.8-flash-high", "antigravity/gemini-3-flash"]},
-        "opus": {"analista": ["agy/gemini-3.8-flash-high", "antigravity/gemini-3-flash"],
-                 "decisor": ["cc/claude-opus-5-5", "gemini-4-argon", "agy/gemini-3.8-flash-high"],
-                 "revisor": ["cc/claude-opus-5-5", "agy/gemini-3.8-flash-high"]},
-        "ambos": {"analista": ["agy/gemini-3.8-flash-high", "antigravity/gemini-3-flash"],
-                  "decisor": ["gemini-4-argon", "argon-pro", "agy/gemini-3.8-flash-high"],
-                  "revisor": ["cc/claude-opus-5-5", "agy/gemini-3.8-flash-high"]},
+        "argon": {"analista": ["antigravity/gemini-3-flash", "antigravity/gemini-3-flash"],
+                  "decisor": ["gemini-4-argon", "argon-pro", "antigravity/gemini-3-flash"],
+                  "revisor": ["antigravity/gemini-3-flash", "antigravity/gemini-3-flash"]},
+        "opus": {"analista": ["antigravity/gemini-3-flash", "antigravity/gemini-3-flash"],
+                 "decisor": ["cc/claude-opus-5-5", "gemini-4-argon", "antigravity/gemini-3-flash"],
+                 "revisor": ["cc/claude-opus-5-5", "antigravity/gemini-3-flash"]},
+        "ambos": {"analista": ["antigravity/gemini-3-flash", "antigravity/gemini-3-flash"],
+                  "decisor": ["gemini-4-argon", "argon-pro", "antigravity/gemini-3-flash"],
+                  "revisor": ["cc/claude-opus-5-5", "antigravity/gemini-3-flash"]},
     },
 }
 
@@ -155,7 +155,7 @@ PADRAO = {
     "max_min_linha": 35,
     "dias_feed": 7,
     "ram_min_gb": 2.5,
-    "modelos_teste": ["agy/gemini-3.8-flash-high", "antigravity/gemini-3-flash"],
+    "modelos_teste": ["antigravity/gemini-3-flash", "antigravity/gemini-3-flash"],
     "linhas": {
         "cortes": {"nome": "Cortes (Shorts de parceiro)", "licoes": r"D:\video-fila\linhas\CORTES\LICOES.md",
                    "cwd": str(RECAPD), "sombra": [str(PY_RECAPD), r"bin\cortes_melhorador.py", "--forcar"],

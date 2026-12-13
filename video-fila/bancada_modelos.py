@@ -36,7 +36,7 @@ sys.path.insert(0, str(BASE))
 sys.path.insert(0, r"D:\recapd-ambientes\producao\bin")
 PASTA = BASE / "estado" / "central" / "bancada"
 COMPARACAO = Path(r"D:\gemini-argo\COMPARACAO_MODELOS.md")
-CANDIDATOS = ["gemini-4-argon", "argon-pro", "argon-gemini", "argon-flash", "agy/gemini-3.8-flash-high",
+CANDIDATOS = ["gemini-4-argon", "argon-pro", "argon-gemini", "argon-flash", "antigravity/gemini-3-flash",
               "antigravity/gemini-3-flash", "antigravity/claude-opus-4-6-thinking"]
 REFERENCIA = "cc/claude-opus-5-5"
 SEM_JANELA = 0x08000000

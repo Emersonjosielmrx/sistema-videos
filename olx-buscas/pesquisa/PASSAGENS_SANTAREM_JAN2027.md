@@ -1,42 +1,31 @@
-# Passagens Belém → Santarém (BEL–STM), 1 adulto — consulta de 12/12/2026
-Pedido: ida de 01 a 06/01/2027 (ou chegando em Santarém até a madrugada do dia 07), volta entre 07 e 20/01/2027,
-ida e volta o mais barato possível, sem preferência de horário. Preço por pessoa com taxas, só bagagem de mão.
-**Refazer antes de comprar**: preço muda todo dia (o Google avisou "deve subir R$ 70 nos próximos 3 dias").
+# Passagens Belém ↔ Santarém, 2 adultos — consulta de 12/12/2026
+Pedido: 2 pessoas, ida de 01 a 07/01/2027 (chegando em Santarém até a madrugada do dia 07), volta de 07 a 20/01/2027,
+o mais barato possível. Valores para AS 2 PESSOAS, com taxas, só bagagem de mão. **Refazer antes de comprar.**
+(Correção: na 1ª tabela, os "R$ 560 da Decolar" eram só a ida, não ida e volta.)
 
-## Combinação mais barata
-**Ida qui 07/01 Azul AD-4444, sai 02:00 de Belém e chega 03:25 em Santarém** + **volta qua 13/01 (ou 14, 15, 17, 18,
-19, 20) Gol G3-1731, 15:10 → 16:35**.
-| Site | Total ida e volta | Link |
-|---|---|---|
-| Decolar | **R$ 560** (agrupado) | https://www.decolar.com/shop/flights/results/roundtrip/BEL/STM/2027-01-07/2027-01-13/1/0/0 |
-| 123milhas (Pix) | R$ 867 (só Azul) / R$ 898 (Azul + Gol) | https://123milhas.com/v2/busca?de=BEL&para=STM&adultos=1&criancas=0&bebes=0&ida=07-01-2027&volta=13-01-2027&classe=3&is_matrix_view=false |
-| MaxMilhas (Pix) | R$ 853 (Azul 02:00 + Azul 04:05) | https://www.maxmilhas.com.br/busca-passagens-aereas/RT/BEL/STM/2027-01-07/2027-01-13/1/0/0/EC |
-| Kayak | R$ 853 (Azul) / R$ 895 (Azul + Gol) | https://www.kayak.com.br/flights/BEL-STM/2027-01-07/2027-01-13?sort=price_a |
-| Google Voos (trechos separados) | R$ 571 + R$ 503 = R$ 1.074 | ida: https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=voos%20s%C3%B3%20ida%20de%20BEL%20para%20STM%20em%202027-01-07 |
-| Gol (site dela) | ida 07/01 a partir de R$ 909 | https://b2c.voegol.com.br/compra/busca-parceiros?pv=br&tipo=RT&de=BEL&para=STM&ida=07-01-2027&volta=13-01-2027&ADT=1&ADL=0&CHD=0&INF=0 |
-| LATAM | não carregou; LATAM só tem voo com escala (R$ 1.377+) | — |
+## Avião — melhores, total para 2 pessoas
+| Total 2 pessoas | Site | Ida | Volta | Link |
+|---|---|---|---|---|
+| **R$ 1.706** | MaxMilhas (Pix) | 07/01 Azul 02:00→03:25 | 17/01 Azul 04:05→05:30 | https://www.maxmilhas.com.br/busca-passagens-aereas/RT/BEL/STM/2027-01-07/2027-01-17/2/0/0/EC |
+| R$ 1.716 | MaxMilhas, trechos separados | 07/01 Azul 02:00 (R$ 872) | 13/01 Azul 04:05 (R$ 844) | ida: https://www.maxmilhas.com.br/busca-passagens-aereas/OW/BEL/STM/2027-01-07/2/0/0/EC · volta: https://www.maxmilhas.com.br/busca-passagens-aereas/OW/STM/BEL/2027-01-13/2/0/0/EC |
+| R$ 1.728 | 123milhas (Pix) | 07/01 Azul 02:00 | 13/01 ou 17/01 Azul 04:05 | https://123milhas.com/v2/busca?de=BEL&para=STM&adultos=2&criancas=0&bebes=0&ida=07-01-2027&volta=13-01-2027&classe=3&is_matrix_view=false |
+| R$ 1.790 | 123milhas (Pix) | 07/01 Azul 02:00 | 13/01 Gol 15:10 | (mesmo link) |
+| ~R$ 1.706 | Kayak (R$ 853/pessoa) | 07/01 Azul 02:00 | 13/01 Azul 04:05 | https://www.kayak.com.br/flights/BEL-STM/2027-01-07/2027-01-13/2adults?sort=price_a |
+| R$ 2.045 | MaxMilhas | 07/01 | 11/01 Azul 04:05 | https://www.maxmilhas.com.br/busca-passagens-aereas/RT/BEL/STM/2027-01-07/2027-01-11/2/0/0/EC |
+| R$ 2.049 | MaxMilhas | 07/01 | 08/01 Azul 23:35 | https://www.maxmilhas.com.br/busca-passagens-aereas/RT/BEL/STM/2027-01-07/2027-01-08/2/0/0/EC |
+| R$ 2.227 | MaxMilhas | 06/01 Azul 02:00 | 13/01 | — |
+| R$ 2.239 | 123milhas | 05/01 Azul 02:00 | 13/01 | — |
+Decolar: só a ida para 2 = R$ 1.118. Gol e LATAM direto saem bem mais caros. Quem faz o direto barato é a Azul (02:00).
+Regra: ida no dia 07 (voo das 02:00) e volta de 13/01 em diante = mais barato. Volta no 08 ou 11 = +R$ 340.
 
-## Ida mais barata por dia (Google Voos, só ida)
-| Dia | Menor | Voo |
-|---|---|---|
-| 01/01 sex | R$ 978 | Azul 13:00→14:20 |
-| 02/01 sáb | R$ 1.017 | Gol 13:10→14:30 |
-| 03/01 dom | R$ 1.774 | Azul 13:00→14:20 |
-| 04/01 seg | R$ 1.746 | Azul 02:00→03:25 |
-| 05/01 ter | R$ 674 | Azul 13:00→14:20 |
-| 06/01 qua | R$ 674 | Azul 02:00→03:25 (chega 06/01) |
-| **07/01 qui** | **R$ 571** | **Azul 02:00→03:25 (madrugada do dia 7)** |
+## Barco (sem preço oficial de 2026; fontes antigas)
+- AR Transportes / Macazon, Terminal Hidroviário de Belém, ~1 vez por semana, ~2,5–3 dias, sem refeição.
+- Rede R$ 200–300 por pessoa; camarote ~R$ 790–1.000 (para o camarote). Ida e volta de rede para 2 ≈ R$ 800–1.200.
+- Fontes: https://www.rome2rio.com/pt/s/Bel%C3%A9m/Santar%C3%A9m-Par%C3%A1-Brasil ·
+  https://www.oliberal.com/para/como-ir-de-belem-para-e-alter-do-chao-em-santarem-veja-as-opcoes-de-transporte-1.834800 ·
+  https://belturismo.com.br/passagens/compra-venda-de-passagem-de-navio-de-santarem-para-belem-5/
+- Não existe lancha rápida Belém–Santarém. Ônibus + balsa (Ouro e Prata) ~R$ 440–590 por pessoa:
+  https://www.buscaonibus.com.br/en/timetable/belem/santarem
 
-## Volta mais barata por dia (Google Voos, só ida)
-| Dia | Menor | Voo |
-|---|---|---|
-| 07/01 | R$ 660 | Azul 04:05→05:30 |
-| 08/01 | R$ 556 | Azul 23:35→01:00 |
-| 09/01 | R$ 1.254 | Azul |
-| 10/01 | R$ 833 | Azul |
-| 11 e 12/01 | R$ 554 | Azul 04:05→05:30 |
-| **13, 14, 15, 17, 18, 19, 20/01** | **R$ 503** | **Gol 15:10→16:35** |
-| 16/01 | R$ 554 | Azul 04:05→05:30 |
-
-Dados completos (todos os voos de cada dia): `passagens_santarem.json`. Para refazer com a data certa:
-`python D:\olx-buscas\estado\varrer_stm.py` (apagar o json antes, ou mudar as datas no topo do script).
+Dados de 1 adulto por dia (Google): `passagens_santarem.json`. Telas de 2 adultos: `D:\olx-buscas\estado\stm2\`.
+Para refazer: `python D:\olx-buscas\estado\stm2_sites.py` (apagar a pasta stm2 antes) e `estado\varrer_stm.py`.

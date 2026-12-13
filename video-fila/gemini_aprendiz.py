@@ -40,7 +40,7 @@ LICOES = BASE / "config" / "gemini_licoes.md"
 LICOES_DONO = BASE / "config" / "melhoria_licoes.md"
 PROXY = Path(r"D:\hipercool-videos\secrets\claude_proxy.json")
 PADRAO = {"promover": True, "min_certos": 3, "janela": 5, "taxa_min": 0.8, "recaida_h": 6, "ok_h": 24, "expira_h": 72,
-          "juiz": "agy/gemini-3.8-flash-high", "juizes_por_rodada": 3, "destilar_h": 24}
+          "juiz": "antigravity/gemini-3-flash", "juizes_por_rodada": 3, "destilar_h": 24}
 INICIO_GEMINI = "2026-10-26 10:00"  # antes disso os diários são do Kiro (lições); depois, do Gemini (casos)
 
 

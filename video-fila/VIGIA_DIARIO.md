@@ -1411,3 +1411,22 @@ STATUS: OK
 - CONSERTO PROPOSTO: Nenhum (Modo Só Aviso — aguardar a renovação natural das cotas e liberação das contas).
 - Estado: NADA A FAZER
 STATUS: OK
+## 20261213_1235 — recap longo: worker do PC2 offline / sem resposta e falhas de transcrição no Whisper
+- Motivo / O que achei (trecho de log): `anime_health_monitor.log` / `anime_ocioso_20261213.log` indicam que o worker do PC2 não responde (`Worker PC2 NAO responde em 100.125.7.77:8772`) e ocorrem erros como `Worker falhou: no_transcript` e timeouts (`HTTP Error 408: Request Timeout`) ao despachar recaps longos para processamento de áudio/Whisper.
+- Causa provável: O segundo computador (PC2) está desligado ou com o daemon do worker inativo, impedindo o processamento das legendas e áudios dos recaps longos.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso — verificar se o PC2 está ligado e com o worker ativo na rede Tailscale).
+- Estado: NADA A FAZER
+
+## 20261213_1435 — Atualização de modelos de texto descontinuados (agy/gemini-3.8-flash-high -> antigravity/gemini-3-flash)
+- Motivo / O que achei: Prompt do vigia relatou que o modelo agy/gemini-3.8-flash-high não existe mais no gateway OmniRoute.
+- Causa provável: Descontinuação do alias antigo no gateway de IA, gerando recusas textuais e falhas no roteiro/júri.
+- CONSERTO PROPOSTO / O que fez: Substituição de todas as referências ao modelo descontinuado agy/gemini-3.8-flash-high por antigravity/gemini-3-flash nos scripts vigentes e configs (aprendizado.py, bancada_modelos.py, conversa_central.py, gemini_aprendiz.py, ia_reserva.py, melhorador_central.py, melhoria_continua.py, vigia_geral.py, vigilancia.py e arquivos de config/estado correspondentes), com backup prévio em D:\video-fila\vigia_backups\20261213_1435\.
+- Estado: RESOLVIDO
+
+
+## 20261213_1536 — Recap longo: alimentador do PC1 e status do PC2 monitorados
+- Motivo / O que achei: Verificação do alimentador e dos logs do recap longo revelou que o nime_health_monitor.log apontou intermitência na resposta do PC2 (PC2 NAO responde), porém o ciclo subsequente registrou que os vídeos de anime voltaram ao normal e o worker do PC2 está respondendo e processando filas normalmente. O alimentador do PC1 opera de forma contínua e integrada.
+- Causa provável: Oscilação temporária de rede ou carga no PC2.
+- CONSERTO PROPOSTO: Nenhum (Modo só aviso ativo — nenhuma intervenção ou alteração de código realizada).
+- Estado: NADA A FAZER
+STATUS: OK

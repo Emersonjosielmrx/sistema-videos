@@ -1,0 +1,119 @@
+{
+ "conta": "inovaresites",
+ "produto": "landing_page",
+ "marca": "Inovare Sites",
+ "titulo": "Como uma landing page pronta transforma visita em cliente",
+ "legenda": "Atrair visitas é só o começo. O que faz diferença é guiar quem chega até entender o valor do seu produto.\nUma página de vendas pronta com vídeo de demonstração e comunicação clara mostra tudo sem rodeios. 👇\nQuer ver como aplicar isso no seu negócio? Acesse o link no perfil.\n\n👉 Chame no direct • link no perfil",
+ "roteiro": {
+  "gancho_tela": "De visita a cliente",
+  "pergunta_cliente": "Como fazer quem visita sua página virar cliente de verdade?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Antes, eu atraía visitas, mas sem um caminho claro a pessoa olhava rápido e fechava a aba.",
+    "visual": "imagem",
+    "prompt_en": "standing in a tidy, well lit modern Brazilian office with a clean desk behind him, no people in focus",
+    "cenario_en": "standing in a tidy, well lit modern Brazilian office with a clean desk behind him",
+    "real_tema": "como_funciona",
+    "destaques": [
+     "sem um caminho claro",
+     "fechava a aba"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261213_110224_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "Agora, ela cai na minha landing page pronta, assiste ao vídeo demo e entende cada detalhe.",
+    "visual": "imagem",
+    "prompt_en": "seated at a clean, tidy, well lit office desk with a closed notebook, professional setting, no people in focus",
+    "cenario_en": "seated at a clean, tidy, well lit office desk with a closed notebook, professional setting",
+    "real_tema": "como_funciona",
+    "destaques": [
+     "landing page pronta",
+     "assiste ao vídeo demo"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261213_110224_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261213_110224_1.png"
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Com essa comunicação direta, meu produto fica evidente e aquela visita vira cliente de verdade.",
+    "visual": "imagem",
+    "prompt_en": "standing in a bright, tidy, well lit Brazilian small business studio, confident posture, no people in focus",
+    "cenario_en": "standing in a bright, tidy, well lit Brazilian small business studio, confident posture",
+    "real_tema": "como_funciona",
+    "destaques": [
+     "comunicação direta",
+     "vira cliente de verdade"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261213_110224_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261213_110224_1.png"
+   }
+  ],
+  "legenda": "Atrair visitas é só o começo. O que faz diferença é guiar quem chega até entender o valor do seu produto.\nUma página de vendas pronta com vídeo de demonstração e comunicação clara mostra tudo sem rodeios. 👇\nQuer ver como aplicar isso no seu negócio? Acesse o link no perfil.",
+  "titulo": "Como uma landing page pronta transforma visita em cliente",
+  "modelo_roteiro": "gemini-4-argon",
+  "pauta_id": "jornada_do_visitante",
+  "pauta_tipo": "como_funciona",
+  "tempo_roteiro_s": 38,
+  "tentativas_roteiro": 1
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "fatos_desconhecidos",
+ "efeito_transicao": "glitch",
+ "trilha": "Beyond - Patrick Patrikios.mp3",
+ "veo": null,
+ "duracao_s": 28.29,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo",
+ "gerado_em": "2026-12-13T14:38:09",
+ "variante": "dono_tres_veo_final",
+ "cenas_dono_feitas": [],
+ "mesma_foto": false,
+ "veo_broll_feitos": [],
+ "veo_extra_feitos": [],
+ "veo_total": 0,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.84,
+   "fala": "Como fazer quem visita sua página virar cliente de verdade?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.84,
+   "fim": 11.18,
+   "fala": "Antes, eu atraía visitas, mas sem um caminho claro a pessoa olhava rápido e fechava a aba.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 2,
+   "ini": 11.18,
+   "fim": 17.65,
+   "fala": "Agora, ela cai na minha landing page pronta, assiste ao vídeo demo e entende cada detalhe.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 3,
+   "ini": 17.65,
+   "fim": 24.34,
+   "fala": "Com essa comunicação direta, meu produto fica evidente e aquela visita vira cliente de verdade.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 4,
+   "ini": 24.34,
+   "fim": 28.29,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ]
+}

@@ -14,7 +14,7 @@
     {
       "titulo": "Alarme 'reserva_zero' reabre o mesmo canal a cada 6 h sem fechar o anterior: 195 casos presos e 23,5 h de Gemini",
       "problema": "med_reserva_zero gera um alarme por canal zerado; abrir_casos só olha d['alarmes'][chave] (6 h) e não se já existe caso ABERTO com a mesma chave. Resultado: o mesmo canal vira dezenas de casos, cada um passa pelo vigia LLM (pergunta com até 45 voltas) e depois por um consertador. O problema é de estoque/produção (canal sem vídeo, canal encerrado ainda ativo), não de código: o LLM só redescobre o que reserva_status.py já diz.",
-      "evidencia": "estado\\vigilancia.json: 300 casos, 206 não fechados, 195 em 'consertar'; chaves: reserva_zero:dentrodascoisas3d 24, fatochocante 19, inventoreact 19, mundoquenaoexiste 18, esportenoturno 18, codigobilhao3d 13. vigilancia_casos.jsonl desde 17/11: 169 passos 'vigia' só de reserva-canal (de 238 no total). painel_ia desde 17/11: 234 jobs 'pergunta' agy/gemini-3.8-flash-high, mediana 222 s, 23,5 h somadas. Código: vigilancia.py:177-187 (med_reserva_zero), :603-608 (dedup só por tempo, REPETIDO_H=6 em :71).",
+      "evidencia": "estado\\vigilancia.json: 300 casos, 206 não fechados, 195 em 'consertar'; chaves: reserva_zero:dentrodascoisas3d 24, fatochocante 19, inventoreact 19, mundoquenaoexiste 18, esportenoturno 18, codigobilhao3d 13. vigilancia_casos.jsonl desde 17/11: 169 passos 'vigia' só de reserva-canal (de 238 no total). painel_ia desde 17/11: 234 jobs 'pergunta' antigravity/gemini-3-flash, mediana 222 s, 23,5 h somadas. Código: vigilancia.py:177-187 (med_reserva_zero), :603-608 (dedup só por tempo, REPETIDO_H=6 em :71).",
       "proposta": "Em abrir_casos, pular a chave se já existir caso com essa chave em etapa não final (vigia, vigia_rodando, consertar, consertando, revisar). Para categoria reserva-canal, não chamar o vigia LLM: o medidor já é a prova (ir direto para aviso/fila de produção, ou um diagnóstico sem IA: canal encerrado em contas_travadas.json, alimentador vazio em canais.json). Fechar em lote os 195 casos duplicados mantendo 1 por canal.",
       "impacto": "alto",
       "esforco": "baixo",
@@ -43,8 +43,8 @@
     },
     {
       "titulo": "Caixa do recap: cc-sobra, ag-opus-5-5 e ag-hydrogen entregaram 1 de 50 tentativas e gastam 3,2 h antes do Gemini 3.8",
-      "problema": "A cadeia do conserto de código do melhorador dos longos (melhorador_longo.json codigo: modelo=cc-sobra, reservas=[ag-opus-5-5, ag-hydrogen, agy/gemini-3.8-flash-high]) tenta sempre os 3 primeiros, que voltam '429/503 all targets were skipped ... reset after 44m' ou '(sem resposta)'. Só o Gemini 3.8 entrega. Cada passada perde de 5 a 25 min antes de chegar nele.",
-      "evidencia": "estado\\placar_modelos.jsonl (19-23/11): cc-sobra 19 tentativas, 1 entregou, 3202 s; ag-opus-5-5 17/0, 5415 s; ag-hydrogen 14/0, 3139 s; agy/gemini-3.8-flash-high 11/9. resumo_gemini.txt em D:\\hipercool-materiais\\_melhorador_caixa\\20261123_*: 'API Error: Request rejected (429) ... reset after 46m 14s', '503 ... claude-opus-5-5-high 100%'. Relatório 23/11 (D:\\tmp\\ronda_tarde.txt:167-169): Hydrogen 0/14; OmniRoute Hydrogen 0/53. Código: melhorador_longo.py:622-641, caixa_gemini.py:20 (padrão Hydrogen primeiro).",
+      "problema": "A cadeia do conserto de código do melhorador dos longos (melhorador_longo.json codigo: modelo=cc-sobra, reservas=[ag-opus-5-5, ag-hydrogen, antigravity/gemini-3-flash]) tenta sempre os 3 primeiros, que voltam '429/503 all targets were skipped ... reset after 44m' ou '(sem resposta)'. Só o Gemini 3.8 entrega. Cada passada perde de 5 a 25 min antes de chegar nele.",
+      "evidencia": "estado\\placar_modelos.jsonl (19-23/11): cc-sobra 19 tentativas, 1 entregou, 3202 s; ag-opus-5-5 17/0, 5415 s; ag-hydrogen 14/0, 3139 s; antigravity/gemini-3-flash 11/9. resumo_gemini.txt em D:\\hipercool-materiais\\_melhorador_caixa\\20261123_*: 'API Error: Request rejected (429) ... reset after 46m 14s', '503 ... claude-opus-5-5-high 100%'. Relatório 23/11 (D:\\tmp\\ronda_tarde.txt:167-169): Hydrogen 0/14; OmniRoute Hydrogen 0/53. Código: melhorador_longo.py:622-641, caixa_gemini.py:20 (padrão Hydrogen primeiro).",
       "proposta": "Antes de cada modelo da cadeia, um teste de 5 tokens (ia_reserva.testar já faz isso) e, se a resposta trouxer 'reset after Xm', guardar o modelo fora até essa hora (como ia_reserva._ate). Com o placar atual, pôr o Gemini 3.8 em 1º no codigo.reservas e deixar Hydrogen fora da caixa até voltar a entregar. Não religa nada: vale quando a dona religar o RecapMelhoradorLongo.",
       "impacto": "medio",
       "esforco": "baixo",
@@ -63,9 +63,9 @@
     },
     {
       "titulo": "Júri dos Cortes: modelo de reserva igual ao principal, então o timeout de 900 s se repete",
-      "problema": "MODELO e MODELO_RESERVA são o mesmo (antigravity/gemini-3-flash), mas o docstring diz agy/gemini-3.8-flash-high com reserva automática. Quando o 3-flash trava (900 s), o verificador tenta o MESMO modelo de novo, até 30 min por foco, 4 focos em paralelo.",
-      "evidencia": "cortes_juri.py:35-36 (MODELO = MODELO_RESERVA = 'antigravity/gemini-3-flash'); :7 do docstring cita 'agy/gemini-3.8-flash-high, reserva automática'; :232-238 (laço pelos dois). juri.log: 23 'timeout 900s' entre 21 e 23/11 (21/11: 7, 22/11: 11, 23/11: 5), ex.: '[23/11 05:50:41] [verificador historia] antigravity/gemini-3-flash falhou: timeout 900s'.",
-      "proposta": "MODELO_RESERVA = 'agy/gemini-3.8-flash-high' (o mesmo usado no texto e no vigia, 98,6% ok em modelo_texto.jsonl) e timeout do verificador em 300 s.",
+      "problema": "MODELO e MODELO_RESERVA são o mesmo (antigravity/gemini-3-flash), mas o docstring diz antigravity/gemini-3-flash com reserva automática. Quando o 3-flash trava (900 s), o verificador tenta o MESMO modelo de novo, até 30 min por foco, 4 focos em paralelo.",
+      "evidencia": "cortes_juri.py:35-36 (MODELO = MODELO_RESERVA = 'antigravity/gemini-3-flash'); :7 do docstring cita 'antigravity/gemini-3-flash, reserva automática'; :232-238 (laço pelos dois). juri.log: 23 'timeout 900s' entre 21 e 23/11 (21/11: 7, 22/11: 11, 23/11: 5), ex.: '[23/11 05:50:41] [verificador historia] antigravity/gemini-3-flash falhou: timeout 900s'.",
+      "proposta": "MODELO_RESERVA = 'antigravity/gemini-3-flash' (o mesmo usado no texto e no vigia, 98,6% ok em modelo_texto.jsonl) e timeout do verificador em 300 s.",
       "impacto": "medio",
       "esforco": "baixo",
       "risco": "baixo",
@@ -74,7 +74,7 @@
     {
       "titulo": "Pausa de 15 min do Argon depois de UMA falha manda 866 textos para a reserva sem nem tentar",
       "problema": "Qualquer erro do Argon (inclusive um 429 ou um RemoteDisconnected isolado) grava argon_pausa.txt por 900 s, e todo texto desse período vai direto pro Gemini 3.8. Isso não é desperdício de cota, mas tira o Argon de 866 textos numa semana: o modelo escolhido pela dona para o texto do vídeo não é usado, e a comparação Argon x Gemini fica torta.",
-      "evidencia": "modelo_texto.jsonl desde 17/11: as 1042 chamadas do agy/gemini-3.8-flash-high são todas reserva; reserva_de='pausa' 866, Timeout 136, 429 32. Código: claude_client.py:476-480 (pausa 900 s em qualquer erro).",
+      "evidencia": "modelo_texto.jsonl desde 17/11: as 1042 chamadas do antigravity/gemini-3-flash são todas reserva; reserva_de='pausa' 866, Timeout 136, 429 32. Código: claude_client.py:476-480 (pausa 900 s em qualquer erro).",
       "proposta": "Pausar só depois de 2 falhas seguidas, ou pausa curta (3 min) no 1º erro e 15 min a partir do 2º. Vale junto com o timeout menor (achado 4).",
       "impacto": "baixo",
       "esforco": "baixo",
@@ -84,7 +84,7 @@
     {
       "titulo": "Vigilância: 'pergunta' do vigia com mediana de 222 s e até 45 voltas para confirmar alarme simples",
       "problema": "O vigia (Gemini 3.8 via claude.exe) recebe voltas=45 e lê logs para confirmar cada alarme. Para categorias em que o medidor já é a prova (reserva-canal, postagem-facebook com 20 vigias, sem-sucesso-*), isso é caro e sem ganho: o 'falso' saiu só 24 vezes em 238 vigias na semana.",
-      "evidencia": "painel_ia desde 17/11: 223 'pergunta' agy/gemini-3.8-flash-high terminou + 11 erro, mediana 222 s. vigilancia_casos.jsonl desde 17/11: 238 'vigia', 24 'falso', 199 'real'. Código: vigilancia.py:637-644 (voltas=45, LIMITE de 10 leituras só no texto do prompt).",
+      "evidencia": "painel_ia desde 17/11: 223 'pergunta' antigravity/gemini-3-flash terminou + 11 erro, mediana 222 s. vigilancia_casos.jsonl desde 17/11: 238 'vigia', 24 'falso', 199 'real'. Código: vigilancia.py:637-644 (voltas=45, LIMITE de 10 leituras só no texto do prompt).",
       "proposta": "Por categoria, uma lista 'sem_vigia_llm' (começando por reserva-canal) que vai direto para 'real' com a evidência do medidor; para as outras, voltas=15.",
       "impacto": "baixo",
       "esforco": "baixo",

@@ -11,7 +11,7 @@ CAMADA 0 — medidores (código puro, sem IA, toda volta): ritmo de postagem (Ti
   mesmo erro repetido nos logs (postagem e produção), reel solar perdido (clipe APROVADO e montagem morreu), desktop
   parado com canal abaixo do alvo, canal com 0 dia de reserva. Cada achado = um ALARME com chave (repetido < 6 h não
   abre caso novo; reaparecido < 24 h depois de consertado = "voltou", conta contra quem consertou).
-CAMADA 1 — vigia (agy/gemini-3.8-flash-high, ilimitado): confirma se o alarme é real e acha a causa (arquivo + linha) —
+CAMADA 1 — vigia (antigravity/gemini-3-flash, ilimitado): confirma se o alarme é real e acha a causa (arquivo + linha) —
   painel_ia "pergunta". Falso alarme = caso fechado sem gastar o consertador.
 CAMADA 2 — consertador: o melhor do PLACAR entre CONSERTADORES que estiver com token agora (ia_reserva.testar; quem
   voltou a ter token entra na hora, como o sentinela). Começa revezando até cada um ter AMOSTRA casos; depois vai o de
@@ -43,13 +43,13 @@ DOC = BASE / "VIGILANCIA.md"
 sys.path.insert(0, str(BASE))
 sys.path.insert(0, r"D:\postador-de-videos\bin")
 
-VIGIA = "agy/gemini-3.8-flash-high"
+VIGIA = "antigravity/gemini-3-flash"
 CONSERTADORES = ["cw/claude-sonnet-5-5", "gemini-4-argon", "1minopus-sonnetweb", "kr/claude-sonnet-4.5"]
 # 23/11 dona: "o vigia atua de 2 formas: a DETECÇÃO pode ser qualquer modelo; o CONSERTO com o melhor disponível —
 # Argon ou Hydrogen, senão o Sonnet web, senão o Kiro". Detecção = Gemini 3.8 Flash (ilimitado; Sonnet web se ele
 # estiver fora). Conserto = 1º da lista com token, NESSA ORDEM (sem revezamento por placar). VIGIA_CADEIA_ANTIGA=1 volta.
 if os.environ.get("VIGIA_CADEIA_ANTIGA") != "1":
-    VIGIA = "agy/gemini-3.8-flash-high"
+    VIGIA = "antigravity/gemini-3-flash"
     CONSERTADORES = ["gemini-4-argon", "gemini/gemini-4-hydrogen", "cw/claude-sonnet-5-5", "kr/claude-sonnet-4.5"]
     ORDEM_FIXA = True
 else:
@@ -753,7 +753,7 @@ def _volta_em(modelo):
 def _vigia_vivo(d):
     """23/11: detecção = qualquer modelo — VIGIA (Gemini 3.8 Flash); fora dele, o Sonnet web."""
     if not _disponivel(VIGIA, d):
-        return "cw/claude-sonnet-5-5" if VIGIA != "cw/claude-sonnet-5-5" else "agy/gemini-3.8-flash-high"
+        return "cw/claude-sonnet-5-5" if VIGIA != "cw/claude-sonnet-5-5" else "antigravity/gemini-3-flash"
     return VIGIA
 
 

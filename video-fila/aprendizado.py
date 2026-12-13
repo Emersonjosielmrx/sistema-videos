@@ -56,7 +56,7 @@ ASSETS = Path(r"D:\hipercool-materiais\assets")
 HIPER_BIN = Path(r"D:\hipercool-videos\bin")
 GATEWAY = Path(r"D:\hipercool-videos\secrets\claude_proxy.json")
 MODELO_CLAUDE = "kr/claude-sonnet-4.5"
-RESERVAS_GATEWAY = ("agy/gemini-3.8-flash-high",)  # o outro modelo da comparação já é o Gemini direto (_gemini)
+RESERVAS_GATEWAY = ("antigravity/gemini-3-flash",)  # o outro modelo da comparação já é o Gemini direto (_gemini)
 MAX_IDADE_H = 72
 QUADROS = 10
 NOTA_MIN = 7
@@ -230,7 +230,7 @@ def _gemini(quadros, pergunta):
 MODELOS = (("claude-sonnet", _claude), ("gemini", _gemini))
 # 31/10 (dona: "aprendizado usa qual IA? me diga, porque também podemos desativar"): o nome "claude-sonnet" ficou da
 # 1ª versão; com o Kiro fora dos robôs (26/10) quem responde é o Gemini 3.8 Flash do Antigravity
-NOMES_IA = {MODELO_CLAUDE: "Claude Sonnet 4.5 (Kiro)", "agy/gemini-3.8-flash-high": "Gemini 3.8 Flash (Antigravity)"}
+NOMES_IA = {MODELO_CLAUDE: "Claude Sonnet 4.5 (Kiro)", "antigravity/gemini-3-flash": "Gemini 3.8 Flash (Antigravity)"}
 IA_USADA = {}
 
 

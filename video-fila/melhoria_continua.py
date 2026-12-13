@@ -71,7 +71,7 @@ PADRAO = {
     # 24/10 (dona): dupla de modelos com visões diferentes — os 2 buscam, um vota na lista do outro (só entra o que
     # os 2 aprovarem) e os 2 revisam o conserto; reprovou = desfaz e refaz com a crítica, até tentativas_max
     "dupla": True,
-    "modelo_segundo": "agy/gemini-3.8-flash-high",
+    "modelo_segundo": "antigravity/gemini-3-flash",
     "tentativas_max": 3,
     "voltas_leitura": 40,  # passos dos pedidos só de leitura (o Gemini estourava as 15 padrão em todos, 24/10)
     # 24/10 (dona: "inteligência máxima no Kiro e no Gemini, várias camadas, só o Opus economizado"):
