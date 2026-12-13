@@ -139,6 +139,146 @@
    "ideia": "De solicitações de clientes perdidas na caixa de entrada para um fluxo com tickets organizados e IA integrada.",
    "pergunta_cliente": "Como faço para ver uma demonstração do CRM funcionando para o meu negócio?",
    "criada": "2026-11-02T21:33:23"
+  },
+  {
+   "id": "vendas_suporte_separados",
+   "tipo": "dor",
+   "ideia": "O vendedor não sabe que o cliente está com um problema em aberto no suporte, situação resolvida pela união de CRM e helpdesk em um só lugar.",
+   "pergunta_cliente": "Consigo ver os chamados de suporte do cliente na mesma tela da negociação?",
+   "criada": "2026-12-12T20:08:45"
+  },
+  {
+   "id": "chatwoot_comum_vs_crm",
+   "tipo": "objecao",
+   "ideia": "O gestor acha que o Chatwoot serve apenas para responder mensagens, descobrindo que nossa versão personalizada funciona como um CRM completo com tickets.",
+   "pergunta_cliente": "O Chatwoot não é só uma ferramenta básica de chat?",
+   "criada": "2026-12-12T20:08:45"
+  },
+  {
+   "id": "jornada_contato_ticket",
+   "tipo": "como_funciona",
+   "ideia": "Apresentar o passo a passo de como uma conversa comum de atendimento é convertida em ticket dentro do CRM personalizado.",
+   "pergunta_cliente": "Como funciona para transformar uma conversa de atendimento em chamado?",
+   "criada": "2026-12-12T20:08:45"
+  },
+  {
+   "id": "loja_virtual_pos_venda",
+   "tipo": "caso_de_uso",
+   "ideia": "Um e-commerce centraliza as dúvidas sobre entrega e as novas tentativas de compra no mesmo histórico com apoio da IA.",
+   "pergunta_cliente": "Dá para gerenciar pedidos de troca e novos contatos no mesmo sistema?",
+   "criada": "2026-12-12T20:08:45"
+  },
+  {
+   "id": "ia_substitui_atendente",
+   "tipo": "pergunta_frequente",
+   "ideia": "Explicar como a IA atua no atendimento sem eliminar o contato humano, ajudando a organizar o fluxo no CRM.",
+   "pergunta_cliente": "A inteligência artificial vai substituir totalmente meus atendentes?",
+   "criada": "2026-12-12T20:08:45"
+  },
+  {
+   "id": "planilha_para_crm_tickets",
+   "tipo": "antes_depois",
+   "ideia": "Do controle de pendências feito em planilhas paralelas para a gestão completa de tickets e histórico dentro da mesma plataforma.",
+   "pergunta_cliente": "Como faço para sair das planilhas de controle de chamados?",
+   "criada": "2026-12-12T20:08:45"
+  },
+  {
+   "id": "cliente_cobrando_posicionament",
+   "tipo": "dor",
+   "ideia": "O cliente fica irritado cobrando prazo de resposta porque a equipe não visualiza o status do helpdesk integrado.",
+   "pergunta_cliente": "Tem como meus clientes acompanharem o andamento do ticket sem confusão?",
+   "criada": "2026-12-12T20:08:45"
+  },
+  {
+   "id": "negocio_muito_especifico",
+   "tipo": "objecao",
+   "ideia": "O empresário acredita que seu segmento tem processos incomuns demais, vendo que o CRM é feito sob medida a partir do Chatwoot para o seu fluxo.",
+   "pergunta_cliente": "Vocês adaptam o sistema para as etapas específicas da minha empresa?",
+   "criada": "2026-12-12T20:08:45"
+  },
+  {
+   "id": "fluxo_ia_e_tickets",
+   "tipo": "como_funciona",
+   "ideia": "Mostrar como a IA integrada atua em conjunto com a abertura de tickets para direcionar o atendimento certo.",
+   "pergunta_cliente": "Como a inteligência artificial ajuda a direcionar os chamados?",
+   "criada": "2026-12-12T20:08:45"
+  },
+  {
+   "id": "prestador_servicos_contratos",
+   "tipo": "caso_de_uso",
+   "ideia": "Uma empresa de manutenção acompanha a renovação de contratos e os chamados técnicos dos clientes em um único lugar.",
+   "pergunta_cliente": "Consigo cuidar dos meus clientes recorrentes e dos chamados técnicos juntos?",
+   "criada": "2026-12-12T20:08:45"
+  },
+  {
+   "id": "duvida_instalacao_chatwoot",
+   "tipo": "pergunta_frequente",
+   "ideia": "Esclarecer que a empresa recebe o CRM já configurado e personalizado com IA, sem precisar lidar com código do Chatwoot.",
+   "pergunta_cliente": "Eu mesmo preciso instalar e configurar o Chatwoot no meu servidor?",
+   "criada": "2026-12-12T20:08:45"
+  },
+  {
+   "id": "informacoes_espalhadas_unifica",
+   "tipo": "antes_depois",
+   "ideia": "De dados de contato espalhados em blocos de notas para um perfil unificado com histórico e chamados vinculados.",
+   "pergunta_cliente": "Como centralizar os dados do cliente que hoje ficam espalhados?",
+   "criada": "2026-12-12T20:08:45"
+  },
+  {
+   "id": "atendente_sobrecarregado_ia",
+   "tipo": "dor",
+   "ideia": "A equipe não dá conta de registrar os dados do contato manualmente, contando com a IA integrada para organizar o fluxo de atendimento.",
+   "pergunta_cliente": "Como a IA pode aliviar a sobrecarga de digitação da minha equipe?",
+   "criada": "2026-12-12T20:08:45"
+  },
+  {
+   "id": "medo_complexidade_helpdesk",
+   "tipo": "objecao",
+   "ideia": "O dono da empresa tem receio de que um sistema de tickets seja burocrático para a equipe, descobrindo a simplicidade do helpdesk integrado.",
+   "pergunta_cliente": "Meus atendentes vão achar difícil usar um sistema de tickets?",
+   "criada": "2026-12-12T20:08:45"
+  },
+  {
+   "id": "historico_completo_tela",
+   "tipo": "como_funciona",
+   "ideia": "Demonstrar a visualização centralizada onde cada mensagem, chamado e dado do cliente aparecem na mesma linha do tempo.",
+   "pergunta_cliente": "Onde fica registrado tudo o que o cliente já conversou conosco?",
+   "criada": "2026-12-12T20:08:45"
+  },
+  {
+   "id": "agencia_projetos_suporte",
+   "tipo": "caso_de_uso",
+   "ideia": "Uma agência recebe solicitações de ajustes de clientes como tickets organizados enquanto mantém o relacionamento comercial ativo no CRM.",
+   "pergunta_cliente": "Dá para receber pedidos de alteração de clientes sem misturar com novas vendas?",
+   "criada": "2026-12-12T20:08:45"
+  },
+  {
+   "id": "diferenca_crm_padrao",
+   "tipo": "pergunta_frequente",
+   "ideia": "Explicar a vantagem de ter atendimento, tickets e CRM reunidos no Chatwoot personalizado em vez de contratar softwares separados.",
+   "pergunta_cliente": "Qual a vantagem de ter o helpdesk integrado direto no CRM?",
+   "criada": "2026-12-12T20:08:45"
+  },
+  {
+   "id": "sem_controle_demandas_para_tic",
+   "tipo": "antes_depois",
+   "ideia": "De pedidos de suporte perdidos no meio de conversas informais para uma fila organizada de tickets com histórico.",
+   "pergunta_cliente": "Como ter certeza de que nenhuma solicitação de cliente foi esquecida?",
+   "criada": "2026-12-12T20:08:45"
+  },
+  {
+   "id": "retrabalho_historico_ausente",
+   "tipo": "dor",
+   "ideia": "Dois atendentes respondem coisas diferentes para a mesma pessoa por falta de um histórico unificado de chamados.",
+   "pergunta_cliente": "Como evitar que dois atendentes passem informações conflitantes pro mesmo cliente?",
+   "criada": "2026-12-12T20:08:45"
+  },
+  {
+   "id": "ajuste_ao_crescimento",
+   "tipo": "objecao",
+   "ideia": "O gestor teme que a plataforma não acompanhe as mudanças do seu processo, descobrindo a flexibilidade da personalização a partir do Chatwoot.",
+   "pergunta_cliente": "O sistema continua atendendo se os processos da minha empresa mudarem?",
+   "criada": "2026-12-12T20:08:45"
   }
  ]
 }

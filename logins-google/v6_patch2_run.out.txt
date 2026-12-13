@@ -1,0 +1,29 @@
+=== aplicar patch v6 parte 2 (about + remover botao update) ===
+FALTOU  toolbox/source/about.cpp: '    "LightningMods   John Tornblom   EchoStretch   Spec'
+FALTOU  toolbox/source/about.cpp: '    "Obrigado a todos que testaram o " NAME_SYM " nos s'
+FALTOU  toolbox/source/about.cpp: '    "etaHEN (+ its forks)   PS4-HEN   Orbis Toolbox",\n '
+FALTOU  toolbox/source/about.cpp: '    lines.push_back(std::string("Obrigado por escolher '
+FALTOU  toolbox/source/about.cpp: '      "Considere uma pequena doa��o @ https://www.githu'
+ok  removido botao update em toolbox/headers/toolbox_internal.h
+
+=== fim patch2 ===
+=== mudancas ===
+ M source/shellui/toolbox/headers/toolbox_internal.h
+?? source/shellui/toolbox/headers/toolbox_internal.h.v6b.bak
+=== commit + push ===
+warning: in the working copy of 'source/shellui/toolbox/headers/toolbox_internal.h', LF will be replaced by CRLF the next time Git touches it
+[v6 b0e8900] v6: substituir Sobre pelas infos Inovare/Emerson e remover botao de atualizar
+ 2 files changed, 402 insertions(+), 2 deletions(-)
+ create mode 100644 source/shellui/toolbox/headers/toolbox_internal.h.v6b.bak
+git : To https://github.com/Emersonjosielmrx/nexHEN.git
+No D:\logins-google\v6_patch2_run.ps1:15 caractere:1
++ git push fork v6:v6 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (To https://gith...lmrx/nexHEN.git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   1461574..b0e8900  v6 -> v6
+=== runs ===
+in_progress		v6: substituir Sobre pelas infos Inovare/Emerson e remover botao de a…	Build	v6	push	49056444966	13s	2026-12-13T02:27:38Z
+completed	success	v6: Sobre com contato Emerson Dev + remover botao atualizar + quick m…	Build	v6	push	49029381050	3m3s	2026-12-12T21:37:05Z
+completed	success	Menu e avisos do shellui traduzidos para PT-BR	Build	ptbr	push	48905593460	3m28s	2026-12-12T00:25:12Z

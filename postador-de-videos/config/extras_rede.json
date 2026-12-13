@@ -722,8 +722,8 @@
    "comentario": {
     "texto": "Você escolheria: A) Continuar mesmo cansado ou B) Parar e tentar outro dia?",
     "status": "aviso: o comentário não apareceu depois de enviar",
-    "em": "2026-12-12T19:18:32",
-    "tentativas": 3
+    "em": "2026-12-12T23:17:27",
+    "tentativas": 4
    }
   }
  },
@@ -736,6 +736,45 @@
     "texto": "Qual criatura do fundo do mar te assusta mais?",
     "status": "pendente: comentário postado; fixar libera depois da verificação do canal",
     "em": "2026-12-12T14:41:02",
+    "tentativas": 1
+   }
+  }
+ },
+ "E5-keN0mvzo": {
+  "canal": "novo_clinicalucrativaia",
+  "titulo": "Essa SERRA ELÉTRICA detecta seu dedo e TRAVA sozinha! 😱 #shorts #saude",
+  "publish_at": "2026-12-13T00:00:00.000Z",
+  "extras": {
+   "comentario": {
+    "texto": "Será que um dia vamos ter sensores assim em bisturis e equipamentos de clínica?",
+    "status": "pendente: comentário postado; fixar libera depois da verificação do canal",
+    "em": "2026-12-12T21:22:53",
+    "tentativas": 1
+   }
+  }
+ },
+ "ZFhEb4ToRyI": {
+  "canal": "novo_clinicalucrativaia",
+  "titulo": "ESSA é a REDE mais INCRÍVEL do CORPO e ela CAI aos 50 😱 #shorts #saude",
+  "publish_at": "2026-12-13T01:00:00.000Z",
+  "extras": {
+   "comentario": {
+    "texto": "A) Meus pacientes adoram saber disso na consulta | B) Prefiro focar só no diagnóstico e tratamento",
+    "status": "aviso: o comentário não apareceu depois de enviar",
+    "em": "2026-12-12T22:18:31",
+    "tentativas": 1
+   }
+  }
+ },
+ "NLX25zop3qE": {
+  "canal": "novo_fatochocante",
+  "titulo": "Qual é o segredo BIZARRO do seu corpo? 🩸 #shorts #curiosidades",
+  "publish_at": "2026-12-13T01:30:00.000Z",
+  "extras": {
+   "comentario": {
+    "texto": "Comenta aqui: qual parte do corpo humano você acha mais impressionante?",
+    "status": "pendente: comentário postado; fixar libera depois da verificação do canal",
+    "em": "2026-12-12T23:17:27",
     "tentativas": 1
    }
   }

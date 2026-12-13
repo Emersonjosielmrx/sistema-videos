@@ -1,6 +1,6 @@
 # Aprendizado com os parceiros — PARA IMPLEMENTAR (refeito a cada rodada; não editar à mão)
 
-Atualizado 12/12/2026 19:51. Gerado por D:\video-fila\aprendizado.py.
+Atualizado 12/12/2026 22:27. Gerado por D:\video-fila\aprendizado.py.
 
 OBRIGATÓRIO (dona 01/11): ninguém implanta isto sozinho — o chat que for melhorar vídeo analisa estes itens
 ANTES de editar e marca cada um. Passo a passo: D:\video-fila\aprendizado\LEIA_ANTES_DE_MELHORAR.md
@@ -14,7 +14,7 @@ com backup) ou descartar com motivo. Depois:
 Candidato = o dono não respondeu em 24 h e a nota era >= 7: é sugestão, não ordem. Cuidado com o que já existe
 na produção, com humor/visual que derruba monetização e com marca do parceiro (não copiar marca).
 
-## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (2)
+## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (4)
 
 ### 1. [visual] Estilo visual Cyberpunk Edgerunners com iluminação de alto contraste neon (azul/magenta) e sobreposição de HUDs/interfaces digitais translúcidas sobre os personagens.
 - visto em 1 vídeo(s) · nota máx. 9 · modelos: gemini
@@ -29,6 +29,20 @@ na produção, com humor/visual que derruba monetização e com marca do parceir
 - por que é novo: Foco estético em cenas de atmosfera sombria/cinematográfica com personagens mascarados que difere do nosso padrão atual de memes e vídeos genéricos.
 - exemplos: https://www.youtube.com/watch?v=i0G seg 73.3 (trecho 2e195ed2.mp4)
 - ids: 2e195ed2
+
+### 3. [visual] Uso de HUD/elementos holográficos em azul e verde sobrepostos à cena (como na imagem 4)
+- visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
+- como aplicar: Adicionar elementos de UI futurista translúcidos com gráficos de dados em cenas de suspense ou tecnologia.
+- por que é novo: Atualmente não utilizamos sobreposições de interfaces holográficas de monitoramento em estilo sci-fi em nossos vídeos.
+- exemplos: https://www.youtube.com/watch?v=rQH0g3U4mjc seg 585.8 (trecho 3ef88a25.mp4)
+- ids: 3ef88a25
+
+### 4. [outro] Plano zenital/overhead extremo olhando de cima de uma varanda circular para um salão com cultistas (imagem 1)
+- visto em 1 vídeo(s) · nota máx. 7 · modelos: gemini
+- como aplicar: Inserir tomadas de cima para baixo em momentos de revelação de conspirações ou reuniões misteriosas.
+- por que é novo: Pouco exploramos ângulos de câmera puramente verticais (top-down) dramáticos para estabelecer cenários complexos.
+- exemplos: https://www.youtube.com/watch?v=rQH0g3U4mjc seg 83.7 (trecho 120dfee9.mp4)
+- ids: 120dfee9
 
 ## B. Candidatos (sem resposta em 24 h): 520 grupo(s), os 40 mais fortes
 

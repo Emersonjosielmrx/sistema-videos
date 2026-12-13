@@ -1,0 +1,29 @@
+=== topo da pagina Sobre ===
+substituindo linhas 73..75:
+  antes L73:     lines.push_back(std::string("Obrigado por escolher o " NAME_SYM " ") +
+  antes L74:                     version_name + " (build " + build_number +
+  antes L75:                     "), c�digo aberto por ItsJokerZz.");
+depois:
+  L73:     lines.push_back(std::string("Inovare Desbloqueio - PS4"));
+  L74:     lines.push_back(std::string("Emerson Dev  -  WhatsApp 91 98469-8653"));
+  L75:     lines.push_back(std::string("Pix para doacoes: 91 98407-4247"));
+escrito
+=== conferir que about.cpp compila (sintaxe: contar chaves/aspas balanceadas basicamente) ===
+aspas duplas: 88 (deve ser par)
+=== remover os .bak para nao irem pro commit ===
+=== commit final v6 ===
+[v6 4e944a8] v6: pagina Sobre completa com infos Inovare/Emerson (topo + listas + suporte)
+ 3 files changed, 26 insertions(+), 860 deletions(-)
+ delete mode 100644 source/shellui/toolbox/headers/toolbox_internal.h.v6b.bak
+ delete mode 100644 source/shellui/toolbox/source/quick_menu.cpp.v6.bak
+git : To https://github.com/Emersonjosielmrx/nexHEN.git
+No D:\logins-google\v6_final.ps1:20 caractere:1
++ git push fork v6:v6 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (To https://gith...lmrx/nexHEN.git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   b0e8900..4e944a8  v6 -> v6
+=== runs ===
+in_progress		v6: pagina Sobre completa com infos Inovare/Emerson (topo + listas + …	Build	v6	push	49056710355	15s	2026-12-13T02:30:39Z
+completed	success	v6: substituir Sobre pelas infos Inovare/Emerson e remover botao de a…	Build	v6	push	49056444966	1m31s	2026-12-13T02:27:38Z
