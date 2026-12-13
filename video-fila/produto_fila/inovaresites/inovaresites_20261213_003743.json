@@ -1,0 +1,130 @@
+{
+ "conta": "inovaresites",
+ "produto": "landing_page",
+ "marca": "Inovare Sites",
+ "titulo": "Transforme visitas em clientes com página pronta",
+ "legenda": "Perdendo vendas por falta de uma apresentação clara? Tenha uma página de vendas pronta e vídeo de demonstração para apresentar seu produto.\n\nSaiba mais no link do perfil.\n\n👉 Chame no direct • link no perfil",
+ "roteiro": {
+  "gancho_tela": "Visitas que não compram?",
+  "pergunta_cliente": "Por que as pessoas olham meu produto na internet e não compram?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Eu percebia muitos acessos ao meu perfil, mas as pessoas iam embora sem comprar por falta de explicação.",
+    "visual": "apresentador",
+    "cenario_en": "modern and tidy small business office in Brazil, clean desk, well lit, professional ambiance",
+    "destaques": [
+     "muitos acessos",
+     "iam embora"
+    ],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261213_004253_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "A página de vendas pronta une comunicação clara e vídeo demo para apresentar o produto com total clareza.",
+    "visual": "veo",
+    "prompt_en": "cinematic footage of a modern small business desk in Brazil, entrepreneur working on a laptop, elegant lighting, shallow depth of field, over the shoulder view",
+    "destaques": [
+     "página de vendas",
+     "apresentar o produto"
+    ],
+    "conversa": [
+     {
+      "de": "cliente",
+      "texto": "Vi o link no perfil, como funciona esse serviço?"
+     },
+     {
+      "de": "empresa",
+      "texto": "Na nossa página pronta tem um vídeo de demonstração explicando tudo."
+     },
+     {
+      "de": "cliente",
+      "texto": "Perfeito, assisti ao vídeo e ficou bem claro!"
+     }
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Com a estrutura certa e comunicação alinhada, passei a transformar visita em cliente sem complicação.",
+    "visual": "imagem",
+    "cenario_en": "modern and tidy small business office in Brazil, clean desk, well lit, professional ambiance",
+    "destaques": [
+     "comunicação alinhada",
+     "transformar visita"
+    ],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261213_004253_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261213_004253_1.png",
+    "prompt_en": "modern and tidy small business office in Brazil, clean desk, well lit, professional ambiance, no people in focus"
+   }
+  ],
+  "legenda": "Perdendo vendas por falta de uma apresentação clara? Tenha uma página de vendas pronta e vídeo de demonstração para apresentar seu produto.\n\nSaiba mais no link do perfil.",
+  "titulo": "Transforme visitas em clientes com página pronta",
+  "modelo_roteiro": "antigravity/gemini-3.8-flash-tiered (Argon falhou)",
+  "pauta_id": "visitante_que_some",
+  "pauta_tipo": "dor",
+  "tempo_roteiro_s": 309,
+  "tentativas_roteiro": 2
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "fatos_desconhecidos",
+ "efeito_transicao": "fogo",
+ "trilha": "calm_chill.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\inovaresites_20261213_003743\\veo_2.mp4",
+ "duracao_s": 30.92,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-13T02:57:59",
+ "variante": "cinco_veo",
+ "cenas_dono_feitas": [
+  1
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [
+  2
+ ],
+ "veo_extra_feitos": [
+  "abertura",
+  "cartao"
+ ],
+ "veo_total": 4,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.82,
+   "fala": "Por que as pessoas olham meu produto na internet e não compram?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.82,
+   "fim": 12.65,
+   "fala": "Eu percebia muitos acessos ao meu perfil, mas as pessoas iam embora sem comprar por falta de explicação.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 12.65,
+   "fim": 19.99,
+   "fala": "A página de vendas pronta une comunicação clara e vídeo demo para apresentar o produto com total clareza.",
+   "tipo": "veo"
+  },
+  {
+   "n": 3,
+   "ini": 19.99,
+   "fim": 26.97,
+   "fala": "Com a estrutura certa e comunicação alinhada, passei a transformar visita em cliente sem complicação.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 4,
+   "ini": 26.97,
+   "fim": 30.92,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ]
+}

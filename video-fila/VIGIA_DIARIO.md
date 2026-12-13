@@ -1399,3 +1399,8 @@ STATUS: OK
 - Causa provável: Alerta recorrente baseado em histórico ou resquício em arquivos desativados/logs.
 - CONSERTO PROPOSTO / O que fez: Validação exaustiva e backup preventivo dos arquivos críticos em D:\video-fila\vigia_backups\20261212_1815\. Nenhuma ocorrência ativa encontrada em bin/.
 - Estado: RESOLVIDO
+## 20261213_0015 — recap longo: 25 de 25 GPUs sem conta (contas verificadas: 0 de 90)
+- Motivo / O que achei (trecho de log): anime_health_monitor.log / anime_ocioso.log indicam que o recap longo está pausado porque todas as 25 GPUs estão sem conta livre ou verificada, com 0 de 90 contas verificadas disponíveis.
+- Causa provável: Esgotamento temporário das cotas, banimentos ou necessidade de revalidação das contas livres nas plataformas de geração para os recaps longos.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso — aguardar a renovação natural das cotas e liberação das contas).
+- Estado: NADA A FAZER

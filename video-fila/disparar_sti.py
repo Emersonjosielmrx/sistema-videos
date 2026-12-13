@@ -487,22 +487,26 @@ def _escolher_esportes(pdi, anime_discover, c, ocioso):
     return None
 
 
+class _Esperar(RuntimeError):
+    pass
+
+
 def disparar():
     """Escolhe, baixa, manda e dispara 1 Short no STI. Devolve o rótulo; RuntimeError com o motivo quando não dá."""
     if os.environ.get("STI_SHORTS") == "0":
-        raise RuntimeError("STI_SHORTS=0")
+        raise _Esperar("STI_SHORTS=0")
     try:
         import controle
         ok, motivo = controle.ligado(ALVO, "producao")
         if not ok:
-            raise RuntimeError(f"desligado: {motivo}")
+            raise _Esperar(f"desligado: {motivo}")
     except ImportError:
         pass
     if _falhas() >= 3:
         raise RuntimeError(f"STI pausado: 3 Shorts seguidos falharam lá ({FALHOU.name})")
     livre, motivo = _sti_livre()
     if not livre:
-        raise RuntimeError(f"STI ocupado ({motivo})")
+        raise _Esperar(f"STI ocupado ({motivo})")
     import ocioso
     ocioso.log = log
     sys.path.insert(0, str(PROD / "bin"))
@@ -526,7 +530,7 @@ def disparar():
         else:
             esc = ocioso._escolher_pc2(pdi, anime_discover, c)
             if not esc:
-                raise RuntimeError("nenhum canal que falta tem vídeo novo (ou filas cheias)")
+                raise _Esperar("nenhum canal que falta tem vídeo novo (ou filas cheias)")
             alvo, escolha, cand = esc
             tmp = None
     fonte, tipo = escolha[0], escolha[1]
@@ -605,6 +609,9 @@ def main():
             return 0
         try:
             log("OK: " + disparar())
+            return 0
+        except _Esperar as e:
+            log(f"STI: {e}")
             return 0
         except RuntimeError as e:
             log(f"STI: {e}")

@@ -781,3 +781,12 @@ efazer_caps.log mostra histórico recente de processamento de capítulos. Nenhum
 - O que fiz: Nenhum código alterado (Modo Só Aviso). Verificação da RAM otimizada pelo Wise Memory Optimizer e processos pythonw estáveis.
 - CONSERTO PROPOSTO: nenhum
 - Estado: NADA A FAZER
+## 20261213_0255 — Ronda de rotina e verificação da fila automática (Modo Só Aviso)
+- Motivo: Ronda de rotina do vigia para verificar se a fila está andando de verdade, checar travamentos e relatar o estado da produção.
+- O que achei (com trecho de log):
+  - [10:46:26 a 02:46:26] O arquivo ila_postagem.log registra ciclos regulares a cada 20 minutos com a mensagem "Shorts em pt: canal parado, sai já" e execuções contínuas de postagem e checagem de métricas.
+  - [10:22:10 a 04:03:15] O arquivo ila_ciclo.log indica periodicamente "fila de capítulos terminada — adicione a próxima obra em config/fila.json" (a fila principal de renderização do The Inheritor foi concluída, pois todos os capítulos programados já foram renderizados).
+  - Processos Python e pythonw ativos rodam normalmente sem travamentos, consumindo CPU de forma saudável.
+- O que fiz: Nenhuma alteração em código, configuração ou processos (Modo Só Aviso estrito). Apenas leitura e registro.
+- CONSERTO PROPOSTO: Nenhum. A fila de capítulos foi concluída com sucesso (The Inheritor finalizado) e o sistema aguarda a inserção de uma nova obra em config/fila.json para retomar novos renders, enquanto as tarefas de rotina, Shorts e checagens continuam ativas.
+- Estado: NADA A FAZER

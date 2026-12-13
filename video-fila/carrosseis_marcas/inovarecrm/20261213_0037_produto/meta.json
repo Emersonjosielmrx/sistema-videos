@@ -1,0 +1,22 @@
+{
+ "conta": "inovarecrm",
+ "marca": "Inovare CRM",
+ "capa": "Sua equipe esquece de dar retorno depois da conversa?",
+ "origem": "roteiro do vídeo de produto",
+ "slides": [
+  {
+   "titulo": "O problema",
+   "texto": "Antes, uma conversa terminava no atendimento e ninguém lembrava de acompanhar o pedido depois."
+  },
+  {
+   "titulo": "Como funciona",
+   "texto": "No CRM Chatwoot IA, a conversa entra no atendimento, vira um ticket personalizado e fica salva no histórico do cliente."
+  },
+  {
+   "titulo": "O resultado",
+   "texto": "Hoje eu acompanho cada chamado aberto junto com o histórico, sem perder nenhum detalhe do cliente."
+  }
+ ],
+ "legenda": "Transforme conversas comuns de atendimento em tickets organizados no mesmo lugar.\nCom atendimento, chamados e histórico integrados, sua equipe não perde o fio de nenhuma solicitação.\nConheça o CRM personalizado no link no perfil. 👇\n\n👉 Chame no direct • link no perfil",
+ "gerado_em": "2026-12-13T00:37:41"
+}

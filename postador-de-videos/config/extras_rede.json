@@ -722,8 +722,8 @@
    "comentario": {
     "texto": "Você escolheria: A) Continuar mesmo cansado ou B) Parar e tentar outro dia?",
     "status": "aviso: o comentário não apareceu depois de enviar",
-    "em": "2026-12-12T23:17:27",
-    "tentativas": 4
+    "em": "2026-12-13T02:21:22",
+    "tentativas": 5
    }
   }
  },
@@ -760,9 +760,9 @@
   "extras": {
    "comentario": {
     "texto": "A) Meus pacientes adoram saber disso na consulta | B) Prefiro focar só no diagnóstico e tratamento",
-    "status": "aviso: o comentário não apareceu depois de enviar",
-    "em": "2026-12-12T22:18:31",
-    "tentativas": 1
+    "status": "aviso: Error: Page.goto: net::ERR_TIMED_OUT at https://www.youtube.com/watch?v=ZFhEb4ToRyI\nCall log:\n  - navigating to \"https://www.yo",
+    "em": "2026-12-13T01:23:23",
+    "tentativas": 2
    }
   }
  },
