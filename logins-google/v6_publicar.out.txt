@@ -1,0 +1,99 @@
+=== 1) baixar artefato do build v6 ===
+
+Name            Length
+----            ------
+nexHEN-PS4.elf 1808144
+payload.bin    1721168
+
+
+nexhen.bin v6: 1721168 bytes SHA=A38514FC81F772EF
+=== 2) conferir que as infos estao dentro ===
+  91 98469-8653                  x4
+  91 98407-4247                  x3
+  Emerson Dev                    x3
+  Inovare Desbloqueio            x3
+  Instalar Pacote                x1
+  Configuracoes                  x1
+  Package Installer              x0
+  Configuration                  x0
+  Atualizar nexHEN               x0
+  id_button_update_toolbox       x1
+=== 3) criar /v6/ como copia da raiz ===
+arquivos da v6 (vindos da raiz):
+
+Name            Length
+----            ------
+.nojekyll            0
+1150_1202.js    272018
+1250_13.js      190747
+1302_1352.js    189306
+1400_1402.js    229121
+cache.html        1812
+Cache.manifest     238
+exploit10.js    153812
+exploit5.js     887606
+exploit6.js    1422442
+exploit7_9.js   157003
+goldhen.bin     298776
+index.html        9454
+nexhen.bin     1717920
+payload.bin    1720384
+rpc_worker.js     5581
+style.css         3836
+worker.js        95475
+
+
+=== 4) por o novo nexhen.bin e o aviso ===
+novo v6 nexhen.bin: 1721168 bytes
+=== 5) index.html v6: usa so o 1400_1402 (so pro fw do dono) para ser leve ===
+index.html v6: 6932 bytes
+=== 6) remover arquivos que a v6 nao usa (so 14.02) ===
+removido: 1150_1202.js
+removido: 1250_13.js
+removido: 1302_1352.js
+removido: exploit5.js
+removido: exploit6.js
+removido: exploit7_9.js
+removido: exploit10.js
+removido: payload.bin
+=== 7) manifest v6 ===
+
+Name            Length
+----            ------
+.nojekyll            0
+1400_1402.js    229121
+cache.html        1812
+Cache.manifest     141
+goldhen.bin     298776
+index.html        6932
+nexhen.bin     1721168
+rpc_worker.js     5581
+style.css         3836
+worker.js        95475
+
+
+=== 8) commit + push ===
+warning: in the working copy of 'v6/Cache.manifest', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'v6/index.html', LF will be replaced by CRLF the next time Git touches it
+[main 7aed60f] v6: nexHEN recompilado com Sobre Inovare, sem botao update, quick menu PT-BR. So 14.02 (leve).
+ 10 files changed, 10280 insertions(+)
+ create mode 100644 v6/.nojekyll
+ create mode 100644 v6/1400_1402.js
+ create mode 100644 v6/Cache.manifest
+ create mode 100644 v6/cache.html
+ create mode 100644 v6/goldhen.bin
+ create mode 100644 v6/index.html
+ create mode 100644 v6/nexhen.bin
+ create mode 100644 v6/rpc_worker.js
+ create mode 100644 v6/style.css
+ create mode 100644 v6/worker.js
+git : To https://github.com/Emersonjosielmrx/inovare.git
+No D:\logins-google\v6_publicar.ps1:263 caractere:1
++ git push origin main 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (To https://gith...mrx/inovare.git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   a9c8aed..7aed60f  main -> main
+7aed60f v6: nexHEN recompilado com Sobre Inovare, sem botao update, quick menu PT-BR. So 14.02 (leve).
+a9c8aed raiz: suporte a TODOS os firmwares (5.05 ate 14.02) com visual v5

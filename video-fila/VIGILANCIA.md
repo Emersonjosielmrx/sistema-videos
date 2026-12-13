@@ -1,37 +1,34 @@
-# Vigilância 24 h — 2026-12-13T03:51:01
+# Vigilância 24 h — 2026-12-13T07:50:57
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (27)
+## Alarmes desta volta (24)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
 - tarefa GloboSolar_Reel terminou com erro 267014
 - tarefa GloboSolar_Carrossel terminou com erro 267014
-- facebook: mesmo erro 10x em 6 h
-- facebook: mesmo erro 6x em 6 h
-- facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 210 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 125 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 208 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 83 h (limite 30 h)
-- Longos no YouTube: sem sucesso há 295 h (limite 36 h)
+- Carrossel Advance Solar: sem sucesso há 214 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 129 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 212 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 87 h (limite 30 h)
+- Longos no YouTube: sem sucesso há 299 h (limite 36 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal imovelemfoco com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
-- celulares: mesmo erro 4x em 6 h
 - celulares: 6 vídeos esperando conferência da troca da @
 - celulares: 3 celulares fora do adb
-- [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 12 06:10)
-- [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 12 06:20)
+- [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 13 06:10)
+- [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 13 06:20)
 - [ronda] TAREFAS COM ERRO: FacebookPaginas (0x41306, 12 23:20)
 - [ronda] TAREFAS COM ERRO: GloboSolar_Carrossel (0x41306, 12 23:20)
 - [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 12 21:20)
+- [ronda] TAREFAS COM ERRO: PainelExterno (0x1, 13 07:19)
 - [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 13 01:30)
 - [ronda] TAREFAS COM ERRO: RecapCentralCasaLiberar (0x1, 11 21:05)
 - [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 - [ronda] hp: !! servicos falhos: systemd-coredump@0-379137-0.service
 
-## Casos abertos (131)
+## Casos abertos (133)
 - [revisar] [ronda] TAREFAS COM ERRO: ShortsNoASUSX (0x1, 30 18:16) (gemini-4-argon)
 - [consertar] celulares: 6 vídeos esperando conferência da troca da @ (gemini-4-argon)
 - [consertar] celulares: mesmo erro 4x em 6 h (gemini-4-argon)
@@ -163,9 +160,10 @@
 - [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: PesquisaPS5_12dez (-)
 - [consertar] Short sem-obra-af7a08_cap1_20261212 saiu com problema de qualidade (-)
 - [consertar] canal imovelemfoco com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
+- [consertar] facebook: mesmo erro 10x em 6 h (-)
+- [consertar] [ronda] TAREFAS COM ERRO: PainelExterno (0x1, 13 07:19) (-)
 
 ## Últimos fechados
-- [falso] [ronda] asus: !! TEMPERATURA ACIMA DE 90 C (91 C) — - / -
 - [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): ClaudeGhRefresh — - / -
 - [sem_mudanca] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): RepostarVel80_27_29 — gemini-4-argon / -
 - [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): ClaudeInterativo — - / -
@@ -180,6 +178,7 @@
 - [sem_mudanca] facebook: mesmo erro 5x em 6 h — gemini-4-argon / -
 - [sem_mudanca] Facebook Fio da Meada: mesmo erro 3x em 6 h — gemini-4-argon / -
 - [dona] canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) — gemini-4-argon / -
+- [falso] facebook: mesmo erro 6x em 6 h — - / -
 
 ## Placar dos consertadores
 - **gemini-4-argon**: 134 casos, nota 2% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/26 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/3 (voltou 0), sem-sucesso-longos: 0/2 (voltou 0), sem-sucesso-msenergy: 0/3 (voltou 0), postagem-celulares: 0/13 (voltou 0), ronda-tarefa: 0/52 (voltou 0), ronda-producao-de-video: 0/4 (voltou 0), sem-sucesso-cortes: 0/3 (voltou 0), ronda-asusx: 0/5 (voltou 0), ronda-maquinas: 0/2 (voltou 0), ronda-sti: 0/2 (voltou 0), ronda-estado: 0/1 (voltou 0), postagem-facebook: 0/4 (voltou 0), sem-sucesso-claude-code-video: 0/2 (voltou 0)

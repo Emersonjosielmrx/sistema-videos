@@ -761,8 +761,8 @@
    "comentario": {
     "texto": "A) Meus pacientes adoram saber disso na consulta | B) Prefiro focar só no diagnóstico e tratamento",
     "status": "aviso: Error: Page.goto: net::ERR_TIMED_OUT at https://www.youtube.com/watch?v=ZFhEb4ToRyI\nCall log:\n  - navigating to \"https://www.yo",
-    "em": "2026-12-13T01:23:23",
-    "tentativas": 2
+    "em": "2026-12-13T05:17:48",
+    "tentativas": 3
    }
   }
  },

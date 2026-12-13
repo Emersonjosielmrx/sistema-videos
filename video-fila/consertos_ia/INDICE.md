@@ -2398,3 +2398,6 @@
 - 2026-12-13 00:27 | propor | OK | CONSERTO PEDIDO PELA VIGILÂNCIA. PROBLEMA: Facebook Fio da Meada: mesmo erro 3x em 6 h EVIDÊNCIA: erro: Page.goto: net:: → [20261213_000115_67b0.md](20261213_000115_67b0.md)
 - 2026-12-13 00:29 | propor | REVISAR | CONSERTO PEDIDO PELA VIGILÂNCIA. PROBLEMA: Vídeos Claude Code (gerar.py - Advance/Globo/MS e produtos): sem sucesso há 1 → [20261213_000115_1f48.md](20261213_000115_1f48.md)
 - 2026-12-13 00:29 | propor | OK | CONSERTO PEDIDO PELA VIGILÂNCIA. PROBLEMA: [ronda] TAREFAS COM ERRO: LongoHibrido_Noite (0xFFFFFFFF, 01 03:16) EVIDÊNCIA → [20261213_000115_16d1.md](20261213_000115_16d1.md)
+- 2026-12-13 04:22 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): facebook: mesmo erro 10x em 6 h EVIDÊNCIA: logs\facebook_20261213.log: erro: Page → [20261213_042114_5a49.md](20261213_042114_5a49.md)
+- 2026-12-13 05:02 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): facebook: mesmo erro 6x em 6 h EVIDÊNCIA: logs\facebook_20261213.log: erro: Page. → [20261213_050107_ab9f.md](20261213_050107_ab9f.md)
+- 2026-12-13 07:32 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: PainelExterno (0x1, 13 07:19) EVIDÊNCIA: Achado pela RO → [20261213_073120_5645.md](20261213_073120_5645.md)

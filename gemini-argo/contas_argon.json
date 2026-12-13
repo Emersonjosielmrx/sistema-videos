@@ -25,21 +25,22 @@
    "email": "emersonjosiel2030@gmail.com",
    "apelido": "emersonjosiel2030",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-13T01:22",
+   "ultimo_uso": "2026-12-13T04:21",
    "erros_seguidos": 0,
    "volta_exata": true,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 2817,
+    "ok": 2825,
     "erros": 515,
-    "seg_total": 104024.0
+    "seg_total": 104118.5
    },
-   "voltou_em": "2026-12-12T23:56",
+   "voltou_em": "2026-12-13T04:21",
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "confirmar_volta": true,
    "espera_min": 14,
-   "sem_cota_ate": "2026-12-13T04:18"
+   "sem_cota_ate": "2026-12-14T21:18",
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "comoseriasecomia@gmail.com",
@@ -105,21 +106,18 @@
    "email": "inovaremanhwaversethai@gmail.com",
    "apelido": "inovaremanhwaversethai",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-13T03:40",
+   "ultimo_uso": "2026-12-13T07:46",
    "erros_seguidos": 0,
    "volta_exata": true,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1869,
+    "ok": 1870,
     "erros": 624,
-    "seg_total": 71095.0
+    "seg_total": 71103.9
    },
    "ultimo_erro": "resposta vazia",
-   "voltou_em": "2026-12-13T02:48",
-   "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true,
-   "espera_min": 14,
-   "sem_cota_ate": "2026-12-13T07:43"
+   "voltou_em": "2026-12-13T07:46",
+   "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "solarmundo195@gmail.com",
@@ -164,21 +162,19 @@
    "email": "inovaremanhwaverseing@gmail.com",
    "apelido": "inovaremanhwaverseing",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-13T03:53",
+   "ultimo_uso": "2026-12-13T07:36",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1707,
+    "ok": 1797,
     "erros": 470,
-    "seg_total": 61519.2
+    "seg_total": 63688.4
    },
    "volta_exata": false,
-   "voltou_em": "2026-12-11T14:29",
+   "voltou_em": "2026-12-13T07:01",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
-   "confirmar_volta": true,
-   "espera_min": 14,
-   "sem_cota_ate": "2026-12-13T04:11"
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "aulacomia@gmail.com",

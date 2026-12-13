@@ -1,0 +1,264 @@
+$ErrorActionPreference='Continue'
+$env:GH_PROMPT_DISABLED='1'
+$w='D:\ps4-dev\build-v6'
+New-Item -ItemType Directory -Force $w | Out-Null
+Get-ChildItem $w -Recurse -File -ErrorAction SilentlyContinue | Remove-Item -Force -Confirm:$false
+
+"=== 1) baixar artefato do build v6 ==="
+gh run download 49056710355 -R Emersonjosielmrx/nexHEN -n nexHEN-PS4 -D $w 2>&1
+Get-ChildItem $w -Recurse -File | Select-Object Name, Length | Format-Table -AutoSize
+
+$bin = Get-ChildItem $w -Recurse -Filter payload.bin | Select-Object -First 1
+"nexhen.bin v6: $($bin.Length) bytes SHA=$((Get-FileHash $bin.FullName -Algorithm SHA256).Hash.Substring(0,16))"
+
+"=== 2) conferir que as infos estao dentro ==="
+$py = @'
+import sys, lzma, re
+d = open(sys.argv[1], "rb").read()
+i = d.find(b"\xfd7zXZ\x00")
+out = lzma.LZMADecompressor().decompress(d[i:])
+achou = {}
+for s in [b"91 98469-8653", b"91 98407-4247", b"Emerson Dev", b"Inovare Desbloqueio",
+          b"Instalar Pacote", b"Configuracoes", b"Package Installer", b"Configuration",
+          b"Atualizar nexHEN", b"id_button_update_toolbox"]:
+    achou[s] = out.count(s)
+for s, n in achou.items():
+    print(f"  {s.decode():30} x{n}")
+'@
+$py | Out-File -Encoding utf8 'D:\ps4-dev\conferir_v6.py'
+python -I D:\ps4-dev\conferir_v6.py $bin.FullName
+
+"=== 3) criar /v6/ como copia da raiz ==="
+$v6 = 'D:\jb-work\inovare\v6'
+if (Test-Path $v6) { Remove-Item $v6 -Recurse -Force }
+New-Item -ItemType Directory -Force $v6 | Out-Null
+foreach ($f in Get-ChildItem 'D:\jb-work\inovare' -File -Force) {
+  Copy-Item $f.FullName (Join-Path $v6 $f.Name) -Force
+}
+"arquivos da v6 (vindos da raiz):"
+Get-ChildItem $v6 -Force | Select-Object Name, Length | Format-Table -AutoSize
+
+"=== 4) por o novo nexhen.bin e o aviso ==="
+Copy-Item $bin.FullName "$v6\nexhen.bin" -Force
+"novo v6 nexhen.bin: $((Get-Item "$v6\nexhen.bin").Length) bytes"
+
+"=== 5) index.html v6: usa so o 1400_1402 (so pro fw do dono) para ser leve ==="
+# Vou simplificar o index da v6: so aceita 14.00-14.02 e so tem o botao Modo Leve
+$idx = @"
+<!DOCTYPE html>
+<html lang=`"pt-BR`">
+<head>
+<meta charset=`"utf-8`">
+<title>Inovare Desbloqueio v6</title>
+<link rel=`"stylesheet`" href=`"style.css`">
+<style>
+body { background:#111; color:#fff; font-family:Arial,sans-serif; text-align:center; margin:0; padding:20px; }
+h1 { color:#facc15; font-size:34px; margin:10px 0 8px; }
+#progress { font-size:22px; color:#fff; margin:0 0 18px; min-height:28px; }
+#log { font-size:14px; color:#9ca3af; text-align:left; max-width:760px; margin:0 auto 20px;
+  background:#1f2937; padding:10px 14px; border-radius:10px; min-height:30px;
+  white-space:pre-wrap; word-break:break-word; font-family:monospace;
+  max-height:220px; overflow-y:auto; display:none; }
+.log-show { display:block !important; }
+#erro { display:none; background:#7f1d1d; color:#fff; padding:20px; margin:20px auto; max-width:760px;
+  border-radius:14px; border:3px solid #fff; font-size:18px; text-align:left; }
+#erro h2 { font-size:22px; margin:0 0 10px; color:#fecaca; }
+#erro p  { margin:6px 0; }
+#erro .msg { background:#1f2937; padding:12px; border-radius:8px; font-family:monospace;
+  font-size:16px; color:#fca5a5; margin:10px 0; word-break:break-word; }
+.opt {
+  display:block; width:70%; max-width:600px; margin:18px auto;
+  padding:26px 20px; border:4px solid transparent; border-radius:16px;
+  color:#fff; font-size:24px; font-weight:bold; text-decoration:none;
+  cursor:pointer; user-select:none; outline:none;
+}
+.opt:focus, .opt:focus-visible, .opt:hover {
+  border-color:#fff; transform:scale(1.03); box-shadow:0 0 20px rgba(255,255,255,0.5);
+}
+.gold { background:linear-gradient(135deg,#b45309,#d97706); }
+.nex  { background:linear-gradient(135deg,#1d4ed8,#2563eb); }
+.sub { font-size:16px; opacity:0.85; display:block; margin-top:6px; font-weight:normal; }
+.disabled { opacity:0.4; pointer-events:none; }
+.rodape { color:#6b7280; font-size:13px; margin-top:20px; }
+</style>
+<script>
+if (window.applicationCache && window.applicationCache.status === 0) {
+  window.location.replace(`"cache.html`");
+}
+</script>
+</head>
+<body>
+<h1>Inovare Desbloqueio</h1>
+<p id=`"progress`">Use o D-pad para selecionar e X para ativar</p>
+
+<div id=`"erro`">
+  <h2>Deu erro</h2>
+  <p><b>Tire uma foto desta tela inteira</b> e mande para analise.</p>
+  <div class=`"msg`" id=`"erro-msg`">(detalhes do erro apareceram aqui)</div>
+  <p>Depois: feche o navegador, reinicie o PS4 e tente de novo.</p>
+</div>
+
+<div id=`"log`"></div>
+
+<a id=`"b1`" class=`"opt gold`" href=`"javascript:escolher('goldhen.bin','Modo Completo')`" tabindex=`"1`" autofocus>
+  Modo Completo
+  <span class=`"sub`">GoldHEN - PKG, Debug, FTP</span>
+</a>
+
+<a id=`"b2`" class=`"opt nex`" href=`"javascript:escolher('nexhen.bin','Modo Leve PT-BR')`" tabindex=`"2`">
+  Modo Leve (PT-BR)
+  <span class=`"sub`">nexHEN com menu em portugues</span>
+</a>
+
+<p class=`"rodape`">Inovare Desbloqueio v6 - Emerson Dev - WhatsApp 91 98469-8653</p>
+
+<script>
+var out = document.getElementById(`"progress`");
+var b1 = document.getElementById(`"b1`");
+var b2 = document.getElementById(`"b2`");
+var logBox = document.getElementById(`"log`");
+var erroBox = document.getElementById(`"erro`");
+var erroMsg = document.getElementById(`"erro-msg`");
+var logLinhas = [];
+var tentativaAtiva = false;
+
+function addLog(linha) {
+  var hora = new Date().toLocaleTimeString();
+  logLinhas.push(`"[`" + hora + `"] `" + linha);
+  if (logLinhas.length > 40) logLinhas = logLinhas.slice(-40);
+  logBox.textContent = logLinhas.join(`"\n`");
+  logBox.classList.add(`"log-show`");
+  logBox.scrollTop = logBox.scrollHeight;
+}
+function mostrarErro(mensagem) {
+  erroMsg.textContent = mensagem || `"(sem detalhes)`";
+  erroBox.style.display = `"block`";
+  b1.classList.remove(`"disabled`");
+  b2.classList.remove(`"disabled`");
+  tentativaAtiva = false;
+}
+function esconderErro() { erroBox.style.display = `"none`"; }
+
+window.log = function (msg, color) {
+  if (color === undefined) color = `"#fff`";
+  var texto = String(msg == null ? `"`" : msg);
+  out.innerHTML = '<span style=`"color:' + color + '`">' + texto + '</span>';
+  addLog(texto);
+  var baixo = texto.toLowerCase();
+  if (baixo.indexOf(`"kernel exploit`") >= 0 && baixo.indexOf(`"not`") >= 0) mostrarErro(texto);
+  else if (baixo.indexOf(`"refresh the page`") >= 0) mostrarErro(texto);
+  else if (baixo.indexOf(`"failed`") >= 0 && tentativaAtiva) mostrarErro(texto);
+};
+window.logger = window.log;
+window.addEventListener('error', function (event) {
+  var e = event.error;
+  var m = e && e.message ? e.message : String(e || 'erro sem detalhes');
+  addLog(`"ERRO JS: `" + m);
+  mostrarErro(`"ERRO JS: `" + m);
+  return true;
+});
+var origWM = window.writeMessage;
+Object.defineProperty(window, 'writeMessage', {
+  configurable: true,
+  get: function(){ return origWM; },
+  set: function(v){
+    origWM = function(tag, text){
+      try { addLog(`"[`" + tag + `"] `" + text); } catch(e){}
+      if (tag === `"RESULT`") {
+        if (String(text).indexOf(`"successful`") >= 0) esconderErro();
+        else mostrarErro(String(text));
+      }
+      return v.apply(this, arguments);
+    };
+  }
+});
+
+var ua = navigator.userAgent;
+var m = ua.match(/PlayStation 4[ /]([\d.]+)/i);
+var isPS4 = m !== null;
+var fw = isPS4 ? m[1] : `"Nao detectado`";
+var fwNum = parseFloat(fw);
+var fwOk = isPS4 && fwNum >= 14.00 && fwNum <= 14.02;
+
+addLog(`"Inovare v6  firmware: `" + fw);
+
+if (!isPS4) {
+  window.log(`"Esta e a v6, so para PS4 firmware 14.00-14.02`", `"#fbbf24`");
+  mostrarErro(`"A v6 e so para firmware 14.00-14.02. Para outros firmwares, use emersonjosielmrx.github.io/inovare`");
+  b1.classList.add(`"disabled`"); b2.classList.add(`"disabled`");
+} else if (!fwOk) {
+  window.log(`"Firmware `" + fw + `" nao suportado nesta v6.`", `"#f87171`");
+  mostrarErro(`"Seu PS4 esta na versao `" + fw + `". A v6 e so 14.00-14.02. Para outros firmwares: emersonjosielmrx.github.io/inovare`");
+  b1.classList.add(`"disabled`"); b2.classList.add(`"disabled`");
+} else {
+  setTimeout(function(){ try{ b1.focus(); }catch(e){} }, 100);
+}
+
+document.addEventListener('keydown', function(e){
+  var k = e.keyCode;
+  if (k===13 || k===32) {
+    var f = document.activeElement;
+    if (f && (f.id==='b1' || f.id==='b2') && !f.classList.contains('disabled')) {
+      e.preventDefault(); f.click();
+    }
+  }
+}, true);
+
+function escolher(arq, nome) {
+  if (!fwOk) return;
+  esconderErro();
+  tentativaAtiva = true;
+  window.PAYLOAD_FILE = arq; window.PAYLOAD_NAME = nome; window.PLfile = arq;
+  try { sessionStorage.setItem(`"payload_path`", `"./`" + arq); sessionStorage.setItem(`"PL_URL`", `"./`" + arq); } catch (e) {}
+  b1.classList.add(`"disabled`"); b2.classList.add(`"disabled`");
+  addLog(`"Iniciando `" + nome + `" (`" + arq + `")`");
+  window.log(`"Carregando `" + nome + `"...`", `"#facc15`");
+  var s = document.createElement('script');
+  s.src = `"1400_1402.js`";
+  s.onerror = function () {
+    window.log(`"Arquivo 1400_1402.js nao encontrado.`", `"#f87171`");
+    mostrarErro(`"Arquivo 1400_1402.js nao encontrado. Limpe os dados do navegador.`");
+  };
+  document.head.appendChild(s);
+}
+</script>
+</body>
+</html>
+"@
+[IO.File]::WriteAllText("$v6\index.html", $idx, (New-Object Text.UTF8Encoding $false))
+"index.html v6: $((Get-Item "$v6\index.html").Length) bytes"
+
+"=== 6) remover arquivos que a v6 nao usa (so 14.02) ==="
+$remover = @('1150_1202.js','1250_13.js','1302_1352.js','exploit5.js','exploit6.js','exploit7_9.js','exploit10.js','payload.bin')
+foreach ($f in $remover) {
+  $p = Join-Path $v6 $f
+  if (Test-Path $p) { Remove-Item $p -Force; "removido: $f" }
+}
+
+"=== 7) manifest v6 ==="
+$t=[int][double]::Parse((Get-Date -UFormat %s))
+$manifest = @"
+CACHE MANIFEST
+# Inovare v6 - $t
+
+CACHE:
+index.html
+style.css
+1400_1402.js
+worker.js
+rpc_worker.js
+goldhen.bin
+nexhen.bin
+
+NETWORK:
+*
+"@
+[IO.File]::WriteAllText("$v6\Cache.manifest", $manifest.Replace("`r`n","`n"), (New-Object Text.UTF8Encoding $false))
+Get-ChildItem $v6 -Force | Select-Object Name, Length | Format-Table -AutoSize
+
+"=== 8) commit + push ==="
+Set-Location 'D:\jb-work\inovare'
+git add v6
+git -c user.name=Emersonjosielmrx -c user.email=Emersonjosielmrx@users.noreply.github.com commit -m "v6: nexHEN recompilado com Sobre Inovare, sem botao update, quick menu PT-BR. So 14.02 (leve)." 2>&1
+git push origin main 2>&1
+git log --oneline -2
