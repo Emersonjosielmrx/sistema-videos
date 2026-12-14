@@ -249,6 +249,23 @@ def garantir_modo_veo(page, aspect="9:16", modelo="Veo 3.1 - Fast", log=print):
         return ok
     except Exception as e:
         log(f"[veo] AVISO: painel de ajustes falhou ({type(e).__name__}: {str(e)[:80]}) — o prompt ainda pede o modelo")
+        # 14/12/2026 (aba maximo de videos): Flow quebrado desde 10/12 11:59 neste ponto - guarda print + botoes da tela
+        # (so os 3 ultimos) para achar os seletores novos. So le a pagina; nao clica nem gasta credito.
+        try:
+            import time as _t
+            pasta = os.path.join(os.path.dirname(os.path.abspath(__file__)), "logs", "painel_falhou")
+            os.makedirs(pasta, exist_ok=True)
+            base = os.path.join(pasta, _t.strftime("%Y%m%d_%H%M%S"))
+            page.screenshot(path=base + ".png")
+            bts = page.evaluate("() => [...document.querySelectorAll('button,[role=button],[role=radio],[role=menuitem]')]"
+                                ".filter(e => e.offsetParent).map(e => (e.getAttribute('aria-label')||'') + ' | ' + "
+                                "(e.innerText||'').replace(/\\s+/g,' ').slice(0,60))")
+            with open(base + ".txt", "w", encoding="utf-8") as f:
+                f.write(page.url + "\n" + "\n".join(bts))
+            for velho_arq in sorted(os.listdir(pasta))[:-6]:
+                os.remove(os.path.join(pasta, velho_arq))
+        except Exception:  # noqa: BLE001
+            pass
         try:
             page.keyboard.press("Escape")
         except Exception:

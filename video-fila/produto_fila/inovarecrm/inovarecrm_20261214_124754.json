@@ -1,0 +1,145 @@
+{
+ "conta": "inovarecrm",
+ "produto": "crm_chatwoot",
+ "marca": "Inovare CRM",
+ "titulo": "Troca e nova compra no mesmo histórico",
+ "legenda": "Troca, dúvida de entrega e nova compra no mesmo histórico, com atendimento e tickets juntos e apoio de IA. Um CRM feito para o seu negócio a partir do Chatwoot. Link no perfil.\n\n👉 Chame no direct • link no perfil",
+ "roteiro": {
+  "gancho_tela": "Troca e compra no mesmo lugar",
+  "pergunta_cliente": "Pedido de troca e cliente novo se misturam no seu atendimento?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Eu perdia o histórico quando o cliente falava de entrega, troca e nova compra em conversas separadas.",
+    "visual": "apresentador",
+    "cenario_en": "standing at a tidy, well lit counter of a small Brazilian online store office with neatly arranged shipping boxes in the background",
+    "real_tema": "e-commerce",
+    "destaques": [],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261214_124848_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "No CRM Chatwoot IA, dúvidas de entrega, trocas e novos contatos ficam no mesmo histórico, com apoio da inteligência artificial.",
+    "visual": "veo",
+    "prompt_en": "a tidy Brazilian e-commerce workspace, a person seen from behind packing a parcel next to a laptop, warm natural light, cinematic, no text",
+    "real_tema": "e-commerce",
+    "destaques": [
+     "mesmo histórico"
+    ],
+    "conversa": [
+     {
+      "de": "cliente",
+      "texto": "Oi, quero trocar o tamanho do meu pedido."
+     },
+     {
+      "de": "empresa",
+      "texto": "Claro! Já vi seu pedido no histórico e abri o ticket da troca."
+     },
+     {
+      "de": "cliente",
+      "texto": "Aproveito e quero comprar outro modelo também."
+     },
+     {
+      "de": "empresa",
+      "texto": "Perfeito, deixei a nova compra registrada no mesmo atendimento."
+     }
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Hoje vejo troca, entrega e nova compra de cada cliente no mesmo lugar, com tudo organizado.",
+    "visual": "apresentador",
+    "cenario_en": "sitting at a clean, bright desk in a modern small Brazilian e-commerce office, tidy, well lit",
+    "real_tema": "e-commerce",
+    "destaques": [
+     "mesmo lugar"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261214_124848_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261214_124848_1.png"
+   }
+  ],
+  "legenda": "Troca, dúvida de entrega e nova compra no mesmo histórico, com atendimento e tickets juntos e apoio de IA. Um CRM feito para o seu negócio a partir do Chatwoot. Link no perfil.",
+  "titulo": "Troca e nova compra no mesmo histórico",
+  "modelo_roteiro": "gemini-4-argon",
+  "pauta_id": "loja_virtual_pos_venda",
+  "pauta_tipo": "caso_de_uso",
+  "tempo_roteiro_s": 54,
+  "tentativas_roteiro": 2
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "fatos_desconhecidos",
+ "efeito_transicao": "fogo",
+ "trilha": "Beyond - Patrick Patrikios.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\inovarecrm_20261214_124754\\dono_3.mp4",
+ "duracao_s": 34.55,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-14T13:25:59",
+ "variante": "quatro_veo",
+ "cenas_dono_feitas": [
+  1,
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [
+  2
+ ],
+ "veo_extra_feitos": [
+  "cartao"
+ ],
+ "veo_total": 4,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.82,
+   "fala": "Pedido de troca e cliente novo se misturam no seu atendimento?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.82,
+   "fim": 12.65,
+   "fala": "Eu perdia o histórico quando o cliente falava de entrega, troca e nova compra em conversas separadas.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 12.65,
+   "fim": 22.78,
+   "fala": "No CRM Chatwoot IA, dúvidas de entrega, trocas e novos contatos ficam no mesmo histórico, com apoio da inteligência artificial.",
+   "tipo": "veo"
+  },
+  {
+   "n": 3,
+   "ini": 22.78,
+   "fim": 30.61,
+   "fala": "Hoje vejo troca, entrega e nova compra de cada cliente no mesmo lugar, com tudo organizado.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 30.61,
+   "fim": 34.55,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ],
+ "lapidar": {
+  "nota": 9.0,
+  "notas": {
+   "legibilidade": 10.0,
+   "movimento": 9.0,
+   "roteiro_marca": 10.0,
+   "diretor": 7.0
+  },
+  "graves": 0,
+  "reprovar": false,
+  "motivo": ""
+ }
+}

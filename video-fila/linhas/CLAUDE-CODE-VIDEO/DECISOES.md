@@ -1,5 +1,6 @@
 # CLAUDE-CODE-VIDEO — DECISÕES (mais nova em cima)
 
+- 14/12 12:50 [melhorador] ficou: Movimento contínuo em 100% das cenas e elementos — 1ª versão 7.75 → 7.88
 - 14/12 09:04 [melhorador] APLICADO: Movimento contínuo em 100% das cenas e elementos (remotion/EDITOR.md) — hipótese: Aumentar a variação de movimento em todas as cenas e elementos, incluindo o botão de CTA, garantirá que o vídeo seja mais dinâmico e prenda a atenção do espectador, combatendo a estagnação visual.; base 1ª versão 7.75; julga em 2 vídeo(s) de anuncio; desfazer: copiar 20261214_090441_EDITOR.md de volta. Modelos: {'analista': 'agy/gemini-3.8-flash-high', 'propositor': 'agy/gemini-3.8-flash-high', 'critico': 'agy/gemini-3.8-flash-high'}
 - 13/12 20:16 [melhorador] ficou: aumentar_variacao_movimento_minimo — 1ª versão 8.0 → 7.75
 - 12/12 03:29 [melhorador] APLICADO: aumentar_variacao_movimento_minimo (remotion/EDITOR.md) — hipótese: Eleva o patamar mínimo de movimento contínuo de 5% para 6% para eliminar totalmente as cenas estáticas abaixo do limite de 4% detectadas pelo verificador.; base 1ª versão 8.0; julga em 2 vídeo(s) de anuncio; desfazer: copiar 20261212_032956_EDITOR.md de volta. Modelos: {'analista': 'agy/gemini-3.8-flash-high', 'propositor': 'agy/gemini-3.8-flash-high', 'critico': 'agy/gemini-3.8-flash-high'}

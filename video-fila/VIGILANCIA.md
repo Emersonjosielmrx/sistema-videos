@@ -1,30 +1,29 @@
-# Vigilância 24 h — 2026-12-14T11:51:24
+# Vigilância 24 h — 2026-12-14T15:51:10
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (24)
+## Alarmes desta volta (23)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
 - tarefa GloboSolar_Reel terminou com erro 267014
 - facebook: mesmo erro 10x em 6 h
 - facebook: mesmo erro 6x em 6 h
 - facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 242 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 157 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 240 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 115 h (limite 30 h)
-- Longos no YouTube: sem sucesso há 327 h (limite 36 h)
+- Carrossel Advance Solar: sem sucesso há 246 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 161 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 244 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 119 h (limite 30 h)
+- Longos no YouTube: sem sucesso há 331 h (limite 36 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal imovelemfoco com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - celulares: 2 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 14 06:10)
 - [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 14 06:20)
-- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 14 09:20)
+- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 14 13:20)
 - [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 14 01:30)
-- [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: FishLoginAvulso
-- [ronda] PRODUCAO DE VIDEO: !! ia-midia parado ha 45 h (limite 12 h)
-- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 30 h (limite 30 h)
+- [ronda] PRODUCAO DE VIDEO: !! ia-midia parado ha 49 h (limite 12 h)
+- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 34 h (limite 30 h)
 - [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 - [ronda] hp: !! servicos falhos: systemd-coredump@0-379137-0.service
 
@@ -163,7 +162,6 @@
 - [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): FishLoginAvulso (-)
 
 ## Últimos fechados
-- [sem_mudanca] facebook: mesmo erro 5x em 6 h — gemini-4-argon / -
 - [sem_mudanca] [ronda] TAREFAS COM ERRO: LongoHibrido_Noite (0xFFFFFFFF, 01 03:16) — gemini-4-argon / -
 - [sem_mudanca] facebook: mesmo erro 5x em 6 h — gemini-4-argon / -
 - [sem_mudanca] Facebook Fio da Meada: mesmo erro 3x em 6 h — gemini-4-argon / -
@@ -178,6 +176,7 @@
 - [sem_mudanca] Facebook Assist-IA Investimentos: 0 Reels hoje — gemini/gemini-4-hydrogen / -
 - [dona] Vídeos Claude Code (gerar.py - Advance/Globo/MS e produtos): sem sucesso há 114 h (limite 36 h) — gemini/gemini-4-hydrogen / -
 - [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: FishLoginAvulso — - / -
+- [falso] [ronda] TAREFAS COM ERRO: FacebookVigia (0x1, 14 12:20) — - / -
 
 ## Placar dos consertadores
 - **gemini-4-argon**: 134 casos, nota 2% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/26 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/3 (voltou 0), sem-sucesso-longos: 0/2 (voltou 0), sem-sucesso-msenergy: 0/3 (voltou 0), postagem-celulares: 0/13 (voltou 0), ronda-tarefa: 0/52 (voltou 0), ronda-producao-de-video: 0/4 (voltou 0), sem-sucesso-cortes: 0/3 (voltou 0), ronda-asusx: 0/5 (voltou 0), ronda-maquinas: 0/2 (voltou 0), ronda-sti: 0/2 (voltou 0), ronda-estado: 0/1 (voltou 0), postagem-facebook: 0/4 (voltou 0), sem-sucesso-claude-code-video: 0/2 (voltou 0)

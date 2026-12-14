@@ -1449,3 +1449,8 @@ STATUS: OK
 - CONSERTO PROPOSTO / O que fez: VerificaÃ§Ã£o e padronizaÃ§Ã£o para antigravity/gemini-3-flash em referÃªncias remanescentes e documentaÃ§Ã£o (nenhum arquivo ativo continha a string exata, apenas registros histÃ³ricos em logs e backups).
 - Estado: RESOLVIDO
 
+## 20261214_1315 — recap longo: status da VPS ilegível (URLError: <urlopen error timed out>)
+- Motivo / O que achei (trecho de log): anime_health_monitor.log mostra verificação normal com falha transiente de proxy/rede (Groq ProxyError) e checagens do worker no PC2 operando normalmente (worker online após breve oscilação anterior). O aviso de timeout na VPS é flutuação temporária de rede.
+- Causa provável: Instabilidade momentânea de rede ou timeout na consulta remota à VPS/serviços externos.
+- CONSERTO PROPOSTO: Nenhum (Modo Sócio-Aviso — falha transiente de rede).
+- Estado: NADA A FAZER

@@ -4528,5 +4528,65 @@
   "descricao": "Menu de seleção estilo jogo retrô pixelado (Exit / Start) com setas de navegação nas laterais sobre fundo laranja listrado radial.",
   "origem": "aplicado pela sessão: Aplicado menu retrô pixelado nas telas de introdução de opções do Disparo em Massa IA.",
   "em": "2026-12-10T23:03:32"
+ },
+ {
+  "descricao": "Estilo visual Cyberpunk Edgerunners com iluminação de alto contraste neon (azul/magenta) e sobreposição de HUDs/interfaces digitais translúcidas sobre os personagens.",
+  "origem": "aplicado pela sessão: Estilo visual Cyberpunk e HUDs translúcidas na edição Remotion do Inovare Clone",
+  "em": "2026-12-14T12:00:56"
+ },
+ {
+  "descricao": "Corte dinâmico combinando tom misterioso/fantástico com transição de cenários escuros e peculiares (ex: crianças mascaradas, esqueletos correndo).",
+  "origem": "reprovado pela sessão: InovaReclone: nicho B2B corporativo, nao combina estilo anime/fantasia",
+  "em": "2026-12-14T12:16:17"
+ },
+ {
+  "descricao": "Uso de HUD/elementos holográficos em azul e verde sobrepostos à cena (como na imagem 4)",
+  "origem": "reprovado pela sessão: InovaReclone: nicho B2B corporativo, nao combina estilo anime/fantasia",
+  "em": "2026-12-14T12:16:29"
+ },
+ {
+  "descricao": "Plano zenital/overhead extremo olhando de cima de uma varanda circular para um salão com cultistas (imagem 1)",
+  "origem": "reprovado pela sessão: InovaReclone: nicho B2B corporativo, nao combina estilo anime/fantasia",
+  "em": "2026-12-14T12:16:38"
+ },
+ {
+  "descricao": "Uso de números gigantes com fundo de cor vibrante e chanfrado estilo countdown estilo anime",
+  "origem": "reprovado pela sessão: InovaReclone: nicho B2B corporativo, nao combina estilo anime/fantasia",
+  "em": "2026-12-14T12:16:47"
+ },
+ {
+  "descricao": "Inserção de balões de diálogo estilo chibi no topo com reações dinâmicas e texto estilizado em caixa baixa",
+  "origem": "reprovado pela sessão: InovaReclone: nicho B2B corporativo, nao combina estilo anime/fantasia",
+  "em": "2026-12-14T12:16:53"
+ },
+ {
+  "descricao": "Página de caderno aberta (Ending Note) com texto bilíngue simulando caligrafia manuscrita real",
+  "origem": "reprovado pela sessão: InovaReclone: nivho B2B corporativo, nao combina estilo anime/fantasia",
+  "em": "2026-12-14T12:17:00"
+ },
+ {
+  "descricao": "Grade quadriculada vermelha transparente simulando escaneamento digital/campo de força sobre a cena",
+  "origem": "reprovado pela sessão: InovaReclone: nicho B2B corporativo, nao combina estilo anime/fantasia",
+  "em": "2026-12-14T12:17:09"
+ },
+ {
+  "descricao": "Raio de energia/elétrico azul em formato de teia ou feixes cruzados sobre o corpo de um personagem deitado",
+  "origem": "reprovado pela sessão: InovaReclone: nicho B2B corporativo, nao combina estilo anime/fantasia",
+  "em": "2026-12-14T12:17:19"
+ },
+ {
+  "descricao": "Inserção de cenas de anime de ação caóticas e exageradas intercaladas com o cotidiano escolar",
+  "origem": "reprovado pela sessão: InovaReclone: nicho B2B corporativo, nao combina estilo anime/fantasia",
+  "em": "2026-12-14T12:17:27"
+ },
+ {
+  "descricao": "Aparição repentina de animais de grande porte (como um cervo) em cenas de comédia física",
+  "origem": "reprovado pela sessão: InovaReclone: nicho B2B corporativo, nao combina estilo anime/fantasia",
+  "em": "2026-12-14T12:17:35"
+ },
+ {
+  "descricao": "Coroa de rei/rainha e faixa 'King of...' / 'Queen Of' em formato de concurso escolar (Quadro 10)",
+  "origem": "reprovado pela sessão: Não se aplica a produto B2B de CRM",
+  "em": "2026-12-14T13:58:07"
  }
 ]

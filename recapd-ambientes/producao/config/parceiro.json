@@ -1388,8 +1388,9 @@
    "tipo": "esportes",
    "nome": "FUT MIL GRAU",
    "cobertura": "auto",
-   "peso": 1,
-   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 4,304,763 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+   "peso": 2,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 4,304,763 views somadas). peso 1 até ter mediana real (pesos_fontes.py).",
+   "_peso_obs": "14/12 aba Views: mediana 1200 views em 1 Short(s) 48h+ (fonte nova de 03/12; antigas no mesmo período: mediana 4) -> peso 2 (era 1). Desfazer: parceiro.json.bak_14dez_pesos_novas"
   },
   {
    "url": "https://www.youtube.com/channel/UC9fpupvlwJ00h9ClPklDL5w/shorts",
@@ -1444,16 +1445,18 @@
    "tipo": "esportes",
    "nome": "Victorando fut",
    "cobertura": "auto",
-   "peso": 1,
-   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 1,074,052 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+   "peso": 3,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 1,074,052 views somadas). peso 1 até ter mediana real (pesos_fontes.py).",
+   "_peso_obs": "14/12 aba Views: mediana 3100 views em 1 Short(s) 48h+ (fonte nova de 03/12; antigas no mesmo período: mediana 4) -> peso 3 (era 1). Desfazer: parceiro.json.bak_14dez_pesos_novas"
   },
   {
    "url": "https://www.youtube.com/channel/UCVtSqTs5yyNySSVP5S5869w/shorts",
    "tipo": "esportes",
    "nome": "Yo Amo El Fútbol",
    "cobertura": "auto",
-   "peso": 1,
-   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 991,592 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+   "peso": 2,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 991,592 views somadas). peso 1 até ter mediana real (pesos_fontes.py).",
+   "_peso_obs": "14/12 aba Views: mediana 1100 views em 1 Short(s) 48h+ (fonte nova de 03/12; antigas no mesmo período: mediana 4) -> peso 2 (era 1). Desfazer: parceiro.json.bak_14dez_pesos_novas"
   },
   {
    "url": "https://www.youtube.com/channel/UCYzaCHvXyXkvaTS75avmipA/shorts",
@@ -1500,8 +1503,9 @@
    "tipo": "pesca",
    "nome": "LINHARES DA PESCA",
    "cobertura": "auto",
-   "peso": 1,
-   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 17,642,883 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+   "peso": 3,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 17,642,883 views somadas). peso 1 até ter mediana real (pesos_fontes.py).",
+   "_peso_obs": "14/12 aba Views: mediana 10619 views em 1 Short(s) 48h+ (fonte nova de 03/12; antigas no mesmo período: mediana 4) -> peso 3 (era 1). Desfazer: parceiro.json.bak_14dez_pesos_novas"
   },
   {
    "url": "https://www.youtube.com/channel/UC4Pz3RijFEiMK8NZoAjiY4Q/shorts",
@@ -1516,24 +1520,27 @@
    "tipo": "pesca",
    "nome": "Dicas de Pescador, Aprenda Como Pescar",
    "cobertura": "auto",
-   "peso": 1,
-   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 4,222,608 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+   "peso": 3,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 4,222,608 views somadas). peso 1 até ter mediana real (pesos_fontes.py).",
+   "_peso_obs": "14/12 aba Views: mediana 13600 views em 3 Short(s) 48h+ (fonte nova de 03/12; antigas no mesmo período: mediana 4) -> peso 3 (era 1). Desfazer: parceiro.json.bak_14dez_pesos_novas"
   },
   {
    "url": "https://www.youtube.com/channel/UCuwhAaxQ2-ghNZR3iz0dxiQ/shorts",
    "tipo": "pesca",
    "nome": "Felipe Páker - Pescador Criativo",
    "cobertura": "auto",
-   "peso": 1,
-   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 1,491,677 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+   "peso": 3,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 1,491,677 views somadas). peso 1 até ter mediana real (pesos_fontes.py).",
+   "_peso_obs": "14/12 aba Views: mediana 2800 views em 1 Short(s) 48h+ (fonte nova de 03/12; antigas no mesmo período: mediana 4) -> peso 3 (era 1). Desfazer: parceiro.json.bak_14dez_pesos_novas"
   },
   {
    "url": "https://www.youtube.com/channel/UC9D84hhtMmLMimFHMEyRmFA/shorts",
    "tipo": "pesca",
    "nome": "Pesca e Prosa",
    "cobertura": "auto",
-   "peso": 1,
-   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 1,152,415 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+   "peso": 3,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 1,152,415 views somadas). peso 1 até ter mediana real (pesos_fontes.py).",
+   "_peso_obs": "14/12 aba Views: mediana 2342 views em 2 Short(s) 48h+ (fonte nova de 03/12; antigas no mesmo período: mediana 4) -> peso 3 (era 1). Desfazer: parceiro.json.bak_14dez_pesos_novas"
   },
   {
    "url": "https://www.youtube.com/channel/UClAElJbkETE2IMFrumZP2kQ/shorts",
@@ -1548,16 +1555,18 @@
    "tipo": "pesca",
    "nome": "O Verdadeiro Amazonas",
    "cobertura": "auto",
-   "peso": 1,
-   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 657,222 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+   "peso": 2,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 657,222 views somadas). peso 1 até ter mediana real (pesos_fontes.py).",
+   "_peso_obs": "14/12 aba Views: mediana 1300 views em 1 Short(s) 48h+ (fonte nova de 03/12; antigas no mesmo período: mediana 4) -> peso 2 (era 1). Desfazer: parceiro.json.bak_14dez_pesos_novas"
   },
   {
    "url": "https://www.youtube.com/channel/UCXglEO0i7XFi2MOria_V0hQ/shorts",
    "tipo": "pesca",
    "nome": "Gil Trindade. Vida Selvagem na Amazônia",
    "cobertura": "auto",
-   "peso": 1,
-   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 581,008 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+   "peso": 3,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 581,008 views somadas). peso 1 até ter mediana real (pesos_fontes.py).",
+   "_peso_obs": "14/12 aba Views: mediana 9750 views em 2 Short(s) 48h+ (fonte nova de 03/12; antigas no mesmo período: mediana 4) -> peso 3 (era 1). Desfazer: parceiro.json.bak_14dez_pesos_novas"
   },
   {
    "url": "https://www.youtube.com/channel/UChspleHgCqocjehlmUPRkzw/shorts",
@@ -1580,16 +1589,18 @@
    "tipo": "pesca",
    "nome": "Zé Filho Carvalho Pesca Sub🏹🐟",
    "cobertura": "auto",
-   "peso": 1,
-   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 40,052 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+   "peso": 3,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 40,052 views somadas). peso 1 até ter mediana real (pesos_fontes.py).",
+   "_peso_obs": "14/12 aba Views: mediana 6232 views em 1 Short(s) 48h+ (fonte nova de 03/12; antigas no mesmo período: mediana 4) -> peso 3 (era 1). Desfazer: parceiro.json.bak_14dez_pesos_novas"
   },
   {
    "url": "https://www.youtube.com/channel/UCjK3AMof3iN2CJkQg7HgvAg/shorts",
    "tipo": "pesca",
    "nome": "Traíras em Ação",
    "cobertura": "auto",
-   "peso": 1,
-   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 24,985 views somadas). peso 1 até ter mediana real (pesos_fontes.py)."
+   "peso": 2,
+   "_obs": "03/12 dona aprovou (garimpo noite 03/12, FONTES_ESPORTES_PESCA_AUTORIZAR.md: 24,985 views somadas). peso 1 até ter mediana real (pesos_fontes.py).",
+   "_peso_obs": "14/12 aba Views: mediana 1044 views em 4 Short(s) 48h+ (fonte nova de 03/12; antigas no mesmo período: mediana 4) -> peso 2 (era 1). Desfazer: parceiro.json.bak_14dez_pesos_novas"
   },
   {
    "url": "https://www.youtube.com/channel/UCD0eqvEM64CAoJ3EuyEeuAg/shorts",
@@ -1660,8 +1671,9 @@
    "tipo": "esportes",
    "nome": "Vigia do Futebol",
    "cobertura": "auto",
-   "peso": 1,
-   "_obs": "03/12 garimpo_trends (dona: 'melhores fontes, trends, já põe pra produzir'): 1 Shorts achados, soma 1,351,814 views, maior 1,351,814. peso 1 até ter mediana real."
+   "peso": 3,
+   "_obs": "03/12 garimpo_trends (dona: 'melhores fontes, trends, já põe pra produzir'): 1 Shorts achados, soma 1,351,814 views, maior 1,351,814. peso 1 até ter mediana real.",
+   "_peso_obs": "14/12 aba Views: mediana 2340 views em 2 Short(s) 48h+ (fonte nova de 03/12; antigas no mesmo período: mediana 4) -> peso 3 (era 1). Desfazer: parceiro.json.bak_14dez_pesos_novas"
   },
   {
    "url": "https://www.youtube.com/channel/UCHEK60wkcTqiUGpWXxhFLEw/shorts",
