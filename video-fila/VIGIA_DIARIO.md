@@ -1430,3 +1430,10 @@ STATUS: OK
 - CONSERTO PROPOSTO: Nenhum (Modo só aviso ativo — nenhuma intervenção ou alteração de código realizada).
 - Estado: NADA A FAZER
 STATUS: OK
+
+## 20261214_0049 — celulares: reiniciado laço laco_conferir antigo para destravar os 6 pedidos vencidos em "conferir" (pelo painel)
+- Motivo: Os 6 pedidos de novembro (20261123_2100_A2, 20261125_2145_S20U, 20261126_2100_A2, 20261126_2145_S20U, 20261126_2200_G20, 20261127_1709_A3) seguiam presos em "conferir" porque o processo `noite_encher.py laco_conferir` (PIDs 16216/24124) rodava em memória desde 07/12/2026 10:36 (código anterior à correção de 11/12 em `canal_pronto\noite_encher.py:352-358`).
+- O que fiz: Nenhum código foi editado (`noite_encher.py` já estava atualizado). Encerrei apenas o processo antigo `noite_encher.py laco_conferir` (PID 16216/24124) e subi o novo `noite_encher.py laco_conferir` escondido em segundo plano (PIDs 31592/19472), sem mexer em `laco`, `laco_postar` nem em `pythonw.exe`.
+- Como conferi: `Win32_Process` e `canal_pronto\_laco_laco_conferir.pid` confirmaram o novo processo vivo (PID 19472); `canal_pronto\noite_encher.log` registrou o início às 14/12 00:57:07 e a troca dos 6 pedidos vencidos (e mais 2 pedidos de 23/11 em "pendente" sem OCR) para `parado`; a contagem de pedidos em `"conferir"` em `canal_pronto\pedidos\*.json` caiu para 0 e o novo pedido `20261217_1230_S20_el2043` foi conferido normalmente (OCR limpo -> pendente).
+- Como desfazer: botão "Desfazer" no painel (pedido 20261214_004903_ac3d)
+- Estado: RESOLVIDO

@@ -1,51 +1,43 @@
-# Vigilância 24 h — 2026-12-13T23:51:00
+# Vigilância 24 h — 2026-12-14T03:51:08
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (28)
+## Alarmes desta volta (24)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
 - tarefa GloboSolar_Reel terminou com erro 267014
+- tarefa GloboSolar_Carrossel terminou com erro 267014
 - facebook: mesmo erro 10x em 6 h
 - facebook: mesmo erro 6x em 6 h
 - facebook: mesmo erro 6x em 6 h
-- Facebook Invento React: 0 Reels hoje
-- Facebook Forja React: 0 Reels hoje
-- Facebook Mundo Que Não Existe: 0 Reels hoje
-- Facebook Inovare Manhwa Hindi: 0 Reels hoje
-- Facebook Inovare Manhwa Thai: 0 Reels hoje
-- Carrossel Advance Solar: sem sucesso há 230 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 145 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 228 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 103 h (limite 30 h)
-- Longos no YouTube: sem sucesso há 315 h (limite 36 h)
+- Carrossel Advance Solar: sem sucesso há 234 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 149 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 232 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 107 h (limite 30 h)
+- Longos no YouTube: sem sucesso há 319 h (limite 36 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal imovelemfoco com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
-- celulares: 6 vídeos esperando conferência da troca da @
+- celulares: mesmo erro 7x em 6 h
 - celulares: 3 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 13 06:10)
 - [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 13 06:20)
+- [ronda] TAREFAS COM ERRO: GloboSolar_Carrossel (0x41306, 13 23:20)
 - [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 13 21:20)
-- [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 13 01:30)
-- [ronda] PRODUCAO DE VIDEO: !! ia-midia parado ha 20 h (limite 12 h)
-- [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
+- [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 14 01:30)
+- [ronda] PRODUCAO DE VIDEO: !! ia-midia parado ha 24 h (limite 12 h)
 - [ronda] hp: !! servicos falhos: systemd-coredump@0-379137-0.service
 
-## Casos abertos (134)
+## Casos abertos (130)
 - [revisar] [ronda] TAREFAS COM ERRO: ShortsNoASUSX (0x1, 30 18:16) (gemini-4-argon)
-- [consertar] celulares: 6 vídeos esperando conferência da troca da @ (gemini-4-argon)
-- [consertar] celulares: mesmo erro 4x em 6 h (gemini-4-argon)
-- [consertar] Vídeos Claude Code (gerar.py - Advance/Globo/MS e produtos): sem sucesso há 114 h (limite 36 h) (gemini-4-argon)
-- [consertar] celulares: mesmo erro 4x em 6 h (-)
-- [consertar] Facebook Assist-IA Investimentos: 0 Reels hoje (-)
-- [consertar] Facebook Curiosidades Noturnas: 0 Reels hoje (-)
-- [consertar] Facebook Dorama Noturno: 0 Reels hoje (-)
-- [consertar] Facebook Filme Noturno: 0 Reels hoje (-)
-- [consertar] Facebook Esporte Noturno: 0 Reels hoje (-)
-- [consertar] Facebook Inovare Manhwa BR: 0 Reels hoje (-)
-- [consertar] MS Energy Facebook: sem sucesso há 9999 h (limite 36 h) (-)
-- [consertar] Longos no YouTube: sem sucesso há 36 h (limite 36 h) (-)
+- [revisar] celulares: 6 vídeos esperando conferência da troca da @ (gemini/gemini-4-hydrogen)
+- [consertar] celulares: mesmo erro 4x em 6 h (gemini/gemini-4-hydrogen)
+- [consertar] Facebook Dorama Noturno: 0 Reels hoje (gemini/gemini-4-hydrogen)
+- [consertar] Facebook Filme Noturno: 0 Reels hoje (gemini/gemini-4-hydrogen)
+- [consertar] Facebook Esporte Noturno: 0 Reels hoje (gemini/gemini-4-hydrogen)
+- [consertar] Facebook Inovare Manhwa BR: 0 Reels hoje (gemini/gemini-4-hydrogen)
+- [consertar] MS Energy Facebook: sem sucesso há 9999 h (limite 36 h) (gemini/gemini-4-hydrogen)
+- [consertar] Longos no YouTube: sem sucesso há 36 h (limite 36 h) (gemini/gemini-4-hydrogen)
 - [consertar] celulares: mesmo erro 4x em 6 h (-)
 - [consertar] [ronda] TAREFAS COM ERRO: PlantaoTelegram (0x1, 02 18:19) (-)
 - [consertar] [ronda] TAREFAS COM ERRO: RedeLimpeza (0x41306, 02 20:18) (-)
@@ -169,24 +161,24 @@
 - [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): CeiaDemoClone (-)
 
 ## Últimos fechados
-- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): PesquisaPS5_12dez — - / -
-- [sem_mudanca] [ronda] TAREFAS COM ERRO: ShortsNoITAU (0x1, 30 18:21) — gemini-4-argon / -
-- [sem_mudanca] [ronda] TAREFAS COM ERRO: MoverShortsPostadosDrive (0x1, 01 14:03) — gemini-4-argon / -
-- [sem_mudanca] Facebook Fio da Meada: mesmo erro 3x em 6 h — gemini-4-argon / -
 - [sem_mudanca] [ronda] TAREFAS COM ERRO: ReservaShortsDrive (0x41306, 01 14:06) — gemini-4-argon / -
 - [sem_mudanca] facebook: mesmo erro 5x em 6 h — gemini-4-argon / -
 - [sem_mudanca] [ronda] TAREFAS COM ERRO: LongoHibrido_Noite (0xFFFFFFFF, 01 03:16) — gemini-4-argon / -
 - [sem_mudanca] facebook: mesmo erro 5x em 6 h — gemini-4-argon / -
 - [sem_mudanca] Facebook Fio da Meada: mesmo erro 3x em 6 h — gemini-4-argon / -
-- [dona] canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) — gemini-4-argon / -
 - [falso] facebook: mesmo erro 6x em 6 h — - / -
 - [falso] facebook: mesmo erro 6x em 6 h — - / -
 - [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: CeiaDemoClone — - / -
 - [falso] facebook: mesmo erro 6x em 6 h — - / -
 - [falso] facebook: mesmo erro 6x em 6 h — - / -
+- [sem_mudanca] celulares: mesmo erro 4x em 6 h — gemini/gemini-4-hydrogen / -
+- [sem_mudanca] Facebook Curiosidades Noturnas: 0 Reels hoje — gemini/gemini-4-hydrogen / -
+- [dona] canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) — gemini-4-argon / -
+- [sem_mudanca] Facebook Assist-IA Investimentos: 0 Reels hoje — gemini/gemini-4-hydrogen / -
+- [dona] Vídeos Claude Code (gerar.py - Advance/Globo/MS e produtos): sem sucesso há 114 h (limite 36 h) — gemini/gemini-4-hydrogen / -
 
 ## Placar dos consertadores
 - **gemini-4-argon**: 134 casos, nota 2% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/26 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/3 (voltou 0), sem-sucesso-longos: 0/2 (voltou 0), sem-sucesso-msenergy: 0/3 (voltou 0), postagem-celulares: 0/13 (voltou 0), ronda-tarefa: 0/52 (voltou 0), ronda-producao-de-video: 0/4 (voltou 0), sem-sucesso-cortes: 0/3 (voltou 0), ronda-asusx: 0/5 (voltou 0), ronda-maquinas: 0/2 (voltou 0), ronda-sti: 0/2 (voltou 0), ronda-estado: 0/1 (voltou 0), postagem-facebook: 0/4 (voltou 0), sem-sucesso-claude-code-video: 0/2 (voltou 0)
-- **gemini/gemini-4-hydrogen**: 9 casos, nota 0% — postagem-tiktok: 0/1 (voltou 0), postagem-facebook: 0/3 (voltou 0), ronda-tarefa: 0/4 (voltou 0), reserva-canal: 0/1 (voltou 0)
+- **gemini/gemini-4-hydrogen**: 14 casos, nota 0% — postagem-tiktok: 0/1 (voltou 0), postagem-facebook: 0/6 (voltou 0), ronda-tarefa: 0/4 (voltou 0), reserva-canal: 0/1 (voltou 0), postagem-celulares: 0/1 (voltou 0), sem-sucesso-claude-code-video: 0/1 (voltou 0)
 - **cw/claude-sonnet-5-5**: 32 casos, nota 6% — capa-longo: 2/27 (voltou 0), postagem-tiktok: 0/1 (voltou 0), qualidade-longo: 0/4 (voltou 0)
 - **kr/claude-sonnet-4.5**: 2 casos, nota 100% — capa-longo: 1/1 (voltou 0), solar-montagem: 1/1 (voltou 0)

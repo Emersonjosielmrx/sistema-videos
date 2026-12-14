@@ -797,3 +797,10 @@ efazer_caps.log mostra histórico recente de processamento de capítulos. Nenhum
 - O que fiz: Nenhum código alterado (Modo Só Aviso). Verificação da fila e logs.
 - CONSERTO PROPOSTO: nenhum
 - Estado: NADA A FAZER
+
+## 20261214_0336 — Ronda de rotina e verificação da fila automática (Modo Só Aviso)
+- Motivo: Ronda de rotina do vigia para verificar se a fila está andando de verdade, checar travamentos e relatar o estado da produção.
+- O que achei (com trecho de log): O arquivo ila_postagem.log registra ciclos contínuos e regulares a cada 20 minutos (último às 03:26:23 "Shorts em pt: canal parado, sai já"). A fila de renderização de capítulos encontra-se concluída ("fila de capítulos terminada — adicione a próxima obra em config/fila.json"), enquanto o pipeline de Shorts e postagem opera normalmente.
+- O que fiz: Nenhum arquivo foi alterado (Modo Só Aviso ativo).
+- Como desfazer: N/A
+- Estado: NADA A FAZER

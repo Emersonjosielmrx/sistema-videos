@@ -812,9 +812,9 @@
   "extras": {
    "comentario": {
     "texto": "Sempre achei que era só a tinta grudando na pele... quem mais descobriu isso agora? 👇",
-    "status": "aviso: Error: Page.goto: net::ERR_TIMED_OUT at https://www.youtube.com/watch?v=FKRqHPPwTZU\nCall log:\n  - navigating to \"https://www.yo",
-    "em": "2026-12-13T21:21:42",
-    "tentativas": 1
+    "status": "pendente: comentário postado; fixar libera depois da verificação do canal",
+    "em": "2026-12-14T01:21:33",
+    "tentativas": 2
    }
   }
  },

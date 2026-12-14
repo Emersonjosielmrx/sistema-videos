@@ -1,9 +1,9 @@
-Último vídeo do Claude Code Video: MS Energy (msenergycap) — 13/12 22:57
-Título: Conta de luz pesando no Pará? Conheça a energia solar
-Arquivo original: D:\sistema\1-VIDEO\1-producao\anuncios\claude-code-video\saida\msenergycap\msenergycap_20261213_204046.mp4
-Nota dos verificadores (melhor versão): 8.0
-  rodada 1: 7.5 {'legibilidade': 7.0, 'movimento': 7.0, 'roteiro_marca': 9.0, 'diretor': 7.0}
-  rodada 2: 8.0 {'legibilidade': 9.0, 'movimento': 7.0, 'roteiro_marca': 9.0, 'diretor': 7.0}
-  rodada 3: 7.75 {'legibilidade': 9.0, 'movimento': 7.0, 'roteiro_marca': 8.0, 'diretor': 7.0}
+Último vídeo do Claude Code Video: Globo Solar (globosolarenergiag) — 14/12 02:35
+Título: Energia solar em Concórdia do Pará com a Globo Solar
+Arquivo original: D:\sistema\1-VIDEO\1-producao\anuncios\claude-code-video\saida\globosolarenergiag\globosolarenergiag_20261214_010046.mp4
+Nota dos verificadores (melhor versão): 8.5
+  rodada 1: 7.25 {'legibilidade': 10.0, 'movimento': 4.0, 'roteiro_marca': 9.0, 'diretor': 6.0}
+  rodada 2: 8.5 {'legibilidade': 10.0, 'movimento': 7.0, 'roteiro_marca': 10.0, 'diretor': 7.0}
+  rodada 3: 7.75 {'legibilidade': 7.0, 'movimento': 7.0, 'roteiro_marca': 10.0, 'diretor': 7.0}
 
 Quer opinar? Escreva em SUA_OPINIAO.txt (abaixo da linha). O próximo vídeo já usa a sua opinião como regra mais forte que a dos verificadores.
