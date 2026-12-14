@@ -1,19 +1,19 @@
-# Teste gradual de formatos e vozes — 13/12 17:35
+# Teste gradual de formatos e vozes — 13/12 23:35
 
 Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: recapd `bin\anime_testes.py`, config `config\testes_voz.json` (ligado=True, 15% dos Shorts com clone + 15% pros promovidos).
 
-**Controle (solo):** 1160.5 de 2391 Shorts medidos passaram da mediana do canal (taxa 0.48). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
+**Controle (solo):** 1173.5 de 2417 Shorts medidos passaram da mediana do canal (taxa 0.49). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
 
 | Item | Estado | Produzidos | Refeitos solo | Segurados | Postados | Medidos 48 h | Vitórias | Taxa | Views (mediana) | Continuaram (mediana) | Áudio ok/ruim | Falhas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| voz:cintilante_she_ra_flavia_saddy | testando | 60 | 0 | 0 | 52 | 36 | 23.0/45 | 0.51 | 6 | 49% (8) | 59/0 | 0 |
-| voz:moana | testando | 13 | 0 | 0 | 8 | 7 | 21.0/38 | 0.55 | 278 | 61% (4) | 13/0 | 0 |
+| voz:cintilante_she_ra_flavia_saddy | testando | 60 | 0 | 0 | 53 | 37 | 23.0/46 | 0.50 | 4 | 49% (8) | 59/0 | 0 |
+| voz:moana | testando | 13 | 0 | 0 | 8 | 8 | 21.0/39 | 0.54 | 278 | 61% (4) | 13/0 | 0 |
 | voz:chapolin_colorado | testando | 9 | 0 | 0 | 7 | 7 | 14.5/32 | 0.46 | 3 | 53% (2) | 9/0 | 0 |
 | voz:chamber_valorant | promovido | 2 | 0 | 0 | 1 | 1 | 10.0/15 | 0.65 | 1091 | 36% (1) | 2/0 | 0 |
-| formato:chaves_chiquinha | testando | 24 | 0 | 0 | 15 | 10 | 5.5/14 | 0.41 | 4 | 47% (5) | 22/0 | 0 |
+| formato:chaves_chiquinha | testando | 24 | 0 | 0 | 16 | 10 | 5.5/14 | 0.41 | 4 | 47% (5) | 22/0 | 0 |
 | formato:joao_chico | testando | 7 | 0 | 0 | 4 | 4 | 3.5/7 | 0.50 | 13 | - | 4/0 | 0 |
 | formato:fofoca | testando | 12 | 0 | 0 | 5 | 5 | 2.5/5 | 0.50 | 275 | 50% (3) | 8/0 | 0 |
-| formato:show_do_milhao | testando | 4 | 0 | 0 | 4 | 4 | 2.0/5 | 0.43 | 123 | 66% (2) | 4/0 | 0 |
+| formato:show_do_milhao | testando | 4 | 0 | 0 | 4 | 3 | 2.0/5 | 0.43 | 7 | 66% (2) | 4/0 | 0 |
 | voz:chaves_chapolin | testando | 8 | 0 | 0 | 6 | 5 | 2.5/5 | 0.50 | 2 | 38% (1) | 8/0 | 0 |
 | voz:chiquinha | testando | 6 | 0 | 0 | 6 | 5 | 2.0/5 | 0.43 | 1011 | 36% (4) | 6/0 | 0 |
 | voz:woody | testando | 5 | 0 | 0 | 4 | 4 | 3.0/5 | 0.57 | 1378 | 61% (1) | 5/0 | 0 |
@@ -35,7 +35,7 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | formato:chaves_quico | testando | 7 | 0 | 0 | 2 | 2 | 2.0/2 | 0.75 | 1145 | 47% (1) | 3/0 | 0 |
 | formato:transmissao | testando | 1 | 0 | 0 | 1 | 1 | 0.0/2 | 0.25 | 3 | - | 1/0 | 0 |
 | voz:cassidy_overwatch | testando | 3 | 0 | 0 | 3 | 2 | 1.0/2 | 0.50 | 10 | - | 3/0 | 0 |
-| voz:jett_valorant | testando | 2 | 0 | 0 | 2 | 2 | 1.0/2 | 0.50 | 1317 | 59% (1) | 2/0 | 0 |
+| voz:jett_valorant | testando | 2 | 0 | 0 | 2 | 2 | 1.0/2 | 0.50 | 1317 | - | 2/0 | 0 |
 | voz:joao_grilo | testando | 4 | 0 | 0 | 4 | 3 | 2.0/2 | 0.75 | 1796 | 68% (2) | 4/0 | 0 |
 | voz:kratos_god_of_war_2018 | testando | 2 | 0 | 0 | 2 | 1 | 1.5/2 | 0.62 | 1537 | 53% (1) | 2/0 | 0 |
 | voz:mulher_maravilha | testando | 2 | 0 | 0 | 2 | 2 | 1.0/2 | 0.50 | 1003 | 22% (1) | 2/0 | 0 |
@@ -53,6 +53,7 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | voz:chopper | testando | 3 | 0 | 0 | 1 | 1 | 0.0/1 | 0.33 | 0 | - | 3/0 | 0 |
 | voz:enel | testando | 0 | 0 | 0 | 0 | 0 | 0.5/1 | 0.50 | - | - | 0/0 | 0 |
 | voz:gru_hassum | testando | 1 | 0 | 0 | 1 | 0 | 0.0/1 | 0.33 | - | - | 1/0 | 0 |
+| voz:hanako_san_yo_kai_watch | testando | 1 | 0 | 0 | 1 | 1 | 0.0/1 | 0.33 | 0 | - | 1/0 | 0 |
 | voz:harry_potter | testando | 2 | 0 | 0 | 2 | 1 | 0.0/1 | 0.33 | 4 | - | 2/0 | 0 |
 | voz:jessie_toy_story | testando | 2 | 0 | 0 | 1 | 1 | 0.0/1 | 0.33 | 0 | - | 2/0 | 0 |
 | voz:mei_overwatch | testando | 1 | 0 | 0 | 1 | 1 | 0.0/1 | 0.33 | 0 | - | 1/0 | 0 |
@@ -70,7 +71,6 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | voz:emilia | novo | 0 | 0 | 0 | 0 | 0 | 0/0 | 0.50 | - | - | 0/0 | 0 |
 | voz:freeza | novo | 0 | 0 | 0 | 0 | 0 | 0/0 | 0.50 | - | - | 0/0 | 0 |
 | voz:goten_gohan_crianca | testando | 2 | 0 | 0 | 0 | 0 | 0/0 | 0.50 | - | - | 2/0 | 0 |
-| voz:hanako_san_yo_kai_watch | testando | 1 | 0 | 0 | 1 | 0 | 0/0 | 0.50 | - | - | 1/0 | 0 |
 | voz:ilulu_kobayashi_san_dragon_maid | testando | 2 | 0 | 0 | 1 | 0 | 0/0 | 0.50 | - | - | 2/0 | 0 |
 | voz:muzan | testando | 1 | 0 | 0 | 0 | 0 | 0/0 | 0.50 | - | - | 1/0 | 0 |
 | voz:saitama | testando | 1 | 0 | 0 | 0 | 0 | 0/0 | 0.50 | - | - | 1/0 | 0 |

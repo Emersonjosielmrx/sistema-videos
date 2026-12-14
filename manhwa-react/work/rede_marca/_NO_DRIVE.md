@@ -258,3 +258,5 @@ Trazer de volta um arquivo: `D:\tools\rclone.exe copyto "<no Drive>" "<esta past
 | 2026-12-13 11:40 | veo_robos_desastrad_20261212_114712__fatochocante.png | 0.0 | `manhwa-drive:videos-backup/manhwa-react/_copias_rede/veo_robos_desastrad_20261212_114712__fatochocante.png` | backup_drive.py |
 | 2026-12-13 16:41 | veo_alienigenas_20261211_224641__fatochocante.mp4 | 7.1 | `manhwa-drive:videos-backup/manhwa-react/_copias_rede/veo_alienigenas_20261211_224641__fatochocante.mp4` | backup_drive.py |
 | 2026-12-13 16:41 | veo_alienigenas_20261211_224641__fatochocante.png | 0.0 | `manhwa-drive:videos-backup/manhwa-react/_copias_rede/veo_alienigenas_20261211_224641__fatochocante.png` | backup_drive.py |
+| 2026-12-13 23:41 | hist_3d-tatuagem-na-pele__clinicalucrativaia.mp4 | 21.9 | `manhwa-drive:videos-backup/manhwa-react/_copias_rede/hist_3d-tatuagem-na-pele__clinicalucrativaia.mp4` | backup_drive.py |
+| 2026-12-13 23:41 | hist_3d-tatuagem-na-pele__clinicalucrativaia.png | 0.0 | `manhwa-drive:videos-backup/manhwa-react/_copias_rede/hist_3d-tatuagem-na-pele__clinicalucrativaia.png` | backup_drive.py |

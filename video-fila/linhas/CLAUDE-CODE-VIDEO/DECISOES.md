@@ -1,5 +1,6 @@
 # CLAUDE-CODE-VIDEO — DECISÕES (mais nova em cima)
 
+- 13/12 20:16 [melhorador] ficou: aumentar_variacao_movimento_minimo — 1ª versão 8.0 → 7.75
 - 12/12 03:29 [melhorador] APLICADO: aumentar_variacao_movimento_minimo (remotion/EDITOR.md) — hipótese: Eleva o patamar mínimo de movimento contínuo de 5% para 6% para eliminar totalmente as cenas estáticas abaixo do limite de 4% detectadas pelo verificador.; base 1ª versão 8.0; julga em 2 vídeo(s) de anuncio; desfazer: copiar 20261212_032956_EDITOR.md de volta. Modelos: {'analista': 'agy/gemini-3.8-flash-high', 'propositor': 'agy/gemini-3.8-flash-high', 'critico': 'agy/gemini-3.8-flash-high'}
 - 12/12 03:22 [melhorador] ficou: evitar_poluicao_visual_cartoes_legenda — 1ª versão 7.92 → 8.12
 - 11/12 19:09 [melhorador] APLICADO: evitar_poluicao_visual_cartoes_legenda (remotion/EDITOR.md) — hipótese: Elimina a poluição visual e conflitos de elementos textuais simultâneos na tela, impedindo que títulos, subtítulos, legendas e cards ocupem o mesmo espaço e tempo sem checar a área.; base 1ª versão 7.92; julga em 2 vídeo(s) de anuncio; desfazer: copiar 20261211_190934_EDITOR.md de volta. Modelos: {'analista': 'agy/gemini-3.8-flash-high', 'propositor': 'agy/gemini-3.8-flash-high', 'critico': 'agy/gemini-3.8-flash-high'}

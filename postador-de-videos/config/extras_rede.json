@@ -804,5 +804,44 @@
     "tentativas": 1
    }
   }
+ },
+ "FKRqHPPwTZU": {
+  "canal": "novo_clinicalucrativaia",
+  "titulo": "A TATUAGEM fica para sempre porque as CÉLULAS fazem isso 😱 #shorts #saude",
+  "publish_at": "2026-12-14T00:00:00.000Z",
+  "extras": {
+   "comentario": {
+    "texto": "Sempre achei que era só a tinta grudando na pele... quem mais descobriu isso agora? 👇",
+    "status": "aviso: Error: Page.goto: net::ERR_TIMED_OUT at https://www.youtube.com/watch?v=FKRqHPPwTZU\nCall log:\n  - navigating to \"https://www.yo",
+    "em": "2026-12-13T21:21:42",
+    "tentativas": 1
+   }
+  }
+ },
+ "Sf-u7BV-WbE": {
+  "canal": "novo_clinicalucrativaia",
+  "titulo": "A VEIA ESTOURA e o CORPO FAZ ISSO em 1 SEGUNDO 😱 #shorts #saude",
+  "publish_at": "2026-12-14T01:00:00.000Z",
+  "extras": {
+   "comentario": {
+    "texto": "Qual foi o maior roxo que você já pegou depois de tirar sangue?",
+    "status": "pendente: comentário postado; fixar libera depois da verificação do canal",
+    "em": "2026-12-13T22:18:44",
+    "tentativas": 1
+   }
+  }
+ },
+ "YtvSwWJ1X5Q": {
+  "canal": "novo_fatochocante",
+  "titulo": "Seu PIOR MOMENTO pode ser a VIRADA que ninguém espera 😱 #shorts #motivacao",
+  "publish_at": "2026-12-14T01:45:00.000Z",
+  "extras": {
+   "comentario": {
+    "texto": "Qual foi o seu pior momento que virou a chave da sua vida?",
+    "status": "pendente: comentário postado; fixar libera depois da verificação do canal",
+    "em": "2026-12-13T23:18:21",
+    "tentativas": 1
+   }
+  }
  }
 }

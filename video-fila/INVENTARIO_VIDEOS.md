@@ -1,12 +1,12 @@
-# 📦 Inventário de vídeos — 13/12 19:53
+# 📦 Inventário de vídeos — 13/12 23:54
 
-Disco D livre: **16.6 GB**. Gerado por `video-fila\gerente_videos.py` (tarefa GerenteVideos, 2 em 2 h). Log do que foi apagado/movido: `video-fila\logs\gerente_videos.jsonl`.
+Disco D livre: **16.4 GB**. Gerado por `video-fila\gerente_videos.py` (tarefa GerenteVideos, 2 em 2 h). Log do que foi apagado/movido: `video-fila\logs\gerente_videos.jsonl`.
 
 ## Pastas de produção (com regra)
 
 | Onde | Tipo | Regra | Arquivos | GB |
 |---|---|---|---:|---:|
-| shorts | video.mp4 | FILA (não postado) | 101 | 2.67 |
+| shorts | video.mp4 | FILA (não postado) | 102 | 2.70 |
 | shorts | video_versao_hoje.mp4 | fica (outro) | 31 | 0.79 |
 | shorts | video_sem_capa.mp4 | fica (refazer capa antes de postar) | 25 | 0.59 |
 | shorts | video_sem_capa_versao_hoje.mp4 | fica (outro) | 19 | 0.53 |
@@ -22,7 +22,12 @@ Disco D livre: **16.6 GB**. Gerado por `video-fila\gerente_videos.py` (tarefa Ge
 | `D:\video-fila\produto_fila` | 77 | 1.31 |
 | `D:\veo\beta\videos_pos` | 82 | 0.73 |
 | `D:\hipercool-materiais\historias-em-frames` | 22 | 0.53 |
-| `D:\claude-code-video\saida` | 5 | 0.10 |
+| `D:\claude-code-video\saida` | 7 | 0.14 |
 | `D:\tmp` | 13 | 0.07 |
 | `D:\hipercool-materiais\animes recap\na_nuvem` | 0 | 0.00 |
 | `D:\hipercool-materiais\animes recap\segurados` | 0 | 0.00 |
+
+## Última limpeza
+
+- R7 Drive+apagar: 4 arquivo(s), 0.08 GB
+- R4 Drive+apagar (mover_shorts_postados): 0 arquivo(s), 0.00 GB

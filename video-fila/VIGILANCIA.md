@@ -1,32 +1,34 @@
-# Vigilância 24 h — 2026-12-13T19:50:58
+# Vigilância 24 h — 2026-12-13T23:51:00
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (26)
+## Alarmes desta volta (28)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
 - tarefa GloboSolar_Reel terminou com erro 267014
 - facebook: mesmo erro 10x em 6 h
 - facebook: mesmo erro 6x em 6 h
 - facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 226 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 141 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 224 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 99 h (limite 30 h)
-- Longos no YouTube: sem sucesso há 311 h (limite 36 h)
-- TikTok: sem sucesso há 14 h (limite 8 h)
+- Facebook Invento React: 0 Reels hoje
+- Facebook Forja React: 0 Reels hoje
+- Facebook Mundo Que Não Existe: 0 Reels hoje
+- Facebook Inovare Manhwa Hindi: 0 Reels hoje
+- Facebook Inovare Manhwa Thai: 0 Reels hoje
+- Carrossel Advance Solar: sem sucesso há 230 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 145 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 228 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 103 h (limite 30 h)
+- Longos no YouTube: sem sucesso há 315 h (limite 36 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal imovelemfoco com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
-- celulares: nenhum post OK há 3 h+ (5 ok de 9 hoje, 82 na fila)
 - celulares: 6 vídeos esperando conferência da troca da @
 - celulares: 3 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 13 06:10)
 - [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 13 06:20)
-- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 13 17:20)
+- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 13 21:20)
 - [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 13 01:30)
-- [ronda] TAREFAS COM ERRO: RecapCentralCasaLiberar (0x1, 11 21:05)
-- [ronda] PRODUCAO DE VIDEO: !! ia-midia parado ha 16 h (limite 12 h)
+- [ronda] PRODUCAO DE VIDEO: !! ia-midia parado ha 20 h (limite 12 h)
 - [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 - [ronda] hp: !! servicos falhos: systemd-coredump@0-379137-0.service
 
@@ -167,7 +169,6 @@
 - [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): CeiaDemoClone (-)
 
 ## Últimos fechados
-- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: ClaudeInterativo — - / -
 - [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): PesquisaPS5_12dez — - / -
 - [sem_mudanca] [ronda] TAREFAS COM ERRO: ShortsNoITAU (0x1, 30 18:21) — gemini-4-argon / -
 - [sem_mudanca] [ronda] TAREFAS COM ERRO: MoverShortsPostadosDrive (0x1, 01 14:03) — gemini-4-argon / -
@@ -181,6 +182,7 @@
 - [falso] facebook: mesmo erro 6x em 6 h — - / -
 - [falso] facebook: mesmo erro 6x em 6 h — - / -
 - [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: CeiaDemoClone — - / -
+- [falso] facebook: mesmo erro 6x em 6 h — - / -
 - [falso] facebook: mesmo erro 6x em 6 h — - / -
 
 ## Placar dos consertadores
