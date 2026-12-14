@@ -166,21 +166,22 @@
    "email": "inovaremanhwaverseing@gmail.com",
    "apelido": "inovaremanhwaverseing",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-14T08:01",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-14T10:34",
+   "erros_seguidos": 1,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 2014,
-    "erros": 482,
-    "seg_total": 67259.8
+    "ok": 2020,
+    "erros": 483,
+    "seg_total": 67533.3
    },
-   "volta_exata": false,
-   "voltou_em": "2026-12-14T08:01",
+   "volta_exata": true,
+   "voltou_em": "2026-12-14T10:27",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "confirmar_volta": true,
    "espera_min": 14,
-   "sem_cota_ate": "2026-12-14T08:19"
+   "sem_cota_ate": "2026-12-14T12:09",
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "aulacomia@gmail.com",
@@ -397,19 +398,21 @@
    "email": "emersongenc@gmail.com",
    "apelido": "emersongenc",
    "bloqueada": false,
-   "ultimo_uso": "2026-11-30T06:42",
+   "ultimo_uso": "2026-12-14T11:56",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 199,
+    "ok": 225,
     "erros": 179,
-    "seg_total": 8450.4
+    "seg_total": 9505.0
    },
    "ultimo_erro": "emersongenc: ressincronização pelo cofre falhou (conta deslogada?)",
    "volta_exata": false,
    "voltou_em": "2026-11-30T06:42",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "confirmar_volta": true,
+   "espera_min": 14,
+   "sem_cota_ate": "2026-12-14T12:11"
   },
   {
    "email": "emersongencshin@gmail.com",

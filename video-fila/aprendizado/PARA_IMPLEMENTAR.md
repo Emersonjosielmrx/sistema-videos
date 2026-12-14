@@ -1,6 +1,6 @@
 # Aprendizado com os parceiros — PARA IMPLEMENTAR (refeito a cada rodada; não editar à mão)
 
-Atualizado 14/12/2026 06:01. Gerado por D:\video-fila\aprendizado.py.
+Atualizado 14/12/2026 10:38. Gerado por D:\video-fila\aprendizado.py.
 
 OBRIGATÓRIO (dona 01/11): ninguém implanta isto sozinho — o chat que for melhorar vídeo analisa estes itens
 ANTES de editar e marca cada um. Passo a passo: D:\video-fila\aprendizado\LEIA_ANTES_DE_MELHORAR.md
@@ -14,7 +14,7 @@ com backup) ou descartar com motivo. Depois:
 Candidato = o dono não respondeu em 24 h e a nota era >= 7: é sugestão, não ordem. Cuidado com o que já existe
 na produção, com humor/visual que derruba monetização e com marca do parceiro (não copiar marca).
 
-## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (9)
+## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (11)
 
 ### 1. [visual] Estilo visual Cyberpunk Edgerunners com iluminação de alto contraste neon (azul/magenta) e sobreposição de HUDs/interfaces digitais translúcidas sobre os personagens.
 - visto em 1 vídeo(s) · nota máx. 9 · modelos: gemini
@@ -78,6 +78,20 @@ na produção, com humor/visual que derruba monetização e com marca do parceir
 - por que é novo: Efeito de raio médico/tecnológico em múltiplos ângulos cruzados que adiciona um aspecto de diagnóstico futurista.
 - exemplos: https://www.youtube.com/watch?v=Qvsg-wX seg 7997.7 (trecho 288200de.mp4)
 - ids: 288200de
+
+### 10. [visual] Inserção de cenas de anime de ação caóticas e exageradas intercaladas com o cotidiano escolar
+- visto em 1 vídeo(s) · nota máx. 9 · modelos: gemini
+- como aplicar: Usar clipes gerados de batalha épica (filler_00_epic_battle_scene) como cut-in súbito para exagerar uma reação cotidiana.
+- por que é novo: Cria um contraste cômico extremo e dinâmico que quebra o ritmo calmo com explosões e lutas sem contexto.
+- exemplos: https://www.youtube.com/watch?v=RB5jhvmeRb4 seg 210.9 (trecho 6d6c03f3.mp4)
+- ids: 6d6c03f3
+
+### 11. [visual] Aparição repentina de animais de grande porte (como um cervo) em cenas de comédia física
+- visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
+- como aplicar: Inserir clipes de animais inesperados ou memes visuais surreais em momentos de pausa ou transição.
+- por que é novo: Elemento absurdo non-sequitur que gera humor totalmente inesperado e absurdo.
+- exemplos: https://www.youtube.com/watch?v=RB5jhvmeRb4 seg 632.6 (trecho 3562cdfc.mp4)
+- ids: 3562cdfc
 
 ## B. Candidatos (sem resposta em 24 h): 520 grupo(s), os 40 mais fortes
 

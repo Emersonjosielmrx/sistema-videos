@@ -1180,7 +1180,12 @@
   "intervalo_conta_min": 90,
   "remoto_com_proxy": true,
   "_remoto_com_proxy": "04/11 dona: maquinas (desktop/x200ma/acer) postam pelo IP Webshare da conta (tunel reverso do proxy_tiktok); sem PROXY_OK la = nao posta por la. PC2 fora (SEM_PROXY_REMOTO). | 04/11 05:50 DESLIGADO: suspeita de Chrome esquecido no desktop (porta 9460) postando na conta errada (aviso do claude-78). | 04/11 19:40 RELIGADO: trava tiktok_relogar.conferir_conta lê o @ antes de cada post (registro sem @ repetido); sem o remoto as rodadas caíram de 10-16 para 0-3 posts.",
-  "_max_19nov": "19/11 dona (\"resolva o TikTok, temos vários Webshare novos\"): 3 -> 4/dia (fortes seguem 6); pool Webshare 2 -> 16 contas com banda"
+  "_max_19nov": "19/11 dona (\"resolva o TikTok, temos vários Webshare novos\"): 3 -> 4/dia (fortes seguem 6); pool Webshare 2 -> 16 contas com banda",
+  "redistribuir_sem_dono": true,
+  "nao_redistribuir": [
+   "ms-energy"
+  ],
+  "_redistribuir_sem_dono": "14/12 chat central (dona: postar no maximo): video sem conta ou de conta pausada vai pra conta ativa (catalogo.disponiveis). Desligar = false."
  },
  "instagram": {
   "veo_so_limpo": true,

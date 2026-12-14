@@ -2421,3 +2421,6 @@
 - 2026-12-14 01:46 | propor | OK | CONSERTO PEDIDO PELA VIGILÂNCIA. PROBLEMA: celulares: mesmo erro 4x em 6 h EVIDÊNCIA: postagens_celular.jsonl motivo: câ → [20261214_000155_1d9b.md](20261214_000155_1d9b.md)
 - 2026-12-14 01:49 | propor | OK | CONSERTO PEDIDO PELA VIGILÂNCIA. PROBLEMA: MS Energy Facebook: sem sucesso há 9999 h (limite 36 h) EVIDÊNCIA: D:\ms-ener → [20261214_000155_11fa.md](20261214_000155_11fa.md)
 - 2026-12-14 01:51 | propor | OK | CONSERTO PEDIDO PELA VIGILÂNCIA. PROBLEMA: Facebook Inovare Manhwa BR: 0 Reels hoje EVIDÊNCIA: logs\facebook_paginas.jso → [20261214_000155_0ce5.md](20261214_000155_0ce5.md)
+- 2026-12-14 09:43 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): facebook: mesmo erro 6x em 6 h EVIDÊNCIA: logs\facebook_20261214.log: erro: Page. → [20261214_094135_f5e4.md](20261214_094135_f5e4.md)
+- 2026-12-14 10:46 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): FishL → [20261214_103127_a8dc.md](20261214_103127_a8dc.md)
+- 2026-12-14 11:33 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: FishLoginAvulso EVIDÊNCIA: Ach → [20261214_113113_8aa9.md](20261214_113113_8aa9.md)

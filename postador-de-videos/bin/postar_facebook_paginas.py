@@ -135,6 +135,16 @@ def postar_um(chave, pag, cfg, cat, reg, preview=False):
         for v in cands[:5]:
             print("   ", v["caminho"][-90:], "|", catalogo.legenda_reuso(v)[:90].replace("\n", " "))
         return None
+    # 14/12: conta com a API em descanso (fb_api_descanso.json) so posta pelo Chrome, que recusa > FB_CHROME_MAX_MB:
+    # tira os grandes ANTES de baixar (antes eles eram baixados do Drive e so depois descartados, 3-6 por Pagina, e
+    # ocupavam os 15 lugares da rodada). Ficam no catalogo para quando a API voltar.
+    try:
+        import fb_reel_api
+        if fb_reel_api.descansando(pag["conta"]):
+            lim = float(os.environ.get("FB_CHROME_MAX_MB", "48")) * 1e6
+            cands = [v for v in cands if int(v.get("bytes") or 0) <= lim]
+    except Exception:  # noqa: BLE001
+        pass
     for v in cands[:15]:
         legenda = catalogo.legenda_reuso(v)
         if not legenda:

@@ -1,0 +1,6 @@
+O argumento 'D:\logins-google\.ps1' para o par�metro -File nao existe. Forne�a o caminho para um arquivo '.ps1' existente como um argumento para o par�metro -File.
+Windows PowerShell
+Copyright (C) Microsoft Corporation. Todos os direitos reservados.
+
+Experimente a nova plataforma cruzada PowerShell https://aka.ms/pscore6
+

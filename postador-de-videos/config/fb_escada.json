@@ -209,8 +209,8 @@
   ]
  },
  "comedia_noturna": {
-  "degrau": 2,
-  "mudou_em": "2026-12-01T08:30:57",
+  "degrau": 3,
+  "mudou_em": "2026-12-14T08:31:09",
   "historico": [
    {
     "quando": "2026-11-28T20:01:54",
@@ -219,6 +219,11 @@
    },
    {
     "quando": "2026-12-01T08:30:57",
+    "delta": 1,
+    "motivo": "encheu o teto, sem bloqueio"
+   },
+   {
+    "quando": "2026-12-14T08:31:09",
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
@@ -269,8 +274,8 @@
   ]
  },
  "fio_da_meada": {
-  "degrau": 2,
-  "mudou_em": "2026-12-05T08:31:36",
+  "degrau": 3,
+  "mudou_em": "2026-12-14T08:31:09",
   "historico": [
    {
     "quando": "2026-11-27T08:30:56",
@@ -279,6 +284,11 @@
    },
    {
     "quando": "2026-12-05T08:31:36",
+    "delta": 1,
+    "motivo": "encheu o teto, sem bloqueio"
+   },
+   {
+    "quando": "2026-12-14T08:31:09",
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
@@ -400,37 +410,79 @@
   ]
  },
  "manhwa_ind": {
-  "degrau": 1,
-  "mudou_em": "2026-12-05T08:31:36",
+  "degrau": 2,
+  "mudou_em": "2026-12-14T08:31:09",
   "historico": [
    {
     "quando": "2026-12-05T08:31:36",
+    "delta": 1,
+    "motivo": "encheu o teto, sem bloqueio"
+   },
+   {
+    "quando": "2026-12-14T08:31:09",
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
   ]
  },
  "jornal_ia": {
-  "degrau": 1,
-  "mudou_em": "2026-12-05T08:31:36",
+  "degrau": 2,
+  "mudou_em": "2026-12-14T08:31:09",
   "historico": [
    {
     "quando": "2026-12-05T08:31:36",
+    "delta": 1,
+    "motivo": "encheu o teto, sem bloqueio"
+   },
+   {
+    "quando": "2026-12-14T08:31:09",
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
   ]
  },
  "entrevista_ia": {
-  "degrau": 0
+  "degrau": 1,
+  "mudou_em": "2026-12-14T08:31:09",
+  "historico": [
+   {
+    "quando": "2026-12-14T08:31:09",
+    "delta": 1,
+    "motivo": "encheu o teto, sem bloqueio"
+   }
+  ]
  },
  "alucina_ai": {
-  "degrau": 0
+  "degrau": 1,
+  "mudou_em": "2026-12-14T08:31:09",
+  "historico": [
+   {
+    "quando": "2026-12-14T08:31:09",
+    "delta": 1,
+    "motivo": "encheu o teto, sem bloqueio"
+   }
+  ]
  },
  "mentoria_ia": {
-  "degrau": 0
+  "degrau": 1,
+  "mudou_em": "2026-12-14T08:31:09",
+  "historico": [
+   {
+    "quando": "2026-12-14T08:31:09",
+    "delta": 1,
+    "motivo": "encheu o teto, sem bloqueio"
+   }
+  ]
  },
  "fatos_curiosidades": {
-  "degrau": 0
+  "degrau": 1,
+  "mudou_em": "2026-12-14T08:31:09",
+  "historico": [
+   {
+    "quando": "2026-12-14T08:31:09",
+    "delta": 1,
+    "motivo": "encheu o teto, sem bloqueio"
+   }
+  ]
  }
 }

@@ -1,7 +1,7 @@
-# Regras aprendidas â€” CORTES (atualizado 14/12 07:47; a sessÃ£o da linha aplica no pipeline)
+# Regras aprendidas â€” CORTES (atualizado 14/12 10:47; a sessÃ£o da linha aplica no pipeline)
 1. Iniciar o Short estritamente nos primeiros 0.1s com gancho forte em formato de pergunta chocante ou provocação urgente de alto impacto, evitando fragmentos de nomes próprios ou palavras soltas genéricas.
-2. Garantir margem lateral mínima de 60px e posicionar legendas, tarjas e HUD na zona segura vertical estritamente entre y=150 e y=1500, evitando totalmente a faixa inferior acima de y=1580 cortada pela barra do player.
-3. Exibir o título completo na tarja superior de forma limpa, única e centralizada em português, abaixo de y=150, sem duplicar o canal ou invadir o topo, mantendo opacidade ajustada para cobrir a legenda original sem tampar rostos.
+2. Garantir margem lateral mínima de 60px e posicionar legendas, tarjas e HUD na zona segura vertical estritamente entre y=150 e y=1580, evitando totalmente a faixa inferior cortada pelos botões e barra do player.
+3. Exibir o título completo na tarja superior de forma limpa, única e centralizada, abaixo de y=150, sem duplicação lateral, sobreposição de texto ou invasão do topo.
 4. Garantir opacidade, contraste absoluto e tamanho adequado (mínimo de 32px) para legendas com contorno preto robusto (stroke), sombra forte e legibilidade imediata.
 5. Exibir cada palavra isoladamente na legenda correspondendo rigorosamente ao roteiro falado, sem juntar pedaços de quadros diferentes, duplicar termos, gerar sobreposições ou cortar palavras nas bordas.
 6. Integrar legendas de forma fluida e contínua junto ao texto palavra-por-palavra, proibindo tarjas brancas estáticas isoladas ou tarjas pretas poluídas.
@@ -16,4 +16,4 @@
 15. Dimensionar e integrar blocos para preservar a área útil de respiro, reduzindo tarjas ou alternando chamadas dinâmicas para não competir com a legenda palavra-por-palavra e evitando sobreposição ao peito/logo.
 16. Redividir blocos de texto ou ajustar espaçamento e tamanho de fonte para evitar que palavras-chave iniciem isoladas por quebra visual ou fiquem cortadas nas bordas.
 17. Posicionar tarjas de destaque, nomes, elementos de interface e gráficos estritamente fora de rostos, orelhas, peito/logo ou pontos focais de personagens e lances.
-18. Destacar com cor ou animação extra as palavras-chave críticas (como gatilhos de humilhação e tensão) no quadro correspondente para reter o espectador até o último segundo exato do loop.
+18. Destacar com cor ou animação extra as palavras-chave críticas no quadro correspondente para reter o espectador até o último segundo exato do loop.

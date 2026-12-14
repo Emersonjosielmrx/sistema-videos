@@ -113,7 +113,7 @@ LINUX_MEDIR = (
     "t1,i1=st(); time.sleep(3); t2,i2=st()\n"
     "mem={l.split(':')[0]: int(l.split()[1]) for l in open('/proc/meminfo')}\n"
     "env=dict(os.environ, XDG_RUNTIME_DIR='/run/user/%d' % os.getuid())\n"
-    "srv=_run_seguro(['systemctl','--user','is-active','visualizador'],capture_output=True,text=True,env=env).stdout.strip()\n"
+    "srv=subprocess.run(['systemctl','--user','is-active','visualizador'],capture_output=True,text=True,env=env).stdout.strip()\n"
     "try: e=json.load(open(os.path.expanduser('~/visualizador/estado.json')))\n"
     "except Exception: e={}\n"
     "print(json.dumps({'cpu': round(100*(1-(i2-i1)/max(t2-t1,1))), 'ram_gb': round(mem['MemAvailable']/1048576,1),"

@@ -378,6 +378,14 @@ def disponiveis(plataforma, cat=None):
         if historia(v):
             pastas.add(historia(v))
         conta = _conta(v, cfg.get("contas", {}))
+        # 14/12 (dona: "postar no maximo em todos os canais"): video sem conta ou preso numa conta PAUSADA vai para uma
+        # conta ATIVA (md5 do nome = sempre a mesma). Antes: ~300 presos em pausadas + 235 sem dono, 19 ativas vazias.
+        # Liga por "redistribuir_sem_dono": true na rede (reuso_plataformas.json); projetos em "nao_redistribuir" ficam.
+        if cfg.get("redistribuir_sem_dono") and v["projeto"] not in cfg.get("nao_redistribuir", []) and \
+                (not conta or (contas_cfg.get(conta) or {}).get("pausada")):
+            _ativas = sorted(k for k, r in contas_cfg.items() if not r.get("pausada") and not r.get("sem_redistribuir"))
+            if _ativas:
+                conta = _ativas[int(hashlib.md5(v["caminho"].casefold().encode("utf-8")).hexdigest(), 16) % len(_ativas)]  # caminho: quase todos se chamam video.mp4
         if not conta:
             continue
         # 23/10 (dona: "os veo têm um processo diferente de colocar propaganda"): o COMPLETO tem o slide com o WhatsApp

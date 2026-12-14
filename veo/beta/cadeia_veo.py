@@ -41,7 +41,7 @@ if os.environ.get("VEO_STI_PRIMEIRO") != "1" and "sti" in NOTEBOOKS:
     NOTEBOOKS = tuple(m for m in NOTEBOOKS if m != "sti") + ("sti",)
 AVISO_H = float(os.environ.get("VEO_AVISO_H", "3"))
 # castigo por tipo de falha da maquina (minutos)
-CASTIGO_MIN = {"FALHOU": 30, "nao respondeu": 20, "OCUPADO": 5}
+CASTIGO_MIN = {"FALHOU": 30, "nao respondeu": 20, "OCUPADO": 5, "POUCA_RAM": 15}  # 14/12: POUCA_RAM e hp nao casavam -> conta culpada (153x em 2 dias)
 
 
 def _log(m):
@@ -226,7 +226,7 @@ def castigar(maq, minutos, motivo):
 # 24/10: "está exibindo vídeo no telão" / "está com a vez de 'X'" (maquina_remota.tentativas) tambem sao MAQUINA ocupada:
 # sem isso nada casava, o cron culpava a CONTA (15 min fora) e passava pra proxima conta da MESMA maquina - 18 contas
 # fora em 40 s no teste das 15:51
-_RE_MAQ = re.compile(r"^\s*(x200ma|acer|desktop|pc2)(?::\s*(FALHOU|OCUPADO)[^\r\n]*| n[aã]o respondeu"
+_RE_MAQ = re.compile(r"^\s*(x200ma|acer|desktop|pc2|hp|asus|sti|itau|asusx)(?::\s*(FALHOU|OCUPADO|POUCA_RAM)[^\r\n]*| n[aã]o respondeu"
                      r"| (est[aá] exibindo|est[aá] com a vez de)[^\r\n]*)", re.M)
 
 

@@ -1,0 +1,5 @@
+## 20261214_1036 — Atualização de modelo de texto descontinuado (agy/gemini-3.8-flash-high -> antigravity/gemini-3-flash)
+- Motivo / O que achei: Prompt do vigia relatou que o modelo agy/gemini-3.8-flash-high não existe mais no gateway OmniRoute.
+- Causa provável: Descontinuação do alias antigo no gateway de IA, gerando recusas textuais e falhas no roteiro/júri.
+- CONSERTO PROPOSTO / O que fez: Verificação e padronização para antigravity/gemini-3-flash em referências remanescentes e documentação (nenhum arquivo ativo continha a string exata, apenas registros históricos em logs e backups).
+- Estado: RESOLVIDO

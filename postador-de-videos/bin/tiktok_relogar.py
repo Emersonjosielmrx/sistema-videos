@@ -161,10 +161,12 @@ def arroba(porta):
         pg = br.contexts[0].new_page()
         try:
             try:
-                pg.goto("https://www.tiktok.com/", wait_until="domcontentloaded", timeout=60000)
+                # 14/12: so precisa de UMA pagina do dominio tiktok.com para o fetch levar os cookies. A home abria o
+                # feed e baixava videos pelo proxy a cada post (~60-90 MB/post p/ video de ~7 MB); robots.txt e leve.
+                pg.goto("https://www.tiktok.com/robots.txt", wait_until="domcontentloaded", timeout=60000)
             except Exception:  # noqa: BLE001
                 pass
-            pg.wait_for_timeout(4000)
+            pg.wait_for_timeout(1000)
             u = _logado(pg)
             return u or None
         finally:

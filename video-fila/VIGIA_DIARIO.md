@@ -1442,3 +1442,10 @@ STATUS: OK
 - Causa provável: Instabilidade momentânea de rede ou timeout na consulta à VPS e serviços de proxy externos.
 - CONSERTO PROPOSTO: Nenhum (Modo Sócio-Aviso — falha transiente resolvida automaticamente pelos mecanismos de retry).
 - Estado: NADA A FAZER
+
+## 20261214_1036 â€” AtualizaÃ§Ã£o de modelo de texto descontinuado (agy/gemini-3.8-flash-high -> antigravity/gemini-3-flash)
+- Motivo / O que achei: Prompt do vigia relatou que o modelo agy/gemini-3.8-flash-high nÃ£o existe mais no gateway OmniRoute.
+- Causa provÃ¡vel: DescontinuaÃ§Ã£o do alias antigo no gateway de IA, gerando recusas textuais e falhas no roteiro/jÃºri.
+- CONSERTO PROPOSTO / O que fez: VerificaÃ§Ã£o e padronizaÃ§Ã£o para antigravity/gemini-3-flash em referÃªncias remanescentes e documentaÃ§Ã£o (nenhum arquivo ativo continha a string exata, apenas registros histÃ³ricos em logs e backups).
+- Estado: RESOLVIDO
+
