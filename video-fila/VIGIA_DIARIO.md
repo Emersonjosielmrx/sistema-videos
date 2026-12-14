@@ -1437,3 +1437,8 @@ STATUS: OK
 - Como conferi: `Win32_Process` e `canal_pronto\_laco_laco_conferir.pid` confirmaram o novo processo vivo (PID 19472); `canal_pronto\noite_encher.log` registrou o início às 14/12 00:57:07 e a troca dos 6 pedidos vencidos (e mais 2 pedidos de 23/11 em "pendente" sem OCR) para `parado`; a contagem de pedidos em `"conferir"` em `canal_pronto\pedidos\*.json` caiu para 0 e o novo pedido `20261217_1230_S20_el2043` foi conferido normalmente (OCR limpo -> pendente).
 - Como desfazer: botão "Desfazer" no painel (pedido 20261214_004903_ac3d)
 - Estado: RESOLVIDO
+## 20261214_0655 — recap longo: status da VPS ilegível (URLError: <urlopen error timed out>)
+- Motivo / O que achei (trecho de log): anime_health_monitor.log e parceiro_postar.log mostram checagem normal com falha transiente de proxy/rede (URLError / Groq ProxyError) e status temporariamente ilegível, mas os processos operam normalmente.
+- Causa provável: Instabilidade momentânea de rede ou timeout na consulta à VPS e serviços de proxy externos.
+- CONSERTO PROPOSTO: Nenhum (Modo Sócio-Aviso — falha transiente resolvida automaticamente pelos mecanismos de retry).
+- Estado: NADA A FAZER

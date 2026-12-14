@@ -572,3 +572,14 @@ Trazer de volta: `D:\tools\rclone.exe copyto "<no Drive>" "<esta pasta>\<arquivo
 | 2026-12-13 05:13 | robos_desastrad_20261212_114712.mp4 | 8.6 | R11 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/robos_desastrad_20261212_114712.mp4` |
 | 2026-12-13 05:13 | robos_desastrad_20261212_122719.mp4 | 8.7 | R11 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/robos_desastrad_20261212_122719.mp4` |
 | 2026-12-13 05:13 | segredos_do_oce_20261212_111903.mp4 | 7.1 | R11 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/segredos_do_oce_20261212_111903.mp4` |
+| 2026-12-14 05:10 | cassetadas_ia_20261212_071440.mp4 | 8.9 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/cassetadas_ia_20261212_071440.mp4` |
+| 2026-12-14 05:10 | cerebro_digital_20261213_030541.mp4 | 12.3 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/cerebro_digital_20261213_030541.mp4` |
+| 2026-12-14 05:10 | corpo_humano_20261212_091807.mp4 | 10.0 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/corpo_humano_20261212_091807.mp4` |
+| 2026-12-14 05:10 | corpo_humano_20261212_094111.mp4 | 8.3 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/corpo_humano_20261212_094111.mp4` |
+| 2026-12-14 05:10 | fatos_bizarros_20261212_095638.mp4 | 7.0 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/fatos_bizarros_20261212_095638.mp4` |
+| 2026-12-14 05:10 | fofos_e_absurdo_20261212_105543.mp4 | 8.6 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/fofos_e_absurdo_20261212_105543.mp4` |
+| 2026-12-14 05:10 | ilusoes_de_otic_20261212_083737.mp4 | 7.6 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/ilusoes_de_otic_20261212_083737.mp4` |
+| 2026-12-14 05:10 | motivacao_ia_20261212_085925.mp4 | 10.7 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/motivacao_ia_20261212_085925.mp4` |
+| 2026-12-14 05:10 | motivacao_ia_20261212_110532.mp4 | 9.7 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/motivacao_ia_20261212_110532.mp4` |
+| 2026-12-14 05:10 | motivacao_ia_20261212_123504.mp4 | 7.9 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/motivacao_ia_20261212_123504.mp4` |
+| 2026-12-14 05:10 | super_slow_ia_20261212_065353.mp4 | 8.0 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/super_slow_ia_20261212_065353.mp4` |

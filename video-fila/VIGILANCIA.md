@@ -1,31 +1,29 @@
-# Vigilância 24 h — 2026-12-14T03:51:08
+# Vigilância 24 h — 2026-12-14T07:51:06
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (24)
+## Alarmes desta volta (22)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
 - tarefa GloboSolar_Reel terminou com erro 267014
 - tarefa GloboSolar_Carrossel terminou com erro 267014
-- facebook: mesmo erro 10x em 6 h
-- facebook: mesmo erro 6x em 6 h
-- facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 234 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 149 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 232 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 107 h (limite 30 h)
-- Longos no YouTube: sem sucesso há 319 h (limite 36 h)
+- Carrossel Advance Solar: sem sucesso há 238 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 153 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 236 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 111 h (limite 30 h)
+- Longos no YouTube: sem sucesso há 323 h (limite 36 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal imovelemfoco com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
-- celulares: mesmo erro 7x em 6 h
+- celulares: mesmo erro 5x em 6 h
 - celulares: 3 celulares fora do adb
-- [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 13 06:10)
-- [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 13 06:20)
+- [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 14 06:10)
+- [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 14 06:20)
 - [ronda] TAREFAS COM ERRO: GloboSolar_Carrossel (0x41306, 13 23:20)
 - [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 13 21:20)
 - [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 14 01:30)
-- [ronda] PRODUCAO DE VIDEO: !! ia-midia parado ha 24 h (limite 12 h)
+- [ronda] PRODUCAO DE VIDEO: !! ia-midia parado ha 41 h (limite 12 h)
+- [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 - [ronda] hp: !! servicos falhos: systemd-coredump@0-379137-0.service
 
 ## Casos abertos (130)

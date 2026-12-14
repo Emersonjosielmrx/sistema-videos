@@ -166,21 +166,21 @@
    "email": "inovaremanhwaverseing@gmail.com",
    "apelido": "inovaremanhwaverseing",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-14T04:02",
+   "ultimo_uso": "2026-12-14T08:01",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 2001,
+    "ok": 2014,
     "erros": 482,
-    "seg_total": 67007.4
+    "seg_total": 67259.8
    },
    "volta_exata": false,
-   "voltou_em": "2026-12-14T03:13",
+   "voltou_em": "2026-12-14T08:01",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "confirmar_volta": true,
    "espera_min": 14,
-   "sem_cota_ate": "2026-12-14T04:17"
+   "sem_cota_ate": "2026-12-14T08:19"
   },
   {
    "email": "aulacomia@gmail.com",
@@ -540,7 +540,8 @@
    "voltou_em": "2026-12-14T03:14",
    "confirmar_volta": true,
    "espera_min": 14,
-   "sem_cota_ate": "2026-12-14T07:08"
+   "sem_cota_ate": "2026-12-14T07:08",
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "entrevistacomia@gmail.com",

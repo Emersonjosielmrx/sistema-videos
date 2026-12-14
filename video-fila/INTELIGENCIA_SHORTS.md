@@ -1,30 +1,30 @@
-# Inteligência dos Shorts — 13/12/2026 05:40
+# Inteligência dos Shorts — 14/12/2026 05:40
 
-3010 Shorts de parceiro com 48 h+ (Studio). Gerado por `video-fila/inteligencia_ajustada.py` (tarefa FocoShorts, 05:40).
+3070 Shorts de parceiro com 48 h+ (Studio). Gerado por `video-fila/inteligencia_ajustada.py` (tarefa FocoShorts, 05:40).
 
 ## Horário nobre (21-23 h de Brasília) x resto do dia — mediana de views no MESMO canal
 
 | Canal | Noite | n | Resto | n | Noite ÷ resto |
 |---|---|---|---|---|---|
-| filmenoturno | 8 | 61 | 22 | 100 | 0.4x |
-| inovareq8l | 300 | 59 | 556 | 155 | 0.5x |
-| inovareu8b | 970 | 47 | 427 | 161 | 2.3x |
-| fiodameada | 3 | 43 | 357 | 75 | 0.0x |
-| vendasqueescalam | 44 | 39 | 2 | 27 | 15.0x |
-| historiasemframes | 2 | 37 | 342 | 125 | 0.0x |
-| inovaremanhwabr | 1000 | 37 | 582 | 183 | 1.7x |
-| cenareact | 2 | 34 | 394 | 137 | 0.0x |
-| imovelemfoco | 71 | 34 | 1 | 36 | 36.0x |
-| curiosidadesnoturnas | 4 | 32 | 2 | 94 | 2.0x |
-| empresariointeligenteia | 26 | 31 | 3 | 32 | 6.8x |
-| leielucro | 40 | 30 | 1 | 50 | 20.8x |
-| assistiainvestimentos | 1 | 28 | 3 | 129 | 0.5x |
-| forjareact | 0 | 27 | 0 | 49 | 1.0x |
+| filmenoturno | 8 | 63 | 22 | 100 | 0.4x |
+| inovareq8l | 386 | 62 | 661 | 163 | 0.6x |
+| inovareu8b | 970 | 49 | 455 | 168 | 2.1x |
+| fiodameada | 2 | 45 | 357 | 75 | 0.0x |
+| vendasqueescalam | 44 | 41 | 2 | 27 | 15.0x |
+| historiasemframes | 2 | 39 | 342 | 125 | 0.0x |
+| inovaremanhwabr | 1000 | 38 | 644 | 190 | 1.6x |
+| cenareact | 2 | 36 | 394 | 137 | 0.0x |
+| imovelemfoco | 54 | 36 | 1 | 36 | 27.8x |
+| curiosidadesnoturnas | 2 | 34 | 2 | 94 | 1.2x |
+| empresariointeligenteia | 26 | 33 | 3 | 32 | 6.8x |
+| leielucro | 34 | 31 | 2 | 56 | 11.7x |
+| assistiainvestimentos | 1 | 30 | 3 | 129 | 0.5x |
+| forjareact | 0 | 28 | 0 | 50 | 1.0x |
 | gamenoturno | 284 | 26 | 7 | 46 | 35.6x |
 | clinicalucrativaia | 194 | 24 | 4 | 79 | 39.0x |
 | bichonoturno | 1259 | 23 | 11 | 72 | 105.0x |
 | esportenoturno | 1292 | 22 | 1216 | 97 | 1.1x |
-| animenoturno | 686 | 21 | 28 | 78 | 23.7x |
+| animenoturno | 670 | 22 | 25 | 80 | 25.8x |
 | doramanoturno | 5 | 18 | 4 | 70 | 1.2x |
 | cartuchoreact | 1223 | 13 | 6 | 68 | 174.9x |
 | animescomia | 1149 | 11 | 6 | 63 | 164.3x |
@@ -37,13 +37,13 @@
 
 ## Fontes (nota sem o efeito do horário; 1,00 = normal do canal)
 
-Melhores: richan 2.22 (22), Migalhas 1.85 (6), gplottwist09 1.74 (10), xiuliamelo 1.7 (58), Acordo Certo 1.58 (16), digofatos 1.54 (11), oalfredo 1.49 (20), avidamaravilha 1.48 (6), Mostrando justiça 1.47 (12), shortsadabr 1.45 (31), kaiquebelgames 1.43 (11), ultravoxfilmes01 1.42 (35)
+Melhores: richan 2.22 (22), gplottwist09 1.71 (10), xiuliamelo 1.7 (58), Migalhas 1.5 (6), avidamaravilha 1.48 (6), digofatos 1.46 (12), kaiquebelgames 1.46 (11), ultravoxfilmes01 1.42 (35), shortsadabr 1.41 (35), oalfredo 1.41 (22), exploramundofc 1.41 (8), Mostrando justiça 1.41 (12)
 
-Piores: conspiracoessecretas 0.4 (18), spotniks 0.4 (7), FocanaHistória 0.4 (4), entendenciabr 0.42 (23), RecapandoManhwa 0.42 (38), king_chan01 0.46 (23), grananerd-k3r 0.46 (44), nucleotech_ofc 0.47 (23), ddedits5 0.5 (4), edumontalvao4665 0.5 (7), caosmetria 0.5 (55), top5s 0.5 (4)
+Piores: conspiracoessecretas 0.4 (18), RecapandoManhwa 0.4 (38), spotniks 0.4 (7), entendenciabr 0.42 (23), FocanaHistória 0.42 (4), king_chan01 0.43 (24), caosmetria 0.44 (55), grananerd-k3r 0.46 (44), nucleotech_ofc 0.46 (23), coldfusion 0.46 (5), top5s 0.47 (4), ddedits5 0.5 (4)
 
 ## Narradores (log2 da razão ajustada; 0 = normal, +1 = dobro, -1 = metade; entre parênteses, vídeos)
 
-Melhores: ilulu_kobayashi_san_dragon_maid +1.08 (12), jett_valorant +0.99 (11), mei_overwatch +0.83 (16), kratos_god_of_war_2018 +0.51 (7), ashley_graham_re4_remake +0.41 (15), d_va_overwatch +0.41 (8), pato_donald +0.41 (6), julius +0.38 (63), naruto +0.38 (20)
+Melhores: ilulu_kobayashi_san_dragon_maid +1.08 (12), jett_valorant +0.95 (11), mei_overwatch +0.84 (16), quico +0.47 (5), kratos_god_of_war_2018 +0.47 (8), ashley_graham_re4_remake +0.41 (15), d_va_overwatch +0.40 (8)
 
-Piores: barba_branca -1.50 (5), mc_melody_brazilian_singer_v2_500 -1.13 (15), chico_selton -0.84 (14)
+Piores: barba_branca -1.31 (6), mc_melody_brazilian_singer_v2_500 -1.15 (15), chico_selton -0.84 (14)
 
