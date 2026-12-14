@@ -4287,3 +4287,27 @@ Não mexido: `assets\overlays\elemental`, `mascote_mov`, `memes_img`, `_download
   - transformacao_20261122_074842_intro.mp4
   - transformacao_20261122_074842_prop.mp4
   - transformacao_20261122_074842_punch.mp4
+
+## 2026-12-14 17:11 — 90 MB movidos
+
+- **D:\veo\beta\pos_producao\tmp\_montar_final** -> `manhwa-drive:veo_backups/render_tmp` (90 MB) — 20 arquivos:
+  - cerebro_digital_20261125_191011_final.mp4
+  - cerebro_digital_20261125_191011_imp.mp4
+  - cerebro_digital_20261125_191011_intro.mp4
+  - cerebro_digital_20261125_191011_prop.mp4
+  - cerebro_digital_20261125_191011_punch.mp4
+  - mitos_vs_verdad_20261125_182539_final.mp4
+  - mitos_vs_verdad_20261125_182539_imp.mp4
+  - mitos_vs_verdad_20261125_182539_intro.mp4
+  - mitos_vs_verdad_20261125_182539_prop.mp4
+  - mitos_vs_verdad_20261125_182539_punch.mp4
+  - motivacao_ia_20261125_184547_final.mp4
+  - motivacao_ia_20261125_184547_imp.mp4
+  - motivacao_ia_20261125_184547_intro.mp4
+  - motivacao_ia_20261125_184547_prop.mp4
+  - motivacao_ia_20261125_184547_punch.mp4
+  - motivacao_ia_20261125_205420_final.mp4
+  - motivacao_ia_20261125_205420_imp.mp4
+  - motivacao_ia_20261125_205420_intro.mp4
+  - motivacao_ia_20261125_205420_prop.mp4
+  - motivacao_ia_20261125_205420_punch.mp4

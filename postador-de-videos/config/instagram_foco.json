@@ -12,7 +12,8 @@
     "inovarecrm",
     "inovareclone"
   ],
-  "max_dia": 2,
-  "intervalo_min": 240,
-  "_01dez": "01/12 dona ('poe esses insta pra voltar a postar'): adicionadas inovaremanhwabr4 (IP 9 exclusivo, logada) + 4 contas Graph API nao pausadas (inovareagenda, inovaresites, inovarecrm, inovareclone). Contas suspensas/inativas e IPs repetidos ficaram de fora."
+  "max_dia": 3,
+  "intervalo_min": 180,
+  "_01dez": "01/12 dona ('poe esses insta pra voltar a postar'): adicionadas inovaremanhwabr4 (IP 9 exclusivo, logada) + 4 contas Graph API nao pausadas (inovareagenda, inovaresites, inovarecrm, inovareclone). Contas suspensas/inativas e IPs repetidos ficaram de fora.",
+  "_14dez": "14/12 chat central (dona: 'postar no maximo em todos'): max_dia 2->3, intervalo 240->180. Voltar: .bak_14dez_max3. Se aparecer recusa/inativa em 2+ contas no mesmo dia, voltar."
 }

@@ -1454,3 +1454,8 @@ STATUS: OK
 - Causa provável: Instabilidade momentânea de rede ou timeout na consulta remota à VPS/serviços externos.
 - CONSERTO PROPOSTO: Nenhum (Modo Sócio-Aviso — falha transiente de rede).
 - Estado: NADA A FAZER
+## 20261214_1915 — recap longo: status da VPS ilegível (URLError: <urlopen error timed out>)
+- Motivo / O que achei (trecho de log): anime_health_monitor.log mostra oscilações momentâneas na resposta do PC2 seguidas de recuperação automática e funcionamento normal dos vídeos de anime, indicando que o aviso de timeout/status ilegível é uma falha transiente de rede comum.
+- Causa provável: Instabilidade momentânea de rede ou timeout na consulta remota.
+- CONSERTO PROPOSTO: Nenhum (Modo Sócio-Aviso — falha transiente resolvida automaticamente pelos mecanismos de retry).
+- Estado: NADA A FAZER

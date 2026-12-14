@@ -1,0 +1,37 @@
+Leia EDITOR.md (pasta atual). Você é o CORRETOR da edição do vídeo `inovareagenda_20261214_173530` (código em
+src/videos/inovareagenda_20261214_173530/). A edição já existe e foi renderizada; os verificadores deram nota 8.75/10.
+NÃO recomece do zero: corrija os problemas abaixo no código, do mais grave ao mais leve, sem estragar o que foi
+elogiado. PROIBIDO abrir outras pastas de src/videos/.
+Pasta pública (material + briefing.json): D:\sistema\1-VIDEO\2-postagem\youtube\postador-de-videos\remotion\trabalhos\inovareagenda_20261214_173530\public
+Pasta para seus quadros de conferência: D:\sistema\1-VIDEO\2-postagem\youtube\postador-de-videos\remotion\trabalhos\inovareagenda_20261214_173530\quadros
+
+PROBLEMAS:
+- [media] (movimento) q04.jpg cena 1: O fundo com o boneco de banana estático carece de micro-movimento contínuo ou sutil de câmera (zoom in/out lento ou pan), gerando sensação de cena ligeiramente parada. -> Aplicar um efeito de ken burns ou scale sutil em loop (slow zoom in de 1.0 a 1.05) ao longo das cenas de imagem (q04 a q06).
+- [media] (diretor) q01.jpg cena 0: O gancho inicial ('Cliente desiste porque você não consegue responder a tempo?') é funcional mas genérico, começando diretamente com a pergunta sem gerar forte urgência visual nos primeiros segundos. -> Substituir a primeira cena por uma dor visualmente mais imediata ou um contraste mais forte no cartão inicial com a pergunta do cliente, aumentando o ritmo de corte inicial.
+- [media] (diretor) q04.jpg cena 1: A cena 1 traz o relato pessoal ('Sexta à tarde...') com imagem genérica de fundo, perdendo a oportunidade de exibir uma simulação mais realista ou dinâmica do caos no WhatsApp que prenda o espectador. -> Enriquecer a simulação de WhatsApp na cena 1 com notificações pipocando na tela de forma mais agressiva para ilustrar visualmente o volume de mensagens perdidas.
+- [leve] (movimento) q07.jpg cena 2: A transição para a cena de demonstração da IA (gerada por vídeo/veo) mantém a mesma estética visual estática nas bordas sem variação de elemento em cena. -> Adicionar partículas leves ou um overlay dinâmico sutil na transição da cena 2 para quebrar o molde visual fixo.
+- [leve] (diretor) q13.jpg cena 4: O cartão final ('Chame a gente no direct') apresenta o @ da conta, mas carece de um gatilho de escassez ou de uma chamada para ação mais imperativa (ex: 'Garanta sua vaga com desconto hoje'). -> Adicionar um micro-incentivo ou benefício imediato no cartão final junto ao @ para elevar a taxa de conversão do clique no direct.
+
+MANTER (elogiado):
+- Excelente legibilidade e enquadramento impecável em todos os quadros.
+- Contraste perfeito entre textos e fundos, mantendo ótima visualização em dispositivos móveis.
+- Respeito absoluto à margem de segurança inferior (y < 1580 livre de informações críticas) e laterais (> 60 px).
+- Legendas claras, sem quebras de palavras inadequadas e elementos visuais de identidade da marca muito bem posicionados.
+- Excelente ritmo e pausas bem distribuídas entre as falas do apresentador e as cenas ilustrativas.
+- Legenda karaokê clara e bem destacada, facilitando a leitura rápida no formato Reels.
+- Cartão final completo e profissional, contendo a marca, chamada clara para o direct e o @ obrigatório bem visível.
+- Excelente sincronia entre a locução, legendas karaokê e elementos visuais da tela.
+- Uso correto e consistente da paleta de cores da marca, com cartões de pergunta e final impecáveis.
+- Presença obrigatória do @inovareagenda e convite claros no cartão final.
+- Excelente estrutura narrativa progressiva (Dor -> Problema -> Solução -> Resultado -> Chamada para Ação).
+- Uso impecável dos elementos de design obrigatórios da marca (retângulo superior fixo, barra de progresso, legenda karaokê legível e selo de Simulação no WhatsApp).
+- Apresentador com postura firme e tom de voz adequado para transmitir autoridade como dono da empresa.
+
+
+NÃO ESTRAGUE O QUE ESTÁ CERTO:
+- Fatos permitidos, e SÓ eles: Agendamentos automaticos com IA; Agendamentos automáticos 24h; IA agenda, confirma e reagenda sozinha, direto no WhatsApp, sem conflito e sem duplo agendamento. Recepção humana custa 2500 por mês; a Agenda IA trabalha 24 horas a partir de 199.. Não acrescente número, prazo, "24h", preço ou alegação.
+- Tempo das cenas é fixo (a voz está pronta); rosto do dono sempre livre.
+- Scroll de mockup para com itens inteiros; legenda ancorada pela base em y <= 1580; letra >= 32 px; margem 60 px.
+
+Depois de corrigir, gere stills (npx remotion still) dos momentos mexidos, OLHE com Read e confirme. No fim
+responda uma frase com o que mudou.

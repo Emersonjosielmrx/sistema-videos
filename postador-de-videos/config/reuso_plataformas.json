@@ -10,7 +10,7 @@
   "proxy_webshare": true,
   "_proxy_webshare": "dono 19/10: cada conta do TikTok sai por 1 IP fixo da Webshare (bin/proxy_tiktok.py, mapa em config/proxy_tiktok.json); so os dominios do TikTok passam pelo proxy (PAC), o YouTube do mesmo perfil continua direto. false = tudo pela internet de casa. Conta com \"sem_proxy\": true = sempre pela internet de casa (dono 19/10: deixar uma quantidade segura sem proxy -> 5, o mesmo tanto de contas que cada IP do proxy tem; as que mais importam pro publico BR).",
   "veo_so_limpo": true,
-  "max_por_conta_dia": 4,
+  "max_por_conta_dia": 6,
   "intervalo_s": 90,
   "duracao_max_s": 180,
   "bytes_max": 200000000,
@@ -1185,7 +1185,8 @@
   "nao_redistribuir": [
    "ms-energy"
   ],
-  "_redistribuir_sem_dono": "14/12 chat central (dona: postar no maximo): video sem conta ou de conta pausada vai pra conta ativa (catalogo.disponiveis). Desligar = false."
+  "_redistribuir_sem_dono": "14/12 chat central (dona: postar no maximo): video sem conta ou de conta pausada vai pra conta ativa (catalogo.disponiveis). Desligar = false.",
+  "_max_14dez": "14/12 chat central (dona: postar no maximo): 4 -> 6/dia; 35 contas bateram 4 as 16:38 com 444 videos em estoque. Voltar: .bak_14dez_max6."
  },
  "instagram": {
   "veo_so_limpo": true,

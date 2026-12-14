@@ -572,6 +572,14 @@ def main():
                                                "timestamp": datetime.now().isoformat()})
                             save_posted(posted_log)
                             log(f"  CLICOU SEM CONFIRMAR: {v['nome']} anotado como postado (não reposta)")
+                            # 14/12: video so no Drive (manhwa-drive:) o catalogo NAO le do posted_log (catalogo.py:243),
+                            # so do _registro do Drive -> sem isto o mesmo video voltava toda rodada (vendeafiliados3:
+                            # 2026_10_15_10_17_15_tema1_p6.mp4 clicado 10x de 12 a 14/12). Igual ao ramo do OK.
+                            if v.get("reserva") != "limpo":
+                                try:
+                                    etapas.registrar(v, "tiktok", conta)
+                                except Exception as e:  # noqa: BLE001
+                                    log(f"  etapas (sem confirmar): {str(e)[:160]}")
                     if "not_logged_in" in str(msg):
                         dead.add(conta)
                         log(f"  DESLOGADO: {conta} — fora desta rodada ({str(msg)[15:120]})")

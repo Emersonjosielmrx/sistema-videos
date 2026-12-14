@@ -1,8 +1,8 @@
-# Teste gradual de formatos e vozes — 14/12 14:35
+# Teste gradual de formatos e vozes — 14/12 17:35
 
 Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: recapd `bin\anime_testes.py`, config `config\testes_voz.json` (ligado=True, 15% dos Shorts com clone + 15% pros promovidos).
 
-**Controle (solo):** 1188.0 de 2443 Shorts medidos passaram da mediana do canal (taxa 0.49). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
+**Controle (solo):** 1189.0 de 2447 Shorts medidos passaram da mediana do canal (taxa 0.49). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
 
 | Item | Estado | Produzidos | Refeitos solo | Segurados | Postados | Medidos 48 h | Vitórias | Taxa | Views (mediana) | Continuaram (mediana) | Áudio ok/ruim | Falhas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -11,9 +11,9 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | voz:chapolin_colorado | testando | 9 | 0 | 0 | 7 | 7 | 14.5/32 | 0.46 | 3 | 53% (2) | 9/0 | 0 |
 | voz:chamber_valorant | promovido | 2 | 0 | 0 | 1 | 1 | 10.0/15 | 0.65 | 1091 | 36% (1) | 2/0 | 0 |
 | formato:chaves_chiquinha | testando | 24 | 0 | 0 | 16 | 10 | 5.5/14 | 0.41 | 4 | 47% (5) | 22/0 | 0 |
-| formato:joao_chico | testando | 7 | 0 | 0 | 4 | 4 | 3.5/7 | 0.50 | 13 | - | 4/0 | 0 |
+| formato:joao_chico | testando | 7 | 0 | 0 | 4 | 3 | 3.5/7 | 0.50 | 13 | - | 4/0 | 0 |
 | formato:fofoca | testando | 12 | 0 | 0 | 5 | 5 | 2.5/5 | 0.50 | 275 | 50% (3) | 8/0 | 0 |
-| formato:show_do_milhao | testando | 4 | 0 | 0 | 4 | 3 | 2.0/5 | 0.43 | 7 | 66% (2) | 4/0 | 0 |
+| formato:show_do_milhao | testando | 4 | 0 | 0 | 4 | 2 | 2.0/5 | 0.43 | 1186 | 66% (2) | 4/0 | 0 |
 | voz:chaves_chapolin | testando | 8 | 0 | 0 | 6 | 5 | 2.5/5 | 0.50 | 2 | 38% (1) | 8/0 | 0 |
 | voz:chiquinha | testando | 6 | 0 | 0 | 6 | 5 | 2.0/5 | 0.43 | 1011 | 36% (4) | 6/0 | 0 |
 | voz:woody | testando | 5 | 0 | 0 | 4 | 4 | 3.0/5 | 0.57 | 1378 | - | 5/0 | 0 |
@@ -57,7 +57,7 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | voz:harry_potter | testando | 2 | 0 | 0 | 2 | 1 | 0.0/1 | 0.33 | 4 | - | 2/0 | 0 |
 | voz:jessie_toy_story | testando | 2 | 0 | 0 | 1 | 1 | 0.0/1 | 0.33 | 0 | - | 2/0 | 0 |
 | voz:mei_overwatch | testando | 1 | 0 | 0 | 1 | 1 | 0.0/1 | 0.33 | 0 | - | 1/0 | 0 |
-| voz:professor_girafales | testando | 1 | 0 | 0 | 1 | 1 | 0.0/1 | 0.33 | 3 | - | 1/0 | 0 |
+| voz:professor_girafales | testando | 1 | 0 | 0 | 1 | 0 | 0.0/1 | 0.33 | - | - | 1/0 | 0 |
 | voz:rem | testando | 1 | 0 | 0 | 1 | 1 | 1.0/1 | 0.67 | 2 | - | 1/0 | 0 |
 | voz:seu_sirigueijo_peter_griffin | testando | 1 | 0 | 0 | 1 | 1 | 0.0/1 | 0.33 | 4 | - | 1/0 | 0 |
 | voz:trunks_crianca | testando | 1 | 0 | 0 | 1 | 1 | 0.0/1 | 0.33 | 0 | - | 1/0 | 0 |

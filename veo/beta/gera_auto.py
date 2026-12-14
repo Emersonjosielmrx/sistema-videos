@@ -172,7 +172,10 @@ def _click_texto(page, texto, log=print):
 
 
 # Botoes da UI de 12/10/2026 (aria-label PT/EN; o texto do icone material vale nas duas linguas)
-_BTN_AJUSTES = "button[aria-label='Configurações'], button[aria-label='Settings'], button:has-text('tune')"
+# 14/12/2026 (aba maximo de videos): o Flow ganhou outro botao "Configuracoes" (topo, modo de visualizacao) e o
+# do agente virou "Configuracoes do agente"; procurar SO o do agente (antes: .last pegava o errado).
+_BTN_AJUSTES = ("button[aria-label^='Configura\u00e7\u00f5es do agente'], button[aria-label^='Configuracoes do agente'], "
+                "button[aria-label^='Agent settings'], " + "button[aria-label='Configurações'], button[aria-label='Settings'], button:has-text('tune')")
 _BTN_NOVA_SESSAO = ("button[aria-label='Iniciar nova sessão'], button[aria-label='Start new session'], "
                     "button:has-text('edit_square')")
 _BTN_ABRIR_CONVERSA = "button[aria-label='Abrir'], button[aria-label='Open'], button:has-text('expand_content')"
@@ -212,11 +215,61 @@ def nova_sessao(page, log=print):
         return False
 
 
+
+def _modo_veo_painel_novo(page, ratio, modelo, log=print):
+    """14/12/2026 (aba maximo de videos): painel novo do Flow (desde 10/12) - 'Configuracoes do agente' > 'Padroes de
+    video' com radios: Modelo (Omni 1.2 Flash | Veo 3.1 - Lite; o 'Veo 3.1 - Fast' sumiu), Proporcao 16:9|9:16 e
+    Numero de respostas x1..x4. Sem isso fica o Omni marcado e o agente devolve IMAGEM (credito gasto, sem video).
+    Devolve True/False (painel novo tratado) ou None (nao e o painel novo -> segue o caminho antigo)."""
+    _num = re.compile(r"^\s*(N[\u00fau]mero de respostas|Number of (responses|outputs))\s*$")
+    try:
+        page.locator(_BTN_AJUSTES).last.click(timeout=8000)
+        page.wait_for_timeout(1500)
+        if not page.get_by_text(_num).count():
+            item = page.get_by_text(re.compile(r"^\s*(Padr[\u00f5o]es de v[\u00edi]deo|Video defaults)\s*$")).first
+            if item.count():
+                item.click(timeout=4000)
+                page.wait_for_timeout(1200)
+        if not page.get_by_text(_num).count():
+            page.keyboard.press("Escape")
+            return None
+        escolhido = None
+        for nome in (modelo, modelo.replace("Fast", "Lite"), "Veo 3.1 - Lite", "Veo 3.1 - Quality"):
+            loc = page.get_by_text(nome, exact=True)
+            if loc.count():
+                loc.first.click(timeout=4000)
+                escolhido = nome
+                break
+        for rotulo in (ratio, "x1"):
+            try:
+                page.locator("button, [role=button], [role=radio]").filter(
+                    has_text=re.compile(r"(^|\s)" + re.escape(rotulo) + r"\s*$")).first.click(timeout=4000)
+            except Exception as e:  # noqa: BLE001
+                log(f"[veo] AVISO: painel novo - nao cliquei '{rotulo}' ({type(e).__name__})")
+        page.wait_for_timeout(800)
+        log(f"[veo] padroes de video (painel novo): modelo '{escolhido}', {ratio}, x1")
+        try:
+            page.get_by_role("button", name=re.compile(r"Voltar|Back")).first.click(timeout=3000)
+        except Exception:  # noqa: BLE001
+            pass
+        page.keyboard.press("Escape")
+        return bool(escolhido and "Veo" in escolhido)
+    except Exception as e:  # noqa: BLE001
+        log(f"[veo] AVISO: painel novo falhou ({type(e).__name__}: {str(e)[:80]}) - tento o caminho antigo")
+        try:
+            page.keyboard.press("Escape")
+        except Exception:  # noqa: BLE001
+            pass
+        return None
+
 def garantir_modo_veo(page, aspect="9:16", modelo="Veo 3.1 - Fast", log=print):
     """Painel 'Configurações do agente' (botao tune ao lado do enviar): video na proporcao pedida, 1 resultado (x1),
     o modelo pedido e 'Confirmar antes de gerar' = Nunca; salva (fica gravado na conta). Sem isso o agente usa o padrao
     da conta (12/10/2026: Veo 3.1 - Lite, 16:9) e para pedindo aprovacao. True se o modelo ficou confirmado na tela."""
     ratio = {"PORTRAIT": "9:16", "LANDSCAPE": "16:9"}.get(aspect.upper(), aspect)
+    _novo = _modo_veo_painel_novo(page, ratio, modelo, log)
+    if _novo is not None:
+        return _novo
     try:
         page.locator(_BTN_AJUSTES).last.click(timeout=8000)
         page.wait_for_timeout(1500)

@@ -1,0 +1,150 @@
+{
+ "conta": "inovaresites",
+ "produto": "landing_page",
+ "marca": "Inovare Sites",
+ "titulo": "Do papo longo ao cliente pronto para fechar",
+ "legenda": "Landing page pronta, vídeo de demonstração e comunicação alinhada para apresentar seu produto e transformar visita em cliente. Menos conversa longa, mais clareza na hora de fechar. Link no perfil. 💬\n\n👉 Chame no direct • link no perfil",
+ "roteiro": {
+  "gancho_tela": "Conversa longa sem fechar?",
+  "pergunta_cliente": "Perdendo cliente em conversas longas no WhatsApp que nunca fecham?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Eu passava horas explicando o produto no WhatsApp e, no fim, a conversa quase nunca terminava em venda.",
+    "visual": "imagem",
+    "cenario_en": "standing in a tidy, well lit modern office with a clean desk and a soft blurred background",
+    "real_tema": "dono_problema",
+    "destaques": [
+     "horas explicando o produto"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261214_150114_1.png",
+    "prompt_en": "standing in a tidy, well lit modern office with a clean desk and a soft blurred background, no people in focus"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "A landing page pronta apresenta o produto, e o vídeo de demonstração mostra tudo antes de a pessoa chamar.",
+    "visual": "veo",
+    "prompt_en": "a small Brazilian business owner seen from behind at a clean bright desk, looking at a laptop showing a product page, then picking up a phone, warm natural light, cinematic, no text on screens",
+    "destaques": [
+     "landing page pronta",
+     "vídeo de demonstração"
+    ],
+    "conversa": [
+     {
+      "de": "cliente",
+      "texto": "Vi o vídeo da página e quero fechar."
+     },
+     {
+      "de": "empresa",
+      "texto": "Que bom! Vou te ajudar com o próximo passo."
+     },
+     {
+      "de": "cliente",
+      "texto": "Já entendi como funciona, pode seguir."
+     },
+     {
+      "de": "empresa",
+      "texto": "Perfeito, vamos finalizar agora."
+     }
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Hoje o cliente chega ao WhatsApp já entendendo o produto, e a conversa vai direto para o fechamento.",
+    "visual": "apresentador",
+    "cenario_en": "standing in a tidy, well lit modern office with a clean desk and a soft blurred background",
+    "real_tema": "dono_resultado",
+    "destaques": [
+     "já entendendo o produto",
+     "direto para o fechamento"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261214_150114_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261214_150114_1.png"
+   }
+  ],
+  "legenda": "Landing page pronta, vídeo de demonstração e comunicação alinhada para apresentar seu produto e transformar visita em cliente. Menos conversa longa, mais clareza na hora de fechar. Link no perfil. 💬",
+  "titulo": "Do papo longo ao cliente pronto para fechar",
+  "modelo_roteiro": "gemini-4-argon",
+  "pauta_id": "whatsapp_lotado_sem_vendas",
+  "pauta_tipo": "antes_depois",
+  "tempo_roteiro_s": 166,
+  "tentativas_roteiro": 3
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "moana",
+ "efeito_transicao": "eletrico",
+ "trilha": "Beyond - Patrick Patrikios.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\inovaresites_20261214_145828\\dono_3.mp4",
+ "duracao_s": 31.23,
+ "trava_final": {
+  "ok": true,
+  "motivos": [],
+  "obs": "versão do editor (nota dos verificadores)"
+ },
+ "formato": "explicativo+veo+editor",
+ "gerado_em": "2026-12-14T16:33:20",
+ "variante": "cinco_veo",
+ "cenas_dono_feitas": [
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [
+  2
+ ],
+ "veo_extra_feitos": [
+  "cartao"
+ ],
+ "veo_total": 3,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 5.01,
+   "fala": "Perdendo cliente em conversas longas no WhatsApp que nunca fecham?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 5.01,
+   "fim": 12.35,
+   "fala": "Eu passava horas explicando o produto no WhatsApp e, no fim, a conversa quase nunca terminava em venda.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 2,
+   "ini": 12.35,
+   "fim": 19.45,
+   "fala": "A landing page pronta apresenta o produto, e o vídeo de demonstração mostra tudo antes de a pessoa chamar.",
+   "tipo": "veo"
+  },
+  {
+   "n": 3,
+   "ini": 19.45,
+   "fim": 27.29,
+   "fala": "Hoje o cliente chega ao WhatsApp já entendendo o produto, e a conversa vai direto para o fechamento.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 27.29,
+   "fim": 31.23,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ],
+ "lapidar": {
+  "nota": 8.75,
+  "notas": {
+   "legibilidade": 10.0,
+   "movimento": 9.0,
+   "roteiro_marca": 10.0,
+   "diretor": 6.0
+  },
+  "graves": 3,
+  "reprovar": false,
+  "motivo": ""
+ },
+ "editor": true
+}

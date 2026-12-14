@@ -83,3 +83,7 @@ Instagram MS: Reel 08:40, 11:40, 14:40, 17:40, 20:40 (`MSEnergy_PostarInsta`) e 
 - 11/12 (aba melhorias views): placar da MS preso em 2 Reels com 48 h porque InstagramWeb.reels() traz so 1 pagina (12) e a MS posta 5 Reels/dia. Tentei data pelo codigo no placar_estilos -> sem efeito, desfeito (.desfeito-20261211). Conserto certo: paginar reels() no web.py.
 
 - 14/12 (aba maximo de videos): Flow quebrado desde 10/12 11:59 (painel de ajustes nao abre; nada comeca a gerar). Producao so pelo Gemini (cota diaria). D:\veo\beta\gera_auto.py agora salva print+botoes em logs\painel_falhou\ quando o painel falha, para achar os seletores novos. Bak: gera_auto.py.bak-20261214-printpainel.
+
+- 14/12 16:15 (aba maximo): gera_auto.py _BTN_AJUSTES agora acha 'Configuracoes do agente' (o Flow ganhou outro 'Configuracoes' no topo e o robo abria o menu errado desde 10/12). Bak: gera_auto.py.bak-20261214-ajustesagente.
+
+- 14/12 17:08 (aba maximo): gera_auto.py trata o painel novo do Flow (Padroes de video: Modelo Omni 1.2 Flash|Veo 3.1 - Lite, Proporcao, Numero de respostas) - escolhe Veo (Fast se houver, senao Lite), 9:16, x1. Sem isso ficava Omni e saia IMAGEM gastando credito. Bak: gera_auto.py.bak-20261214-painelnovo.

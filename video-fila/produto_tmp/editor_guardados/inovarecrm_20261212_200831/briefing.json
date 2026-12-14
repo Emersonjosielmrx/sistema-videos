@@ -1,0 +1,479 @@
+{
+ "marca": "Inovare CRM",
+ "produto": "CRM Chatwoot IA",
+ "publico": "",
+ "fatos": [
+  "CRM personalizado a partir do Chatwoot, integracao CRM e helpdesk/tickets",
+  "CRM personalizado com IA",
+  "Um CRM feito para o seu negócio a partir do Chatwoot, com atendimento, tickets e histórico de cada cliente em um só lugar."
+ ],
+ "cliente_real": false,
+ "cores": {
+  "marca": "#0284C7",
+  "apoio": "#0F172A",
+  "fundo_escuro": "#0F172A",
+  "destaque": "#0284C7",
+  "texto_sobre_marca": "#FFFFFF"
+ },
+ "arroba": "@inovarecrm",
+ "convite": "Chame no direct",
+ "convite_voz": "Chame a gente no direct.",
+ "titulo": "Como transformar conversa de atendimento em ticket no CRM",
+ "gancho_tela": "Conversa virando ticket no CRM",
+ "duracao_s": 33.37,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.69,
+   "tipo": "pergunta",
+   "fala": "Sua equipe esquece de dar retorno depois da conversa?",
+   "rotulo": null,
+   "conversa": null,
+   "foto": "img_0.jpg"
+  },
+  {
+   "n": 1,
+   "ini": 4.34,
+   "fim": 12.52,
+   "tipo": "dono",
+   "fala": "Antes, uma conversa terminava no atendimento e ninguém lembrava de acompanhar o pedido depois.",
+   "rotulo": "O problema",
+   "conversa": null,
+   "video": "dono_1.mp4"
+  },
+  {
+   "n": 2,
+   "ini": 12.17,
+   "fim": 22.36,
+   "tipo": "conversa",
+   "fala": "No CRM Chatwoot IA, a conversa entra no atendimento, vira um ticket personalizado e fica salva no histórico do cliente.",
+   "rotulo": "Como funciona",
+   "conversa": [
+    {
+     "de": "cliente",
+     "texto": "Oi, preciso alterar o endereço da minha entrega."
+    },
+    {
+     "de": "empresa",
+     "texto": "Olá! Já registrei sua solicitação como um ticket aqui no nosso CRM."
+    },
+    {
+     "de": "empresa",
+     "texto": "Todo o histórico ficou salvo para nossa equipe acompanhar até a conclusão."
+    },
+    {
+     "de": "cliente",
+     "texto": "Perfeito, muito obrigado pela organização!"
+    }
+   ],
+   "foto": "img_2.jpg"
+  },
+  {
+   "n": 3,
+   "ini": 22.01,
+   "fim": 29.78,
+   "tipo": "dono",
+   "fala": "Hoje eu acompanho cada chamado aberto junto com o histórico, sem perder nenhum detalhe do cliente.",
+   "rotulo": "O resultado",
+   "conversa": null,
+   "video": "dono_3.mp4"
+  },
+  {
+   "n": 4,
+   "ini": 29.43,
+   "fim": 33.37,
+   "tipo": "cartao",
+   "fala": "Chame a gente no direct.",
+   "rotulo": null,
+   "conversa": null,
+   "foto": "img_4.jpg"
+  }
+ ],
+ "palavras": [
+  {
+   "p": "Sua",
+   "ini": 0.318,
+   "fim": 0.582,
+   "cena": 0
+  },
+  {
+   "p": "equipe",
+   "ini": 0.594,
+   "fim": 0.871,
+   "cena": 0
+  },
+  {
+   "p": "esquece",
+   "ini": 0.883,
+   "fim": 1.316,
+   "cena": 0
+  },
+  {
+   "p": "de",
+   "ini": 1.328,
+   "fim": 1.424,
+   "cena": 0
+  },
+  {
+   "p": "dar",
+   "ini": 1.436,
+   "fim": 1.628,
+   "cena": 0
+  },
+  {
+   "p": "retorno",
+   "ini": 1.64,
+   "fim": 2.121,
+   "cena": 0
+  },
+  {
+   "p": "depois",
+   "ini": 2.133,
+   "fim": 2.47,
+   "cena": 0
+  },
+  {
+   "p": "da",
+   "ini": 2.482,
+   "fim": 2.578,
+   "cena": 0
+  },
+  {
+   "p": "conversa",
+   "ini": 2.59,
+   "fim": 3.227,
+   "cena": 0
+  },
+  {
+   "p": "Antes,",
+   "ini": 5.25,
+   "fim": 6.15,
+   "cena": 1
+  },
+  {
+   "p": "uma",
+   "ini": 6.45,
+   "fim": 6.55,
+   "cena": 1
+  },
+  {
+   "p": "conversa",
+   "ini": 6.55,
+   "fim": 7.11,
+   "cena": 1
+  },
+  {
+   "p": "terminava",
+   "ini": 7.11,
+   "fim": 7.57,
+   "cena": 1
+  },
+  {
+   "p": "no",
+   "ini": 7.57,
+   "fim": 7.71,
+   "cena": 1
+  },
+  {
+   "p": "atendimento",
+   "ini": 7.71,
+   "fim": 8.39,
+   "cena": 1
+  },
+  {
+   "p": "e",
+   "ini": 8.39,
+   "fim": 8.97,
+   "cena": 1
+  },
+  {
+   "p": "ninguém",
+   "ini": 8.97,
+   "fim": 9.27,
+   "cena": 1
+  },
+  {
+   "p": "lembrava",
+   "ini": 9.27,
+   "fim": 9.85,
+   "cena": 1
+  },
+  {
+   "p": "de",
+   "ini": 9.85,
+   "fim": 10.01,
+   "cena": 1
+  },
+  {
+   "p": "acompanhar",
+   "ini": 10.01,
+   "fim": 10.49,
+   "cena": 1
+  },
+  {
+   "p": "o",
+   "ini": 10.49,
+   "fim": 10.69,
+   "cena": 1
+  },
+  {
+   "p": "pedido",
+   "ini": 10.69,
+   "fim": 10.99,
+   "cena": 1
+  },
+  {
+   "p": "depois.",
+   "ini": 10.99,
+   "fim": 11.49,
+   "cena": 1
+  },
+  {
+   "p": "No",
+   "ini": 12.666,
+   "fim": 12.786,
+   "cena": 2
+  },
+  {
+   "p": "CRM",
+   "ini": 12.798,
+   "fim": 13.435,
+   "cena": 2
+  },
+  {
+   "p": "Chatwoot",
+   "ini": 13.447,
+   "fim": 14.024,
+   "cena": 2
+  },
+  {
+   "p": "IA",
+   "ini": 14.036,
+   "fim": 15.346,
+   "cena": 2
+  },
+  {
+   "p": "a",
+   "ini": 15.406,
+   "fim": 15.455,
+   "cena": 2
+  },
+  {
+   "p": "conversa",
+   "ini": 15.467,
+   "fim": 16.019,
+   "cena": 2
+  },
+  {
+   "p": "entra",
+   "ini": 16.031,
+   "fim": 16.308,
+   "cena": 2
+  },
+  {
+   "p": "no",
+   "ini": 16.32,
+   "fim": 16.404,
+   "cena": 2
+  },
+  {
+   "p": "atendimento",
+   "ini": 16.416,
+   "fim": 17.125,
+   "cena": 2
+  },
+  {
+   "p": "vira",
+   "ini": 17.378,
+   "fim": 17.57,
+   "cena": 2
+  },
+  {
+   "p": "um",
+   "ini": 17.582,
+   "fim": 17.666,
+   "cena": 2
+  },
+  {
+   "p": "ticket",
+   "ini": 17.678,
+   "fim": 18.051,
+   "cena": 2
+  },
+  {
+   "p": "personalizado",
+   "ini": 18.063,
+   "fim": 18.976,
+   "cena": 2
+  },
+  {
+   "p": "e",
+   "ini": 18.988,
+   "fim": 19.036,
+   "cena": 2
+  },
+  {
+   "p": "fica",
+   "ini": 19.048,
+   "fim": 19.337,
+   "cena": 2
+  },
+  {
+   "p": "salva",
+   "ini": 19.349,
+   "fim": 19.745,
+   "cena": 2
+  },
+  {
+   "p": "no",
+   "ini": 19.757,
+   "fim": 19.842,
+   "cena": 2
+  },
+  {
+   "p": "histórico",
+   "ini": 19.854,
+   "fim": 20.358,
+   "cena": 2
+  },
+  {
+   "p": "do",
+   "ini": 20.37,
+   "fim": 20.479,
+   "cena": 2
+  },
+  {
+   "p": "cliente",
+   "ini": 20.491,
+   "fim": 21.067,
+   "cena": 2
+  },
+  {
+   "p": "Hoje",
+   "ini": 23.079,
+   "fim": 23.699,
+   "cena": 3
+  },
+  {
+   "p": "eu",
+   "ini": 23.699,
+   "fim": 23.919,
+   "cena": 3
+  },
+  {
+   "p": "acompanho",
+   "ini": 23.919,
+   "fim": 24.359,
+   "cena": 3
+  },
+  {
+   "p": "cada",
+   "ini": 24.359,
+   "fim": 24.659,
+   "cena": 3
+  },
+  {
+   "p": "chamado",
+   "ini": 24.659,
+   "fim": 25.019,
+   "cena": 3
+  },
+  {
+   "p": "aberto",
+   "ini": 25.019,
+   "fim": 25.519,
+   "cena": 3
+  },
+  {
+   "p": "junto",
+   "ini": 25.519,
+   "fim": 25.879,
+   "cena": 3
+  },
+  {
+   "p": "com",
+   "ini": 25.879,
+   "fim": 26.079,
+   "cena": 3
+  },
+  {
+   "p": "o",
+   "ini": 26.079,
+   "fim": 26.299,
+   "cena": 3
+  },
+  {
+   "p": "histórico,",
+   "ini": 26.299,
+   "fim": 26.759,
+   "cena": 3
+  },
+  {
+   "p": "sem",
+   "ini": 27.039,
+   "fim": 27.199,
+   "cena": 3
+  },
+  {
+   "p": "perder",
+   "ini": 27.199,
+   "fim": 27.539,
+   "cena": 3
+  },
+  {
+   "p": "nenhum",
+   "ini": 27.539,
+   "fim": 27.839,
+   "cena": 3
+  },
+  {
+   "p": "detalhe",
+   "ini": 27.839,
+   "fim": 28.279,
+   "cena": 3
+  },
+  {
+   "p": "do",
+   "ini": 28.279,
+   "fim": 28.439,
+   "cena": 3
+  },
+  {
+   "p": "cliente.",
+   "ini": 28.439,
+   "fim": 28.979,
+   "cena": 3
+  },
+  {
+   "p": "Chame",
+   "ini": 29.922,
+   "fim": 30.271,
+   "cena": 4
+  },
+  {
+   "p": "a",
+   "ini": 30.283,
+   "fim": 30.343,
+   "cena": 4
+  },
+  {
+   "p": "gente",
+   "ini": 30.355,
+   "fim": 30.679,
+   "cena": 4
+  },
+  {
+   "p": "no",
+   "ini": 30.691,
+   "fim": 30.787,
+   "cena": 4
+  },
+  {
+   "p": "direct",
+   "ini": 30.8,
+   "fim": 31.413,
+   "cena": 4
+  }
+ ]
+}

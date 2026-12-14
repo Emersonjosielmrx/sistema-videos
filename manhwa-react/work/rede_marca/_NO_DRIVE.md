@@ -266,3 +266,7 @@ Trazer de volta um arquivo: `D:\tools\rclone.exe copyto "<no Drive>" "<esta past
 | 2026-12-14 01:42 | hist_3d-veia-estourada__clinicalucrativaia.png | 0.0 | `manhwa-drive:videos-backup/manhwa-react/_copias_rede/hist_3d-veia-estourada__clinicalucrativaia.png` | backup_drive.py |
 | 2026-12-14 14:40 | veo_alucinaai_20261211_230655__fatochocante.mp4 | 5.9 | `manhwa-drive:videos-backup/manhwa-react/_copias_rede/veo_alucinaai_20261211_230655__fatochocante.mp4` | backup_drive.py |
 | 2026-12-14 14:40 | veo_alucinaai_20261211_230655__fatochocante.png | 0.0 | `manhwa-drive:videos-backup/manhwa-react/_copias_rede/veo_alucinaai_20261211_230655__fatochocante.png` | backup_drive.py |
+| 2026-12-14 16:40 | veo_curiosidades_ia_20261212_121406__fatochocante.mp4 | 6.1 | `manhwa-drive:videos-backup/manhwa-react/_copias_rede/veo_curiosidades_ia_20261212_121406__fatochocante.mp4` | backup_drive.py |
+| 2026-12-14 16:40 | veo_curiosidades_ia_20261212_121406__fatochocante.png | 0.0 | `manhwa-drive:videos-backup/manhwa-react/_copias_rede/veo_curiosidades_ia_20261212_121406__fatochocante.png` | backup_drive.py |
+| 2026-12-14 17:42 | veo_segredos_do_oce_20261212_111903__fatochocante.mp4 | 6.5 | `manhwa-drive:videos-backup/manhwa-react/_copias_rede/veo_segredos_do_oce_20261212_111903__fatochocante.mp4` | backup_drive.py |
+| 2026-12-14 17:42 | veo_segredos_do_oce_20261212_111903__fatochocante.png | 0.0 | `manhwa-drive:videos-backup/manhwa-react/_copias_rede/veo_segredos_do_oce_20261212_111903__fatochocante.png` | backup_drive.py |
