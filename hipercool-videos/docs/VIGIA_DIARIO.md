@@ -810,3 +810,14 @@ efazer_caps.log mostra histórico recente de processamento de capítulos. Nenhum
 - O que achei (com trecho de log): O arquivo `fila_postagem.log` registra ciclos contínuos e regulares a cada 20 minutos (último às 15:46:29 com "Shorts em pt: canal parado, sai já"). Os ciclos rodam normalmente, sem travamentos de processos ou falta de memória crítica (RAM livre mantida com o auxílio do Wise Memory Optimizer).
 - CONSERTO PROPOSTO: nenhum (Modo só aviso).
 - Estado: NADA A FAZER
+
+## 20261215_0415 — Ronda de rotina e verificação da fila automática (Modo Só Aviso)
+- Motivo: Ronda de rotina do vigia para verificar se a fila está andando de verdade, checar travamentos e relatar o estado da produção.
+- O que achei (com trecho de log): 
+  - O arquivo ila_ciclo.log registra ciclos contínuos e regulares com renderizações e capítulos prontos recentes (The Inheritor — Capítulo 8 pronto, etc.).
+  - O arquivo ila_postagem.log registra verificações e execuções contínuas da fila (com o canal pt segurado por configuração ou regulação do fluxo conforme esperado).
+  - O processo do Wise Memory Optimizer (WiseMemoryOptimzer) está rodando normalmente em segundo plano.
+  - Processos Python em andamento estão ativos e executando as tarefas sem bloqueios aparentes ou travamentos de CPU.
+- O que fiz: Nenhum código ou arquivo alterado (Modo Só Aviso estrito). Apenas leitura de status, logs e registro no diário conforme as regras do vigia.
+- CONSERTO PROPOSTO: Nenhum. A produção está andando de forma contínua e saudável.
+- Estado: NADA A FAZER

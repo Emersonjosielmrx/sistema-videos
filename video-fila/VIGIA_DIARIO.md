@@ -1469,3 +1469,9 @@ STATUS: OK
 - Causa provável: Instabilidade momentânea de rede ou timeout na consulta remota à VPS.
 - CONSERTO PROPOSTO: Nenhum (Modo Sócio-Aviso — falha transiente já autorrecuperada).
 - Estado: NADA A FAZER
+
+## 20261215_0735 — recap longo: status da VPS ilegível (URLError: <urlopen error timed out>)
+- Motivo / O que achei (trecho de log): anime_health_monitor.log relata verificação com falha transiente de rede e timeout na consulta à VPS e status temporariamente ilegível (URLError: timeout), enquanto o worker (100.125.7.77:8772) e os postadores continuam operando normalmente nas checagens subseqüentes.
+- Causa provável: Instabilidade momentânea de rede ou timeout na consulta remota à VPS.
+- CONSERTO PROPOSTO: Nenhum (Modo Sócio-Aviso — falha transiente resolvida automaticamente pelos mecanismos de retry).
+- Estado: NADA A FAZER

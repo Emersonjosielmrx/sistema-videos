@@ -1,17 +1,15 @@
 {
-  "funcionando": true,
-  "previsao_avisada": null,
+  "funcionando": false,
+  "previsao_avisada": "2026-12-15T08:08",
   "teste_falhou_em": null,
   "leitura": {
-    "em": "2026-12-15T03:54:57",
+    "em": "2026-12-15T07:54:57",
     "contas": 29,
-    "prontas": 1,
+    "prontas": 0,
     "voltas": [
-      "2026-12-15T04:05",
-      "2026-12-15T04:06",
-      "2026-12-15T04:43"
+      "2026-12-15T08:08"
     ],
-    "exata": false,
-    "cookies_mortos": 25
+    "exata": true,
+    "cookies_mortos": 28
   }
 }

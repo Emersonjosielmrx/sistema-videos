@@ -1,4 +1,4 @@
-# Teste gradual de formatos e vozes — 15/12 02:35
+# Teste gradual de formatos e vozes — 15/12 05:35
 
 Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: recapd `bin\anime_testes.py`, config `config\testes_voz.json` (ligado=True, 15% dos Shorts com clone + 15% pros promovidos).
 
@@ -7,7 +7,7 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | Item | Estado | Produzidos | Refeitos solo | Segurados | Postados | Medidos 48 h | Vitórias | Taxa | Views (mediana) | Continuaram (mediana) | Áudio ok/ruim | Falhas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | voz:cintilante_she_ra_flavia_saddy | testando | 60 | 0 | 0 | 53 | 37 | 23.0/46 | 0.50 | 4 | 49% (8) | 59/0 | 0 |
-| voz:moana | testando | 13 | 0 | 0 | 8 | 8 | 21.0/39 | 0.54 | 278 | 61% (3) | 13/0 | 0 |
+| voz:moana | testando | 13 | 0 | 0 | 8 | 8 | 21.0/39 | 0.54 | 278 | 61% (2) | 13/0 | 0 |
 | voz:chapolin_colorado | testando | 9 | 0 | 0 | 7 | 7 | 14.5/32 | 0.46 | 3 | 53% (2) | 9/0 | 0 |
 | voz:chamber_valorant | promovido | 2 | 0 | 0 | 1 | 1 | 10.0/15 | 0.65 | 1091 | 36% (1) | 2/0 | 0 |
 | formato:chaves_chiquinha | testando | 24 | 0 | 0 | 16 | 9 | 5.5/14 | 0.41 | 3 | 47% (4) | 22/0 | 0 |

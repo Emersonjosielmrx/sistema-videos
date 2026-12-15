@@ -1,30 +1,26 @@
-# Vigilância 24 h — 2026-12-15T03:51:20
+# Vigilância 24 h — 2026-12-15T07:51:27
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (23)
+## Alarmes desta volta (19)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
 - tarefa GloboSolar_Reel terminou com erro 267014
 - tarefa GloboSolar_Carrossel terminou com erro 267014
-- facebook: mesmo erro 6x em 6 h
-- facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 258 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 173 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 256 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 131 h (limite 30 h)
-- Longos no YouTube: sem sucesso há 343 h (limite 36 h)
+- Carrossel Advance Solar: sem sucesso há 262 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 177 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 260 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 135 h (limite 30 h)
+- Longos no YouTube: sem sucesso há 347 h (limite 36 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal imovelemfoco com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
-- celulares: mesmo erro 4x em 6 h
 - celulares: 3 celulares fora do adb
-- [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 14 06:10)
-- [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 14 06:20)
+- [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 15 06:10)
+- [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 15 06:20)
 - [ronda] TAREFAS COM ERRO: GloboSolar_Carrossel (0x41306, 14 23:20)
 - [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 14 21:20)
 - [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 15 01:30)
-- [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 - [ronda] hp: !! servicos falhos: systemd-coredump@0-379137-0.service
 
 ## Casos abertos (122)
