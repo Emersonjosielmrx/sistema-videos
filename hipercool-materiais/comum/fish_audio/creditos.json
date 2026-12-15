@@ -3,8 +3,8 @@
   "restantes": 4062,
   "total": 8000,
   "renova_dia": 18,
-  "logado": true,
-  "erro": null,
+  "logado": false,
+  "erro": "deslogada",
   "gasto_desde_leitura": 0,
   "lido_em": "2026-11-22T16:15"
  },

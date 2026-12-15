@@ -4311,3 +4311,77 @@ Não mexido: `assets\overlays\elemental`, `mascote_mov`, `memes_img`, `_download
   - motivacao_ia_20261125_205420_intro.mp4
   - motivacao_ia_20261125_205420_prop.mp4
   - motivacao_ia_20261125_205420_punch.mp4
+
+## 2026-12-15 17:10 — 393 MB movidos
+
+- **D:\veo\beta\pos_producao\tmp\_montar_final** -> `manhwa-drive:veo_backups/render_tmp` (393 MB) — 70 arquivos:
+  - alucinaai_20261126_140558_final.mp4
+  - alucinaai_20261126_140558_imp.mp4
+  - alucinaai_20261126_140558_intro.mp4
+  - alucinaai_20261126_140558_prop.mp4
+  - alucinaai_20261126_140558_punch.mp4
+  - alucinaai_20261126_200555_final.mp4
+  - alucinaai_20261126_200555_imp.mp4
+  - alucinaai_20261126_200555_intro.mp4
+  - alucinaai_20261126_200555_prop.mp4
+  - alucinaai_20261126_200555_punch.mp4
+  - alucinaai_20261215_045956_final.mp4
+  - alucinaai_20261215_045956_imp.mp4
+  - alucinaai_20261215_045956_intro.mp4
+  - alucinaai_20261215_045956_prop.mp4
+  - alucinaai_20261215_045956_punch.mp4
+  - aulas_ia_20261126_063701_final.mp4
+  - aulas_ia_20261126_063701_imp.mp4
+  - aulas_ia_20261126_063701_intro.mp4
+  - aulas_ia_20261126_063701_prop.mp4
+  - aulas_ia_20261126_063701_punch.mp4
+  - cassetadas_ia_20261126_062534_final.mp4
+  - cassetadas_ia_20261126_062534_imp.mp4
+  - cassetadas_ia_20261126_062534_intro.mp4
+  - cassetadas_ia_20261126_062534_prop.mp4
+  - cassetadas_ia_20261126_062534_punch.mp4
+  - corpo_humano_20261126_035702_final.mp4
+  - corpo_humano_20261126_035702_imp.mp4
+  - corpo_humano_20261126_035702_intro.mp4
+  - corpo_humano_20261126_035702_prop.mp4
+  - corpo_humano_20261126_035702_punch.mp4
+  - corpo_humano_20261214_190050_final.mp4
+  - corpo_humano_20261214_190050_imp.mp4
+  - corpo_humano_20261214_190050_intro.mp4
+  - corpo_humano_20261214_190050_prop.mp4
+  - corpo_humano_20261214_190050_punch.mp4
+  - curiosidades_ia_20261126_115549_final.mp4
+  - curiosidades_ia_20261126_115549_imp.mp4
+  - curiosidades_ia_20261126_115549_intro.mp4
+  - curiosidades_ia_20261126_115549_prop.mp4
+  - curiosidades_ia_20261126_115549_punch.mp4
+  - curiosidades_ia_20261126_194738_final.mp4
+  - curiosidades_ia_20261126_194738_imp.mp4
+  - curiosidades_ia_20261126_194738_intro.mp4
+  - curiosidades_ia_20261126_194738_prop.mp4
+  - curiosidades_ia_20261126_194738_punch.mp4
+  - fatos_bizarros_20261126_060303_final.mp4
+  - fatos_bizarros_20261126_060303_imp.mp4
+  - fatos_bizarros_20261126_060303_intro.mp4
+  - fatos_bizarros_20261126_060303_prop.mp4
+  - fatos_bizarros_20261126_060303_punch.mp4
+  - fofos_e_absurdo_20261125_222643_final.mp4
+  - fofos_e_absurdo_20261125_222643_imp.mp4
+  - fofos_e_absurdo_20261125_222643_intro.mp4
+  - fofos_e_absurdo_20261125_222643_prop.mp4
+  - fofos_e_absurdo_20261125_222643_punch.mp4
+  - humor_de_ia_20261126_002627_final.mp4
+  - humor_de_ia_20261126_002627_imp.mp4
+  - humor_de_ia_20261126_002627_intro.mp4
+  - humor_de_ia_20261126_002627_prop.mp4
+  - humor_de_ia_20261126_002627_punch.mp4
+  - segredos_do_oce_20261126_113616_final.mp4
+  - segredos_do_oce_20261126_113616_imp.mp4
+  - segredos_do_oce_20261126_113616_intro.mp4
+  - segredos_do_oce_20261126_113616_prop.mp4
+  - segredos_do_oce_20261126_113616_punch.mp4
+  - stand-up_ia_20261125_231241_final.mp4
+  - stand-up_ia_20261125_231241_imp.mp4
+  - stand-up_ia_20261125_231241_intro.mp4
+  - stand-up_ia_20261125_231241_prop.mp4
+  - stand-up_ia_20261125_231241_punch.mp4

@@ -821,3 +821,9 @@ efazer_caps.log mostra histórico recente de processamento de capítulos. Nenhum
 - O que fiz: Nenhum código ou arquivo alterado (Modo Só Aviso estrito). Apenas leitura de status, logs e registro no diário conforme as regras do vigia.
 - CONSERTO PROPOSTO: Nenhum. A produção está andando de forma contínua e saudável.
 - Estado: NADA A FAZER
+## 20261215_1635 — Ronda de rotina e verificação da fila automática (Modo Só Aviso)
+- Motivo: Ronda de rotina do vigia para verificar se a fila está andando de verdade, checar travamentos e relatar o estado da produção.
+- O que achei (com trecho de log): O arquivo ila_postagem.log registra ciclos contínuos e regulares a cada 20 minutos (último às 16:26:30 "Shorts em pt: canal parado, sai já"). A produção está pausada na fila (HipercoolFila: Disabled), mas a postagem está ativa e operando normalmente em ciclos regulares.
+- O que fiz: Nenhum código ou configuração alterada (Modo Só Aviso).
+- CONSERTO PROPOSTO: Nenhum.
+- Estado: NADA A FAZER

@@ -145,6 +145,9 @@ def _enrich_prompt(prompt, model=None, audio=None, duration=None, aspect_ratio=N
         secs = {"4S": "4", "6S": "6", "8S": "8", "10S": "10"}.get(duration, "8")
         extra.append(f"video duration: {secs} seconds")
     if model:
+        # 15/12/2026 (print nada_comecou 17:12): "Veo 3.1 - Fast isn't available on your current plan" - o agente
+        # parava perguntando o modelo e nada era gerado. O Fast saiu do plano em 10/12: pede o Lite no texto.
+        model = model.replace("Veo 3.1 - Fast", "Veo 3.1 - Lite")
         extra.append(f"use {model} model")
     if audio is True:
         extra.append("MUST include audio/sound")

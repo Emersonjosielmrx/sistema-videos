@@ -1,0 +1,140 @@
+{
+ "conta": "inovarecrm",
+ "produto": "crm_chatwoot",
+ "marca": "Inovare CRM",
+ "titulo": "Histórico dos clientes em um só lugar no CRM",
+ "legenda": "Medo de perder o histórico dos clientes na hora de mudar de sistema? Com o CRM Chatwoot IA, atendimento, tickets e histórico ficam em um só lugar. Saiba mais pelo link no perfil.\n\n👉 Chame no direct • link no perfil",
+ "roteiro": {
+  "gancho_tela": "Histórico dos clientes protegido?",
+  "pergunta_cliente": "Vou migrar de sistema e perder o histórico dos meus clientes?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Eu adiava a mudança de sistema por receio de perder o histórico das conversas dos meus clientes.",
+    "visual": "imagem",
+    "cenario_en": "standing at a tidy, well lit modern office desk of a small Brazilian business, clean background",
+    "destaques": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261215_155113_1.png",
+    "prompt_en": "standing at a tidy, well lit modern office desk of a small Brazilian business, clean background, no people in focus"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "No CRM Chatwoot IA, atendimento, tickets e histórico de cada cliente ficam reunidos em um só lugar, de forma organizada.",
+    "visual": "veo",
+    "prompt_en": "a tidy small Brazilian business office, employee seen from behind working at a computer, warm natural light, cinematic, no text on screens",
+    "destaques": [
+     "tickets e histórico",
+     "em um só lugar"
+    ],
+    "conversa": [
+     {
+      "de": "cliente",
+      "texto": "Oi, estou voltando a falar sobre o meu pedido."
+     },
+     {
+      "de": "empresa",
+      "texto": "Olá! Já localizei o seu histórico de atendimento."
+     },
+     {
+      "de": "empresa",
+      "texto": "Aqui estão as conversas e os tickets anteriores."
+     },
+     {
+      "de": "cliente",
+      "texto": "Ótimo, não preciso repetir tudo."
+     }
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Hoje minha equipe abre o cliente e encontra toda a história dele, sem procurar em vários lugares.",
+    "visual": "imagem",
+    "cenario_en": "standing at a tidy, well lit counter of a small Brazilian store, clean and organized",
+    "destaques": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261215_155113_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261215_155113_1.png",
+    "prompt_en": "standing at a tidy, well lit counter of a small Brazilian store, clean and organized, no people in focus"
+   }
+  ],
+  "legenda": "Medo de perder o histórico dos clientes na hora de mudar de sistema? Com o CRM Chatwoot IA, atendimento, tickets e histórico ficam em um só lugar. Saiba mais pelo link no perfil.",
+  "titulo": "Histórico dos clientes em um só lugar no CRM",
+  "modelo_roteiro": "gemini-4-argon",
+  "pauta_id": "seguranca_historico",
+  "pauta_tipo": "objecao",
+  "tempo_roteiro_s": 85,
+  "tentativas_roteiro": 4
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "moana",
+ "efeito_transicao": "glitch",
+ "trilha": "calm_chill.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\inovarecrm_20261215_154948\\veo_2.mp4",
+ "duracao_s": 31.94,
+ "trava_final": {
+  "ok": true,
+  "motivos": [],
+  "obs": "versão do editor (nota dos verificadores)"
+ },
+ "formato": "explicativo+veo+editor",
+ "gerado_em": "2026-12-15T18:32:40",
+ "variante": "quatro_veo",
+ "cenas_dono_feitas": [],
+ "mesma_foto": false,
+ "veo_broll_feitos": [
+  2
+ ],
+ "veo_extra_feitos": [
+  "cartao"
+ ],
+ "veo_total": 2,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.63,
+   "fala": "Vou migrar de sistema e perder o histórico dos meus clientes?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.63,
+   "fim": 11.25,
+   "fala": "Eu adiava a mudança de sistema por receio de perder o histórico das conversas dos meus clientes.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 2,
+   "ini": 11.25,
+   "fim": 21.47,
+   "fala": "No CRM Chatwoot IA, atendimento, tickets e histórico de cada cliente ficam reunidos em um só lugar, de forma organizada.",
+   "tipo": "veo"
+  },
+  {
+   "n": 3,
+   "ini": 21.47,
+   "fim": 27.99,
+   "fala": "Hoje minha equipe abre o cliente e encontra toda a história dele, sem procurar em vários lugares.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 4,
+   "ini": 27.99,
+   "fim": 31.94,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ],
+ "lapidar": {
+  "nota": 9.0,
+  "notas": {
+   "legibilidade": 10.0,
+   "movimento": 8.0,
+   "roteiro_marca": 10.0,
+   "diretor": 8.0
+  },
+  "graves": 0,
+  "reprovar": false,
+  "motivo": ""
+ },
+ "editor": true
+}

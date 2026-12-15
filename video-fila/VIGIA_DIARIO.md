@@ -1481,3 +1481,8 @@ STATUS: OK
 - Causa provável: Instabilidade momentânea de rede ou latência temporária na consulta remota à VPS.
 - CONSERTO PROPOSTO: Nenhum (Modo Sócio-Aviso — falha transiente de rede tratada automaticamente pelos retries do sistema).
 - Estado: NADA A FAZER
+## 20261215_1755 — Vigia geral executado: produção e parceiro checados; PC2 oscilando mas recupera/falha intermitentemente.
+- Motivo / O que achei (trecho de log): `anime_health_monitor.log` reporta intermitência no segundo computador (PC2), que responde as vezes e outras nao (`worker PC2 NAO responde em [('100.125.7.77', 8772), ('192.168.18.7', 8771)]`). No postador (`parceiro_postar.log`), canais estao em dia ou pausados/com cota controlada.
+- Causa provável: Oscilação de rede/conexão Tailscale ou disponibilidade do daemon do PC2.
+- CONSERTO PROPOSTO: nenhum (modo somente aviso; aguardar reconexão natural do PC2).
+- Estado: NADA A FAZER

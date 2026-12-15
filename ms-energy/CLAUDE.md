@@ -99,3 +99,7 @@ Instagram MS: Reel 08:40, 11:40, 14:40, 17:40, 20:40 (`MSEnergy_PostarInsta`) e 
 - 15/12 12:20 mudanca 6 TEVE EFEITO (fica): desde 10:54 nenhum 'texto nao entrou'; o pedido agora e enviado (botao Iniciar geracao). Novo bloqueio: o Flow responde 'Algo deu errado' 3x -> 'nada comecou a gerar em 8 min' (4 workers inovaremanhwaverseesp no hp). O log 'AINDA ESCONDIDA' e falso alarme (checagem de visibilidade imprecisa). Foto ainda nao anexa (gera por texto).
 
 - 15/12 13:10 gera_auto.py mudanca 7 (bak .bak-20261215-diagnada): SO diagnostico - no 'nada comecou a gerar em 8 min' grava print + fim do texto da pagina em D:\veo\beta\logs\nada_comecou\ (ultimos 6). Mudanca 6 fica (pedido ja e enviado).
+
+- 15/12 17:45 flow_bot.py mudanca 8 (bak .bak-20261215-modelolite): causa vista no print nada_comecou 17:12 - o texto do pedido mandava 'use Veo 3.1 - Fast model', o Flow responde 'not available on your current plan' e o agente para perguntando. _enrich_prompt troca Fast por Lite. Mudanca 7 (diag) fica.
+
+- 15/12 18:50 FLOW VOLTOU: mudanca 8 (flow_bot pede Veo 3.1 - Lite) + 6 (seta do painel) -> 3 videos salvos 18:07, 18:34, 18:39 (inovaremanhwaverse/esp, hp). Primeiro clipe do Flow desde 10/12.

@@ -442,20 +442,19 @@
    "email": "empressinovare@gmail.com",
    "apelido": "empressinovare",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-14T16:10",
+   "ultimo_uso": "2026-12-15T19:50",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "volta_exata": false,
    "stats": {
-    "ok": 115,
+    "ok": 157,
     "erros": 155,
-    "seg_total": 3648.2
+    "seg_total": 4401.5
    },
    "ultimo_erro": "resposta vazia",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "voltou_em": "2026-12-04T02:55",
-   "confirmar_volta": true,
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "confirmar_volta": true
   },
   {
    "email": "fabiovideoseducativos@gmail.com",
@@ -475,7 +474,8 @@
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "confirmar_volta": true,
    "espera_min": 14,
-   "sem_cota_ate": "2026-12-15T16:43"
+   "sem_cota_ate": "2026-12-15T16:43",
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "gameoftroneskingsroadbrasil@gmail.com",
@@ -553,7 +553,8 @@
    "voltou_em": "2026-12-14T03:14",
    "confirmar_volta": true,
    "espera_min": 14,
-   "sem_cota_ate": "2026-12-15T18:08"
+   "sem_cota_ate": "2026-12-15T18:08",
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "entrevistacomia@gmail.com",
