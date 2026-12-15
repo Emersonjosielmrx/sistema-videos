@@ -1,18 +1,16 @@
 {
-  "funcionando": true,
+  "funcionando": false,
   "previsao_avisada": null,
   "teste_falhou_em": null,
   "leitura": {
-    "em": "2026-12-14T19:54:56",
+    "em": "2026-12-14T23:54:57",
     "contas": 29,
-    "prontas": 1,
+    "prontas": 0,
     "voltas": [
-      "2026-12-14T20:29",
-      "2026-12-14T21:16",
-      "2026-12-14T21:18",
+      "2026-12-15T00:11",
       "2026-12-15T00:43"
     ],
     "exata": true,
-    "cookies_mortos": 28
+    "cookies_mortos": 29
   }
 }

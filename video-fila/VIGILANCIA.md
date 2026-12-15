@@ -1,31 +1,35 @@
-# Vigilância 24 h — 2026-12-14T19:51:17
+# Vigilância 24 h — 2026-12-14T23:51:01
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (21)
+## Alarmes desta volta (25)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
 - tarefa GloboSolar_Reel terminou com erro 267014
 - facebook: mesmo erro 6x em 6 h
 - facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 250 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 165 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 248 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 123 h (limite 30 h)
-- Longos no YouTube: sem sucesso há 335 h (limite 36 h)
+- Facebook Invento React: 0 Reels hoje
+- Facebook Forja React: 0 Reels hoje
+- Facebook Mundo Que Não Existe: 0 Reels hoje
+- Facebook Inovare Manhwa Hindi: 0 Reels hoje
+- Facebook Inovare Manhwa Thai: 0 Reels hoje
+- Carrossel Advance Solar: sem sucesso há 254 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 169 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 252 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 127 h (limite 30 h)
+- Longos no YouTube: sem sucesso há 339 h (limite 36 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal imovelemfoco com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - celulares: 2 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 14 06:10)
 - [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 14 06:20)
-- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 14 17:20)
+- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 14 21:20)
 - [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 14 01:30)
-- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 38 h (limite 30 h)
-- [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
+- [ronda] PRODUCAO DE VIDEO: !! anuncios sem nenhum mp4
 - [ronda] hp: !! servicos falhos: systemd-coredump@0-379137-0.service
 
-## Casos abertos (132)
+## Casos abertos (133)
 - [revisar] [ronda] TAREFAS COM ERRO: ShortsNoASUSX (0x1, 30 18:16) (gemini-4-argon)
 - [revisar] celulares: 6 vídeos esperando conferência da troca da @ (gemini/gemini-4-hydrogen)
 - [consertar] celulares: mesmo erro 4x em 6 h (gemini/gemini-4-hydrogen)
@@ -158,6 +162,7 @@
 - [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): CeiaDemoClone (-)
 - [consertar] facebook: mesmo erro 6x em 6 h (-)
 - [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): FishLoginAvulso (-)
+- [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): RelatorioAvulso (-)
 
 ## Últimos fechados
 - [sem_mudanca] [ronda] TAREFAS COM ERRO: LongoHibrido_Noite (0xFFFFFFFF, 01 03:16) — gemini-4-argon / -

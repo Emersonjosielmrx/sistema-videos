@@ -87,3 +87,7 @@ Instagram MS: Reel 08:40, 11:40, 14:40, 17:40, 20:40 (`MSEnergy_PostarInsta`) e 
 - 14/12 16:15 (aba maximo): gera_auto.py _BTN_AJUSTES agora acha 'Configuracoes do agente' (o Flow ganhou outro 'Configuracoes' no topo e o robo abria o menu errado desde 10/12). Bak: gera_auto.py.bak-20261214-ajustesagente.
 
 - 14/12 17:08 (aba maximo): gera_auto.py trata o painel novo do Flow (Padroes de video: Modelo Omni 1.2 Flash|Veo 3.1 - Lite, Proporcao, Numero de respostas) - escolhe Veo (Fast se houver, senao Lite), 9:16, x1. Sem isso ficava Omni e saia IMAGEM gastando credito. Bak: gera_auto.py.bak-20261214-painelnovo.
+
+- 14/12 20:30 gera_auto.py mudanca 4 (bak .bak-20261214-fecharpainel): _modo_veo_painel_novo fecha o painel (arrow_back + reclicar botao do agente) ate a caixa do pedido aparecer.
+
+- 14/12 21:40 mudanca 4 DESFEITA pelo .bak (6 workers: caixa AINDA ESCONDIDA). 2 tentativas sem efeito no 'texto nao entrou' -> parado, precisa olhar a tela do Flow ao vivo.
