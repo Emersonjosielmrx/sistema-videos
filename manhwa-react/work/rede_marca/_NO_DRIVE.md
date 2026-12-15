@@ -270,3 +270,5 @@ Trazer de volta um arquivo: `D:\tools\rclone.exe copyto "<no Drive>" "<esta past
 | 2026-12-14 16:40 | veo_curiosidades_ia_20261212_121406__fatochocante.png | 0.0 | `manhwa-drive:videos-backup/manhwa-react/_copias_rede/veo_curiosidades_ia_20261212_121406__fatochocante.png` | backup_drive.py |
 | 2026-12-14 17:42 | veo_segredos_do_oce_20261212_111903__fatochocante.mp4 | 6.5 | `manhwa-drive:videos-backup/manhwa-react/_copias_rede/veo_segredos_do_oce_20261212_111903__fatochocante.mp4` | backup_drive.py |
 | 2026-12-14 17:42 | veo_segredos_do_oce_20261212_111903__fatochocante.png | 0.0 | `manhwa-drive:videos-backup/manhwa-react/_copias_rede/veo_segredos_do_oce_20261212_111903__fatochocante.png` | backup_drive.py |
+| 2026-12-15 15:41 | veo_robos_desastrad_20261212_122719__fatochocante.mp4 | 6.3 | `manhwa-drive:videos-backup/manhwa-react/_copias_rede/veo_robos_desastrad_20261212_122719__fatochocante.mp4` | backup_drive.py |
+| 2026-12-15 15:41 | veo_robos_desastrad_20261212_122719__fatochocante.png | 0.0 | `manhwa-drive:videos-backup/manhwa-react/_copias_rede/veo_robos_desastrad_20261212_122719__fatochocante.png` | backup_drive.py |

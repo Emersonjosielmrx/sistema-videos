@@ -1,0 +1,75 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Pet shop ao vivo · Criar conta</title><meta name="theme-color" content="#050507">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>__CSS__
+.hero{max-width:1180px;margin:0 auto;padding:40px 20px 30px;display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center;position:relative;z-index:1}
+@media (max-width:950px){.hero{grid-template-columns:1fr;padding-top:24px}}
+.hero h1{font-size:clamp(30px,5vw,46px);line-height:1.08;font-weight:800;letter-spacing:-.02em}
+.hero h1 span{background:linear-gradient(90deg,#14B8A6,#38BDF8,#F472B6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.l{color:var(--tx2);font-size:16.5px;margin:14px 0 18px;max-width:560px}
+.pontos{display:grid;gap:9px}.pontos div{display:flex;gap:10px;align-items:flex-start;color:var(--tx2)}.pontos svg{color:var(--pri);margin-top:2px;flex:none}
+.demo{margin-top:20px}
+.emojis{display:flex;gap:6px;flex-wrap:wrap}.emojis button{font-size:22px;border:1px solid var(--borda2);background:var(--card2);border-radius:12px;width:44px;height:44px;cursor:pointer}
+.emojis button.on{border-color:var(--pri);background:color-mix(in srgb,var(--pri) 18%,transparent)}
+.cod{font-family:ui-monospace,Consolas,monospace;background:var(--card2);border:1px dashed var(--borda2);border-radius:12px;padding:12px;font-size:18px;font-weight:800;margin:10px 0}
+__CENA_CSS__
+</style></head><body>
+<div class="hero">
+  <div class="aparece">
+    <h1>Seu pet shop <span>ao vivo</span>, na TV e no celular do cliente</h1>
+    <p class="l">Cada pet vira um bonequinho com o nome dele que anda pelas salas: recepção, banho, secagem, tosa, pronto para buscar. A equipe e os agentes de IA aparecem trabalhando. O dono vê tudo; o tutor acompanha o pet dele pelo link.</p>
+    <div class="pontos">
+      <div>__IC_OK__<span><b>Monta em 1 clique</b>: estações, serviços e equipe de exemplo para você editar</span></div>
+      <div>__IC_OK__<span><b>TV da recepção</b> animada, sem nome do tutor nem preços</span></div>
+      <div>__IC_OK__<span><b>Link do tutor</b>: "o Thor está na secagem" em tempo real</span></div>
+      <div>__IC_OK__<span><b>Equipe e IA</b> visíveis: quem está com qual pet, quem está em pausa</span></div>
+      <div>__IC_OK__<span><b>Modo demonstração</b> com pets simulados, e desliga para usar de verdade</span></div>
+    </div>
+    <div class="demo" id="demo"></div>
+  </div>
+  <div class="card vidro aparece" id="caixa">
+    <h3 style="font-size:19px">Crie o seu painel</h3><div class="sub">Grátis para testar.</div>
+    <label>Nome do pet shop</label><input id="nome" maxlength="60" placeholder="ex.: Patinhas Pet Shop">
+    <div class="g2" style="gap:10px"><div><label>Seu nome</label><input id="resp" maxlength="40"></div><div><label>Cidade</label><input id="cid" maxlength="60"></div></div>
+    <label>WhatsApp</label><input id="zap" inputmode="tel" placeholder="(11) 99999-9999">
+    <div class="g2" style="gap:10px"><div><label>Nome do mascote</label><input id="mn" maxlength="30" value="Totó"></div><div><label>Cor da marca</label><input type="color" id="cor" value="#14B8A6"></div></div>
+    <label>Emoji do mascote</label><div class="emojis" id="emojis"></div>
+    <label>Crie uma senha</label><input id="senha" type="password" placeholder="mínimo 6 caracteres">
+    <label class="linha" style="margin-top:14px"><span class="chave"><input type="checkbox" id="ex" checked><span></span></span>Já começar com o exemplo completo e pets simulados</label>
+    <button class="btn pri gr bl" style="margin-top:16px" id="criar">Criar meu painel</button>
+    <p class="mu pq" style="margin-top:12px;text-align:center">Já tem conta? <a href="pet-painel">Entrar</a></p>
+  </div>
+</div>
+<script>
+const API = location.origin + '/webhook/pet-api';
+__BASE__
+__CENA__
+tema();
+let EMO = '🐶';
+$('#emojis').innerHTML = ['🐶', '🐱', '🐾', '🦴', '🐕', '🐩', '🐈', '🐰'].map(e => `<button data-e="${e}" class="${e === EMO ? 'on' : ''}">${e}</button>`).join('');
+$$('#emojis button').forEach(b => b.onclick = () => { EMO = b.dataset.e; $$('#emojis button').forEach(x => x.classList.toggle('on', x === b)); });
+// mini demonstração local (sem servidor): 3 pets andando
+const demo = Cena($('#demo'), { publico: true });
+const E = [{ id: 1, nome: 'Recepção', emoji: '🛎️', cor: '#F59E0B', tipo: 'entrada' }, { id: 2, nome: 'Banho', emoji: '🛁', cor: '#38BDF8', tipo: 'etapa' },
+  { id: 3, nome: 'Tosa', emoji: '✂️', cor: '#F472B6', tipo: 'etapa' }, { id: 4, nome: 'Pronto', emoji: '🏠', cor: '#22C55E', tipo: 'saida' }];
+const P = [{ id: 1, nome: 'Thor', cor1: '#E8C07D', cor2: '#FFF5E1', porte: 'grande', orelha: 'caida', e: 0 }, { id: 2, nome: 'Mel', cor1: '#8B5A2B', cor2: '#F5DEB3', porte: 'pequeno', orelha: 'empe', e: 1 },
+  { id: 3, nome: 'Luna', cor1: '#2B2B2B', cor2: '#FFFFFF', porte: 'medio', orelha: 'empe', e: 2, especie: 'gato' }];
+const Q = [{ id: 1, nome: 'Luna IA', tipo: 'ia', cor: '#22D3EE', estacao_id: 1, status: 'ocupado', fala: 'Agendando pelo WhatsApp 💬' }, { id: 2, nome: 'Rafa', tipo: 'humano', emoji: '🧑', cor: '#38BDF8', estacao_id: 2, status: 'ocupado' },
+  { id: 3, nome: 'Paty', tipo: 'humano', emoji: '👩‍🎤', cor: '#F472B6', estacao_id: 3, status: 'ocupado' }];
+function passoDemo() {
+  P.forEach(p => { if (Math.random() < .5) p.e = (p.e + 1) % 4; });
+  demo.atualiza({ agora: new Date().toISOString(), estacoes: E, equipe: Q,
+    pets: P.map(p => ({ ...p, especie: p.especie || 'cao', estacao_id: E[p.e].id, status: p.e === 3 ? 'pronto' : 'andamento', desde: new Date().toISOString() })) });
+}
+passoDemo(); setInterval(passoDemo, 2600);
+$('#criar').onclick = () => ocupado($('#criar'), async () => {
+  const j = await api('cadastro', { nome: $('#nome').value, responsavel: $('#resp').value, cidade: $('#cid').value, whatsapp: $('#zap').value,
+    mascote_nome: $('#mn').value, mascote_emoji: EMO, cor: $('#cor').value, senha: $('#senha').value, exemplo: $('#ex').checked });
+  if (!j.ok) return aviso(j.erro, true);
+  guarda.gravar('pet_conta', j.conta);
+  $('#caixa').innerHTML = `<div style="text-align:center" class="aparece"><div style="font-size:52px">🎉</div><h3 style="justify-content:center;font-size:20px">Painel criado!</h3>
+    <p class="mu">Código da sua conta (use para entrar):</p><div class="cod">${esc(j.conta)}</div><p class="mu pq">Usuário: <b>dono</b></p>
+    <a class="btn pri gr bl" style="margin-top:14px" href="${location.origin}/webhook/pet-painel?c=${encodeURIComponent(j.conta)}">Entrar no painel</a>
+    <a class="btn bl" style="margin-top:8px" target="_blank" href="${location.origin}/webhook/pet-tv?t=${encodeURIComponent(j.tv)}">📺 Abrir a tela ao vivo</a></div>`;
+});
+</script></body></html>

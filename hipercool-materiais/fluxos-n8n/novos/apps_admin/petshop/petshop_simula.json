@@ -1,0 +1,89 @@
+{
+ "name": "🐶 Pet shop ao vivo · 3 SIMULADOR · põe pets entrando e andando sem parar para a tela nunca ficar parada (DESATIVE para uso real)",
+ "nodes": [
+  {
+   "parameters": {
+    "content": "## 🐶 PET SHOP AO VIVO — 3/3 SIMULADOR 🎮\nA cada **15 segundos** chama 🐘 **pet_simula()**, que, só nas contas com **simulação ligada** no painel:\n1. 🐾 põe **pets novos** chegando (nomes, raças e cores sorteados) — mantém de 4 a 9 na tela;\n2. 🚶 faz **andar** quem já passou do tempo da estação (o tempo é acelerado, conforme o \"ritmo\");\n3. 🎉 entrega os prontos; 👥 muda a equipe (ocupado, café ☕) e as **falas dos agentes de IA**;\n4. 🧹 apaga os pets simulados que já foram embora há 2 h.\n\n**Para usar de verdade:** desligue a simulação no painel (por conta) **ou desative este fluxo** (todas as contas).\nOs pets reais (entrada pelo painel) nunca são mexidos pelo simulador.",
+    "height": 560,
+    "width": 780,
+    "color": 5
+   },
+   "id": "1f800c68-cff0-54f2-8fac-2226d6f56793",
+   "name": "Nota 1",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    -1300,
+    -560
+   ]
+  },
+  {
+   "parameters": {
+    "rule": {
+     "interval": [
+      {
+       "field": "seconds",
+       "secondsInterval": 15
+      }
+     ]
+    }
+   },
+   "id": "99a57734-291f-536d-a498-3db229858f5a",
+   "name": "⏰ A cada 15 segundos",
+   "type": "n8n-nodes-base.scheduleTrigger",
+   "typeVersion": 1.2,
+   "position": [
+    -420,
+    -300
+   ]
+  },
+  {
+   "parameters": {
+    "operation": "executeQuery",
+    "query": "SELECT pet_simula() AS r",
+    "options": {
+     "queryReplacement": ""
+    }
+   },
+   "id": "83944fb0-2299-5dd1-82d4-97f2e02ccf40",
+   "name": "🐘 pet_simula()",
+   "type": "n8n-nodes-base.postgres",
+   "typeVersion": 2.6,
+   "position": [
+    -200,
+    -300
+   ],
+   "credentials": {
+    "postgres": {
+     "id": "iG55YIDJm3Q0HLuz",
+     "name": "Postgres apps_aulas (painéis das aulas)"
+    }
+   },
+   "alwaysOutputData": true
+  }
+ ],
+ "connections": {
+  "⏰ A cada 15 segundos": {
+   "main": [
+    [
+     {
+      "node": "🐘 pet_simula()",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "settings": {
+  "executionOrder": "v1",
+  "saveManualExecutions": false,
+  "executionTimeout": 1500,
+  "saveDataErrorExecution": "all",
+  "saveDataSuccessExecution": "none"
+ },
+ "pinData": {},
+ "meta": {
+  "templateCredsSetupCompleted": true
+ }
+}

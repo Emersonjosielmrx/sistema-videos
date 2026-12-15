@@ -1488,6 +1488,20 @@ def _gerar_impl(prompt, out_path, image, aspect, modelo, duration, log, porta=No
             if novos and (time.time() - t0) >= MIN_ESPERA_S and _tentar_baixar(novos):
                 return out_path
             if not houve_sinal and (time.time() - t0) > SEM_SINAL_S:
+                # 15/12/2026 (aba maximo de videos): so diagnostico - o pedido ja e enviado (mudanca 6), mas o Flow
+                # responde 'Algo deu errado'. Guarda print + o texto do chat do agente pra achar a causa. Nao clica.
+                try:
+                    import time as _t
+                    pasta = os.path.join(os.path.dirname(os.path.abspath(__file__)), "logs", "nada_comecou")
+                    os.makedirs(pasta, exist_ok=True)
+                    base = os.path.join(pasta, _t.strftime("%Y%m%d_%H%M%S"))
+                    page.screenshot(path=base + ".png")
+                    with open(base + ".txt", "w", encoding="utf-8") as f:
+                        f.write(page.url + "\n" + (body or "")[-4000:])
+                    for velho_arq in sorted(os.listdir(pasta))[:-6]:
+                        os.remove(os.path.join(pasta, velho_arq))
+                except Exception:  # noqa: BLE001
+                    pass
                 raise RuntimeError("nada comecou a gerar em 8 min (nenhum bloco novo nem progresso na tela)")
             log(f"...aguardando ({int(deadline - time.time())}s, blocos novos: {len(novos)})")
 

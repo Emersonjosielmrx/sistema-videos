@@ -1,21 +1,18 @@
-# Vigilância 24 h — 2026-12-15T11:51:05
+# Vigilância 24 h — 2026-12-15T15:51:14
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (24)
+## Alarmes desta volta (21)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
 - tarefa GloboSolar_Reel terminou com erro 267014
-- tiktok: mesmo erro 22x em 6 h
-- tiktok: mesmo erro 14x em 6 h
-- tiktok: mesmo erro 12x em 6 h
 - facebook: mesmo erro 6x em 6 h
 - facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 266 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 181 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 264 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 139 h (limite 30 h)
-- Longos no YouTube: sem sucesso há 351 h (limite 36 h)
+- Carrossel Advance Solar: sem sucesso há 270 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 185 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 268 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 143 h (limite 30 h)
+- Longos no YouTube: sem sucesso há 355 h (limite 36 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal imovelemfoco com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
@@ -23,9 +20,9 @@
 - celulares: 3 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 15 06:10)
 - [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 15 06:20)
-- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 15 09:20)
+- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 15 13:20)
 - [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 15 01:30)
-- [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: GoogleUpdaterTaskSystem159.0.8140.0{F7890B82-EACE-43C7-9B14-62D8EFDA7345}
+- [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 - [ronda] hp: !! servicos falhos: systemd-coredump@0-379137-0.service
 
 ## Casos abertos (124)

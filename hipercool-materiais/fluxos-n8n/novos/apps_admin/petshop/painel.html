@@ -1,0 +1,359 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Pet shop ao vivo · Painel</title><meta name="theme-color" content="#050507">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>__CSS__
+.vivo{display:grid;grid-template-columns:1fr 330px;gap:16px}@media (max-width:1200px){.vivo{grid-template-columns:1fr}}
+.fila .it{display:flex;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--borda);cursor:pointer}.fila .it:last-child{border-bottom:0}
+.bola{width:14px;height:14px;border-radius:50%;flex:none;border:2px solid rgba(255,255,255,.4)}
+.estacoes-lista .it{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--borda);border-left:5px solid var(--c);border-radius:14px;padding:12px 14px;margin-bottom:8px}
+.estacoes-lista .em{font-size:24px}
+.rota{display:flex;gap:6px;flex-wrap:wrap;align-items:center}.rota span{background:var(--card3);border-radius:99px;padding:3px 9px;font-size:12px;font-weight:700}
+.rota i{color:var(--mu);font-style:normal}
+.chips-rota{display:flex;gap:6px;flex-wrap:wrap;min-height:44px;background:var(--card2);border:1px dashed var(--borda2);border-radius:12px;padding:8px}
+.atalho{background:linear-gradient(135deg,color-mix(in srgb,var(--pri) 25%,var(--card)),var(--card));border:1px solid color-mix(in srgb,var(--pri) 45%,transparent);border-radius:20px;padding:22px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.atalho .em{font-size:46px}.atalho h3{font-size:19px;margin:0}
+.sim-card .valor{font-size:28px;font-weight:800}
+input[type=range]{padding:0;min-height:0;accent-color:var(--pri)}
+input[type=radio]{width:20px;height:20px;min-height:0;padding:0;margin:0;flex:none;accent-color:var(--pri)}
+.passo-guia{display:flex;gap:12px;align-items:flex-start;padding:10px 0}.passo-guia .n{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-weight:800;background:var(--card3);flex:none}
+.passo-guia.ok .n{background:var(--ok);color:#04130d}
+.pet-prev{width:120px;height:110px;border-radius:16px;background:var(--card2);display:grid;place-items:center}
+__CENA_CSS__
+</style></head><body>
+<div id="app"><div class="login"><div class="girando"></div></div></div>
+<script>
+const API = location.origin + '/webhook/pet-api';
+__BASE__
+__CENA__
+tema();
+let EU = null, CENA = null, TIMER = null, SIT = null;
+const P = new URLSearchParams(location.search);
+window.TOKEN = guarda.ler('pet_token');
+const dono = () => EU.usuario.papel === 'dono';
+const linkTV = () => location.origin + '/webhook/pet-tv?t=' + EU.conta.tv_codigo;
+const hora = d => new Date(d).toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
+const minDesde = d => Math.max(0, Math.floor((Date.now() - Date.parse(d)) / 60000));
+const TIPO_EST = { entrada: 'entrada', etapa: 'etapa', saida: 'saída (pronto para buscar)' };
+const EMO_EST = ['🛎️', '🛁', '💨', '✂️', '🩺', '🎀', '🏠', '🫧', '💉', '🦷', '🐾', '📦', '🚐', '🍖', '🧴', '📍'];
+
+function sair(s) { if (!s) api('sair'); guarda.gravar('pet_token', null); window.TOKEN = ''; clearInterval(TIMER); entrar(); }
+function entrar(msg) {
+  telaEntrar({ titulo: 'Pet shop ao vivo', emoji: '🐶', erro: msg,
+    campos: `<label>Código da conta</label><input id="ct" value="${esc(P.get('c') || guarda.ler('pet_conta') || '')}" autocapitalize="off">
+      <label>Usuário</label><input id="lg" value="${esc(guarda.ler('pet_login') || 'dono')}" autocapitalize="off"><label>Senha</label><input id="sn" type="password">`,
+    rodape: `Ainda não tem conta? <a href="${location.origin}/webhook/pet-criar">Crie grátis</a>`,
+    aoEntrar: async () => { const j = await api('login', { conta: $('#ct').value.trim(), login: $('#lg').value.trim(), senha: $('#sn').value });
+      if (!j.ok) return aviso(j.erro, true); window.TOKEN = j.token; guarda.gravar('pet_token', j.token);
+      guarda.gravar('pet_conta', $('#ct').value.trim().toLowerCase()); guarda.gravar('pet_login', $('#lg').value.trim().toLowerCase()); iniciar(); } });
+}
+async function recarrega() { const j = await api('eu'); if (j.ok) EU = j; return j; }
+async function iniciar() {
+  if (!window.TOKEN) return entrar();
+  const j = await recarrega(); if (!j.ok) return entrar(j.sair ? '' : j.erro);
+  document.documentElement.style.setProperty('--pri', j.conta.cor || '#14B8A6');
+  const abas = [{ id: 'vivo', nome: 'Ao vivo', icone: 'olho' }, { id: 'entrada', nome: 'Dar entrada', icone: 'mais' }, { id: 'historico', nome: 'Histórico', icone: 'relogio' }];
+  if (dono()) abas.push({ id: 'montar', nome: 'Montar meu pet shop', icone: 'varinha', grupo: 'Montar' }, { id: 'estacoes', nome: 'Estações', icone: 'inicio' },
+    { id: 'servicos', nome: 'Serviços', icone: 'tesoura' }, { id: 'equipe', nome: 'Equipe e IA', icone: 'pessoas' }, { id: 'simulacao', nome: 'Simulação', icone: 'zap', grupo: 'Ajustes' },
+    { id: 'acessos', nome: 'Acessos', icone: 'config' }, { id: 'config', nome: 'Meu pet shop', icone: 'config' });
+  abas.push({ id: 'tv', nome: 'Tela da TV', icone: 'link', grupo: dono() ? '' : 'Compartilhar' });
+  casca({ marca: j.conta.nome, sub: j.conta.mascote_emoji + ' ' + j.conta.mascote_nome + ' ao vivo', abas, usuario: j.usuario.nome, papel: dono() ? 'Dono' : 'Equipe', aoAbrir: abrir });
+  const h = location.hash.slice(1);
+  abrir(abas.some(a => a.id === h) ? h : (dono() && !j.estacoes.length ? 'montar' : 'vivo'));
+}
+function abrir(aba) {
+  clearInterval(TIMER); if (CENA) { CENA.para(); CENA = null; }
+  const t = { vivo: telaVivo, entrada: telaEntrada, historico: telaHistorico, montar: telaMontar, estacoes: telaEstacoes, servicos: telaServicos, equipe: telaEquipe,
+    simulacao: telaSimulacao, acessos: telaAcessos, config: telaConfig, tv: telaTV }[aba] || telaVivo;
+  $('#tela').innerHTML = '<div class="esqueleto" style="height:420px"></div>';
+  t();
+}
+
+// ── AO VIVO: a mesma cena da TV + fila com ações ──
+async function telaVivo() {
+  marcaAba('vivo', 'Ao vivo', `<button class="btn" onclick="window.open(linkTV(),'_blank')">${ic('olho')}<span>Abrir na TV</span></button><button class="btn pri" onclick="abrir('entrada')">${ic('mais')}<span>Dar entrada</span></button>`);
+  if (!EU.estacoes.length) { $('#tela').innerHTML = vazioMontar(); return; }
+  $('#tela').innerHTML = `<div class="kpis aparece" id="kp"></div><div class="vivo" style="margin-top:10px"><div><div id="cena"></div>
+      <p class="mu pq" style="margin-top:8px">Toque num pet para avançar, voltar ou entregar. Toque num membro da equipe para mudar o status.</p></div>
+    <div style="display:grid;gap:14px;align-content:start"><div class="card"><h3>🐾 Na loja agora</h3><div class="fila" id="fila"></div></div><div class="card"><h3>📣 Últimos eventos</h3><div id="ev" class="pq"></div></div></div></div>`;
+  CENA = Cena($('#cena'), { publico: false, aoClicarPet: id => acoesPet(id), aoClicarEquipe: id => acoesEquipe(id) });
+  document.documentElement.dataset.cena = EU.conta.tema === 'noite' ? 'noite' : 'dia';
+  const ciclo = async () => {
+    const j = await api('tela', {}, 1); if (!j.ok) return;
+    SIT = j; CENA && CENA.atualiza(j);
+    const at = j.pets.filter(p => p.status !== 'entregue'), atras = at.filter(p => { const e = j.estacoes.find(x => x.id === p.estacao_id); return e && p.status === 'andamento' && minDesde(p.desde) > e.alvo; });
+    $('#kp').innerHTML = `<div class="kpi"><div class="bi">${ic('sorriso')}</div><div><div class="r">Pets agora</div><div class="v">${at.length}</div></div></div>
+      <div class="kpi" style="--c:#34d399"><div class="bi">${ic('ok')}</div><div><div class="r">Entregues hoje</div><div class="v">${j.hoje.entregues}</div></div></div>
+      <div class="kpi" style="--c:#60a5fa"><div class="bi">${ic('dinheiro')}</div><div><div class="r">Faturado hoje</div><div class="v">${brl(j.hoje.faturamento)}</div></div></div>
+      <div class="kpi" style="--c:${atras.length ? '#f87171' : '#f59e0b'}"><div class="bi">${ic('relogio')}</div><div><div class="r">Atrasados</div><div class="v">${atras.length}</div></div></div>`;
+    $('#fila').innerHTML = at.length ? at.map(p => { const e = j.estacoes.find(x => x.id === p.estacao_id) || {}, m = minDesde(p.desde), late = e.alvo && m > e.alvo && p.status === 'andamento';
+      return `<div class="it" data-p="${p.id}"><span class="bola" style="background:${esc(p.cor1)}"></span><div class="esp" style="min-width:0"><b>${esc(p.nome)}</b> ${p.simulado ? '<span class="selo">sim</span>' : ''}
+        <div class="mu pq">${esc(e.emoji || '')} ${esc(e.nome || '')} · ${p.passo}/${p.total}${p.tutor ? ' · ' + esc(p.tutor.nome) : ''}</div></div>
+        ${p.status === 'pronto' ? '<span class="selo ok">pronto</span>' : `<span class="selo ${late ? 'er' : ''}">${m} min</span>`}</div>`; }).join('')
+      : '<div class="vazio" style="padding:20px"><div class="em">🐾</div><b>Nenhum pet agora</b>Dê entrada ou ligue a simulação.</div>';
+    $$('#fila [data-p]').forEach(x => x.onclick = () => acoesPet(+x.dataset.p));
+    $('#ev').innerHTML = j.eventos.slice(0, 10).map(e => `<div style="padding:5px 0;border-bottom:1px solid var(--borda)">${esc(e.texto)} <span class="mu">${hora(e.em)}</span></div>`).join('');
+  };
+  ciclo(); TIMER = setInterval(ciclo, 3000);
+}
+function vazioMontar() {
+  return `<div class="atalho aparece"><div class="em">⚡</div><div class="esp"><h3>Seu pet shop ainda está vazio</h3><p class="mu">Monte tudo com 1 clique (estações, serviços e equipe de exemplo) e edite depois.</p></div>
+    ${dono() ? `<button class="btn pri gr" onclick="abrir('montar')">Montar agora</button>` : '<span class="mu">Peça ao dono para montar.</span>'}</div>`;
+}
+function acoesPet(id) {
+  const p = SIT && SIT.pets.find(x => x.id === id); if (!p) return;
+  const e = SIT.estacoes.find(x => x.id === p.estacao_id) || {}, rota = p.rota.map(r => SIT.estacoes.find(x => x.id === r)).filter(Boolean);
+  const resp = SIT.equipe.filter(q => q.estacao_id === p.estacao_id);
+  const m = modal(`<div class="linha"><span class="bola" style="width:22px;height:22px;background:${esc(p.cor1)}"></span><h3 class="esp">${esc(p.nome)}</h3>${p.simulado ? '<span class="selo">simulado</span>' : ''}</div>
+    <div class="mu" style="margin:4px 0 12px">${esc(p.raca || '')} · ${esc(p.servico)} · ${p.tutor ? esc(p.tutor.nome) : ''} ${p.preco != null ? '· ' + brl(p.preco) : ''}</div>
+    <div class="rota" style="margin-bottom:14px">${rota.map((r, i) => `<span style="${i + 1 === p.passo ? `background:${esc(r.cor)};color:#fff` : i + 1 < p.passo ? 'opacity:.55' : ''}" data-mv="${r.id}">${esc(r.emoji)} ${esc(r.nome)}</span>${i < rota.length - 1 ? '<i>›</i>' : ''}`).join('')}</div>
+    ${p.obs ? `<div class="nota" style="margin-bottom:12px">${esc(p.obs)}</div>` : ''}
+    <label>Responsável nesta etapa</label><select id="rs"><option value="">— ninguém —</option>${resp.map(q => `<option value="${q.id}" ${q.id === p.responsavel_id ? 'selected' : ''}>${esc(q.nome)}${q.tipo === 'ia' ? ' (IA)' : ''}</option>`).join('')}</select>
+    <div class="linha" style="margin-top:16px">
+      ${p.status === 'pronto' ? '<button class="btn ok gr" data-a="entregar">💚 Entregar ao tutor</button>' : `<button class="btn pri gr" data-a="avancar">Avançar ➜ ${esc((rota[p.passo] || {}).nome || '')}</button>`}
+      ${p.passo > 1 ? '<button class="btn" data-a="voltar">↩ Voltar</button>' : ''}${p.status !== 'pronto' ? '<button class="btn" data-a="entregar">Pular para pronto</button>' : ''}
+      ${p.codigo ? `<button class="btn" id="lk">${ic('link')} Link do tutor</button>` : ''}<button class="btn er fant" data-a="cancelar">Cancelar</button></div>
+    <p class="mu pq" style="margin-top:10px">Dica: toque numa estação acima para mover o pet direto para ela.</p>
+    <div class="acoes"><button class="btn" data-fechar>Fechar</button></div>`);
+  $$('[data-a]', m).forEach(b => b.onclick = () => ocupado(b, async () => {
+    if (b.dataset.a === 'cancelar' && !await confirma('Cancelar o atendimento de ' + p.nome + '?', 'Cancelar')) return;
+    if (await chama(b.dataset.a, { id: p.id }, { avancar: 'Foi para a próxima etapa 🐾', voltar: 'Voltou uma etapa', entregar: 'Entregue 💚', cancelar: 'Cancelado' }[b.dataset.a])) m.fechar(); }));
+  $$('[data-mv]', m).forEach(b => b.onclick = async () => { if (await chama('mover', { id: p.id, estacao: +b.dataset.mv }, 'Movido')) m.fechar(); });
+  $('#rs', m).onchange = () => chama('responsavel', { id: p.id, equipe: $('#rs', m).value }, 'Responsável trocado');
+  if ($('#lk', m)) $('#lk', m).onclick = () => linkTutor(p);
+}
+function linkTutor(p) {
+  const l = location.origin + '/webhook/pet-tv?a=' + p.codigo;
+  const msg = `Oi${p.tutor ? ', ' + p.tutor.nome.split(' ')[0] : ''}! Acompanhe o ${p.nome} ao vivo aqui no ${EU.conta.nome} 🐾 ${l}`;
+  modal(`<h3>Link para o tutor acompanhar</h3><div class="sub mu">O tutor vê o ${esc(p.nome)} destacado e a linha do tempo.</div>
+    <div class="nota" style="word-break:break-all;margin:10px 0">${esc(l)}</div>
+    <div class="linha"><button class="btn" onclick="copiar('${l}','Link copiado!')">${ic('copiar')} Copiar</button>
+    ${p.tutor && p.tutor.whatsapp ? `<a class="btn pri" target="_blank" href="https://wa.me/55${esc(p.tutor.whatsapp)}?text=${encodeURIComponent(msg)}">${ic('whats')} Mandar no WhatsApp</a>` : ''}
+    <a class="btn" target="_blank" href="${l}">${ic('olho')} Abrir</a></div><div class="acoes"><button class="btn pri" data-fechar>Pronto</button></div>`);
+}
+function acoesEquipe(id) {
+  const q = SIT && SIT.equipe.find(x => x.id === id); if (!q) return;
+  const m = modal(`<h3>${q.tipo === 'ia' ? '🤖' : esc(q.emoji)} ${esc(q.nome)}</h3><div class="mu">${esc(q.funcao || '')}${q.tipo === 'ia' ? ' · agente de IA' : ''} · cuidando de ${q.atendendo} pet(s)</div>
+    <label>Situação</label><div class="seg" id="st">${[['livre', 'Livre'], ['ocupado', 'Ocupado'], ['pausa', '☕ Pausa'], ['fora', 'Fora']].map(([k, n]) => `<button data-s="${k}" class="${q.status === k ? 'on' : ''}">${n}</button>`).join('')}</div>
+    <label>Balão de fala (aparece na tela)</label><input id="fl" maxlength="80" value="${esc(q.fala || '')}" placeholder="${q.tipo === 'ia' ? 'ex.: Respondendo 3 conversas no WhatsApp' : 'ex.: Já já termino o Thor!'}">
+    <div class="acoes"><button class="btn" data-fechar>Cancelar</button><button class="btn pri" id="ok">Salvar</button></div>`);
+  let st = q.status; $$('#st button', m).forEach(b => b.onclick = () => { st = b.dataset.s; $$('#st button', m).forEach(x => x.classList.toggle('on', x === b)); });
+  $('#ok', m).onclick = () => ocupado($('#ok', m), async () => { if (await chama('equipe_status', { id: q.id, status: st, fala: $('#fl', m).value }, 'Atualizado')) m.fechar(); });
+}
+
+// ── DAR ENTRADA ──
+function telaEntrada() {
+  marcaAba('entrada', 'Dar entrada');
+  if (!EU.estacoes.length) { $('#tela').innerHTML = vazioMontar(); return; }
+  const servs = EU.servicos.filter(s => s.ativo);
+  $('#tela').innerHTML = `<div class="g2 aparece"><div class="card"><h3>🐾 Pet</h3>
+      <div class="g2"><div><label>Nome do pet</label><input id="pn" maxlength="40" placeholder="ex.: Thor"></div><div><label>Raça</label><input id="ra" maxlength="40" list="racas"><datalist id="racas">${['Shih-tzu', 'Golden', 'Poodle', 'Vira-lata caramelo', 'Lhasa', 'Yorkshire', 'Bulldog francês', 'Pug', 'Labrador', 'Spitz', 'Border collie', 'Persa (gato)', 'Siamês (gato)'].map(r => `<option value="${r}">`).join('')}</datalist></div></div>
+      <div class="g3"><div><label>Espécie</label><select id="es"><option value="cao">Cão</option><option value="gato">Gato</option></select></div>
+        <div><label>Porte</label><select id="po"><option value="pequeno">Pequeno</option><option value="medio" selected>Médio</option><option value="grande">Grande</option></select></div>
+        <div><label>Orelha</label><select id="or"><option value="caida">Caída</option><option value="empe">Em pé</option></select></div></div>
+      <div class="linha" style="margin-top:6px;align-items:flex-end"><div><label>Cor do pelo</label><input type="color" id="c1" value="#D9A066"></div><div><label>Detalhe</label><input type="color" id="c2" value="#FFFFFF"></div>
+        <div class="esp"></div><div class="pet-prev" id="prev"></div></div>
+      <label>Observação</label><input id="ob" maxlength="300" placeholder="ex.: alérgico a shampoo X, morde na tosa"></div>
+    <div class="card"><h3>👤 Tutor e serviço</h3>
+      <div class="g2"><div><label>Nome do tutor</label><input id="tn" maxlength="60"></div><div><label>WhatsApp do tutor</label><input id="tz" inputmode="tel" placeholder="(11) 99999-9999"></div></div>
+      <label>Serviço</label><div id="sv" style="display:grid;gap:8px">${servs.map((s, i) => `<label class="linha" style="margin:0;border:1px solid var(--borda2);border-radius:12px;padding:10px 12px;cursor:pointer;font-size:14px;color:var(--tx)">
+        <input type="radio" name="sv" value="${s.id}" ${i === 0 ? 'checked' : ''}><b class="esp">${esc(s.nome)}</b><span class="mu">${brl(s.preco)}</span></label>
+        <div class="rota" style="margin:-2px 0 6px 32px">${s.estacoes.map(id => { const e = EU.estacoes.find(x => x.id === id); return e ? `<span>${esc(e.emoji)} ${esc(e.nome)}</span>` : ''; }).join('<i>›</i>')}</div>`).join('') || '<p class="mu">Cadastre serviços primeiro.</p>'}</div>
+      <button class="btn pri gr bl" style="margin-top:16px" id="ok">🐾 Dar entrada</button></div></div>`;
+  const prev = Cena($('#prev'), { publico: true });
+  const ve = () => prev.previa({ id: 1, nome: $('#pn').value || 'Seu pet', especie: $('#es').value, porte: $('#po').value, orelha: $('#or').value, cor1: $('#c1').value, cor2: $('#c2').value });
+  ['#pn', '#es', '#po', '#or', '#c1', '#c2'].forEach(s => $(s).oninput = ve); ve();
+  $('#ok').onclick = () => ocupado($('#ok'), async () => {
+    const sv = $('input[name=sv]:checked'); if (!sv) return aviso('Escolha o serviço.', true);
+    const j = await chama('entrada', { pet_nome: $('#pn').value, raca: $('#ra').value, especie: $('#es').value, porte: $('#po').value, orelha: $('#or').value, cor1: $('#c1').value, cor2: $('#c2').value,
+      obs: $('#ob').value, tutor_nome: $('#tn').value, tutor_whatsapp: $('#tz').value, servico: +sv.value }, '🐾 Entrada feita!');
+    if (j) { linkTutor({ codigo: j.codigo, nome: $('#pn').value, tutor: { nome: $('#tn').value, whatsapp: $('#tz').value.replace(/\D/g, '') } }); $$('#pn,#ra,#ob,#tn,#tz').forEach(i => i.value = ''); ve(); }
+  });
+}
+
+// ── HISTÓRICO ──
+async function telaHistorico() {
+  marcaAba('historico', 'Histórico (7 dias)', `<label class="linha" style="margin:0"><span class="chave"><input type="checkbox" id="hs" checked><span></span></span><span>Mostrar simulados</span></label>`);
+  const carrega = async () => {
+    const j = await api('historico', { simulados: $('#hs').checked }); if (!j.ok) return aviso(j.erro, true);
+    const st = { andamento: ['em andamento', 'info'], pronto: ['pronto', 'ok'], entregue: ['entregue', ''], cancelado: ['cancelado', 'er'] };
+    $('#tela').innerHTML = j.itens.length ? `<div class="tabela aparece"><table><thead><tr><th>Entrada</th><th>Pet</th><th>Tutor</th><th>Serviço</th><th>Situação</th><th class="dir">Tempo</th><th class="dir">Valor</th></tr></thead><tbody>
+      ${j.itens.map(x => `<tr><td>${horaBR(x.entrou)}</td><td><b>${esc(x.pet)}</b> <span class="mu pq">${esc(x.raca || '')}</span>${x.simulado ? ' <span class="selo">sim</span>' : ''}</td><td>${esc(x.tutor || '')}</td>
+        <td>${esc(x.servico)}</td><td><span class="selo ${st[x.status][1]}">${st[x.status][0]}</span></td><td class="dir">${x.minutos} min</td><td class="dir num">${brl(x.preco)}</td></tr>`).join('')}</tbody></table></div>`
+      : '<div class="vazio"><div class="em">📋</div><b>Nada nos últimos 7 dias</b></div>';
+  };
+  $('#hs').onchange = carrega; carrega();
+}
+
+// ── MONTAR (assistente + atalho preencher tudo) ──
+function telaMontar() {
+  marcaAba('montar', 'Montar meu pet shop');
+  const ok = [EU.estacoes.length > 0, EU.servicos.length > 0, EU.equipe.length > 0];
+  $('#tela').innerHTML = `<div class="atalho aparece"><div class="em">⚡</div><div class="esp"><h3>Preencher tudo com 1 clique</h3>
+      <p class="mu">Cria 7 estações (Recepção, Banho, Secagem, Tosa, Veterinário, Perfume e laço, Pronto), 6 serviços com preço e 8 pessoas da equipe, sendo 2 agentes de IA. Depois é só editar.</p></div>
+      <button class="btn pri gr" id="pt">${EU.estacoes.length ? 'Trocar tudo pelo exemplo' : 'Preencher tudo'}</button></div>
+    <div class="card" style="margin-top:16px"><h3>Ou monte do seu jeito, em 3 passos</h3>
+      ${[['Estações', 'as salas por onde o pet passa (aparecem na tela animada)', 'estacoes'], ['Serviços', 'cada serviço diz por quais estações o pet passa e o preço', 'servicos'], ['Equipe e IA', 'pessoas e agentes de IA, cada um na sua estação', 'equipe']]
+        .map(([n, d, a], i) => `<div class="passo-guia ${ok[i] ? 'ok' : ''}"><div class="n">${ok[i] ? '✓' : i + 1}</div><div class="esp"><b>${n}</b><div class="mu pq">${d}</div></div><button class="btn pq" onclick="abrir('${a}')">Abrir</button></div>`).join('')}
+      <div class="passo-guia ${EU.conta.simular ? 'ok' : ''}"><div class="n">${EU.conta.simular ? '✓' : 4}</div><div class="esp"><b>Testar com simulação</b><div class="mu pq">pets de mentira entrando e andando, para ver a tela funcionando</div></div><button class="btn pq" onclick="abrir('simulacao')">Abrir</button></div>
+      <div class="passo-guia"><div class="n">5</div><div class="esp"><b>Pôr na TV</b><div class="mu pq">abra o link da tela numa TV ou tablet na recepção</div></div><button class="btn pq" onclick="abrir('tv')">Abrir</button></div></div>`;
+  $('#pt').onclick = () => ocupado($('#pt'), async () => {
+    const recomecar = EU.estacoes.length > 0;
+    if (recomecar && !await confirma('Isso apaga estações, serviços, equipe e os atendimentos atuais e põe o exemplo no lugar. Continuar?', 'Trocar pelo exemplo')) return;
+    if (await chama('preencher', { recomecar }, '✨ Pet shop montado!')) { await recarrega(); abrir('vivo'); }
+  });
+}
+
+// ── ESTAÇÕES ──
+async function telaEstacoes() {
+  marcaAba('estacoes', 'Estações', `<button class="btn pri" id="nv">${ic('mais')}<span>Nova estação</span></button>`);
+  await recarrega();
+  $('#tela').innerHTML = (EU.estacoes.length ? `<div class="estacoes-lista aparece">${EU.estacoes.map((e, i) => `<div class="it" style="--c:${esc(e.cor)};${e.ativo ? '' : 'opacity:.5'}">
+      <span class="em">${esc(e.emoji)}</span><div class="esp"><b>${esc(e.nome)}</b><div class="mu pq">${TIPO_EST[e.tipo]} · meta ${e.minutos_alvo} min</div></div>
+      <button class="btn fant ic" data-up="${i}" ${i ? '' : 'disabled'}>↑</button><button class="btn fant ic" data-dn="${i}" ${i < EU.estacoes.length - 1 ? '' : 'disabled'}>↓</button>
+      <button class="btn pq" data-e="${e.id}">${ic('lapis')}</button></div>`).join('')}</div>` : vazioMontar()) +
+    '<p class="mu pq">A ordem aqui é a ordem das salas na tela. A meta de minutos deixa o pet em vermelho quando passa do tempo.</p>';
+  const ordem = async (i, d) => { const ids = EU.estacoes.map(e => e.id); [ids[i], ids[i + d]] = [ids[i + d], ids[i]]; if (await chama('estacao_ordem', { ids })) telaEstacoes(); };
+  $$('[data-up]').forEach(b => b.onclick = () => ordem(+b.dataset.up, -1)); $$('[data-dn]').forEach(b => b.onclick = () => ordem(+b.dataset.dn, 1));
+  $$('[data-e]').forEach(b => b.onclick = () => editaEstacao(EU.estacoes.find(e => e.id == b.dataset.e)));
+  $('#nv').onclick = () => editaEstacao({});
+}
+function editaEstacao(e) {
+  const m = modal(`<h3>${e.id ? 'Editar estação' : 'Nova estação'}</h3><div class="linha" style="align-items:flex-end"><div class="cr"><label>Nome</label><input id="n" maxlength="40" value="${esc(e.nome || '')}" placeholder="ex.: Hidromassagem"></div>
+      <div><label>Cor</label><input type="color" id="c" value="${esc(e.cor || '#14B8A6')}"></div></div>
+    <label>Ícone</label><div class="linha" id="em">${EMO_EST.map(x => `<span class="chip${x === (e.emoji || '📍') ? ' on' : ''}" data-x="${x}" style="font-size:18px">${x}</span>`).join('')}</div>
+    <div class="g2"><div><label>Tipo</label><select id="t"><option value="entrada">Entrada (onde o pet chega)</option><option value="etapa">Etapa</option><option value="saida">Saída (pronto para buscar)</option></select></div>
+      <div><label>Meta de tempo (minutos)</label><input id="mi" type="number" min="1" value="${e.minutos_alvo || 20}"></div></div>
+    <label class="linha" style="margin-top:14px"><span class="chave"><input type="checkbox" id="at" ${e.ativo !== false ? 'checked' : ''}><span></span></span>Ativa</label>
+    <div class="acoes">${e.id ? '<button class="btn er fant" id="ex">Excluir</button><span class="esp"></span>' : ''}<button class="btn" data-fechar>Cancelar</button><button class="btn pri" id="ok">Salvar</button></div>`);
+  $('#t', m).value = e.tipo || 'etapa'; let emo = e.emoji || '📍';
+  $$('[data-x]', m).forEach(c => c.onclick = () => { emo = c.dataset.x; $$('[data-x]', m).forEach(x => x.classList.toggle('on', x === c)); });
+  $('#ok', m).onclick = () => ocupado($('#ok', m), async () => { if (await chama('estacao_salvar', { id: e.id || '', nome: $('#n', m).value, cor: $('#c', m).value, emoji: emo, tipo: $('#t', m).value,
+    minutos_alvo: $('#mi', m).value, ordem: e.ordem || '', ativo: $('#at', m).checked }, 'Salvo')) { m.fechar(); telaEstacoes(); } });
+  if ($('#ex', m)) $('#ex', m).onclick = async () => { if (!await confirma('Excluir a estação ' + e.nome + '? Ela sai dos serviços.', 'Excluir')) return;
+    if (await chama('estacao_excluir', { id: e.id }, 'Excluída')) { m.fechar(); telaEstacoes(); } };
+}
+
+// ── SERVIÇOS ──
+async function telaServicos() {
+  marcaAba('servicos', 'Serviços', `<button class="btn pri" id="nv">${ic('mais')}<span>Novo serviço</span></button>`);
+  await recarrega();
+  $('#tela').innerHTML = EU.servicos.length ? `<div class="gauto aparece">${EU.servicos.map(s => `<div class="card" style="${s.ativo ? '' : 'opacity:.5'};cursor:pointer" data-s="${s.id}">
+      <div class="linha"><b class="esp" style="font-size:16px">${esc(s.nome)}</b><b>${brl(s.preco)}</b></div>
+      <div class="rota" style="margin-top:10px">${s.estacoes.map(id => { const e = EU.estacoes.find(x => x.id === id); return e ? `<span>${esc(e.emoji)} ${esc(e.nome)}</span>` : ''; }).join('<i>›</i>')}</div></div>`).join('')}</div>` : vazioMontar();
+  $$('[data-s]').forEach(c => c.onclick = () => editaServico(EU.servicos.find(s => s.id == c.dataset.s)));
+  $('#nv').onclick = () => editaServico({ estacoes: [] });
+}
+function editaServico(s) {
+  let rota = [...(s.estacoes || [])];
+  const m = modal(`<h3>${s.id ? 'Editar serviço' : 'Novo serviço'}</h3><div class="g2"><div><label>Nome</label><input id="n" maxlength="60" value="${esc(s.nome || '')}"></div><div><label>Preço</label><input id="p" inputmode="decimal" value="${s.preco != null ? String(s.preco).replace('.', ',') : ''}"></div></div>
+    <label>Caminho do pet (toque nas estações na ordem)</label><div class="chips-rota" id="rt"></div>
+    <div class="linha" style="margin-top:8px" id="op">${EU.estacoes.filter(e => e.ativo).map(e => `<span class="chip" data-e="${e.id}">${esc(e.emoji)} ${esc(e.nome)}</span>`).join('')}</div>
+    <label class="linha" style="margin-top:14px"><span class="chave"><input type="checkbox" id="at" ${s.ativo !== false ? 'checked' : ''}><span></span></span>Ativo</label>
+    <div class="acoes">${s.id ? '<button class="btn er fant" id="ex">Excluir</button><span class="esp"></span>' : ''}<button class="btn" data-fechar>Cancelar</button><button class="btn pri" id="ok">Salvar</button></div>`);
+  const desenha = () => { $('#rt', m).innerHTML = rota.length ? rota.map((id, i) => { const e = EU.estacoes.find(x => x.id === id); return e ? `<span class="chip on" data-r="${i}">${i + 1}. ${esc(e.emoji)} ${esc(e.nome)} ✕</span>` : ''; }).join('') : '<span class="mu pq">Nenhuma ainda</span>';
+    $$('[data-r]', m).forEach(c => c.onclick = () => { rota.splice(+c.dataset.r, 1); desenha(); }); };
+  $$('[data-e]', m).forEach(c => c.onclick = () => { const id = +c.dataset.e; if (!rota.includes(id)) rota.push(id); desenha(); }); desenha();
+  $('#ok', m).onclick = () => ocupado($('#ok', m), async () => { if (await chama('servico_salvar', { id: s.id || '', nome: $('#n', m).value, preco: numIn($('#p', m).value), estacoes: rota, ativo: $('#at', m).checked }, 'Salvo')) { m.fechar(); telaServicos(); } });
+  if ($('#ex', m)) $('#ex', m).onclick = async () => { if (!await confirma('Excluir o serviço ' + s.nome + '?', 'Excluir')) return; if (await chama('servico_excluir', { id: s.id }, 'Excluído')) { m.fechar(); telaServicos(); } };
+}
+
+// ── EQUIPE ──
+async function telaEquipe() {
+  marcaAba('equipe', 'Equipe e agentes de IA', `<button class="btn" id="ni">🤖<span>Novo agente de IA</span></button><button class="btn pri" id="nh">${ic('mais')}<span>Nova pessoa</span></button>`);
+  await recarrega();
+  const card = q => { const e = EU.estacoes.find(x => x.id === q.estacao_id);
+    return `<div class="card" style="cursor:pointer;${q.ativo ? '' : 'opacity:.5'}" data-q="${q.id}"><div class="linha"><div class="avatar" style="background:${esc(q.cor)}33;color:${esc(q.cor)};font-size:20px">${q.tipo === 'ia' ? '🤖' : esc(q.emoji)}</div>
+      <div class="esp"><b>${esc(q.nome)}</b><div class="mu pq">${esc(q.funcao || '')}</div></div>${q.tipo === 'ia' ? '<span class="selo info">IA</span>' : ''}</div>
+      <div class="mu pq" style="margin-top:8px">${e ? esc(e.emoji) + ' ' + esc(e.nome) : 'sem estação'}</div></div>`; };
+  const h = EU.equipe.filter(q => q.tipo === 'humano'), ia = EU.equipe.filter(q => q.tipo === 'ia');
+  $('#tela').innerHTML = EU.equipe.length ? `<div class="secao" style="margin-top:0"><h2>👥 Pessoas</h2></div><div class="gauto">${h.map(card).join('') || '<p class="mu">Ninguém ainda.</p>'}</div>
+    <div class="secao"><h2>🤖 Agentes de IA</h2></div><div class="gauto">${ia.map(card).join('') || '<p class="mu">Nenhum agente ainda.</p>'}</div>
+    <p class="mu pq" style="margin-top:10px">Agentes de IA aparecem como robozinhos com balão de fala (ex.: atendendo no WhatsApp, avisando tutores). Na simulação, eles falam sozinhos.</p>` : vazioMontar();
+  $$('[data-q]').forEach(c => c.onclick = () => editaEquipe(EU.equipe.find(q => q.id == c.dataset.q)));
+  $('#nh').onclick = () => editaEquipe({ tipo: 'humano' }); $('#ni').onclick = () => editaEquipe({ tipo: 'ia', emoji: '🤖', cor: '#22D3EE' });
+}
+function editaEquipe(q) {
+  const ia = q.tipo === 'ia';
+  const m = modal(`<h3>${q.id ? 'Editar' : 'Novo'} ${ia ? 'agente de IA' : 'membro da equipe'}</h3><div class="linha" style="align-items:flex-end"><div class="cr"><label>Nome</label><input id="n" maxlength="40" value="${esc(q.nome || '')}" placeholder="${ia ? 'ex.: Luna IA' : 'ex.: Carla'}"></div>
+      <div><label>Cor</label><input type="color" id="c" value="${esc(q.cor || '#60A5FA')}"></div></div>
+    <label>Função</label><input id="f" maxlength="60" value="${esc(q.funcao || '')}" placeholder="${ia ? 'ex.: Atende no WhatsApp e agenda' : 'ex.: Banhista'}">
+    ${ia ? '' : `<label>Rosto</label><div class="linha" id="em">${['🧑', '👩', '👨', '👩‍🦱', '👨‍🦱', '👩‍🦰', '🧔', '👱‍♀️', '👩‍🎤', '👩‍⚕️', '👨‍⚕️', '🧑‍🦳'].map(x => `<span class="chip${x === (q.emoji || '🧑') ? ' on' : ''}" data-x="${x}" style="font-size:18px">${x}</span>`).join('')}</div>`}
+    <label>Estação onde fica</label><select id="e"><option value="">— nenhuma —</option>${EU.estacoes.map(e => `<option value="${e.id}" ${e.id === q.estacao_id ? 'selected' : ''}>${esc(e.emoji)} ${esc(e.nome)}</option>`).join('')}</select>
+    <label class="linha" style="margin-top:14px"><span class="chave"><input type="checkbox" id="at" ${q.ativo !== false ? 'checked' : ''}><span></span></span>Ativo</label>
+    <div class="acoes">${q.id ? '<button class="btn er fant" id="ex">Excluir</button><span class="esp"></span>' : ''}<button class="btn" data-fechar>Cancelar</button><button class="btn pri" id="ok">Salvar</button></div>`);
+  let emo = q.emoji || (ia ? '🤖' : '🧑');
+  $$('[data-x]', m).forEach(c => c.onclick = () => { emo = c.dataset.x; $$('[data-x]', m).forEach(x => x.classList.toggle('on', x === c)); });
+  $('#ok', m).onclick = () => ocupado($('#ok', m), async () => { if (await chama('equipe_salvar', { id: q.id || '', tipo: q.tipo, nome: $('#n', m).value, cor: $('#c', m).value, funcao: $('#f', m).value,
+    emoji: emo, estacao_id: $('#e', m).value, ativo: $('#at', m).checked }, 'Salvo')) { m.fechar(); telaEquipe(); } });
+  if ($('#ex', m)) $('#ex', m).onclick = async () => { if (!await confirma('Excluir ' + q.nome + '?', 'Excluir')) return; if (await chama('equipe_excluir', { id: q.id }, 'Excluído')) { m.fechar(); telaEquipe(); } };
+}
+
+// ── SIMULAÇÃO ──
+async function telaSimulacao() {
+  marcaAba('simulacao', 'Simulação');
+  await recarrega();
+  const c = EU.conta;
+  $('#tela').innerHTML = `<div class="g2 aparece"><div class="card sim-card"><h3>🎮 Modo demonstração</h3>
+      <p class="mu">Com a simulação ligada, pets de mentira chegam, andam pelas estações e vão embora sozinhos. A equipe muda de status e os agentes de IA falam. Ótimo para mostrar a tela ou testar.</p>
+      <label class="linha" style="margin-top:16px;font-size:15px;color:var(--tx)"><span class="chave"><input type="checkbox" id="sl" ${c.simular ? 'checked' : ''}><span></span></span><b>${c.simular ? 'Simulação LIGADA' : 'Simulação desligada (modo real)'}</b></label>
+      <label style="margin-top:18px">Ritmo: <b id="rv">${c.simular_ritmo}</b> (1 = calmo · 10 = movimentado)</label><input type="range" id="rt" min="1" max="10" value="${c.simular_ritmo}">
+      <div class="linha" style="margin-top:18px"><button class="btn pri" id="sv">Salvar</button><button class="btn er" id="lp">🧹 Apagar pets simulados</button></div></div>
+    <div class="card"><h3>Para usar de verdade</h3>
+      <div class="passo-guia"><div class="n">1</div><div>Desligue a simulação aqui (vale só para o seu pet shop).</div></div>
+      <div class="passo-guia"><div class="n">2</div><div>Toque em <b>Apagar pets simulados</b> para limpar a tela.</div></div>
+      <div class="passo-guia"><div class="n">3</div><div>Dê entrada nos pets reais em <b>Dar entrada</b> e avance as etapas pela tela <b>Ao vivo</b> (ou pelo celular da equipe).</div></div>
+      <div class="nota" style="margin-top:10px">Os pets reais nunca são mexidos pela simulação. Quem cuida do servidor pode desativar o fluxo "3 SIMULADOR" no n8n para desligar a simulação de todas as contas.</div></div></div>`;
+  $('#rt').oninput = () => $('#rv').textContent = $('#rt').value;
+  $('#sv').onclick = () => ocupado($('#sv'), async () => { if (await chama('simular', { ligado: $('#sl').checked, ritmo: +$('#rt').value }, $('#sl').checked ? '🎮 Simulação ligada' : '⏸️ Modo real')) telaSimulacao(); });
+  $('#lp').onclick = async () => { if (!await confirma('Apagar todos os pets simulados?', 'Apagar')) return; await chama('limpar_simulados', {}, '🧹 Limpo'); };
+}
+
+// ── ACESSOS ──
+async function telaAcessos() {
+  marcaAba('acessos', 'Acessos', `<button class="btn pri" id="nv">${ic('mais')}<span>Novo acesso</span></button>`);
+  const j = await api('usuarios'); if (!j.ok) return aviso(j.erro, true);
+  $('#tela').innerHTML = `<div class="tabela aparece"><table><thead><tr><th>Nome</th><th>Usuário</th><th>Acesso</th><th>Situação</th></tr></thead><tbody>
+    ${j.usuarios.map(u => `<tr class="clica" data-u="${u.id}"><td><b>${esc(u.nome)}</b></td><td><code>${esc(u.login)}</code></td><td>${u.papel === 'dono' ? '<span class="selo pri">Dono</span>' : '<span class="selo">Equipe</span>'}</td>
+      <td>${u.ativo ? '<span class="selo ok">ativo</span>' : '<span class="selo er">bloqueado</span>'}</td></tr>`).join('')}</tbody></table></div>
+    <div class="nota" style="margin-top:12px">A equipe entra com o código <b>${esc(EU.conta.slug)}</b>. Equipe pode dar entrada e avançar pets; só o dono monta estações, serviços, equipe e simulação.</div>`;
+  const edita = u => { const m = modal(`<h3>${u.id ? 'Editar acesso' : 'Novo acesso'}</h3><div class="g2"><div><label>Nome</label><input id="n" value="${esc(u.nome || '')}"></div><div><label>Usuário</label><input id="l" value="${esc(u.login || '')}" autocapitalize="off"></div></div>
+      <label>Tipo</label><select id="p"><option value="equipe">Equipe</option><option value="dono">Dono</option></select><label>${u.id ? 'Nova senha (vazio = manter)' : 'Senha'}</label><input id="s" type="password">
+      ${u.id ? `<label class="linha" style="margin-top:14px"><span class="chave"><input type="checkbox" id="at" ${u.ativo !== false ? 'checked' : ''}><span></span></span>Pode entrar</label>` : ''}
+      <div class="acoes"><button class="btn" data-fechar>Cancelar</button><button class="btn pri" id="ok">Salvar</button></div>`);
+    $('#p', m).value = u.papel || 'equipe';
+    $('#ok', m).onclick = () => ocupado($('#ok', m), async () => { if (await chama('usuario_salvar', { id: u.id || '', nome: $('#n', m).value, login: $('#l', m).value.trim().toLowerCase(), papel: $('#p', m).value,
+      senha: $('#s', m).value, ativo: $('#at', m) ? $('#at', m).checked : true }, 'Salvo')) { m.fechar(); telaAcessos(); } }); };
+  $$('[data-u]').forEach(r => r.onclick = () => edita(j.usuarios.find(u => u.id == r.dataset.u))); $('#nv').onclick = () => edita({});
+}
+
+// ── CONFIG ──
+async function telaConfig() {
+  marcaAba('config', 'Meu pet shop');
+  await recarrega();
+  const c = EU.conta;
+  $('#tela').innerHTML = `<div class="card aparece" style="max-width:720px"><div class="linha" style="align-items:flex-end"><div class="cr"><label>Nome</label><input id="nome" value="${esc(c.nome)}"></div><div><label>Cor</label><input type="color" id="cor" value="${esc(c.cor)}"></div></div>
+    <div class="g2"><div><label>Cidade</label><input id="cidade" value="${esc(c.cidade)}"></div><div><label>WhatsApp</label><input id="whatsapp" value="${esc(c.whatsapp)}"></div></div>
+    <div class="g2"><div><label>Nome do mascote</label><input id="mascote_nome" maxlength="30" value="${esc(c.mascote_nome)}"></div><div><label>Emoji do mascote</label><input id="mascote_emoji" maxlength="8" value="${esc(c.mascote_emoji)}"></div></div>
+    <label>Mensagem na TV</label><input id="mensagem_tv" maxlength="120" value="${esc(c.mensagem_tv)}">
+    <label>Visual da tela</label><select id="tema"><option value="dia">☀️ Dia (claro)</option><option value="noite">🌙 Noite (escuro)</option></select>
+    <div class="linha" style="margin-top:16px;justify-content:flex-end"><button class="btn pri gr" id="sv">Salvar</button></div></div>`;
+  $('#tema').value = c.tema;
+  $('#sv').onclick = () => ocupado($('#sv'), async () => { const v = id => $('#' + id).value;
+    if (await chama('config_salvar', { nome: v('nome'), cor: v('cor'), cidade: v('cidade'), whatsapp: v('whatsapp'), mascote_nome: v('mascote_nome'), mascote_emoji: v('mascote_emoji'), mensagem_tv: v('mensagem_tv'), tema: v('tema') }, 'Salvo!')) {
+      await recarrega(); document.documentElement.style.setProperty('--pri', EU.conta.cor); } });
+}
+
+// ── TV ──
+function telaTV() {
+  marcaAba('tv', 'Tela da TV');
+  const l = linkTV(), qr = 'https://api.qrserver.com/v1/create-qr-code/?size=240x240&margin=10&data=' + encodeURIComponent(l);
+  $('#tela').innerHTML = `<div class="g2 aparece"><div class="card"><h3>📺 Link da tela ao vivo</h3><div class="sub">Abra numa TV, tablet ou computador da recepção. Não mostra nome do tutor nem preços.</div>
+      <div class="nota" style="word-break:break-all;margin:10px 0">${esc(l)}</div>
+      <div class="linha"><a class="btn pri" target="_blank" href="${esc(l)}">${ic('olho')} Abrir</a><button class="btn" onclick="copiar(linkTV(),'Link copiado!')">${ic('copiar')} Copiar</button>
+      ${dono() ? '<button class="btn er fant" id="nv">Trocar o link</button>' : ''}</div>
+      <p class="mu pq" style="margin-top:12px">Dica: na TV, toque no botão ⛶ no canto para tela cheia. O tutor recebe um link próprio na hora da entrada, que destaca o pet dele.</p></div>
+    <div class="card" style="text-align:center"><h3 style="justify-content:center">QR code</h3><img src="${qr}" alt="QR" style="width:200px;height:200px;border-radius:14px;background:#fff;margin:8px auto;display:block"></div></div>`;
+  if ($('#nv')) $('#nv').onclick = async () => { if (!await confirma('Trocar o link? O link antigo para de funcionar.', 'Trocar')) return; if (await chama('nova_tv', {}, 'Link novo criado')) { await recarrega(); telaTV(); } };
+}
+iniciar();
+</script></body></html>

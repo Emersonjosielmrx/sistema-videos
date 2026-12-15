@@ -95,3 +95,7 @@ Instagram MS: Reel 08:40, 11:40, 14:40, 17:40, 20:40 (`MSEnergy_PostarInsta`) e 
 - 15/12 08:50 gera_auto.py mudanca 5 (bak .bak-20261215-diagtexto): SO diagnostico - ao dar 'o texto nao entrou na caixa' grava print + foco/caixas em D:\veo\beta\logs\texto_falhou\ (ultimos 6). Nao muda o fluxo.
 
 - 15/12 09:45 gera_auto.py mudanca 6 (bak .bak-20261215-voltarseta): causa vista no print texto_falhou - painel 'Configuracoes do agente' ficava aberto e o pedido ia pro campo do nome do projeto. Agora sai do painel so pela seta arrow_back ate a caixa aparecer; log 'painel novo: caixa do pedido visivel/AINDA ESCONDIDA'.
+
+- 15/12 12:20 mudanca 6 TEVE EFEITO (fica): desde 10:54 nenhum 'texto nao entrou'; o pedido agora e enviado (botao Iniciar geracao). Novo bloqueio: o Flow responde 'Algo deu errado' 3x -> 'nada comecou a gerar em 8 min' (4 workers inovaremanhwaverseesp no hp). O log 'AINDA ESCONDIDA' e falso alarme (checagem de visibilidade imprecisa). Foto ainda nao anexa (gera por texto).
+
+- 15/12 13:10 gera_auto.py mudanca 7 (bak .bak-20261215-diagnada): SO diagnostico - no 'nada comecou a gerar em 8 min' grava print + fim do texto da pagina em D:\veo\beta\logs\nada_comecou\ (ultimos 6). Mudanca 6 fica (pedido ja e enviado).
