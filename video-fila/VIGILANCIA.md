@@ -1,29 +1,34 @@
-# Vigilância 24 h — 2026-12-15T07:51:27
+# Vigilância 24 h — 2026-12-15T11:51:05
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (19)
+## Alarmes desta volta (24)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
 - tarefa GloboSolar_Reel terminou com erro 267014
-- tarefa GloboSolar_Carrossel terminou com erro 267014
-- Carrossel Advance Solar: sem sucesso há 262 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 177 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 260 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 135 h (limite 30 h)
-- Longos no YouTube: sem sucesso há 347 h (limite 36 h)
+- tiktok: mesmo erro 22x em 6 h
+- tiktok: mesmo erro 14x em 6 h
+- tiktok: mesmo erro 12x em 6 h
+- facebook: mesmo erro 6x em 6 h
+- facebook: mesmo erro 6x em 6 h
+- Carrossel Advance Solar: sem sucesso há 266 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 181 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 264 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 139 h (limite 30 h)
+- Longos no YouTube: sem sucesso há 351 h (limite 36 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal imovelemfoco com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
+- celulares: nenhum post OK há 3 h+ (3 ok de 7 hoje, 84 na fila)
 - celulares: 3 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 15 06:10)
 - [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 15 06:20)
-- [ronda] TAREFAS COM ERRO: GloboSolar_Carrossel (0x41306, 14 23:20)
-- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 14 21:20)
+- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 15 09:20)
 - [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 15 01:30)
+- [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: GoogleUpdaterTaskSystem159.0.8140.0{F7890B82-EACE-43C7-9B14-62D8EFDA7345}
 - [ronda] hp: !! servicos falhos: systemd-coredump@0-379137-0.service
 
-## Casos abertos (122)
+## Casos abertos (124)
 - [revisar] [ronda] TAREFAS COM ERRO: ShortsNoASUSX (0x1, 30 18:16) (gemini-4-argon)
 - [revisar] celulares: 6 vídeos esperando conferência da troca da @ (gemini/gemini-4-hydrogen)
 - [consertar] Longos no YouTube: sem sucesso há 36 h (limite 36 h) (gemini-4-argon)
@@ -146,6 +151,8 @@
 - [consertar] facebook: mesmo erro 6x em 6 h (-)
 - [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): FishLoginAvulso (-)
 - [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): RelatorioAvulso (-)
+- [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): GoogleUpdaterTaskSystem160.0.8193.0{D3FD4F12-8D91-4347-B794-04AC6CD2FFF5} (-)
+- [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: GoogleUpdaterTaskSystem159.0.8140.0{F7890B82-EACE-43C7-9B14-62D8EFDA7345} (-)
 
 ## Últimos fechados
 - [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: FishLoginAvulso — - / -

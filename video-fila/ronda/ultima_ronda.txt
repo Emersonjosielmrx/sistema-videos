@@ -1,16 +1,16 @@
-RONDA AUTOMATICA 15/12 07:20 (PC1)
+RONDA AUTOMATICA 15/12 11:20 (PC1)
 ########## PC1
-RONDA PC1 15/12 07:20
-[MAQUINA] D livre 17,2 GB | C livre 9,3 GB | RAM livre 8,7 GB | commit 18,6 GB | CPU 17%
+RONDA PC1 15/12 11:20
+[MAQUINA] D livre 15,2 GB | C livre 9 GB | RAM livre 9,5 GB | commit 18 GB | CPU 37%
 [POSTAGEM] ligada
 [TAREFAS COM ERRO] 7
   - BuscarFontesCampeas (0x1, 15 06:10)
   - DecisorAB (0x1, 15 06:20)
-  - GloboSolar_Carrossel (0x41306, 14 23:20)
-  - GloboSolar_Reel (0x41306, 14 21:20)
-  - MSEnergy_VigiaClientes (0x1, 15 07:15)
+  - GloboSolar_Reel (0x41306, 15 09:20)
+  - MSEnergy_VigiaClientes (0x1, 15 11:15)
+  - Produto_Videos (0x41306, 15 04:41)
   - ReacoesColheita (0x1, 15 01:30)
-  - SincronizarPoolKaggle (0x1, 15 07:10)
+  - SincronizarPoolKaggle (0x1, 15 11:10)
 [LACOS] todos vivos
 [PONTES KAGGLE/COLAB] 69 portas abertas
 [CELULARES adb] 2 conectados (esperado 5: A2 G20 A3 S20 S20U): 100.117.134.73:5555 100.75.139.24:5555
@@ -19,32 +19,43 @@ RONDA PC1 15/12 07:20
   - tarefa AdvanceSolar_Carrossel DESLIGADA
   - tarefa GloboSolar_Reel terminou com erro 267014
   - tarefa GloboSolar_Carrossel terminou com erro 267014
-  - Carrossel Advance Solar: sem sucesso há 261 h (limite 30 h)
-  - Carrossel Globo Solar: sem sucesso há 176 h (limite 30 h)
-  - Reel Advance Solar: sem sucesso há 259 h (limite 30 h)
-  - Reel Globo Solar: sem sucesso há 134 h (limite 30 h)
-  - Longos no YouTube: sem sucesso há 346 h (limite 36 h)
+  - tiktok: mesmo erro 22x em 6 h
+  - tiktok: mesmo erro 14x em 6 h
+  - tiktok: mesmo erro 13x em 6 h
+  - facebook: mesmo erro 6x em 6 h
+  - facebook: mesmo erro 6x em 6 h
+  - Carrossel Advance Solar: sem sucesso há 265 h (limite 30 h)
+  - Carrossel Globo Solar: sem sucesso há 180 h (limite 30 h)
+  - Reel Advance Solar: sem sucesso há 263 h (limite 30 h)
+  - Reel Globo Solar: sem sucesso há 138 h (limite 30 h)
+  - Longos no YouTube: sem sucesso há 350 h (limite 36 h)
   - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
   - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
   - canal imovelemfoco com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
+  - celulares: nenhum post OK há 3 h+ (3 ok de 7 hoje, 84 na fila)
   - celulares: 3 celulares fora do adb
   - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 15 06:10)
+  - [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 15 06:20)
   - [ronda] TAREFAS COM ERRO: GloboSolar_Carrossel (0x41306, 14 23:20)
-  - [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 14 21:20)
+  - [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 15 09:20)
   - [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 15 01:30)
+  - [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): GoogleUpdaterTaskSystem160.0.8193.0{D3FD4F12-8D91-4347-B794-04AC6CD2FFF5}
+  - [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: RelatorioAvulso
   - [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
   - [ronda] hp: !! servicos falhos: systemd-coredump@0-379137-0.service
-[RELATORIOS VELHOS] Diario supervisor (15 h), Estado fila Facebook (11 h)
-[ANUNCIOS REMOTION] ultimo: advance_novoestrela_20261215_070115 (0,3 h atras)
-[LOGS COM TRACEBACK no fim do log (mexidos na ultima hora)] produto_videos.log (3), vigia_clientes.log (6)
+[RELATORIOS] todos frescos
+[ANUNCIOS REMOTION] ultimo: vpsblindada_ia_20261215_110047 (0,3 h atras)
+[LOGS COM TRACEBACK no fim do log (mexidos na ultima hora)] fb_criar_emersonjosiel02.log (1), produto_videos.log (2), vigia_clientes.log (6)
 [FACEBOOK] pontes: 18558 ok, 18569 ok / travas de PID morto: 0 / bloqueios 368 em 2h: 0
 [CELULARES] posts PRONTO hoje: 3 / ultimo: 15/12 01:44:27 20261218_1500_S20_el2043: PRONTO 
-[SUPERVISOR] Shorts parceiro AGENDADO hoje: 89 / TikTok OK hoje: 124
-[INSTAGRAM] OK hoje: 0 / falhas de link publico (uguu/litterbox): 0 / ultimo OK: nenhum
+  !! nenhum post de celular ha mais de 4 h
+[SUPERVISOR] Shorts parceiro AGENDADO hoje: 185 / TikTok OK hoje: 159
+[INSTAGRAM] OK hoje: 4 / falhas de link publico (uguu/litterbox): 0 / ultimo OK: 11:17
 [TAREFAS ATRASADAS] nenhuma
-[INVENTARIO] 286 tarefas / novas: 0 / sumiram: 0
+  !! TAREFA SUMIU do PC1: GoogleUpdaterTaskSystem159.0.8140.0{F7890B82-EACE-43C7-9B14-62D8EFDA7345}
+[INVENTARIO] 286 tarefas / novas: 0 / sumiram: 1
 [HANDOFFS 24h no PC1] 
-[VIEWS 24h x 24h antes] 42 canais medidos | coleta de 1 h atras | subiram: Manhwa Noturno 1103->2945, ManhwaReact 437->1833, Bicho Noturno 1173->2900
+[VIEWS 24h x 24h antes] 42 canais medidos | coleta de 1 h atras | subiram: Manhwa Noturno 1103->2945, Bicho Noturno 1173->2900, ManhwaReact 437->1833
   !! VIEWS DESABARARAM: Game Noturno 1025->86 (ganho do dia anterior -> ultimas 24 h)
 [KAGGLE] GPUs curto 0/46 | longo 0/11 | reserva na meta 3/22 | balanco de 0.2 h atras | canais sem estoque: 5
   !! NENHUMA GPU do Kaggle rodando
@@ -75,9 +86,9 @@ RONDA PC1 15/12 07:20
   !! AVISO catalogo: TAREFA SEM DONO no catalogo (desligada): RefazHibrido_03dez
   !! AVISO catalogo: TAREFA SEM DONO no catalogo (ligada): RefazerVel80_27_29
   !! AVISO catalogo: TAREFA SEM DONO no catalogo (ligada): RepostarP29_Itau
-[PRODUCAO DE VIDEO] (do catalogo) ok: parceiro 2h, anuncios 5h, empresas 3h, produtos 2h, ia-midia 1h, manhwa-react 11h, celulares 3h
-[UNIFICACAO] 7 dia(s) de uso real, 125946 processos | vivos reais 1260 | mortos candidatos 2217 | python: PRONTA para trocar 1, falta no principal 1, ja no principal 96, sem uso registrado ainda 76, so manual 4
-[O QUE ESTA SEGURADO] PROJETO 1, CANAL 18 (python D:\sistema\catalogo\motivos.py)
+[PRODUCAO DE VIDEO] (do catalogo) ok: parceiro 11h, anuncios 9h, empresas 7h, produtos 2h, ia-midia 1h, manhwa-react 15h, celulares 7h
+[UNIFICACAO] 7 dia(s) de uso real, 129066 processos | vivos reais 1286 | mortos candidatos 2217 | python: PRONTA para trocar 1, falta no principal 1, ja no principal 96, sem uso registrado ainda 76, so manual 4
+[O QUE ESTA SEGURADO] PROJETO 1, CANAL 19 (python D:\sistema\catalogo\motivos.py)
 [MAQUINAS] 23 na lista unica | ssh config desta maquina: 22 conferidas | diferentes: 0
 [COMUM] 73 arquivos compartilhados, 171 caminhos ligados | vinculos quebrados: 4
   !! copia virou arquivo solto (alguem editou so ela): d:\sistema\0-base-compartilhada\recapd-ambientes\producao\colab\kaggle_trabalhador.py
@@ -85,37 +96,37 @@ RONDA PC1 15/12 07:20
   !! copia virou arquivo solto (alguem editou so ela): D:\recapd-ambientes\producao\colab\kaggle_trabalhador.py
   !! copia virou arquivo solto (alguem editou so ela): D:\sistema\1-VIDEO\1-producao\longos\recap_central_casa\kaggle_trabalhador.py
 ########## NOTEBOOKS
-[asusx] disco 27% | carga 0.65 | ram livre 10262 MB | ligado desde 2026-12-10 10:28:00
-  temperatura max 46 C
-[hp] disco 39% | carga 0.12 | ram livre 6042 MB | ligado desde 2026-12-10 10:28:51
+[asusx] disco 27% | carga 0.00 | ram livre 10281 MB | ligado desde 2026-12-10 10:28:00
+  temperatura max 42 C
+[hp] disco 39% | carga 0.01 | ram livre 5917 MB | ligado desde 2026-12-10 10:28:51
   !! servicos falhos: systemd-coredump@0-379137-0.service 
-  temperatura max 53 C
-[sti] disco 84% | carga 0.21 | ram livre 6410 MB | ligado desde 2026-12-09 19:02:38
-  temperatura max 50 C
-[x200ma] disco 18% | carga 0.67 | ram livre 545 MB | ligado desde 2026-11-25 20:10:41
-  temperatura max 50 C
-[itau] disco 33% | carga 2.33 | ram livre 9839 MB | ligado desde 2026-12-09 19:03:00
-  temperatura max 70 C
-[asus] disco 9% | carga 0.02 | ram livre 966 MB | ligado desde 2026-11-27 12:12:25
-  temperatura max 75 C
+  temperatura max 49 C
+[sti] disco 84% | carga 0.07 | ram livre 5741 MB | ligado desde 2026-12-09 19:02:38
+  temperatura max 47 C
+[x200ma] disco 18% | carga 0.13 | ram livre 560 MB | ligado desde 2026-11-25 20:10:41
+  temperatura max 48 C
+[itau] disco 33% | carga 0.00 | ram livre 10589 MB | ligado desde 2026-12-09 19:03:00
+  temperatura max 52 C
+[asus] disco 9% | carga 0.10 | ram livre 684 MB | ligado desde 2026-11-27 12:12:25
+  temperatura max 73 C
 ########## VPS
 [hermes-prod] !! NAO RESPONDE
-[hermes-staging] disco 36% | ram livre 16518 MB
-  !! container parou recente: evo3_evolution.1.y7mrydphwet7nz6juz4pqash6 Exited (137) About an hour ago
-  !! container parou recente: evo3_evolution.1.j9yo0nhql1r3216eremoxfh3x Exited (137) 7 hours ago
-  !! container parou recente: evo3_evolution.1.ya9d1qycrkrntwme3dpu8dhdu Exited (137) 13 hours ago
-  !! container parou recente: evo3_evolution.1.2pzb71avew4614wpw5i1st6a8 Exited (137) 19 hours ago
-[hermes-bloqueio] disco 93% | ram livre 6040 MB
+[hermes-staging] disco 36% | ram livre 16515 MB
+  !! container parou recente: evo3_evolution.1.y7mrydphwet7nz6juz4pqash6 Exited (137) 5 hours ago
+  !! container parou recente: evo3_evolution.1.j9yo0nhql1r3216eremoxfh3x Exited (137) 11 hours ago
+  !! container parou recente: evo3_evolution.1.ya9d1qycrkrntwme3dpu8dhdu Exited (137) 17 hours ago
+  !! container parou recente: evo3_evolution.1.2pzb71avew4614wpw5i1st6a8 Exited (137) 23 hours ago
+[hermes-bloqueio] disco 93% | ram livre 6033 MB
   !! servico falho: systemd-networkd-wait-online.service
-  !! container parou recente: n8n_worker2_n8n_worker2.1.mn5hp8ywsdhw6hyjjv2hbyumz Exited (134) 5 hours ago
-  !! container parou recente: n8n_worker2_n8n_worker2.1.e1i5v8qobftw9bpw7cefr2vx1 Exited (134) 29 hours ago
+  !! container parou recente: n8n_worker2_n8n_worker2.1.mn5hp8ywsdhw6hyjjv2hbyumz Exited (134) 9 hours ago
+  !! container parou recente: n8n_worker2_n8n_worker2.1.e1i5v8qobftw9bpw7cefr2vx1 Exited (134) 33 hours ago
   !! VPS hermes-bloqueio DISCO ACIMA DE 85% (93%)
 ########## CELULARES
-[s20] ok | bateria 100% FULL | 35.9 C
-[s20ultra] ok | bateria 100% FULL | 32.6 C
-[a2] ok | bateria 100% FULL | 34.3 C
-[a3] ok | bateria 61% DISCHARGING | 27.0 C
-[g20] ok | bateria 38% CHARGING | 31.3 C
+[s20] ok | bateria 100% FULL | 34.9 C
+[s20ultra] ok | bateria 100% FULL | 30.6 C
+[a2] ok | bateria 100% FULL | 32.4 C
+[a3] ok | bateria 72% CHARGING | 33.0 C
+[g20] ok | bateria 36% CHARGING | 30.1 C
 ########## OMARCHY (creditos das IAs, vigias, chats - gravado pela Omarchy)
 [IA 1min] 1min 17/19 (atualizado ha 2 min)
 [IA Antigravity] Opus 5.5 2/4 (atualizado ha 68 min)
@@ -178,4 +189,4 @@ RONDA PC1 15/12 07:20
    dona: oi
    chat: Oi! Como posso ajudar?
 (omarchy.txt gravado 28/11 13:47)
-  !! parte da Omarchy velha ha 24096 min (Omarchy desligada ou timer ronda-omarchy parado)
+  !! parte da Omarchy velha ha 24337 min (Omarchy desligada ou timer ronda-omarchy parado)

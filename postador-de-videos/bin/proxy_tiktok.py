@@ -32,7 +32,7 @@ UPSTREAM = ("p.webshare.io", 80)
 PORTA_PAC = 18200
 IPS = range(1, 11)  # 12/11: são 10 IPs fixos — o "-10" responde 200 (64.137.96.74) com login que tem banda; o 403 de
 # 19/10 era login SEM banda. "-11" = 407 (não existe). Ver docs\TIKTOK_IPS_COMPARTILHADOS.md
-RESERVA_GROQ = 25
+RESERVA_GROQ = 14  # 15/12 chefe: 25->14; 11 linhas 88-98 tinham banda e o TikTok estava com 87/87 em 402 (groq_api usa a lista toda e pula sem banda). Voltar: .bak_15dez_reserva
 DOMINIOS = r"tiktok|ttwstatic|byte|muscdn|snssdk|ttlivecdn|ttdns|tiktokv"
 DOMINIOS_IG = r"instagram|cdninstagram|facebook|fbcdn|fbsbx|meta\.com"
 FLAGS_EXTRA = ["--force-webrtc-ip-handling-policy=disable_non_proxied_udp"]  # WebRTC não mostra o IP de casa

@@ -91,3 +91,7 @@ Instagram MS: Reel 08:40, 11:40, 14:40, 17:40, 20:40 (`MSEnergy_PostarInsta`) e 
 - 14/12 20:30 gera_auto.py mudanca 4 (bak .bak-20261214-fecharpainel): _modo_veo_painel_novo fecha o painel (arrow_back + reclicar botao do agente) ate a caixa do pedido aparecer.
 
 - 14/12 21:40 mudanca 4 DESFEITA pelo .bak (6 workers: caixa AINDA ESCONDIDA). 2 tentativas sem efeito no 'texto nao entrou' -> parado, precisa olhar a tela do Flow ao vivo.
+
+- 15/12 08:50 gera_auto.py mudanca 5 (bak .bak-20261215-diagtexto): SO diagnostico - ao dar 'o texto nao entrou na caixa' grava print + foco/caixas em D:\veo\beta\logs\texto_falhou\ (ultimos 6). Nao muda o fluxo.
+
+- 15/12 09:45 gera_auto.py mudanca 6 (bak .bak-20261215-voltarseta): causa vista no print texto_falhou - painel 'Configuracoes do agente' ficava aberto e o pedido ia pro campo do nome do projeto. Agora sai do painel so pela seta arrow_back ate a caixa aparecer; log 'painel novo: caixa do pedido visivel/AINDA ESCONDIDA'.

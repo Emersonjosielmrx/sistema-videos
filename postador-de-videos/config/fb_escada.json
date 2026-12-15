@@ -1,8 +1,8 @@
 {
  "anime_noturno": {
-  "degrau": 3,
+  "degrau": 4,
   "segurar_ate": "2026-11-27T12:08:05",
-  "mudou_em": "2026-12-08T08:30:34",
+  "mudou_em": "2026-12-15T08:35:19",
   "historico": [
    {
     "quando": "2026-11-25T08:30:30",
@@ -26,6 +26,11 @@
    },
    {
     "quando": "2026-12-08T08:30:34",
+    "delta": 1,
+    "motivo": "encheu o teto, sem bloqueio"
+   },
+   {
+    "quando": "2026-12-15T08:35:19",
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
@@ -146,8 +151,8 @@
   ]
  },
  "bicho_noturno": {
-  "degrau": 3,
-  "mudou_em": "2026-12-04T08:30:49",
+  "degrau": 4,
+  "mudou_em": "2026-12-15T08:35:19",
   "historico": [
    {
     "quando": "2026-11-27T08:30:56",
@@ -161,6 +166,11 @@
    },
    {
     "quando": "2026-12-04T08:30:49",
+    "delta": 1,
+    "motivo": "encheu o teto, sem bloqueio"
+   },
+   {
+    "quando": "2026-12-15T08:35:19",
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
@@ -296,8 +306,8 @@
  },
  "inovare_manhwa_br": {
   "bonus_dia": "2026-11-24",
-  "degrau": 2,
-  "mudou_em": "2026-12-08T08:30:34",
+  "degrau": 3,
+  "mudou_em": "2026-12-15T08:35:19",
   "segurar_ate": "2026-11-27T12:08:05",
   "historico": [
    {
@@ -317,6 +327,11 @@
    },
    {
     "quando": "2026-12-08T08:30:34",
+    "delta": 1,
+    "motivo": "encheu o teto, sem bloqueio"
+   },
+   {
+    "quando": "2026-12-15T08:35:19",
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }

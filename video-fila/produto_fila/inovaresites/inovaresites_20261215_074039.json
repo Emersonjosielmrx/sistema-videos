@@ -1,0 +1,154 @@
+{
+ "conta": "inovaresites",
+ "produto": "landing_page",
+ "marca": "Inovare Sites",
+ "titulo": "Só o Instagram basta para vender o seu produto?",
+ "legenda": "O Instagram desperta o interesse, mas o feed nem sempre basta para fechar negócio.\nCom uma landing page pronta e vídeo de demonstração, você apresenta seu produto com clareza e transforma visitas em clientes.\nVeja como funciona no link no perfil. 👇\n\n👉 Chame no direct • link no perfil",
+ "roteiro": {
+  "gancho_tela": "Só o Instagram basta para vender?",
+  "pergunta_cliente": "Só o meu perfil no Instagram já não basta para vender?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Eu apostava só no Instagram, mas o público olhava o feed e saía sem decidir pela compra.",
+    "visual": "imagem",
+    "prompt_en": "standing in a tidy, well lit modern Brazilian office with clean shelves in the background, no people in focus",
+    "cenario_en": "standing in a tidy, well lit modern Brazilian office with clean shelves in the background",
+    "real_tema": "Dono de negócio explicando a limitação de depender apenas do Instagram",
+    "destaques": [
+     "apostava só no Instagram",
+     "saía sem decidir"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261215_074343_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "O perfil atrai, mas a landing page pronta com vídeo demo apresenta seu produto e fecha a venda.",
+    "visual": "veo",
+    "prompt_en": "a small Brazilian business owner seen from the side in a tidy, well lit office working at a clean desk, warm commercial lighting, cinematic, no text or readable screens",
+    "cenario_en": "",
+    "real_tema": "Landing page pronta e vídeo demo complementando o Instagram",
+    "destaques": [
+     "landing page pronta",
+     "fecha a venda"
+    ],
+    "conversa": [
+     {
+      "de": "cliente",
+      "texto": "Vi seu perfil no Instagram, mas queria entender melhor o produto."
+     },
+     {
+      "de": "empresa",
+      "texto": "Nossa página de vendas pronta tem o vídeo de demonstração completo."
+     },
+     {
+      "de": "cliente",
+      "texto": "Acabei de assistir ao vídeo, ficou bem claro como funciona."
+     },
+     {
+      "de": "empresa",
+      "texto": "Ótimo! Posso seguir com o seu pedido por aqui mesmo."
+     }
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Hoje o Instagram traz o interessado e a minha página de vendas transforma essa visita em cliente.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "standing in a tidy, well lit modern Brazilian office with a clean wooden desk",
+    "real_tema": "Resultado de unir Instagram com página de vendas pronta",
+    "destaques": [
+     "página de vendas",
+     "transforma essa visita"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261215_074343_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261215_074343_1.png"
+   }
+  ],
+  "legenda": "O Instagram desperta o interesse, mas o feed nem sempre basta para fechar negócio.\nCom uma landing page pronta e vídeo de demonstração, você apresenta seu produto com clareza e transforma visitas em clientes.\nVeja como funciona no link no perfil. 👇",
+  "titulo": "Só o Instagram basta para vender o seu produto?",
+  "modelo_roteiro": "gemini-4-argon",
+  "pauta_id": "ja_tenho_redes_sociais",
+  "pauta_tipo": "objecao",
+  "tempo_roteiro_s": 183,
+  "tentativas_roteiro": 1
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "fatos_desconhecidos",
+ "efeito_transicao": "fogo",
+ "trilha": "Beyond - Patrick Patrikios.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\inovaresites_20261215_074039\\dono_3.mp4",
+ "duracao_s": 29.19,
+ "trava_final": {
+  "ok": true,
+  "motivos": [],
+  "obs": "versão do editor (nota dos verificadores)"
+ },
+ "formato": "explicativo+veo+editor",
+ "gerado_em": "2026-12-15T08:33:13",
+ "variante": "quatro_veo",
+ "cenas_dono_feitas": [
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [
+  2
+ ],
+ "veo_extra_feitos": [
+  "cartao"
+ ],
+ "veo_total": 3,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.2,
+   "fala": "Só o meu perfil no Instagram já não basta para vender?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.2,
+   "fim": 10.72,
+   "fala": "Eu apostava só no Instagram, mas o público olhava o feed e saía sem decidir pela compra.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 2,
+   "ini": 10.72,
+   "fim": 17.41,
+   "fala": "O perfil atrai, mas a landing page pronta com vídeo demo apresenta seu produto e fecha a venda.",
+   "tipo": "veo"
+  },
+  {
+   "n": 3,
+   "ini": 17.41,
+   "fim": 25.25,
+   "fala": "Hoje o Instagram traz o interessado e a minha página de vendas transforma essa visita em cliente.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 25.25,
+   "fim": 29.19,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ],
+ "lapidar": {
+  "nota": 9.0,
+  "notas": {
+   "legibilidade": 10.0,
+   "movimento": 9.0,
+   "roteiro_marca": 10.0,
+   "diretor": 7.0
+  },
+  "graves": 1,
+  "reprovar": false,
+  "motivo": ""
+ },
+ "editor": true
+}

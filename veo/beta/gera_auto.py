@@ -248,11 +248,19 @@ def _modo_veo_painel_novo(page, ratio, modelo, log=print):
                 log(f"[veo] AVISO: painel novo - nao cliquei '{rotulo}' ({type(e).__name__})")
         page.wait_for_timeout(800)
         log(f"[veo] padroes de video (painel novo): modelo '{escolhido}', {ratio}, x1")
-        try:
-            page.get_by_role("button", name=re.compile(r"Voltar|Back")).first.click(timeout=3000)
-        except Exception:  # noqa: BLE001
-            pass
-        page.keyboard.press("Escape")
+        # 15/12/2026 (print texto_falhou 09:29): o painel 'Configuracoes do agente' ficava aberto no lugar do chat, a
+        # caixa 'O que voce quer criar?' sumia e o pedido ia pro campo do NOME do projeto. Sai so pela seta (arrow_back)
+        # do painel, de 1 em 1 nivel, ate a caixa aparecer. (A mudanca 4 reclicava o botao do agente e reabria o painel.)
+        _vis = "() => [...document.querySelectorAll('[data-slate-editor], textarea')].some(e => e.offsetParent)"
+        for _ in range(4):
+            if page.evaluate(_vis):
+                break
+            clicou = page.evaluate("""() => { const b = [...document.querySelectorAll('button')].filter(e => e.offsetParent
+                && /^\\s*arrow_back\\s*$/.test(e.innerText || '')).pop(); if (b) { b.click(); return true } return false }""")
+            page.wait_for_timeout(1200)
+            if not clicou:
+                break
+        log(f"[veo] painel novo: caixa do pedido {'visivel' if page.evaluate(_vis) else 'AINDA ESCONDIDA'}")
         return bool(escolhido and "Veo" in escolhido)
     except Exception as e:  # noqa: BLE001
         log(f"[veo] AVISO: painel novo falhou ({type(e).__name__}: {str(e)[:80]}) - tento o caminho antigo")
@@ -1334,6 +1342,26 @@ def _gerar_impl(prompt, out_path, image, aspect, modelo, duration, log, porta=No
                     if " ".join(final.split())[:40] in " ".join(_texto_caixa(page).split()):
                         break
                 else:
+                    # 15/12/2026 (aba maximo de videos): so diagnostico - print + qual caixa/foco no momento da falha
+                    # (Flow sem clipe desde 10/12; 2 consertos sem efeito, falta ver a tela). Nao clica nem gasta.
+                    try:
+                        import time as _t
+                        pasta = os.path.join(os.path.dirname(os.path.abspath(__file__)), "logs", "texto_falhou")
+                        os.makedirs(pasta, exist_ok=True)
+                        base = os.path.join(pasta, _t.strftime("%Y%m%d_%H%M%S"))
+                        page.screenshot(path=base + ".png")
+                        info = page.evaluate("""() => { const a = document.activeElement;
+                            const d = e => e ? (e.tagName + ' ' + (e.getAttribute('aria-label')||'') + ' ' +
+                                (e.getAttribute('placeholder')||'') + ' [' + (e.innerText||e.value||'').slice(0,80) + ']') : 'null';
+                            const cx = [...document.querySelectorAll('[data-slate-editor], textarea, [contenteditable=true]')]
+                                .map(e => d(e) + ' visivel=' + !!e.offsetParent);
+                            return 'foco: ' + d(a) + '\\ncaixas: ' + cx.join(' || ') }""")
+                        with open(base + ".txt", "w", encoding="utf-8") as f:
+                            f.write(page.url + "\n" + f"bsel={bsel}\n" + info + "\ntexto_caixa=" + _texto_caixa(page)[:200])
+                        for velho_arq in sorted(os.listdir(pasta))[:-6]:
+                            os.remove(os.path.join(pasta, velho_arq))
+                    except Exception:  # noqa: BLE001
+                        pass
                     raise RuntimeError("o texto nao entrou na caixa do pedido")
                 # botao 'Iniciar geracao': icone arrow_forward EXATO ('Mostrar raciocinio' tem arrow_forward_ios)
                 enviar = page.locator("button").filter(has_text=re.compile(r"^\s*arrow_forward\s*$")).last
