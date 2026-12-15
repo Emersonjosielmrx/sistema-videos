@@ -1,6 +1,6 @@
 # Aprendizado com os parceiros — PARA IMPLEMENTAR (refeito a cada rodada; não editar à mão)
 
-Atualizado 14/12/2026 23:16. Gerado por D:\video-fila\aprendizado.py.
+Atualizado 15/12/2026 00:37. Gerado por D:\video-fila\aprendizado.py.
 
 OBRIGATÓRIO (dona 01/11): ninguém implanta isto sozinho — o chat que for melhorar vídeo analisa estes itens
 ANTES de editar e marca cada um. Passo a passo: D:\video-fila\aprendizado\LEIA_ANTES_DE_MELHORAR.md
@@ -14,7 +14,7 @@ com backup) ou descartar com motivo. Depois:
 Candidato = o dono não respondeu em 24 h e a nota era >= 7: é sugestão, não ordem. Cuidado com o que já existe
 na produção, com humor/visual que derruba monetização e com marca do parceiro (não copiar marca).
 
-## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (1)
+## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (2)
 
 ### 1. [visual] interface de monitoramento com gráficos de batimento cardíaco/sinais vitais em estilo cibernético
 - visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
@@ -22,6 +22,13 @@ na produção, com humor/visual que derruba monetização e com marca do parceir
 - por que é novo: Não utilizamos overlays de monitoramento de sinais vitais/alarmes médicos estilo sci-fi em momentos de tensão nos vídeos atuais.
 - exemplos: https://www.youtube.com/watch?v=MJUfTSGKmuo seg 2133.1 (trecho 98616915.mp4)
 - ids: 98616915
+
+### 2. [visual] Quadro de recorde de tempo estilo RPG ("轉職排行榜 - 轉職最快記錄 3h") com moldura dourada ornamentada.
+- visto em 1 vídeo(s) · nota máx. 9 · modelos: gemini
+- como aplicar: Criar um asset de moldura dourada em estilo RPG para destacar recordes de tempo ou rankings em vídeos de top/curiosidades.
+- por que é novo: Ainda não utilizamos molduras e painéis gráficos inspirados em UI de RPG de alta qualidade para destacar estatísticas de tempo ou recordes.
+- exemplos: https://www.youtube.com/watch?v=UPh2R7TkKH0 seg 363.8 (trecho ea24b737.mp4)
+- ids: ea24b737
 
 ## B. Candidatos (sem resposta em 24 h): 520 grupo(s), os 40 mais fortes
 

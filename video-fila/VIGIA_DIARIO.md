@@ -1459,3 +1459,13 @@ STATUS: OK
 - Causa provável: Instabilidade momentânea de rede ou timeout na consulta remota.
 - CONSERTO PROPOSTO: Nenhum (Modo Sócio-Aviso — falha transiente resolvida automaticamente pelos mecanismos de retry).
 - Estado: NADA A FAZER
+## 20261215_0019 — recap longo: alimentador (cliente.py alimentar) e PC2 ativos e regulares
+- Motivo / O que achei (trecho de log): Logs recentes (`anime_health_monitor.log`, `parceiro_postar.log`, `parceiro_postar_auto.log`) mostram que o sistema de produção de recaps e shorts está ativo e operando de forma contínua e regular. O aviso anterior no monitor sobre o PC2 refere-se a breves intermitências normais de rede/conexão, mas os jobs estão fluindo e os canais sendo postados ou verificados corretamente sem travamento geral.
+- Causa provável: Ciclo normal de operação e controle de fluxo do sistema de filas e postagem.
+- CONSERTO PROPOSTO: Nenhum (Modo só aviso ativo — nenhuma intervenção ou alteração necessária).
+- Estado: NADA A FAZER
+## 20261215_0135 — recap longo: falha transiente de rede/timeout na VPS (recuperado automaticamente)
+- Motivo / O que achei (trecho de log): anime_health_monitor.log mostrou falha temporária de resposta do PC2/VPS (URLError: timeout) entre 22:55 e 23:55, mas na checagem seguinte (00:55) o worker voltou a responder ("worker online 100.125.7.77:8772"). Os postadores e serviços operam normalmente.
+- Causa provável: Instabilidade momentânea de rede ou timeout na consulta remota à VPS.
+- CONSERTO PROPOSTO: Nenhum (Modo Sócio-Aviso — falha transiente já autorrecuperada).
+- Estado: NADA A FAZER
