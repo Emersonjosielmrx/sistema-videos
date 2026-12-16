@@ -384,19 +384,20 @@
    "email": "inovarecap@gmail.com",
    "apelido": "inovarecap",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-15T23:15",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-16T01:17",
+   "erros_seguidos": 1,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 257,
-    "erros": 200,
+    "erros": 201,
     "seg_total": 12980.2
    },
    "volta_exata": false,
    "voltou_em": "2026-11-29T07:29",
-   "ultimo_erro": "passou de 580s (a VPS já desistiu)",
+   "ultimo_erro": "inovarecap: ressincronização pelo cofre falhou (conta deslogada?)",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true
+   "confirmar_volta": true,
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "emersongenc@gmail.com",
@@ -460,40 +461,39 @@
    "email": "fabiovideoseducativos@gmail.com",
    "apelido": "fabiovideoseducativos",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-15T14:03",
+   "ultimo_uso": "2026-12-16T04:11",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 215,
+    "ok": 216,
     "erros": 149,
-    "seg_total": 9488.2
+    "seg_total": 9590.5
    },
    "ultimo_erro": "resposta vazia",
    "volta_exata": true,
    "voltou_em": "2026-12-07T18:28",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true,
-   "espera_min": 14,
-   "sem_cota_ate": "2026-12-15T16:43",
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "confirmar_volta": true
   },
   {
    "email": "gameoftroneskingsroadbrasil@gmail.com",
    "apelido": "gameoftroneskingsroadbrasil",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-15T13:45",
+   "ultimo_uso": "2026-12-16T03:48",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 236,
+    "ok": 286,
     "erros": 135,
-    "seg_total": 6873.5
+    "seg_total": 9901.5
    },
    "ultimo_erro": "gameoftroneskingsroadbrasil: ressincronização pelo cofre falhou (conta deslogada?)",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "volta_exata": false,
+   "volta_exata": true,
    "voltou_em": "2026-11-30T21:13",
    "confirmar_volta": true,
+   "espera_min": 14,
+   "sem_cota_ate": "2026-12-16T07:29",
    "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {

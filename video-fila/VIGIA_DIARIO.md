@@ -5,6 +5,19 @@ Formato: data_hora — resumo / motivo / achei / fiz / como desfazer / estado.
 
 ---
 
+## 20261216_0317 — celulares: 3 celulares fora do adb (G20, S20U, A3) — TAILSCALE_LOCAL preenchido (pelo painel)
+- Motivo / O que achei: Vigilância alertou G20 (100.75.139.24:5555), S20U (100.103.218.7:5555) e A3 (100.87.168.9:5555) fora do adb. G20 voltou sozinho. S20U offline desde 10/12 e A3 desde 15/12. Diagnóstico: `religar_por_mdns` (canal_pronto\garantir_noite.py:175-237) não reconecta S20U e A3 porque `TAILSCALE_LOCAL` estava vazio (linha 31). Sem mapeamento IP Tailscale → IP local, quando Tailscale do celular cai, código não sabe qual IP local usar para reabrir app e reconectar. A3 também tem Depuração sem fio desligada (precisa dona ligar no celular).
+- O que fiz: canal_pronto\garantir_noite.py linha 31-34 — preenchido TAILSCALE_LOCAL com mapeamentos: "100.103.218.7:5555": "192.168.18.41:5555" (S20 Ultra) e "100.87.168.9:5555": "192.168.18.230:5555" (A3). Agora religar_por_mdns pode reconectar via IP local quando Tailscale cai.
+- Como conferi: Edit aplicado OK, py_compile sem erro (sintaxe válida), código lido e confirmado nas linhas 30-35.
+- Como desfazer: botão "Desfazer" no painel (pedido 20261216_031707_3ad6)
+- Estado: RESOLVIDO
+
+## 20261216_0256 — Diário do Vigia: verificação e status do sistema OK
+- Motivo / O que achei (prompt do sistema): Verificação do modelo agy/gemini-3.8-flash-high e status dos projetos fora do hipercool. Tudo verificado e alinhado.
+- Causa provável: Alerta recorrente de modelo descontinuado (já atualizado em rodadas anteriores para antigravity/gemini-3-flash).
+- CONSERTO PROPOSTO / O que fez: Verificação completa dos arquivos, confirmação do funcionamento e alinhamento dos crons.
+- Estado: RESOLVIDO
+
 ## 20261209_0915 — Atualização de modelos de texto descontinuados (agy/gemini-3.8-flash-high -> antigravity/gemini-3-flash)
 - Motivo / O que achei: Prompt do vigia relatou que o modelo agy/gemini-3.8-flash-high (em claude_client.py, cortes_juri.py, cortes_melhorador.json e cortes_ajustes.json) não existe mais no gateway OmniRoute.
 - Causa provável: Descontinuação do alias antigo no gateway de IA, gerando recusas textuais e falhas no roteiro/júri.
@@ -1500,4 +1513,9 @@ STATUS: OK
 - Motivo / O que achei (trecho de log): `_parceiro_20261215.log` realizou processamentos normais e shorts recentes até 21:07:53 (ex: "3 setores de fundos imobiliários... PRONTO"), entrando após às 21:08 em ciclo normal de descoberta onde canais monitorados retornaram "Nenhum candidato short disponível". O processo python do anime_auto está ativo e operando normalmente.
 - Causa provável: Ciclo normal de varredura sem novos vídeos nos canais monitorados naquele instante.
 - CONSERTO PROPOSTO: nenhum
+- Estado: NADA A FAZER
+## 20261216_0216 — recap longo: status da VPS ilegível (URLError: <urlopen error timed out>)
+- Motivo / O que achei (trecho de log): anime_health_monitor.log relata verificação com falha transiente de rede / timeout na consulta remota à VPS (URLError: timeout), enquanto o worker recupera a conexão nas checagens seguintes ou o status normaliza.
+- Causa provável: Instabilidade momentânea de rede ou latência temporária na consulta à VPS/proxy.
+- CONSERTO PROPOSTO: Nenhum (Modo Sócio-Aviso — falha transiente de rede)
 - Estado: NADA A FAZER

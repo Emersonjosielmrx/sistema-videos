@@ -64,7 +64,7 @@ function Cena(raiz, opc = {}) {
       if (tp === 'recep') { // porta de entrada
         const p = el('g', { transform: `translate(${x + 26 * sc},${y + sh * .62}) scale(${sc})` }, mov);
         el('rect', { x: -14, y: -70, width: 28, height: 104, rx: 6, fill: '#fde68a', stroke: '#f59e0b', 'stroke-width': 3 }, p);
-        tx(p, 0, -78, '🚪', { 'text-anchor': 'middle', 'font-size': 20 });
+        el('circle', { cx: 8, cy: -14, r: 3, fill: '#a16207' }, p);
       }
       { const v = el('g', { transform: `translate(${x + sw - 30 * sc},${y + 96 * sc}) scale(${sc})` }, mov); // vaso de planta
         [[-9, -14, -30], [0, -18, 0], [9, -14, 30]].forEach(([dx, dy, r]) => el('ellipse', { cx: dx, cy: dy, rx: 6, ry: 13, fill: '#4ade80', transform: `rotate(${r} ${dx} ${dy})` }, v));
@@ -79,7 +79,8 @@ function Cena(raiz, opc = {}) {
   function fila(s, i) {
     const passo = 82 * s.sc, cols = Math.max(1, Math.floor((s.w - 70 * s.sc) / passo));
     if (s.tp === 'saida') { const c2 = Math.max(1, Math.floor((s.w - 130 * s.sc) / passo)); return { x: s.x + 50 * s.sc + (i % c2) * passo, y: s.y + s.h * .6 - Math.floor(i / c2) * 70 * s.sc }; }
-    return { x: s.x + 48 * s.sc + (i % cols) * passo, y: s.y + 128 * s.sc + Math.floor(i / cols) * 62 * s.sc };
+    const x0 = s.tp === 'recep' ? 76 : 48, c3 = Math.max(1, Math.floor((s.w - (x0 + 40) * s.sc) / passo));
+    return { x: s.x + x0 * s.sc + (i % c3) * passo, y: s.y + 128 * s.sc + Math.floor(i / c3) * 62 * s.sc };
   }
   const mesaIA = (s, i) => ({ x: s.x + 62 * s.sc + i * 124 * s.sc, y: s.y + s.h - 46 * s.sc });
   const cafe = s => ({ x: s.x + s.w - 46 * s.sc, y: s.y + s.h - 40 * s.sc });
@@ -255,7 +256,7 @@ function Cena(raiz, opc = {}) {
   function fala(o, texto, sl, cx) {
     const bal = o.g.querySelector('.balao'); if (!bal) return;
     if (!texto) { bal.style.display = 'none'; return; }
-    const t = bal.querySelector('text'); t.textContent = texto.length > 38 ? texto.slice(0, 37) + '…' : texto;
+    const t = bal.querySelector('text'); t.textContent = texto.length > 32 ? texto.slice(0, 31) + '…' : texto;
     const w = Math.max(60, t.textContent.length * 8.2 + 24), sc = sl ? sl.sc : 1;
     // não deixa o balão sair da sala
     let dx = 0; if (sl) { const esq = cx - (w / 2) * sc - (sl.x + 6), dir = cx + (w / 2) * sc - (sl.x + sl.w - 6); dx = (esq < 0 ? -esq : dir > 0 ? -dir : 0) / sc; }
@@ -347,8 +348,10 @@ function Cena(raiz, opc = {}) {
       if (!o.escolta && (!o.alvo || Math.abs(o.alvo.x - q._casa.x) > 2 || Math.abs(o.alvo.y - q._casa.y) > 2)) mover(o, q._casa);
       const fe = o.g.querySelector('.ferr'); if (fe) fe.textContent = q.status === 'pausa' ? '☕' : servico[q.id] ? FERR[sl.tp] : '';
       const dig = o.g.querySelector('.digitando'); if (dig) dig.textContent = q.status === 'ocupado' ? '···' : '';
-      const txt = q.status === 'pausa' ? '☕ pausa' : q.tipo === 'ia' ? q.fala : (q.fala || (servico[q.id] && (q.id + Math.floor(Date.now() / 20000)) % 3 === 0 ? `${FERR[sl.tp]} ${servico[q.id].nome}` : ''));
-      if (o.ultFala !== txt || o.ultX !== Math.round(q._casa.x)) { fala(o, txt, sl, q._casa.x); o.ultFala = txt; o.ultX = Math.round(q._casa.x); }
+      // balões só quando dizem algo novo (menos poluição): IA quando age (até 7 s), pessoa em pausa ou com fala definida pelo dono
+      if (q.tipo === 'ia') { if (o.falaAte && Date.now() > o.falaAte) { fala(o, ''); o.falaAte = 0; o.ultFala = ''; } }
+      else { const txt = q.status === 'pausa' ? '☕ pausa' : q.fala || '';
+        if (o.ultFala !== txt || o.ultX !== Math.round(q._casa.x)) { fala(o, txt, sl, q._casa.x); o.ultFala = txt; o.ultX = Math.round(q._casa.x); } }
     });
     for (const id in gente) if (!vistosEq.has(id)) { gente[id].g.remove(); delete gente[id]; }
 
@@ -410,9 +413,10 @@ function Cena(raiz, opc = {}) {
     if (ultEvento !== null) evs.slice(-3).forEach((e, i) => setTimeout(() => {
       const r = gente[e.equipe]; if (!r || !r.pos) return;
       r.g.classList.add('falando'); setTimeout(() => r.g.classList.remove('falando'), 2600);
-      fala(r, e.texto, r.q && r.q._sl, r.pos.x); r.ultFala = e.texto;
+      fala(r, e.texto, r.q && r.q._sl, r.pos.x); r.ultFala = e.texto; r.falaAte = Date.now() + 7000;
       const alvo = e.atendimento && pets[e.atendimento] && pets[e.atendimento].pos ? { x: pets[e.atendimento].pos.x, y: pets[e.atendimento].pos.y - 40 } : { x: W - 40, y: 30 };
-      voa({ x: r.pos.x + 20, y: r.pos.y - 40 }, alvo, [...(e.texto || '💬')][0] || '💬');
+      const t = e.texto || '', ic = /foto|📸/.test(t) ? '📸' : /vacina|💉|prontu|peso/.test(t) ? '💉' : /pix|💳/.test(t) ? '💳' : /agend|📅/.test(t) ? '📅' : /pronto|📲/.test(t) ? '📲' : '💬';
+      voa({ x: r.pos.x + 20, y: r.pos.y - 40 }, alvo, ic);
     }, i * 900));
     const maxId = (s.eventos || []).reduce((m, e) => Math.max(m, e.id), ultEvento || 0); ultEvento = maxId;
     primeira = false;
