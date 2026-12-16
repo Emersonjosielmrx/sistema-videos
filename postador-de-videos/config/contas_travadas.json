@@ -150,5 +150,13 @@
   "desde": "2026-12-03T23:15",
   "print": "",
   "trecho": "03/12 e 07/12 (aba Views): perfil deslogado — 91 tentativas em 03/12 caindo no login do Google; trava venceu 05/12 e voltou a insistir (59, 31 e 30/dia em 05-07/12). Trava até 11/12; a dona reloga e apaga esta linha. | 11/12 10:58 (aba FACEBOOK/ciclo YouTube): trava venceu 00:00 e voltou a cair no login ~20x (03:40-10:55); estendida ate 15/12. A dona reloga e apaga esta linha. | 15/12 07:25 (aba Views): trava venceu 00:00 de novo e caiu no login 27x até 07:17; estendida até 21/12 (depois de domingo). A dona reloga e apaga esta linha."
+ },
+ "inovareu8b": {
+  "nome": "Inovare",
+  "tipo": "removido",
+  "ate": "",
+  "desde": "2026-12-15T21:37",
+  "print": "D:\\sistema\\1-VIDEO\\2-postagem\\youtube\\postador-de-videos\\logs\\yt_web\\20261215_213742_comentario_sem_caixa.png",
+  "trecho": "BR Pular navegação Fazer login Vídeo indisponível Este vídeo não está mais disponível pois a conta do YouTube associada a ele foi encerrada. IR PARA A PÁGINA INICIAL"
  }
 }

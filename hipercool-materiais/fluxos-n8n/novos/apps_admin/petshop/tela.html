@@ -26,6 +26,11 @@ body::before{display:none}
 .lt:not(:last-child)::after{content:"";position:absolute;left:16px;top:38px;bottom:-8px;width:2px;background:var(--borda2)}
 .lt.feito::after{background:var(--ok)!important}.lt .n{font-weight:700}.lt.agora .n{color:var(--pri)}.lt.futuro .n{color:var(--mu)}
 .sim{display:inline-flex;gap:6px;align-items:center;font-size:12px;font-weight:800;background:var(--av-bg);color:var(--av);border-radius:99px;padding:4px 10px}
+.feed .it.ia{background:color-mix(in srgb,#22d3ee 10%,transparent);border-radius:10px;padding:8px;margin:2px 0}
+.eqa{display:grid;gap:2px;max-height:300px;overflow:hidden}.eqa .a{display:flex;gap:10px;align-items:center;padding:5px 0}
+.eqa .av{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-size:18px;flex:none}
+.eqa b{display:block;font-size:14px}.eqa small{display:block;color:var(--mu);font-size:12.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:210px}
+.eqa div{flex:1;min-width:0}.eqa .st{width:10px;height:10px;border-radius:50%;background:#22c55e;flex:none}.eqa .st-pausa{background:#f59e0b}.eqa .st-livre{background:#38bdf8}
 .cheio{position:fixed;right:14px;bottom:14px;z-index:5;opacity:.5}.cheio:hover{opacity:1}
 __CENA_CSS__
 </style></head><body>
@@ -46,10 +51,11 @@ function monta(s) {
   document.documentElement.dataset.theme = c.tema === 'noite' ? 'dark' : 'light';
   document.title = (tutor ? 'Acompanhe seu pet · ' : '') + c.nome;
   $('#app').innerHTML = `<div class="tv"><div><div class="topo-tv"><div class="lg">${esc(c.mascote_emoji)}</div><div><h1>${esc(c.nome)}</h1><p>${tutor ? 'Acompanhe seu pet ao vivo' : esc(c.mascote_nome) + ' mostra tudo o que está acontecendo agora'}</p></div>
-      ${c.simulando ? '<span class="sim">🎮 demonstração</span>' : ''}<div class="relogio" id="rel"></div></div><div id="cena"></div></div>
+      <span class="sim" id="demo" ${c.simulando ? '' : 'hidden'}>🎮 demonstração</span><div class="relogio" id="rel"></div></div><div id="cena"></div></div>
     <div class="lado">${tutor ? '<div class="tutor-card" id="meu"></div>' : `<div class="faixa">${esc(c.mensagem_tv || 'Seu pet está em boas mãos 💚')}</div>`}
       <div class="kp"><div><span>Pets agora</span><b id="k1">0</b></div><div><span>Hoje</span><b id="k2">0</b></div><div><span>Prontos</span><b id="k3">0</b></div><div><span>Tempo médio</span><b id="k4">—</b></div></div>
       <div class="prontos"><h3>🎉 Prontos para buscar</h3><div id="pr"></div></div>
+      <div class="prontos"><h3>👥 Equipe agora</h3><div id="eqa" class="eqa"></div></div>
       <div class="feed"><h3>📣 Acontecendo agora</h3><div id="fd"></div></div></div></div>
     <button class="btn fant ic cheio" title="Tela cheia" onclick="document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()">⛶</button>`;
   CENA = Cena($('#cena'), { publico: true });
@@ -61,7 +67,10 @@ function desenhaLado(s) {
   $('#k4').textContent = s.hoje.tempo_medio ? s.hoje.tempo_medio + ' min' : '—';
   $('#pr').innerHTML = prontos.length ? prontos.map(p => `<div class="p"><span style="width:14px;height:14px;border-radius:50%;background:${esc(p.cor1)}"></span>${esc(p.nome)}<span class="mu pq" style="font-weight:600">${esc(p.raca || '')}</span></div>`).join('')
     : '<p class="mu">Ninguém esperando ainda.</p>';
-  $('#fd').innerHTML = s.eventos.slice(0, 9).map(e => `<div class="it">${esc(e.texto)}<small>${hora(e.em)}</small></div>`).join('') || '<p class="mu">Aguardando o primeiro pet 🐾</p>';
+  const quem = id => (s.equipe.find(q => q.id === id) || {}).nome;
+  $('#fd').innerHTML = s.eventos.slice(0, 8).map(e => `<div class="it${e.equipe ? ' ia' : ''}">${e.equipe ? `<b>🤖 ${esc(quem(e.equipe) || 'IA')}</b> ` : ''}${esc(e.texto)}<small>${hora(e.em)}</small></div>`).join('') || '<p class="mu">Aguardando o primeiro pet 🐾</p>';
+  $('#eqa').innerHTML = atividadesEquipe(s).filter(a => a.status !== 'fora').map(a => `<div class="a"><span class="av" style="background:${esc(a.cor)}33">${esc(a.emoji)}</span>
+    <div><b>${esc(a.nome)}</b><small>${esc(a.faz)}</small></div><i class="st st-${esc(a.status)}"></i></div>`).join('');
   if (COD) {
     const m = s.pets.find(p => p.meu);
     if (!m) { $('#meu').innerHTML = '<h3>💚 Seu pet já foi entregue</h3><p class="mu">Obrigado pela visita!</p>'; return; }
@@ -77,7 +86,7 @@ async function ciclo() {
   const j = await api('pub_tela', COD ? { codigo: COD } : { tv: TV }, 1);
   if (!j.ok) { if (PRIMEIRA) falha(j.erro || 'Não consegui abrir a tela.'); return; }
   if (PRIMEIRA) { monta(j); PRIMEIRA = false; }
-  CENA.atualiza(j); desenhaLado(j);
+  CENA.atualiza(j); desenhaLado(j); $('#demo').hidden = !j.conta.simulando;
   // som suave quando um pet fica pronto (só na TV, depois que alguém tocar na tela)
   j.eventos.forEach(e => { if (!VISTOS.has(e.id)) { if (VISTOS.size && e.tipo === 'pronto' && !COD && window.SOM) bipe(); VISTOS.add(e.id); } });
 }

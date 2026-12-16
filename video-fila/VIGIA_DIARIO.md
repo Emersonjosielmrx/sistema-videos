@@ -1486,3 +1486,18 @@ STATUS: OK
 - Causa provável: Oscilação de rede/conexão Tailscale ou disponibilidade do daemon do PC2.
 - CONSERTO PROPOSTO: nenhum (modo somente aviso; aguardar reconexão natural do PC2).
 - Estado: NADA A FAZER
+## 20261215_1957 — recap longo: alimentador parado no PC1 e status do worker PC2 intermitente/offline nas checagens
+- Motivo / O que achei (trecho de log): anime_health_monitor.log relata "worker PC2 NAO responde em [('100.125.7.77', 8772), ('192.168.18.7', 8771)]" e alimentador/processos do PC1 aguardando reestabelecimento. Parceiro postar teve aviso transiente de proxy groq (`proxy .webshare.io:80 fora`).
+- Causa provável: Instabilidade temporária de rede/Tailscale ou PC2 offline/reiniciando, além de latência transiente no proxy do Groq.
+- CONSERTO PROPOSTO: Nenhum (Modo Sócio-Aviso — restrição estrita contra intervenções manuais ou comandos de religamento; aguardando reconexão automática).
+- Estado: NADA A FAZER
+## 20261215_2035 — parceiro-render: Whisper gerou texto curto demais (5 chars) e falhou ("sem transcrição disponível")
+- Motivo / O que achei (trecho de log): 2026-12-15 20:25:46,601 - ERROR - [auto] sem transcrição disponível | 2026-12-15 20:25:46,597 - WARNING - [fetch] Whisper (model=base) texto curto demais (5 chars)
+- Causa provável: O modelo Whisper local (base/tiny) gerou transcrição insuficiente ou vazia em vídeo específico do estoque, assim como já mapeado em casos anteriores.
+- CONSERTO PROPOSTO: Nenhum (Modo Sócio-Aviso; em código: ajustar limiar de caracteres ou fallback mais robusto para transcrições em `bin/anime_fetch.py`).
+- Estado: NADA A FAZER
+## 20261215_2155 — parceiro-render: anime_auto.py em execução normal, pausa natural por falta de novos candidatos nos canais
+- Motivo / O que achei (trecho de log): `_parceiro_20261215.log` realizou processamentos normais e shorts recentes até 21:07:53 (ex: "3 setores de fundos imobiliários... PRONTO"), entrando após às 21:08 em ciclo normal de descoberta onde canais monitorados retornaram "Nenhum candidato short disponível". O processo python do anime_auto está ativo e operando normalmente.
+- Causa provável: Ciclo normal de varredura sem novos vídeos nos canais monitorados naquele instante.
+- CONSERTO PROPOSTO: nenhum
+- Estado: NADA A FAZER

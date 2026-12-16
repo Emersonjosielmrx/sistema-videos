@@ -1,0 +1,10 @@
+Narrador (voz clonada): luiz_carlos_persy
+Voz base: edge Francisca
+Config 2 (timbre forte, como as amostras aprovadas): index_rate 0,80, protect 0,33, volume_envelope 0,80 em todas as frases
+Canal: novo_imovelemfoco  |  título: Como INVESTIR em FUNDOS IMOBILIÁRIOS para TER LUCROS REAIS em 2026
+Vídeo: D:\hipercool-materiais\animes recap\shorts\sem-obra-a0659f_cap1_20261215\video.mp4
+
+frase 0: kokoro x1.03 | clima normal | tom +0 | index 0.8 | protect 0.33 | vol 0.8 | Ora, meus caros, trago três belos setores para você acompanhar de perto em 2026.
+frase 1: piper x0.97 | clima epico | tom -1 | index 0.8 | protect 0.33 | vol 0.8 | Pois bem, o primeiro são os shopping centers, ativos bem descontados que merecem a sua ate
+frase 2: kokoro x0.95 | clima tensao | tom -1 | index 0.8 | protect 0.33 | vol 0.8 | Acontece que a renda urbana também se destaca, garantindo aquela previsibilidade preciosa 
+frase 3: kokoro x1.34 | clima acao | tom +1 | index 0.8 | protect 0.33 | vol 0.8 | E por fim, os fundos de recebíveis imobiliários continuam atraentes, misturando inflação e

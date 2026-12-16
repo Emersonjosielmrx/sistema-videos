@@ -66,8 +66,8 @@
   "lido_em": "2026-11-20T06:47"
  },
  "fabricadeautomacoesia@gmail.com": {
-  "logado": true,
-  "erro": null,
+  "logado": false,
+  "erro": "deslogada",
   "restantes": 6968,
   "total": 8000,
   "gasto_desde_leitura": 0,
@@ -108,8 +108,8 @@
  "inovaremanhwaverse@gmail.com": {
   "restantes": 6721,
   "total": 8000,
-  "logado": true,
-  "erro": null,
+  "logado": false,
+  "erro": "deslogada",
   "gasto_desde_leitura": 0,
   "lido_em": "2026-11-23T09:34"
  },
@@ -132,8 +132,8 @@
  "jornalcomia@gmail.com": {
   "restantes": 6891,
   "total": 8000,
-  "logado": true,
-  "erro": null,
+  "logado": false,
+  "erro": "deslogada",
   "gasto_desde_leitura": 0,
   "lido_em": "2026-11-20T06:21"
  },
@@ -204,16 +204,16 @@
  "e4487017@gmail.com": {
   "restantes": 6898,
   "total": 8000,
-  "logado": true,
-  "erro": null,
+  "logado": false,
+  "erro": "deslogada",
   "gasto_desde_leitura": 0,
   "lido_em": "2026-11-22T21:27"
  },
  "emersongenc@gmail.com": {
   "restantes": 7050,
   "total": 8000,
-  "logado": true,
-  "erro": null,
+  "logado": false,
+  "erro": "deslogada",
   "gasto_desde_leitura": 0,
   "lido_em": "2026-11-26T16:07"
  },
@@ -236,8 +236,8 @@
  "emersonjosiel0@gmail.com": {
   "restantes": 6908,
   "total": 8000,
-  "logado": true,
-  "erro": null,
+  "logado": false,
+  "erro": "deslogada",
   "gasto_desde_leitura": 0,
   "lido_em": "2026-11-21T09:58"
  },
@@ -260,16 +260,16 @@
  "emersonjosiel2030@gmail.com": {
   "restantes": 6719,
   "total": 8000,
-  "logado": true,
-  "erro": null,
+  "logado": false,
+  "erro": "deslogada",
   "gasto_desde_leitura": 0,
   "lido_em": "2026-11-20T17:17"
  },
  "emersonjosiel2031@gmail.com": {
   "restantes": 6670,
   "total": 8000,
-  "logado": true,
-  "erro": null,
+  "logado": false,
+  "erro": "deslogada",
   "gasto_desde_leitura": 0,
   "lido_em": "2026-11-20T18:46"
  },
@@ -292,16 +292,16 @@
  "emersonjosiel2037@gmail.com": {
   "restantes": 6800,
   "total": 8000,
-  "logado": true,
-  "erro": null,
+  "logado": false,
+  "erro": "deslogada",
   "gasto_desde_leitura": 0,
   "lido_em": "2026-11-26T17:26"
  },
  "emersonjosiel649@gmail.com": {
   "restantes": 6937,
   "total": 8000,
-  "logado": true,
-  "erro": null,
+  "logado": false,
+  "erro": "deslogada",
   "gasto_desde_leitura": 0,
   "lido_em": "2026-11-20T20:06"
  },
@@ -332,8 +332,8 @@
  "inovaremanhwaverse9@gmail.com": {
   "restantes": 6666,
   "total": 8000,
-  "logado": true,
-  "erro": null,
+  "logado": false,
+  "erro": "deslogada",
   "gasto_desde_leitura": 0,
   "lido_em": "2026-11-22T16:12"
  },
@@ -372,8 +372,8 @@
  "empressinovare@gmail.com": {
   "restantes": 6945,
   "total": 8000,
-  "logado": true,
-  "erro": null,
+  "logado": false,
+  "erro": "deslogada",
   "gasto_desde_leitura": 0,
   "lido_em": "2026-11-20T16:43"
  },

@@ -33,6 +33,16 @@ const dono = () => EU.usuario.papel === 'dono';
 const linkTV = () => location.origin + '/webhook/pet-tv?t=' + EU.conta.tv_codigo;
 const hora = d => new Date(d).toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
 const minDesde = d => Math.max(0, Math.floor((Date.now() - Date.parse(d)) / 60000));
+// mesma tabela do banco (pet_raca_padrao): [espécie, porte, orelha, cor1, cor2]
+const RACAS = [[/shih/, 'cao', 'pequeno', 'caida', '#FFFFFF', '#D4A55A'], [/lhasa/, 'cao', 'pequeno', 'caida', '#E2C290', '#FFFFFF'], [/york/, 'cao', 'pequeno', 'empe', '#C68A4A', '#4B5563'],
+  [/malt/, 'cao', 'pequeno', 'caida', '#FFFFFF', '#FFF7ED'], [/poodle/, 'cao', 'medio', 'caida', '#FFFFFF', '#FFFFFF'], [/golden/, 'cao', 'grande', 'caida', '#E0A85A', '#F3D39C'],
+  [/labrador/, 'cao', 'grande', 'caida', '#EAC98E', '#F3DDB3'], [/caramelo|vira/, 'cao', 'medio', 'empe', '#D08A3E', '#F3D9B1'], [/bulldog|franc/, 'cao', 'pequeno', 'empe', '#D9B98C', '#2B2B2B'],
+  [/pug/, 'cao', 'pequeno', 'caida', '#E3C79B', '#2B2B2B'], [/spitz|lulu|pomer/, 'cao', 'pequeno', 'empe', '#F0A04B', '#FCD9A8'], [/border/, 'cao', 'medio', 'empe', '#1F1F1F', '#FFFFFF'],
+  [/dachs|salsich|teckel/, 'cao', 'pequeno', 'caida', '#A0522D', '#C77A48'], [/beagle/, 'cao', 'medio', 'caida', '#C98B4E', '#FFFFFF'], [/husky/, 'cao', 'grande', 'empe', '#7C8794', '#FFFFFF'],
+  [/cocker/, 'cao', 'medio', 'caida', '#C9853F', '#E7B77A'], [/rottw/, 'cao', 'grande', 'caida', '#1F1F1F', '#9A5A2A'], [/persa/, 'gato', 'medio', 'empe', '#F4F1EC', '#E5DED3'],
+  [/siam/, 'gato', 'medio', 'empe', '#EFE2CC', '#4A3426'], [/gato|srd|felino|frajola|rajad/, 'gato', 'medio', 'empe', '#9C7A55', '#5B4532']];
+const racaPadrao = r => { const t = (r || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); const x = t && RACAS.find(([re]) => re.test(t)); return x ? x.slice(1) : null; };
+const SELO_ST = { ocupado: 'ok', pausa: 'av', livre: 'info', fora: '' };
 const TIPO_EST = { entrada: 'entrada', etapa: 'etapa', saida: 'saída (pronto para buscar)' };
 const EMO_EST = ['🛎️', '🛁', '💨', '✂️', '🩺', '🎀', '🏠', '🫧', '💉', '🦷', '🐾', '📦', '🚐', '🍖', '🧴', '📍'];
 
@@ -74,7 +84,8 @@ async function telaVivo() {
   if (!EU.estacoes.length) { $('#tela').innerHTML = vazioMontar(); return; }
   $('#tela').innerHTML = `<div class="kpis aparece" id="kp"></div><div class="vivo" style="margin-top:10px"><div><div id="cena"></div>
       <p class="mu pq" style="margin-top:8px">Toque num pet para avançar, voltar ou entregar. Toque num membro da equipe para mudar o status.</p></div>
-    <div style="display:grid;gap:14px;align-content:start"><div class="card"><h3>🐾 Na loja agora</h3><div class="fila" id="fila"></div></div><div class="card"><h3>📣 Últimos eventos</h3><div id="ev" class="pq"></div></div></div></div>`;
+    <div style="display:grid;gap:14px;align-content:start"><div class="card"><h3>🐾 Na loja agora</h3><div class="fila" id="fila"></div></div>
+      <div class="card"><h3>👥 Equipe agora</h3><div class="fila" id="eqa"></div></div><div class="card"><h3>📣 Últimos eventos</h3><div id="ev" class="pq"></div></div></div></div>`;
   CENA = Cena($('#cena'), { publico: false, aoClicarPet: id => acoesPet(id), aoClicarEquipe: id => acoesEquipe(id) });
   document.documentElement.dataset.cena = EU.conta.tema === 'noite' ? 'noite' : 'dia';
   const ciclo = async () => {
@@ -91,7 +102,12 @@ async function telaVivo() {
         ${p.status === 'pronto' ? '<span class="selo ok">pronto</span>' : `<span class="selo ${late ? 'er' : ''}">${m} min</span>`}</div>`; }).join('')
       : '<div class="vazio" style="padding:20px"><div class="em">🐾</div><b>Nenhum pet agora</b>Dê entrada ou ligue a simulação.</div>';
     $$('#fila [data-p]').forEach(x => x.onclick = () => acoesPet(+x.dataset.p));
-    $('#ev').innerHTML = j.eventos.slice(0, 10).map(e => `<div style="padding:5px 0;border-bottom:1px solid var(--borda)">${esc(e.texto)} <span class="mu">${hora(e.em)}</span></div>`).join('');
+    const quem = id => (j.equipe.find(q => q.id === id) || {}).nome;
+    $('#ev').innerHTML = j.eventos.slice(0, 10).map(e => `<div style="padding:5px 0;border-bottom:1px solid var(--borda)">${e.equipe ? `<b style="color:#22d3ee">🤖 ${esc(quem(e.equipe) || 'IA')}</b> ` : ''}${esc(e.texto)} <span class="mu">${hora(e.em)}</span></div>`).join('');
+    $('#eqa').innerHTML = atividadesEquipe(j).map(a => `<div class="it" data-q="${a.id}"><span class="avatar" style="width:30px;height:30px;background:${esc(a.cor)}33;font-size:16px">${esc(a.emoji)}</span>
+      <div class="esp" style="min-width:0"><b>${esc(a.nome)}</b><div class="mu pq" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(a.faz)}</div></div>
+      <span class="selo ${SELO_ST[a.status] || ''}">${esc(a.status)}</span></div>`).join('');
+    $$('#eqa [data-q]').forEach(x => x.onclick = () => acoesEquipe(+x.dataset.q));
   };
   ciclo(); TIMER = setInterval(ciclo, 3000);
 }
@@ -154,7 +170,7 @@ function telaEntrada() {
         <div class="esp"></div><div class="pet-prev" id="prev"></div></div>
       <label>Observação</label><input id="ob" maxlength="300" placeholder="ex.: alérgico a shampoo X, morde na tosa"></div>
     <div class="card"><h3>👤 Tutor e serviço</h3>
-      <div class="g2"><div><label>Nome do tutor</label><input id="tn" maxlength="60"></div><div><label>WhatsApp do tutor</label><input id="tz" inputmode="tel" placeholder="(11) 99999-9999"></div></div>
+      <div class="g2"><div><label>WhatsApp do tutor</label><input id="tz" inputmode="tel" placeholder="(11) 99999-9999"></div><div><label>Nome do tutor</label><input id="tn" maxlength="60"></div></div><div id="volta"></div>
       <label>Serviço</label><div id="sv" style="display:grid;gap:8px">${servs.map((s, i) => `<label class="linha" style="margin:0;border:1px solid var(--borda2);border-radius:12px;padding:10px 12px;cursor:pointer;font-size:14px;color:var(--tx)">
         <input type="radio" name="sv" value="${s.id}" ${i === 0 ? 'checked' : ''}><b class="esp">${esc(s.nome)}</b><span class="mu">${brl(s.preco)}</span></label>
         <div class="rota" style="margin:-2px 0 6px 32px">${s.estacoes.map(id => { const e = EU.estacoes.find(x => x.id === id); return e ? `<span>${esc(e.emoji)} ${esc(e.nome)}</span>` : ''; }).join('<i>›</i>')}</div>`).join('') || '<p class="mu">Cadastre serviços primeiro.</p>'}</div>
@@ -162,6 +178,18 @@ function telaEntrada() {
   const prev = Cena($('#prev'), { publico: true });
   const ve = () => prev.previa({ id: 1, nome: $('#pn').value || 'Seu pet', especie: $('#es').value, porte: $('#po').value, orelha: $('#or').value, cor1: $('#c1').value, cor2: $('#c2').value });
   ['#pn', '#es', '#po', '#or', '#c1', '#c2'].forEach(s => $(s).oninput = ve); ve();
+  // raça conhecida → espécie, porte, orelha e cores típicas (o bonequinho fica com a cara da raça)
+  let corMexida = false; $('#c1').addEventListener('input', () => corMexida = true); $('#c2').addEventListener('input', () => corMexida = true);
+  const aplicaRaca = () => { const d = racaPadrao($('#ra').value); if (!d) return ve();
+    $('#es').value = d[0]; $('#po').value = d[1]; $('#or').value = d[2]; if (!corMexida) { $('#c1').value = d[3]; $('#c2').value = d[4]; } ve(); };
+  $('#ra').oninput = aplicaRaca; $('#ra').onchange = aplicaRaca;
+  // cliente que volta: pelo WhatsApp preenche o tutor e oferece os pets dele
+  $('#tz').onchange = async () => { const z = $('#tz').value.replace(/\D/g, ''); if (z.length < 8) return;
+    const j = await api('tutor_busca', { whatsapp: z }, 1); if (!j.ok || !j.tutor) return;
+    if (!$('#tn').value) $('#tn').value = j.tutor.nome;
+    $('#volta').innerHTML = `<div class="nota" style="margin-top:8px">💚 Cliente de volta: <b>${esc(j.tutor.nome)}</b>. Toque no pet: ${j.tutor.pets.map((p, i) => `<span class="chip" data-v="${i}">${esc(p.nome)} · ${p.visitas} visita(s)</span>`).join(' ')}</div>`;
+    $$('#volta [data-v]').forEach(c => c.onclick = () => { const p = j.tutor.pets[+c.dataset.v];
+      $('#pn').value = p.nome; $('#ra').value = p.raca; $('#es').value = p.especie; $('#po').value = p.porte; $('#or').value = p.orelha; $('#c1').value = p.cor1; $('#c2').value = p.cor2; ve(); }); };
   $('#ok').onclick = () => ocupado($('#ok'), async () => {
     const sv = $('input[name=sv]:checked'); if (!sv) return aviso('Escolha o serviço.', true);
     const j = await chama('entrada', { pet_nome: $('#pn').value, raca: $('#ra').value, especie: $('#es').value, porte: $('#po').value, orelha: $('#or').value, cor1: $('#c1').value, cor2: $('#c2').value,
@@ -189,7 +217,7 @@ function telaMontar() {
   marcaAba('montar', 'Montar meu pet shop');
   const ok = [EU.estacoes.length > 0, EU.servicos.length > 0, EU.equipe.length > 0];
   $('#tela').innerHTML = `<div class="atalho aparece"><div class="em">⚡</div><div class="esp"><h3>Preencher tudo com 1 clique</h3>
-      <p class="mu">Cria 7 estações (Recepção, Banho, Secagem, Tosa, Veterinário, Perfume e laço, Pronto), 6 serviços com preço e 8 pessoas da equipe, sendo 2 agentes de IA. Depois é só editar.</p></div>
+      <p class="mu">Cria 7 estações (Recepção, Banho, Secagem, Tosa, Veterinário, Perfume e laço, Pronto), 6 serviços com preço e uma equipe de 6 pessoas e 4 agentes de IA. Depois é só editar.</p></div>
       <button class="btn pri gr" id="pt">${EU.estacoes.length ? 'Trocar tudo pelo exemplo' : 'Preencher tudo'}</button></div>
     <div class="card" style="margin-top:16px"><h3>Ou monte do seu jeito, em 3 passos</h3>
       ${[['Estações', 'as salas por onde o pet passa (aparecem na tela animada)', 'estacoes'], ['Serviços', 'cada serviço diz por quais estações o pet passa e o preço', 'servicos'], ['Equipe e IA', 'pessoas e agentes de IA, cada um na sua estação', 'equipe']]
@@ -268,7 +296,17 @@ async function telaEquipe() {
   const h = EU.equipe.filter(q => q.tipo === 'humano'), ia = EU.equipe.filter(q => q.tipo === 'ia');
   $('#tela').innerHTML = EU.equipe.length ? `<div class="secao" style="margin-top:0"><h2>👥 Pessoas</h2></div><div class="gauto">${h.map(card).join('') || '<p class="mu">Ninguém ainda.</p>'}</div>
     <div class="secao"><h2>🤖 Agentes de IA</h2></div><div class="gauto">${ia.map(card).join('') || '<p class="mu">Nenhum agente ainda.</p>'}</div>
-    <p class="mu pq" style="margin-top:10px">Agentes de IA aparecem como robozinhos com balão de fala (ex.: atendendo no WhatsApp, avisando tutores). Na simulação, eles falam sozinhos.</p>` : vazioMontar();
+    <p class="mu pq" style="margin-top:10px">Agentes de IA aparecem como robozinhos sentados digitando, com balão de fala. Na simulação, eles trabalham sozinhos.</p>
+    <div class="card" style="margin-top:14px"><h3>🔌 Ligar um agente de IA de verdade</h3>
+      <div class="sub">Seu atendente de WhatsApp (n8n, Make, Typebot...) pode mostrar na tela o que está fazendo. Mande um POST para:</div>
+      <div class="nota" style="word-break:break-all;margin:8px 0;font-family:ui-monospace,Consolas,monospace;font-size:12.5px">${esc(API)}<br>
+        { "acao": "ia_acao", "chave": "<SEGREDO_REMOVIDO>", "agente": "${esc((ia[0] || {}).nome || 'Luna IA')}", "texto": "Agendei o banho do Thor", "codigo": "(opcional: código do atendimento)" }</div>
+      <div class="linha"><button class="btn" id="cpk">${ic('copiar')} Copiar exemplo</button><button class="btn er fant" id="nk">Trocar a chave</button></div>
+      <p class="mu pq" style="margin-top:8px">O robô com esse nome mostra o texto no balão, a mensagem "voa" até o pet (se mandar o código) e aparece no histórico da tela.</p></div>` : vazioMontar();
+  if ($('#cpk')) {
+    $('#cpk').onclick = () => copiar(JSON.stringify({ acao: 'ia_acao', chave: EU.conta.ia_chave, agente: (ia[0] || {}).nome || 'Luna IA', texto: 'Agendei o banho do Thor' }), 'Exemplo copiado!');
+    $('#nk').onclick = async () => { if (!await confirma('Trocar a chave? Os agentes que usam a chave antiga param de aparecer.', 'Trocar')) return; if (await chama('nova_chave_ia', {}, 'Chave nova criada')) { await recarrega(); telaEquipe(); } };
+  }
   $$('[data-q]').forEach(c => c.onclick = () => editaEquipe(EU.equipe.find(q => q.id == c.dataset.q)));
   $('#nh').onclick = () => editaEquipe({ tipo: 'humano' }); $('#ni').onclick = () => editaEquipe({ tipo: 'ia', emoji: '🤖', cor: '#22D3EE' });
 }

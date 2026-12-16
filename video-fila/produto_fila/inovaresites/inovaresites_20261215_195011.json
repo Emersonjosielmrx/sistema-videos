@@ -1,0 +1,133 @@
+{
+ "conta": "inovaresites",
+ "produto": "landing_page",
+ "marca": "Inovare Sites",
+ "titulo": "Do improviso à confiança com landing page pronta",
+ "legenda": "Apresentar seu produto no improviso pode afastar quem ainda não conhece o seu trabalho.\nUma landing page pronta com vídeo de demonstração passa profissionalismo e ajuda a transformar visita em cliente.\nQuer saber mais? Acesse o link no perfil.\n\n👉 Chame no direct • link no perfil",
+ "roteiro": {
+  "gancho_tela": "Como passar mais confiança?",
+  "pergunta_cliente": "Como passar mais confiança para quem não conhece meu negócio?",
+  "blocos": [
+   {
+    "rotulo": "Antes: improviso",
+    "fala": "Eu mandava fotos soltas e áudios longos, e quem não conhecia minha empresa ficava desconfiado.",
+    "visual": "imagem",
+    "prompt_en": "standing in a tidy, well lit modern office of a small Brazilian business, no people in focus",
+    "cenario_en": "standing in a tidy, well lit modern office of a small Brazilian business",
+    "real_tema": "apresentacao_improvisada",
+    "destaques": [
+     "fotos soltas",
+     "ficava desconfiado"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261215_195233_3.png"
+   },
+   {
+    "rotulo": "A mudança",
+    "fala": "Troquei esse improviso por uma landing page pronta com vídeo demo, feita para vender meu produto.",
+    "visual": "imagem",
+    "prompt_en": "sitting at a clean, tidy, well lit office desk with a laptop closed in the background, no people in focus",
+    "cenario_en": "sitting at a clean, tidy, well lit office desk with a laptop closed in the background",
+    "real_tema": "landing_page_com_video_demo",
+    "destaques": [
+     "landing page pronta",
+     "vídeo demo"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261215_195233_3.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261215_195233_3.png"
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Agora, quem conhece meu negócio sente confiança na hora e a visita vira cliente.",
+    "visual": "imagem",
+    "prompt_en": "standing near a bright window in a tidy, well lit professional studio, no people in focus",
+    "cenario_en": "standing near a bright window in a tidy, well lit professional studio",
+    "real_tema": "confianca_e_conversao",
+    "destaques": [
+     "sente confiança",
+     "visita vira cliente"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261215_195233_3.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261215_195233_3.png"
+   }
+  ],
+  "legenda": "Apresentar seu produto no improviso pode afastar quem ainda não conhece o seu trabalho.\nUma landing page pronta com vídeo de demonstração passa profissionalismo e ajuda a transformar visita em cliente.\nQuer saber mais? Acesse o link no perfil.",
+  "titulo": "Do improviso à confiança com landing page pronta",
+  "modelo_roteiro": "gemini-4-argon",
+  "pauta_id": "amador_para_profissional",
+  "pauta_tipo": "antes_depois",
+  "tempo_roteiro_s": 61,
+  "tentativas_roteiro": 2
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "moana",
+ "efeito_transicao": "glitch",
+ "trilha": "Beyond - Patrick Patrikios.mp3",
+ "veo": null,
+ "duracao_s": 27.54,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo",
+ "gerado_em": "2026-12-15T20:33:52",
+ "variante": "dono_tres_veo_final",
+ "cenas_dono_feitas": [],
+ "mesma_foto": false,
+ "veo_broll_feitos": [],
+ "veo_extra_feitos": [
+  "cartao"
+ ],
+ "veo_total": 1,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.53,
+   "fala": "Como passar mais confiança para quem não conhece meu negócio?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.53,
+   "fim": 11.01,
+   "fala": "Eu mandava fotos soltas e áudios longos, e quem não conhecia minha empresa ficava desconfiado.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 2,
+   "ini": 11.01,
+   "fim": 17.58,
+   "fala": "Troquei esse improviso por uma landing page pronta com vídeo demo, feita para vender meu produto.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 3,
+   "ini": 17.58,
+   "fim": 23.6,
+   "fala": "Agora, quem conhece meu negócio sente confiança na hora e a visita vira cliente.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 4,
+   "ini": 23.6,
+   "fim": 27.54,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ],
+ "lapidar": {
+  "nota": 9.0,
+  "notas": {
+   "legibilidade": 10.0,
+   "movimento": 9.0,
+   "roteiro_marca": 10.0,
+   "diretor": 7.0
+  },
+  "graves": 0,
+  "reprovar": false,
+  "motivo": ""
+ }
+}

@@ -52,14 +52,16 @@ $$('#emojis button').forEach(b => b.onclick = () => { EMO = b.dataset.e; $$('#em
 const demo = Cena($('#demo'), { publico: true });
 const E = [{ id: 1, nome: 'Recepção', emoji: '🛎️', cor: '#F59E0B', tipo: 'entrada' }, { id: 2, nome: 'Banho', emoji: '🛁', cor: '#38BDF8', tipo: 'etapa' },
   { id: 3, nome: 'Tosa', emoji: '✂️', cor: '#F472B6', tipo: 'etapa' }, { id: 4, nome: 'Pronto', emoji: '🏠', cor: '#22C55E', tipo: 'saida' }];
-const P = [{ id: 1, nome: 'Thor', cor1: '#E8C07D', cor2: '#FFF5E1', porte: 'grande', orelha: 'caida', e: 0 }, { id: 2, nome: 'Mel', cor1: '#8B5A2B', cor2: '#F5DEB3', porte: 'pequeno', orelha: 'empe', e: 1 },
-  { id: 3, nome: 'Luna', cor1: '#2B2B2B', cor2: '#FFFFFF', porte: 'medio', orelha: 'empe', e: 2, especie: 'gato' }];
-const Q = [{ id: 1, nome: 'Luna IA', tipo: 'ia', cor: '#22D3EE', estacao_id: 1, status: 'ocupado', fala: 'Agendando pelo WhatsApp 💬' }, { id: 2, nome: 'Rafa', tipo: 'humano', emoji: '🧑', cor: '#38BDF8', estacao_id: 2, status: 'ocupado' },
-  { id: 3, nome: 'Paty', tipo: 'humano', emoji: '👩‍🎤', cor: '#F472B6', estacao_id: 3, status: 'ocupado' }];
+const P = [{ id: 1, nome: 'Thor', raca: 'Golden', cor1: '#E0A85A', cor2: '#F3D39C', porte: 'grande', orelha: 'caida', e: 0 }, { id: 2, nome: 'Mel', raca: 'Shih-tzu', cor1: '#FFFFFF', cor2: '#D4A55A', porte: 'pequeno', orelha: 'caida', e: 1 },
+  { id: 3, nome: 'Luna', raca: 'Siamês', cor1: '#EFE2CC', cor2: '#4A3426', porte: 'medio', orelha: 'empe', e: 2, especie: 'gato' }, { id: 4, nome: 'Fred', raca: 'Pug', cor1: '#E3C79B', cor2: '#2B2B2B', porte: 'pequeno', orelha: 'caida', e: 1 }];
+const Q = [{ id: 1, nome: 'Luna IA', tipo: 'ia', cor: '#22D3EE', estacao_id: 1, status: 'ocupado', fala: 'Agendando pelo WhatsApp 💬' }, { id: 4, nome: 'Carla', tipo: 'humano', emoji: '👩', cor: '#F59E0B', estacao_id: 1, status: 'ocupado' },
+  { id: 2, nome: 'Rafa', tipo: 'humano', emoji: '🧑', cor: '#38BDF8', estacao_id: 2, status: 'ocupado' },
+  { id: 3, nome: 'Paty', tipo: 'humano', emoji: '👩‍🎤', cor: '#F472B6', estacao_id: 3, status: 'ocupado' }, { id: 5, nome: 'Pipo IA', tipo: 'ia', cor: '#4ADE80', estacao_id: 4, status: 'ocupado', fala: 'Avisando o tutor 📲' }];
 function passoDemo() {
   P.forEach(p => { if (Math.random() < .5) p.e = (p.e + 1) % 4; });
   demo.atualiza({ agora: new Date().toISOString(), estacoes: E, equipe: Q,
-    pets: P.map(p => ({ ...p, especie: p.especie || 'cao', estacao_id: E[p.e].id, status: p.e === 3 ? 'pronto' : 'andamento', desde: new Date().toISOString() })) });
+    pets: P.map(p => ({ ...p, especie: p.especie || 'cao', estacao_id: E[p.e].id, responsavel_id: (Q.find(q => q.tipo !== 'ia' && q.estacao_id === E[p.e].id) || {}).id,
+      status: p.e === 3 ? 'pronto' : 'andamento', desde: new Date().toISOString() })), eventos: [] });
 }
 passoDemo(); setInterval(passoDemo, 2600);
 $('#criar').onclick = () => ocupado($('#criar'), async () => {

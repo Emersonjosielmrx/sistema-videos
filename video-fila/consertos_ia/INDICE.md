@@ -2443,3 +2443,5 @@
 - 2026-12-15 11:32 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: GoogleUpdaterTaskSystem159.0.8 → [20261215_113108_de2d.md](20261215_113108_de2d.md)
 - 2026-12-15 19:46 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: VigiaTreinoVoz (0x1, 15 19:18) EVIDÊNCIA: Achado pela R → [20261215_194149_ffd2.md](20261215_194149_ffd2.md)
 - 2026-12-15 20:03 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: JoaoLucasVirjaoDrive (0x1, 15 19:19) EVIDÊNCIA: Achado  → [20261215_194149_ef94.md](20261215_194149_ef94.md)
+- 2026-12-15 20:05 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: MedidorPC1 (0x41306, 15 19:19) EVIDÊNCIA: Achado pela R → [20261215_194149_40a4.md](20261215_194149_40a4.md)
+- 2026-12-15 23:03 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): Shorts no PC2: sem sucesso há 24 h (limite 24 h) EVIDÊNCIA: D:\video-fila\logs\al → [20261215_230132_fd6f.md](20261215_230132_fd6f.md)
