@@ -836,3 +836,11 @@ efazer_caps.log mostra histórico recente de processamento de capítulos. Nenhum
 - O que fiz: Nenhum código alterado (Modo Só Aviso). Apenas auditoria e registro no diário.
 - CONSERTO PROPOSTO: Nenhum.
 - Estado: NADA A FAZER
+## 20261216_1715 — Ronda de rotina e verificação da fila automática (Modo Só Aviso)
+- Motivo: Ronda de rotina do vigia para verificar se a fila está andando de verdade, checar travamentos e relatar o estado da produção.
+- O que achei (com trecho de log): 
+  - `fila_postagem.log` registra ciclos contínuos e regulares a cada 20 minutos (último às 17:06:24 "Shorts em pt: canal parado, sai já").
+  - O estado geral e os logs demonstram que os ciclos programados de postagem e verificação continuam operando de forma regular e autônoma, sem travamentos de processos principais.
+- O que fiz: Nenhum código ou arquivo alterado (Modo Só Aviso). Apenas auditoria e registro no diário.
+- CONSERTO PROPOSTO: Nenhum.
+- Estado: NADA A FAZER

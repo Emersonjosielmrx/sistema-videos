@@ -4385,3 +4385,87 @@ Não mexido: `assets\overlays\elemental`, `mascote_mov`, `memes_img`, `_download
   - stand-up_ia_20261125_231241_intro.mp4
   - stand-up_ia_20261125_231241_prop.mp4
   - stand-up_ia_20261125_231241_punch.mp4
+
+## 2026-12-16 17:10 — 448 MB movidos
+
+- **D:\veo\beta\pos_producao\tmp\_montar_final** -> `manhwa-drive:veo_backups/render_tmp` (448 MB) — 80 arquivos:
+  - aulas_ia_20261215_213809_final.mp4
+  - aulas_ia_20261215_213809_imp.mp4
+  - aulas_ia_20261215_213809_intro.mp4
+  - aulas_ia_20261215_213809_prop.mp4
+  - aulas_ia_20261215_213809_punch.mp4
+  - cerebro_digital_20261127_050102_final.mp4
+  - cerebro_digital_20261127_050102_imp.mp4
+  - cerebro_digital_20261127_050102_intro.mp4
+  - cerebro_digital_20261127_050102_prop.mp4
+  - cerebro_digital_20261127_050102_punch.mp4
+  - cerebro_digital_20261127_054946_final.mp4
+  - cerebro_digital_20261127_054946_imp.mp4
+  - cerebro_digital_20261127_054946_intro.mp4
+  - cerebro_digital_20261127_054946_prop.mp4
+  - cerebro_digital_20261127_054946_punch.mp4
+  - danca_e_musica__20261215_233925_final.mp4
+  - danca_e_musica__20261215_233925_imp.mp4
+  - danca_e_musica__20261215_233925_intro.mp4
+  - danca_e_musica__20261215_233925_prop.mp4
+  - danca_e_musica__20261215_233925_punch.mp4
+  - fofos_e_absurdo_20261127_025706_final.mp4
+  - fofos_e_absurdo_20261127_025706_imp.mp4
+  - fofos_e_absurdo_20261127_025706_intro.mp4
+  - fofos_e_absurdo_20261127_025706_prop.mp4
+  - fofos_e_absurdo_20261127_025706_punch.mp4
+  - motivacao_ia_20261215_081352_final.mp4
+  - motivacao_ia_20261215_081352_imp.mp4
+  - motivacao_ia_20261215_081352_intro.mp4
+  - motivacao_ia_20261215_081352_prop.mp4
+  - motivacao_ia_20261215_081352_punch.mp4
+  - motivacao_ia_20261215_115455_final.mp4
+  - motivacao_ia_20261215_115455_imp.mp4
+  - motivacao_ia_20261215_115455_intro.mp4
+  - motivacao_ia_20261215_115455_prop.mp4
+  - motivacao_ia_20261215_115455_punch.mp4
+  - noticias_de_ia_20261215_144514_final.mp4
+  - noticias_de_ia_20261215_144514_imp.mp4
+  - noticias_de_ia_20261215_144514_intro.mp4
+  - noticias_de_ia_20261215_144514_prop.mp4
+  - noticias_de_ia_20261215_144514_punch.mp4
+  - noticias_de_ia_20261216_080212_final.mp4
+  - noticias_de_ia_20261216_080212_imp.mp4
+  - noticias_de_ia_20261216_080212_intro.mp4
+  - noticias_de_ia_20261216_080212_prop.mp4
+  - noticias_de_ia_20261216_080212_punch.mp4
+  - noticias_de_ia_20261216_093530_final.mp4
+  - noticias_de_ia_20261216_093530_imp.mp4
+  - noticias_de_ia_20261216_093530_intro.mp4
+  - noticias_de_ia_20261216_093530_prop.mp4
+  - noticias_de_ia_20261216_093530_punch.mp4
+  - recenas_ia_20261215_145429_final.mp4
+  - recenas_ia_20261215_145429_imp.mp4
+  - recenas_ia_20261215_145429_intro.mp4
+  - recenas_ia_20261215_145429_prop.mp4
+  - recenas_ia_20261215_145429_punch.mp4
+  - recordes_mundia_20261216_095548_final.mp4
+  - recordes_mundia_20261216_095548_imp.mp4
+  - recordes_mundia_20261216_095548_intro.mp4
+  - recordes_mundia_20261216_095548_prop.mp4
+  - recordes_mundia_20261216_095548_punch.mp4
+  - super_slow_ia_20261126_213648_final.mp4
+  - super_slow_ia_20261126_213648_imp.mp4
+  - super_slow_ia_20261126_213648_intro.mp4
+  - super_slow_ia_20261126_213648_prop.mp4
+  - super_slow_ia_20261126_213648_punch.mp4
+  - transformacao_20261126_155512_final.mp4
+  - transformacao_20261126_155512_imp.mp4
+  - transformacao_20261126_155512_intro.mp4
+  - transformacao_20261126_155512_prop.mp4
+  - transformacao_20261126_155512_punch.mp4
+  - transformacao_20261126_160553_final.mp4
+  - transformacao_20261126_160553_imp.mp4
+  - transformacao_20261126_160553_intro.mp4
+  - transformacao_20261126_160553_prop.mp4
+  - transformacao_20261126_160553_punch.mp4
+  - transformacao_20261127_051611_final.mp4
+  - transformacao_20261127_051611_imp.mp4
+  - transformacao_20261127_051611_intro.mp4
+  - transformacao_20261127_051611_prop.mp4
+  - transformacao_20261127_051611_punch.mp4

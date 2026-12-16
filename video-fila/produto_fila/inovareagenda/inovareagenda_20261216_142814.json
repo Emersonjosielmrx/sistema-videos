@@ -1,0 +1,147 @@
+{
+ "conta": "inovareagenda",
+ "produto": "agenda_ia",
+ "marca": "Inovare Agenda",
+ "titulo": "Agendamentos automáticos no horário de almoço",
+ "legenda": "Sua equipe descansa enquanto a IA mantém a agenda organizada o dia inteiro.\n\nSaiba mais no link no perfil.\n\n👉 Chame no direct • link no perfil\n\n#agendamentoonline #clinica #salaodebeleza #barbearia #inteligenciaartificial",
+ "roteiro": {
+  "gancho_tela": "Almoço sem resposta?",
+  "pergunta_cliente": "Quem responde os clientes quando estamos almoçando?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Enquanto a equipe para para almoçar, as mensagens chegam e ficam sem resposta no WhatsApp.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "a neat and professional small hair salon counter, bright daylight, tidy, well lit",
+    "real_tema": "problema almoco",
+    "destaques": [
+     "para para almoçar",
+     "ficam sem resposta"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovareagenda_20261215_103025_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "A Agenda IA assume o plantão e faz os agendamentos automáticos direto no WhatsApp, vinte e quatro horas.",
+    "visual": "conversa",
+    "prompt_en": "",
+    "cenario_en": "",
+    "real_tema": "solucao ia",
+    "destaques": [],
+    "conversa": [
+     {
+      "de": "cliente",
+      "texto": "Tem horário para corte hoje à tarde?"
+     },
+     {
+      "de": "empresa",
+      "texto": "Olá! Temos às 15h. Posso confirmar?"
+     },
+     {
+      "de": "cliente",
+      "texto": "Por favor, pode sim."
+     },
+     {
+      "de": "empresa",
+      "texto": "Horário confirmado com sucesso!"
+     }
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Nenhum cliente fica esperando. A IA agenda e confirma sozinha, sem conflito e sem duplo agendamento.",
+    "visual": "imagem",
+    "prompt_en": "a clean and modern beauty studio reception desk, professional look, tidy, well lit, no people in focus",
+    "cenario_en": "a clean and modern beauty studio reception desk, professional look, tidy, well lit",
+    "real_tema": "resultado negocio",
+    "destaques": [
+     "agenda e confirma",
+     "sem duplo agendamento"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovareagenda_20261215_103025_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovareagenda_20261215_103025_1.png"
+   }
+  ],
+  "legenda": "Sua equipe descansa enquanto a IA mantém a agenda organizada o dia inteiro.\n\nSaiba mais no link no perfil.",
+  "titulo": "Agendamentos automáticos no horário de almoço",
+  "modelo_roteiro": "antigravity/gemini-3.8-flash-tiered (Argon falhou)",
+  "pauta_id": "horario_almoco",
+  "pauta_tipo": "caso_de_uso",
+  "tempo_roteiro_s": 170,
+  "tentativas_roteiro": 1
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "pica_pau",
+ "efeito_transicao": "glitch",
+ "trilha": "calm_chill.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\inovareagenda_20261216_142814\\dono_1.mp4",
+ "duracao_s": 31.87,
+ "trava_final": {
+  "ok": true,
+  "motivos": [],
+  "obs": "versão do editor (nota dos verificadores)"
+ },
+ "formato": "explicativo+veo+editor",
+ "gerado_em": "2026-12-16T15:49:34",
+ "variante": "dono_abre_fecha",
+ "cenas_dono_feitas": [
+  1
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [],
+ "veo_extra_feitos": [],
+ "veo_total": 1,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 3.96,
+   "fala": "Quem responde os clientes quando estamos almoçando?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 3.96,
+   "fim": 10.73,
+   "fala": "Enquanto a equipe para para almoçar, as mensagens chegam e ficam sem resposta no WhatsApp.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 10.73,
+   "fim": 19.36,
+   "fala": "A Agenda IA assume o plantão e faz os agendamentos automáticos direto no WhatsApp, vinte e quatro horas.",
+   "tipo": "conversa"
+  },
+  {
+   "n": 3,
+   "ini": 19.36,
+   "fim": 27.93,
+   "fala": "Nenhum cliente fica esperando. A IA agenda e confirma sozinha, sem conflito e sem duplo agendamento.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 4,
+   "ini": 27.93,
+   "fim": 31.87,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ],
+ "lapidar": {
+  "nota": 9.25,
+  "notas": {
+   "legibilidade": 10.0,
+   "movimento": 9.0,
+   "roteiro_marca": 10.0,
+   "diretor": 8.0
+  },
+  "graves": 0,
+  "reprovar": false,
+  "motivo": ""
+ },
+ "editor": true
+}

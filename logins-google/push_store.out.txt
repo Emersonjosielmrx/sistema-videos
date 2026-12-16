@@ -1,0 +1,10 @@
+START 2026-12-16T19:14:42.9021411-03:00
+git : To https://github.com/Emersonjosielmrx/inovare.git
+No D:\logins-google\push_store_run.ps1:2 caractere:1
++ git push origin main *>&1 | Out-File D:\logins-google\push_store.out. ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (To https://gith...mrx/inovare.git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   af5a68b..6da8fd4  main -> main
+EXIT=0
