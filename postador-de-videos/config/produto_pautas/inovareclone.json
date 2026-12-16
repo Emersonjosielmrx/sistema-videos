@@ -139,6 +139,132 @@
    "ideia": "Antes o perfil da empresa tinha postagens irregulares; agora conta com seu avatar com IA todo dia exibindo posturas automáticas.",
    "pergunta_cliente": "O avatar ajuda minha empresa a ter presença constante?",
    "criada": "2026-11-02T15:35:16"
+  },
+  {
+   "id": "medo_sotaque_estrangeiro",
+   "tipo": "objecao",
+   "ideia": "O dono do negócio receia que soluções de inteligência artificial gerem falas robotizadas, mas descobre que o avatar com IA da pessoa fala em português de forma natural.",
+   "pergunta_cliente": "O avatar fala português de verdade ou parece gringo dublado?",
+   "criada": "2026-12-16T07:04:39"
+  },
+  {
+   "id": "como_cria_postura",
+   "tipo": "como_funciona",
+   "ideia": "O lojista quer entender a dinâmica das gravações e descobre que o sistema gera posturas automáticas no avatar com IA da pessoa para acompanhar o ritmo da apresentação.",
+   "pergunta_cliente": "Como o avatar se movimenta nos vídeos sozinho?",
+   "criada": "2026-12-16T07:04:39"
+  },
+  {
+   "id": "uso_explicacao_servico",
+   "tipo": "caso_de_uso",
+   "ideia": "Uma prestadora de serviços usa seu próprio avatar IA postando todo dia nas redes para detalhar cada atendimento oferecido pela empresa ao público.",
+   "pergunta_cliente": "Posso usar meu avatar para explicar os serviços da minha empresa?",
+   "criada": "2026-12-16T07:04:39"
+  },
+  {
+   "id": "transformacao_timidez",
+   "tipo": "antes_depois",
+   "ideia": "Antes o dono travava na frente da câmera e o perfil ficava abandonado; agora ele tem seu próprio avatar IA postando todo dia nas redes.",
+   "pergunta_cliente": "Como resolver a vergonha de gravar vídeos para a empresa?",
+   "criada": "2026-12-16T07:04:39"
+  },
+  {
+   "id": "fim_dia_cansativo",
+   "tipo": "dor",
+   "ideia": "Após fechar o caixa e lidar com fornecedores, o comerciante está esgotado, mas mantém o perfil ativo graças ao avatar com IA da pessoa fazendo as publicações.",
+   "pergunta_cliente": "O que fazer quando estou cansado demais para gravar?",
+   "criada": "2026-12-16T07:04:39"
+  },
+  {
+   "id": "duvida_aparencia_robo",
+   "tipo": "objecao",
+   "ideia": "O empreendedor teme que o clone pareça uma imagem estática sem vida, mas as posturas automáticas do avatar dão dinamismo real aos vídeos da empresa.",
+   "pergunta_cliente": "O vídeo fica parecendo um robô estático?",
+   "criada": "2026-12-16T07:04:39"
+  },
+  {
+   "id": "configuracao_rotina_diaria",
+   "tipo": "como_funciona",
+   "ideia": "O dono aprende a programar os conteúdos para que o sistema execute seu avatar com IA todo dia, mantendo a constância comercial sem esforço diário.",
+   "pergunta_cliente": "Como faço para o meu avatar aparecer todo dia nas redes?",
+   "criada": "2026-12-16T07:04:39"
+  },
+  {
+   "id": "uso_divulgacao_produtos",
+   "tipo": "caso_de_uso",
+   "ideia": "O gerente de vendas utiliza o avatar com IA da pessoa falando em português para apresentar as novidades do estoque aos clientes no Instagram.",
+   "pergunta_cliente": "Como usar o avatar para mostrar os produtos da loja?",
+   "criada": "2026-12-16T07:04:39"
+  },
+  {
+   "id": "duvida_propriedade_clone",
+   "tipo": "pergunta_frequente",
+   "ideia": "O empresário quer saber quem é o dono dos direitos do modelo gerado e valida que o avatar com IA é cem por cento seu e personalizado.",
+   "pergunta_cliente": "De quem é o direito de uso do avatar gerado?",
+   "criada": "2026-12-16T07:04:39"
+  },
+  {
+   "id": "mudanca_frequencia_perfil",
+   "tipo": "antes_depois",
+   "ideia": "Antes o Instagram da empresa ficava semanas sem novidades por falta de material; hoje o negócio conta com seu próprio avatar IA postando todo dia.",
+   "pergunta_cliente": "Como manter o Instagram ativo sem falhar nenhuma semana?",
+   "criada": "2026-12-16T07:04:39"
+  },
+  {
+   "id": "ausencia_cenario_adequado",
+   "tipo": "dor",
+   "ideia": "A empresa não tem um espaço bonito ou isolado de barulho para gravações, então o dono usa o avatar com IA da pessoa para aparecer com qualidade profissional.",
+   "pergunta_cliente": "E se eu não tiver um cenário bom na minha empresa para gravar?",
+   "criada": "2026-12-16T07:04:39"
+  },
+  {
+   "id": "medo_complicacao_tecnica",
+   "tipo": "objecao",
+   "ideia": "O lojista acha que vai precisar de softwares complexos de edição, mas o sistema entrega o avatar com IA da pessoa falando em português de forma simples.",
+   "pergunta_cliente": "Preciso saber editar vídeos avançados para usar o avatar?",
+   "criada": "2026-12-16T07:04:39"
+  },
+  {
+   "id": "processo_criacao_postura",
+   "tipo": "como_funciona",
+   "ideia": "O gestor observa como a tecnologia opera e descobre que o avatar com IA da pessoa gera posturas automáticas para dar naturalidade à fala.",
+   "pergunta_cliente": "Como o avatar sabe qual postura fazer enquanto fala?",
+   "criada": "2026-12-16T07:04:39"
+  },
+  {
+   "id": "caso_atendimento_duvidas",
+   "tipo": "caso_de_uso",
+   "ideia": "Um prestador de serviços tira dúvidas recorrentes dos clientes usando seu próprio avatar IA postando todo dia nas redes com explicações em português.",
+   "pergunta_cliente": "Posso usar o avatar para responder dúvidas frequentes dos clientes?",
+   "criada": "2026-12-16T07:04:39"
+  },
+  {
+   "id": "duvida_personalizacao_total",
+   "tipo": "pergunta_frequente",
+   "ideia": "O dono do negócio pergunta se o clone se parece exatamente com ele e confirma que é um avatar com IA cem por cento seu e fiel aos seus traços.",
+   "pergunta_cliente": "O avatar fica realmente parecido comigo?",
+   "criada": "2026-12-16T07:04:39"
+  },
+  {
+   "id": "rotina_improviso_vs_avatar",
+   "tipo": "antes_depois",
+   "ideia": "Antes o empresário perdia horas gravando e regravando o mesmo vídeo; agora ele automatiza com o avatar com IA da pessoa falando em português direto ao ponto.",
+   "pergunta_cliente": "Como parar de perder horas tentando gravar um único vídeo?",
+   "criada": "2026-12-16T07:04:39"
+  },
+  {
+   "id": "ausencia_por_viagem",
+   "tipo": "dor",
+   "ideia": "O dono viaja para fechar negócios e fica sem tempo para produzir conteúdo, mas mantém sua marca forte com seu avatar com IA todo dia nas redes.",
+   "pergunta_cliente": "Como manter as vendas ativas na rede social quando eu viajo a trabalho?",
+   "criada": "2026-12-16T07:04:39"
+  },
+  {
+   "id": "duvida_idioma_fala",
+   "tipo": "pergunta_frequente",
+   "ideia": "O empreendedor certifica-se sobre a qualidade da linguagem antes de contratar e comprova que o avatar com IA da pessoa fala em português com clareza comercial.",
+   "pergunta_cliente": "O sotaque do avatar em português fica natural para os clientes?",
+   "criada": "2026-12-16T07:04:39"
   }
  ]
 }

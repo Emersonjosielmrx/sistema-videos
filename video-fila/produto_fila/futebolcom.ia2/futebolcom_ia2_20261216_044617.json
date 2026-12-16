@@ -1,0 +1,135 @@
+{
+ "conta": "futebolcom.ia2",
+ "produto": "cardapio_digital",
+ "marca": "Cardápio Digital",
+ "titulo": "Fotos no Cardápio Digital para vender porções no WhatsApp",
+ "legenda": "Mostrar fotos nítidas de cada porção evita explicações repetidas antes da compra.\nO cliente visualiza os itens no celular, tira dúvidas com a IA na hora e envia o pedido direto no seu WhatsApp. 📱\nVeja como funciona pelo link no perfil.\n\n👉 Chame no direct • link no perfil\n\n#cardapiodigital #delivery #restaurante #lanchonete #gestaoderestaurante",
+ "roteiro": {
+  "gancho_tela": "Fotos no cardápio pelo celular?",
+  "pergunta_cliente": "Cansado de explicar o tamanho de cada porção por texto?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Na minha lanchonete, eu vivia explicando o tamanho de cada porção por texto antes do cliente pedir.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "standing behind a tidy, well lit counter of a small Brazilian snack bar",
+    "real_tema": "lanchonete de porções",
+    "destaques": [
+     "tamanho de cada porção",
+     "antes do cliente pedir"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261216_044829_2.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "Hoje mostro fotos nítidas das porções no cardápio digital e a IA tira dúvidas na hora.",
+    "visual": "imagem",
+    "prompt_en": "standing in a clean, well lit dining area of a small Brazilian snack bar, no people in focus",
+    "cenario_en": "standing in a clean, well lit dining area of a small Brazilian snack bar",
+    "real_tema": "fotos no cardápio",
+    "destaques": [
+     "fotos nítidas das porções",
+     "tira dúvidas na hora"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261216_044829_2.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261216_044829_2.png"
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Quem entra já escolhe vendo a imagem no celular e manda o pedido direto no meu WhatsApp.",
+    "visual": "imagem",
+    "prompt_en": "standing next to a tidy, well lit pickup counter of a small Brazilian snack bar, no people in focus",
+    "cenario_en": "standing next to a tidy, well lit pickup counter of a small Brazilian snack bar",
+    "real_tema": "pedido no WhatsApp",
+    "destaques": [
+     "escolhe vendo a imagem",
+     "direto no meu WhatsApp"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261216_044829_2.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261216_044829_2.png"
+   }
+  ],
+  "legenda": "Mostrar fotos nítidas de cada porção evita explicações repetidas antes da compra.\nO cliente visualiza os itens no celular, tira dúvidas com a IA na hora e envia o pedido direto no seu WhatsApp. 📱\nVeja como funciona pelo link no perfil.",
+  "titulo": "Fotos no Cardápio Digital para vender porções no WhatsApp",
+  "modelo_roteiro": "gemini-4-argon",
+  "pauta_id": "fotos_ajudam_vender_b",
+  "pauta_tipo": "pergunta_frequente",
+  "tempo_roteiro_s": 84,
+  "tentativas_roteiro": 2
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "fatos_desconhecidos",
+ "efeito_transicao": "glitch",
+ "trilha": "calm_chill.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\futebolcom.ia2_20261216_044617\\dono_1.mp4",
+ "duracao_s": 29.08,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-16T05:25:40",
+ "variante": "dono_tres_veo_final",
+ "cenas_dono_feitas": [
+  1
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [],
+ "veo_extra_feitos": [
+  "cartao"
+ ],
+ "veo_total": 2,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.24,
+   "fala": "Cansado de explicar o tamanho de cada porção por texto?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.24,
+   "fim": 11.99,
+   "fala": "Na minha lanchonete, eu vivia explicando o tamanho de cada porção por texto antes do cliente pedir.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 11.99,
+   "fim": 19.17,
+   "fala": "Hoje mostro fotos nítidas das porções no cardápio digital e a IA tira dúvidas na hora.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 3,
+   "ini": 19.17,
+   "fim": 25.23,
+   "fala": "Quem entra já escolhe vendo a imagem no celular e manda o pedido direto no meu WhatsApp.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 4,
+   "ini": 25.23,
+   "fim": 29.08,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ],
+ "lapidar": {
+  "nota": 9.0,
+  "notas": {
+   "legibilidade": 10.0,
+   "movimento": 9.0,
+   "roteiro_marca": 10.0,
+   "diretor": 7.0
+  },
+  "graves": 0,
+  "reprovar": false,
+  "motivo": ""
+ }
+}

@@ -583,3 +583,14 @@ Trazer de volta: `D:\tools\rclone.exe copyto "<no Drive>" "<esta pasta>\<arquivo
 | 2026-12-14 05:10 | motivacao_ia_20261212_110532.mp4 | 9.7 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/motivacao_ia_20261212_110532.mp4` |
 | 2026-12-14 05:10 | motivacao_ia_20261212_123504.mp4 | 7.9 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/motivacao_ia_20261212_123504.mp4` |
 | 2026-12-14 05:10 | super_slow_ia_20261212_065353.mp4 | 8.0 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/super_slow_ia_20261212_065353.mp4` |
+| 2026-12-16 05:12 | alucinaai_20261215_010119.mp4 | 11.6 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/alucinaai_20261215_010119.mp4` |
+| 2026-12-16 05:12 | alucinaai_20261215_045956.mp4 | 14.6 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/alucinaai_20261215_045956.mp4` |
+| 2026-12-16 05:12 | cerebro_digital_20261214_192551.mp4 | 9.9 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/cerebro_digital_20261214_192551.mp4` |
+| 2026-12-16 05:12 | corpo_humano_20261214_190050.mp4 | 7.6 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/corpo_humano_20261214_190050.mp4` |
+| 2026-12-16 05:12 | humor_de_ia_20261212_132918.mp4 | 7.6 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/humor_de_ia_20261212_132918.mp4` |
+| 2026-12-16 05:12 | humor_de_ia_20261212_134617.mp4 | 7.8 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/humor_de_ia_20261212_134617.mp4` |
+| 2026-12-16 05:12 | humor_de_ia_20261212_135819.mp4 | 9.6 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/humor_de_ia_20261212_135819.mp4` |
+| 2026-12-16 05:12 | motivacao_ia_20261214_191531.mp4 | 10.8 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/motivacao_ia_20261214_191531.mp4` |
+| 2026-12-16 05:12 | recenas_ia_20261215_042507.mp4 | 9.0 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/recenas_ia_20261215_042507.mp4` |
+| 2026-12-16 05:12 | segredos_do_oce_20261215_043617.mp4 | 8.0 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/segredos_do_oce_20261215_043617.mp4` |
+| 2026-12-16 05:12 | stand-up_ia_20261212_120711.mp4 | 6.0 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/stand-up_ia_20261212_120711.mp4` |

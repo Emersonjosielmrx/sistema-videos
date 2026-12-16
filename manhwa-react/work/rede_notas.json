@@ -10402,5 +10402,27 @@
    "cenareact": 2.0,
    "inovaremanhwabr": 1.0
   }
+ },
+ "veo:robos_desastrad_20261216_045612": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fatochocante": 7.0,
+   "fiodameada": 5.0,
+   "cenareact": 4.0,
+   "historiasemframes": 3.0,
+   "animenoturno": 2.0,
+   "inovaremanhwabr": 1.0
+  }
+ },
+ "veo:danca_e_musica__20261216_043634": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "cenareact": 5.0,
+   "fatochocante": 4.0,
+   "fiodameada": 3.0,
+   "historiasemframes": 2.0,
+   "animenoturno": 1.0,
+   "inovaremanhwabr": 0.0
+  }
  }
 }

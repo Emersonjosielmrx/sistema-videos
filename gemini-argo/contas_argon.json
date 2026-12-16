@@ -242,12 +242,12 @@
    "email": "filmescomia1@gmail.com",
    "apelido": "filmescomia1",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-14T16:55",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-16T05:03",
+   "erros_seguidos": 1,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 450,
-    "erros": 261,
+    "erros": 262,
     "seg_total": 19723.0
    },
    "volta_exata": false,
@@ -422,19 +422,21 @@
    "email": "emersongencshin@gmail.com",
    "apelido": "emersongencshin",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-04T07:35",
+   "ultimo_uso": "2026-12-16T08:05",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 198,
+    "ok": 230,
     "erros": 162,
-    "seg_total": 8660.5
+    "seg_total": 9762.8
    },
    "ultimo_erro": "resposta vazia",
    "volta_exata": false,
    "voltou_em": "2026-12-04T07:09",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "confirmar_volta": true,
+   "espera_min": 14,
+   "sem_cota_ate": "2026-12-16T08:19"
   },
   {
    "email": "empressinovare@gmail.com",
@@ -461,19 +463,22 @@
    "email": "fabiovideoseducativos@gmail.com",
    "apelido": "fabiovideoseducativos",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-16T04:11",
+   "ultimo_uso": "2026-12-16T06:06",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 216,
-    "erros": 149,
-    "seg_total": 9590.5
+    "ok": 234,
+    "erros": 150,
+    "seg_total": 11231.2
    },
-   "ultimo_erro": "resposta vazia",
-   "volta_exata": true,
+   "ultimo_erro": "passou de 580s (a VPS já desistiu)",
+   "volta_exata": false,
    "voltou_em": "2026-12-07T18:28",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true
+   "confirmar_volta": true,
+   "espera_min": 14,
+   "sem_cota_ate": "2026-12-16T06:21",
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "gameoftroneskingsroadbrasil@gmail.com",
@@ -521,19 +526,21 @@
    "email": "en1653964@gmail.com",
    "apelido": "en1653964",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-04T02:36",
+   "ultimo_uso": "2026-12-16T08:05",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 82,
+    "ok": 114,
     "erros": 127,
-    "seg_total": 2375.8
+    "seg_total": 4570.8
    },
    "ultimo_erro": "resposta vazia",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "volta_exata": false,
    "voltou_em": "2026-12-03T04:37",
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "confirmar_volta": true,
+   "espera_min": 14,
+   "sem_cota_ate": "2026-12-16T08:20"
   },
   {
    "email": "emersonjosiel2031@gmail.com",

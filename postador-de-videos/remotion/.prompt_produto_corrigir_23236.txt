@@ -1,0 +1,40 @@
+Leia EDITOR.md (pasta atual). Você é o CORRETOR da edição do vídeo `inovareclone_20261216_070415` (código em
+src/videos/inovareclone_20261216_070415/). A edição já existe e foi renderizada; os verificadores deram nota 8.25/10.
+NÃO recomece do zero: corrija os problemas abaixo no código, do mais grave ao mais leve, sem estragar o que foi
+elogiado. PROIBIDO abrir outras pastas de src/videos/.
+Pasta pública (material + briefing.json): D:\sistema\1-VIDEO\2-postagem\youtube\postador-de-videos\remotion\trabalhos\inovareclone_20261216_070415\public
+Pasta para seus quadros de conferência: D:\sistema\1-VIDEO\2-postagem\youtube\postador-de-videos\remotion\trabalhos\inovareclone_20261216_070415\quadros
+
+PROBLEMAS:
+- [grave] (roteiro_marca) q13.jpg cena 4: O cartão final (cena 4) está sem o arroba (@) obrigatório da conta e sem o nome da marca visível. -> Adicionar o nome da marca e o identificador com o @ da conta no cartão final da cena 4.
+- [grave] (diretor) q01.jpg cena 0: O gancho visual e o texto inicial na cena de abertura estão confusos e poluídos sobre a foto da loja, misturando a pergunta do cliente com o título do vídeo de forma pouco legível. -> No cartão inicial (cena 0), limpe o fundo com um desfoque (blur) ou vinheta mais forte e exiba a pergunta do cliente de forma centralizada e isolada com tipografia grande e limpa, garantindo impacto imediato nos 2 primeiros segundos.
+- [grave] (diretor) q13.jpg cena 4: O cartão final ('Chame a gente no direct') carece do @ da conta da empresa, elemento obrigatório para conversão e identificação da marca. -> Inclua obrigatoriamente o @ da marca visível e de destaque no cartão final junto com o logo e a chamada para ação.
+- [grave] (medida_movimento) - cena 0: cena 0 (pergunta) PARADA: só 3.04% de mudança entre 20% e 80% dela (mínimo 4.0%) -> zoom/pan maior no fundo e elementos entrando ao longo de toda a cena
+- [grave] (medida_movimento) - cena 2: cena 2 (conversa) PARADA: só 0.01% de mudança entre 20% e 80% dela (mínimo 4.0%) -> zoom/pan maior no fundo e elementos entrando ao longo de toda a cena
+- [grave] (medida_movimento) - cena 3: cena 3 (imagem) PARADA: só 0.02% de mudança entre 20% e 80% dela (mínimo 4.0%) -> zoom/pan maior no fundo e elementos entrando ao longo de toda a cena
+- [media] (movimento) q01.jpg cena 0: Cena inicial estática sem movimento de entrada ou zoom sutil no cartão da pergunta. -> Adicionar animação de zoom-in ou fade-in suave com scale e translateY no container do cartão da pergunta.
+- [media] (diretor) q07.jpg cena 2: A legenda e a interface de conversa de WhatsApp (Simulação) competem visualmente com o fundo e o texto que corta abruptamente ('VOCÊ EVITA REGRAVAR ERROS NA'). -> Ajuste o posicionamento do balão de simulação do WhatsApp e garanta que a quebra de linha da legenda karaokê não corte palavras importantes de forma estranha, mantendo respiro visual.
+- [leve] (movimento) q07.jpg cena 2: A janela de chat do WhatsApp aparece de forma estática sem efeito de digitação ou animação de balão subindo. -> Aplicar animação de entrada com scale/opacity progressivos e efeito de balão surgindo de baixo para cima.
+
+MANTER (elogiado):
+- Excelente legibilidade com contraste perfeito entre o texto e o fundo.
+- Enquadramento impecável, mantendo a legenda dentro da área segura e sem sobrepor elementos essenciais dos rostos ou botões da plataforma.
+- Uso correto dos elementos de design da marca, respeitando os padrões de cartões, barras de progresso e legendas em karaokê.
+- Excelente variedade visual entre as cenas, alternando entre pergunta, o apresentador (dono), simulação de WhatsApp e imagem com avatar IA.
+- Legenda karaokê clara, precisa e bem posicionada na parte inferior.
+- Presença correta de todos os elementos obrigatórios da identidade visual (barra de progresso no topo, retângulo de cor da marca, tópico numerado e cartão final com @).
+- Excelente sincronia entre áudio e legenda karaokê em todos os blocos.
+- Boa utilização das falas do apresentador e transições limpas entre o problema, a simulação do WhatsApp/sistema e o resultado com o Avatar IA.
+- Cores consistentes com a paleta da marca e presença correta do selo de 'Simulação'.
+- Uso excelente do formato vertical (1080x1920) ideal para Reels.
+- Apresentador real (dono da empresa) transmite muita autoridade e confiança para o nicho de lojistas.
+- Estrutura narrativa clara abordando problema, funcionamento com IA e solução.
+
+
+NÃO ESTRAGUE O QUE ESTÁ CERTO:
+- Fatos permitidos, e SÓ eles: Avatar com IA da pessoa, posturas automaticas; Seu avatar com IA todo dia; Tenha seu próprio avatar IA postando todo dia nas redes. Posturas automáticas, fala em português, cem por cento seu.. Não acrescente número, prazo, "24h", preço ou alegação.
+- Tempo das cenas é fixo (a voz está pronta); rosto do dono sempre livre.
+- Scroll de mockup para com itens inteiros; legenda ancorada pela base em y <= 1580; letra >= 32 px; margem 60 px.
+
+Depois de corrigir, gere stills (npx remotion still) dos momentos mexidos, OLHE com Read e confirme. No fim
+responda uma frase com o que mudou.

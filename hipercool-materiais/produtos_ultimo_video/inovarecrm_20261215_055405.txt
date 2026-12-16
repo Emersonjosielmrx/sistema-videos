@@ -1,8 +1,0 @@
-REPROVADO (não vai pra fila) — Inovare CRM (inovarecrm) — 15/12 07:40
-Título: Veja chamados e negociações na mesma tela com IA
-Formato: dono_tres_veo_final | dono nas cenas [1] | Veo comercial [] | voz pt-BR-FranciscaNeural
-Nota do júri: None 
-Trava: ["quadro 80%: O segundo cartão com o ícone de checkmark na parte central esquerda ('sem nenhuma informação pe') está com o texto corta"]
-Original: D:\video-fila\produto_fila\_revisar\inovarecrm_20261215_055405.mp4
-
-Opinião? Escreva no OPINIOES.txt desta pasta (o nome do vídeo + o que achou).
