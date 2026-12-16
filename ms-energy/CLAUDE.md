@@ -107,3 +107,5 @@ Instagram MS: Reel 08:40, 11:40, 14:40, 17:40, 20:40 (`MSEnergy_PostarInsta`) e 
 - 16/12 09:15 gera_auto.py mudanca 9 (bak .bak-20261216-diagurl): SO diagnostico - a linha 'bloco novo -> baixando' agora grava tag e URL do download. Motivo: 2 de 25 videos do Flow (15/12 18:39 e 16/12 04:14) sairam 360x640 (621/854 KB); nao e foto nem tentativa (ambos com e sem). Proximo: comparar URL dos 360 x 720 e so entao corrigir.
 
 - 16/12 11:20 MELHORIAS item 2 (maquinas): causa achada, sem mudanca. desktop (100.73.7.19 desktop-su00b7v) OFFLINE no Tailscale ha 19 dias (ssh porta 2223 timeout) - precisa ligar/religar o Tailscale nele; pc2 com C: 2,6 GB livres (controlador nao manda trabalho <5 GB) - avisar, nao apagar. Mud 9 (diag URL): 7 videos novos todos 720p, sem 360p ainda - segue ligada.
+
+- 16/12 13:05 web.py mudanca 10 (bak services\instagram\web.py.bak-20261216-paginar): reels(quantos>12) agora pagina pela consulta capturada PolarisProfileReelsTabContentQuery_connection (after=end_cursor, ate 5 paginas). PROVA: 1 leitura msenergycap reels(30) devolveu 30 (antes 12). Obs: reels() nao traz taken_at (data vazia desde antes) - placar casa datas pelo posts().

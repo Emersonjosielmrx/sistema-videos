@@ -1,0 +1,4 @@
+FREE_GB ::  (rc 255)
+PASTAS_ANIME ::  (rc 1)
+PASTAS_VELHAS_48h ::  (rc 1)
+PC2_SHORT_DISCO_MIN :: 3

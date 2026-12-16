@@ -347,6 +347,23 @@ def _conta(v, regras):
     return None
 
 
+_VIEWS_TT = {}
+
+
+def _views_tiktok():
+    """{conta: views} da ultima leitura de logs\\tiktok_views (cache por arquivo). Erro = {}."""
+    try:
+        ult = sorted(Path(r"D:\postador-de-videos\logs\tiktok_views").glob("*.json"))[-1]
+        if _VIEWS_TT.get("_arq") != str(ult):
+            d = json.loads(ult.read_text(encoding="utf-8"))
+            _VIEWS_TT.clear()
+            _VIEWS_TT.update({k: (v.get("views") or 0) for k, v in d.items() if isinstance(v, dict)})
+            _VIEWS_TT["_arq"] = str(ult)
+        return _VIEWS_TT
+    except Exception:  # noqa: BLE001
+        return {}
+
+
 def disponiveis(plataforma, cat=None):
     """Videos finais ja postados em outra rede e ainda nao nesta, com a conta de destino; os postados mais recentes primeiro."""
     cat = cat or sincronizar()
@@ -384,6 +401,14 @@ def disponiveis(plataforma, cat=None):
         if cfg.get("redistribuir_sem_dono") and v["projeto"] not in cfg.get("nao_redistribuir", []) and \
                 (not conta or (contas_cfg.get(conta) or {}).get("pausada")):
             _ativas = sorted(k for k, r in contas_cfg.items() if not r.get("pausada") and not r.get("sem_redistribuir"))
+            # 16/12 (aba TikTok): so contas que DAO VIEW recebem o estoque redistribuido. Antes metade ia para contas
+            # com 0 view (revolutionemerson1 com 18 de 27 disponiveis) e as 11 ativas com >=300 views ficavam com 0
+            # ("Na fila hoje: nada"). Ultima leitura de logs\tiktok_views; lista vazia/erro = todas as ativas (como antes).
+            if plataforma == "tiktok":
+                _vw = _views_tiktok()
+                _boas = [k for k in _ativas if _vw.get(k, 0) >= 50]
+                if _boas:
+                    _ativas = _boas
             if _ativas:
                 conta = _ativas[int(hashlib.md5(v["caminho"].casefold().encode("utf-8")).hexdigest(), 16) % len(_ativas)]  # caminho: quase todos se chamam video.mp4
         if not conta:

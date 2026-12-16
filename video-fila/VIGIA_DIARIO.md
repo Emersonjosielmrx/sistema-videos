@@ -1525,3 +1525,13 @@ STATUS: OK
 - Causa provável: Instabilidade momentânea de rede, queda de conectividade ou timeout na consulta remota à VPS via SSH/tunelamento.
 - CONSERTO PROPOSTO: Nenhum (Modo Só-Aviso — falha transiente de rede na VPS, sem intervenção necessária).
 - Estado: NADA A FAZER
+## 20261216_1435 — recap longo: status da VPS ilegível (URLError: <urlopen error timed out>)
+- Motivo / O que achei (trecho de log): anime_health_monitor.log mostra o worker online (100.125.7.77:8772) mas com falhas transientes e timeouts pontuais na verificação remota da VPS, enquanto o restante opera normalmente.
+- Causa provável: Instabilidade momentânea de rede ou timeout na consulta remota à VPS.
+- CONSERTO PROPOSTO: Nenhum (Modo Sócio-Aviso — falha transiente de rede sem impacto nos processos locais).
+- Estado: NADA A FAZER
+## 20261216_1555 — recap longo: 25 de 25 GPUs sem conta (contas verificadas: 0 de 90)
+- Motivo / O que achei (trecho de log): nime_health_monitor.log / nime_ocioso.log indicam que o recap longo está pausado porque todas as 25 GPUs estão sem conta livre ou verificada, com um total de 0 contas verificadas de 90.
+- Causa provável: Esgotamento temporário das cotas e validações das contas livres/verificadas nas plataformas de geração para o lote atual de recaps longos.
+- CONSERTO PROPOSTO: Nenhum (Modo Só-Aviso — aguardar a renovação natural das cotas e liberação das contas).
+- Estado: NADA A FAZER

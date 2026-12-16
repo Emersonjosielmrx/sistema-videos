@@ -1,17 +1,4 @@
-import { registerRoot, Composition } from 'remotion';
-import { VideoMain } from './videos/globosolarenergiag_20261216_090053/Video';
-
-export const Root = () => {
-  return (
-    <Composition
-      id="Main"
-      component={VideoMain}
-      fps={30}
-      width={1080}
-      height={1920}
-      durationInFrames={Math.ceil(28.05 * 30)}
-    />
-  );
-};
+import { registerRoot } from 'remotion';
+import { Root } from './videos/advance_novoestrela_20261216_124049/Video';
 
 registerRoot(Root);

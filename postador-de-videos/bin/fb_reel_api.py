@@ -96,7 +96,7 @@ def postar_api(conta, asset_id, video, texto, esperar_s=300):
     # 25/11: pela API sai 1 Reel a cada ~2 min (Chrome: 5-11 min) e em ~2 h a emersonjosiel02 levou o 368 (limite de
     # frequência/spam). Mínimo de FB_API_INTERVALO_MIN (15) entre posts da MESMA conta: espera aqui em vez de disparar.
     import os
-    mins = float(os.environ.get("FB_API_INTERVALO_MIN", "13"))  # 16/12 F4: 15 -> 13 (1 passo/dia; 368 = volta pelo .bak_16dez_f4)
+    mins = float(os.environ.get("FB_API_INTERVALO_MIN", "15"))
     ult = _ultimo_post(conta)
     if ult:
         from datetime import datetime

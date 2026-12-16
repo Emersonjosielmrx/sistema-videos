@@ -1,0 +1,450 @@
+{
+ "marca": "Inovare Clone",
+ "produto": "Avatar IA",
+ "publico": "",
+ "fatos": [
+  "Avatar com IA da pessoa, posturas automaticas",
+  "Seu avatar com IA todo dia",
+  "Tenha seu próprio avatar IA postando todo dia nas redes. Posturas automáticas, fala em português, cem por cento seu."
+ ],
+ "cliente_real": false,
+ "cores": {
+  "marca": "#8B5CF6",
+  "apoio": "#1F2937",
+  "fundo_escuro": "#1F2937",
+  "destaque": "#8B5CF6",
+  "texto_sobre_marca": "#FFFFFF"
+ },
+ "arroba": "@inovareclone",
+ "convite": "Chame no direct",
+ "convite_voz": "Chame a gente no direct.",
+ "titulo": "Como resolver o perfil abandonado nas redes sociais",
+ "gancho_tela": "Perfil abandonado nas redes?",
+ "duracao_s": 31.98,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.88,
+   "tipo": "pergunta",
+   "fala": "O avatar resolve o problema de o perfil ficar abandonado?",
+   "rotulo": null,
+   "conversa": null,
+   "foto": "img_0.jpg"
+  },
+  {
+   "n": 1,
+   "ini": 4.53,
+   "fim": 12.72,
+   "tipo": "dono",
+   "fala": "Eu passava dias sem postar nada na correria e meu negócio perdia alcance e clientes.",
+   "rotulo": "O problema",
+   "conversa": null,
+   "video": "dono_1.mp4"
+  },
+  {
+   "n": 2,
+   "ini": 12.37,
+   "fim": 20.55,
+   "tipo": "dono",
+   "fala": "A ferramenta gera meu próprio clone digital com fala em português e posturas automáticas para publicar sempre.",
+   "rotulo": "Como funciona",
+   "conversa": null,
+   "video": "dono_2.mp4"
+  },
+  {
+   "n": 3,
+   "ini": 20.2,
+   "fim": 28.38,
+   "tipo": "dono",
+   "fala": "Agora mantenho presença constante nas redes sociais e atendo meus clientes com muito mais tranquilidade.",
+   "rotulo": "O resultado",
+   "conversa": null,
+   "video": "dono_3.mp4"
+  },
+  {
+   "n": 4,
+   "ini": 28.03,
+   "fim": 31.98,
+   "tipo": "cartao",
+   "fala": "Chame a gente no direct.",
+   "rotulo": null,
+   "conversa": null,
+   "foto": "img_4.jpg"
+  }
+ ],
+ "palavras": [
+  {
+   "p": "O",
+   "ini": 0.318,
+   "fim": 0.402,
+   "cena": 0
+  },
+  {
+   "p": "avatar",
+   "ini": 0.414,
+   "fim": 0.811,
+   "cena": 0
+  },
+  {
+   "p": "resolve",
+   "ini": 0.823,
+   "fim": 1.304,
+   "cena": 0
+  },
+  {
+   "p": "o",
+   "ini": 1.316,
+   "fim": 1.352,
+   "cena": 0
+  },
+  {
+   "p": "problema",
+   "ini": 1.364,
+   "fim": 1.857,
+   "cena": 0
+  },
+  {
+   "p": "de",
+   "ini": 1.869,
+   "fim": 1.953,
+   "cena": 0
+  },
+  {
+   "p": "o",
+   "ini": 1.965,
+   "fim": 2.001,
+   "cena": 0
+  },
+  {
+   "p": "perfil",
+   "ini": 2.013,
+   "fim": 2.361,
+   "cena": 0
+  },
+  {
+   "p": "ficar",
+   "ini": 2.373,
+   "fim": 2.662,
+   "cena": 0
+  },
+  {
+   "p": "abandonado",
+   "ini": 2.674,
+   "fim": 3.419,
+   "cena": 0
+  },
+  {
+   "p": "Eu",
+   "ini": 5.382,
+   "fim": 5.922,
+   "cena": 1
+  },
+  {
+   "p": "passava",
+   "ini": 5.922,
+   "fim": 6.362,
+   "cena": 1
+  },
+  {
+   "p": "dias",
+   "ini": 6.362,
+   "fim": 6.682,
+   "cena": 1
+  },
+  {
+   "p": "sem",
+   "ini": 6.682,
+   "fim": 6.882,
+   "cena": 1
+  },
+  {
+   "p": "postar",
+   "ini": 6.882,
+   "fim": 7.382,
+   "cena": 1
+  },
+  {
+   "p": "nada",
+   "ini": 7.382,
+   "fim": 7.662,
+   "cena": 1
+  },
+  {
+   "p": "na",
+   "ini": 7.662,
+   "fim": 7.842,
+   "cena": 1
+  },
+  {
+   "p": "correria",
+   "ini": 7.842,
+   "fim": 8.942,
+   "cena": 1
+  },
+  {
+   "p": "e",
+   "ini": 8.942,
+   "fim": 9.602,
+   "cena": 1
+  },
+  {
+   "p": "meu",
+   "ini": 9.602,
+   "fim": 9.742,
+   "cena": 1
+  },
+  {
+   "p": "negócio",
+   "ini": 9.742,
+   "fim": 10.182,
+   "cena": 1
+  },
+  {
+   "p": "perdia",
+   "ini": 10.182,
+   "fim": 10.722,
+   "cena": 1
+  },
+  {
+   "p": "alcance",
+   "ini": 10.722,
+   "fim": 11.382,
+   "cena": 1
+  },
+  {
+   "p": "e",
+   "ini": 11.382,
+   "fim": 11.702,
+   "cena": 1
+  },
+  {
+   "p": "clientes.",
+   "ini": 11.702,
+   "fim": 12.262,
+   "cena": 1
+  },
+  {
+   "p": "A",
+   "ini": 13.505,
+   "fim": 14.125,
+   "cena": 2
+  },
+  {
+   "p": "ferramenta",
+   "ini": 14.125,
+   "fim": 14.625,
+   "cena": 2
+  },
+  {
+   "p": "gera",
+   "ini": 14.625,
+   "fim": 14.905,
+   "cena": 2
+  },
+  {
+   "p": "meu",
+   "ini": 14.905,
+   "fim": 15.265,
+   "cena": 2
+  },
+  {
+   "p": "próprio",
+   "ini": 15.265,
+   "fim": 15.685,
+   "cena": 2
+  },
+  {
+   "p": "clone",
+   "ini": 15.685,
+   "fim": 16.025,
+   "cena": 2
+  },
+  {
+   "p": "digital",
+   "ini": 16.025,
+   "fim": 16.605,
+   "cena": 2
+  },
+  {
+   "p": "com",
+   "ini": 16.605,
+   "fim": 17.365,
+   "cena": 2
+  },
+  {
+   "p": "fala",
+   "ini": 17.365,
+   "fim": 17.605,
+   "cena": 2
+  },
+  {
+   "p": "em",
+   "ini": 17.605,
+   "fim": 17.785,
+   "cena": 2
+  },
+  {
+   "p": "português",
+   "ini": 17.785,
+   "fim": 18.445,
+   "cena": 2
+  },
+  {
+   "p": "e",
+   "ini": 18.445,
+   "fim": 18.645,
+   "cena": 2
+  },
+  {
+   "p": "posturas",
+   "ini": 18.645,
+   "fim": 19.165,
+   "cena": 2
+  },
+  {
+   "p": "automáticas",
+   "ini": 19.165,
+   "fim": 19.925,
+   "cena": 2
+  },
+  {
+   "p": "para",
+   "ini": 19.925,
+   "fim": 19.995,
+   "cena": 2
+  },
+  {
+   "p": "publicar",
+   "ini": 19.995,
+   "fim": 20.055,
+   "cena": 2
+  },
+  {
+   "p": "sempre.",
+   "ini": 20.055,
+   "fim": 20.125,
+   "cena": 2
+  },
+  {
+   "p": "Agora",
+   "ini": 21.209,
+   "fim": 21.929,
+   "cena": 3
+  },
+  {
+   "p": "mantenho",
+   "ini": 21.929,
+   "fim": 22.429,
+   "cena": 3
+  },
+  {
+   "p": "presença",
+   "ini": 22.429,
+   "fim": 22.909,
+   "cena": 3
+  },
+  {
+   "p": "constante",
+   "ini": 22.909,
+   "fim": 23.489,
+   "cena": 3
+  },
+  {
+   "p": "nas",
+   "ini": 23.489,
+   "fim": 23.689,
+   "cena": 3
+  },
+  {
+   "p": "redes",
+   "ini": 23.689,
+   "fim": 23.989,
+   "cena": 3
+  },
+  {
+   "p": "sociais",
+   "ini": 23.989,
+   "fim": 24.529,
+   "cena": 3
+  },
+  {
+   "p": "e",
+   "ini": 24.529,
+   "fim": 25.709,
+   "cena": 3
+  },
+  {
+   "p": "atendo",
+   "ini": 25.709,
+   "fim": 25.989,
+   "cena": 3
+  },
+  {
+   "p": "meus",
+   "ini": 25.989,
+   "fim": 26.189,
+   "cena": 3
+  },
+  {
+   "p": "clientes",
+   "ini": 26.189,
+   "fim": 26.749,
+   "cena": 3
+  },
+  {
+   "p": "com",
+   "ini": 26.749,
+   "fim": 27.089,
+   "cena": 3
+  },
+  {
+   "p": "muito",
+   "ini": 27.089,
+   "fim": 27.429,
+   "cena": 3
+  },
+  {
+   "p": "mais",
+   "ini": 27.429,
+   "fim": 27.649,
+   "cena": 3
+  },
+  {
+   "p": "tranquilidade.",
+   "ini": 27.649,
+   "fim": 28.169,
+   "cena": 3
+  },
+  {
+   "p": "Chame",
+   "ini": 28.525,
+   "fim": 28.874,
+   "cena": 4
+  },
+  {
+   "p": "a",
+   "ini": 28.886,
+   "fim": 28.946,
+   "cena": 4
+  },
+  {
+   "p": "gente",
+   "ini": 28.958,
+   "fim": 29.282,
+   "cena": 4
+  },
+  {
+   "p": "no",
+   "ini": 29.294,
+   "fim": 29.39,
+   "cena": 4
+  },
+  {
+   "p": "direct",
+   "ini": 29.403,
+   "fim": 30.016,
+   "cena": 4
+  }
+ ]
+}

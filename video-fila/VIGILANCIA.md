@@ -1,4 +1,4 @@
-# Vigilância 24 h — 2026-12-16T11:51:06
+# Vigilância 24 h — 2026-12-16T15:51:07
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
@@ -8,20 +8,20 @@
 - tarefa GloboSolar_Reel terminou com erro 267014
 - facebook: mesmo erro 6x em 6 h
 - facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 290 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 205 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 288 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 163 h (limite 30 h)
-- Longos no YouTube: sem sucesso há 375 h (limite 36 h)
+- Carrossel Advance Solar: sem sucesso há 294 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 209 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 292 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 167 h (limite 30 h)
+- Longos no YouTube: sem sucesso há 379 h (limite 36 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
-- celulares: 3 celulares fora do adb
+- celulares: 4 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 16 06:10)
 - [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 16 06:20)
-- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 16 09:20)
+- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 16 13:20)
 - [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 16 01:30)
-- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 39 h (limite 30 h)
-- [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
+- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 43 h (limite 30 h)
+- [ronda] O QUE ESTA SEGURADO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 - [ronda] hp: !! servicos falhos: systemd-coredump@0-379137-0.service
 
 ## Casos abertos (125)

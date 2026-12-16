@@ -1,0 +1,18 @@
+=== 1) criar pasta /store/ ===
+=== 2) copiar o index.html da loja ===
+index.html: 12142 bytes
+=== 3) commit + push ===
+warning: in the working copy of 'store/index.html', LF will be replaced by CRLF the next time Git touches it
+[main af5a68b] Inovare Store: pagina da loja lendo catalogo do SuperPSX (1774 jogos)
+ 1 file changed, 262 insertions(+)
+ create mode 100644 store/index.html
+git : To https://github.com/Emersonjosielmrx/inovare.git
+No D:\logins-google\publicar_store.ps1:16 caractere:1
++ git push origin main 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (To https://gith...mrx/inovare.git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   7aed60f..af5a68b  main -> main
+af5a68b Inovare Store: pagina da loja lendo catalogo do SuperPSX (1774 jogos)
+7aed60f v6: nexHEN recompilado com Sobre Inovare, sem botao update, quick menu PT-BR. So 14.02 (leve).

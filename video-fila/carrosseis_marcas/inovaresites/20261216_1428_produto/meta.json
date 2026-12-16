@@ -1,0 +1,22 @@
+{
+ "conta": "inovaresites",
+ "marca": "Inovare Sites",
+ "capa": "Esse modelo de landing page com vídeo funciona para o meu tipo de produto?",
+ "origem": "roteiro do vídeo de produto",
+ "slides": [
+  {
+   "titulo": "O problema",
+   "texto": "Eu tentava explicar meu produto só com textos longos, mas o visitante ia embora sem entender."
+  },
+  {
+   "titulo": "Como funciona",
+   "texto": "A landing page pronta com vídeo de demonstração apresenta seu produto e mostra ele funcionando de verdade."
+  },
+  {
+   "titulo": "O resultado",
+   "texto": "Hoje a apresentação é clara e o interessado entende rápido, transformando cada visita em cliente."
+  }
+ ],
+ "legenda": "Uma boa apresentação de vendas faz toda a diferença para o seu negócio. Apresente seu produto com clareza na internet.\n\nSaiba mais, link no perfil.\n\n👉 Chame no direct • link no perfil",
+ "gerado_em": "2026-12-16T14:28:13"
+}

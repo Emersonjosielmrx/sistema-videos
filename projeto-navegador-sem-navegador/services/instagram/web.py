@@ -166,13 +166,34 @@ class InstagramWeb:
         conn = next((x.get("clips_connection") for x in d.values() if isinstance(x, dict) and "clips_connection" in x),
                     None) or next((x for x in d.values() if isinstance(x, dict) and "edges" in x), {})
         out = []
-        for e in conn.get("edges", []):
-            md = e.get("node", {}).get("media", {})
-            out.append({"codigo": md.get("code"), "id": md.get("pk") or md.get("id"), "views": md.get("play_count"),
-                        "curtidas": md.get("like_count"), "comentarios": md.get("comment_count"),
-                        "quando": md.get("taken_at"),
-                        "legenda": ((md.get("caption") or {}).get("text") or "")[:120]})
-        return out
+
+        def _junta(conn):
+            for e in conn.get("edges", []):
+                md = e.get("node", {}).get("media", {})
+                out.append({"codigo": md.get("code"), "id": md.get("pk") or md.get("id"), "views": md.get("play_count"),
+                            "curtidas": md.get("like_count"), "comentarios": md.get("comment_count"),
+                            "quando": md.get("taken_at"),
+                            "legenda": ((md.get("caption") or {}).get("text") or "")[:120]})
+        _junta(conn)
+        # 16/12: paginacao - a 1a consulta traz no maximo 12; o resto vem pela _connection (after=end_cursor)
+        mp = self.modelos.get("PolarisProfileReelsTabContentQuery_connection")
+        paginas = 0
+        while mp and len(out) < quantos and paginas < 5:
+            pi = conn.get("page_info") or {}
+            if not pi.get("has_next_page") or not pi.get("end_cursor"):
+                break
+            vp = self._variaveis(mp, target_user_id=alvo, id=alvo, after=pi["end_cursor"],
+                                 first=min(12, quantos - len(out)))
+            dp = self.graphql("PolarisProfileReelsTabContentQuery_connection", vp)
+            conn = next((x.get("clips_connection") for x in dp.values() if isinstance(x, dict)
+                         and "clips_connection" in x), None) or next(
+                (x for x in dp.values() if isinstance(x, dict) and "edges" in x), {})
+            antes = len(out)
+            _junta(conn)
+            paginas += 1
+            if len(out) == antes:
+                break
+        return out[:quantos]
 
     def posts(self, quantos=12):
         """Posts do feed (fotos, carrossel e Reels): tipo, curtidas, comentários (o feed não traz views)."""

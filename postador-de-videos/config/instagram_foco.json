@@ -1,19 +1,20 @@
 {
-  "_doc": "14/11 dona ('Instagram: veja a melhor estratégia e faça'). Só estas contas postam (as 5 com seguidores em 14/11); max 2 Reels/dia cada, >= 4 h entre Reels. As outras ficam paradas (nada apagado). Desligar: env INSTA_FOCO=0 ou apagar este arquivo. Pesquisa: D:/postador-de-videos/INSTAGRAM_ESTRATEGIA.md",
-  "contas": [
-    "sintetizerisada",
-    "fakenews.ia4",
-    "_lucrocomia_",
-    "iapro.mentoria",
-    "futebolcom.ia2",
-    "inovaremanhwabr4",
-    "inovareagenda",
-    "inovaresites",
-    "inovarecrm",
-    "inovareclone"
-  ],
-  "max_dia": 3,
-  "intervalo_min": 180,
-  "_01dez": "01/12 dona ('poe esses insta pra voltar a postar'): adicionadas inovaremanhwabr4 (IP 9 exclusivo, logada) + 4 contas Graph API nao pausadas (inovareagenda, inovaresites, inovarecrm, inovareclone). Contas suspensas/inativas e IPs repetidos ficaram de fora.",
-  "_14dez": "14/12 chat central (dona: 'postar no maximo em todos'): max_dia 2->3, intervalo 240->180. Voltar: .bak_14dez_max3. Se aparecer recusa/inativa em 2+ contas no mesmo dia, voltar."
+ "_doc": "14/11 dona ('Instagram: veja a melhor estratégia e faça'). Só estas contas postam (as 5 com seguidores em 14/11); max 2 Reels/dia cada, >= 4 h entre Reels. As outras ficam paradas (nada apagado). Desligar: env INSTA_FOCO=0 ou apagar este arquivo. Pesquisa: D:/postador-de-videos/INSTAGRAM_ESTRATEGIA.md",
+ "contas": [
+  "sintetizerisada",
+  "fakenews.ia4",
+  "_lucrocomia_",
+  "iapro.mentoria",
+  "futebolcom.ia2",
+  "inovaremanhwabr4",
+  "inovareagenda",
+  "inovaresites",
+  "inovarecrm",
+  "inovareclone"
+ ],
+ "max_dia": 4,
+ "intervalo_min": 180,
+ "_01dez": "01/12 dona ('poe esses insta pra voltar a postar'): adicionadas inovaremanhwabr4 (IP 9 exclusivo, logada) + 4 contas Graph API nao pausadas (inovareagenda, inovaresites, inovarecrm, inovareclone). Contas suspensas/inativas e IPs repetidos ficaram de fora.",
+ "_14dez": "14/12 chat central (dona: 'postar no maximo em todos'): max_dia 2->3, intervalo 240->180. Voltar: .bak_14dez_max3. Se aparecer recusa/inativa em 2+ contas no mesmo dia, voltar.",
+ "_16dez": "16/12 chefe (dona: 'postar ao maximo'): max_dia 3->4 (6 dias com 0 recusa; 180 min de intervalo cabe 4 na janela 11:00-22:30). Voltar: .bak_16dez_max4"
 }
