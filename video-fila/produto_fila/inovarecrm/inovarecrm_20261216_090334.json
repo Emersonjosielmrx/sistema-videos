@@ -1,0 +1,155 @@
+{
+ "conta": "inovarecrm",
+ "produto": "crm_chatwoot",
+ "marca": "Inovare CRM",
+ "titulo": "Do controle em planilhas à gestão de tickets",
+ "legenda": "Planilhas paralelas dificultam acompanhar cada pendência. Com um CRM feito a partir do Chatwoot, atendimento, tickets e histórico ficam num só lugar. Link no perfil.\n\n👉 Chame no direct • link no perfil",
+ "roteiro": {
+  "gancho_tela": "Chamados perdidos em planilhas?",
+  "pergunta_cliente": "Ainda controla os chamados dos clientes em planilhas paralelas?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Eu controlava os chamados em planilhas separadas e, a cada atualização, alguma pendência ficava para trás.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "standing in a tidy, well lit modern office with a clean desk and a laptop, professional atmosphere",
+    "real_tema": "dono de negócio que controlava pendências em planilhas paralelas",
+    "destaques": [
+     "planilhas separadas",
+     "pendência ficava para trás"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261216_090515_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "O CRM Chatwoot IA reúne o atendimento e os tickets numa só plataforma, com o histórico de cada cliente ao lado.",
+    "visual": "veo",
+    "prompt_en": "a tidy small Brazilian office at golden hour, a team member working at a clean desk with a laptop, warm soft light, cinematic, no text, seen from the side",
+    "cenario_en": "",
+    "real_tema": "atendimento e tickets reunidos na mesma plataforma",
+    "destaques": [
+     "histórico de cada cliente"
+    ],
+    "conversa": [
+     {
+      "de": "cliente",
+      "texto": "Oi, qual o andamento do meu chamado?"
+     },
+     {
+      "de": "empresa",
+      "texto": "Olá! Seu ticket está aberto e já vejo todo o seu histórico aqui."
+     },
+     {
+      "de": "cliente",
+      "texto": "Ótimo, e a minha solicitação anterior?"
+     },
+     {
+      "de": "empresa",
+      "texto": "Também está registrada no seu histórico. Vou acompanhar as duas por aqui."
+     }
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Hoje gerencio cada ticket dentro do sistema, sem planilha paralela e sem pendência esquecida.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "standing in a tidy, well lit modern office with a clean desk and a laptop, professional atmosphere",
+    "real_tema": "gestão completa de tickets e histórico na mesma plataforma",
+    "destaques": [
+     "cada ticket",
+     "sem planilha paralela"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261216_090515_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261216_090515_1.png"
+   }
+  ],
+  "legenda": "Planilhas paralelas dificultam acompanhar cada pendência. Com um CRM feito a partir do Chatwoot, atendimento, tickets e histórico ficam num só lugar. Link no perfil.",
+  "titulo": "Do controle em planilhas à gestão de tickets",
+  "modelo_roteiro": "gemini-4-argon",
+  "pauta_id": "planilha_para_crm_tickets",
+  "pauta_tipo": "antes_depois",
+  "tempo_roteiro_s": 100,
+  "tentativas_roteiro": 4
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "pica_pau",
+ "efeito_transicao": "glitch",
+ "trilha": "calm_chill.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\inovarecrm_20261216_090334\\dono_3.mp4",
+ "duracao_s": 33.32,
+ "trava_final": {
+  "ok": true,
+  "motivos": [],
+  "obs": "versão do editor (nota dos verificadores)"
+ },
+ "formato": "explicativo+veo+editor",
+ "gerado_em": "2026-12-16T10:02:47",
+ "variante": "cinco_veo",
+ "cenas_dono_feitas": [
+  1,
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [
+  2
+ ],
+ "veo_extra_feitos": [
+  "abertura",
+  "cartao"
+ ],
+ "veo_total": 5,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.94,
+   "fala": "Ainda controla os chamados dos clientes em planilhas paralelas?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.94,
+   "fim": 12.39,
+   "fala": "Eu controlava os chamados em planilhas separadas e, a cada atualização, alguma pendência ficava para trás.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 12.39,
+   "fim": 21.63,
+   "fala": "O CRM Chatwoot IA reúne o atendimento e os tickets numa só plataforma, com o histórico de cada cliente ao lado.",
+   "tipo": "veo"
+  },
+  {
+   "n": 3,
+   "ini": 21.63,
+   "fim": 29.38,
+   "fala": "Hoje gerencio cada ticket dentro do sistema, sem planilha paralela e sem pendência esquecida.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 29.38,
+   "fim": 33.32,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ],
+ "lapidar": {
+  "nota": 8.75,
+  "notas": {
+   "legibilidade": 10.0,
+   "movimento": 8.0,
+   "roteiro_marca": 10.0,
+   "diretor": 7.0
+  },
+  "graves": 0,
+  "reprovar": false,
+  "motivo": ""
+ },
+ "editor": true
+}

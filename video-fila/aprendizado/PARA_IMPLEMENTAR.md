@@ -1,6 +1,6 @@
 # Aprendizado com os parceiros — PARA IMPLEMENTAR (refeito a cada rodada; não editar à mão)
 
-Atualizado 16/12/2026 05:32. Gerado por D:\video-fila\aprendizado.py.
+Atualizado 16/12/2026 09:15. Gerado por D:\video-fila\aprendizado.py.
 
 OBRIGATÓRIO (dona 01/11): ninguém implanta isto sozinho — o chat que for melhorar vídeo analisa estes itens
 ANTES de editar e marca cada um. Passo a passo: D:\video-fila\aprendizado\LEIA_ANTES_DE_MELHORAR.md
@@ -14,21 +14,9 @@ com backup) ou descartar com motivo. Depois:
 Candidato = o dono não respondeu em 24 h e a nota era >= 7: é sugestão, não ordem. Cuidado com o que já existe
 na produção, com humor/visual que derruba monetização e com marca do parceiro (não copiar marca).
 
-## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (2)
+## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (0)
 
-### 1. [visual] Inclusão de boneco/action figure físico interagindo com o apresentador em cromaqui dinâmico com fundos temáticos alternados
-- visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
-- como aplicar: Usar uma miniatura colecionável na mão do apresentador durante explicações de lore ou comparações de poder em vídeos de animes.
-- por que é novo: Mistura cenas de anime com o apresentador segurando uma miniatura real de colecionável (ex: Goku) em frente a colagens temáticas de fundo.
-- exemplos: https://www.youtube.com/watch?v=7M3LqLNI1Ms seg 254.5 (trecho 83704214.mp4)
-- ids: 83704214
-
-### 2. [visual] Mapa ilustrativo rústico com marcação em X vermelho de localização
-- visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
-- como aplicar: Gerar ou utilizar assets de mapas em estilo desenho à mão com overlays vermelhos de marcação (tipo caça ao tesouro) para contextualizar geografia de cenas.
-- por que é novo: Usamos recursos minimalistas e modernos; um mapa estilo pergaminho antigo com anotações visuais dinâmicas é excelente para vídeos de contagem/história.
-- exemplos: https://www.youtube.com/watch?v=YOPZbW seg 876.3 (trecho 17bac543.mp4)
-- ids: 17bac543
+(nenhum)
 
 ## B. Candidatos (sem resposta em 24 h): 519 grupo(s), os 40 mais fortes
 

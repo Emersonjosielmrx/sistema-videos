@@ -1,15 +1,15 @@
 import { registerRoot, Composition } from 'remotion';
-import { Main } from './videos/advance_novoestrela_20261215_070115/Video';
+import { VideoMain } from './videos/globosolarenergiag_20261216_090053/Video';
 
 export const Root = () => {
   return (
     <Composition
       id="Main"
-      component={Main}
+      component={VideoMain}
       fps={30}
       width={1080}
       height={1920}
-      durationInFrames={Math.ceil(34.36 * 30)}
+      durationInFrames={Math.ceil(28.05 * 30)}
     />
   );
 };

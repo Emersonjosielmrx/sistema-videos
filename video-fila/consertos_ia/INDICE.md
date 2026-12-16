@@ -2460,3 +2460,4 @@
 - 2026-12-16 03:18 | aplicar | CONSERTEI | CONSERTO PEDIDO PELA VIGILÂNCIA. PROBLEMA: celulares: 3 celulares fora do adb EVIDÊNCIA: fora: 100.75.139.24:5555, 100.8 → [20261216_031707_3ad6.md](20261216_031707_3ad6.md)
 - 2026-12-16 03:21 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: FacebookVigia (0x1, 16 00:20) EVIDÊNCIA: Achado pela RO → [20261216_003130_c6f7.md](20261216_003130_c6f7.md)
 - 2026-12-16 06:33 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: FacebookVigia (0x1, 16 06:20) EVIDÊNCIA: Achado pela RO → [20261216_063140_3639.md](20261216_063140_3639.md)
+- 2026-12-16 11:33 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): instagram: 3 posts até 11:30, normal ~7 EVIDÊNCIA: ledger/logs de instagram: hoje → [20261216_113112_23bf.md](20261216_113112_23bf.md)

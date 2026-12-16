@@ -103,3 +103,7 @@ Instagram MS: Reel 08:40, 11:40, 14:40, 17:40, 20:40 (`MSEnergy_PostarInsta`) e 
 - 15/12 17:45 flow_bot.py mudanca 8 (bak .bak-20261215-modelolite): causa vista no print nada_comecou 17:12 - o texto do pedido mandava 'use Veo 3.1 - Fast model', o Flow responde 'not available on your current plan' e o agente para perguntando. _enrich_prompt troca Fast por Lite. Mudanca 7 (diag) fica.
 
 - 15/12 18:50 FLOW VOLTOU: mudanca 8 (flow_bot pede Veo 3.1 - Lite) + 6 (seta do painel) -> 3 videos salvos 18:07, 18:34, 18:39 (inovaremanhwaverse/esp, hp). Primeiro clipe do Flow desde 10/12.
+
+- 16/12 09:15 gera_auto.py mudanca 9 (bak .bak-20261216-diagurl): SO diagnostico - a linha 'bloco novo -> baixando' agora grava tag e URL do download. Motivo: 2 de 25 videos do Flow (15/12 18:39 e 16/12 04:14) sairam 360x640 (621/854 KB); nao e foto nem tentativa (ambos com e sem). Proximo: comparar URL dos 360 x 720 e so entao corrigir.
+
+- 16/12 11:20 MELHORIAS item 2 (maquinas): causa achada, sem mudanca. desktop (100.73.7.19 desktop-su00b7v) OFFLINE no Tailscale ha 19 dias (ssh porta 2223 timeout) - precisa ligar/religar o Tailscale nele; pc2 com C: 2,6 GB livres (controlador nao manda trabalho <5 GB) - avisar, nao apagar. Mud 9 (diag URL): 7 videos novos todos 720p, sem 360p ainda - segue ligada.

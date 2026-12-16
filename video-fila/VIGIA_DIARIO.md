@@ -1519,3 +1519,9 @@ STATUS: OK
 - Causa provável: Instabilidade momentânea de rede ou latência temporária na consulta à VPS/proxy.
 - CONSERTO PROPOSTO: Nenhum (Modo Sócio-Aviso — falha transiente de rede)
 - Estado: NADA A FAZER
+
+## 20261216_0816 — recap longo: status da VPS ilegível (URLError: <urlopen error timed out>)
+- Motivo / O que achei (trecho de log): `tunel_painel.log` mostra falhas recorrentes de conexão SSH com timeout (`ssh: connect to host 62.171.128.241 port 22: Connection timed out`), causando a impossibilidade de ler o status remoto da VPS. Enquanto isso, os processos locais continuam operando normalmente.
+- Causa provável: Instabilidade momentânea de rede, queda de conectividade ou timeout na consulta remota à VPS via SSH/tunelamento.
+- CONSERTO PROPOSTO: Nenhum (Modo Só-Aviso — falha transiente de rede na VPS, sem intervenção necessária).
+- Estado: NADA A FAZER

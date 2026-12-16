@@ -1,4 +1,4 @@
-# Vigilância 24 h — 2026-12-16T07:51:35
+# Vigilância 24 h — 2026-12-16T11:51:06
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
@@ -6,25 +6,25 @@
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
 - tarefa GloboSolar_Reel terminou com erro 267014
-- tarefa GloboSolar_Carrossel terminou com erro 267014
-- Carrossel Advance Solar: sem sucesso há 286 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 201 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 284 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 159 h (limite 30 h)
-- Longos no YouTube: sem sucesso há 371 h (limite 36 h)
+- facebook: mesmo erro 6x em 6 h
+- facebook: mesmo erro 6x em 6 h
+- Carrossel Advance Solar: sem sucesso há 290 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 205 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 288 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 163 h (limite 30 h)
+- Longos no YouTube: sem sucesso há 375 h (limite 36 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - celulares: 3 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 16 06:10)
 - [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 16 06:20)
-- [ronda] TAREFAS COM ERRO: GloboSolar_Carrossel (0x41306, 15 23:20)
-- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 15 21:20)
+- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 16 09:20)
 - [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 16 01:30)
-- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 35 h (limite 30 h)
+- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 39 h (limite 30 h)
 - [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 - [ronda] hp: !! servicos falhos: systemd-coredump@0-379137-0.service
 
-## Casos abertos (124)
+## Casos abertos (125)
 - [revisar] [ronda] TAREFAS COM ERRO: ShortsNoASUSX (0x1, 30 18:16) (gemini-4-argon)
 - [revisar] celulares: 6 vídeos esperando conferência da troca da @ (gemini/gemini-4-hydrogen)
 - [consertar] Longos no YouTube: sem sucesso há 36 h (limite 36 h) (gemini/gemini-4-hydrogen)
@@ -149,6 +149,7 @@
 - [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): GoogleUpdaterTaskSystem160.0.8193.0{D3FD4F12-8D91-4347-B794-04AC6CD2FFF5} (-)
 - [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: GoogleUpdaterTaskSystem159.0.8140.0{F7890B82-EACE-43C7-9B14-62D8EFDA7345} (-)
 - [consertar] [ronda] TAREFAS COM ERRO: FacebookVigia (0x1, 16 06:20) (-)
+- [consertar] instagram: 3 posts até 11:30, normal ~7 (-)
 
 ## Últimos fechados
 - [sem_mudanca] Facebook Esporte Noturno: 0 Reels hoje — gemini-4-argon / -

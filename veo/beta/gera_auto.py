@@ -1416,7 +1416,7 @@ def _gerar_impl(prompt, out_path, image, aspect, modelo, duration, log, porta=No
             for k, it in novos.items():
                 url = _video_do_bloco(page, it, log)
                 if url:
-                    log(f"bloco novo {k[:10]}... -> baixando")
+                    log(f"bloco novo {k[:10]}... -> baixando tag={it['tag']} url={url[:160]}")
                     if _baixar_url(page, url, out_path, log):
                         return True
                 else:
