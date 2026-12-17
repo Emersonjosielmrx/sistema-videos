@@ -1535,3 +1535,8 @@ STATUS: OK
 - Causa provável: Esgotamento temporário das cotas e validações das contas livres/verificadas nas plataformas de geração para o lote atual de recaps longos.
 - CONSERTO PROPOSTO: Nenhum (Modo Só-Aviso — aguardar a renovação natural das cotas e liberação das contas).
 - Estado: NADA A FAZER
+## 20261216_2215 — recap longo: 25 de 25 GPUs sem conta livre/verificada (contas verificadas: 0 de 90)
+- Motivo / O que achei (trecho de log): anime_health_monitor.log / anime_ocioso.log indicam que o recap longo está pausado porque todas as 25 GPUs estão sem conta livre ou verificada, com um total de 0 contas verificadas de 90.
+- Causa provável: Esgotamento temporário das cotas e validações das contas livres/verificadas nas plataformas de geração para o lote atual de recaps longos.
+- CONSERTO PROPOSTO: Nenhum (Modo Só-Aviso — aguardar a renovação natural das cotas e liberação das contas).
+- Estado: NADA A FAZER
