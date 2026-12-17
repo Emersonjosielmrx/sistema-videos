@@ -1,5 +1,6 @@
 # CLAUDE-CODE-VIDEO — DECISÕES (mais nova em cima)
 
+- 17/12 16:44 [melhorador] APLICADO: exigir_movimento_continuo_robusto_e_variado (remotion/EDITOR.md) — hipótese: Aumentar a exigência de variação de movimento nas cenas resolve diretamente o defeito de baixo movimento e repetição visual estática entre quadros consecutivos medido nos vídeos.; base 1ª versão 8.75; julga em 2 vídeo(s) de anuncio; desfazer: copiar 20261217_164454_EDITOR.md de volta. Modelos: {'analista': 'agy/gemini-3.8-flash-high', 'propositor': 'agy/gemini-3.8-flash-high', 'critico': 'agy/gemini-3.8-flash-high'}
 - 14/12 12:50 [melhorador] ficou: Movimento contínuo em 100% das cenas e elementos — 1ª versão 7.75 → 7.88
 - 14/12 09:04 [melhorador] APLICADO: Movimento contínuo em 100% das cenas e elementos (remotion/EDITOR.md) — hipótese: Aumentar a variação de movimento em todas as cenas e elementos, incluindo o botão de CTA, garantirá que o vídeo seja mais dinâmico e prenda a atenção do espectador, combatendo a estagnação visual.; base 1ª versão 7.75; julga em 2 vídeo(s) de anuncio; desfazer: copiar 20261214_090441_EDITOR.md de volta. Modelos: {'analista': 'agy/gemini-3.8-flash-high', 'propositor': 'agy/gemini-3.8-flash-high', 'critico': 'agy/gemini-3.8-flash-high'}
 - 13/12 20:16 [melhorador] ficou: aumentar_variacao_movimento_minimo — 1ª versão 8.0 → 7.75

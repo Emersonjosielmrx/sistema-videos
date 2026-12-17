@@ -1,8 +1,8 @@
-# Teste gradual de formatos e vozes — 17/12 14:35
+# Teste gradual de formatos e vozes — 17/12 17:35
 
 Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: recapd `bin\anime_testes.py`, config `config\testes_voz.json` (ligado=True, 15% dos Shorts com clone + 15% pros promovidos).
 
-**Controle (solo):** 1262.5 de 2612 Shorts medidos passaram da mediana do canal (taxa 0.48). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
+**Controle (solo):** 1266.5 de 2618 Shorts medidos passaram da mediana do canal (taxa 0.48). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
 
 | Item | Estado | Produzidos | Refeitos solo | Segurados | Postados | Medidos 48 h | Vitórias | Taxa | Views (mediana) | Continuaram (mediana) | Áudio ok/ruim | Falhas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -21,7 +21,7 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | formato:escolinha | testando | 5 | 0 | 0 | 4 | 1 | 3.0/4 | 0.67 | 317 | 28% (1) | 5/0 | 0 |
 | formato:videocassetadas | testando | 2 | 0 | 0 | 2 | 0 | 1.5/4 | 0.42 | - | - | 2/0 | 0 |
 | voz:cell | testando | 3 | 0 | 0 | 3 | 3 | 4.0/4 | 0.83 | 1204 | 51% (2) | 3/0 | 0 |
-| voz:naruto | testando | 7 | 0 | 0 | 4 | 4 | 4.0/4 | 0.83 | 1097 | 67% (1) | 6/0 | 0 |
+| voz:naruto | testando | 7 | 0 | 0 | 4 | 3 | 4.0/4 | 0.83 | 1097 | 67% (1) | 6/0 | 0 |
 | voz:pato_donald | testando | 3 | 0 | 0 | 3 | 1 | 1.0/4 | 0.33 | 14 | - | 3/0 | 0 |
 | formato:cameo_interrupcao | testando | 3 | 0 | 0 | 2 | 2 | 1.0/3 | 0.40 | 31 | - | 2/0 | 0 |
 | formato:madruga_chaves | testando | 11 | 1 | 0 | 4 | 2 | 2.0/3 | 0.60 | 986 | 23% (1) | 6/0 | 0 |
@@ -48,7 +48,7 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | formato:trio_chaves | testando | 4 | 0 | 0 | 2 | 1 | 0.5/1 | 0.50 | 0 | - | 2/0 | 0 |
 | voz:alex_madagascar | testando | 1 | 0 | 0 | 1 | 0 | 0.0/1 | 0.33 | - | - | 1/0 | 0 |
 | voz:anya_forger | testando | 1 | 0 | 0 | 1 | 0 | 1.0/1 | 0.67 | - | 61% (1) | 1/0 | 0 |
-| voz:ashe_overwatch | testando | 1 | 0 | 0 | 1 | 0 | 0.0/1 | 0.33 | - | - | 1/0 | 0 |
+| voz:ashe_overwatch | testando | 1 | 0 | 0 | 1 | 0 | 0.0/1 | 0.33 | - | 18% (1) | 1/0 | 0 |
 | voz:ashley_graham_re4_remake | testando | 3 | 0 | 0 | 1 | 1 | 1.0/1 | 0.67 | 1741 | - | 3/0 | 0 |
 | voz:asta | testando | 1 | 0 | 0 | 1 | 1 | 0.0/1 | 0.33 | 0 | - | 1/0 | 0 |
 | voz:bulma | testando | 1 | 0 | 0 | 1 | 0 | 0.0/1 | 0.33 | - | 11% (1) | 1/0 | 0 |

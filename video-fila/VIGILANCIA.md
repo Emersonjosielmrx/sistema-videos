@@ -1,33 +1,37 @@
-# Vigilância 24 h — 2026-12-17T15:50:54
+# Vigilância 24 h — 2026-12-17T19:51:02
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (23)
+## Alarmes desta volta (27)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
-- tarefa GloboSolar_Reel terminou com erro 267014
-- tiktok: 28 posts até 15:50, normal ~60
+- tarefa GloboSolar_Reel terminou com erro 2147943467
+- tiktok: 30 posts até 19:50, normal ~68
 - facebook: mesmo erro 6x em 6 h
 - facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 318 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 233 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 316 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 191 h (limite 30 h)
-- Longos no YouTube: sem sucesso há 403 h (limite 36 h)
+- Carrossel Advance Solar: sem sucesso há 322 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 237 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 320 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 195 h (limite 30 h)
+- Longos no YouTube: sem sucesso há 407 h (limite 36 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal imovelemfoco com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
-- celulares: mesmo erro 10x em 6 h
+- celulares: mesmo erro 5x em 6 h
+- celulares: mesmo erro 4x em 6 h
 - celulares: 3 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 17 06:10)
 - [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 17 06:20)
-- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 17 13:20)
+- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x8007042B, 17 17:20)
 - [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 17 01:30)
-- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 67 h (limite 30 h)
-- [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
-- [ronda] hp: !! servicos falhos: systemd-coredump@0-379137-0.service
+- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 71 h (limite 30 h)
+- [ronda] asusx: [asusx] !! FORA
+- [ronda] hp: [hp] !! FORA
+- [ronda] sti: [sti] !! FORA
+- [ronda] asus: !! RAM LIVRE ABAIXO DE 500 MB (112 MB)
+- [ronda] asus: !! TEMPERATURA ACIMA DE 90 C (91 C)
 
-## Casos abertos (122)
+## Casos abertos (126)
 - [revisar] [ronda] TAREFAS COM ERRO: ShortsNoASUSX (0x1, 30 18:16) (gemini-4-argon)
 - [revisar] celulares: 6 vídeos esperando conferência da troca da @ (gemini/gemini-4-hydrogen)
 - [consertar] canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (gemini-4-argon)
@@ -150,9 +154,12 @@
 - [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): GhScope (-)
 - [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): AbrirLoginsDona_17dez (-)
 - [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): LogarFilaDona (-)
+- [consertar] [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x8007042B, 17 17:20) (-)
+- [consertar] [ronda] sti: [sti] !! FORA (-)
+- [consertar] [ronda] asus: !! TEMPERATURA ACIMA DE 90 C (91 C) (-)
+- [vigia_rodando] celulares: mesmo erro 4x em 6 h (-)
 
 ## Últimos fechados
-- [falso] [ronda] TAREFAS COM ERRO: FacebookVigia (0x1, 16 00:20) — - / -
 - [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): PushStore — - / -
 - [falso] Facebook Assist-IA Investimentos: 0 Reels hoje — - / -
 - [sem_mudanca] Longos no YouTube: sem sucesso há 36 h (limite 36 h) — gemini-4-argon / -
@@ -165,6 +172,7 @@
 - [sem_mudanca] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): ClaudeLogin1995 — gemini-4-argon / -
 - [falso] [ronda] TAREFAS COM ERRO: PlantaoTelegram (0x1, 17 01:19) — - / -
 - [falso] [ronda] TAREFAS COM ERRO: ShortsNoITAU (0x41306, 17 01:11) — - / -
+- [falso] [ronda] hp: !! servicos falhos: systemd-coredump@0-379137-0.service — - / -
 - [falso] [ronda] hp: !! servicos falhos: systemd-coredump@0-379137-0.service — - / -
 - [falso] [ronda] hp: !! servicos falhos: systemd-coredump@0-379137-0.service — - / -
 

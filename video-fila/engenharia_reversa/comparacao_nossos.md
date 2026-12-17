@@ -1,4 +1,4 @@
-# Os nossos Shorts medidos — 17/12 15:13
+# Os nossos Shorts medidos — 17/12 19:33
 
 Gerado por `medir_nossos.py` (sem IA). Medidos 761: elegíveis 255, não elegíveis 457, sem dado 49. Elegível = o feed deu o lote de teste (Fable ER_01).
 
@@ -16,7 +16,7 @@ Gerado por `medir_nossos.py` (sem IA). Medidos 761: elegíveis 255, não elegív
 | vol_2s | -16.40 | -16.60 |
 | vol_dif | 0.40 | 0.30 |
 | silencio_ini_s | 0.00 | 0.00 |
-| pct_media | 55.61 | 47.76 |
+| pct_media | 55.25 | 47.76 |
 
 ### Elegível (A) x não elegível (B) — no MESMO canal (23 canais)
 
@@ -30,7 +30,7 @@ Gerado por `medir_nossos.py` (sem IA). Medidos 761: elegíveis 255, não elegív
 | vol_2s | +0.00 | 11 / 10 |
 | vol_dif | +0.15 | 13 / 10 |
 | silencio_ini_s | +0.00 | 2 / 0 |
-| pct_media | +2.70 | 13 / 10 |
+| pct_media | +1.54 | 12 / 11 |
 
 ## 2. Entre os elegíveis: 2º lote x só o 1º
 
@@ -46,7 +46,7 @@ Gerado por `medir_nossos.py` (sem IA). Medidos 761: elegíveis 255, não elegív
 | vol_2s | -16.60 | -16.40 |
 | vol_dif | 0.40 | 0.50 |
 | silencio_ini_s | 0.00 | 0.00 |
-| pct_media | 85.59 | 41.64 |
+| pct_media | 85.59 | 41.37 |
 
 ### 2º lote (A) x 1º lote (B) — no MESMO canal (19 canais)
 
@@ -60,7 +60,7 @@ Gerado por `medir_nossos.py` (sem IA). Medidos 761: elegíveis 255, não elegív
 | vol_2s | +0.00 | 8 / 9 |
 | vol_dif | +0.00 | 9 / 9 |
 | silencio_ini_s | +0.00 | 0 / 0 |
-| pct_media | +43.01 | 19 / 0 |
+| pct_media | +43.68 | 19 / 0 |
 
 ## 3. Duração
 
@@ -68,7 +68,7 @@ Gerado por `medir_nossos.py` (sem IA). Medidos 761: elegíveis 255, não elegív
 |---|---|---|---|
 | 0–20 s | 65 | 41% | 104.215 |
 | 20–30 s | 166 | 38% | 66.43 |
-| 30–45 s | 165 | 43% | 53.32 |
+| 30–45 s | 165 | 43% | 51.83 |
 | 45–60 s | 106 | 34% | 45.36 |
 | 60–90 s | 149 | 33% | 37.7 |
 | 90–999 s | 110 | 24% | 30.1 |

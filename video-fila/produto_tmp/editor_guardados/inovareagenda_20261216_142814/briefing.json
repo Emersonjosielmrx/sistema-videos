@@ -1,0 +1,461 @@
+{
+ "marca": "Inovare Agenda",
+ "produto": "Agenda IA",
+ "publico": "clínicas, consultórios, salões, barbearias, estúdios e prestadores de serviço que vivem de horário marcado",
+ "fatos": [
+  "Agendamentos automaticos com IA",
+  "Agendamentos automáticos 24h",
+  "IA agenda, confirma e reagenda sozinha, direto no WhatsApp, sem conflito e sem duplo agendamento. Recepção humana custa 2500 por mês; a Agenda IA trabalha 24 horas a partir de 199."
+ ],
+ "cliente_real": false,
+ "cores": {
+  "marca": "#F59E0B",
+  "apoio": "#1F2937",
+  "fundo_escuro": "#1F2937",
+  "destaque": "#F59E0B",
+  "texto_sobre_marca": "#121216"
+ },
+ "arroba": "@inovareagenda",
+ "convite": "Chame no direct",
+ "convite_voz": "Chame a gente no direct.",
+ "titulo": "Agendamentos automáticos no horário de almoço",
+ "gancho_tela": "Almoço sem resposta?",
+ "duracao_s": 31.87,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.31,
+   "tipo": "pergunta",
+   "fala": "Quem responde os clientes quando estamos almoçando?",
+   "rotulo": null,
+   "conversa": null,
+   "foto": "img_0.jpg"
+  },
+  {
+   "n": 1,
+   "ini": 3.96,
+   "fim": 11.08,
+   "tipo": "dono",
+   "fala": "Enquanto a equipe para para almoçar, as mensagens chegam e ficam sem resposta no WhatsApp.",
+   "rotulo": "O problema",
+   "conversa": null,
+   "video": "dono_1.mp4"
+  },
+  {
+   "n": 2,
+   "ini": 10.73,
+   "fim": 19.71,
+   "tipo": "conversa",
+   "fala": "A Agenda IA assume o plantão e faz os agendamentos automáticos direto no WhatsApp, vinte e quatro horas.",
+   "rotulo": "Como funciona",
+   "conversa": [
+    {
+     "de": "cliente",
+     "texto": "Tem horário para corte hoje à tarde?"
+    },
+    {
+     "de": "empresa",
+     "texto": "Olá! Temos às 15h. Posso confirmar?"
+    },
+    {
+     "de": "cliente",
+     "texto": "Por favor, pode sim."
+    },
+    {
+     "de": "empresa",
+     "texto": "Horário confirmado com sucesso!"
+    }
+   ],
+   "foto": "img_2.jpg"
+  },
+  {
+   "n": 3,
+   "ini": 19.36,
+   "fim": 28.28,
+   "tipo": "imagem",
+   "fala": "Nenhum cliente fica esperando. A IA agenda e confirma sozinha, sem conflito e sem duplo agendamento.",
+   "rotulo": "O resultado",
+   "conversa": null,
+   "foto": "img_3.jpg"
+  },
+  {
+   "n": 4,
+   "ini": 27.93,
+   "fim": 31.87,
+   "tipo": "cartao",
+   "fala": "Chame a gente no direct.",
+   "rotulo": null,
+   "conversa": null,
+   "foto": "img_4.jpg"
+  }
+ ],
+ "palavras": [
+  {
+   "p": "Quem",
+   "ini": 0.318,
+   "fim": 0.474,
+   "cena": 0
+  },
+  {
+   "p": "responde",
+   "ini": 0.486,
+   "fim": 0.955,
+   "cena": 0
+  },
+  {
+   "p": "os",
+   "ini": 0.967,
+   "fim": 1.051,
+   "cena": 0
+  },
+  {
+   "p": "clientes",
+   "ini": 1.063,
+   "fim": 1.556,
+   "cena": 0
+  },
+  {
+   "p": "quando",
+   "ini": 1.568,
+   "fim": 1.784,
+   "cena": 0
+  },
+  {
+   "p": "estamos",
+   "ini": 1.796,
+   "fim": 2.109,
+   "cena": 0
+  },
+  {
+   "p": "almoçando",
+   "ini": 2.121,
+   "fim": 2.842,
+   "cena": 0
+  },
+  {
+   "p": "Enquanto",
+   "ini": 3.956,
+   "fim": 4.436,
+   "cena": 1
+  },
+  {
+   "p": "a",
+   "ini": 4.436,
+   "fim": 4.596,
+   "cena": 1
+  },
+  {
+   "p": "equipe",
+   "ini": 4.596,
+   "fim": 5.036,
+   "cena": 1
+  },
+  {
+   "p": "para",
+   "ini": 5.036,
+   "fim": 5.236,
+   "cena": 1
+  },
+  {
+   "p": "para",
+   "ini": 5.036,
+   "fim": 5.476,
+   "cena": 1
+  },
+  {
+   "p": "almoçar,",
+   "ini": 5.476,
+   "fim": 6.276,
+   "cena": 1
+  },
+  {
+   "p": "as",
+   "ini": 6.616,
+   "fim": 6.756,
+   "cena": 1
+  },
+  {
+   "p": "mensagens",
+   "ini": 6.756,
+   "fim": 7.476,
+   "cena": 1
+  },
+  {
+   "p": "chegam",
+   "ini": 7.476,
+   "fim": 8.096,
+   "cena": 1
+  },
+  {
+   "p": "e",
+   "ini": 8.096,
+   "fim": 8.296,
+   "cena": 1
+  },
+  {
+   "p": "ficam",
+   "ini": 8.296,
+   "fim": 8.616,
+   "cena": 1
+  },
+  {
+   "p": "sem",
+   "ini": 8.616,
+   "fim": 8.916,
+   "cena": 1
+  },
+  {
+   "p": "resposta",
+   "ini": 8.916,
+   "fim": 9.536,
+   "cena": 1
+  },
+  {
+   "p": "no",
+   "ini": 9.536,
+   "fim": 9.696,
+   "cena": 1
+  },
+  {
+   "p": "WhatsApp.",
+   "ini": 9.696,
+   "fim": 10.276,
+   "cena": 1
+  },
+  {
+   "p": "A",
+   "ini": 11.219,
+   "fim": 11.303,
+   "cena": 2
+  },
+  {
+   "p": "Agenda",
+   "ini": 11.315,
+   "fim": 11.688,
+   "cena": 2
+  },
+  {
+   "p": "IA",
+   "ini": 11.7,
+   "fim": 12.962,
+   "cena": 2
+  },
+  {
+   "p": "assume",
+   "ini": 12.986,
+   "fim": 13.358,
+   "cena": 2
+  },
+  {
+   "p": "o",
+   "ini": 13.37,
+   "fim": 13.419,
+   "cena": 2
+  },
+  {
+   "p": "plantão",
+   "ini": 13.431,
+   "fim": 13.911,
+   "cena": 2
+  },
+  {
+   "p": "e",
+   "ini": 13.983,
+   "fim": 14.044,
+   "cena": 2
+  },
+  {
+   "p": "faz",
+   "ini": 14.056,
+   "fim": 14.284,
+   "cena": 2
+  },
+  {
+   "p": "os",
+   "ini": 14.296,
+   "fim": 14.404,
+   "cena": 2
+  },
+  {
+   "p": "agendamentos",
+   "ini": 14.416,
+   "fim": 15.125,
+   "cena": 2
+  },
+  {
+   "p": "automáticos",
+   "ini": 15.137,
+   "fim": 15.955,
+   "cena": 2
+  },
+  {
+   "p": "direto",
+   "ini": 15.967,
+   "fim": 16.375,
+   "cena": 2
+  },
+  {
+   "p": "no",
+   "ini": 16.387,
+   "fim": 16.471,
+   "cena": 2
+  },
+  {
+   "p": "WhatsApp",
+   "ini": 16.483,
+   "fim": 17.108,
+   "cena": 2
+  },
+  {
+   "p": "vinte",
+   "ini": 17.349,
+   "fim": 17.601,
+   "cena": 2
+  },
+  {
+   "p": "e",
+   "ini": 17.613,
+   "fim": 17.637,
+   "cena": 2
+  },
+  {
+   "p": "quatro",
+   "ini": 17.649,
+   "fim": 17.986,
+   "cena": 2
+  },
+  {
+   "p": "horas",
+   "ini": 17.998,
+   "fim": 18.431,
+   "cena": 2
+  },
+  {
+   "p": "Nenhum",
+   "ini": 19.855,
+   "fim": 20.192,
+   "cena": 3
+  },
+  {
+   "p": "cliente",
+   "ini": 20.204,
+   "fim": 20.636,
+   "cena": 3
+  },
+  {
+   "p": "fica",
+   "ini": 20.648,
+   "fim": 20.913,
+   "cena": 3
+  },
+  {
+   "p": "esperando",
+   "ini": 20.925,
+   "fim": 21.562,
+   "cena": 3
+  },
+  {
+   "p": "A",
+   "ini": 21.812,
+   "fim": 21.884,
+   "cena": 3
+  },
+  {
+   "p": "IA",
+   "ini": 21.896,
+   "fim": 23.158,
+   "cena": 3
+  },
+  {
+   "p": "agenda",
+   "ini": 23.17,
+   "fim": 23.639,
+   "cena": 3
+  },
+  {
+   "p": "e",
+   "ini": 23.651,
+   "fim": 23.711,
+   "cena": 3
+  },
+  {
+   "p": "confirma",
+   "ini": 23.723,
+   "fim": 24.204,
+   "cena": 3
+  },
+  {
+   "p": "sozinha",
+   "ini": 24.216,
+   "fim": 24.757,
+   "cena": 3
+  },
+  {
+   "p": "sem",
+   "ini": 24.877,
+   "fim": 25.082,
+   "cena": 3
+  },
+  {
+   "p": "conflito",
+   "ini": 25.094,
+   "fim": 25.682,
+   "cena": 3
+  },
+  {
+   "p": "e",
+   "ini": 25.706,
+   "fim": 25.743,
+   "cena": 3
+  },
+  {
+   "p": "sem",
+   "ini": 25.755,
+   "fim": 25.983,
+   "cena": 3
+  },
+  {
+   "p": "duplo",
+   "ini": 25.995,
+   "fim": 26.271,
+   "cena": 3
+  },
+  {
+   "p": "agendamento",
+   "ini": 26.283,
+   "fim": 26.981,
+   "cena": 3
+  },
+  {
+   "p": "Chame",
+   "ini": 28.419,
+   "fim": 28.768,
+   "cena": 4
+  },
+  {
+   "p": "a",
+   "ini": 28.78,
+   "fim": 28.84,
+   "cena": 4
+  },
+  {
+   "p": "gente",
+   "ini": 28.852,
+   "fim": 29.176,
+   "cena": 4
+  },
+  {
+   "p": "no",
+   "ini": 29.188,
+   "fim": 29.284,
+   "cena": 4
+  },
+  {
+   "p": "direct",
+   "ini": 29.297,
+   "fim": 29.91,
+   "cena": 4
+  }
+ ]
+}

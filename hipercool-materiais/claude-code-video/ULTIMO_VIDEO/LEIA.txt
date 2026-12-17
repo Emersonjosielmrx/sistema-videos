@@ -1,7 +1,9 @@
-Último vídeo do Claude Code Video: Fábrica de Conteúdo (fabricademarketing.ia) — 17/12 15:51
-Título: Conteúdo e Blog SEO Automáticos
-Arquivo original: D:\sistema\1-VIDEO\1-producao\anuncios\claude-code-video\saida\fabricademarketing.ia\fabricademarketing_ia_20261217_144054.mp4
-Nota dos verificadores (melhor versão): 9.0
-  rodada 1: 9.0 {'legibilidade': 10.0, 'movimento': 8.0, 'roteiro_marca': 10.0, 'diretor': 8.0}
+Último vídeo do Claude Code Video: Hermes Call (inovarecom.ia) — 17/12 18:48
+Título: O segredo para ligar e vender no WhatsApp 24h
+Arquivo original: D:\sistema\1-VIDEO\1-producao\anuncios\claude-code-video\saida\inovarecom.ia\inovarecom_ia_20261217_160144.mp4
+Nota dos verificadores (melhor versão): 8.75
+  rodada 1: 8.12 {'legibilidade': 9.0, 'movimento': 6.5, 'roteiro_marca': 10.0, 'diretor': 7.0}
+  rodada 2: 8.75 {'legibilidade': 10.0, 'movimento': 8.0, 'roteiro_marca': 10.0, 'diretor': 7.0}
+  rodada 3: 8.25 {'legibilidade': 10.0, 'movimento': 7.0, 'roteiro_marca': 9.0, 'diretor': 7.0}
 
 Quer opinar? Escreva em SUA_OPINIAO.txt (abaixo da linha). O próximo vídeo já usa a sua opinião como regra mais forte que a dos verificadores.

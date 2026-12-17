@@ -1,4 +1,4 @@
-{
+﻿{
  "_leia": "Melhorador do recap LONGO (dona 26/10: 'cópia do sistema de melhoria só pro vídeo longo, faz o que o chat faz: vê o vídeo feito e faz o próximo melhor/mais viral; fica pronto e só liga no meu sinal'). LIGAR/DESLIGAR = controle.json projeto 'melhorador_longo' etapa 'producao' (painel :8790). Modelos em ordem; o 1º que responder vale. Nada de Opus nem Kiro por agora (dona 27/10). Gemini tem histórico de quebrar o sistema: por isso ele só mexe nas ALAVANCAS abaixo (chave, tipo e faixa conferidos pelo código) e código vira PROPOSTA (PROPOSTAS.md) pra uma sessão forte ou a dona decidir.",
  "proibidos": [
   "kiro"
@@ -88,7 +88,7 @@
   "_leia": "27/10 (dona): 'analista' = júri por amostra com QUADROS (precisa ler imagem) — Gemini 3.8. 'decisor' = Argon puro com prazo curto (3º número, s) e, se demorar/falhar, Gemini 3.8 (2 rotas). Nada de Opus/Kiro (modelos_desligados) até a dona liberar. | 06/11 dona (\"coloque o Opus 5.5 Antigravity e fique monitorando o que ele não vê\"): decisor e código = ag-opus-5-5 (Antigravity, não gasta a cota do Claude), Gemini 3.8 de reserva; analista com quadros segue Gemini. | 06/11 22:45 (chat dos Shorts, dona viajando): Antigravity responde 'This version of Antigravity is no longer supported' / ag-opus-5-5 0 de 232 OK no dia — gemini/gemini-3.5-flash (AI Studio pelo OmniRoute, testado OK com imagem) na frente; os do Antigravity ficam de reserva pra quando voltarem. | 18/11: Antigravity voltou em 09/11 (versao consertada) e o AI Studio acerta 7% -> AI Studio foi pro FIM.",
   "analista": [
    [
-    "agy/gemini-3.8-flash-high",
+    "antigravity/gemini-3-flash",
     30
    ],
    [
@@ -117,7 +117,7 @@
     900
    ],
    [
-    "agy/gemini-3.8-flash-high",
+    "antigravity/gemini-3-flash",
     30,
     900
    ],
@@ -152,9 +152,9 @@
    "colab",
    "config"
   ],
-  "reserva": "agy/gemini-3.8-flash-high",
+  "reserva": "antigravity/gemini-3-flash",
   "reservas": [
-   "agy/gemini-3.8-flash-high",
+   "antigravity/gemini-3-flash",
    "ag-opus-5-5"
   ],
   "_14nov": "14/11 dona ('o Opus 5.5 que eu dei pra sua quando não tiver ninguém usando; tem o gerenciador que mede'): 1º cc-sobra (Opus 5.5 da cc só quando outra pessoa usa a conta / janela vira com sobra — modo_tokens.py na VPS; falha em 1 s se não puder), 2º ag-opus-5-5 (Antigravity 5.5 -> 4.6), 3º Gemini 3.8. Volta: modelo='ag-opus-5-5'.",

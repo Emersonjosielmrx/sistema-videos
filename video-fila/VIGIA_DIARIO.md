@@ -1555,3 +1555,15 @@ STATUS: OK
 - Causa provável: Esgotamento temporário das cotas das contas livres/verificadas nas plataformas de geração para o lote atual de recaps longos.
 - CONSERTO PROPOSTO: Nenhum (Modo Só Aviso — aguardar a renovação natural das cotas e liberação das contas).
 - Estado: NADA A FAZER
+## 20261217_1655 — Bilionário Noturno: timeout no YouTube Studio ao carregar upload
+- Motivo / O que achei (trecho de log): `parceiro_postar.log`: `[2026-12-17 16:48:36] Bilionário Noturno: não subiu sem-obra-4138c4_cap1_20261117 (erro: Error: Page.goto: net::ERR_TIMED_OUT at https://studio.youtube.com/channel/UC5a8hc96KXJ62xak5vGYosQ/videos/upload?d=ud&hl=pt-BR)`
+- Causa provável: Lentidão momentânea de rede ou instabilidade ao carregar a página do YouTube Studio pelo Playwright/Puppeteer no canal Bilionário Noturno (problema intermitente já conhecido e registrado em datas anteriores).
+- CONSERTO PROPOSTO: Nenhum (problema transitório de rede/Studio que se recupera sozinho nas próximas execuções do parceiro_diario.py).
+- Estado: NADA A FAZER
+
+## 20261217_1935 — Atualização de modelos de texto descontinuados (agy/gemini-3.8-flash-high -> antigravity/gemini-3-flash)
+- Motivo / O que achei: O modelo agy/gemini-3.8-flash-high estava referenciado em arquivos JSON de configuração e pedidos, gerando falhas no gateway OmniRoute.
+- Causa provável: Descontinuação do alias antigo no gateway de IA.
+- CONSERTO PROPOSTO / O que fez: Substituição de todas as ocorrências de agy/gemini-3.8-flash-high por antigravity/gemini-3-flash em colab/melhorador_longo.json, workspace/ia_saude.json e pedidos em workspace/anime/. Backup prévio realizado em D:\video-fila\vigia_backups\20261217_1935\.
+- Estado: RESOLVIDO
+

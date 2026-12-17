@@ -2485,3 +2485,8 @@
 - 2026-12-17 12:13 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] hp: !! servicos falhos: systemd-coredump@0-379137-0.service EVIDÊNCIA: Ac → [20261217_121146_6dd5.md](20261217_121146_6dd5.md)
 - 2026-12-17 12:34 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): Logar → [20261217_123116_65df.md](20261217_123116_65df.md)
 - 2026-12-17 12:36 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): Abrir → [20261217_123116_65b9.md](20261217_123116_65b9.md)
+- 2026-12-17 18:22 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] hp: !! servicos falhos: systemd-coredump@0-379137-0.service EVIDÊNCIA: Ac → [20261217_182121_a866.md](20261217_182121_a866.md)
+- 2026-12-17 18:32 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] sti: [sti] !! FORA EVIDÊNCIA: Achado pela RONDA GERAL (D:\video-fila\rond → [20261217_183114_a709.md](20261217_183114_a709.md)
+- 2026-12-17 18:32 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x8007042B, 17 17:20) EVIDÊNCIA: Achad → [20261217_183114_1917.md](20261217_183114_1917.md)
+- 2026-12-17 19:32 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] asus: !! TEMPERATURA ACIMA DE 90 C (91 C) EVIDÊNCIA: Achado pela RONDA GE → [20261217_193108_0db3.md](20261217_193108_0db3.md)
+- 2026-12-17 19:51 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): celulares: mesmo erro 4x em 6 h EVIDÊNCIA: postagens_celular.jsonl motivo: não tr → [20261217_195102_823b.md](20261217_195102_823b.md)
