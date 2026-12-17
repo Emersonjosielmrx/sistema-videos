@@ -1,0 +1,137 @@
+{
+ "conta": "inovaresites",
+ "produto": "landing_page",
+ "marca": "Inovare Sites",
+ "titulo": "Como lançar um produto novo já começando a vender",
+ "legenda": "Lançar um produto novo exige apresentação clara desde o primeiro dia.\nCom uma página de vendas pronta e vídeo de demonstração, seu negócio mostra a novidade e transforma visitas em clientes.\nQuer estruturar o seu lançamento? Acesse o link no perfil. 🚀\n\n👉 Chame no direct • link no perfil",
+ "roteiro": {
+  "gancho_tela": "Vai lançar produto novo?",
+  "pergunta_cliente": "Vou lançar um produto novo, como apresentar direito para vender?",
+  "blocos": [
+   {
+    "rotulo": "O desafio",
+    "fala": "Quando lancei minha última novidade, publiquei tudo solto e quase ninguém entendeu o valor do produto.",
+    "visual": "apresentador",
+    "prompt_en": "a tidy, well lit small Brazilian boutique counter with neatly arranged products, warm natural light, commercial photography, no text or logos",
+    "cenario_en": "standing behind a tidy, well lit counter of a small Brazilian boutique shop",
+    "real_tema": "lançamento de produto",
+    "destaques": [
+     "publiquei tudo solto",
+     "ninguém entendeu"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261217_082029_1.png"
+   },
+   {
+    "rotulo": "A solução",
+    "fala": "Para esse novo lançamento, usei uma landing page pronta com vídeo demo e comunicação pensada para vender.",
+    "visual": "imagem",
+    "prompt_en": "a small Brazilian business owner seen from the side at a tidy, well lit office desk, warm commercial lighting, no readable screens or text",
+    "cenario_en": "sitting at a clean, tidy, well lit desk in a small Brazilian business office",
+    "real_tema": "landing page pronta e vídeo demo",
+    "destaques": [
+     "landing page pronta",
+     "vídeo demo"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261217_082029_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261217_082029_1.png"
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Agora meu lançamento começa organizado, mostra a novidade funcionando e transforma quem visita a página em cliente.",
+    "visual": "imagem",
+    "prompt_en": "a bright, tidy, well lit small Brazilian store interior with a customer being welcomed from the side, warm natural light, no text or logos",
+    "cenario_en": "standing in a bright, tidy, well lit small Brazilian store",
+    "real_tema": "transformar visita em cliente",
+    "destaques": [
+     "começa organizado",
+     "mostra a novidade"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261217_082029_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261217_082029_1.png"
+   }
+  ],
+  "legenda": "Lançar um produto novo exige apresentação clara desde o primeiro dia.\nCom uma página de vendas pronta e vídeo de demonstração, seu negócio mostra a novidade e transforma visitas em clientes.\nQuer estruturar o seu lançamento? Acesse o link no perfil. 🚀",
+  "titulo": "Como lançar um produto novo já começando a vender",
+  "modelo_roteiro": "gemini-4-argon",
+  "pauta_id": "lancamento_novo_produto",
+  "pauta_tipo": "caso_de_uso",
+  "tempo_roteiro_s": 74,
+  "tentativas_roteiro": 1
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "moana",
+ "efeito_transicao": "fogo",
+ "trilha": "calm_chill.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\inovaresites_20261217_081915\\dono_1.mp4",
+ "duracao_s": 31.54,
+ "trava_final": {
+  "ok": true,
+  "motivos": [],
+  "obs": "versão do editor (nota dos verificadores)"
+ },
+ "formato": "explicativo+veo+editor",
+ "gerado_em": "2026-12-17T09:27:49",
+ "variante": "dono_tres_veo_final",
+ "cenas_dono_feitas": [
+  1
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [],
+ "veo_extra_feitos": [
+  "cartao"
+ ],
+ "veo_total": 2,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.82,
+   "fala": "Vou lançar um produto novo, como apresentar direito para vender?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.82,
+   "fim": 12.58,
+   "fala": "Quando lancei minha última novidade, publiquei tudo solto e quase ninguém entendeu o valor do produto.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 12.58,
+   "fim": 19.66,
+   "fala": "Para esse novo lançamento, usei uma landing page pronta com vídeo demo e comunicação pensada para vender.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 3,
+   "ini": 19.66,
+   "fim": 27.6,
+   "fala": "Agora meu lançamento começa organizado, mostra a novidade funcionando e transforma quem visita a página em cliente.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 4,
+   "ini": 27.6,
+   "fim": 31.54,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ],
+ "lapidar": {
+  "nota": 9.25,
+  "notas": {
+   "legibilidade": 10.0,
+   "movimento": 9.0,
+   "roteiro_marca": 10.0,
+   "diretor": 8.0
+  },
+  "graves": 0,
+  "reprovar": false,
+  "motivo": ""
+ },
+ "editor": true
+}

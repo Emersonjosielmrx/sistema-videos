@@ -2481,3 +2481,4 @@
 - 2026-12-17 01:55 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: ShortsNoITAU (0x41306, 17 01:11) EVIDÊNCIA: Achado pela → [20261217_013123_09dc.md](20261217_013123_09dc.md)
 - 2026-12-17 06:13 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): Longos no YouTube: sem sucesso há 393 h (limite 36 h) EVIDÊNCIA: D:\recapd-ambien → [20261217_061133_eecd.md](20261217_061133_eecd.md)
 - 2026-12-17 06:14 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] hp: !! servicos falhos: systemd-coredump@0-379137-0.service EVIDÊNCIA: Ac → [20261217_061133_6aa7.md](20261217_061133_6aa7.md)
+- 2026-12-17 10:33 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): GhSco → [20261217_103105_0ee1.md](20261217_103105_0ee1.md)

@@ -21,7 +21,8 @@ from pathlib import Path
 CONTAS = {
     "advance_novoestrela": [Path(r"D:\ms-energy\videos\reels_advance")],
     "globosolarenergiag": [Path(r"D:\ms-energy\videos\reels_globo")],
-    "msenergycap": [Path(r"D:\ms-energy\videos\_postados"), Path(r"D:\ms-energy\videos\shorts_veo")],
+    "msenergycap": [Path(r"D:\ms-energy\videos\_postados"), Path(r"D:\ms-energy\videos\shorts_veo"),
+                    Path(r"D:\ms-energy\cache\sidecars_postados")],  # 17/12: sidecars dos que foram p/ o Drive
 }
 ESTADO = Path(r"D:\ms-energy\cache\placar_estilos.json")
 MIN_BASE = 4

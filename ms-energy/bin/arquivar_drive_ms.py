@@ -13,6 +13,7 @@ rclone move só apaga daqui depois de subir inteiro. Roda sozinho 1x/dia pelo vi
   python arquivar_drive_ms.py --ver      # só mostra
 """
 import json
+import shutil
 import subprocess
 import sys
 from datetime import datetime
@@ -126,6 +127,10 @@ def arquivar(ver=False, log=print):
     except Exception as e:  # noqa: BLE001
         log(f"[antigos] não deu pra conferir ({type(e).__name__}) - ficam no PC")
     junto = lambda ps: ps + [p.with_suffix(".json") for p in ps if p.with_suffix(".json").exists()]  # noqa: E731
+    if not ver:  # 17/12: copia leve dos sidecars fica no PC (placar_estilos casa pauta/voz por eles)
+        for p in postados:
+            if p.with_suffix(".json").exists():
+                shutil.copy2(p.with_suffix(".json"), RAIZ / "cache" / "sidecars_postados" / p.with_suffix(".json").name)
     _mover(junto(postados), f"{DRIVE}/videos_postados", ver, "postados", log)
     _mover(junto(antigos), f"{DRIVE}/videos_antigos", ver, "antigos", log)
     limite = datetime.now().timestamp() - 3 * 86400

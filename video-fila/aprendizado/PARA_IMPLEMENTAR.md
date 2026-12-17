@@ -1,6 +1,6 @@
 # Aprendizado com os parceiros — PARA IMPLEMENTAR (refeito a cada rodada; não editar à mão)
 
-Atualizado 17/12/2026 07:56. Gerado por D:\video-fila\aprendizado.py.
+Atualizado 17/12/2026 09:54. Gerado por D:\video-fila\aprendizado.py.
 
 OBRIGATÓRIO (dona 01/11): ninguém implanta isto sozinho — o chat que for melhorar vídeo analisa estes itens
 ANTES de editar e marca cada um. Passo a passo: D:\video-fila\aprendizado\LEIA_ANTES_DE_MELHORAR.md
@@ -14,21 +14,9 @@ com backup) ou descartar com motivo. Depois:
 Candidato = o dono não respondeu em 24 h e a nota era >= 7: é sugestão, não ordem. Cuidado com o que já existe
 na produção, com humor/visual que derruba monetização e com marca do parceiro (não copiar marca).
 
-## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (2)
+## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (0)
 
-### 1. [visual] Linhas de tempo interativas com curvas coloridas representando conceitos abstratos (como 'O Caminho', 'Juramento de Não-Agressão')
-- visto em 1 vídeo(s) · nota máx. 9 · modelos: gemini
-- como aplicar: Criar gráficos de linhas temporais coloridas para explicar evolução de enredos ou conceitos ramificados em vídeos de lore.
-- por que é novo: Visualiza relações complexas e cronologias de forma limpa e em formato de gráfico vetorial minimalista estilo infográfico de canal de explanação.
-- exemplos: https://www.youtube.com/watch?v=OddvFXKD seg 118.4 (trecho 60613a9e.mp4)
-- ids: 60613a9e
-
-### 2. [visual] Ficha dividida verticalmente com crachá/título no topo comparando 'Discurso oficial (建前)' vs 'Desejo real (本音)'
-- visto em 1 vídeo(s) · nota máx. 9 · modelos: gemini
-- como aplicar: Criar cards divididos ao meio com linhas pontilhadas para contrastar a intenção declarada e a verdadeira motivação de figuras famosas ou personagens.
-- por que é novo: Estrutura visual estilo documento ou ficha de perfil psicológico dividida em duas colunas para expor a dualidade de motivações de personagens.
-- exemplos: https://www.youtube.com/watch?v=OddvFXKD seg 1302.7 (trecho 5e4f47cb.mp4)
-- ids: 5e4f47cb
+(nenhum)
 
 ## B. Candidatos (sem resposta em 24 h): 521 grupo(s), os 40 mais fortes
 

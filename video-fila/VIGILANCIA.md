@@ -1,32 +1,33 @@
-# Vigilância 24 h — 2026-12-17T07:51:26
+# Vigilância 24 h — 2026-12-17T11:51:16
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (22)
+## Alarmes desta volta (23)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
 - tarefa GloboSolar_Reel terminou com erro 267014
-- tarefa GloboSolar_Carrossel terminou com erro 267014
-- Carrossel Advance Solar: sem sucesso há 310 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 225 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 308 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 183 h (limite 30 h)
-- Longos no YouTube: sem sucesso há 395 h (limite 36 h)
-- Rede: reagendar pro horário nobre: sem sucesso há 38 h (limite 30 h)
+- tiktok: 23 posts até 11:50, normal ~54
+- facebook: mesmo erro 6x em 6 h
+- facebook: mesmo erro 6x em 6 h
+- Carrossel Advance Solar: sem sucesso há 314 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 229 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 312 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 187 h (limite 30 h)
+- Longos no YouTube: sem sucesso há 399 h (limite 36 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal imovelemfoco com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
-- celulares: 4 celulares fora do adb
+- celulares: nenhum post OK há 3 h+ (5 ok de 5 hoje, 134 na fila)
+- celulares: 3 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 17 06:10)
 - [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 17 06:20)
-- [ronda] TAREFAS COM ERRO: GloboSolar_Carrossel (0x41306, 16 23:20)
-- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 16 21:20)
+- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 17 09:20)
 - [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 17 01:30)
-- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 59 h (limite 30 h)
+- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 63 h (limite 30 h)
 - [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 - [ronda] hp: !! servicos falhos: systemd-coredump@0-379137-0.service
 
-## Casos abertos (119)
+## Casos abertos (120)
 - [revisar] [ronda] TAREFAS COM ERRO: ShortsNoASUSX (0x1, 30 18:16) (gemini-4-argon)
 - [revisar] celulares: 6 vídeos esperando conferência da troca da @ (gemini/gemini-4-hydrogen)
 - [consertar] canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (gemini-4-argon)
@@ -146,6 +147,7 @@
 - [consertar] instagram: 3 posts até 11:30, normal ~7 (-)
 - [consertar] Rede: reagendar pro horário nobre: sem sucesso há 30 h (limite 30 h) (-)
 - [consertar] Longos no YouTube: sem sucesso há 393 h (limite 36 h) (-)
+- [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): GhScope (-)
 
 ## Últimos fechados
 - [falso] [ronda] TAREFAS COM ERRO: FacebookVigia (0x1, 16 00:20) — - / -
