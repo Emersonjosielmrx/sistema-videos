@@ -1,6 +1,6 @@
 # Aprendizado com os parceiros — PARA IMPLEMENTAR (refeito a cada rodada; não editar à mão)
 
-Atualizado 16/12/2026 15:54. Gerado por D:\video-fila\aprendizado.py.
+Atualizado 17/12/2026 01:57. Gerado por D:\video-fila\aprendizado.py.
 
 OBRIGATÓRIO (dona 01/11): ninguém implanta isto sozinho — o chat que for melhorar vídeo analisa estes itens
 ANTES de editar e marca cada um. Passo a passo: D:\video-fila\aprendizado\LEIA_ANTES_DE_MELHORAR.md
@@ -14,11 +14,30 @@ com backup) ou descartar com motivo. Depois:
 Candidato = o dono não respondeu em 24 h e a nota era >= 7: é sugestão, não ordem. Cuidado com o que já existe
 na produção, com humor/visual que derruba monetização e com marca do parceiro (não copiar marca).
 
-## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (0)
+## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (3)
 
-(nenhum)
+### 1. [visual] Badge de avaliação IMDb com destaque amarelo marcante no início do vídeo
+- visto em 1 vídeo(s) · nota máx. 8 · modelos: claude-sonnet
+- como aplicar: Criar um componente de hiperframe ou overlay customizado para exibir notas e avaliações de filmes/animes nos primeiros segundos para validação social rápida.
+- por que é novo: Não utilizamos selos de nota de plataformas (IMDb/Rotten Tomatoes) com estilo gráfico dedicado no início dos vídeos.
+- exemplos: https://www.youtube.com/watch?v=uEwziibwmg8 seg 57.1 (trecho 64a7301e.mp4)
+- ids: 64a7301e
 
-## B. Candidatos (sem resposta em 24 h): 518 grupo(s), os 40 mais fortes
+### 2. [visual] Diagrama esquemático circular 3D das muralhas (Wall Sina, Rose, Maria) com marcações em relevo e hordas de titãs ao redor
+- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
+- como aplicar: Inserir gráficos e mapas conceituais 3D para contextualizar lore complexa de universos de animes ou filmes.
+- por que é novo: Não temos em nosso arsenal de recursos visuais gráficos explicativos em 3D estilo infográfico de mapa de mundo/território.
+- exemplos: https://www.youtube.com/watch?v=uEwziibwmg8 seg 285.7 (trecho ac725c4b.mp4)
+- ids: ac725c4b
+
+### 3. [visual] Titã colossal/anormal preso e imobilizado por estacas e cabos em estrutura de contenção
+- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
+- como aplicar: Adicionar clipes de laboratório, contenção e testes ao falar sobre reviravoltas ou experimentos em tramas de suspense.
+- por que é novo: Falta de cenas específicas de confinamento e experimentação científica com criaturas em nossa base de imagens/vídeos de preenchimento.
+- exemplos: https://www.youtube.com/watch?v=uEwziibwmg8 seg 742.9 (trecho 9ab7f930.mp4)
+- ids: 9ab7f930
+
+## B. Candidatos (sem resposta em 24 h): 522 grupo(s), os 40 mais fortes
 
 ### 1. [jeito_de_falar] Loop narrativo conectando a frase de desfecho diretamente com o início do vídeo ('...porque tudo isso começa quando muita gente jura que...')
 - visto em 1 vídeo(s) · nota máx. 9 · modelos: claude-sonnet
@@ -62,33 +81,33 @@ na produção, com humor/visual que derruba monetização e com marca do parceir
 - exemplos: https://www.youtube.com/watch?v=wyR18FmRm84 seg 7.6 (trecho fd2ed735.mp4)
 - ids: fd2ed735
 
-### 7. [efeito] Zoom in rápido com impacto de velocidade (speed lines/anime action lines) em cenas de comédia/surpresa
-- visto em 1 vídeo(s) · nota máx. 9 · modelos: gemini
-- como aplicar: Aplicar camada de efeito de linhas de velocidade radiais (anime speed lines) combinada com um zoom repentino de 110% na keyframe inicial.
-- por que é novo: Foco em linhas de velocidade estilo mangá/anime enfatizando o salto da personagem com alta saturação
-- exemplos: https://www.youtube.com/watch?v=fyQTRywBafk seg 26.2 (trecho 184b416b.mp4)
-- ids: 184b416b
-
-### 8. [outro] Revelação progressiva de um objeto escondido/anômalo dentro da natureza (pedra com entalhes dentro de uma árvore oca).
+### 7. [outro] Revelação progressiva de um objeto escondido/anômalo dentro da natureza (pedra com entalhes dentro de uma árvore oca).
 - visto em 1 vídeo(s) · nota máx. 9 · modelos: gemini
 - como aplicar: Criar conteúdos focados em 'achados impossíveis' ou mistérios naturais com zoom progressivo para gerar curiosidade.
 - por que é novo: Ganha alto engajamento pelo formato de 'enigma arqueológico ou mistério na floresta' que força o usuário a assistir até o fim.
 - exemplos: https://www.youtube.com/watch?v=S1B9qKMdNy0 seg 1.6 (trecho c14a696b.mp4)
 - ids: c14a696b
 
-### 9. [visual] Corte dinâmico combinando filmagem real subaquática com animação em 3D dos peixes no mesmo habitat
+### 8. [visual] Corte dinâmico combinando filmagem real subaquática com animação em 3D dos peixes no mesmo habitat
 - visto em 1 vídeo(s) · nota máx. 9 · modelos: gemini
 - como aplicar: Utilizar cenas de stock subaquáticas intercaladas com closes de iscas e peixes para ilustrar comportamentos de pesca.
 - por que é novo: Mistura imagens reais de pescaria com renders subaquáticos detalhados dos personagens apresentados.
 - exemplos: https://www.youtube.com/watch?v=SDvVwZbXoPU seg 3.1 (trecho e1be19b4.mp4)
 - ids: e1be19b4
 
-### 10. [visual] Efeito visual de transformação de personagem em estátua de vidro/areia após raio
+### 9. [visual] Efeito visual de transformação de personagem em estátua de vidro/areia após raio
 - visto em 1 vídeo(s) · nota máx. 9 · modelos: gemini
 - como aplicar: Usar ferramentas de image-to-video combinadas com inpainting/controlnet para gerar a transição do ator preso na areia/vidro.
 - por que é novo: Criação de cenas dramáticas/chocantes com IA integrando personagens soterrados ou transformados em material incomum.
 - exemplos: https://www.youtube.com/watch?v= seg 8.9 (trecho ab5b2229.mp4)
 - ids: ab5b2229
+
+### 10. [visual] Número grande em contagem regressiva/sequencial (ex: 3, 2, 1) com fundo de tarja vermelha chanfrada combinando texto branco e verde/ciano com fonte grossa estilo Impact/Bold
+- visto em 1 vídeo(s) · nota máx. 9 · modelos: gemini
+- como aplicar: Criar templates de numeração dinâmica com contorno preto grosso, fonte estendida e tarja cortada em ângulo nas transições de tópicos enumerados.
+- por que é novo: Usa numeração progressiva destacada com tipografia grossa block style e faixa vermelha cortada chanfrada para listar tópicos (ex: setores/itens), o que dá forte dinamismo visual ao início de cada ponto listado.
+- exemplos: https://www.youtube.com/watch?v=6T6d4akfTUE seg 2.9 (trecho bd0fb5af.mp4)
+- ids: bd0fb5af
 
 ### 11. [jeito_de_falar] Narração esportiva empolgada estilo Galvão Bueno aplicada a tema financeiro sério
 - visto em 1 vídeo(s) · nota máx. 8.5 · modelos: claude-sonnet
@@ -300,4 +319,4 @@ na produção, com humor/visual que derruba monetização e com marca do parceir
 - exemplos: https://www.youtube.com/watch?v=gFztA2XkdVg seg 1.8 (trecho 73543cf7.mp4)
 - ids: 73543cf7
 
-(+ 478 grupo(s) mais fracos: vistos em 1 vídeo só; ficam no acervo.jsonl)
+(+ 482 grupo(s) mais fracos: vistos em 1 vídeo só; ficam no acervo.jsonl)

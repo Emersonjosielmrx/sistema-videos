@@ -4633,5 +4633,10 @@
   "descricao": "Caixa de texto vermelha arredondada em destaque chamativa cobrindo a parte central com título em caixa alta branco",
   "origem": "aplicado pela sessão: inovareagenda_20261216_142814: banner vermelho arredondado para manchete principal",
   "em": "2026-12-16T15:54:51"
+ },
+ {
+  "descricao": "Zoom in rápido com impacto de velocidade (speed lines/anime action lines) em cenas de comédia/surpresa",
+  "origem": "aplicado pela sessão: claude-code-video/remotion/src/videos/globosolarenergiag_20261217_000047/Video.tsx + aplicado zoom in rápido e speed lines na cena 1 para gancho",
+  "em": "2026-12-17T01:19:50"
  }
 ]

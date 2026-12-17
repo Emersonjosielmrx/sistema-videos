@@ -1,53 +1,41 @@
-# Vigilância 24 h — 2026-12-16T23:50:55
+# Vigilância 24 h — 2026-12-17T03:50:55
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (29)
+## Alarmes desta volta (25)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
 - tarefa GloboSolar_Reel terminou com erro 267014
+- tarefa GloboSolar_Carrossel terminou com erro 267014
 - facebook: mesmo erro 10x em 6 h
 - facebook: mesmo erro 6x em 6 h
 - facebook: mesmo erro 6x em 6 h
-- Facebook Assist-IA Investimentos: 0 Reels hoje
-- Facebook Invento React: 0 Reels hoje
-- Facebook Comédia Noturna: 0 Reels hoje
-- Facebook Fio da Meada: 0 Reels hoje
-- Facebook Forja React: 0 Reels hoje
-- Facebook Mundo Que Não Existe: 0 Reels hoje
-- Facebook Inovare Manhwa Hindi: 0 Reels hoje
-- Facebook Inovare Manhwa Thai: 0 Reels hoje
-- Carrossel Advance Solar: sem sucesso há 302 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 217 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 300 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 175 h (limite 30 h)
-- Longos no YouTube: sem sucesso há 387 h (limite 36 h)
+- Carrossel Advance Solar: sem sucesso há 306 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 221 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 304 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 179 h (limite 30 h)
+- Longos no YouTube: sem sucesso há 391 h (limite 36 h)
+- Rede: reagendar pro horário nobre: sem sucesso há 34 h (limite 30 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal imovelemfoco com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - celulares: 4 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 16 06:10)
 - [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 16 06:20)
+- [ronda] TAREFAS COM ERRO: GloboSolar_Carrossel (0x41306, 16 23:20)
 - [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 16 21:20)
-- [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 16 01:30)
-- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 51 h (limite 30 h)
+- [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 17 01:30)
+- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 55 h (limite 30 h)
+- [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 - [ronda] hp: !! servicos falhos: systemd-coredump@0-379137-0.service
 
-## Casos abertos (125)
+## Casos abertos (118)
 - [revisar] [ronda] TAREFAS COM ERRO: ShortsNoASUSX (0x1, 30 18:16) (gemini-4-argon)
 - [revisar] celulares: 6 vídeos esperando conferência da troca da @ (gemini/gemini-4-hydrogen)
-- [consertar] Longos no YouTube: sem sucesso há 36 h (limite 36 h) (gemini/gemini-4-hydrogen)
-- [consertar] Instagram (contas de vídeo): sem sucesso há 9999 h (limite 14 h) (gemini/gemini-4-hydrogen)
-- [consertar] canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (gemini/gemini-4-hydrogen)
-- [consertar] celulares: 3 celulares fora do adb (gemini/gemini-4-hydrogen)
-- [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): GarimpoNicho_03dez (gemini/gemini-4-hydrogen)
-- [consertar] [ronda] hp: !! servicos falhos: systemd-coredump@6-1643212-0.service (gemini/gemini-4-hydrogen)
-- [consertar] celulares: guarda com problema: A2_proxy (gemini/gemini-4-hydrogen)
-- [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): JacquelineVozParcial (gemini/gemini-4-hydrogen)
-- [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): ClaudeAbrirFB1995 (gemini/gemini-4-hydrogen)
-- [consertar] [ronda] TAREFAS COM ERRO: ParceiroRvcHibrido (0x41306, 03 10:05) (gemini/gemini-4-hydrogen)
-- [consertar] tarefa MSEnergy_PostarInsta terminou com erro 1 (gemini/gemini-4-hydrogen)
-- [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): ClaudeLogin1995 (-)
+- [consertar] canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (gemini-4-argon)
+- [consertar] celulares: 3 celulares fora do adb (gemini-4-argon)
+- [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): GarimpoNicho_03dez (gemini-4-argon)
+- [revisar] celulares: guarda com problema: A2_proxy (gemini-4-argon)
 - [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): ClaudePonte59 (-)
 - [consertar] [ronda] TAREFAS COM ERRO: ClaudeLogin1995 (0x1, 03 13:16) (-)
 - [consertar] celulares: mesmo erro 4x em 6 h (-)
@@ -159,26 +147,27 @@
 - [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: GoogleUpdaterTaskSystem159.0.8140.0{F7890B82-EACE-43C7-9B14-62D8EFDA7345} (-)
 - [consertar] [ronda] TAREFAS COM ERRO: FacebookVigia (0x1, 16 06:20) (-)
 - [consertar] instagram: 3 posts até 11:30, normal ~7 (-)
+- [consertar] Rede: reagendar pro horário nobre: sem sucesso há 30 h (limite 30 h) (-)
 
 ## Últimos fechados
-- [sem_mudanca] MS Energy Facebook: sem sucesso há 9999 h (limite 36 h) — gemini-4-argon / -
-- [sem_mudanca] [ronda] TAREFAS COM ERRO: PlantaoTelegram (0x1, 02 18:19) — gemini-4-argon / -
-- [sem_mudanca] celulares: mesmo erro 4x em 6 h — gemini-4-argon / -
-- [sem_mudanca] Facebook Dorama Noturno: 0 Reels hoje — gemini-4-argon / -
-- [sem_mudanca] [ronda] TAREFAS COM ERRO: RedeLimpeza (0x41306, 02 20:18) — gemini-4-argon / -
-- [falso] [ronda] asus: !! TEMPERATURA ACIMA DE 90 C (90 C) — - / -
-- [falso] [ronda] TAREFAS COM ERRO: VigiaTreinoVoz (0x1, 15 19:18) — - / -
-- [falso] [ronda] TAREFAS COM ERRO: JoaoLucasVirjaoDrive (0x1, 15 19:19) — - / -
-- [falso] [ronda] TAREFAS COM ERRO: MedidorPC1 (0x41306, 15 19:19) — - / -
-- [falso] Shorts no PC2: sem sucesso há 24 h (limite 24 h) — - / -
-- [dona] canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) — gemini-4-argon / -
 - [sem_mudanca] [ronda] TAREFAS COM ERRO: GarimpoNicho_03dez (0x1, 03 00:11) — gemini/gemini-4-hydrogen / -
 - [falso] [ronda] TAREFAS COM ERRO: FacebookVigia (0x1, 16 00:20) — - / -
 - [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): PushStore — - / -
 - [falso] Facebook Assist-IA Investimentos: 0 Reels hoje — - / -
+- [sem_mudanca] Longos no YouTube: sem sucesso há 36 h (limite 36 h) — gemini-4-argon / -
+- [sem_mudanca] Instagram (contas de vídeo): sem sucesso há 9999 h (limite 14 h) — gemini-4-argon / -
+- [dona] canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) — gemini-4-argon / -
+- [sem_mudanca] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): ClaudeAbrirFB1995 — gemini-4-argon / -
+- [sem_mudanca] tarefa MSEnergy_PostarInsta terminou com erro 1 — gemini-4-argon / -
+- [sem_mudanca] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): JacquelineVozParcial — gemini-4-argon / -
+- [sem_mudanca] [ronda] hp: !! servicos falhos: systemd-coredump@6-1643212-0.service — gemini-4-argon / -
+- [sem_mudanca] [ronda] TAREFAS COM ERRO: ParceiroRvcHibrido (0x41306, 03 10:05) — gemini-4-argon / -
+- [sem_mudanca] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): ClaudeLogin1995 — gemini-4-argon / -
+- [falso] [ronda] TAREFAS COM ERRO: PlantaoTelegram (0x1, 17 01:19) — - / -
+- [falso] [ronda] TAREFAS COM ERRO: ShortsNoITAU (0x41306, 17 01:11) — - / -
 
 ## Placar dos consertadores
-- **gemini-4-argon**: 135 casos, nota 2% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/26 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/3 (voltou 0), sem-sucesso-longos: 0/3 (voltou 0), sem-sucesso-msenergy: 0/3 (voltou 0), postagem-celulares: 0/13 (voltou 0), ronda-tarefa: 0/52 (voltou 0), ronda-producao-de-video: 0/4 (voltou 0), sem-sucesso-cortes: 0/3 (voltou 0), ronda-asusx: 0/5 (voltou 0), ronda-maquinas: 0/2 (voltou 0), ronda-sti: 0/2 (voltou 0), ronda-estado: 0/1 (voltou 0), postagem-facebook: 0/4 (voltou 0), sem-sucesso-claude-code-video: 0/2 (voltou 0)
+- **gemini-4-argon**: 139 casos, nota 2% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/27 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/3 (voltou 0), sem-sucesso-longos: 0/3 (voltou 0), sem-sucesso-msenergy: 0/3 (voltou 0), postagem-celulares: 0/15 (voltou 0), ronda-tarefa: 0/53 (voltou 0), ronda-producao-de-video: 0/4 (voltou 0), sem-sucesso-cortes: 0/3 (voltou 0), ronda-asusx: 0/5 (voltou 0), ronda-maquinas: 0/2 (voltou 0), ronda-sti: 0/2 (voltou 0), ronda-estado: 0/1 (voltou 0), postagem-facebook: 0/4 (voltou 0), sem-sucesso-claude-code-video: 0/2 (voltou 0)
 - **gemini/gemini-4-hydrogen**: 20 casos, nota 0% — postagem-tiktok: 0/1 (voltou 0), postagem-facebook: 0/6 (voltou 0), ronda-tarefa: 0/6 (voltou 0), reserva-canal: 0/2 (voltou 0), postagem-celulares: 0/2 (voltou 0), sem-sucesso-claude-code-video: 0/1 (voltou 0), sem-sucesso-longos: 0/1 (voltou 0), sem-sucesso-postador: 0/1 (voltou 0)
 - **cw/claude-sonnet-5-5**: 32 casos, nota 6% — capa-longo: 2/27 (voltou 0), postagem-tiktok: 0/1 (voltou 0), qualidade-longo: 0/4 (voltou 0)
 - **kr/claude-sonnet-4.5**: 2 casos, nota 100% — capa-longo: 1/1 (voltou 0), solar-montagem: 1/1 (voltou 0)

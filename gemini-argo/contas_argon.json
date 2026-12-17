@@ -104,22 +104,19 @@
    "email": "inovaremanhwaversethai@gmail.com",
    "apelido": "inovaremanhwaversethai",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-16T11:52",
+   "ultimo_uso": "2026-12-17T04:04",
    "erros_seguidos": 0,
-   "volta_exata": true,
+   "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1941,
-    "erros": 626,
-    "seg_total": 73420.7
+    "ok": 1954,
+    "erros": 627,
+    "seg_total": 74988.4
    },
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "voltou_em": "2026-12-13T07:46",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true,
-   "espera_min": 14,
-   "sem_cota_ate": "2026-12-16T15:43",
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "confirmar_volta": true
   },
   {
    "email": "solarmundo195@gmail.com",
@@ -345,18 +342,20 @@
    "email": "e4487017@gmail.com",
    "apelido": "e4487017",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-17T00:07",
+   "ultimo_uso": "2026-12-17T01:23",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 328,
+    "ok": 352,
     "erros": 183,
-    "seg_total": 14055.8
+    "seg_total": 17509.6
    },
    "ultimo_erro": "e4487017: ressincronização pelo cofre falhou (conta deslogada?)",
    "volta_exata": false,
    "voltou_em": "2026-12-01T00:53",
-   "cookies_novos_em": "<SEGREDO_REMOVIDO>"
+   "cookies_novos_em": "<SEGREDO_REMOVIDO>",
+   "confirmar_volta": true,
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "fabricadeautomacoes0@gmail.com",
@@ -381,19 +380,21 @@
    "email": "inovarecap@gmail.com",
    "apelido": "inovarecap",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-16T01:17",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-12-17T02:49",
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 257,
+    "ok": 289,
     "erros": 201,
-    "seg_total": 12980.2
+    "seg_total": 14921.2
    },
    "volta_exata": false,
    "voltou_em": "2026-11-29T07:29",
    "ultimo_erro": "inovarecap: ressincronização pelo cofre falhou (conta deslogada?)",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "confirmar_volta": true,
+   "espera_min": 28,
+   "sem_cota_ate": "2026-12-17T03:55",
    "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {

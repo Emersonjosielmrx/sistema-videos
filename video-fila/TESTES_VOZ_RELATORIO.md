@@ -1,8 +1,8 @@
-# Teste gradual de formatos e vozes — 16/12 23:35
+# Teste gradual de formatos e vozes — 17/12 02:35
 
 Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: recapd `bin\anime_testes.py`, config `config\testes_voz.json` (ligado=True, 15% dos Shorts com clone + 15% pros promovidos).
 
-**Controle (solo):** 1241.5 de 2565 Shorts medidos passaram da mediana do canal (taxa 0.48). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
+**Controle (solo):** 1244.5 de 2571 Shorts medidos passaram da mediana do canal (taxa 0.48). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
 
 | Item | Estado | Produzidos | Refeitos solo | Segurados | Postados | Medidos 48 h | Vitórias | Taxa | Views (mediana) | Continuaram (mediana) | Áudio ok/ruim | Falhas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -10,7 +10,7 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | voz:moana | testando | 13 | 0 | 0 | 8 | 8 | 21.0/39 | 0.54 | 278 | 61% (2) | 13/0 | 0 |
 | voz:chapolin_colorado | testando | 9 | 0 | 0 | 7 | 7 | 15.0/33 | 0.46 | 3 | 53% (2) | 9/0 | 0 |
 | voz:chamber_valorant | promovido | 2 | 0 | 0 | 1 | 1 | 10.0/15 | 0.65 | 1091 | 36% (1) | 2/0 | 0 |
-| formato:chaves_chiquinha | testando | 24 | 0 | 0 | 16 | 7 | 5.5/14 | 0.41 | 3 | 47% (4) | 22/0 | 0 |
+| formato:chaves_chiquinha | testando | 24 | 0 | 0 | 16 | 7 | 5.5/14 | 0.41 | 3 | 47% (3) | 22/0 | 0 |
 | formato:joao_chico | testando | 7 | 0 | 0 | 4 | 3 | 3.5/7 | 0.50 | 13 | - | 4/0 | 0 |
 | formato:fofoca | testando | 12 | 0 | 0 | 6 | 4 | 2.5/5 | 0.50 | 275 | 50% (3) | 8/0 | 0 |
 | formato:show_do_milhao | testando | 4 | 0 | 0 | 4 | 2 | 2.0/5 | 0.43 | 1186 | 66% (2) | 4/0 | 0 |
@@ -26,7 +26,7 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | formato:cameo_interrupcao | testando | 3 | 0 | 0 | 2 | 2 | 1.0/3 | 0.40 | 31 | - | 2/0 | 0 |
 | formato:madruga_chaves | testando | 11 | 1 | 0 | 4 | 2 | 2.0/3 | 0.60 | 986 | 23% (1) | 6/0 | 0 |
 | voz:aracy_top_therm | testando | 2 | 0 | 0 | 2 | 0 | 1.5/3 | 0.50 | - | - | 2/0 | 0 |
-| voz:bills | testando | 3 | 0 | 0 | 3 | 1 | 1.0/3 | 0.40 | 16964 | 81% (1) | 3/0 | 0 |
+| voz:bills | testando | 3 | 0 | 0 | 3 | 1 | 1.0/3 | 0.40 | 22542 | 81% (1) | 3/0 | 0 |
 | voz:chico_selton | testando | 3 | 0 | 0 | 3 | 2 | 2.5/3 | 0.70 | 1451 | 44% (1) | 3/0 | 0 |
 | voz:homem_de_ferro_tony_stark | testando | 3 | 0 | 0 | 3 | 3 | 2.0/3 | 0.60 | 1600 | 60% (2) | 3/0 | 0 |
 | voz:husk_hazbin_hotel | testando | 6 | 0 | 0 | 4 | 3 | 2.0/3 | 0.60 | 1272 | 58% (2) | 6/0 | 0 |

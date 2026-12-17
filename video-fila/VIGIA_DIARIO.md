@@ -1540,3 +1540,7 @@ STATUS: OK
 - Causa provável: Esgotamento temporário das cotas e validações das contas livres/verificadas nas plataformas de geração para o lote atual de recaps longos.
 - CONSERTO PROPOSTO: Nenhum (Modo Só-Aviso — aguardar a renovação natural das cotas e liberação das contas).
 - Estado: NADA A FAZER
+
+## 20261217_0135 — celulares: corrigido rótulo falso "(consertado)" e reconexão 1x no erro de adb em garantir_noite.py (pelo painel)
+- Motivo / O que fiz (arquivos): Guarda gravava "(consertado)" mesmo quando a aplicação do proxy falhava por sessão adb morta (`error: closed` / `device offline`) e não tentava reconectar. Editei `D:\projeto celular sub controle\canal_pronto\garantir_noite.py` (linhas 311–319): tenta `adb disconnect` + `adb connect` 1x quando `cur` traz erro/offline (nunca `kill-server`) e grava `"(consertado)"` só quando `cur2 == certo`, senão `"(falhou)"`. / Como conferi: `py_compile` sem erro e `guarda_geral()` rodou e gravou `_guarda_celulares.json` corretamente (S20 ok; A2 hoje segue fora do adb com porta 5555 fechada — precisa religar Depuração sem fio no aparelho). / Como desfazer: botão "Desfazer" no painel (pedido 20261217_013549_0c27)
+- Estado: RESOLVIDO
