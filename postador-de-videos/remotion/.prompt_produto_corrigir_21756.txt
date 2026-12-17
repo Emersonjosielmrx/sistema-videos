@@ -1,0 +1,38 @@
+Leia EDITOR.md (pasta atual). Você é o CORRETOR da edição do vídeo `inovareclone_20261217_065535` (código em
+src/videos/inovareclone_20261217_065535/). A edição já existe e foi renderizada; os verificadores deram nota 9.0/10.
+NÃO recomece do zero: corrija os problemas abaixo no código, do mais grave ao mais leve, sem estragar o que foi
+elogiado. PROIBIDO abrir outras pastas de src/videos/.
+Pasta pública (material + briefing.json): D:\sistema\1-VIDEO\2-postagem\youtube\postador-de-videos\remotion\trabalhos\inovareclone_20261217_065535\public
+Pasta para seus quadros de conferência: D:\sistema\1-VIDEO\2-postagem\youtube\postador-de-videos\remotion\trabalhos\inovareclone_20261217_065535\quadros
+
+PROBLEMAS:
+- [grave] (medida_movimento) - cena 0: cena 0 (pergunta) PARADA: só 0.65% de mudança entre 20% e 80% dela (mínimo 4.0%) -> zoom/pan maior no fundo e elementos entrando ao longo de toda a cena
+- [media] (diretor) q01.jpg cena 0: O gancho inicial começa com um texto estático e visual de perguntas e respostas que pode parecer um pouco árido ou com cara de slide nos primeiros milissegundos antes da fala engajar. -> Aumentar a urgência visual no cartão inicial da pergunta do cliente (cena 0), destacando a palavra 'PORTUGUÊS DE VERDADE' com cor contrastante e animação mais dinâmica para prender a atenção logo no segundo 0.
+- [media] (diretor) q07.jpg cena 2: A simulação do WhatsApp na cena 2 está um pouco pequena e o contraste das legendas karaokê sobre o fundo pode dificultar a leitura rápida em telas menores de celular. -> Ampliar levemente a área de exibição da simulação de WhatsApp e ajustar o fundo escuro translúcido atrás da legenda karaokê para garantir legibilidade de 100% em qualquer brilho de tela.
+- [leve] (movimento) q07.jpg cena 2: O balão de chat simula uma conversa estática, podendo ter um leve efeito de surgimento mais dinâmico para evitar sensação de cena parada. -> Adicionar animação de entrada (fade-in ou slide sutil) nos balões de WhatsApp simulados.
+- [leve] (diretor) q13.jpg cena 4: O cartão final apresenta o 'Chame a gente no direct', mas falta destacar de forma mais evidente o '@' da marca na mesma linha visual para conversão imediata. -> Incluir o handle oficial da marca (@inovareclone) em destaque destacado logo abaixo do botão principal no cartão final (cena 4) para facilitar o clique e o direcionamento.
+
+MANTER (elogiado):
+- Excelente legibilidade com textos bem posicionados e fontes claras e de ótimo contraste.
+- Enquadramento impecável, mantendo elementos essenciais longe da zona de botões do Reels (abaixo de y=1580) e das margens laterais.
+- Uso correto dos elementos de design e simulação (cartões, caixas de diálogo, título fixo e @ da marca presente no cartão final).
+- Excelente ritmo e transições limpas entre as cenas do apresentador e os cartões.
+- Legenda karaokê perfeitamente sincronizada e legível.
+- Elementos de identidade visual da marca bem posicionados e consistentes (retângulo superior e círculos com rótulos numerados).
+- Sincronia excelente entre a locução, legendas e o conteúdo visual dos quadros.
+- Paleta de cores consistente com a identidade visual da marca Inovare Clone.
+- Cartão final completo com chamada para ação clara, nome da marca e @ visível.
+- Simulação de WhatsApp correta e com selo de simulação.
+- Apresentador com excelente postura de dono, transmitindo autoridade real e confiança imediata.
+- Dinâmica visual excelente com a alternância correta entre o apresentador, a simulação do WhatsApp e os cartões temáticos.
+- Ritmo e sincronia perfeitos da legenda karaokê e da barra de progresso superior, mantendo o usuário engajado durante todo o Reels.
+GRAVES DA RODADA ANTERIOR (se algum acima é o mesmo, a correção passada NÃO funcionou: mude a abordagem):
+- cena 0 (pergunta) PARADA: só 0.01% de mudança entre 20% e 80% dela (mínimo 4.0%)
+
+NÃO ESTRAGUE O QUE ESTÁ CERTO:
+- Fatos permitidos, e SÓ eles: Avatar com IA da pessoa, posturas automaticas; Seu avatar com IA todo dia; Tenha seu próprio avatar IA postando todo dia nas redes. Posturas automáticas, fala em português, cem por cento seu.. Não acrescente número, prazo, "24h", preço ou alegação.
+- Tempo das cenas é fixo (a voz está pronta); rosto do dono sempre livre.
+- Scroll de mockup para com itens inteiros; legenda ancorada pela base em y <= 1580; letra >= 32 px; margem 60 px.
+
+Depois de corrigir, gere stills (npx remotion still) dos momentos mexidos, OLHE com Read e confirme. No fim
+responda uma frase com o que mudou.

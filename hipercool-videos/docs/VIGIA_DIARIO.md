@@ -844,3 +844,12 @@ efazer_caps.log mostra histórico recente de processamento de capítulos. Nenhum
 - O que fiz: Nenhum código ou arquivo alterado (Modo Só Aviso). Apenas auditoria e registro no diário.
 - CONSERTO PROPOSTO: Nenhum.
 - Estado: NADA A FAZER
+
+## 20261217_0535 — Ronda de rotina e verificação da fila automática (Modo Só Aviso)
+- Motivo: Ronda de rotina do vigia para verificar se a fila está andando de verdade, checar travamentos e relatar o estado da produção.
+- O que achei (com trecho de log):
+  - O arquivo ila_postagem.log registra ciclos contínuos e regulares a cada 20 minutos (último às 05:26:22 "Shorts em pt: canal parado, sai já").
+  - O status da fila indica que a postagem está ativa (tarefa HipercoolPostagem Pronta) e a produção está desligada conforme esperado (tarefa HipercoolFila desabilitada, pois há rotinas dedicadas ou o refazer_caps/ciclos manuais em andamento).
+- O que fiz: Nenhum código alterado (Modo Só Aviso, conforme regras).
+- CONSERTO PROPOSTO: Nenhum. A fila e os ciclos executam regularmente sem travamentos.
+- Estado: NADA A FAZER

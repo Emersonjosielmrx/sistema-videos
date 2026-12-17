@@ -1,0 +1,134 @@
+{
+ "conta": "sintetizerisada",
+ "produto": "agenda_ia",
+ "marca": "Agenda IA",
+ "titulo": "Agenda IA assume as perguntas repetitivas do WhatsApp",
+ "legenda": "Responder sempre as mesmas perguntas esgota quem vive de horário marcado. A Agenda IA cuida disso direto no WhatsApp, sem conflito de horários. Link no perfil.\n\n👉 Chame no direct • link no perfil\n\n#agendamentoonline #clinica #salaodebeleza #barbearia #inteligenciaartificial",
+ "roteiro": {
+  "gancho_tela": "Mesmas perguntas o dia todo?",
+  "pergunta_cliente": "Cansado de responder sempre o mesmo no WhatsApp?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Todo dia eu respondia as mesmas perguntas sobre tabela de preços e horários livres, e isso me esgotava.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "standing at the tidy, well lit reception counter of a small Brazilian clinic, clean and professional",
+    "real_tema": "dono de clínica cansado de responder as mesmas perguntas",
+    "destaques": [
+     "mesmas perguntas",
+     "tabela de preços"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_sintetizerisada_20261217_044642_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "A Agenda IA assume o WhatsApp, responde preços e horários disponíveis, agenda e confirma sozinha, sem conflito.",
+    "visual": "veo",
+    "prompt_en": "a tidy modern Brazilian beauty salon reception in warm light, a smartphone resting on the counter, stylist working calmly in the background, cinematic, no text",
+    "cenario_en": "",
+    "real_tema": "IA responde e agenda no WhatsApp",
+    "destaques": [
+     "responde preços",
+     "agenda e confirma"
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Hoje a IA atende meus clientes direto no WhatsApp, e eu uso meu tempo para atender com calma.",
+    "visual": "imagem",
+    "prompt_en": "standing in a tidy, well lit consultation room of a small Brazilian clinic, clean and professional, no people in focus",
+    "cenario_en": "standing in a tidy, well lit consultation room of a small Brazilian clinic, clean and professional",
+    "real_tema": "dono tem tempo livre e agenda organizada",
+    "destaques": [
+     "IA atende",
+     "atender com calma"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_sintetizerisada_20261217_044642_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_sintetizerisada_20261217_044642_1.png"
+   }
+  ],
+  "legenda": "Responder sempre as mesmas perguntas esgota quem vive de horário marcado. A Agenda IA cuida disso direto no WhatsApp, sem conflito de horários. Link no perfil.",
+  "titulo": "Agenda IA assume as perguntas repetitivas do WhatsApp",
+  "modelo_roteiro": "gemini-4-argon",
+  "pauta_id": "dor_mensagens_repetitivas",
+  "pauta_tipo": "dor",
+  "tempo_roteiro_s": 83,
+  "tentativas_roteiro": 2
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "moana",
+ "efeito_transicao": "glitch",
+ "trilha": "Beyond - Patrick Patrikios.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\sintetizerisada_20261217_044517\\veo_2.mp4",
+ "duracao_s": 33.44,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-17T05:22:59",
+ "variante": "quatro_veo",
+ "cenas_dono_feitas": [
+  1
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [
+  2
+ ],
+ "veo_extra_feitos": [
+  "cartao"
+ ],
+ "veo_total": 3,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.27,
+   "fala": "Cansado de responder sempre o mesmo no WhatsApp?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.27,
+   "fim": 12.03,
+   "fala": "Todo dia eu respondia as mesmas perguntas sobre tabela de preços e horários livres, e isso me esgotava.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 12.03,
+   "fim": 21.53,
+   "fala": "A Agenda IA assume o WhatsApp, responde preços e horários disponíveis, agenda e confirma sozinha, sem conflito.",
+   "tipo": "veo"
+  },
+  {
+   "n": 3,
+   "ini": 21.53,
+   "fim": 29.44,
+   "fala": "Hoje a IA atende meus clientes direto no WhatsApp, e eu uso meu tempo para atender com calma.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 4,
+   "ini": 29.44,
+   "fim": 33.44,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ],
+ "lapidar": {
+  "nota": 8.75,
+  "notas": {
+   "legibilidade": 10.0,
+   "movimento": 8.0,
+   "roteiro_marca": 10.0,
+   "diretor": 7.0
+  },
+  "graves": 0,
+  "reprovar": false,
+  "motivo": ""
+ }
+}

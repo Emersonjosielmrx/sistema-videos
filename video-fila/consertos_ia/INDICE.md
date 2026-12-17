@@ -2479,3 +2479,5 @@
 - 2026-12-17 01:51 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): Rede: reagendar pro horário nobre: sem sucesso há 30 h (limite 30 h) EVIDÊNCIA: D → [20261217_002129_e4c5.md](20261217_002129_e4c5.md)
 - 2026-12-17 01:53 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: PlantaoTelegram (0x1, 17 01:19) EVIDÊNCIA: Achado pela  → [20261217_013122_8751.md](20261217_013122_8751.md)
 - 2026-12-17 01:55 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: ShortsNoITAU (0x41306, 17 01:11) EVIDÊNCIA: Achado pela → [20261217_013123_09dc.md](20261217_013123_09dc.md)
+- 2026-12-17 06:13 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): Longos no YouTube: sem sucesso há 393 h (limite 36 h) EVIDÊNCIA: D:\recapd-ambien → [20261217_061133_eecd.md](20261217_061133_eecd.md)
+- 2026-12-17 06:14 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] hp: !! servicos falhos: systemd-coredump@0-379137-0.service EVIDÊNCIA: Ac → [20261217_061133_6aa7.md](20261217_061133_6aa7.md)

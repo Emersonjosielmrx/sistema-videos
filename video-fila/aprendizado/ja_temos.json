@@ -4638,5 +4638,25 @@
   "descricao": "Zoom in rápido com impacto de velocidade (speed lines/anime action lines) em cenas de comédia/surpresa",
   "origem": "aplicado pela sessão: claude-code-video/remotion/src/videos/globosolarenergiag_20261217_000047/Video.tsx + aplicado zoom in rápido e speed lines na cena 1 para gancho",
   "em": "2026-12-17T01:19:50"
+ },
+ {
+  "descricao": "Badge de avaliação IMDb com destaque amarelo marcante no início do vídeo",
+  "origem": "reprovado pela sessão: vídeo corporativo de produto B2B, tema de animes/IMDb não se aplica",
+  "em": "2026-12-17T06:01:26"
+ },
+ {
+  "descricao": "Diagrama esquemático circular 3D das muralhas (Wall Sina, Rose, Maria) com marcações em relevo e hordas de titãs ao redor",
+  "origem": "reprovado pela sessão: vídeo corporativo B2B, tema de animes não se aplica",
+  "em": "2026-12-17T06:01:31"
+ },
+ {
+  "descricao": "Titã colossal/anormal preso e imobilizado por estacas e cabos em estrutura de contenção",
+  "origem": "reprovado pela sessão: vídeo corporativo B2B, tema de animes não se aplica",
+  "em": "2026-12-17T06:01:36"
+ },
+ {
+  "descricao": "Loop narrativo conectando a frase de desfecho diretamente com o início do vídeo ('...porque tudo isso começa quando muita gente jura que...')",
+  "origem": "reprovado pela sessão: não se aplica ao formato comercial de produto",
+  "em": "2026-12-17T07:25:29"
  }
 ]
