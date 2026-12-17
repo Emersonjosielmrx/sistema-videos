@@ -6,5 +6,5 @@ No D:\logins-google\push_store_run.ps1:2 caractere:1
     + CategoryInfo          : NotSpecified: (To https://gith...mrx/inovare.git:String) [], RemoteException
     + FullyQualifiedErrorId : NativeCommandError
  
-   c0c2f41..fa4c11d  main -> main
+   fa4c11d..0df9171  main -> main
 EXIT=0

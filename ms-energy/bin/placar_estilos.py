@@ -48,6 +48,34 @@ def _sidecars(pastas):
     return out
 
 
+def _side_pela_hora(quando, pastas):
+    """17/12: sidecar do Reel pela hora de postagem no Instagram (postagem_log.json), tolerancia 10 min."""
+    if not quando:
+        return None
+    try:
+        log_p = json.loads(Path(r"D:\ms-energy\videos\postagem_log.json").read_text("utf-8"))
+    except (OSError, ValueError):
+        return None
+    melhor, dif = None, 601
+    for stem, e in log_p.items():
+        try:
+            t = datetime.fromisoformat(str(e.get("insta"))[:19]).timestamp()
+        except (TypeError, ValueError):
+            continue
+        if abs(t - quando) < dif:
+            melhor, dif = stem, abs(t - quando)
+    if not melhor:
+        return None
+    for pasta in pastas:
+        j = pasta / f"{melhor}.json"
+        if j.exists():
+            try:
+                return json.loads(j.read_text("utf-8"))
+            except (OSError, ValueError):
+                return None
+    return None
+
+
 def pontuar(conta, pastas, est, log=print):
     sys.path.insert(0, r"D:\projeto-navegador-sem-navegador")
     if r"D:\postador-de-videos\bin" not in sys.path:
@@ -75,6 +103,8 @@ def pontuar(conta, pastas, est, log=print):
         if not r.get("codigo") or r["codigo"] in feitos:
             continue
         side = next((d for txt, d in sides if r["codigo"] in txt), None)
+        if not side:  # 17/12: post pelo navegador nao grava o codigo -> casa pela hora (postagem_log, +-10 min)
+            side = _side_pela_hora(r.get("quando"), pastas)
         if not side:
             continue
         # 31/10 (dona: "visualizações, curtidas etc"): views pesam 2, curtidas e comentários 1 cada, sempre contra a
