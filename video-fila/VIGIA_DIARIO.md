@@ -1582,3 +1582,13 @@ STATUS: OK
 - Como conferi: `py_compile` nos dois arquivos + teste em Python simulando resposta de texto sem JSON em `motor.chamar_json` (caiu de `argon-gemini` para `agy/gemini-3.8-flash-high` e devolveu `{'ok': True}`) e simulando `null` e `entries: [None, {...}]` em `referencia.buscar` (passou sem erro e retornou o vídeo válido); logs `referencia.log` e `gerar.log` sem regressão.
 - Como desfazer: botão "Desfazer" no painel (pedido 20261218_002417_17ad)
 - Estado: RESOLVIDO
+## 20261218_0515 — recap longo: 19 de 19 GPUs sem conta livre/verificada; 0 contas verificadas de 90
+- Motivo / O que achei (trecho de log): Logs indicam esgotamento ou ausência de contas livres/verificadas disponíveis nas plataformas de geração para o lote atual de recaps longos (0 de 90 contas verificadas).
+- Causa provável: Esgotamento temporário das cotas das contas livres/verificadas para geração de recaps longos.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso — aguardar a renovação natural das cotas e liberação das contas).
+- Estado: NADA A FAZER
+## 20261218_0617 — recap longo alimentador e PC2 funcionando normalmente
+- Motivo / O que achei (trecho de log): alimentar_pc2.log e anime_health_monitor.log mostram o alimentador (cliente.py alimentar) e o PC2 ativos e processando filas de shorts e recaps de forma contínua (ex: [18/12 06:18:16] PC2 -> PC1 trazidos com sucesso).
+- Causa provável: Funcionamento normal e contínuo do sistema de filas e alimentador.
+- CONSERTO PROPOSTO: Nenhum (Modo só aviso ativo — nenhuma intervenção necessária).
+- Estado: NADA A FAZER

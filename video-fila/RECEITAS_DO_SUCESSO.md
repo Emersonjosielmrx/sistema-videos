@@ -1,44 +1,44 @@
-# Receitas do sucesso dos Shorts — 17/12 05:40
+# Receitas do sucesso dos Shorts — 18/12 05:40
 
-3683 Shorts com 48 h+. Razão = views ÷ mediana do canal (1,0 = normal do canal). Os Shorts são divididos em 2 metades pela data: o que ganha nas DUAS é **receita** (repetiu, não foi sorte); o que ganha só numa é **sorte** (testar mais antes de apostar); o que perde nas duas é **evitar**.
+3732 Shorts com 48 h+. Razão = views ÷ mediana do canal (1,0 = normal do canal). Os Shorts são divididos em 2 metades pela data: o que ganha nas DUAS é **receita** (repetiu, não foi sorte); o que ganha só numa é **sorte** (testar mais antes de apostar); o que perde nas duas é **evitar**.
 
 ## ✅ Receitas confirmadas
 
 | sinal | valor | razão antigos (n) | razão recentes (n) |
 |---|---|---:|---:|
-| fonte (parceiro) | a_UCK9vMO | 2.92 (10) | 3.27 (13) |
-| fonte (parceiro) | animedemais | 1.7 (12) | 6.72 (12) |
-| voz | kkvirjao | 1.58 (20) | 1.55 (14) |
+| fonte (parceiro) | a_UCK9vMO | 2.92 (10) | 2.96 (14) |
+| fonte (parceiro) | animedemais | 1.8 (13) | 2.67 (12) |
 
 ## ⛔ Evitar
 
 | sinal | valor | razão antigos (n) | razão recentes (n) |
 |---|---|---:|---:|
-| voz | doinsuka | 0.75 (27) | 0.75 (55) |
-| tipo de conteúdo | financas | 0.67 (43) | 0.75 (50) |
-| fonte (parceiro) | caosmetria | 0.01 (20) | 0.51 (36) |
+| voz | doinsuka | 0.75 (27) | 0.74 (56) |
+| tipo de conteúdo | financas | 0.67 (43) | 0.6 (53) |
+| fonte (parceiro) | eduardoflix | 0.56 (9) | 0.2 (8) |
+| fonte (parceiro) | caosmetria | 0.01 (21) | 0.5 (36) |
 
 ## 🎲 Sorte (ainda não confirmou)
 
 | sinal | valor | razão antigos (n) | razão recentes (n) |
 |---|---|---:|---:|
-| tipo de conteúdo | pesca | 1.27 (85) | 1.31 (230) |
-| fonte (parceiro) | japafishinglife | 1.27 (85) | 1.31 (197) |
-| voz | momo | 1.33 (25) | 1.22 (23) |
-| teste_voz | voz:pica_pau | 1.18 (9) | 1.37 (10) |
-| voz | guugou | 1.62 (27) | 1.15 (26) |
-| fonte (parceiro) | fatoviralof | 9.68 (18) | 1.13 (12) |
-| fonte (parceiro) | animax_97 | 2.05 (16) | 1.08 (22) |
-| fonte (parceiro) | futtres | 1.06 (86) | 1.57 (28) |
-| tipo de conteúdo | esportes | 1.04 (99) | 1.46 (52) |
-| titulo_len | >80 | 1.33 (232) | 1.02 (251) |
-| voz | mattz | 1.33 (36) | 1.01 (14) |
-| hora da postagem | 21 | 18.83 (76) | 1.0 (373) |
-| titulo_len | <=40 | 1.0 (266) | 1.36 (84) |
-| titulo_caixa_alta | False | 1.0 (487) | 1.31 (113) |
-| fonte (parceiro) | xiuliamelo | 18.74 (27) | 1.0 (33) |
-| fonte (parceiro) | oalfredo | 16.73 (12) | 1.0 (13) |
-| voz | luiz_carlos_persy | 2.25 (38) | 1.0 (165) |
-| voz | pica_pau | 1.0 (35) | 1.63 (40) |
-| voz | fatos_desconhecidos | 1.62 (38) | 1.0 (116) |
-| voz | mike | 1.62 (27) | 0.93 (25) |
+| fonte (parceiro) | jresumos | 1.6 (9) | 1.19 (21) |
+| voz | kkvirjao | 1.91 (22) | 1.19 (12) |
+| teste_voz | voz:pica_pau | 1.12 (9) | 1.38 (10) |
+| fonte (parceiro) | fatoviralof | 11.3 (18) | 1.11 (12) |
+| voz | momo | 1.67 (26) | 1.11 (22) |
+| voz | guugou | 1.65 (28) | 1.11 (26) |
+| fonte (parceiro) | animax_97 | 1.88 (17) | 1.08 (21) |
+| fonte (parceiro) | futtres | 1.06 (87) | 1.67 (27) |
+| tipo de conteúdo | esportes | 1.05 (100) | 1.47 (51) |
+| hora da postagem | 21 | 18.98 (76) | 1.0 (392) |
+| titulo_len | >80 | 1.3 (233) | 1.0 (260) |
+| fonte (parceiro) | oalfredo | 16.96 (12) | 1.0 (13) |
+| fonte (parceiro) | xiuliamelo | 20.23 (28) | 1.0 (32) |
+| voz | pica_pau | 1.0 (35) | 1.6 (41) |
+| voz | luiz_carlos_persy | 3.06 (42) | 1.0 (166) |
+| voz | fatos_desconhecidos | 1.58 (38) | 1.0 (119) |
+| voz | mattz | 1.33 (37) | 1.0 (13) |
+| voz | mike | 1.61 (27) | 0.89 (25) |
+| voz | ijax | 0.8 (29) | 1.41 (27) |
+| hora da postagem | 23 | 0.68 (64) | 1.54 (22) |

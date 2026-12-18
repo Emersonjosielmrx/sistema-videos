@@ -1,36 +1,34 @@
-# Vigilância 24 h — 2026-12-18T03:51:10
+# Vigilância 24 h — 2026-12-18T07:51:18
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (26)
+## Alarmes desta volta (24)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
 - tarefa GloboSolar_Reel terminou com erro 267014
 - tarefa GloboSolar_Carrossel terminou com erro 267014
-- facebook: mesmo erro 10x em 6 h
-- facebook: mesmo erro 6x em 6 h
-- facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 330 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 245 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 328 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 203 h (limite 30 h)
-- Longos no YouTube: sem sucesso há 415 h (limite 36 h)
+- Carrossel Advance Solar: sem sucesso há 334 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 249 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 332 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 207 h (limite 30 h)
+- Longos no YouTube: sem sucesso há 419 h (limite 36 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal imovelemfoco com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - celulares: 3 celulares fora do adb
-- [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 17 06:10)
-- [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 17 06:20)
+- [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 18 06:10)
+- [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 18 06:20)
 - [ronda] TAREFAS COM ERRO: GloboSolar_Carrossel (0x41306, 17 23:20)
 - [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 17 21:20)
 - [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 18 01:30)
-- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 79 h (limite 30 h)
+- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 83 h (limite 30 h)
+- [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 - [ronda] asusx: [asusx] !! FORA
 - [ronda] hp: [hp] !! FORA
 - [ronda] sti: [sti] !! FORA
-- [ronda] x200ma: !! RAM LIVRE ABAIXO DE 500 MB (54 MB)
+- [ronda] x200ma: !! RAM LIVRE ABAIXO DE 500 MB (247 MB)
 
-## Casos abertos (118)
+## Casos abertos (119)
 - [revisar] [ronda] TAREFAS COM ERRO: ShortsNoASUSX (0x1, 30 18:16) (gemini-4-argon)
 - [revisar] celulares: 6 vídeos esperando conferência da troca da @ (gemini/gemini-4-hydrogen)
 - [consertar] celulares: 3 celulares fora do adb (gemini-4-argon)
@@ -149,6 +147,7 @@
 - [consertar] [ronda] sti: [sti] !! FORA (-)
 - [consertar] [ronda] asus: !! TEMPERATURA ACIMA DE 90 C (91 C) (-)
 - [consertar] Facebook Bicho Noturno: mesmo erro 3x em 6 h (-)
+- [consertar] canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
 
 ## Últimos fechados
 - [falso] [ronda] TAREFAS COM ERRO: ShortsNoITAU (0x41306, 17 01:11) — - / -

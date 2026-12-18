@@ -2,6 +2,18 @@
  "_leia": "09/11 dona: 'prioridade aos vídeos que dão mais visualizações, independente do canal' + autorização dos canais novos (8 escolhidos pela dona 09/11 21h30 (lista colada), pesquisa de 09/11, conferida na página). O alimentador (cliente.py alimentar) pega DESTA lista primeiro, do mais visto pro menos, 1 por vez; vídeo já feito/enviado é pulado; lista vazia = só o canal normal. FONTES_PRIORIDADE=0 desliga. tipo: anime | manhwa.",
  "videos": [
   {
+   "id": "Wf7W2FAz1KM",
+   "canal": "Psychology With Perspective",
+   "views": 151178,
+   "min": 84,
+   "titulo": "COMPLETED | My Ex Flew Back For Me… But I Was Too Busy Being A Dad | MANHWA RECAP",
+   "tipo": "manhwa",
+   "canal_destino": "novo_ia_agora_h3n",
+   "tema": "ex_arrependida",
+   "garimpado": "2026-12-18",
+   "parecido": true
+  },
+  {
    "id": "rv8TwveU7Vo",
    "canal": "Zero Chill Manhwa and 2 more",
    "views": 176195,
@@ -2384,6 +2396,7 @@
   "WDKEieDNIi0",
   "WHvb4XY66go",
   "WSJzlWkok1o",
+  "Wf7W2FAz1KM",
   "X29n4fGbdXw",
   "XkraqGxxmOg",
   "Xvs0L9HrSUs",

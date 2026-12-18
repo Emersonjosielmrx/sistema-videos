@@ -83,17 +83,17 @@
    "email": "inovaremanhwaverseesp@gmail.com",
    "apelido": "inovaremanhwaverseesp",
    "bloqueada": false,
-   "ultimo_uso": "2026-11-25T15:07",
-   "erros_seguidos": 2,
+   "ultimo_uso": "2026-12-18T07:26",
+   "erros_seguidos": 0,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 1287,
-    "erros": 359,
+    "erros": 360,
     "seg_total": 54882.3
    },
    "voltou_em": "2026-11-18T11:52",
-   "ultimo_erro": "HTTPSConnectionPool(host='gemini.google.com', port=443): Max retries exceeded with url: /app (Caused by SSLError(SSLEOFE",
+   "ultimo_erro": "inovaremanhwaverseesp: ressincronização pelo cofre falhou (conta deslogada?)",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "confirmar_volta": true,
    "espera_min": 180,
@@ -324,19 +324,22 @@
    "email": "mentoriaiapro@gmail.com",
    "apelido": "mentoriaiapro",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-18T04:04",
+   "ultimo_uso": "2026-12-18T05:44",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 641,
+    "ok": 658,
     "erros": 242,
-    "seg_total": 21460.0
+    "seg_total": 24422.5
    },
-   "volta_exata": false,
+   "volta_exata": true,
    "voltou_em": "2026-12-01T15:08",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "ultimo_erro": "mentoriaiapro: ressincronização pelo cofre falhou (conta deslogada?)",
-   "confirmar_volta": true
+   "confirmar_volta": true,
+   "espera_min": 14,
+   "sem_cota_ate": "2026-12-18T08:11",
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "e4487017@gmail.com",
@@ -422,20 +425,21 @@
    "email": "emersongencshin@gmail.com",
    "apelido": "emersongencshin",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-16T17:42",
+   "ultimo_uso": "2026-12-18T07:17",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 267,
+    "ok": 282,
     "erros": 162,
-    "seg_total": 11391.7
+    "seg_total": 13530.9
    },
    "ultimo_erro": "resposta vazia",
    "volta_exata": false,
    "voltou_em": "2026-12-04T07:09",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "confirmar_volta": true,
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "espera_min": 28,
+   "sem_cota_ate": "2026-12-18T08:03"
   },
   {
    "email": "empressinovare@gmail.com",
@@ -454,9 +458,8 @@
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "voltou_em": "2026-12-04T02:55",
    "confirmar_volta": true,
-   "espera_min": 14,
-   "sem_cota_ate": "2026-12-17T07:29",
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "espera_min": 28,
+   "sem_cota_ate": "2026-12-18T08:23"
   },
   {
    "email": "fabiovideoseducativos@gmail.com",
