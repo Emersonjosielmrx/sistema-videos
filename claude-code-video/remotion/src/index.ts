@@ -1,4 +1,4 @@
-import { registerRoot } from 'remotion';
-import { Raiz } from './videos/futebolcom_ia2_20261217_190045/Video';
+import {registerRoot} from 'remotion';
+import {VideoContent} from './videos/globosolarenergiag_20261218_000047/Video';
 
-registerRoot(Raiz);
+registerRoot(VideoContent);

@@ -324,22 +324,19 @@
    "email": "mentoriaiapro@gmail.com",
    "apelido": "mentoriaiapro",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-15T14:01",
+   "ultimo_uso": "2026-12-18T04:04",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 618,
+    "ok": 641,
     "erros": 242,
-    "seg_total": 19217.0
+    "seg_total": 21460.0
    },
    "volta_exata": false,
    "voltou_em": "2026-12-01T15:08",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "ultimo_erro": "mentoriaiapro: ressincronização pelo cofre falhou (conta deslogada?)",
-   "confirmar_volta": true,
-   "espera_min": 14,
-   "sem_cota_ate": "2026-12-15T14:15",
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "confirmar_volta": true
   },
   {
    "email": "e4487017@gmail.com",
@@ -549,19 +546,22 @@
    "email": "emersonjosiel2031@gmail.com",
    "apelido": "emersonjosiel2031",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-18T00:06",
+   "ultimo_uso": "2026-12-18T02:01",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 285,
-    "erros": 137,
-    "seg_total": 10401.8
+    "ok": 342,
+    "erros": 139,
+    "seg_total": 12957.9
    },
-   "ultimo_erro": "resposta vazia",
+   "ultimo_erro": "Response ended prematurely",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "volta_exata": true,
+   "volta_exata": false,
    "voltou_em": "2026-12-14T03:14",
-   "confirmar_volta": true
+   "confirmar_volta": true,
+   "espera_min": 14,
+   "sem_cota_ate": "2026-12-18T02:25",
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "entrevistacomia@gmail.com",

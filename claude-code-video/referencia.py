@@ -363,11 +363,12 @@ def buscar(tipo, n=0):
         ytdlp_vez.pausar("busca de referência do claude-code-video")
         return None
     try:
-        itens = json.loads(r.stdout).get("entries") or []
-    except ValueError:
+        dados = json.loads(r.stdout)
+        itens = (dados.get("entries") if isinstance(dados, dict) else None) or []
+    except (ValueError, TypeError):
         return None
     temos = _ja_temos()
-    bons = [e for e in itens if e.get("id") not in temos and (e.get("duration") or 999) <= 75
+    bons = [e for e in itens if isinstance(e, dict) and e.get("id") not in temos and (e.get("duration") or 999) <= 75
             and (e.get("view_count") or 0) >= _cfg().get("views_min", 100000)]
     if not bons:
         log(f"  busca '{q}': nenhum Short novo com views suficientes")

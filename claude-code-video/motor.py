@@ -186,11 +186,33 @@ def _chamar1(prompt, pasta, projeto, etapa, timeout, max_turnos, ferramentas, mo
     return texto
 
 
+def _proximo_modelo(modelo, etapa):
+    cfg = json.loads((RAIZ / "config.json").read_text("utf-8"))
+    cadeia = cfg.get("cadeia_modelos") or []
+    modelo_ef = modelo or cfg["modelo"]
+    ini = next((i for i, d in enumerate(cadeia) if modelo_ef == d["modelo"] or modelo_ef in d.get("tambem", [])), None)
+    if ini is None:
+        return cfg["modelo"] if modelo and modelo != cfg["modelo"] else None
+    for d in cadeia[ini + 1:]:
+        if not d.get("so_etapas") or etapa in d["so_etapas"]:
+            return d["modelo"]
+    return None
+
+
 def chamar_json(prompt, pasta, projeto, etapa, **kw):
-    """Como chamar(), mas devolve o 1º objeto JSON da resposta (1 nova tentativa se vier quebrado)."""
-    for tentativa in range(2):
-        txt = chamar(prompt if not tentativa else prompt + "\n\nIMPORTANTE: responda SÓ o JSON válido, nada mais.",
-                     pasta, projeto, etapa, **kw)
+    """Como chamar(), mas devolve o 1º objeto JSON da resposta (1 nova tentativa + fallback de modelo se vier sem JSON)."""
+    kw_atual = dict(kw)
+    txt = ""
+    for tentativa in range(3):
+        if tentativa == 2:
+            prox = _proximo_modelo(kw_atual.get("modelo"), etapa)
+            if not prox:
+                break
+            _registrar(projeto, f"fallback_{etapa}", datetime.now(), None,
+                       f"{kw_atual.get('modelo') or 'padrao'} -> {prox}: JSON inválido ({txt[:80]})")
+            kw_atual["modelo"] = prox
+        p = prompt if not tentativa else prompt + "\n\nIMPORTANTE: responda SÓ o JSON válido, nada mais."
+        txt = chamar(p, pasta, projeto, etapa, **kw_atual)
         m = re.search(r"\{.*\}", txt, re.S)
         if m:
             try:

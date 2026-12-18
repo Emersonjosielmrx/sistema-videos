@@ -1575,3 +1575,10 @@ STATUS: OK
 
 ## 20261217_2335 — Bilionário Noturno: timeout no YouTube Studio ao carregar página de upload
 - Motivo / O que achei (parceiro_postar.log): [2026-12-17 23:19:55] Bilionário Noturno: não subiu sem-obra-4138c4_cap1_20261117 (erro: Error: Page.goto: net::ERR_TIMED_OUT at https://studio.youtube.com/channel/UC5a8hc96KXJ62xak5vGYosQ/videos/upload?d=ud&hl=pt-BR) | Causa provável: Lentidão momentânea de rede ou instabilidade no carregamento da página de upload do YouTube Studio via Playwright no canal Bilionário Noturno. | CONSERTO PROPOSTO: Nenhum (modo só aviso; erro transitório de rede do YouTube Studio). | Estado: NADA A FAZER
+
+## 20261218_0024 — ClaudeCodeVideo: blindagem de None no referencia.py e fallback de modelo no motor.chamar_json (pelo painel)
+- Motivo: `referencia.py:366-370` quebrava com `AttributeError: 'NoneType' object has no attribute 'get'` (5x em 17/12 em `estado/referencia.log`) quando o yt-dlp devolvia `null` ou item `None` em `entries`; `motor.py:189-200` (`chamar_json`) falhava sem acionar o próximo modelo da `cadeia_modelos` quando o 1º modelo respondia texto de erro sem JSON (visto em `estado/gerar.log` em 15/12).
+- O que fiz: `D:\claude-code-video\referencia.py` (validação `isinstance(..., dict)` no JSON e em cada item de `entries`, tratando `TypeError`) e `D:\claude-code-video\motor.py` (`_proximo_modelo` + 3ª tentativa em `chamar_json` no próximo degrau da `cadeia_modelos`, registrando `fallback_<etapa>`).
+- Como conferi: `py_compile` nos dois arquivos + teste em Python simulando resposta de texto sem JSON em `motor.chamar_json` (caiu de `argon-gemini` para `agy/gemini-3.8-flash-high` e devolveu `{'ok': True}`) e simulando `null` e `entries: [None, {...}]` em `referencia.buscar` (passou sem erro e retornou o vídeo válido); logs `referencia.log` e `gerar.log` sem regressão.
+- Como desfazer: botão "Desfazer" no painel (pedido 20261218_002417_17ad)
+- Estado: RESOLVIDO
