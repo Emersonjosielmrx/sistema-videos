@@ -4,19 +4,22 @@
    "email": "emersonjosiel2029@gmail.com",
    "apelido": "emersonjosiel2029",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-18T15:41",
+   "ultimo_uso": "2026-12-18T19:21",
    "erros_seguidos": 0,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 5249,
+    "ok": 5292,
     "erros": 587,
-    "seg_total": 163914.1
+    "seg_total": 167557.5
    },
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "voltou_em": "2026-12-12T19:26",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true
+   "confirmar_volta": true,
+   "espera_min": 14,
+   "sem_cota_ate": "2026-12-18T19:35",
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "emersonjosiel2030@gmail.com",
@@ -303,12 +306,12 @@
    "email": "emersonjosiel1995@gmail.com",
    "apelido": "emersonjosiel1995",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-17T23:35",
-   "erros_seguidos": 2,
+   "ultimo_uso": "2026-12-18T17:45",
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 477,
-    "erros": 250,
+    "erros": 251,
     "seg_total": 15323.8
    },
    "volta_exata": false,
@@ -345,22 +348,19 @@
    "email": "e4487017@gmail.com",
    "apelido": "e4487017",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-17T08:47",
+   "ultimo_uso": "2026-12-18T19:59",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 388,
+    "ok": 433,
     "erros": 183,
-    "seg_total": 20772.3
+    "seg_total": 25936.8
    },
    "ultimo_erro": "e4487017: ressincronização pelo cofre falhou (conta deslogada?)",
    "volta_exata": true,
    "voltou_em": "2026-12-01T00:53",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true,
-   "espera_min": 14,
-   "sem_cota_ate": "2026-12-17T12:13",
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "confirmar_volta": true
   },
   {
    "email": "fabricadeautomacoes0@gmail.com",
@@ -544,7 +544,8 @@
    "voltou_em": "2026-12-03T04:37",
    "confirmar_volta": true,
    "espera_min": 28,
-   "sem_cota_ate": "2026-12-18T15:03"
+   "sem_cota_ate": "2026-12-18T15:03",
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "emersonjosiel2031@gmail.com",

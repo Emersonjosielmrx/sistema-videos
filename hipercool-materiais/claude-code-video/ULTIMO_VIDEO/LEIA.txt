@@ -1,9 +1,8 @@
-Último vídeo do Claude Code Video: Agenda IA (sintetizerisada) — 18/12 15:27
-Título: Agenda IA: agendamentos automáticos 24h no WhatsApp
-Arquivo original: D:\sistema\1-VIDEO\1-producao\anuncios\claude-code-video\saida\sintetizerisada\sintetizerisada_20261218_140044.mp4
-Nota dos verificadores (melhor versão): 9.12
-  rodada 1: 9.12 {'legibilidade': 10.0, 'movimento': 8.5, 'roteiro_marca': 10.0, 'diretor': 8.0}
-  rodada 2: 7.25 {'legibilidade': 10.0, 'movimento': 6.0, 'roteiro_marca': 7.0, 'diretor': 6.0}
-  rodada 3: 8.5 {'legibilidade': 10.0, 'movimento': 7.0, 'roteiro_marca': 10.0, 'diretor': 7.0}
+Último vídeo do Claude Code Video: VPS Blindada (vpsblindada.ia) — 18/12 19:59
+Título: Sua VPS pronta, segura e sem dor de cabeça
+Arquivo original: D:\sistema\1-VIDEO\1-producao\anuncios\claude-code-video\saida\vpsblindada.ia\vpsblindada_ia_20261218_180046.mp4
+Nota dos verificadores (melhor versão): 9.5
+  rodada 1: 8.75 {'legibilidade': 9.0, 'movimento': 9.0, 'roteiro_marca': 9.0, 'diretor': 8.0}
+  rodada 2: 9.5 {'legibilidade': 10.0, 'movimento': 9.0, 'roteiro_marca': 10.0, 'diretor': 9.0}
 
 Quer opinar? Escreva em SUA_OPINIAO.txt (abaixo da linha). O próximo vídeo já usa a sua opinião como regra mais forte que a dos verificadores.

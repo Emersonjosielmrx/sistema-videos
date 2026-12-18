@@ -4703,5 +4703,10 @@
   "descricao": "Hook contra-intuitivo de quebra de objeção emocional ('E antes de você sentir raiva ou inveja, vou te mostrar o que isso significa para você')",
   "origem": "reprovado pela sessão: Hook ja perfeitamente adaptado para estúdios",
   "em": "2026-12-17T23:00:15"
+ },
+ {
+  "descricao": "Uso de textos gigantes com fonte grossa estilizada (ex: 'MAGIC', 'SAINT MARCO', 'Eastern Empire') cobrindo parte central da tela para destacar títulos de tópicos/capítulos em vídeos de anime/mangá.",
+  "origem": "aplicado pela sessão: inovarecrm_20261218_164254/src/videos: títulos dinâmicos e grandes em caixa alta com contorno forte",
+  "em": "2026-12-18T19:28:05"
  }
 ]

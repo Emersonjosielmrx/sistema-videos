@@ -1,4 +1,4 @@
 import {registerRoot} from 'remotion';
-import {Raiz as Root} from '../../trabalhos/sintetizerisada_20261218_140044/Video';
+import {Raiz as Root} from './videos/followupia_ia_20261218_154045/Video';
 
 registerRoot(Root);

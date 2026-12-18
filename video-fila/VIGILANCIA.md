@@ -1,38 +1,40 @@
-# Vigilância 24 h — 2026-12-18T15:50:58
+# Vigilância 24 h — 2026-12-18T19:51:02
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (27)
+## Alarmes desta volta (30)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
 - tarefa GloboSolar_Reel terminou com erro 267014
-- tiktok: 21 posts até 15:50, normal ~44
+- tiktok: 21 posts até 19:50, normal ~44
+- facebook: mesmo erro 10x em 6 h
 - facebook: mesmo erro 6x em 6 h
 - facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 342 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 257 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 340 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 215 h (limite 30 h)
-- Longos no YouTube: sem sucesso há 427 h (limite 36 h)
+- Carrossel Advance Solar: sem sucesso há 346 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 261 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 344 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 219 h (limite 30 h)
+- Longos no YouTube: sem sucesso há 431 h (limite 36 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal imovelemfoco com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
-- celulares: nenhum post OK há 3 h+ (0 ok de 20 hoje, 222 na fila)
-- celulares: mesmo erro 15x em 6 h
-- celulares: 4 celulares fora do adb
+- celulares: nenhum post OK há 3 h+ (0 ok de 20 hoje, 225 na fila)
+- celulares: 5 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 18 06:10)
 - [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 18 06:20)
-- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 18 13:20)
+- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 18 17:20)
 - [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 18 01:30)
-- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 91 h (limite 30 h)
+- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 95 h (limite 30 h)
 - [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 - [ronda] asusx: [asusx] !! FORA
 - [ronda] hp: [hp] !! FORA
 - [ronda] sti: [sti] !! FORA
-- [ronda] x200ma: [x200ma] !! FORA
+- [ronda] x200ma: !! RAM LIVRE ABAIXO DE 500 MB (121 MB)
+- [ronda] x200ma: !! servicos do usuario falhos: xdg-desktop-portal-gnome.service xdg-desktop-portal-gtk.service xdg-document-portal.service xdg-permission-store.service
+- [ronda] asus: !! servicos do usuario falhos: at-spi-dbus-bus.service dconf.service gpg-agent.service gvfs-daemon.service gvfs-udisks2-volume-monitor.service xdg-desktop-portal-gtk.service xdg-desktop-
+- [ronda] asus: !! TEMPERATURA ACIMA DE 90 C (92 C)
 
-## Casos abertos (119)
-- [revisar] [ronda] TAREFAS COM ERRO: ShortsNoASUSX (0x1, 30 18:16) (gemini-4-argon)
+## Casos abertos (120)
 - [revisar] celulares: 6 vídeos esperando conferência da troca da @ (gemini/gemini-4-hydrogen)
 - [consertar] celulares: 3 celulares fora do adb (gemini-4-argon)
 - [revisar] celulares: guarda com problema: A2_proxy (gemini-4-argon)
@@ -151,9 +153,10 @@
 - [consertar] [ronda] asus: !! TEMPERATURA ACIMA DE 90 C (91 C) (-)
 - [consertar] Facebook Bicho Noturno: mesmo erro 3x em 6 h (-)
 - [consertar] canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
+- [consertar] [ronda] x200ma: !! servicos do usuario falhos: xdg-desktop-portal-gnome.service xdg-desktop-portal-gtk.service xdg-document-portal.service xdg-permission-store.service (-)
+- [consertar] [ronda] asus: !! servicos do usuario falhos: xdg-desktop-portal-gtk.service xdg-desktop-portal-xapp.service xdg-desktop-portal.service xfce4-notifyd.service (-)
 
 ## Últimos fechados
-- [falso] [ronda] hp: !! servicos falhos: systemd-coredump@0-379137-0.service — - / -
 - [falso] [ronda] hp: !! servicos falhos: systemd-coredump@0-379137-0.service — - / -
 - [falso] celulares: mesmo erro 4x em 6 h — - / -
 - [falso] Facebook Assist-IA Investimentos: 0 Reels hoje — - / -
@@ -168,6 +171,7 @@
 - [falso] celulares: mesmo erro 16x em 6 h — - / -
 - [falso] celulares: mesmo erro 4x em 6 h — - / -
 - [falso] celulares: mesmo erro 16x em 6 h — - / -
+- [falso] [ronda] asus: !! servicos do usuario falhos: at-spi-dbus-bus.service dconf.service gpg-agent.service gvfs-daemon.service gvfs-udisks2-volume-monitor.service xdg-desktop-portal-gtk.service xdg-desktop- — - / -
 
 ## Placar dos consertadores
 - **gemini-4-argon**: 144 casos, nota 2% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/28 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/3 (voltou 0), sem-sucesso-longos: 0/3 (voltou 0), sem-sucesso-msenergy: 0/3 (voltou 0), postagem-celulares: 0/16 (voltou 0), ronda-tarefa: 0/53 (voltou 0), ronda-producao-de-video: 0/4 (voltou 0), sem-sucesso-cortes: 0/3 (voltou 0), ronda-asusx: 0/6 (voltou 0), ronda-maquinas: 0/2 (voltou 0), ronda-sti: 0/2 (voltou 0), ronda-estado: 0/1 (voltou 0), postagem-facebook: 0/5 (voltou 0), sem-sucesso-claude-code-video: 0/2 (voltou 0), saude-solar: 0/1 (voltou 0)

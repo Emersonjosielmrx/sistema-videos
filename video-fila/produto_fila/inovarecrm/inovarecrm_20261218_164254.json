@@ -1,0 +1,133 @@
+{
+ "conta": "inovarecrm",
+ "produto": "crm_chatwoot",
+ "marca": "Inovare CRM",
+ "titulo": "Como agilizar chamados complexos com IA no atendimento",
+ "legenda": "Organize seu atendimento e acelere as respostas com inteligência artificial.\n\nLink no perfil.\n\n👉 Chame no direct • link no perfil",
+ "roteiro": {
+  "gancho_tela": "Atendimento ágil com IA",
+  "pergunta_cliente": "A IA pode ajudar o atendente a responder mais rápido os tickets?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Minha equipe demorava para consultar o histórico e responder chamados complexos.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "a clean and modern small business office interior, bright natural light, tidy desk, professional look, cinematic",
+    "real_tema": "",
+    "destaques": [
+     "responder chamados complexos"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261218_164319_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "No CRM Chatwoot IA, o atendente consulta todo o histórico e usa a IA para agilizar a resposta.",
+    "visual": "veo",
+    "prompt_en": "a focused employee working at a clean computer setup in a modern small business office, soft lighting, professional, photorealistic",
+    "cenario_en": "",
+    "real_tema": "",
+    "destaques": [
+     "consulta todo o histórico",
+     "agilizar a resposta"
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Hoje resolvemos chamados complexos com rapidez, mantendo o atendimento organizado e eficiente.",
+    "visual": "imagem",
+    "prompt_en": "a clean and modern small business office interior, bright natural light, tidy desk, professional look, cinematic, no people in focus",
+    "cenario_en": "a clean and modern small business office interior, bright natural light, tidy desk, professional look, cinematic",
+    "real_tema": "",
+    "destaques": [
+     "resolvemos chamados complexos",
+     "com rapidez"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261218_164319_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261218_164319_1.png"
+   }
+  ],
+  "legenda": "Organize seu atendimento e acelere as respostas com inteligência artificial.\n\nLink no perfil.",
+  "titulo": "Como agilizar chamados complexos com IA no atendimento",
+  "modelo_roteiro": "antigravity/gemini-3.8-flash-tiered (Argon falhou)",
+  "pauta_id": "ia_ajuda_atendente",
+  "pauta_tipo": "caso_de_uso",
+  "tempo_roteiro_s": 25,
+  "tentativas_roteiro": 1
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "fatos_desconhecidos",
+ "efeito_transicao": "eletrico",
+ "trilha": "Beyond - Patrick Patrikios.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\inovarecrm_20261218_164254\\veo_2.mp4",
+ "duracao_s": 33.63,
+ "trava_final": {
+  "ok": true,
+  "motivos": [],
+  "obs": "versão do editor (nota dos verificadores)"
+ },
+ "formato": "explicativo+veo+editor",
+ "gerado_em": "2026-12-18T18:08:12",
+ "variante": "dono_abre_fecha_veo_meio",
+ "cenas_dono_feitas": [
+  1
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [
+  2
+ ],
+ "veo_extra_feitos": [],
+ "veo_total": 2,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 5.95,
+   "fala": "A IA pode ajudar o atendente a responder mais rápido os tickets?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 5.95,
+   "fim": 13.18,
+   "fala": "Minha equipe demorava para consultar o histórico e responder chamados complexos.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 13.18,
+   "fim": 22.63,
+   "fala": "No CRM Chatwoot IA, o atendente consulta todo o histórico e usa a IA para agilizar a resposta.",
+   "tipo": "veo"
+  },
+  {
+   "n": 3,
+   "ini": 22.63,
+   "fim": 29.68,
+   "fala": "Hoje resolvemos chamados complexos com rapidez, mantendo o atendimento organizado e eficiente.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 4,
+   "ini": 29.68,
+   "fim": 33.63,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ],
+ "lapidar": {
+  "nota": 9.0,
+  "notas": {
+   "legibilidade": 10.0,
+   "movimento": 9.0,
+   "roteiro_marca": 10.0,
+   "diretor": 7.0
+  },
+  "graves": 1,
+  "reprovar": false,
+  "motivo": ""
+ },
+ "editor": true
+}

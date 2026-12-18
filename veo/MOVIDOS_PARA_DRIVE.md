@@ -4573,3 +4573,82 @@ Não mexido: `assets\overlays\elemental`, `mascote_mov`, `memes_img`, `_download
   - transformacao_20261127_140753_intro.mp4
   - transformacao_20261127_140753_prop.mp4
   - transformacao_20261127_140753_punch.mp4
+
+## 2026-12-18 17:10 — 427 MB movidos
+
+- **D:\veo\beta\pos_producao\tmp\_montar_final** -> `manhwa-drive:veo_backups/render_tmp` (427 MB) — 75 arquivos:
+  - cassetadas_ia_20261128_022706_final.mp4
+  - cassetadas_ia_20261128_022706_imp.mp4
+  - cassetadas_ia_20261128_022706_intro.mp4
+  - cassetadas_ia_20261128_022706_prop.mp4
+  - cassetadas_ia_20261128_022706_punch.mp4
+  - corpo_humano_20261217_072852_final.mp4
+  - corpo_humano_20261217_072852_imp.mp4
+  - corpo_humano_20261217_072852_intro.mp4
+  - corpo_humano_20261217_072852_prop.mp4
+  - corpo_humano_20261217_072852_punch.mp4
+  - corpo_humano_20261217_090936_final.mp4
+  - corpo_humano_20261217_090936_imp.mp4
+  - corpo_humano_20261217_090936_intro.mp4
+  - corpo_humano_20261217_090936_prop.mp4
+  - corpo_humano_20261217_090936_punch.mp4
+  - curiosidades_ia_20261128_014006_final.mp4
+  - curiosidades_ia_20261128_014006_imp.mp4
+  - curiosidades_ia_20261128_014006_intro.mp4
+  - curiosidades_ia_20261128_014006_prop.mp4
+  - curiosidades_ia_20261128_014006_punch.mp4
+  - e_se..._20261128_062413_final.mp4
+  - e_se..._20261128_062413_imp.mp4
+  - e_se..._20261128_062413_intro.mp4
+  - e_se..._20261128_062413_prop.mp4
+  - e_se..._20261128_062413_punch.mp4
+  - fatos_bizarros_20261217_083547_final.mp4
+  - fatos_bizarros_20261217_083547_imp.mp4
+  - fatos_bizarros_20261217_083547_intro.mp4
+  - fatos_bizarros_20261217_083547_prop.mp4
+  - fatos_bizarros_20261217_083547_punch.mp4
+  - ilusoes_de_otic_20261127_194006_final.mp4
+  - ilusoes_de_otic_20261127_194006_imp.mp4
+  - ilusoes_de_otic_20261127_194006_intro.mp4
+  - ilusoes_de_otic_20261127_194006_prop.mp4
+  - ilusoes_de_otic_20261127_194006_punch.mp4
+  - noticias_de_ia_20261128_070631_final.mp4
+  - noticias_de_ia_20261128_070631_imp.mp4
+  - noticias_de_ia_20261128_070631_intro.mp4
+  - noticias_de_ia_20261128_070631_prop.mp4
+  - noticias_de_ia_20261128_070631_punch.mp4
+  - noticias_de_ia_20261217_070453_final.mp4
+  - noticias_de_ia_20261217_070453_imp.mp4
+  - noticias_de_ia_20261217_070453_intro.mp4
+  - noticias_de_ia_20261217_070453_prop.mp4
+  - noticias_de_ia_20261217_070453_punch.mp4
+  - recordes_mundia_20261128_020756_final.mp4
+  - recordes_mundia_20261128_020756_imp.mp4
+  - recordes_mundia_20261128_020756_intro.mp4
+  - recordes_mundia_20261128_020756_prop.mp4
+  - recordes_mundia_20261128_020756_punch.mp4
+  - robos_desastrad_20261217_192258_final.mp4
+  - robos_desastrad_20261217_192258_imp.mp4
+  - robos_desastrad_20261217_192258_intro.mp4
+  - robos_desastrad_20261217_192258_prop.mp4
+  - robos_desastrad_20261217_192258_punch.mp4
+  - segredos_do_oce_20261127_201108_final.mp4
+  - segredos_do_oce_20261127_201108_imp.mp4
+  - segredos_do_oce_20261127_201108_intro.mp4
+  - segredos_do_oce_20261127_201108_prop.mp4
+  - segredos_do_oce_20261127_201108_punch.mp4
+  - segredos_do_oce_20261128_043601_final.mp4
+  - segredos_do_oce_20261128_043601_imp.mp4
+  - segredos_do_oce_20261128_043601_intro.mp4
+  - segredos_do_oce_20261128_043601_prop.mp4
+  - segredos_do_oce_20261128_043601_punch.mp4
+  - transformacao_20261127_195444_final.mp4
+  - transformacao_20261127_195444_imp.mp4
+  - transformacao_20261127_195444_intro.mp4
+  - transformacao_20261127_195444_prop.mp4
+  - transformacao_20261127_195444_punch.mp4
+  - transformacao_20261128_015553_final.mp4
+  - transformacao_20261128_015553_imp.mp4
+  - transformacao_20261128_015553_intro.mp4
+  - transformacao_20261128_015553_prop.mp4
+  - transformacao_20261128_015553_punch.mp4

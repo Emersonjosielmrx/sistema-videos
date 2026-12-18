@@ -1608,3 +1608,13 @@ STATUS: OK
 - Causa provável: Descontinuação ou alteração prévia de aliases no gateway.
 - CONSERTO PROPOSTO / O que fez: Verificado o arquivo bin/claude_client.py, que já utiliza antigravity/gemini-3-flash corretamente. Feito backup de segurança na pasta D:\video-fila\vigia_backups\20261218_1555\. Nenhum resquício do modelo obsoleto agy/gemini-3.8-flash-high foi encontrado ativo no código principal de produção.
 - Estado: RESOLVIDO
+## 20261218_1755 — recap longo: 19 de 19 GPUs sem conta (sem conta livre/verificada); contas verificadas: 0 de 90
+- Motivo / O que achei (trecho de log): anime_health_monitor.log / anime_ocioso.log indicam que o recap longo está pausado porque todas as 19 GPUs estão sem conta livre ou verificada, com um total de 0 contas verificadas de 90.
+- Causa provável: Esgotamento temporário das cotas das contas livres/verificadas disponíveis nas plataformas de geração para o lote atual de recaps longos.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso — aguardar a renovação natural das cotas e liberação das contas).
+- Estado: NADA A FAZER
+## 20261218_1937 — Disco D com 7.74 GB livres, worker PC2 com timeout em video longo
+- Motivo / O que achei (trecho de log): [19:25:16] [worker] /run-anime falhou (1/3): HTTPError: HTTP Error 408: Request Timeout; disco D com 7.74 GB livres (limite minimo 8 GB).
+- Causa provável: Vídeos longos excedendo o timeout do worker remoto PC2 e acúmulo natural de arquivos no disco D.
+- CONSERTO PROPOSTO: Nenhum (Modo só aviso, espaço gerenciado automaticamente pelo sistema, aguardar reconexão do worker).
+- Estado: NADA A FAZER

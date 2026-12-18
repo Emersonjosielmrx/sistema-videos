@@ -2509,3 +2509,6 @@
 - 2026-12-18 04:42 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia s → [20261218_044116_ed77.md](20261218_044116_ed77.md)
 - 2026-12-18 09:33 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): celulares: mesmo erro 4x em 6 h EVIDÊNCIA: postagens_celular.jsonl motivo: não tr → [20261218_093108_4a42.md](20261218_093108_4a42.md)
 - 2026-12-18 15:31 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): celulares: mesmo erro 16x em 6 h EVIDÊNCIA: postagens_celular.jsonl motivo: não t → [20261218_153057_ed91.md](20261218_153057_ed91.md)
+- 2026-12-18 16:33 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] asus: !! servicos do usuario falhos: xdg-desktop-portal-gtk.service xdg-d → [20261218_163121_38e3.md](20261218_163121_38e3.md)
+- 2026-12-18 16:33 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] x200ma: !! servicos do usuario falhos: xdg-desktop-portal-gnome.service x → [20261218_163121_2eb9.md](20261218_163121_2eb9.md)
+- 2026-12-18 18:32 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] asus: !! servicos do usuario falhos: at-spi-dbus-bus.service dconf.servic → [20261218_183120_fd4d.md](20261218_183120_fd4d.md)

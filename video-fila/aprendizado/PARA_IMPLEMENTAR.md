@@ -1,6 +1,6 @@
 # Aprendizado com os parceiros — PARA IMPLEMENTAR (refeito a cada rodada; não editar à mão)
 
-Atualizado 18/12/2026 15:17. Gerado por D:\video-fila\aprendizado.py.
+Atualizado 18/12/2026 19:28. Gerado por D:\video-fila\aprendizado.py.
 
 OBRIGATÓRIO (dona 01/11): ninguém implanta isto sozinho — o chat que for melhorar vídeo analisa estes itens
 ANTES de editar e marca cada um. Passo a passo: D:\video-fila\aprendizado\LEIA_ANTES_DE_MELHORAR.md
@@ -14,14 +14,9 @@ com backup) ou descartar com motivo. Depois:
 Candidato = o dono não respondeu em 24 h e a nota era >= 7: é sugestão, não ordem. Cuidado com o que já existe
 na produção, com humor/visual que derruba monetização e com marca do parceiro (não copiar marca).
 
-## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (1)
+## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (0)
 
-### 1. [visual] Uso de textos gigantes com fonte grossa estilizada (ex: 'MAGIC', 'SAINT MARCO', 'Eastern Empire') cobrindo parte central da tela para destacar títulos de tópicos/capítulos em vídeos de anime/mangá.
-- visto em 1 vídeo(s) · nota máx. 8 · modelos: claude-sonnet
-- como aplicar: Gerar títulos em caixa alta com fontes grossas (ex: Bangers ou LuckiestGuy) com borda forte e cor contrastante (verde neon ou vermelho) centralizados ou sobrepostos em momentos de transição de tópico no meio do vídeo.
-- por que é novo: Embora tenhamos fontes como Impact e Montserrat, o estilo de título em letras maiúsculas grossas com contorno preto/borda grossa colorida (verde/vermelho) sobreposto dinamicamente a cenas de anime/mapas não é utilizado de forma tão destacada nas nossas edições atuais.
-- exemplos: https://www.youtube.com/watch?v=kisPmnVIbTA seg 825.4 (trecho 17bd1430.mp4)
-- ids: 17bd1430
+(nenhum)
 
 ## B. Candidatos (sem resposta em 24 h): 518 grupo(s), os 40 mais fortes
 
