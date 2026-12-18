@@ -174,6 +174,69 @@
    "ideia": "O cliente avisa em cima da hora que precisa mudar o horário e gera um buraco na agenda do estúdio; a IA faz o reagendamento automático direto pelo WhatsApp e salva o dia.",
    "pergunta_cliente": "O cliente consegue mudar o horário sozinho pelo WhatsApp?",
    "criada": "2026-12-06T20:57:30"
+  },
+  {
+   "id": "tatuador_em_sessao",
+   "tipo": "caso_de_uso",
+   "ideia": "O tatuador passa horas com luvas e agulha na mão enquanto a Agenda IA faz agendamentos automáticos com IA no WhatsApp sem interromper o procedimento.",
+   "pergunta_cliente": "Consigo atender quem me chama enquanto estou no meio de um procedimento longo?",
+   "criada": "2026-12-17T21:33:33"
+  },
+  {
+   "id": "esquecimento_reagendar",
+   "tipo": "dor",
+   "ideia": "O cliente que pede para trocar o dia acaba esquecido em conversas perdidas, mas a IA reagenda sozinha direto no WhatsApp mantendo o controle total.",
+   "pergunta_cliente": "Se a pessoa pedir para trocar a data, o sistema altera sozinho?",
+   "criada": "2026-12-17T21:33:33"
+  },
+  {
+   "id": "explicacao_conflito_horario",
+   "tipo": "como_funciona",
+   "ideia": "A IA agenda, confirma e reagenda sozinha direto no WhatsApp bloqueando os horários ocupados para evitar conflito de horários entre profissionais.",
+   "pergunta_cliente": "Como a inteligência artificial sabe quais horários estão livres?",
+   "criada": "2026-12-17T21:33:33"
+  },
+  {
+   "id": "faq_reagendamento_autonomo",
+   "tipo": "pergunta_frequente",
+   "ideia": "Quando surge um imprevisto para o cliente, a IA agenda, confirma e reagenda sozinha direto no WhatsApp sem precisar da intervenção do dono.",
+   "pergunta_cliente": "Preciso aprovar manualmente toda vez que alguém quiser mudar o horário?",
+   "criada": "2026-12-17T21:33:33"
+  },
+  {
+   "id": "transicao_caderno_confusao",
+   "tipo": "antes_depois",
+   "ideia": "Antes os horários batiam e causavam constrangimento na sala de espera; agora a Agenda IA faz agendamentos automáticos sem conflito e sem duplo agendamento.",
+   "pergunta_cliente": "Vou conseguir dar fim definitivo aos horários marcados errados?",
+   "criada": "2026-12-17T21:33:33"
+  },
+  {
+   "id": "manicure_esmalte_fresco",
+   "tipo": "dor",
+   "ideia": "A profissional não pode tocar no telefone durante a aplicação de unhas, deixando potenciais clientes esperando até que a Agenda IA assume os agendamentos automáticos com IA.",
+   "pergunta_cliente": "O que acontece com os clientes que chamam enquanto estou com as mãos ocupadas?",
+   "criada": "2026-12-17T21:33:33"
+  },
+  {
+   "id": "passo_a_passo_whatsapp",
+   "tipo": "como_funciona",
+   "ideia": "O cliente manda mensagem normal e a IA agenda, confirma e reagenda sozinha direto no WhatsApp de forma rápida e totalmente transparente.",
+   "pergunta_cliente": "Como funciona o atendimento para a pessoa que me manda mensagem?",
+   "criada": "2026-12-17T21:33:33"
+  },
+  {
+   "id": "faq_fazer_tudo_sozinha",
+   "tipo": "pergunta_frequente",
+   "ideia": "A IA agenda, confirma e reagenda sozinha, direto no WhatsApp, atuando em todas as etapas da marcação sem depender de suporte humano.",
+   "pergunta_cliente": "O sistema resolve todo o processo de marcação sem eu encostar no celular?",
+   "criada": "2026-12-17T21:33:33"
+  },
+  {
+   "id": "fisioterapia_atendimento_conti",
+   "tipo": "dor",
+   "ideia": "O fisioterapeuta não pode soltar o paciente para responder novas marcações e a Agenda IA realiza agendamentos automáticos com IA em tempo real.",
+   "pergunta_cliente": "Como evitar perder novos pacientes enquanto estou aplicando exercícios e terapias?",
+   "criada": "2026-12-17T21:33:33"
   }
  ]
 }

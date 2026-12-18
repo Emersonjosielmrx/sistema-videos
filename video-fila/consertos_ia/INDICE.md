@@ -2490,3 +2490,5 @@
 - 2026-12-17 18:32 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x8007042B, 17 17:20) EVIDÊNCIA: Achad → [20261217_183114_1917.md](20261217_183114_1917.md)
 - 2026-12-17 19:32 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] asus: !! TEMPERATURA ACIMA DE 90 C (91 C) EVIDÊNCIA: Achado pela RONDA GE → [20261217_193108_0db3.md](20261217_193108_0db3.md)
 - 2026-12-17 19:51 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): celulares: mesmo erro 4x em 6 h EVIDÊNCIA: postagens_celular.jsonl motivo: não tr → [20261217_195102_823b.md](20261217_195102_823b.md)
+- 2026-12-17 21:42 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): Facebook Bicho Noturno: mesmo erro 3x em 6 h EVIDÊNCIA: RuntimeError: mundosolarN → [20261217_214135_06a3.md](20261217_214135_06a3.md)
+- 2026-12-17 22:05 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): Facebook Assist-IA Investimentos: 0 Reels hoje EVIDÊNCIA: logs\facebook_paginas.j → [20261217_220059_a9ac.md](20261217_220059_a9ac.md)

@@ -1,0 +1,153 @@
+{
+ "conta": "inovaresites",
+ "produto": "landing_page",
+ "marca": "Inovare Sites",
+ "titulo": "Pare de repetir explicações no WhatsApp",
+ "legenda": "Repetir a mesma explicação no WhatsApp o dia inteiro toma um tempo que você poderia usar para atender melhor quem já quer comprar.\nCom uma landing page pronta e vídeo de demonstração, seu produto se apresenta sozinho e transforma visitas em clientes. ✨\nAcesse o link no perfil para conhecer.\n\n👉 Chame no direct • link no perfil",
+ "roteiro": {
+  "gancho_tela": "Pare de repetir no WhatsApp",
+  "pergunta_cliente": "Cansado de explicar seu produto toda vez no WhatsApp?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Eu vivia gravando o mesmo áudio no WhatsApp para explicar meu serviço a cada novo contato.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "standing behind a tidy, well lit reception desk of a small Brazilian service business, warm natural light",
+    "real_tema": "dono de negócio perdendo tempo repetindo explicações no WhatsApp",
+    "destaques": [
+     "gravando o mesmo áudio",
+     "cada novo contato"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261210_205423_1.png"
+   },
+   {
+    "rotulo": "A solução",
+    "fala": "Em vez de digitar tudo de novo, você envia sua página pronta com vídeo de demonstração que vende por você.",
+    "visual": "veo",
+    "prompt_en": "side view of a small Brazilian business owner in a tidy, well lit office calmly holding a smartphone, warm commercial lighting, no readable screen, no text, no logos, shallow depth of field",
+    "cenario_en": "",
+    "real_tema": "envio de landing page pronta com vídeo de demonstração pelo WhatsApp",
+    "destaques": [
+     "envia sua página pronta",
+     "vende por você"
+    ],
+    "conversa": [
+     {
+      "de": "cliente",
+      "texto": "Oi! Como funciona o seu produto na prática?"
+     },
+     {
+      "de": "empresa",
+      "texto": "Olá! Acabei de te enviar nossa página com o vídeo de demonstração."
+     },
+     {
+      "de": "cliente",
+      "texto": "Vi o vídeo agora, ficou super claro! Quero fechar."
+     },
+     {
+      "de": "empresa",
+      "texto": "Perfeito! Vamos seguir com o seu atendimento."
+     }
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Hoje envio minha página de vendas, ganho tempo no atendimento e transformo visitas em clientes.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "sitting at a clean, tidy, well lit wooden desk in a modern small Brazilian office, calm confident posture",
+    "real_tema": "atendimento mais ágil e conversão de visitas em clientes",
+    "destaques": [
+     "ganho tempo no atendimento",
+     "transformo visitas em clientes"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261210_205423_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261210_205423_1.png"
+   }
+  ],
+  "legenda": "Repetir a mesma explicação no WhatsApp o dia inteiro toma um tempo que você poderia usar para atender melhor quem já quer comprar.\nCom uma landing page pronta e vídeo de demonstração, seu produto se apresenta sozinho e transforma visitas em clientes. ✨\nAcesse o link no perfil para conhecer.",
+  "titulo": "Pare de repetir explicações no WhatsApp",
+  "modelo_roteiro": "gemini-4-argon",
+  "pauta_id": "explicar_no_um_a_um",
+  "pauta_tipo": "dor",
+  "tempo_roteiro_s": 309,
+  "tentativas_roteiro": 2
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "fatos_desconhecidos",
+ "efeito_transicao": "glitch",
+ "trilha": "calm_chill.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\inovaresites_20261217_184336\\dono_3.mp4",
+ "duracao_s": 31.52,
+ "trava_final": {
+  "ok": true,
+  "motivos": [],
+  "obs": "versão do editor (nota dos verificadores)"
+ },
+ "formato": "explicativo+veo+editor",
+ "gerado_em": "2026-12-17T19:53:50",
+ "variante": "dono_abre_fecha_veo_meio",
+ "cenas_dono_feitas": [
+  1,
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [
+  2
+ ],
+ "veo_extra_feitos": [],
+ "veo_total": 3,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.58,
+   "fala": "Cansado de explicar seu produto toda vez no WhatsApp?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.58,
+   "fim": 12.33,
+   "fala": "Eu vivia gravando o mesmo áudio no WhatsApp para explicar meu serviço a cada novo contato.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 12.33,
+   "fim": 19.81,
+   "fala": "Em vez de digitar tudo de novo, você envia sua página pronta com vídeo de demonstração que vende por você.",
+   "tipo": "veo"
+  },
+  {
+   "n": 3,
+   "ini": 19.81,
+   "fim": 27.57,
+   "fala": "Hoje envio minha página de vendas, ganho tempo no atendimento e transformo visitas em clientes.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 27.57,
+   "fim": 31.52,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ],
+ "lapidar": {
+  "nota": 9.0,
+  "notas": {
+   "legibilidade": 10.0,
+   "movimento": 9.0,
+   "roteiro_marca": 10.0,
+   "diretor": 7.0
+  },
+  "graves": 1,
+  "reprovar": false,
+  "motivo": ""
+ },
+ "editor": true
+}

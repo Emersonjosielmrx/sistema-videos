@@ -1,0 +1,148 @@
+{
+ "conta": "inovareagenda",
+ "produto": "agenda_ia",
+ "marca": "Inovare Agenda",
+ "titulo": "Reagendamento automático no WhatsApp para estúdios",
+ "legenda": "Remarcação de última hora não precisa travar o seu atendimento.\nA Agenda IA agenda, confirma e reagenda sozinha no WhatsApp, 24 horas por dia, sem duplo agendamento.\nQuer conhecer como funciona no seu negócio? Acesse o link no perfil. 📅\n\n👉 Chame no direct • link no perfil\n\n#agendamentoonline #clinica #salaodebeleza #barbearia #inteligenciaartificial",
+ "roteiro": {
+  "gancho_tela": "Reagendamento automático no WhatsApp",
+  "pergunta_cliente": "Cliente muda o horário em cima da hora no seu estúdio?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "No meu estúdio, quando o cliente precisava mudar o horário, eu parava o atendimento para responder.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "standing at a tidy, well lit reception desk of a modern Brazilian studio",
+    "real_tema": "dono de estúdio interrompendo o trabalho para remarcar horário",
+    "destaques": [
+     "mudar o horário",
+     "parava o atendimento"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovareagenda_20261217_213728_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "A Agenda IA recebe o pedido no WhatsApp, mostra os horários livres e reagenda sozinha, sem conflito.",
+    "visual": "conversa",
+    "prompt_en": "",
+    "cenario_en": "",
+    "real_tema": "reagendamento automático pelo WhatsApp",
+    "destaques": [],
+    "conversa": [
+     {
+      "de": "cliente",
+      "texto": "Oi! Preciso mudar meu horário de hoje."
+     },
+     {
+      "de": "empresa",
+      "texto": "Sem problema! Tenho vaga amanhã às 10h ou às 15h. Qual prefere?"
+     },
+     {
+      "de": "cliente",
+      "texto": "Pode ser amanhã às 15h."
+     },
+     {
+      "de": "empresa",
+      "texto": "Perfeito! Seu horário foi reagendado para amanhã às 15h."
+     }
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Hoje o cliente reagenda sozinho no WhatsApp, sem conflito, e eu sigo focado no meu estúdio.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "standing in a tidy, well lit modern Brazilian studio, calm and confident",
+    "real_tema": "dono de estúdio focado no trabalho com agenda organizada",
+    "destaques": [
+     "reagenda sozinho",
+     "sem conflito"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovareagenda_20261217_213728_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovareagenda_20261217_213728_1.png"
+   }
+  ],
+  "legenda": "Remarcação de última hora não precisa travar o seu atendimento.\nA Agenda IA agenda, confirma e reagenda sozinha no WhatsApp, 24 horas por dia, sem duplo agendamento.\nQuer conhecer como funciona no seu negócio? Acesse o link no perfil. 📅",
+  "titulo": "Reagendamento automático no WhatsApp para estúdios",
+  "modelo_roteiro": "gemini-4-argon",
+  "pauta_id": "mudanca_horario_cliente",
+  "pauta_tipo": "dor",
+  "tempo_roteiro_s": 287,
+  "tentativas_roteiro": 2
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "moana",
+ "efeito_transicao": "fogo",
+ "trilha": "Beyond - Patrick Patrikios.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\inovareagenda_20261217_213241\\dono_3.mp4",
+ "duracao_s": 30.65,
+ "trava_final": {
+  "ok": true,
+  "motivos": [],
+  "obs": "versão do editor (nota dos verificadores)"
+ },
+ "formato": "explicativo+veo+editor",
+ "gerado_em": "2026-12-17T22:04:15",
+ "variante": "dono_abre_fecha",
+ "cenas_dono_feitas": [
+  1,
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [],
+ "veo_extra_feitos": [],
+ "veo_total": 2,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.39,
+   "fala": "Cliente muda o horário em cima da hora no seu estúdio?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.39,
+   "fim": 10.88,
+   "fala": "No meu estúdio, quando o cliente precisava mudar o horário, eu parava o atendimento para responder.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 10.88,
+   "fim": 19.3,
+   "fala": "A Agenda IA recebe o pedido no WhatsApp, mostra os horários livres e reagenda sozinha, sem conflito.",
+   "tipo": "conversa"
+  },
+  {
+   "n": 3,
+   "ini": 19.3,
+   "fim": 26.71,
+   "fala": "Hoje o cliente reagenda sozinho no WhatsApp, sem conflito, e eu sigo focado no meu estúdio.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 26.71,
+   "fim": 30.65,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ],
+ "lapidar": {
+  "nota": 9.0,
+  "notas": {
+   "legibilidade": 10.0,
+   "movimento": 8.0,
+   "roteiro_marca": 10.0,
+   "diretor": 8.0
+  },
+  "graves": 1,
+  "reprovar": false,
+  "motivo": ""
+ },
+ "editor": true
+}

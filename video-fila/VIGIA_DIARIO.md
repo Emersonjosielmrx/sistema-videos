@@ -1567,3 +1567,11 @@ STATUS: OK
 - CONSERTO PROPOSTO / O que fez: Substituição de todas as ocorrências de agy/gemini-3.8-flash-high por antigravity/gemini-3-flash em colab/melhorador_longo.json, workspace/ia_saude.json e pedidos em workspace/anime/. Backup prévio realizado em D:\video-fila\vigia_backups\20261217_1935\.
 - Estado: RESOLVIDO
 
+## 20261217_2315 — recap longo: 25 de 25 GPUs sem conta; contas verificadas: 0 de 90
+- Motivo / O que achei (trecho de log): anime_ocioso / worker logs indicam que o recap longo está pendente nas GPUs devido ao esgotamento temporário de contas livres/verificadas (0 de 90 contas verificadas disponíveis no momento).
+- Causa provável: Esgotamento temporário das cotas das contas livres/verificadas nas plataformas para geração de recaps longos.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso — aguardar a renovação natural das cotas e liberação das contas).
+- Estado: NADA A FAZER
+
+## 20261217_2335 — Bilionário Noturno: timeout no YouTube Studio ao carregar página de upload
+- Motivo / O que achei (parceiro_postar.log): [2026-12-17 23:19:55] Bilionário Noturno: não subiu sem-obra-4138c4_cap1_20261117 (erro: Error: Page.goto: net::ERR_TIMED_OUT at https://studio.youtube.com/channel/UC5a8hc96KXJ62xak5vGYosQ/videos/upload?d=ud&hl=pt-BR) | Causa provável: Lentidão momentânea de rede ou instabilidade no carregamento da página de upload do YouTube Studio via Playwright no canal Bilionário Noturno. | CONSERTO PROPOSTO: Nenhum (modo só aviso; erro transitório de rede do YouTube Studio). | Estado: NADA A FAZER

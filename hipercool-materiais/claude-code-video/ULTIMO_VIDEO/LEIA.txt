@@ -1,9 +1,9 @@
-Último vídeo do Claude Code Video: Hermes Call (inovarecom.ia) — 17/12 18:48
-Título: O segredo para ligar e vender no WhatsApp 24h
-Arquivo original: D:\sistema\1-VIDEO\1-producao\anuncios\claude-code-video\saida\inovarecom.ia\inovarecom_ia_20261217_160144.mp4
-Nota dos verificadores (melhor versão): 8.75
-  rodada 1: 8.12 {'legibilidade': 9.0, 'movimento': 6.5, 'roteiro_marca': 10.0, 'diretor': 7.0}
-  rodada 2: 8.75 {'legibilidade': 10.0, 'movimento': 8.0, 'roteiro_marca': 10.0, 'diretor': 7.0}
-  rodada 3: 8.25 {'legibilidade': 10.0, 'movimento': 7.0, 'roteiro_marca': 9.0, 'diretor': 7.0}
+Último vídeo do Claude Code Video: Cardápio Digital (futebolcom.ia2) — 17/12 23:03
+Título: Cardápio Digital com pedido no WhatsApp e IA
+Arquivo original: D:\sistema\1-VIDEO\1-producao\anuncios\claude-code-video\saida\futebolcom.ia2\futebolcom_ia2_20261217_190045.mp4
+Nota dos verificadores (melhor versão): 8.25
+  rodada 1: 7.75 {'legibilidade': 10.0, 'movimento': 5.0, 'roteiro_marca': 9.0, 'diretor': 7.0}
+  rodada 2: 8.25 {'legibilidade': 9.0, 'movimento': 8.0, 'roteiro_marca': 10.0, 'diretor': 6.0}
+  rodada 3: 8.25 {'legibilidade': 10.0, 'movimento': 6.0, 'roteiro_marca': 9.0, 'diretor': 8.0}
 
 Quer opinar? Escreva em SUA_OPINIAO.txt (abaixo da linha). O próximo vídeo já usa a sua opinião como regra mais forte que a dos verificadores.
