@@ -1,4 +1,4 @@
 import {registerRoot} from 'remotion';
-import {VideoContent} from './videos/globosolarenergiag_20261218_000047/Video';
+import {Main} from './videos/advance_novoestrela_20261218_102047/index';
 
-registerRoot(VideoContent);
+registerRoot(Main);

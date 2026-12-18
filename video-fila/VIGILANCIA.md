@@ -1,32 +1,34 @@
-# Vigilância 24 h — 2026-12-18T07:51:18
+# Vigilância 24 h — 2026-12-18T11:50:52
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (24)
+## Alarmes desta volta (26)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
 - tarefa GloboSolar_Reel terminou com erro 267014
-- tarefa GloboSolar_Carrossel terminou com erro 267014
-- Carrossel Advance Solar: sem sucesso há 334 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 249 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 332 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 207 h (limite 30 h)
-- Longos no YouTube: sem sucesso há 419 h (limite 36 h)
+- facebook: mesmo erro 6x em 6 h
+- facebook: mesmo erro 6x em 6 h
+- Carrossel Advance Solar: sem sucesso há 338 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 253 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 336 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 211 h (limite 30 h)
+- Longos no YouTube: sem sucesso há 423 h (limite 36 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal imovelemfoco com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
+- celulares: nenhum post OK há 3 h+ (0 ok de 14 hoje, 212 na fila)
+- celulares: mesmo erro 14x em 6 h
 - celulares: 3 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 18 06:10)
 - [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 18 06:20)
-- [ronda] TAREFAS COM ERRO: GloboSolar_Carrossel (0x41306, 17 23:20)
-- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 17 21:20)
+- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 18 09:20)
 - [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 18 01:30)
-- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 83 h (limite 30 h)
+- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 87 h (limite 30 h)
 - [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 - [ronda] asusx: [asusx] !! FORA
 - [ronda] hp: [hp] !! FORA
 - [ronda] sti: [sti] !! FORA
-- [ronda] x200ma: !! RAM LIVRE ABAIXO DE 500 MB (247 MB)
+- [ronda] x200ma: !! RAM LIVRE ABAIXO DE 500 MB (197 MB)
 
 ## Casos abertos (119)
 - [revisar] [ronda] TAREFAS COM ERRO: ShortsNoASUSX (0x1, 30 18:16) (gemini-4-argon)
@@ -150,7 +152,6 @@
 - [consertar] canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) (-)
 
 ## Últimos fechados
-- [falso] [ronda] TAREFAS COM ERRO: ShortsNoITAU (0x41306, 17 01:11) — - / -
 - [falso] [ronda] hp: !! servicos falhos: systemd-coredump@0-379137-0.service — - / -
 - [falso] [ronda] hp: !! servicos falhos: systemd-coredump@0-379137-0.service — - / -
 - [falso] [ronda] hp: !! servicos falhos: systemd-coredump@0-379137-0.service — - / -
@@ -165,6 +166,7 @@
 - [sem_mudanca] celulares: mesmo erro 4x em 6 h — gemini-4-argon / -
 - [sem_mudanca] canal fatochocante com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) — gemini-4-argon / -
 - [falso] celulares: mesmo erro 16x em 6 h — - / -
+- [falso] celulares: mesmo erro 4x em 6 h — - / -
 
 ## Placar dos consertadores
 - **gemini-4-argon**: 144 casos, nota 2% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/28 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/3 (voltou 0), sem-sucesso-longos: 0/3 (voltou 0), sem-sucesso-msenergy: 0/3 (voltou 0), postagem-celulares: 0/16 (voltou 0), ronda-tarefa: 0/53 (voltou 0), ronda-producao-de-video: 0/4 (voltou 0), sem-sucesso-cortes: 0/3 (voltou 0), ronda-asusx: 0/6 (voltou 0), ronda-maquinas: 0/2 (voltou 0), ronda-sti: 0/2 (voltou 0), ronda-estado: 0/1 (voltou 0), postagem-facebook: 0/5 (voltou 0), sem-sucesso-claude-code-video: 0/2 (voltou 0), saude-solar: 0/1 (voltou 0)

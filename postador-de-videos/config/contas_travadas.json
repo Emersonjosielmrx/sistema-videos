@@ -150,5 +150,13 @@
   "desde": "2026-12-15T21:37",
   "print": "D:\\sistema\\1-VIDEO\\2-postagem\\youtube\\postador-de-videos\\logs\\yt_web\\20261215_213742_comentario_sem_caixa.png",
   "trecho": "BR Pular navegação Fazer login Vídeo indisponível Este vídeo não está mais disponível pois a conta do YouTube associada a ele foi encerrada. IR PARA A PÁGINA INICIAL"
+ },
+ "bilionarionoturno": {
+  "nome": "Bilionário Noturno",
+  "tipo": "identidade",
+  "ate": "2026-12-19",
+  "desde": "2026-12-18T09:11",
+  "print": "D:\\tmp\\login_bilionarionoturno.png",
+  "trecho": "18/12 (cron YouTube): perfil emersonjosiel2037 deslogado desde 00:25 ('morto: perfil nao esta logado'), robô retentava a cada 10-30 min. Tela de senha aberta no pc1 para a dona. Trava 1 dia; tirar antes se a dona logar."
  }
 }

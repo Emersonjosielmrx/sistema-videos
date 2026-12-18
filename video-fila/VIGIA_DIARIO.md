@@ -1592,3 +1592,13 @@ STATUS: OK
 - Causa provável: Funcionamento normal e contínuo do sistema de filas e alimentador.
 - CONSERTO PROPOSTO: Nenhum (Modo só aviso ativo — nenhuma intervenção necessária).
 - Estado: NADA A FAZER
+## 20261218_0855 — Bilionário Noturno: timeout no YouTube Studio ao carregar upload
+- Motivo / O que achei (trecho de log): parceiro_postar.log: [2026-12-18 08:50:53] Bilionário Noturno: não subiu sem-obra-4138c4_cap1_20261117 (erro: Error: Page.goto: net::ERR_TIMED_OUT at https://studio.youtube.com/channel/UC5a8hc96KXJ62xak5vGYosQ/videos/upload?d=ud&hl=pt-BR)
+- Causa provável: Lentidão momentânea de rede ou instabilidade no carregamento da página de upload do YouTube Studio via Playwright no canal Bilionário Noturno.
+- CONSERTO PROPOSTO: Nenhum (problema transitório de rede/YouTube Studio, igual aos casos já vistos em 05/12 e 17/12). A tentativa seguinte costuma ter sucesso automaticamente.
+- Estado: NADA A FAZER
+## 20261218_1135 — recap longo: 18 de 19 GPUs sem conta livre/verificada; contas verificadas: 1 de 90
+- Motivo / O que achei (trecho de log): nime_health_monitor.log / nime_ocioso.log indicam que o recap longo está pausado porque 18 de 19 GPUs estão sem conta livre ou verificada, com apenas 1 conta verificada de 90.
+- Causa provável: Esgotamento temporário das cotas das contas livres/verificadas disponíveis nas plataformas de geração para o lote atual de recaps longos.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso — aguardar a renovação natural das cotas e liberação das contas).
+- Estado: NADA A FAZER

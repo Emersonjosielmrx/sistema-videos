@@ -4609,15 +4609,15 @@
     "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\veo\\limpos\\curiosidades_ia_20261128_033549.mp4",
     "status": "rejeitado",
     "tamanho": 6384599,
-    "em": "2026-11-28T08:41:49-03:00",
-    "nota": "saiu primeiro no tiktok (inovarecap): nunca sobe no YouTube (reserva_veo, dono 18/10)"
+    "em": "2026-12-18T11:10:14-03:00",
+    "nota": "saiu primeiro no instagram (_lucrocomia_): nunca sobe no YouTube (reserva_veo, dono 18/10)"
   },
   "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\veo\\limpos\\noticias_de_ia_20261128_030615.mp4": {
     "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\veo\\limpos\\noticias_de_ia_20261128_030615.mp4",
     "status": "rejeitado",
     "tamanho": 6528083,
-    "em": "2026-11-28T08:43:26-03:00",
-    "nota": "saiu primeiro no tiktok (jornalcomia): nunca sobe no YouTube (reserva_veo, dono 18/10)"
+    "em": "2026-12-18T11:11:53-03:00",
+    "nota": "saiu primeiro no instagram (iapro.mentoria): nunca sobe no YouTube (reserva_veo, dono 18/10)"
   },
   "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\veo\\limpos\\segredos_do_oce_20261128_024352.mp4": {
     "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\veo\\limpos\\segredos_do_oce_20261128_024352.mp4",
@@ -13415,7 +13415,7 @@
     "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\animes recap\\shorts\\sem-obra-4ea33f_cap1_20261209\\video.mp4",
     "status": "aprovado",
     "tamanho": 7899109,
-    "em": "2026-12-18T07:45:26-03:00",
+    "em": "2026-12-18T10:52:06-03:00",
     "nota": "parceiro @kaijinre: análise do vídeo pronto ok; dono liberou a produção em 16/10"
   },
   "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\animes recap\\shorts\\sem-obra-9a7032_cap1_20261209\\video.mp4": {
@@ -17851,16 +17851,16 @@
   },
   "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\veo\\limpos\\recordes_mundia_20261217_151054.mp4": {
     "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\veo\\limpos\\recordes_mundia_20261217_151054.mp4",
-    "status": "aprovado",
+    "status": "rejeitado",
     "tamanho": 13573449,
-    "em": "2026-12-17T15:29:35-03:00",
-    "nota": "Veo limpo (bin/limpar_veo.py): pedido do dono 15/10, InventoReact/ManhwaReact"
+    "em": "2026-12-18T10:44:46-03:00",
+    "nota": "saiu primeiro no tiktok (inovarecap): nunca sobe no YouTube (reserva_veo, dono 18/10)"
   },
   "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\animes recap\\shorts\\sem-obra-4138c4_cap1_20261117\\video.mp4": {
     "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\animes recap\\shorts\\sem-obra-4138c4_cap1_20261117\\video.mp4",
     "status": "aprovado",
     "tamanho": 15319296,
-    "em": "2026-12-18T07:50:45-03:00",
+    "em": "2026-12-18T08:55:12-03:00",
     "nota": "parceiro @kaijinre: análise do vídeo pronto ok; dono liberou a produção em 16/10"
   },
   "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\veo\\limpos\\fatos_bizarros_20261217_154550.mp4": {
@@ -18149,5 +18149,12 @@
     "tamanho": 16907931,
     "em": "2026-12-18T07:59:38-03:00",
     "nota": "parceiro @kaijinre: análise do vídeo pronto ok; dono liberou a produção em 16/10"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\veo\\limpos\\fofos_e_absurdo_20261218_094441.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\veo\\limpos\\fofos_e_absurdo_20261218_094441.mp4",
+    "status": "aprovado",
+    "tamanho": 8221468,
+    "em": "2026-12-18T10:19:36-03:00",
+    "nota": "Veo limpo (bin/limpar_veo.py): pedido do dono 15/10, InventoReact/ManhwaReact"
   }
 }

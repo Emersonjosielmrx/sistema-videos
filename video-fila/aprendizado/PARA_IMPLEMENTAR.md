@@ -1,6 +1,6 @@
 # Aprendizado com os parceiros — PARA IMPLEMENTAR (refeito a cada rodada; não editar à mão)
 
-Atualizado 18/12/2026 07:28. Gerado por D:\video-fila\aprendizado.py.
+Atualizado 18/12/2026 09:33. Gerado por D:\video-fila\aprendizado.py.
 
 OBRIGATÓRIO (dona 01/11): ninguém implanta isto sozinho — o chat que for melhorar vídeo analisa estes itens
 ANTES de editar e marca cada um. Passo a passo: D:\video-fila\aprendizado\LEIA_ANTES_DE_MELHORAR.md
@@ -18,7 +18,7 @@ na produção, com humor/visual que derruba monetização e com marca do parceir
 
 (nenhum)
 
-## B. Candidatos (sem resposta em 24 h): 514 grupo(s), os 40 mais fortes
+## B. Candidatos (sem resposta em 24 h): 518 grupo(s), os 40 mais fortes
 
 ### 1. [visual] Corte dinâmico combinando filmagem real subaquática com animação em 3D dos peixes no mesmo habitat
 - visto em 1 vídeo(s) · nota máx. 9 · modelos: gemini
@@ -300,4 +300,4 @@ na produção, com humor/visual que derruba monetização e com marca do parceir
 - exemplos: https://www.youtube.com/watch?v=jGVnIJxkcSo seg 10.6 (trecho 1871cdb6.mp4)
 - ids: 1871cdb6
 
-(+ 474 grupo(s) mais fracos: vistos em 1 vídeo só; ficam no acervo.jsonl)
+(+ 478 grupo(s) mais fracos: vistos em 1 vídeo só; ficam no acervo.jsonl)
