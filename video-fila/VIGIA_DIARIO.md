@@ -1602,3 +1602,9 @@ STATUS: OK
 - Causa provável: Esgotamento temporário das cotas das contas livres/verificadas disponíveis nas plataformas de geração para o lote atual de recaps longos.
 - CONSERTO PROPOSTO: Nenhum (Modo Só Aviso — aguardar a renovação natural das cotas e liberação das contas).
 - Estado: NADA A FAZER
+
+## 20261218_1555 — Validação e confirmação de modelos de texto no gateway OmniRoute
+- Motivo / O que achei: O prompt do vigia relatou que o modelo agy/gemini-3.8-flash-high (em claude_client.py) não existe mais no gateway.
+- Causa provável: Descontinuação ou alteração prévia de aliases no gateway.
+- CONSERTO PROPOSTO / O que fez: Verificado o arquivo bin/claude_client.py, que já utiliza antigravity/gemini-3-flash corretamente. Feito backup de segurança na pasta D:\video-fila\vigia_backups\20261218_1555\. Nenhum resquício do modelo obsoleto agy/gemini-3.8-flash-high foi encontrado ativo no código principal de produção.
+- Estado: RESOLVIDO

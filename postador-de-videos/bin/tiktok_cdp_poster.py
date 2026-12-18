@@ -78,6 +78,31 @@ def post_one_cdp(video_path, port, description):
     ws_url = get_ws_url(port)
     browser_ws = websocket.create_connection(ws_url, timeout=120)
     msg_id = [0]
+    _banda = {'tipo': {}, 'host': {}, 'req': {}}  # 18/12 medir banda por post (só mede)
+
+    def _banda_ev(resp):
+        try:
+            m = resp.get('method'); pr = resp.get('params') or {}
+            if m == 'Network.responseReceived':
+                from urllib.parse import urlparse as _up
+                _banda['req'][pr.get('requestId')] = (pr.get('type') or '?', _up((pr.get('response') or {}).get('url', '')).hostname or '?')
+            elif m == 'Network.loadingFinished':
+                t, h = _banda['req'].get(pr.get('requestId'), ('?', '?'))
+                n = pr.get('encodedDataLength') or 0
+                _banda['tipo'][t] = _banda['tipo'].get(t, 0) + n
+                _banda['host'][h] = _banda['host'].get(h, 0) + n
+        except Exception:
+            pass
+
+    def _banda_print():
+        try:
+            tot = sum(_banda['tipo'].values()) / 1e6
+            tp = sorted(_banda['tipo'].items(), key=lambda x: -x[1])[:6]
+            hs = sorted(_banda['host'].items(), key=lambda x: -x[1])[:6]
+            print(f"  BANDA baixada {tot:.1f} MB | tipos " + ", ".join(f"{k}={v/1e6:.1f}" for k, v in tp)
+                  + " | hosts " + ", ".join(f"{k}={v/1e6:.1f}" for k, v in hs), flush=True)
+        except Exception:
+            pass
 
     def send(ws, method, params=None, session_id=None):
         msg_id[0] += 1
@@ -89,6 +114,8 @@ def post_one_cdp(video_path, port, description):
         ws.send(json.dumps(msg))
         while True:
             resp = json.loads(ws.recv())
+            if 'method' in resp:
+                _banda_ev(resp)
             if resp.get('id') == msg_id[0]:
                 return resp
 
@@ -119,6 +146,10 @@ def post_one_cdp(video_path, port, description):
         send(browser_ws, 'Page.enable', {}, session_id)
         send(browser_ws, 'Runtime.enable', {}, session_id)
         send(browser_ws, 'DOM.enable', {}, session_id)
+        try:
+            send(browser_ws, 'Network.enable', {}, session_id)
+        except Exception:
+            pass
 
         send_no_wait(browser_ws, 'Page.navigate', {'url': 'https://www.tiktok.com/tiktokstudio/upload'}, session_id)
         time.sleep(15)
@@ -282,6 +313,7 @@ def post_one_cdp(video_path, port, description):
         print('  Post confirmed' if confirmado else '  NAO CONFIRMADO: TikTok nao mostrou publicado', flush=True)
 
         time.sleep(3)
+        _banda_print()
         send(browser_ws, 'Target.closeTarget', {'targetId': target_id})
         browser_ws.close()
         return confirmado

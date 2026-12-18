@@ -2508,3 +2508,4 @@
 - 2026-12-18 02:01 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): celulares: mesmo erro 16x em 6 h EVIDÊNCIA: postagens_celular.jsonl motivo: não t → [20261218_020055_afa9.md](20261218_020055_afa9.md)
 - 2026-12-18 04:42 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia s → [20261218_044116_ed77.md](20261218_044116_ed77.md)
 - 2026-12-18 09:33 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): celulares: mesmo erro 4x em 6 h EVIDÊNCIA: postagens_celular.jsonl motivo: não tr → [20261218_093108_4a42.md](20261218_093108_4a42.md)
+- 2026-12-18 15:31 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): celulares: mesmo erro 16x em 6 h EVIDÊNCIA: postagens_celular.jsonl motivo: não t → [20261218_153057_ed91.md](20261218_153057_ed91.md)
