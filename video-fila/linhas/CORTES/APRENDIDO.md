@@ -1,4 +1,4 @@
-# Regras aprendidas â€” CORTES (atualizado 18/12 22:46; a sessÃ£o da linha aplica no pipeline)
+# Regras aprendidas â€” CORTES (atualizado 19/12 03:46; a sessÃ£o da linha aplica no pipeline)
 1. Iniciar o Short estritamente nos primeiros 0.1s com gancho forte, curiosidade ou pergunta aberta instigante, combinando locução, texto dinâmico chamativo e zoom dinâmico acentuado.
 2. Garantir margem lateral mínima de 60px e posicionar legendas, tarjas e HUD na zona segura vertical entre y=150 e y=1580, com letras de tamanho mínimo de 32px.
 3. Exibir o título completo na tarja superior de forma limpa, única e centralizada abaixo de y=150, limitada a uma linha, sem tarjas brancas pesadas fixas ou poluição visual.

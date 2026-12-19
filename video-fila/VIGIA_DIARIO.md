@@ -1618,3 +1618,15 @@ STATUS: OK
 - Causa provável: Vídeos longos excedendo o timeout do worker remoto PC2 e acúmulo natural de arquivos no disco D.
 - CONSERTO PROPOSTO: Nenhum (Modo só aviso, espaço gerenciado automaticamente pelo sistema, aguardar reconexão do worker).
 - Estado: NADA A FAZER
+
+## 20261219_0012 — Tratamento de TimeoutExpired no yt-dlp em reacoes_colheita.py (pelo painel)
+- Motivo: Tarefa `ReacoesColheita` encerrava com erro `0x1` quando um proxy grátis travava e estourava o timeout de 180 s do `yt-dlp` (confirmado no fim de `D:\hipercool-materiais\amostras_voz\reacoes_colheita.log` com `subprocess.TimeoutExpired` em `reacoes_colheita.py:76`).
+- O que fiz (arquivos): Editei `D:\hipercool-materiais\bin\reacoes_colheita.py` na função `_ytdlp()` (linhas 68–89) para capturar `subprocess.TimeoutExpired`, marcar o proxy como ruim (`ytdlp_vez.proxy_ruim`), aguardar `PAUSA_S` e tentar o próximo proxy; se todas as 3 tentativas falharem, levanta `Bloqueio(ultimo_erro)` para encerrar limpo sem usar o IP de casa.
+- Como conferi: `py_compile` OK (`PY_COMPILE_OK`) e teste unitário em Python (`UNIT_TESTS_OK 3`) provando retry após timeout na 1ª tentativa e `Bloqueio` após 3 timeouts seguidos.
+- Como desfazer: botão "Desfazer" no painel (pedido 20261219_001257_c833)
+- Estado: RESOLVIDO
+## 20261219_0055 — Bilionário Noturno: timeout no YouTube Studio ao carregar página de upload
+- Motivo / O que achei (trecho de log): [2026-12-19 00:48:23] Bilionário Noturno: não subiu sem-obra-a5e44f_cap1_20261117 (erro: Error: Page.goto: net::ERR_TIMED_OUT at https://studio.youtube.com/channel/UC5a8hc96KXJ62xak5vGYosQ/videos/upload?d=ud&hl=pt-BR)
+- Causa provável: Lentidão momentânea de rede ou instabilidade no carregamento da página de upload do YouTube Studio via Playwright no canal Bilionário Noturno, estourando o timeout padrão.
+- CONSERTO PROPOSTO: Nenhum (problema transitório de rede/YouTube Studio já mapeado em ocorrências anteriores).
+- Estado: NADA A FAZER

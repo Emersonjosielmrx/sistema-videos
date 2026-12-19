@@ -426,21 +426,19 @@
    "email": "emersongencshin@gmail.com",
    "apelido": "emersongencshin",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-18T09:29",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-19T02:45",
+   "erros_seguidos": 1,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 307,
-    "erros": 164,
-    "seg_total": 16501.3
+    "ok": 345,
+    "erros": 165,
+    "seg_total": 22532.4
    },
-   "ultimo_erro": "resposta vazia",
+   "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "volta_exata": false,
    "voltou_em": "2026-12-04T07:09",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "confirmar_volta": true,
-   "espera_min": 112,
-   "sem_cota_ate": "2026-12-18T13:35",
    "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
@@ -552,30 +550,33 @@
    "email": "emersonjosiel2031@gmail.com",
    "apelido": "emersonjosiel2031",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-19T00:03",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-19T00:36",
+   "erros_seguidos": 1,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 358,
-    "erros": 139,
-    "seg_total": 13743.6
+    "ok": 374,
+    "erros": 140,
+    "seg_total": 15630.4
    },
-   "ultimo_erro": "Response ended prematurely",
+   "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "volta_exata": false,
+   "volta_exata": true,
    "voltou_em": "2026-12-14T03:14",
-   "confirmar_volta": true
+   "confirmar_volta": true,
+   "espera_min": 14,
+   "sem_cota_ate": "2026-12-19T02:08",
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "entrevistacomia@gmail.com",
    "apelido": "entrevistacomia",
-   "bloqueada": false,
-   "ultimo_uso": "2026-12-18T21:55",
-   "erros_seguidos": 2,
+   "bloqueada": true,
+   "ultimo_uso": "2026-12-19T03:55",
+   "erros_seguidos": 3,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 30,
-    "erros": 157,
+    "erros": 158,
     "seg_total": 1313.3
    },
    "ultimo_erro": "entrevistacomia: ressincronização pelo cofre falhou (conta deslogada?)",

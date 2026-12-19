@@ -68,18 +68,26 @@ class Bloqueio(Exception):
 def _ytdlp(args, rotulo, timeout=180):
     """yt-dlp SEMPRE pelo proxy da roda (nunca o IP de casa). Bloqueio do proxy = tira ele da roda e para a rodada."""
     import ytdlp_vez
+    ultimo_erro = ""
     for _tentativa in range(3):  # proxy barrado sai da roda e vai o próximo (teste 22/10: 1 proxy barrado parava tudo)
         px = ytdlp_vez.proxy_url()
         if not px:
             raise Bloqueio("sem proxy na lista: não uso o IP de casa")
-        with ytdlp_vez.vez(rotulo):
-            r = subprocess.run(["yt-dlp", "--proxy", px, "--no-warnings", *args], capture_output=True, text=True,
-                               encoding="utf-8", errors="replace", timeout=timeout, creationflags=SEM_JANELA)
+        try:
+            with ytdlp_vez.vez(rotulo):
+                r = subprocess.run(["yt-dlp", "--proxy", px, "--no-warnings", *args], capture_output=True, text=True,
+                                   encoding="utf-8", errors="replace", timeout=timeout, creationflags=SEM_JANELA)
+        except subprocess.TimeoutExpired:
+            ultimo_erro = f"timeout {timeout}s no proxy"
+            ytdlp_vez.proxy_ruim(px, ultimo_erro)
+            time.sleep(PAUSA_S)
+            continue
         time.sleep(PAUSA_S)
         if not ytdlp_vez.bloqueio(r.stderr or ""):
             return r
+        ultimo_erro = (r.stderr or "")[-150:]
         ytdlp_vez.proxy_ruim(px, r.stderr)
-    raise Bloqueio((r.stderr or "")[-150:])
+    raise Bloqueio(ultimo_erro)
 
 
 def _palavras_vtt(vtt):
