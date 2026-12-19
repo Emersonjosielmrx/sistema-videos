@@ -2,18 +2,6 @@
  "_leia": "09/11 dona: 'prioridade aos vídeos que dão mais visualizações, independente do canal' + autorização dos canais novos (8 escolhidos pela dona 09/11 21h30 (lista colada), pesquisa de 09/11, conferida na página). O alimentador (cliente.py alimentar) pega DESTA lista primeiro, do mais visto pro menos, 1 por vez; vídeo já feito/enviado é pulado; lista vazia = só o canal normal. FONTES_PRIORIDADE=0 desliga. tipo: anime | manhwa.",
  "videos": [
   {
-   "id": "k1yZZu_B67k",
-   "canal": "Taji Manga",
-   "views": 170553,
-   "min": 65,
-   "titulo": "His Girlfriend Cheated on Him… Now He Regrets EVERYTHING! - Manga Recap",
-   "tipo": "manhwa",
-   "canal_destino": "novo_ia_agora_h3n",
-   "tema": "ex_arrependida",
-   "garimpado": "2026-12-19",
-   "parecido": true
-  },
-  {
    "id": "rv8TwveU7Vo",
    "canal": "Zero Chill Manhwa and 2 more",
    "views": 176195,
@@ -403,6 +391,18 @@
    "canal_destino": "novo_codigo_inteligente_n7j",
    "tema": "loot_box_sistema",
    "garimpado": "2026-11-18",
+   "parecido": true
+  },
+  {
+   "id": "k1yZZu_B67k",
+   "canal": "Taji Manga",
+   "views": 170553,
+   "min": 65,
+   "titulo": "His Girlfriend Cheated on Him… Now He Regrets EVERYTHING! - Manga Recap",
+   "tipo": "manhwa",
+   "canal_destino": "novo_ia_agora_h3n",
+   "tema": "ex_arrependida",
+   "garimpado": "2026-12-19",
    "parecido": true
   },
   {
@@ -2248,6 +2248,33 @@
    "garimpado": "2026-12-15"
   },
   {
+   "id": "t3hoOduNJAw",
+   "tipo": "anime",
+   "canal": "AniVerse Recaps",
+   "views": 1088284,
+   "min": 83,
+   "titulo": "He Finds Out That They Are Not Real Siblings & Now All His Sisters Want To Marry Him | Anime Recap",
+   "garimpado": "2026-12-19"
+  },
+  {
+   "id": "zFekpO4waK0",
+   "tipo": "manhwa",
+   "canal": "ManhwaDealer",
+   "views": 308898,
+   "min": 120,
+   "titulo": "Everyone Thought He Was a WEAKLING—Now He’s the SWORD GOD! - Manhwa Recap",
+   "garimpado": "2026-12-19"
+  },
+  {
+   "id": "jDybMce0jIA",
+   "tipo": "manhwa",
+   "canal": "ManhwaDealer",
+   "views": 302909,
+   "min": 154,
+   "titulo": "He Raised WEAK Spirit Pets—Now They’re Powerful Enough to Save the World! - Manhwa Recap",
+   "garimpado": "2026-12-19"
+  },
+  {
    "id": "PReloN5HWSI",
    "tipo": "manhwa",
    "canal": "@Manhwa_Fresh",
@@ -2295,33 +2322,6 @@
    "min": 62,
    "titulo": "(6) He got into the Medieval Age - SÉRIE da dona",
    "serie": "medieval"
-  },
-  {
-   "id": "t3hoOduNJAw",
-   "tipo": "anime",
-   "canal": "AniVerse Recaps",
-   "views": 1088284,
-   "min": 83,
-   "titulo": "He Finds Out That They Are Not Real Siblings & Now All His Sisters Want To Marry Him | Anime Recap",
-   "garimpado": "2026-12-19"
-  },
-  {
-   "id": "zFekpO4waK0",
-   "tipo": "manhwa",
-   "canal": "ManhwaDealer",
-   "views": 308898,
-   "min": 120,
-   "titulo": "Everyone Thought He Was a WEAKLING—Now He’s the SWORD GOD! - Manhwa Recap",
-   "garimpado": "2026-12-19"
-  },
-  {
-   "id": "jDybMce0jIA",
-   "tipo": "manhwa",
-   "canal": "ManhwaDealer",
-   "views": 302909,
-   "min": 154,
-   "titulo": "He Raised WEAK Spirit Pets—Now They’re Powerful Enough to Save the World! - Manhwa Recap",
-   "garimpado": "2026-12-19"
   }
  ],
  "_leia_medieval": "10/11 dona: a série 'He got into the Medieval Age' interessa a ela — completar o COMEÇO (partes 4, 6, 8 faltavam; 1-2, 3, 5, 7 já postadas) antes de continuação. Avisar com ênfase quando postar. | 13/11 23h dona: \"pode parar de focar no Medieval Age, já temos muitos por hora pra eu ir assistindo; foco nos mais vistos\" -> série foi pro FIM da lista; a (16-17) já está no Kaggle e segue normal.",

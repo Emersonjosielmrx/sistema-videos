@@ -265,9 +265,9 @@
   ]
  },
  "esporte_noturno": {
-  "degrau": 4,
+  "degrau": 5,
   "segurar_ate": "2026-11-27T12:08:05",
-  "mudou_em": "2026-12-16T08:30:53",
+  "mudou_em": "2026-12-19T08:31:40",
   "historico": [
    {
     "quando": "2026-11-25T08:30:30",
@@ -286,15 +286,20 @@
    },
    {
     "quando": "2026-12-16T08:30:53",
+    "delta": 1,
+    "motivo": "encheu o teto, sem bloqueio"
+   },
+   {
+    "quando": "2026-12-19T08:31:40",
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
   ]
  },
  "cartucho_react": {
-  "degrau": 4,
+  "degrau": 5,
   "segurar_ate": "2026-11-27T12:08:05",
-  "mudou_em": "2026-12-16T08:30:53",
+  "mudou_em": "2026-12-19T08:31:40",
   "historico": [
    {
     "quando": "2026-11-25T08:30:30",
@@ -313,6 +318,11 @@
    },
    {
     "quando": "2026-12-16T08:30:53",
+    "delta": 1,
+    "motivo": "encheu o teto, sem bloqueio"
+   },
+   {
+    "quando": "2026-12-19T08:31:40",
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }

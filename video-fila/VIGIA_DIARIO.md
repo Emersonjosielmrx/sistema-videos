@@ -1649,3 +1649,8 @@ STATUS: OK
 - Causa provável: Lentidão momentânea de rede ou instabilidade no carregamento da página de upload do YouTube Studio via Playwright no canal Bilionário Noturno.
 - CONSERTO PROPOSTO: Nenhum (aguardar nova tentativa automática do fluxo do parceiro).
 - Estado: NADA A FAZER
+## 20261219_1055 — Vigia geral: disco D: com 6.80 GB livres e WiseMemoryOptimizer ativo
+- Motivo / O que achei: Disco D: com 6.80 GB livres (abaixo do mínimo de 8 GB). Unidade D: com 159.21 GB usados de 166.01 GB total. WiseMemoryOptimizer em execução (PID 33356). Processos de produção e portas operando normalmente.
+- Causa provável: Acúmulo natural de arquivos de produção, workspaces e caches de vídeo no disco D:.
+- CONSERTO PROPOSTO: Nenhum (Modo só aviso, espaço gerenciado automaticamente).
+- Estado: NADA A FAZER
