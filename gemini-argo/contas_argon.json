@@ -128,17 +128,17 @@
    "email": "solarmundo195@gmail.com",
    "apelido": "solarmundo195",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-17T17:46",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-19T12:12",
+   "erros_seguidos": 1,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 800,
-    "erros": 139,
+    "erros": 140,
     "seg_total": 26561.1
    },
    "voltou_em": "2026-11-08T22:05",
-   "ultimo_erro": "HTTPSConnectionPool(host='gemini.google.com', port=443): Max retries exceeded with url: /app (Caused by NameResolutionEr",
+   "ultimo_erro": "solarmundo195: ressincronização pelo cofre falhou (conta deslogada?)",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "confirmar_volta": true,
    "espera_min": 180,
@@ -167,12 +167,12 @@
    "email": "inovaremanhwaverseing@gmail.com",
    "apelido": "inovaremanhwaverseing",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-17T12:09",
-   "erros_seguidos": 2,
+   "ultimo_uso": "2026-12-19T12:45",
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 2020,
-    "erros": 484,
+    "erros": 485,
     "seg_total": 67533.3
    },
    "volta_exata": true,
@@ -306,12 +306,12 @@
    "email": "emersonjosiel1995@gmail.com",
    "apelido": "emersonjosiel1995",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-18T17:45",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-19T12:05",
+   "erros_seguidos": 1,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 477,
-    "erros": 251,
+    "erros": 252,
     "seg_total": 15323.8
    },
    "volta_exata": false,
@@ -327,22 +327,19 @@
    "email": "mentoriaiapro@gmail.com",
    "apelido": "mentoriaiapro",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-18T05:44",
+   "ultimo_uso": "2026-12-19T15:58",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 658,
-    "erros": 242,
-    "seg_total": 24422.5
+    "ok": 675,
+    "erros": 247,
+    "seg_total": 27425.1
    },
    "volta_exata": true,
    "voltou_em": "2026-12-01T15:08",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "ultimo_erro": "mentoriaiapro: ressincronização pelo cofre falhou (conta deslogada?)",
-   "confirmar_volta": true,
-   "espera_min": 14,
-   "sem_cota_ate": "2026-12-18T08:11",
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "ultimo_erro": "passou de 580s (a VPS já desistiu): corto para não gastar cota",
+   "confirmar_volta": true
   },
   {
    "email": "e4487017@gmail.com",

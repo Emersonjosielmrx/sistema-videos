@@ -1,0 +1,426 @@
+{
+ "marca": "Inovare CRM",
+ "produto": "CRM Chatwoot IA",
+ "publico": "",
+ "fatos": [
+  "CRM personalizado a partir do Chatwoot, integracao CRM e helpdesk/tickets",
+  "CRM personalizado com IA",
+  "Um CRM feito para o seu negócio a partir do Chatwoot, com atendimento, tickets e histórico de cada cliente em um só lugar."
+ ],
+ "cliente_real": false,
+ "cores": {
+  "marca": "#0284C7",
+  "apoio": "#0F172A",
+  "fundo_escuro": "#0F172A",
+  "destaque": "#0284C7",
+  "texto_sobre_marca": "#FFFFFF"
+ },
+ "arroba": "@inovarecrm",
+ "convite": "Chame no direct",
+ "convite_voz": "Chame a gente no direct.",
+ "titulo": "Como agilizar chamados complexos com IA no atendimento",
+ "gancho_tela": "Atendimento ágil com IA",
+ "duracao_s": 33.63,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 6.3,
+   "tipo": "pergunta",
+   "fala": "A IA pode ajudar o atendente a responder mais rápido os tickets?",
+   "rotulo": null,
+   "conversa": null,
+   "foto": "img_0.jpg"
+  },
+  {
+   "n": 1,
+   "ini": 5.95,
+   "fim": 13.53,
+   "tipo": "dono",
+   "fala": "Minha equipe demorava para consultar o histórico e responder chamados complexos.",
+   "rotulo": "O problema",
+   "conversa": null,
+   "video": "dono_1.mp4"
+  },
+  {
+   "n": 2,
+   "ini": 13.18,
+   "fim": 22.98,
+   "tipo": "veo",
+   "fala": "No CRM Chatwoot IA, o atendente consulta todo o histórico e usa a IA para agilizar a resposta.",
+   "rotulo": "Como funciona",
+   "conversa": null,
+   "video": "video_2.mp4"
+  },
+  {
+   "n": 3,
+   "ini": 22.63,
+   "fim": 30.03,
+   "tipo": "imagem",
+   "fala": "Hoje resolvemos chamados complexos com rapidez, mantendo o atendimento organizado e eficiente.",
+   "rotulo": "O resultado",
+   "conversa": null,
+   "foto": "img_3.jpg"
+  },
+  {
+   "n": 4,
+   "ini": 29.68,
+   "fim": 33.63,
+   "tipo": "cartao",
+   "fala": "Chame a gente no direct.",
+   "rotulo": null,
+   "conversa": null,
+   "foto": "img_4.jpg"
+  }
+ ],
+ "palavras": [
+  {
+   "p": "A",
+   "ini": 0.318,
+   "fim": 0.402,
+   "cena": 0
+  },
+  {
+   "p": "IA",
+   "ini": 0.414,
+   "fim": 1.628,
+   "cena": 0
+  },
+  {
+   "p": "pode",
+   "ini": 1.64,
+   "fim": 1.869,
+   "cena": 0
+  },
+  {
+   "p": "ajudar",
+   "ini": 1.881,
+   "fim": 2.277,
+   "cena": 0
+  },
+  {
+   "p": "o",
+   "ini": 2.289,
+   "fim": 2.349,
+   "cena": 0
+  },
+  {
+   "p": "atendente",
+   "ini": 2.361,
+   "fim": 2.902,
+   "cena": 0
+  },
+  {
+   "p": "a",
+   "ini": 2.914,
+   "fim": 2.938,
+   "cena": 0
+  },
+  {
+   "p": "responder",
+   "ini": 2.95,
+   "fim": 3.455,
+   "cena": 0
+  },
+  {
+   "p": "mais",
+   "ini": 3.467,
+   "fim": 3.732,
+   "cena": 0
+  },
+  {
+   "p": "rápido",
+   "ini": 3.744,
+   "fim": 4.08,
+   "cena": 0
+  },
+  {
+   "p": "os",
+   "ini": 4.092,
+   "fim": 4.188,
+   "cena": 0
+  },
+  {
+   "p": "tickets",
+   "ini": 4.2,
+   "fim": 4.825,
+   "cena": 0
+  },
+  {
+   "p": "Minha",
+   "ini": 5.948,
+   "fim": 6.268,
+   "cena": 1
+  },
+  {
+   "p": "equipe",
+   "ini": 6.268,
+   "fim": 6.968,
+   "cena": 1
+  },
+  {
+   "p": "demorava",
+   "ini": 6.968,
+   "fim": 7.728,
+   "cena": 1
+  },
+  {
+   "p": "para",
+   "ini": 7.728,
+   "fim": 8.068,
+   "cena": 1
+  },
+  {
+   "p": "consultar",
+   "ini": 8.068,
+   "fim": 8.468,
+   "cena": 1
+  },
+  {
+   "p": "o",
+   "ini": 8.468,
+   "fim": 8.708,
+   "cena": 1
+  },
+  {
+   "p": "histórico",
+   "ini": 8.708,
+   "fim": 9.228,
+   "cena": 1
+  },
+  {
+   "p": "e",
+   "ini": 9.228,
+   "fim": 9.688,
+   "cena": 1
+  },
+  {
+   "p": "responder",
+   "ini": 9.688,
+   "fim": 10.468,
+   "cena": 1
+  },
+  {
+   "p": "chamados",
+   "ini": 10.468,
+   "fim": 11.748,
+   "cena": 1
+  },
+  {
+   "p": "complexos.",
+   "ini": 11.748,
+   "fim": 12.728,
+   "cena": 1
+  },
+  {
+   "p": "No",
+   "ini": 13.671,
+   "fim": 13.767,
+   "cena": 2
+  },
+  {
+   "p": "CRM",
+   "ini": 13.779,
+   "fim": 14.404,
+   "cena": 2
+  },
+  {
+   "p": "Chatwoot",
+   "ini": 14.416,
+   "fim": 14.969,
+   "cena": 2
+  },
+  {
+   "p": "IA",
+   "ini": 14.981,
+   "fim": 16.267,
+   "cena": 2
+  },
+  {
+   "p": "o",
+   "ini": 16.556,
+   "fim": 16.604,
+   "cena": 2
+  },
+  {
+   "p": "atendente",
+   "ini": 16.616,
+   "fim": 17.133,
+   "cena": 2
+  },
+  {
+   "p": "consulta",
+   "ini": 17.145,
+   "fim": 17.661,
+   "cena": 2
+  },
+  {
+   "p": "todo",
+   "ini": 17.734,
+   "fim": 17.974,
+   "cena": 2
+  },
+  {
+   "p": "o",
+   "ini": 17.986,
+   "fim": 18.01,
+   "cena": 2
+  },
+  {
+   "p": "histórico",
+   "ini": 18.022,
+   "fim": 18.623,
+   "cena": 2
+  },
+  {
+   "p": "e",
+   "ini": 18.659,
+   "fim": 18.791,
+   "cena": 2
+  },
+  {
+   "p": "usa",
+   "ini": 18.803,
+   "fim": 19.056,
+   "cena": 2
+  },
+  {
+   "p": "a",
+   "ini": 19.068,
+   "fim": 19.092,
+   "cena": 2
+  },
+  {
+   "p": "IA",
+   "ini": 19.104,
+   "fim": 20.342,
+   "cena": 2
+  },
+  {
+   "p": "para",
+   "ini": 20.354,
+   "fim": 20.51,
+   "cena": 2
+  },
+  {
+   "p": "agilizar",
+   "ini": 20.522,
+   "fim": 20.991,
+   "cena": 2
+  },
+  {
+   "p": "a",
+   "ini": 21.003,
+   "fim": 21.051,
+   "cena": 2
+  },
+  {
+   "p": "resposta",
+   "ini": 21.063,
+   "fim": 21.7,
+   "cena": 2
+  },
+  {
+   "p": "Hoje",
+   "ini": 23.123,
+   "fim": 23.424,
+   "cena": 3
+  },
+  {
+   "p": "resolvemos",
+   "ini": 23.436,
+   "fim": 24.0,
+   "cena": 3
+  },
+  {
+   "p": "chamados",
+   "ini": 24.013,
+   "fim": 24.457,
+   "cena": 3
+  },
+  {
+   "p": "complexos",
+   "ini": 24.469,
+   "fim": 25.106,
+   "cena": 3
+  },
+  {
+   "p": "com",
+   "ini": 25.118,
+   "fim": 25.274,
+   "cena": 3
+  },
+  {
+   "p": "rapidez",
+   "ini": 25.287,
+   "fim": 25.9,
+   "cena": 3
+  },
+  {
+   "p": "mantendo",
+   "ini": 26.176,
+   "fim": 26.597,
+   "cena": 3
+  },
+  {
+   "p": "o",
+   "ini": 26.609,
+   "fim": 26.633,
+   "cena": 3
+  },
+  {
+   "p": "atendimento",
+   "ini": 26.645,
+   "fim": 27.222,
+   "cena": 3
+  },
+  {
+   "p": "organizado",
+   "ini": 27.234,
+   "fim": 27.931,
+   "cena": 3
+  },
+  {
+   "p": "e",
+   "ini": 27.943,
+   "fim": 28.003,
+   "cena": 3
+  },
+  {
+   "p": "eficiente",
+   "ini": 28.015,
+   "fim": 28.748,
+   "cena": 3
+  },
+  {
+   "p": "Chame",
+   "ini": 30.175,
+   "fim": 30.524,
+   "cena": 4
+  },
+  {
+   "p": "a",
+   "ini": 30.536,
+   "fim": 30.596,
+   "cena": 4
+  },
+  {
+   "p": "gente",
+   "ini": 30.608,
+   "fim": 30.932,
+   "cena": 4
+  },
+  {
+   "p": "no",
+   "ini": 30.944,
+   "fim": 31.04,
+   "cena": 4
+  },
+  {
+   "p": "direct",
+   "ini": 31.053,
+   "fim": 31.666,
+   "cena": 4
+  }
+ ]
+}

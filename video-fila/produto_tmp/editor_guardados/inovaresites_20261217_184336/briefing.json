@@ -1,0 +1,468 @@
+{
+ "marca": "Inovare Sites",
+ "produto": "Landing Page e Comunicação",
+ "publico": "",
+ "fatos": [
+  "Landing page pronta, video demo e comunicacao",
+  "Landing page pronta que vende",
+  "Página de vendas pronta e vídeo de demonstração para apresentar seu produto e transformar visita em cliente."
+ ],
+ "cliente_real": false,
+ "cores": {
+  "marca": "#EC4899",
+  "apoio": "#18181B",
+  "fundo_escuro": "#18181B",
+  "destaque": "#EC4899",
+  "texto_sobre_marca": "#FFFFFF"
+ },
+ "arroba": "@inovaresites",
+ "convite": "Chame no direct",
+ "convite_voz": "Chame a gente no direct.",
+ "titulo": "Pare de repetir explicações no WhatsApp",
+ "gancho_tela": "Pare de repetir no WhatsApp",
+ "duracao_s": 31.52,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.93,
+   "tipo": "pergunta",
+   "fala": "Cansado de explicar seu produto toda vez no WhatsApp?",
+   "rotulo": null,
+   "conversa": null,
+   "foto": "img_0.jpg"
+  },
+  {
+   "n": 1,
+   "ini": 4.58,
+   "fim": 12.68,
+   "tipo": "dono",
+   "fala": "Eu vivia gravando o mesmo áudio no WhatsApp para explicar meu serviço a cada novo contato.",
+   "rotulo": "O problema",
+   "conversa": null,
+   "video": "dono_1.mp4"
+  },
+  {
+   "n": 2,
+   "ini": 12.33,
+   "fim": 20.16,
+   "tipo": "veo",
+   "fala": "Em vez de digitar tudo de novo, você envia sua página pronta com vídeo de demonstração que vende por você.",
+   "rotulo": "A solução",
+   "conversa": null,
+   "video": "video_2.mp4"
+  },
+  {
+   "n": 3,
+   "ini": 19.81,
+   "fim": 27.92,
+   "tipo": "dono",
+   "fala": "Hoje envio minha página de vendas, ganho tempo no atendimento e transformo visitas em clientes.",
+   "rotulo": "O resultado",
+   "conversa": null,
+   "video": "dono_3.mp4"
+  },
+  {
+   "n": 4,
+   "ini": 27.57,
+   "fim": 31.52,
+   "tipo": "cartao",
+   "fala": "Chame a gente no direct.",
+   "rotulo": null,
+   "conversa": null,
+   "foto": "img_4.jpg"
+  }
+ ],
+ "palavras": [
+  {
+   "p": "Cansado",
+   "ini": 0.318,
+   "fim": 0.811,
+   "cena": 0
+  },
+  {
+   "p": "de",
+   "ini": 0.823,
+   "fim": 0.895,
+   "cena": 0
+  },
+  {
+   "p": "explicar",
+   "ini": 0.907,
+   "fim": 1.364,
+   "cena": 0
+  },
+  {
+   "p": "seu",
+   "ini": 1.376,
+   "fim": 1.544,
+   "cena": 0
+  },
+  {
+   "p": "produto",
+   "ini": 1.556,
+   "fim": 2.025,
+   "cena": 0
+  },
+  {
+   "p": "toda",
+   "ini": 2.073,
+   "fim": 2.385,
+   "cena": 0
+  },
+  {
+   "p": "vez",
+   "ini": 2.397,
+   "fim": 2.65,
+   "cena": 0
+  },
+  {
+   "p": "no",
+   "ini": 2.662,
+   "fim": 2.746,
+   "cena": 0
+  },
+  {
+   "p": "WhatsApp",
+   "ini": 2.758,
+   "fim": 3.455,
+   "cena": 0
+  },
+  {
+   "p": "Eu",
+   "ini": 4.58,
+   "fim": 5.04,
+   "cena": 1
+  },
+  {
+   "p": "vivia",
+   "ini": 5.04,
+   "fim": 5.78,
+   "cena": 1
+  },
+  {
+   "p": "gravando",
+   "ini": 5.78,
+   "fim": 6.48,
+   "cena": 1
+  },
+  {
+   "p": "o",
+   "ini": 6.48,
+   "fim": 6.6,
+   "cena": 1
+  },
+  {
+   "p": "mesmo",
+   "ini": 6.6,
+   "fim": 6.92,
+   "cena": 1
+  },
+  {
+   "p": "áudio",
+   "ini": 6.92,
+   "fim": 7.34,
+   "cena": 1
+  },
+  {
+   "p": "no",
+   "ini": 7.34,
+   "fim": 7.42,
+   "cena": 1
+  },
+  {
+   "p": "WhatsApp",
+   "ini": 7.42,
+   "fim": 8.02,
+   "cena": 1
+  },
+  {
+   "p": "para",
+   "ini": 8.02,
+   "fim": 8.6,
+   "cena": 1
+  },
+  {
+   "p": "explicar",
+   "ini": 8.6,
+   "fim": 9.06,
+   "cena": 1
+  },
+  {
+   "p": "meu",
+   "ini": 9.06,
+   "fim": 9.26,
+   "cena": 1
+  },
+  {
+   "p": "serviço",
+   "ini": 9.26,
+   "fim": 10.04,
+   "cena": 1
+  },
+  {
+   "p": "a",
+   "ini": 10.04,
+   "fim": 10.42,
+   "cena": 1
+  },
+  {
+   "p": "cada",
+   "ini": 10.42,
+   "fim": 10.68,
+   "cena": 1
+  },
+  {
+   "p": "novo",
+   "ini": 10.68,
+   "fim": 11.08,
+   "cena": 1
+  },
+  {
+   "p": "contato.",
+   "ini": 11.08,
+   "fim": 11.68,
+   "cena": 1
+  },
+  {
+   "p": "Em",
+   "ini": 12.823,
+   "fim": 12.991,
+   "cena": 2
+  },
+  {
+   "p": "vez",
+   "ini": 13.003,
+   "fim": 13.244,
+   "cena": 2
+  },
+  {
+   "p": "de",
+   "ini": 13.256,
+   "fim": 13.34,
+   "cena": 2
+  },
+  {
+   "p": "digitar",
+   "ini": 13.352,
+   "fim": 13.809,
+   "cena": 2
+  },
+  {
+   "p": "tudo",
+   "ini": 13.893,
+   "fim": 14.121,
+   "cena": 2
+  },
+  {
+   "p": "de",
+   "ini": 14.133,
+   "fim": 14.229,
+   "cena": 2
+  },
+  {
+   "p": "novo",
+   "ini": 14.241,
+   "fim": 14.614,
+   "cena": 2
+  },
+  {
+   "p": "você",
+   "ini": 14.866,
+   "fim": 15.083,
+   "cena": 2
+  },
+  {
+   "p": "envia",
+   "ini": 15.095,
+   "fim": 15.455,
+   "cena": 2
+  },
+  {
+   "p": "sua",
+   "ini": 15.467,
+   "fim": 15.696,
+   "cena": 2
+  },
+  {
+   "p": "página",
+   "ini": 15.708,
+   "fim": 16.14,
+   "cena": 2
+  },
+  {
+   "p": "pronta",
+   "ini": 16.152,
+   "fim": 16.501,
+   "cena": 2
+  },
+  {
+   "p": "com",
+   "ini": 16.513,
+   "fim": 16.693,
+   "cena": 2
+  },
+  {
+   "p": "vídeo",
+   "ini": 16.705,
+   "fim": 17.006,
+   "cena": 2
+  },
+  {
+   "p": "de",
+   "ini": 17.018,
+   "fim": 17.102,
+   "cena": 2
+  },
+  {
+   "p": "demonstração",
+   "ini": 17.114,
+   "fim": 17.847,
+   "cena": 2
+  },
+  {
+   "p": "que",
+   "ini": 17.859,
+   "fim": 17.991,
+   "cena": 2
+  },
+  {
+   "p": "vende",
+   "ini": 18.003,
+   "fim": 18.316,
+   "cena": 2
+  },
+  {
+   "p": "por",
+   "ini": 18.328,
+   "fim": 18.484,
+   "cena": 2
+  },
+  {
+   "p": "você",
+   "ini": 18.496,
+   "fim": 18.869,
+   "cena": 2
+  },
+  {
+   "p": "Hoje",
+   "ini": 19.814,
+   "fim": 20.314,
+   "cena": 3
+  },
+  {
+   "p": "envio",
+   "ini": 20.814,
+   "fim": 20.954,
+   "cena": 3
+  },
+  {
+   "p": "minha",
+   "ini": 20.954,
+   "fim": 21.134,
+   "cena": 3
+  },
+  {
+   "p": "página",
+   "ini": 21.134,
+   "fim": 21.594,
+   "cena": 3
+  },
+  {
+   "p": "de",
+   "ini": 21.594,
+   "fim": 21.874,
+   "cena": 3
+  },
+  {
+   "p": "vendas,",
+   "ini": 21.874,
+   "fim": 22.534,
+   "cena": 3
+  },
+  {
+   "p": "ganho",
+   "ini": 22.874,
+   "fim": 23.154,
+   "cena": 3
+  },
+  {
+   "p": "tempo",
+   "ini": 23.154,
+   "fim": 23.514,
+   "cena": 3
+  },
+  {
+   "p": "no",
+   "ini": 23.514,
+   "fim": 23.734,
+   "cena": 3
+  },
+  {
+   "p": "atendimento",
+   "ini": 23.734,
+   "fim": 24.434,
+   "cena": 3
+  },
+  {
+   "p": "e",
+   "ini": 24.434,
+   "fim": 24.894,
+   "cena": 3
+  },
+  {
+   "p": "transformo",
+   "ini": 24.894,
+   "fim": 25.634,
+   "cena": 3
+  },
+  {
+   "p": "visitas",
+   "ini": 25.634,
+   "fim": 26.454,
+   "cena": 3
+  },
+  {
+   "p": "em",
+   "ini": 26.454,
+   "fim": 26.734,
+   "cena": 3
+  },
+  {
+   "p": "clientes.",
+   "ini": 26.734,
+   "fim": 27.374,
+   "cena": 3
+  },
+  {
+   "p": "Chame",
+   "ini": 28.068,
+   "fim": 28.417,
+   "cena": 4
+  },
+  {
+   "p": "a",
+   "ini": 28.429,
+   "fim": 28.489,
+   "cena": 4
+  },
+  {
+   "p": "gente",
+   "ini": 28.501,
+   "fim": 28.825,
+   "cena": 4
+  },
+  {
+   "p": "no",
+   "ini": 28.837,
+   "fim": 28.933,
+   "cena": 4
+  },
+  {
+   "p": "direct",
+   "ini": 28.946,
+   "fim": 29.559,
+   "cena": 4
+  }
+ ]
+}

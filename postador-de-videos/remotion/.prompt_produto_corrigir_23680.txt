@@ -1,0 +1,36 @@
+Leia EDITOR.md (pasta atual). Você é o CORRETOR da edição do vídeo `sintetizerisada_20261219_134830` (código em
+src/videos/sintetizerisada_20261219_134830/). A edição já existe e foi renderizada; os verificadores deram nota 8.0/10.
+NÃO recomece do zero: corrija os problemas abaixo no código, do mais grave ao mais leve, sem estragar o que foi
+elogiado. PROIBIDO abrir outras pastas de src/videos/.
+Pasta pública (material + briefing.json): D:\sistema\1-VIDEO\2-postagem\youtube\postador-de-videos\remotion\trabalhos\sintetizerisada_20261219_134830\public
+Pasta para seus quadros de conferência: D:\sistema\1-VIDEO\2-postagem\youtube\postador-de-videos\remotion\trabalhos\sintetizerisada_20261219_134830\quadros
+
+PROBLEMAS:
+- [grave] (medida_movimento) - cena 0: cena 0 (pergunta) PARADA: só 2.44% de mudança entre 20% e 80% dela (mínimo 4.0%) -> zoom/pan maior no fundo e elementos entrando ao longo de toda a cena
+- [media] (movimento) q04.jpg cena 1: A legenda inferior repete o mesmo trecho truncado 'COMO AGENDAR CLIENTES ENQUANTO' em vez de acompanhar a fala atual do dono sobre 'cortando cabelo com a tesoura na mão'. -> Garantir que a legenda karaokê dinâmica substitua a faixa inferior e exiba corretamente o texto correspondente ao audio da cena 1.
+- [media] (diretor) q04.jpg cena 1: O texto inferior ('COMO AGENDAR CLIENTES ENQUANTO') repete o gancho cortado de forma truncada e redundante na tela, ocupando espaço visual precioso e poluindo o enquadramento do apresentador. -> Remover o texto estático repetido da parte inferior nas cenas de fala do dono (Cenas 1 e 3) ou substituí-lo por legendas dinâmicas/tópicos curtos que avançam a narrativa.
+- [leve] (legibilidade) q04.jpg cena 1: O texto inferior ('COMO AGENDAR CLIENTES ENQUANTO...') está cortado ou sobreposto na parte de baixo da faixa, parecendo redundante com o topo em algumas cenas. -> Garantir que o texto inferior da legenda/título fixe-se acima de y=1580 e não duplique o título principal de forma cortada.
+- [leve] (movimento) q01.jpg cena 0: O texto na barra inferior preta repete a frase 'COMO AGENDAR CLIENTES ENQUANTO' de forma truncada/incompleta em relação à fala completa do locutor. -> Ajustar o componente de legenda ou o texto fixo inferior para exibir a frase completa ou remover a redundância com o título principal.
+- [leve] (diretor) q07.jpg cena 2: A interface de WhatsApp simulada poderia ter um contraste maior nos balões de mensagem para leitura instantânea em telas verticais pequenas. -> Aumentar levemente o contraste do fundo do chat ou o tamanho da fonte da mensagem de confirmação da IA para destacar o benefício principal logo no primeiro segundo do bloco.
+
+MANTER (elogiado):
+- Excelente legibilidade e contraste das fontes sobre os fundos dos quadros.
+- Presença obrigatória do @ e do CTA claro na cena final (cartão).
+- Excelente espaçamento lateral, respeitando a margem de 60px.
+- Bom uso da identidade visual com o laranja da marca nos elementos de destaque e rótulos numerados.
+- Excelente variedade de cenas intercalando a pergunta inicial, o apresentador (dono), a demonstração do chat (veo/WhatsApp) e o cartão final completo com o @ obrigatório e chamada para o direct.
+- Excelente sincronia entre a fala do apresentador e o conteúdo visual exibido nas cenas.
+- Identidade visual consistente, respeitando a paleta de cores da marca e os elementos de design exigidos (barra de progresso, legenda karaokê, selo de simulação do WhatsApp).
+- Cartão final completo e impecável, trazendo o nome da marca, convite claro e o @ obrigatório da conta.
+- Gancho visual muito forte e direto ao ponto nos primeiros segundos com a dor real do profissional.
+- Presença do dono humaniza a marca e passa muita autoridade e confiança em vez de parecer um vídeo genérico.
+- Cartão final limpo, profissional e com chamada clara para o direct e @ da conta visível.
+
+
+NÃO ESTRAGUE O QUE ESTÁ CERTO:
+- Fatos permitidos, e SÓ eles: Agendamentos automaticos com IA; Agendamentos automáticos 24h; IA agenda, confirma e reagenda sozinha, direto no WhatsApp, sem conflito e sem duplo agendamento. Recepção humana custa 2500 por mês; a Agenda IA trabalha 24 horas a partir de 199.. Não acrescente número, prazo, "24h", preço ou alegação.
+- Tempo das cenas é fixo (a voz está pronta); rosto do dono sempre livre.
+- Scroll de mockup para com itens inteiros; legenda ancorada pela base em y <= 1580; letra >= 32 px; margem 60 px.
+
+Depois de corrigir, gere stills (npx remotion still) dos momentos mexidos, OLHE com Read e confirme. No fim
+responda uma frase com o que mudou.

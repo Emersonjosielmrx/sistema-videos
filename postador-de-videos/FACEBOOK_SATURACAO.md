@@ -1,24 +1,24 @@
 # Saturação do perfil no Facebook (fb_saturacao.py)
 
-Atualizado 19/12 08:31. Regra: mediana de views dos Reels dos últimos 3 dias < 40% da 1ª semana (com >= 15 Reels nos dois) = perfil saturando -> para de criar Páginas.
+Atualizado 19/12 14:31. Regra: mediana de views dos Reels dos últimos 3 dias < 40% da 1ª semana (com >= 15 Reels nos dois) = perfil saturando -> para de criar Páginas.
 
 ## emersonjosiel02
-- Páginas ativas: 9 | Reels medidos: 670
-- Mediana 1ª semana: 242 | últimos 3 dias: 0 (173 Reels)
+- Páginas ativas: 9 | Reels medidos: 692
+- Mediana 1ª semana: 242 | últimos 3 dias: 0.0 (172 Reels)
 - **SATURANDO — criação parada**
 
 | Lote de Páginas (ordem de criação) | Mediana de views por Reel | Reels |
 |---|---|---|
-| Páginas 1-5 | 0 | 391 |
-| Páginas 6-10 | 0 | 279 |
+| Páginas 1-5 | 0 | 402 |
+| Páginas 6-10 | 0 | 290 |
 
 ## mundosolar1995
-- Páginas ativas: 15 | Reels medidos: 747
-- Mediana 1ª semana: 269.5 | últimos 3 dias: 142 (109 Reels)
+- Páginas ativas: 15 | Reels medidos: 757
+- Mediana 1ª semana: 269.5 | últimos 3 dias: 140.5 (100 Reels)
 - **ok**
 
 | Lote de Páginas (ordem de criação) | Mediana de views por Reel | Reels |
 |---|---|---|
-| Páginas 1-5 | 249 | 380 |
+| Páginas 1-5 | 249 | 387 |
 | Páginas 6-10 | 209 | 163 |
-| Páginas 11-15 | 50 | 204 |
+| Páginas 11-15 | 49 | 207 |

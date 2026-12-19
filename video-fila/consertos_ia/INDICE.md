@@ -2531,3 +2531,6 @@
 - 2026-12-19 05:52 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): celulares: 5 celulares fora do adb EVIDÊNCIA: fora: 192.168.18.50:5555, 100.75.13 → [20261219_054116_2a6b.md](20261219_054116_2a6b.md)
 - 2026-12-19 06:02 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): facebook: mesmo erro 6x em 6 h EVIDÊNCIA: logs\facebook_20261219.log: upload não  → [20261219_060115_91cd.md](20261219_060115_91cd.md)
 - 2026-12-19 06:32 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] asus: !! servicos falhos: user@113.service EVIDÊNCIA: Achado pela RONDA G → [20261219_063121_9bf1.md](20261219_063121_9bf1.md)
+- 2026-12-19 12:12 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): facebook: mesmo erro 6x em 6 h EVIDÊNCIA: logs\facebook_20261219.log: upload não  → [20261219_121116_8ace.md](20261219_121116_8ace.md)
+- 2026-12-19 13:02 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] asus: !! servicos falhos: user@113.service EVIDÊNCIA: Achado pela RONDA G → [20261219_124055_1c42.md](20261219_124055_1c42.md)
+- 2026-12-19 14:31 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] asus: !! servicos do usuario falhos: filter-chain.service EVIDÊNCIA: Acha → [20261219_143052_4677.md](20261219_143052_4677.md)

@@ -1654,3 +1654,13 @@ STATUS: OK
 - Causa provável: Acúmulo natural de arquivos de produção, workspaces e caches de vídeo no disco D:.
 - CONSERTO PROPOSTO: Nenhum (Modo só aviso, espaço gerenciado automaticamente).
 - Estado: NADA A FAZER
+## 20261219_1215 — Vigia geral: checagem de rotina e modelos de texto atualizados no gateway
+- Motivo / O que achei: O modelo agy/gemini-3.8-flash-high (citado em alertas anteriores) já foi substituído por antigravity/gemini-3-flash em claude_client.py e demais arquivos. A checagem atual relata espaço em disco D: com 6.80 GB livres e WiseMemoryOptimizer ativo (PID 33356).
+- Causa provável: Espaço em disco próximo ao limite por acúmulo de arquivos de vídeo e caches, e transição concluída de modelos de texto descontinuados.
+- CONSERTO PROPOSTO / O que fez: Nenhum arquivo precisou ser alterado pois os modelos já estão padronizados para antigravity/gemini-3-flash.
+- Estado: NADA A FAZER
+## 20261219_1255 — recap longo: 19 de 19 GPUs sem conta (sem conta livre/verificada)
+- Motivo / O que achei (trecho de log): anime_health_monitor.log / anime_ocioso.log / logs de geração indicam que o recap longo está pausado porque 19 de 19 GPUs estão sem conta livre ou verificada, com 0 de 90 contas verificadas.
+- Causa provável: Esgotamento temporário das cotas das contas livres/verificadas nas plataformas de geração para o lote atual de recaps longos.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso — aguardar a renovação natural das cotas e liberação das contas).
+- Estado: NADA A FAZER

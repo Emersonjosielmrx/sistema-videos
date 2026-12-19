@@ -279,6 +279,146 @@
    "ideia": "Na lanchonete, o cliente olha as fotos suculentas dos hambúrgueres no cardápio digital, esclarece pontos com a IA e pede pelo WhatsApp.",
    "pergunta_cliente": "Funciona bem para lanchonete que vende hambúrguer artesanal pelo WhatsApp?",
    "criada": "2026-11-23T14:51:13"
+  },
+  {
+   "id": "pauta_acaiteria_tamanho",
+   "tipo": "caso_de_uso",
+   "ideia": "Na açaiteria cheia, o cliente escolhe os complementos no cardápio digital com fotos no celular e a IA responde suas dúvidas antes de enviar o pedido pelo WhatsApp.",
+   "pergunta_cliente": "Qual a diferença de tamanho entre o açaí médio e o grande?",
+   "criada": "2026-12-19T13:44:41"
+  },
+  {
+   "id": "pauta_pizzaria_borda",
+   "tipo": "pergunta_frequente",
+   "ideia": "O cliente quer saber os sabores disponíveis na pizzaria e a IA prontamente esclarece suas dúvidas enquanto ele navega pelo cardápio digital com fotos no celular.",
+   "pergunta_cliente": "Quais são os sabores de borda recheada que vocês têm?",
+   "criada": "2026-12-19T13:44:41"
+  },
+  {
+   "id": "pauta_taxa_entrega",
+   "tipo": "objecao",
+   "ideia": "O dono acha que o cliente vai ligar para saber o valor da entrega, mas a IA responde essa e outras dúvidas na hora, integrando com o cardápio digital no WhatsApp.",
+   "pergunta_cliente": "Vocês entregam aqui no meu bairro e quanto custa?",
+   "criada": "2026-12-19T13:44:41"
+  },
+  {
+   "id": "pauta_horario_funcionamento",
+   "tipo": "pergunta_frequente",
+   "ideia": "Para evitar que o atendente perca tempo repetindo o horário de funcionamento, a IA responde na hora e direciona o cliente para o cardápio digital com fotos no celular.",
+   "pergunta_cliente": "Vocês já estão abertos para fazer pedidos?",
+   "criada": "2026-12-19T13:44:41"
+  },
+  {
+   "id": "pauta_forma_pagamento",
+   "tipo": "dor",
+   "ideia": "O cliente desiste da compra quando demora para saber se o restaurante aceita cartão, mas a IA resolve essa dúvida instantaneamente e apresenta o cardápio digital.",
+   "pergunta_cliente": "Vocês aceitam vale-refeição no delivery?",
+   "criada": "2026-12-19T13:44:41"
+  },
+  {
+   "id": "pauta_restaurante_almoco",
+   "tipo": "caso_de_uso",
+   "ideia": "No horário de pico do almoço, o restaurante usa o cardápio digital com fotos e atendimento por IA para o cliente escolher e pedir pelo WhatsApp sem fila.",
+   "pergunta_cliente": "Qual é a opção de marmita do dia de hoje?",
+   "criada": "2026-12-19T13:44:41"
+  },
+  {
+   "id": "pauta_tempo_espera",
+   "tipo": "pergunta_frequente",
+   "ideia": "O cliente pergunta quanto tempo o pedido demora para ficar pronto e a IA responde na hora, enquanto ele confere as fotos no cardápio digital no celular.",
+   "pergunta_cliente": "Quanto tempo está demorando para entregar o pedido?",
+   "criada": "2026-12-19T13:44:41"
+  },
+  {
+   "id": "pauta_configuracao_complexa",
+   "tipo": "objecao",
+   "ideia": "O dono tem receio de que o sistema seja difícil de mexer, mas o cardápio digital abre direto no celular e o pedido vai direto para o WhatsApp com ajuda da IA.",
+   "pergunta_cliente": "Preciso instalar algum programa no meu celular para ver o cardápio?",
+   "criada": "2026-12-19T13:44:41"
+  },
+  {
+   "id": "pauta_lanche_personalizado",
+   "tipo": "como_funciona",
+   "ideia": "O cliente visualiza o lanche com fotos nítidas no cardápio digital e a IA responde na hora se é possível tirar ingredientes antes de fechar o pedido no WhatsApp.",
+   "pergunta_cliente": "Posso pedir o hambúrguer sem cebola e sem picles?",
+   "criada": "2026-12-19T13:44:41"
+  },
+  {
+   "id": "pauta_antes_depois_atendimento",
+   "tipo": "antes_depois",
+   "ideia": "Antes o dono perdia vendas por demorar para mandar o menu no chat; agora o cliente acessa o cardápio digital com fotos no celular e a IA tira dúvidas na hora para pedir no WhatsApp.",
+   "pergunta_cliente": "Tem cardápio com fotos para eu ver as opções?",
+   "criada": "2026-12-19T13:44:41"
+  },
+  {
+   "id": "pauta_bebida_inclusa",
+   "tipo": "caso_de_uso",
+   "ideia": "Na lanchonete, o cliente tem dúvidas sobre oscombos e a IA esclarece tudo na hora, facilitando a escolha visual pelo cardápio digital e o envio do pedido no WhatsApp.",
+   "pergunta_cliente": "O combo acompanha batata e refrigerante?",
+   "criada": "2026-12-19T13:44:41"
+  },
+  {
+   "id": "pauta_ingrediente_alergenico",
+   "tipo": "dor",
+   "ideia": "O cliente com restrição alimentar desiste se o restaurante demora a responder, mas a IA tira dúvidas sobre os pratos do cardápio digital instantaneamente para o pedido ir ao WhatsApp.",
+   "pergunta_cliente": "Esse prato leva camarão ou derivados?",
+   "criada": "2026-12-19T13:44:41"
+  },
+  {
+   "id": "pauta_custo_beneficio",
+   "tipo": "objecao",
+   "ideia": "O dono acha que automatizar o atendimento é caro, mas a IA atende e o cardápio digital exibe fotos no celular para o cliente fechar o pedido direto no WhatsApp.",
+   "pergunta_cliente": "Como faço para receber o link do cardápio digital?",
+   "criada": "2026-12-19T13:44:41"
+  },
+  {
+   "id": "pauta_porcao_tamanho",
+   "tipo": "pergunta_frequente",
+   "ideia": "O cliente quer saber se a porção serve duas pessoas e a IA responde na hora, guiando a visualização pelo cardápio digital com fotos e o envio pelo WhatsApp.",
+   "pergunta_cliente": "Essa porção de batata serve bem duas pessoas?",
+   "criada": "2026-12-19T13:44:41"
+  },
+  {
+   "id": "pauta_sabores_pizza",
+   "tipo": "caso_de_uso",
+   "ideia": "Na pizzaria, o cliente confere os sabores com fotos no cardápio digital pelo celular e a IA esclarece as dúvidas sobre ingredientes antes de concluir o pedido no WhatsApp.",
+   "pergunta_cliente": "Posso pedir uma pizza metade frango e metade calabresa?",
+   "criada": "2026-12-19T13:44:41"
+  },
+  {
+   "id": "pauta_atendimento_fora_horario",
+   "tipo": "como_funciona",
+   "ideia": "Mesmo antes do restaurante abrir, a IA atende o cliente no WhatsApp, tira dúvidas e mostra o cardápio digital com fotos para ele já adiantar a escolha.",
+   "pergunta_cliente": "Vocês já estão tirando pedidos para mais tarde?",
+   "criada": "2026-12-19T13:44:41"
+  },
+  {
+   "id": "pauta_cardapio_antigo",
+   "tipo": "antes_depois",
+   "ideia": "Antes o estabelecimento mandava foto de cardápio ilegível no chat; agora envia o link do cardápio digital com fotos nítidas e atendimento de IA para fechar no WhatsApp.",
+   "pergunta_cliente": "Vocês podem me mandar a lista de lanches?",
+   "criada": "2026-12-19T13:44:41"
+  },
+  {
+   "id": "pauta_cardapio_celular_idoso",
+   "tipo": "objecao",
+   "ideia": "O dono teme que clientes mais velhos não consigam usar, mas o cardápio digital é simples no celular e a IA auxilia nas dúvidas para o pedido chegar pronto no WhatsApp.",
+   "pergunta_cliente": "É difícil fazer o pedido por esse link?",
+   "criada": "2026-12-19T13:44:41"
+  },
+  {
+   "id": "pauta_adicionais_acai",
+   "tipo": "dor",
+   "ideia": "Mensagens longas e confusas com pedidos de adicionais lotam o WhatsApp, mas com o cardápio digital com fotos e a IA, o cliente escolhe certo e o pedido vem organizado.",
+   "pergunta_cliente": "Quais adicionais eu posso colocar no meu açaí?",
+   "criada": "2026-12-19T13:44:41"
+  },
+  {
+   "id": "pauta_combos_familia",
+   "tipo": "caso_de_uso",
+   "ideia": "A família em dúvida sobre o que jantar navega pelo cardápio digital com fotos no celular, tira dúvidas com a IA e envia o pedido completo direto para o WhatsApp.",
+   "pergunta_cliente": "Vocês têm alguma promoção de pizza grande com refrigerante?",
+   "criada": "2026-12-19T13:44:41"
   }
  ]
 }
