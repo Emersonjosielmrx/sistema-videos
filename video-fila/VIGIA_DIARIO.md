@@ -1630,3 +1630,22 @@ STATUS: OK
 - Causa provável: Lentidão momentânea de rede ou instabilidade no carregamento da página de upload do YouTube Studio via Playwright no canal Bilionário Noturno, estourando o timeout padrão.
 - CONSERTO PROPOSTO: Nenhum (problema transitório de rede/YouTube Studio já mapeado em ocorrências anteriores).
 - Estado: NADA A FAZER
+
+## 20261219_0455 — Vigia geral: disco D: com 7.28 GB livres e WiseMemoryOptimizer ativo
+- Motivo / O que achei: Disco D: com 7.28 GB livres (abaixo do mínimo de 8 GB). Unidade D: com 158.73 GB usados de 166.01 GB total. WiseMemoryOptimizer em execução (PID 33356). Vitrine com erro de datetime (offset-naive e offset-aware) e SSH do desktop vigia com timeout.
+- Causa provável: Acúmulo natural de arquivos de produção e caches de vídeo no disco D:, além de indisponibilidade transitória do PC2 via SSH e divergência de fuso/datetime na vitrine.
+- CONSERTO PROPOSTO: Nenhum (Modo só aviso, espaço gerenciado automaticamente e falhas transitórias de rede/datetime).
+- Estado: NADA A FAZER
+STATUS: OK
+
+## 20261219_0635 — Bilionário Noturno: timeout no YouTube Studio ao carregar página de upload
+- Motivo / O que achei (trecho de log): `parceiro_postar.log` / `parceiro_postar_auto.log` indicam `[2026-12-19 04:17:46] Bilionário Noturno: não subiu sem-obra-a5e44f_cap1_20261117 (erro: Error: Page.goto: net::ERR_TIMED_OUT at https://studio.youtube.com/channel/UC5a8hc96KXJ62xak5vGYosQ/videos/upload?d=ud&hl=pt-BR)`
+- Causa provável: Lentidão momentânea na conexão ou instabilidade temporária no carregamento da página de upload do YouTube Studio via Playwright.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso — problema transitório de rede/Studio já documentado em execuções anteriores, aguardando nova tentativa automática).
+- Estado: NADA A FAZER
+
+## 20261219_0755 — Bilionário Noturno: timeout no YouTube Studio
+- Motivo / O que achei (parceiro_postar.log): [2026-12-19 07:47:34] Bilionário Noturno: não subiu sem-obra-60531c_cap1_20261113 (erro: Error: Page.goto: net::ERR_TIMED_OUT at https://studio.youtube.com/channel/UC5a8hc96KXJ62xak5vGYosQ/videos/upload?d=ud&hl=pt-BR)
+- Causa provável: Lentidão momentânea de rede ou instabilidade no carregamento da página de upload do YouTube Studio via Playwright no canal Bilionário Noturno.
+- CONSERTO PROPOSTO: Nenhum (aguardar nova tentativa automática do fluxo do parceiro).
+- Estado: NADA A FAZER

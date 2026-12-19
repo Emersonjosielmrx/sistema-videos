@@ -649,3 +649,16 @@ Trazer de volta: `D:\tools\rclone.exe copyto "<no Drive>" "<esta pasta>\<arquivo
 | 2026-12-18 05:10 | stand-up_ia_20261216_162721.mp4 | 6.8 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/stand-up_ia_20261216_162721.mp4` |
 | 2026-12-18 05:10 | super_slow_ia_20261216_091759.mp4 | 10.5 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/super_slow_ia_20261216_091759.mp4` |
 | 2026-12-18 05:10 | super_slow_ia_20261216_140515.mp4 | 10.5 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/super_slow_ia_20261216_140515.mp4` |
+| 2026-12-19 05:10 | aulas_ia_20261217_080251.mp4 | 9.4 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/aulas_ia_20261217_080251.mp4` |
+| 2026-12-19 05:10 | cerebro_digital_20261217_135728.mp4 | 10.6 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/cerebro_digital_20261217_135728.mp4` |
+| 2026-12-19 05:10 | corpo_humano_20261217_072852.mp4 | 9.1 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/corpo_humano_20261217_072852.mp4` |
+| 2026-12-19 05:10 | corpo_humano_20261217_090936.mp4 | 6.2 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/corpo_humano_20261217_090936.mp4` |
+| 2026-12-19 05:10 | fatos_bizarros_20261217_083547.mp4 | 9.9 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/fatos_bizarros_20261217_083547.mp4` |
+| 2026-12-19 05:10 | fatos_bizarros_20261217_131608.mp4 | 11.1 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/fatos_bizarros_20261217_131608.mp4` |
+| 2026-12-19 05:10 | fatos_bizarros_20261217_154550.mp4 | 9.4 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/fatos_bizarros_20261217_154550.mp4` |
+| 2026-12-19 05:10 | noticias_de_ia_20261217_070453.mp4 | 7.7 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/noticias_de_ia_20261217_070453.mp4` |
+| 2026-12-19 05:10 | recordes_mundia_20261217_144725.mp4 | 10.3 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/recordes_mundia_20261217_144725.mp4` |
+| 2026-12-19 05:10 | recordes_mundia_20261217_151054.mp4 | 15.4 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/recordes_mundia_20261217_151054.mp4` |
+| 2026-12-19 05:10 | recordes_mundia_20261217_153327.mp4 | 12.2 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/recordes_mundia_20261217_153327.mp4` |
+| 2026-12-19 05:10 | robos_desastrad_20261217_192258.mp4 | 11.9 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/robos_desastrad_20261217_192258.mp4` |
+| 2026-12-19 05:10 | segredos_do_oce_20261217_201222.mp4 | 9.2 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/segredos_do_oce_20261217_201222.mp4` |

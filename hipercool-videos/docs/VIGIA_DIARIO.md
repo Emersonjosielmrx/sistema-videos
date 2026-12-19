@@ -876,3 +876,10 @@ efazer_caps.log mostra histórico recente de processamento de capítulos. Nenhum
 - O que fiz: Nenhum código ou arquivo de configuração alterado (Modo Só Aviso). Apenas verificação do estado e logs, conforme instruído.
 - CONSERTO PROPOSTO: Nenhum.
 - Estado: NADA A FAZER
+## 20261219_0655 — Ronda de rotina e verificação da fila automática (Modo Só Aviso)
+- Motivo: Ronda de rotina do vigia para verificar se a fila está andando de verdade, checar travamentos e relatar o estado da produção.
+- O que achei (com trecho de log): O arquivo `fila_postagem.log` registra ciclos contínuos e regulares a cada 20 minutos (último às 06:46:25 "janela: D: com 8.1 GB livres (< 10) — só o próximo capítulo de cada língua no PC" e "Shorts em pt: canal parado, sai já"). A produção está ativa e os ciclos automáticos executam normalmente sem travamentos nos processos.
+- O que fiz: Nenhum código ou arquivo de configuração alterado (Modo Só Aviso). Auditoria de logs e processos concluída.
+- CONSERTO PROPOSTO: Nenhum.
+- Estado: NADA A FAZER
+
