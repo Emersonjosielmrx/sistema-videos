@@ -360,7 +360,8 @@
    "volta_exata": true,
    "voltou_em": "2026-12-01T00:53",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true
+   "confirmar_volta": true,
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "fabricadeautomacoes0@gmail.com",
@@ -509,12 +510,12 @@
    "email": "vendeafiliados3@gmail.com",
    "apelido": "vendeafiliados3",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-18T10:10",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-12-18T22:11",
+   "erros_seguidos": 2,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 67,
-    "erros": 162,
+    "erros": 163,
     "seg_total": 2673.4
    },
    "ultimo_erro": "vendeafiliados3: ressincronização pelo cofre falhou (conta deslogada?)",
@@ -551,33 +552,30 @@
    "email": "emersonjosiel2031@gmail.com",
    "apelido": "emersonjosiel2031",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-18T02:01",
+   "ultimo_uso": "2026-12-19T00:03",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 342,
+    "ok": 358,
     "erros": 139,
-    "seg_total": 12957.9
+    "seg_total": 13743.6
    },
    "ultimo_erro": "Response ended prematurely",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "volta_exata": false,
    "voltou_em": "2026-12-14T03:14",
-   "confirmar_volta": true,
-   "espera_min": 14,
-   "sem_cota_ate": "2026-12-18T02:25",
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "confirmar_volta": true
   },
   {
    "email": "entrevistacomia@gmail.com",
    "apelido": "entrevistacomia",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-18T09:30",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-12-18T21:55",
+   "erros_seguidos": 2,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 30,
-    "erros": 156,
+    "erros": 157,
     "seg_total": 1313.3
    },
    "ultimo_erro": "entrevistacomia: ressincronização pelo cofre falhou (conta deslogada?)",

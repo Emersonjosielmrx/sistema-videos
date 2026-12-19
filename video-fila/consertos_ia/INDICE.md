@@ -2512,3 +2512,5 @@
 - 2026-12-18 16:33 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] asus: !! servicos do usuario falhos: xdg-desktop-portal-gtk.service xdg-d → [20261218_163121_38e3.md](20261218_163121_38e3.md)
 - 2026-12-18 16:33 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] x200ma: !! servicos do usuario falhos: xdg-desktop-portal-gnome.service x → [20261218_163121_2eb9.md](20261218_163121_2eb9.md)
 - 2026-12-18 18:32 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] asus: !! servicos do usuario falhos: at-spi-dbus-bus.service dconf.servic → [20261218_183120_fd4d.md](20261218_183120_fd4d.md)
+- 2026-12-18 22:01 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): Facebook Assist-IA Investimentos: 0 Reels hoje EVIDÊNCIA: logs\facebook_paginas.j → [20261218_220053_c7a0.md](20261218_220053_c7a0.md)
+- 2026-12-18 22:31 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] asus: !! servicos do usuario falhos: filter-chain.service xdg-desktop-por → [20261218_223117_4d54.md](20261218_223117_4d54.md)

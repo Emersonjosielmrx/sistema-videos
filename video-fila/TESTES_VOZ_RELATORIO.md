@@ -1,18 +1,18 @@
-# Teste gradual de formatos e vozes — 18/12 17:35
+# Teste gradual de formatos e vozes — 18/12 23:35
 
 Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: recapd `bin\anime_testes.py`, config `config\testes_voz.json` (ligado=True, 15% dos Shorts com clone + 15% pros promovidos).
 
-**Controle (solo):** 1285.5 de 2659 Shorts medidos passaram da mediana do canal (taxa 0.48). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
+**Controle (solo):** 1295.5 de 2679 Shorts medidos passaram da mediana do canal (taxa 0.48). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
 
 | Item | Estado | Produzidos | Refeitos solo | Segurados | Postados | Medidos 48 h | Vitórias | Taxa | Views (mediana) | Continuaram (mediana) | Áudio ok/ruim | Falhas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| voz:cintilante_she_ra_flavia_saddy | testando | 60 | 0 | 0 | 53 | 36 | 23.0/47 | 0.49 | 4 | 49% (7) | 59/0 | 0 |
+| voz:cintilante_she_ra_flavia_saddy | testando | 60 | 0 | 0 | 53 | 37 | 23.0/48 | 0.48 | 4 | 49% (7) | 59/0 | 0 |
 | voz:moana | testando | 13 | 0 | 0 | 8 | 8 | 21.0/39 | 0.54 | 278 | 61% (2) | 13/0 | 0 |
 | voz:chapolin_colorado | testando | 9 | 0 | 0 | 7 | 7 | 15.0/35 | 0.43 | 3 | 53% (2) | 9/0 | 0 |
 | voz:chamber_valorant | promovido | 2 | 0 | 0 | 1 | 1 | 11.0/16 | 0.67 | 1091 | 36% (1) | 2/0 | 0 |
 | formato:chaves_chiquinha | testando | 24 | 0 | 0 | 16 | 7 | 6.5/15 | 0.44 | 3 | 47% (3) | 22/0 | 0 |
-| voz:magneto_santa_cruz | testando | 0 | 0 | 0 | 0 | 0 | 4.0/8 | 0.50 | - | - | 0/0 | 0 |
-| formato:joao_chico | testando | 7 | 0 | 0 | 4 | 2 | 3.5/7 | 0.50 | 13 | - | 4/0 | 0 |
+| voz:magneto_santa_cruz | testando | 0 | 0 | 0 | 0 | 0 | 4.5/9 | 0.50 | - | - | 0/0 | 0 |
+| formato:joao_chico | testando | 7 | 0 | 0 | 4 | 1 | 3.5/7 | 0.50 | 1 | - | 4/0 | 0 |
 | formato:fofoca | testando | 12 | 0 | 0 | 7 | 4 | 2.5/5 | 0.50 | 275 | 50% (3) | 8/0 | 0 |
 | formato:show_do_milhao | testando | 4 | 0 | 0 | 4 | 1 | 2.0/5 | 0.43 | 1186 | 66% (2) | 4/0 | 0 |
 | voz:chaves_chapolin | testando | 8 | 0 | 0 | 6 | 5 | 2.5/5 | 0.50 | 2 | 38% (1) | 8/0 | 0 |
