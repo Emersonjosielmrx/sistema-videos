@@ -1,0 +1,142 @@
+{
+ "conta": "inovareclone",
+ "produto": "avatar_ia",
+ "marca": "Inovare Clone",
+ "titulo": "Avatar IA: seu clone com movimento de verdade",
+ "legenda": "Medo de o clone virar uma imagem parada? As posturas automáticas dão movimento ao seu avatar com IA, que fala em português e é cem por cento você. 🎥\nSeu avatar postando todo dia nas redes. Link no perfil.\n\n👉 Chame no direct • link no perfil",
+ "roteiro": {
+  "gancho_tela": "Avatar IA parece robô parado?",
+  "pergunta_cliente": "Meu vídeo vai ficar parecendo um robô parado na tela?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Eu tinha receio de que meu clone parecesse uma foto parada, sem vida, falando para o nada.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "standing at a tidy, well lit counter of a small Brazilian clothing store, clean and organized",
+    "real_tema": "dono resolvido que lembra a dúvida antes de usar",
+    "destaques": [],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovareclone_20261214_081900_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "Na hora de gravar, o avatar muda de postura sozinho a cada vídeo, e a fala em português acompanha o movimento.",
+    "visual": "conversa",
+    "prompt_en": "",
+    "cenario_en": "",
+    "real_tema": "posturas automáticas dão dinamismo",
+    "destaques": [
+     "muda de postura",
+     "fala em português"
+    ],
+    "conversa": [
+     {
+      "de": "cliente",
+      "texto": "O vídeo fica parecendo um robô estático?"
+     },
+     {
+      "de": "empresa",
+      "texto": "Não. Seu avatar com IA troca de postura automaticamente durante o vídeo."
+     },
+     {
+      "de": "cliente",
+      "texto": "E ele fala português mesmo?"
+     },
+     {
+      "de": "empresa",
+      "texto": "Fala sim, em português, e é cem por cento você."
+     }
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Hoje meus vídeos têm movimento de verdade, e quem assiste vê um rosto vivo, que é o meu.",
+    "visual": "imagem",
+    "prompt_en": "sitting at a tidy, well lit modern office desk with a bright window behind, no people in focus",
+    "cenario_en": "sitting at a tidy, well lit modern office desk with a bright window behind",
+    "real_tema": "resultado: vídeos dinâmicos todo dia",
+    "destaques": [],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovareclone_20261214_081900_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovareclone_20261214_081900_1.png"
+   }
+  ],
+  "legenda": "Medo de o clone virar uma imagem parada? As posturas automáticas dão movimento ao seu avatar com IA, que fala em português e é cem por cento você. 🎥\nSeu avatar postando todo dia nas redes. Link no perfil.",
+  "titulo": "Avatar IA: seu clone com movimento de verdade",
+  "modelo_roteiro": "gemini-4-argon",
+  "pauta_id": "duvida_aparencia_robo",
+  "pauta_tipo": "objecao",
+  "tempo_roteiro_s": 60,
+  "tentativas_roteiro": 3
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "moana",
+ "efeito_transicao": "eletrico",
+ "trilha": "calm_chill.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\inovareclone_20261219_163730\\dono_1.mp4",
+ "duracao_s": 29.36,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-19T17:37:17",
+ "variante": "dono_abre_fecha",
+ "cenas_dono_feitas": [
+  1
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [],
+ "veo_extra_feitos": [],
+ "veo_total": 1,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.32,
+   "fala": "Meu vídeo vai ficar parecendo um robô parado na tela?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.32,
+   "fim": 11.77,
+   "fala": "Eu tinha receio de que meu clone parecesse uma foto parada, sem vida, falando para o nada.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 11.77,
+   "fim": 19.3,
+   "fala": "Na hora de gravar, o avatar muda de postura sozinho a cada vídeo, e a fala em português acompanha o movimento.",
+   "tipo": "conversa"
+  },
+  {
+   "n": 3,
+   "ini": 19.3,
+   "fim": 25.41,
+   "fala": "Hoje meus vídeos têm movimento de verdade, e quem assiste vê um rosto vivo, que é o meu.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 4,
+   "ini": 25.41,
+   "fim": 29.36,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ],
+ "lapidar": {
+  "nota": 8.75,
+  "notas": {
+   "legibilidade": 10.0,
+   "movimento": 8.0,
+   "roteiro_marca": 10.0,
+   "diretor": 7.0
+  },
+  "graves": 0,
+  "reprovar": false,
+  "motivo": ""
+ }
+}

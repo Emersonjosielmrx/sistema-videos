@@ -1,9 +1,8 @@
-Último vídeo do Claude Code Video: Advance Solar (advance_novoestrela) — 19/12 15:34
-Título: Energia solar para sua casa em Castanhal
-Arquivo original: D:\sistema\1-VIDEO\1-producao\anuncios\claude-code-video\saida\advance_novoestrela\advance_novoestrela_20261219_112047.mp4
-Nota dos verificadores (melhor versão): 8.5
-  rodada 1: 7.5 {'legibilidade': 7.0, 'movimento': 7.0, 'roteiro_marca': 9.0, 'diretor': 7.0}
-  rodada 2: 7.75 {'legibilidade': 9.0, 'movimento': 7.0, 'roteiro_marca': 8.0, 'diretor': 7.0}
-  rodada 3: 8.5 {'legibilidade': 10.0, 'movimento': 7.0, 'roteiro_marca': 10.0, 'diretor': 7.0}
+Último vídeo do Claude Code Video: Hermes Call (inovarecom.ia) — 19/12 19:45
+Título: Atenda e venda no WhatsApp com IA 24h
+Arquivo original: D:\sistema\1-VIDEO\1-producao\anuncios\claude-code-video\saida\inovarecom.ia\inovarecom_ia_20261219_182048.mp4
+Nota dos verificadores (melhor versão): 9.0
+  rodada 1: 8.0 {'legibilidade': 9.0, 'movimento': 6.0, 'roteiro_marca': 10.0, 'diretor': 7.0}
+  rodada 2: 9.0 {'legibilidade': 10.0, 'movimento': 8.0, 'roteiro_marca': 10.0, 'diretor': 8.0}
 
 Quer opinar? Escreva em SUA_OPINIAO.txt (abaixo da linha). O próximo vídeo já usa a sua opinião como regra mais forte que a dos verificadores.

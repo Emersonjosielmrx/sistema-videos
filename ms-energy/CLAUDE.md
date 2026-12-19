@@ -127,3 +127,5 @@ Instagram MS: Reel 08:40, 11:40, 14:40, 17:40, 20:40 (`MSEnergy_PostarInsta`) e 
 - 18/12 08:20 MELHORIAS ciclo (sem mudança): mudança 12 (placar pela hora) PROVADA - placar de 18/12 'msenergycap: mediana 3 views | 5 Reel(s) novos no placar' (antes 0); fica. Globo/Advance: placar falha em missing_required_variable_value na consulta paginada (mud 10) - Globo sem login e Advance pausada, não mexi.
 
 - 19/12 10:40 (MELHORIAS item 2): placar_estilos 19/12 por tipo — Novo Estrela apresentador n53 med 19, foto_real n21 med 18, obra_real n8 med 19, animacao n13 med 17; Globo apresentador n65 med 21, foto_real n24 med 15,5, animacao n9 med 18; msenergycap n10 med 2-3 (conta nova). Sem vencedor claro pela mediana; o Thompson do roteiro_ms ja escolhe por conta. SEM MUDANCA. Medir de novo 21/12 (foto_real do Globo abaixo; se seguir, Thompson ja reduz sozinho).
+
+- 19/12 18:40 MELHORIAS item 4 (qualidade): shorts_veo 8/8 em 1080x1920, nenhum 360p nos ultimos 40 clipes (veo_clips crus 720x1280, montagem sobe). SEM MUDANCA.

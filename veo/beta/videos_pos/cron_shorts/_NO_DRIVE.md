@@ -662,3 +662,12 @@ Trazer de volta: `D:\tools\rclone.exe copyto "<no Drive>" "<esta pasta>\<arquivo
 | 2026-12-19 05:10 | recordes_mundia_20261217_153327.mp4 | 12.2 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/recordes_mundia_20261217_153327.mp4` |
 | 2026-12-19 05:10 | robos_desastrad_20261217_192258.mp4 | 11.9 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/robos_desastrad_20261217_192258.mp4` |
 | 2026-12-19 05:10 | segredos_do_oce_20261217_201222.mp4 | 9.2 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/segredos_do_oce_20261217_201222.mp4` |
+| 2026-12-19 18:35 | alienigenas_20261218_130450.mp4 | 9.0 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/alienigenas_20261218_130450.mp4` |
+| 2026-12-19 18:35 | aulas_ia_20261218_030819.mp4 | 6.8 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/aulas_ia_20261218_030819.mp4` |
+| 2026-12-19 18:35 | corpo_humano_20261218_125321.mp4 | 8.7 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/corpo_humano_20261218_125321.mp4` |
+| 2026-12-19 18:35 | fofos_e_absurdo_20261217_221405.mp4 | 11.3 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/fofos_e_absurdo_20261217_221405.mp4` |
+| 2026-12-19 18:35 | fofos_e_absurdo_20261218_094441.mp4 | 10.3 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/fofos_e_absurdo_20261218_094441.mp4` |
+| 2026-12-19 18:35 | mitos_vs_verdad_20261218_033456.mp4 | 9.3 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/mitos_vs_verdad_20261218_033456.mp4` |
+| 2026-12-19 18:35 | motivacao_ia_20261218_023932.mp4 | 7.9 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/motivacao_ia_20261218_023932.mp4` |
+| 2026-12-19 18:35 | stand-up_ia_20261217_203453.mp4 | 9.1 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/stand-up_ia_20261217_203453.mp4` |
+| 2026-12-19 18:35 | stand-up_ia_20261218_131449.mp4 | 6.7 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/stand-up_ia_20261218_131449.mp4` |
