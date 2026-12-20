@@ -1,0 +1,11 @@
+Narrador (voz clonada): homem_de_ferro_tony_stark
+Voz base: Kokoro
+Config 1 (produção): curva de locutor por frase — index_rate 0,30-0,85 (~0,38 nas normais), protect 0,22-0,41, volume_envelope 0,6-0,9
+Canal: novo_imovelemfoco  |  título: COMO COMPRAR IMÓVEL CERTO E EVITAR O maior erro DO mercado imobiliário
+Vídeo: D:\hipercool-materiais\animes recap\shorts\sem-obra-fda6c6_cap1_20261219\video.mp4
+
+frase 0: kokoro x1.2 | clima normal | tom +1 | index 0.45 | protect 0.28 | vol 0.75 | Beleza, turma, o maior erro que eu vejo é o pessoal ir na ferramenta de ranking e comprar 
+frase 1: piper x1.22 | clima normal | tom +0 | index 0.5 | protect 0.28 | vol 0.84 | Quer dizer, tá na natureza do investidor buscar o rendimento alto, e meu papel é educar es
+frase 2: kokoro x1.46 | clima engracado | tom +0 | index 0.55 | protect 0.28 | vol 0.7 | Trabalho de educação, meu caro, é igual criar filho, você educa todo dia.
+frase 3: kokoro x1.53 | clima engracado | tom +2 | index 0.59 | protect 0.22 | vol 0.79 | Educar filho é difícil nos primeiros cinquenta anos, depois fica fácil.
+frase 4: piper x0.95 | clima tensao | tom -1 | index 0.39 | protect 0.4 | vol 0.68 | Então, assim, educar é um processo diário, e quer saber o porquê de tudo isso começar quan

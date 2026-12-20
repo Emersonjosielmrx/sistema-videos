@@ -1,0 +1,9 @@
+Narrador (voz clonada): cid_moreira
+Voz base: Kokoro
+Config 2 (timbre forte, como as amostras aprovadas): index_rate 0,80, protect 0,33, volume_envelope 0,80 em todas as frases
+Canal: novo_imovelemfoco  |  título: ELE COMPROU O PRÉDIO INTEIRO e REVELOU O SEGREDO que ninguém conta sobre mercado imobiliário
+Vídeo: D:\hipercool-materiais\animes recap\shorts\sem-obra-7e4422_cap1_20261219\video.mp4
+
+frase 0: kokoro x1.21 | clima normal | tom +1 | index 0.8 | protect 0.33 | vol 0.8 | Boa noite.
+frase 1: kokoro x0.95 | clima tensao | tom -1 | index 0.8 | protect 0.33 | vol 0.8 | Atenção para os fatos, aquele edifício pertence a um fundo de investimentos onde aplico me
+frase 2: kokoro x0.97 | clima epico | tom -1 | index 0.8 | protect 0.33 | vol 0.8 | O imóvel ao lado também está sob minha custódia, ao passo que este outro que passa agora j

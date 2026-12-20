@@ -4833,5 +4833,60 @@
   "descricao": "Balança de pratos comparativa animada com logos e maços de dinheiro pesando",
   "origem": "reprovado pela sessão: Incompatível com comparativo financeiro",
   "em": "2026-12-19T17:59:45"
+ },
+ {
+  "descricao": "Gráfico de linha de crescimento financeiro com avatar da pessoa como marcador móvel",
+  "origem": "reprovado pela sessão: Incompatível com o produto CRM Chatwoot IA (foco B2B)",
+  "em": "2026-12-19T20:00:51"
+ },
+ {
+  "descricao": "Paleta de tons de maquiagem organizada em cima de um filme plástico transparente segurado por outra pessoa atrás da câmera",
+  "origem": "aplicado pela sessão: inovarecrm_20261219_182910/Video.tsx + overlay de cartão interativo de IA e layouts variados",
+  "em": "2026-12-19T20:04:12"
+ },
+ {
+  "descricao": "Overlay de notificação bancária translúcida no topo da tela estilo push de app",
+  "origem": "aplicado pela sessão: inovarecrm_20261219_182910 - push notification / cards",
+  "em": "2026-12-19T20:26:25"
+ },
+ {
+  "descricao": "Card mockup de caixa de pergunta do Instagram com bordas arredondadas e branding no terço inferior",
+  "origem": "reprovado pela sessão: inovarecrm_20261219_182910 - nao se aplica ao CRM B2B",
+  "em": "2026-12-19T20:26:31"
+ },
+ {
+  "descricao": "Balão de diálogo estilo citação/boato com tag vermelha 'BOATO' e ícone de descurtida",
+  "origem": "reprovado pela sessão: inovarecrm_20261219_182910 - nao se aplica",
+  "em": "2026-12-19T20:26:33"
+ },
+ {
+  "descricao": "Balão de confirmação com tag azul/verde 'FATO' e ícone de polegar para cima",
+  "origem": "reprovado pela sessão: inovarecrm_20261219_182910 - nao se aplica",
+  "em": "2026-12-19T20:26:36"
+ },
+ {
+  "descricao": "Gráfico de linha histórico de ações com cabeça do personagem miniaturizada no topo da curva atual",
+  "origem": "aplicado pela sessão: Gráficos com avatar no topo na cena 2/3",
+  "em": "2026-12-19T20:44:23"
+ },
+ {
+  "descricao": "Avatar/perfil do autor integrado no topo acima da legenda principal",
+  "origem": "aplicado pela sessão: Revisado e aplicado",
+  "em": "2026-12-19T23:24:40"
+ },
+ {
+  "descricao": "Metáfora visual exagerada de casal apontando para imóveis na rua fingindo ser donos (Fundos Imobiliários / FIIs)",
+  "origem": "aplicado pela sessão: Revisado e aplicado",
+  "em": "2026-12-19T23:24:47"
+ },
+ {
+  "descricao": "Quadro estilo mangá/comic book em P&B com retícula (halftone dots) e borda dupla em destaque sobre a cena",
+  "origem": "reprovado pela sessão: vídeo corporativo de agenda, estilo mangá não se aplica",
+  "em": "2026-12-19T23:39:27"
+ },
+ {
+  "descricao": "Uso de moldura/quadro interno estilo quadrinho com textura pontilhada (halftone) nos recortes de cena dramática",
+  "origem": "reprovado pela sessão: vídeo corporativo de agenda, estilo mangá não se aplica",
+  "em": "2026-12-19T23:39:38"
  }
 ]

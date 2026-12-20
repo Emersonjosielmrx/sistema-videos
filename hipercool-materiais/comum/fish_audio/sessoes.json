@@ -117,7 +117,8 @@
   "nasceu_em": "2026-11-19T10:30",
   "gravado_em": "2026-11-25T06:41",
   "ok_em": "2026-11-25T06:41",
-  "morta": false
+  "morta": true,
+  "morreu_em": "2026-12-19T21:02"
  },
  "jornalcomia@gmail.com": {
   "token": "<SEGREDO_REMOVIDO>",
@@ -326,7 +327,8 @@
   "nasceu_em": "2026-11-19T15:19",
   "gravado_em": "2026-12-08T22:42",
   "ok_em": "2026-12-08T22:42",
-  "morta": false
+  "morta": true,
+  "morreu_em": "2026-12-19T21:02"
  },
  "inovaremanhwaverse9@gmail.com": {
   "token": "<SEGREDO_REMOVIDO>",

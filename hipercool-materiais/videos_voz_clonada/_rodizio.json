@@ -12071,13 +12071,28 @@
    "config": "2",
    "quando": "15/12 21:07",
    "nicho": "imobiliario"
+  },
+  "homem_de_ferro_tony_stark:kokoro:r1.13": {
+   "video": "D:\\hipercool-materiais\\animes recap\\shorts\\sem-obra-fda6c6_cap1_20261219\\video.mp4",
+   "txt": "D:\\hipercool-materiais\\videos_voz_clonada\\homem_de_ferro_tony_stark\\v2_r1_kokoro_config1_19-12_2110_sem-obra-fda6c6_cap1_20261219.txt",
+   "postagem": "D:\\hipercool-materiais\\animes recap\\shorts\\sem-obra-fda6c6_cap1_20261219",
+   "config": "1",
+   "quando": "19/12 21:10",
+   "nicho": "imobiliario"
+  },
+  "cid_moreira:kokoro:r1.18": {
+   "video": "D:\\hipercool-materiais\\animes recap\\shorts\\sem-obra-7e4422_cap1_20261219\\video.mp4",
+   "txt": "D:\\hipercool-materiais\\videos_voz_clonada\\cid_moreira\\v2_r1_kokoro_config2_19-12_2115_sem-obra-7e4422_cap1_20261219.txt",
+   "postagem": "D:\\hipercool-materiais\\animes recap\\shorts\\sem-obra-7e4422_cap1_20261219",
+   "config": "2",
+   "quando": "19/12 21:15",
+   "nicho": "imobiliario"
   }
  },
  "falhas": {
   "ijax:kokoro:r1": 1,
   "guugou:francisca:r1": 1,
   "naruto:francisca:r1": 1,
-  "homem_de_ferro_tony_stark:kokoro:r1": 1,
   "julius:kokoro:r1": 2
  },
  "proxima_config": "1",

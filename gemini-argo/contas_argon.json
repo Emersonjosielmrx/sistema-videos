@@ -67,19 +67,21 @@
    "email": "emersonjosiel2033@gmail.com",
    "apelido": "emersonjosiel2033",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-18T14:03",
+   "ultimo_uso": "2026-12-19T22:27",
    "erros_seguidos": 0,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1477,
-    "erros": 341,
-    "seg_total": 58625.7
+    "ok": 1488,
+    "erros": 347,
+    "seg_total": 60678.8
    },
-   "ultimo_erro": "passou de 580s (a VPS já desistiu)",
+   "ultimo_erro": "resposta vazia",
    "voltou_em": "2026-11-30T07:11",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "confirmar_volta": true,
+   "espera_min": 14,
+   "sem_cota_ate": "2026-12-19T22:37",
    "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
@@ -526,9 +528,9 @@
   {
    "email": "en1653964@gmail.com",
    "apelido": "en1653964",
-   "bloqueada": true,
+   "bloqueada": false,
    "ultimo_uso": "2026-12-19T19:45",
-   "erros_seguidos": 3,
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 231,

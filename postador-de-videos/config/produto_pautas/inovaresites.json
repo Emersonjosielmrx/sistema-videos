@@ -139,6 +139,146 @@
    "ideia": "O dono do negócio teme ter trabalho técnico para criar páginas, sendo que a entrega já é a landing page pronta com vídeo demo.",
    "pergunta_cliente": "Eu preciso entender de tecnologia para ter essa landing page funcionando?",
    "criada": "2026-11-03T08:58:14"
+  },
+  {
+   "id": "explicar_na_mao",
+   "tipo": "dor",
+   "ideia": "O dono do negócio se desgasta tentando descrever em texto os detalhes da sua solução quando poderia ter um vídeo de demonstração e landing page pronta para apresentar seu produto.",
+   "pergunta_cliente": "Consigo mostrar meu produto funcionando sem precisar gravar nada por conta própria?",
+   "criada": "2026-12-19T20:58:12"
+  },
+  {
+   "id": "falta_de_tempo_site",
+   "tipo": "objecao",
+   "ideia": "O empreendedor adia a criação do site achando que terá que redigir e estruturar tudo, sem saber que a proposta entrega a landing page pronta com comunicação alinhada.",
+   "pergunta_cliente": "Eu preciso escrever todos os textos da página ou vocês já entregam a comunicação pronta?",
+   "criada": "2026-12-19T20:58:12"
+  },
+  {
+   "id": "papel_do_video",
+   "tipo": "como_funciona",
+   "ideia": "Explicar como o vídeo demo atua junto com a página de vendas pronta para prender a atenção do interessado e transformar a visita em cliente.",
+   "pergunta_cliente": "Como o vídeo de demonstração ajuda a fechar vendas dentro da página?",
+   "criada": "2026-12-19T20:58:12"
+  },
+  {
+   "id": "divulgacao_em_eventos",
+   "tipo": "caso_de_uso",
+   "ideia": "Em feiras ou reuniões presenciais, o empresário direciona os contatos para uma landing page pronta com vídeo demo que reforça a proposta comercial.",
+   "pergunta_cliente": "Posso usar a página e o vídeo para apresentar meu produto em reuniões e eventos?",
+   "criada": "2026-12-19T20:58:12"
+  },
+  {
+   "id": "video_incluso",
+   "tipo": "pergunta_frequente",
+   "ideia": "Tirar a dúvida de quem não sabe se o vídeo demo já faz parte da entrega junto com a landing page pronta e comunicação.",
+   "pergunta_cliente": "O vídeo de demonstração já vem incluso na página de vendas pronta?",
+   "criada": "2026-12-19T20:58:12"
+  },
+  {
+   "id": "confusao_para_clareza",
+   "tipo": "antes_depois",
+   "ideia": "Da frustração de enviar PDFs pesados que ninguém lê para a facilidade de direcionar para uma landing page pronta que vende com vídeo demo.",
+   "pergunta_cliente": "Uma página com vídeo substitui o envio manual de apresentações e propostas?",
+   "criada": "2026-12-19T20:58:12"
+  },
+  {
+   "id": "visitante_nao_engaja",
+   "tipo": "dor",
+   "ideia": "O interessado entra em contato mas desiste no meio do caminho porque a mensagem inicial não tinha a comunicação e a clareza de uma landing page pronta.",
+   "pergunta_cliente": "Por que as pessoas chegam até mim mas desistem antes de entender o que vendo?",
+   "criada": "2026-12-19T20:58:12"
+  },
+  {
+   "id": "produto_complexo",
+   "tipo": "objecao",
+   "ideia": "O empresário acha que seu produto é difícil demais para vender online, ignorando o poder de uma página de vendas pronta com vídeo de demonstração.",
+   "pergunta_cliente": "Mesmo se o meu produto for bem específico o vídeo demo consegue apresentar ele direito?",
+   "criada": "2026-12-19T20:58:12"
+  },
+  {
+   "id": "estrutura_comunicacao",
+   "tipo": "como_funciona",
+   "ideia": "Mostrar como a união de landing page pronta, vídeo demo e comunicação cria a base certa para transformar visita em cliente.",
+   "pergunta_cliente": "O que vem exatamente nesse pacote de landing page pronta e comunicação?",
+   "criada": "2026-12-19T20:58:12"
+  },
+  {
+   "id": "indicacao_parceiros",
+   "tipo": "caso_de_uso",
+   "ideia": "Parceiros indicam o negócio e o novo contato encontra de imediato uma landing page pronta com vídeo demo para entender a oferta sem atritos.",
+   "pergunta_cliente": "A página ajuda quem chega por indicação a entender rápido o que eu faço?",
+   "criada": "2026-12-19T20:58:12"
+  },
+  {
+   "id": "precisa_ter_site_antes",
+   "tipo": "pergunta_frequente",
+   "ideia": "Esclarecer que a contratação já entrega a landing page pronta sem que o cliente precise ter um site prévio estruturado.",
+   "pergunta_cliente": "Preciso já ter um site no ar para contratar a landing page pronta?",
+   "criada": "2026-12-19T20:58:12"
+  },
+  {
+   "id": "amador_para_profissional_b",
+   "tipo": "antes_depois",
+   "ideia": "Deixar para trás mensagens improvisadas e passar a receber pedidos de quem já assistiu ao vídeo demo na landing page pronta.",
+   "pergunta_cliente": "A página de vendas pronta deixa a apresentação do meu negócio mais profissional?",
+   "criada": "2026-12-19T20:58:12"
+  },
+  {
+   "id": "comparacao_por_preco",
+   "tipo": "dor",
+   "ideia": "O negócio sofre com clientes pedindo desconto porque falta uma página de vendas pronta com vídeo de demonstração para apresentar o valor real do produto.",
+   "pergunta_cliente": "Ter uma página de vendas pronta com vídeo ajuda a valorizar o meu produto?",
+   "criada": "2026-12-19T20:58:12"
+  },
+  {
+   "id": "dependencia_de_audio",
+   "tipo": "objecao",
+   "ideia": "O empreendedor acredita que só fechamento por ligação ou áudio funciona, sem testar uma landing page pronta com vídeo demo que vende.",
+   "pergunta_cliente": "Uma landing page com vídeo demo consegue passar a mesma confiança de uma conversa?",
+   "criada": "2026-12-19T20:58:12"
+  },
+  {
+   "id": "funcao_da_comunicacao",
+   "tipo": "como_funciona",
+   "ideia": "Detalhar como a comunicação incluída organiza as informações na página de vendas pronta para guiar o visitante até a decisão de compra.",
+   "pergunta_cliente": "Como é pensada a comunicação da página para transformar a visita em cliente?",
+   "criada": "2026-12-19T20:58:12"
+  },
+  {
+   "id": "campanha_de_reativacao",
+   "tipo": "caso_de_uso",
+   "ideia": "Reativar contatos antigos da base enviando o link de uma nova landing page pronta com vídeo demo para reapresentar o produto.",
+   "pergunta_cliente": "Posso mandar o link da landing page pronta para clientes antigos conhecerem o produto?",
+   "criada": "2026-12-19T20:58:12"
+  },
+  {
+   "id": "o_que_e_video_demo",
+   "tipo": "pergunta_frequente",
+   "ideia": "Explicar de forma objetiva como o vídeo demo funciona na prática para demonstrar as funções do produto na página de vendas pronta.",
+   "pergunta_cliente": "Como funciona esse vídeo de demonstração que vem na página?",
+   "criada": "2026-12-19T20:58:12"
+  },
+  {
+   "id": "duvida_para_decisao",
+   "tipo": "antes_depois",
+   "ideia": "Trocar o público inseguro que faz dezenas de perguntas básicas por contatos decididos que viram a demonstração na landing page pronta.",
+   "pergunta_cliente": "Os clientes vão chegar mais prontos para comprar depois de ver a página?",
+   "criada": "2026-12-19T20:58:12"
+  },
+  {
+   "id": "esforco_sem_fechamento",
+   "tipo": "dor",
+   "ideia": "O empreendedor gasta energia apresentando a empresa individualmente todos os dias em vez de usar uma landing page pronta que vende.",
+   "pergunta_cliente": "Como faço para parar de perder tempo explicando a mesma coisa para cada contato?",
+   "criada": "2026-12-19T20:58:12"
+  },
+  {
+   "id": "foco_em_vendas",
+   "tipo": "como_funciona",
+   "ideia": "Explicar por que a página de vendas pronta é pensada estrategicamente para transformar visita em cliente através da comunicação e do vídeo demo.",
+   "pergunta_cliente": "O que faz a página de vendas pronta ser diferente de um site comum institucional?",
+   "criada": "2026-12-19T20:58:12"
   }
  ]
 }

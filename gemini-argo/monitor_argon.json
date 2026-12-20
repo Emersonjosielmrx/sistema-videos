@@ -1,13 +1,13 @@
 {
   "funcionando": false,
-  "previsao_avisada": "2026-12-19T19:11",
-  "teste_falhou_em": "2026-12-19T19:44:57.422746",
+  "previsao_avisada": null,
+  "teste_falhou_em": null,
   "leitura": {
-    "em": "2026-12-19T19:54:56",
+    "em": "2026-12-19T23:54:56",
     "contas": 29,
-    "prontas": 1,
+    "prontas": 0,
     "voltas": [],
     "exata": false,
-    "cookies_mortos": 28
+    "cookies_mortos": 29
   }
 }

@@ -889,6 +889,9 @@ def etapa_preparar_editor(t, k):
     pv._ff(["-f", "concat", "-safe", "0", "-i", str(txt), "-ar", "48000", "-ac", "2", "-c:a", "libmp3lame", "-q:a", "2",
             str(pub / "narracao.mp3")])
     shutil.copy2(random.choice([x for x in pv.TRILHAS if Path(x).exists()]), pub / "trilha.mp3")
+    for fx in (REMOTION / "public").glob("fx_*.mp3"):
+        if not (pub / fx.name).exists():
+            shutil.copy2(fx, pub / fx.name)
     for i, arq in enumerate(t.e["imgs"]):
         Image.open(arq).convert("RGB").resize((pv.W, pv.H)).save(pub / f"img_{i + 1}.jpg", quality=92)
     if cfg().get("vivo", True):  # 28/10: profundidade, camadas, recorte e fundo limpo (do historias-em-frames)

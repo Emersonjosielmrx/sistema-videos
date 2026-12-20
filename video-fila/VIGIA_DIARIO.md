@@ -1676,3 +1676,14 @@ STATUS: OK
 ## 20261219_1915 � recap longo: 19 de 19 GPUs sem conta (sem conta livre/verificada); contas verificadas: 0 de 90
 - Motivo / O que achei: anime_health_monitor.log relata "recap longo: 19 de 19 GPUs sem conta (sem conta livre/verificada); contas verificadas: 0 de 90" e worker PC2 sem resposta. | Causa prov�vel: Limite de cota di�ria / controle de contas verificadas e PC2 offline/inativo. | CONSERTO PROPOSTO: Nenhum necess�rio no c�digo principal; verificar disponibilidade e cota das contas e religar o PC2 se necess�rio. | Estado: NADA A FAZER
 
+## 20261219_2055 — Verificação de Shorts e parceiro de anime: producao e PC2 ativos, Bilionário Noturno com perfil deslogado.
+- Motivo / O que achei (trecho de log): parceiro_postar.log indica Bilionário Noturno: não subiu sem-obra-60531c_cap1_20261113 (morto: perfil do navegador não está logado (rode --logar)) e nime_health_monitor.log confirma que o PC2 voltou a responder recentemente.
+- Causa provável: Perfil de navegador do canal Bilionário Noturno precisa de novo login pelo dono, mas a produção geral de anime e PC2 estão operando normalmente.
+- CONSERTO PROPOSTO: nenhum (modo somente aviso; canal requer ação manual do dono para --logar).
+- Estado: PRECISA REVISÃO
+
+## 20261219_2355 — parceiro-render: anime_auto.py em execução contínua com escaneamento ativo de shorts
+- Motivo / O que achei (workspace/anime/_parceiro_20261219.log): O log do parceiro registrou a conclusão bem-sucedida do short `VWMQYs3Ns40` às 21:15, e em seguida continuou rodando normalmente com os ciclos de discover/busca de candidatos (últimas linhas às 21:16 verificando canais e constatando que não há shorts disponíveis no momento). Não há travamento real do processo; as pausas momentâneas ocorrem por indisponibilidade de novos vídeos ou bloqueio temporário do yt-dlp (tratado automaticamente com rotação e pausa).
+- Causa provável: Ciclo normal de busca e processamento de shorts, intercalado com intervalos de espera por novos candidatos e rate limit do YouTube.
+- CONSERTO PROPOSTO: Nenhum (o pipeline está rodando ativamente e processando normalmente).
+- Estado: NADA A FAZER

@@ -88,8 +88,7 @@ Pacotes instalados: remotion, @remotion/transitions, @remotion/shapes, @remotion
   `<RaioImpacto em={quadro} estilo="raio" cor="#ffc83d" />` (raio + flash na tela inteira, some em 12 frames).
   Regra: no máximo 1 rasgo a cada 3 transições (o resto com Mergulho/Flash/corte seco); raio para choque, fogo para
   revelação/poder, glitch para erro/mistério.
-- Barra de progresso fina no topo; legenda KARAOKÊ grande embaixo (palavra falada acesa na cor da marca), na faixa
-  y 1280–1580; contorno/sombra para ler sobre qualquer fundo.
+- Barra de progresso fina no topo; legenda KARAOKÊ grande embaixo na faixa y 1280–1580 (sem tags, títulos ou cards concorrentes na mesma faixa vertical, evitando sobreposição e poluição visual).
 - Cartão final: marca grande, o que o produto faz, botão de ação, @conta. Animado. O texto do botão diz a MESMA
   ação que a fala do cartão final (`cenas[último].fala`): se a voz diz "chame no direct", o botão diz "CHAME NO
   DIRECT" — nunca uma ação diferente ("link no perfil") da que está sendo falada.
