@@ -25,19 +25,20 @@
    "email": "emersonjosiel2030@gmail.com",
    "apelido": "emersonjosiel2030",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-20T08:03",
+   "ultimo_uso": "2026-12-20T09:04",
    "erros_seguidos": 0,
    "volta_exata": true,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 2833,
-    "erros": 516,
-    "seg_total": 106701.0
+    "ok": 2842,
+    "erros": 519,
+    "seg_total": 108752.3
    },
    "voltou_em": "2026-12-13T04:21",
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true
+   "confirmar_volta": true,
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "comoseriasecomia@gmail.com",
@@ -366,20 +367,19 @@
    "email": "fabricadeautomacoes0@gmail.com",
    "apelido": "fabricadeautomacoes0",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-16T19:57",
+   "ultimo_uso": "2026-12-20T11:57",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 436,
-    "erros": 216,
-    "seg_total": 13584.7
+    "ok": 445,
+    "erros": 223,
+    "seg_total": 16085.8
    },
-   "volta_exata": true,
+   "volta_exata": false,
    "voltou_em": "2026-12-07T13:03",
    "ultimo_erro": "passou de 580s (a VPS já desistiu): corto para não gastar cota",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true,
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "confirmar_volta": true
   },
   {
    "email": "inovarecap@gmail.com",
@@ -568,12 +568,12 @@
    "email": "entrevistacomia@gmail.com",
    "apelido": "entrevistacomia",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-19T10:02",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-12-20T10:11",
+   "erros_seguidos": 2,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 30,
-    "erros": 159,
+    "erros": 160,
     "seg_total": 1313.3
    },
    "ultimo_erro": "entrevistacomia: ressincronização pelo cofre falhou (conta deslogada?)",

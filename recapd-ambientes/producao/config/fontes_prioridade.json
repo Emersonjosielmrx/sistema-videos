@@ -2,18 +2,6 @@
  "_leia": "09/11 dona: 'prioridade aos vídeos que dão mais visualizações, independente do canal' + autorização dos canais novos (8 escolhidos pela dona 09/11 21h30 (lista colada), pesquisa de 09/11, conferida na página). O alimentador (cliente.py alimentar) pega DESTA lista primeiro, do mais visto pro menos, 1 por vez; vídeo já feito/enviado é pulado; lista vazia = só o canal normal. FONTES_PRIORIDADE=0 desliga. tipo: anime | manhwa.",
  "videos": [
   {
-   "id": "kMn0BX2D4CE",
-   "canal": "Mamoru Manhwa",
-   "views": 988172,
-   "min": 150,
-   "titulo": "Genius Regressed As a 15y/o TRASH Son of The King And Shocked Everyone! - Manhwa Recap",
-   "tipo": "manhwa",
-   "canal_destino": "novo_codigo_inteligente_n7j",
-   "tema": "renasce_rico_forte",
-   "garimpado": "2026-12-20",
-   "parecido": true
-  },
-  {
    "id": "rv8TwveU7Vo",
    "canal": "Zero Chill Manhwa and 2 more",
    "views": 176195,
@@ -1029,6 +1017,18 @@
    "min": 62,
    "titulo": "Ordinary Boy Reincarnated With CHEAT Skill to Copy Overpowered Spells | Anime Recap",
    "garimpado": "2026-12-09"
+  },
+  {
+   "id": "kMn0BX2D4CE",
+   "canal": "Mamoru Manhwa",
+   "views": 988172,
+   "min": 150,
+   "titulo": "Genius Regressed As a 15y/o TRASH Son of The King And Shocked Everyone! - Manhwa Recap",
+   "tipo": "manhwa",
+   "canal_destino": "novo_codigo_inteligente_n7j",
+   "tema": "renasce_rico_forte",
+   "garimpado": "2026-12-20",
+   "parecido": true
   },
   {
    "id": "aP1ef7wJYmU",

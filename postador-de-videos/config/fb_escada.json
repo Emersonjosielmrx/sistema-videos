@@ -570,8 +570,8 @@
   ]
  },
  "fatos_curiosidades": {
-  "degrau": 2,
-  "mudou_em": "2026-12-17T08:30:59",
+  "degrau": 3,
+  "mudou_em": "2026-12-20T08:30:55",
   "historico": [
    {
     "quando": "2026-12-14T08:31:09",
@@ -580,6 +580,11 @@
    },
    {
     "quando": "2026-12-17T08:30:59",
+    "delta": 1,
+    "motivo": "encheu o teto, sem bloqueio"
+   },
+   {
+    "quando": "2026-12-20T08:30:55",
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
