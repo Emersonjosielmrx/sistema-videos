@@ -12087,15 +12087,22 @@
    "config": "2",
    "quando": "19/12 21:15",
    "nicho": "imobiliario"
+  },
+  "julius:kokoro:r1.25": {
+   "video": "D:\\hipercool-materiais\\animes recap\\shorts\\sem-obra-49e6f2_cap1_20261220\\video.mp4",
+   "txt": "D:\\hipercool-materiais\\videos_voz_clonada\\julius\\v2_r1_kokoro_config1_20-12_1908_sem-obra-49e6f2_cap1_20261220.txt",
+   "postagem": "D:\\hipercool-materiais\\animes recap\\shorts\\sem-obra-49e6f2_cap1_20261220",
+   "config": "1",
+   "quando": "20/12 19:08",
+   "nicho": "financas"
   }
  },
  "falhas": {
   "ijax:kokoro:r1": 1,
   "guugou:francisca:r1": 1,
-  "naruto:francisca:r1": 1,
-  "julius:kokoro:r1": 2
+  "naruto:francisca:r1": 1
  },
- "proxima_config": "1",
+ "proxima_config": "2",
  "falhas_em": {
   "thomas_shelby_peaky_blinders:kokoro:r1": "2026-11-02T19:30:51",
   "thomas_shelby_peaky_blinders:francisca:r1": "2026-10-22T05:36:33",

@@ -4736,3 +4736,87 @@ Não mexido: `assets\overlays\elemental`, `mascote_mov`, `memes_img`, `_download
   - super_slow_ia_20261128_035008_intro.mp4
   - super_slow_ia_20261128_035008_prop.mp4
   - super_slow_ia_20261128_035008_punch.mp4
+
+## 2026-12-20 17:10 — 411 MB movidos
+
+- **D:\veo\beta\pos_producao\tmp\_montar_final** -> `manhwa-drive:veo_backups/render_tmp` (411 MB) — 80 arquivos:
+  - alienigenas_20261219_085610_final.mp4
+  - alienigenas_20261219_085610_imp.mp4
+  - alienigenas_20261219_085610_intro.mp4
+  - alienigenas_20261219_085610_prop.mp4
+  - alienigenas_20261219_085610_punch.mp4
+  - cassetadas_ia_20261129_203811_final.mp4
+  - cassetadas_ia_20261129_203811_imp.mp4
+  - cassetadas_ia_20261129_203811_intro.mp4
+  - cassetadas_ia_20261129_203811_prop.mp4
+  - cassetadas_ia_20261129_203811_punch.mp4
+  - cassetadas_ia_20261219_134423_final.mp4
+  - cassetadas_ia_20261219_134423_imp.mp4
+  - cassetadas_ia_20261219_134423_intro.mp4
+  - cassetadas_ia_20261219_134423_prop.mp4
+  - cassetadas_ia_20261219_134423_punch.mp4
+  - corpo_humano_20261219_082009_final.mp4
+  - corpo_humano_20261219_082009_imp.mp4
+  - corpo_humano_20261219_082009_intro.mp4
+  - corpo_humano_20261219_082009_prop.mp4
+  - corpo_humano_20261219_082009_punch.mp4
+  - corpo_humano_20261219_135508_final.mp4
+  - corpo_humano_20261219_135508_imp.mp4
+  - corpo_humano_20261219_135508_intro.mp4
+  - corpo_humano_20261219_135508_prop.mp4
+  - corpo_humano_20261219_135508_punch.mp4
+  - corpo_humano_20261220_044610_final.mp4
+  - corpo_humano_20261220_044610_imp.mp4
+  - corpo_humano_20261220_044610_intro.mp4
+  - corpo_humano_20261220_044610_prop.mp4
+  - corpo_humano_20261220_044610_punch.mp4
+  - danca_e_musica__20261130_021850_final.mp4
+  - danca_e_musica__20261130_021850_imp.mp4
+  - danca_e_musica__20261130_021850_intro.mp4
+  - danca_e_musica__20261130_021850_prop.mp4
+  - danca_e_musica__20261130_021850_punch.mp4
+  - e_se..._20261130_023612_final.mp4
+  - e_se..._20261130_023612_imp.mp4
+  - e_se..._20261130_023612_intro.mp4
+  - e_se..._20261130_023612_prop.mp4
+  - e_se..._20261130_023612_punch.mp4
+  - e_se..._20261130_025611_final.mp4
+  - e_se..._20261130_025611_imp.mp4
+  - e_se..._20261130_025611_intro.mp4
+  - e_se..._20261130_025611_prop.mp4
+  - e_se..._20261130_025611_punch.mp4
+  - fatos_bizarros_20261129_135706_final.mp4
+  - fatos_bizarros_20261129_135706_imp.mp4
+  - fatos_bizarros_20261129_135706_intro.mp4
+  - fatos_bizarros_20261129_135706_prop.mp4
+  - fatos_bizarros_20261129_135706_punch.mp4
+  - mitos_vs_verdad_20261129_200718_final.mp4
+  - mitos_vs_verdad_20261129_200718_imp.mp4
+  - mitos_vs_verdad_20261129_200718_intro.mp4
+  - mitos_vs_verdad_20261129_200718_prop.mp4
+  - mitos_vs_verdad_20261129_200718_punch.mp4
+  - noticias_de_ia_20261129_143208_final.mp4
+  - noticias_de_ia_20261129_143208_imp.mp4
+  - noticias_de_ia_20261129_143208_intro.mp4
+  - noticias_de_ia_20261129_143208_prop.mp4
+  - noticias_de_ia_20261129_143208_punch.mp4
+  - recenas_ia_20261129_110801_final.mp4
+  - recenas_ia_20261129_110801_imp.mp4
+  - recenas_ia_20261129_110801_intro.mp4
+  - recenas_ia_20261129_110801_prop.mp4
+  - recenas_ia_20261129_110801_punch.mp4
+  - recenas_ia_20261129_114441_final.mp4
+  - recenas_ia_20261129_114441_imp.mp4
+  - recenas_ia_20261129_114441_intro.mp4
+  - recenas_ia_20261129_114441_prop.mp4
+  - recenas_ia_20261129_114441_punch.mp4
+  - robos_desastrad_20261129_125936_final.mp4
+  - robos_desastrad_20261129_125936_imp.mp4
+  - robos_desastrad_20261129_125936_intro.mp4
+  - robos_desastrad_20261129_125936_prop.mp4
+  - robos_desastrad_20261129_125936_punch.mp4
+  - super_slow_ia_20261129_072643_final.mp4
+  - super_slow_ia_20261129_072643_imp.mp4
+  - super_slow_ia_20261129_072643_intro.mp4
+  - super_slow_ia_20261129_072643_prop.mp4
+  - super_slow_ia_20261129_072643_punch.mp4

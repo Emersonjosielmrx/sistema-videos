@@ -1725,3 +1725,16 @@ STATUS: OK
 - Causa provável: Esgotamento temporário das cotas das contas livres/verificadas disponíveis nas plataformas de geração para o lote atual de recaps longos, juntamente com indisponibilidade momentânea das contas verificadas (0 de 90).
 - CONSERTO PROPOSTO: Nenhum necessário no código principal (Modo Só Aviso); aguardar a renovação natural das cotas diárias e verificação das contas pelo sistema.
 - Estado: NADA A FAZER
+## 20261220_1855 — Monitor de anime relata que PC2 não está respondendo
+- Motivo / O que achei: O log `anime_health_monitor.log` indica repetidamente que o worker do PC2 não responde (ex: `worker PC2 NAO responde em [('100.125.7.77', 8772), ('192.168.18.7', 8771)] — cheque se o PC2 esta ligado e o daemon rodando`). Isso faz com que a produção de shorts/recaps fique parada ou o monitor reporte o alerta.
+- Causa provável: O segundo computador (PC2) pode estar desligado ou com o daemon/serviço inativo.
+- CONSERTO PROPOSTO: Verificar e iniciar o daemon do worker no PC2, ou garantir que a máquina esteja ligada e conectada na rede Tailscale.
+- Estado: PRECISA REVISÃO
+## 20261220_1935 — Bilionário Noturno: timeout no YouTube Studio
+- Motivo / O que achei (`parceiro_postar.log`): `[2026-12-20 19:16:52] Bilionário Noturno: não subiu sem-obra-49e6f2_cap1_20261220 (erro: Error: Page.goto: net::ERR_TIMED_OUT at https://studio.youtube.com/channel/UC5a8hc96KXJ62xak5vGYosQ/videos/upload?d=ud&hl=pt-BR)`
+- Causa provável: Lentidão momentânea de rede ou instabilidade no carregamento da página de upload do YouTube Studio via Playwright.
+- CONSERTO PROPOSTO: Nenhum (problema transitório de rede/YouTube Studio, conforme histórico de casos parecidos).
+- Estado: NADA A FAZER
+
+## 20261220_1955 — recap longo: 19 de 19 GPUs sem conta (sem conta livre/verificada); contas verificadas: 0 de 90
+- Motivo / O que achei: anime_health_monitor.log relata recap longo sem contas livres/verificadas disponíveis (0 de 90). | Causa provável: Esgotamento temporário das cotas das contas nas plataformas de geração para o lote atual de recaps longos. | CONSERTO PROPOSTO: Nenhum (Modo Só Aviso — aguardar a renovação natural das cotas e liberação das contas). | Estado: NADA A FAZER

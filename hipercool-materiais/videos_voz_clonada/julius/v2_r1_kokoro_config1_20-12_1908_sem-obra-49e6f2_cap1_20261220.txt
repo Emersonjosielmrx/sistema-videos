@@ -1,0 +1,9 @@
+Narrador (voz clonada): julius
+Voz base: Kokoro
+Config 1 (produção): curva de locutor por frase — index_rate 0,30-0,85 (~0,38 nas normais), protect 0,22-0,41, volume_envelope 0,6-0,9
+Canal: novo_bilionarionoturno  |  título: Quanto CUSTA manter uma EMPRESA gigante de TELEVISÃO com muito DINHEIRO?
+Vídeo: D:\hipercool-materiais\animes recap\shorts\sem-obra-49e6f2_cap1_20261220\video.mp4
+
+frase 0: kokoro x1.33 | clima normal | tom +2 | index 0.53 | protect 0.28 | vol 0.78 | Alguém fala em comprar o SBT, mas o Silvio nunca venderia essa emissora por nada.
+frase 1: kokoro x0.95 | clima tensao | tom -1 | index 0.63 | protect 0.22 | vol 0.82 | E o pior é que a brincadeira custa cinco bilhões de reais, isso é muito dinheiro!
+frase 2: francisca +4% | clima engracado | tom -1 | index 0.37 | protect 0.36 | vol 0.78 | O cara tem só o Paraná, e ainda acha que comprou o sul inteiro, querendo saber quanto cust

@@ -1,4 +1,4 @@
-# Vigilância 24 h — 2026-12-20T15:51:00
+# Vigilância 24 h — 2026-12-20T19:50:58
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
@@ -8,25 +8,25 @@
 - tarefa GloboSolar_Reel terminou com erro 267014
 - facebook: mesmo erro 6x em 6 h
 - facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 390 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 305 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 388 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 263 h (limite 30 h)
+- Carrossel Advance Solar: sem sucesso há 394 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 309 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 392 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 267 h (limite 30 h)
 - Longos no YouTube: sem sucesso há 9999 h (limite 36 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - celulares: 5 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 20 06:10)
 - [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 20 06:20)
-- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 20 13:20)
+- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 20 17:20)
 - [ronda] TAREFAS COM ERRO: RecapCentralCasaLiberar (0x1, 18 21:05)
-- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 139 h (limite 30 h)
+- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 143 h (limite 30 h)
 - [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 - [ronda] sti: [sti] !! FORA
 - [ronda] asus: !! servicos falhos: user@113.service
 - [ronda] asus: !! servicos do usuario falhos: filter-chain.service
 
-## Casos abertos (109)
+## Casos abertos (110)
 - [revisar] celulares: guarda com problema: A2_proxy (gemini-4-argon)
 - [revisar] tarefa ClaudeCodeVideo terminou com erro 1 (gemini-4-argon)
 - [revisar] [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 04 01:30) (gemini-4-argon)
@@ -136,6 +136,7 @@
 - [consertar] celulares: 5 celulares fora do adb (-)
 - [consertar] [ronda] asus: !! servicos falhos: user@113.service (-)
 - [consertar] [ronda] asus: !! servicos do usuario falhos: filter-chain.service (-)
+- [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): AbrirLoginBilio_20dez (-)
 
 ## Últimos fechados
 - [dona] Facebook Inovare Manhwa Hindi: 0 Reels hoje — gemini-4-argon / -
