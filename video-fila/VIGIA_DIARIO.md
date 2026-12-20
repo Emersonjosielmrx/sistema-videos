@@ -1687,3 +1687,11 @@ STATUS: OK
 - Causa provável: Ciclo normal de busca e processamento de shorts, intercalado com intervalos de espera por novos candidatos e rate limit do YouTube.
 - CONSERTO PROPOSTO: Nenhum (o pipeline está rodando ativamente e processando normalmente).
 - Estado: NADA A FAZER
+## 20261220_0255 � Bilion�rio Noturno: falha de timeout no YouTube Studio (net::ERR_TIMED_OUT)
+- Causa prov�vel: Oscila��o moment�nea de rede ou lentid�o pontual no carregamento da p�gina de upload do YouTube Studio pelo Playwright durante a postagem do canal.
+- Estado: NADA A FAZER
+## 20261220_0255 � Bilion�rio Noturno: falha de timeout no YouTube Studio (net::ERR_TIMED_OUT)
+- Motivo / O que achei (trecho de log): [2026-12-20 02:46:33] Bilion�rio Noturno: n�o subiu sem-obra-60531c_cap1_20261113 (erro: Error: Page.goto: net::ERR_TIMED_OUT at https://studio.youtube.com/channel/UC5a8hc96KXJ62xak5vGYosQ/videos/upload?d=ud&hl=pt-BR)
+- Causa prov�vel: Oscila��o moment�nea de rede ou lentid�o pontual no carregamento da p�gina de upload do YouTube Studio pelo Playwright durante a postagem do canal.
+- CONSERTO PROPOSTO: Nenhum (falha transiente de rede/timeout do YouTube Studio; o pr�ximo ciclo tentar� postar novamente automaticamente).
+- Estado: NADA A FAZER

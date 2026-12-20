@@ -1,10 +1,4 @@
-import {registerRoot} from "remotion";
-import {MainVideo} from "./videos/globosolarenergiag_20261218_000047/Video";
+import {registerRoot} from 'remotion';
+import {Raiz} from './videos/globosolarenergiag_20261220_000046/Video';
 
-registerRoot({
-  components: {
-    Main: MainVideo,
-  },
-  durationInFrames: 943, // 31.43s * 30fps
-  fps: 30,
-});
+registerRoot(Raiz);

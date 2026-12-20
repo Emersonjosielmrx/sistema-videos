@@ -88,14 +88,15 @@ Pacotes instalados: remotion, @remotion/transitions, @remotion/shapes, @remotion
   `<RaioImpacto em={quadro} estilo="raio" cor="#ffc83d" />` (raio + flash na tela inteira, some em 12 frames).
   Regra: no máximo 1 rasgo a cada 3 transições (o resto com Mergulho/Flash/corte seco); raio para choque, fogo para
   revelação/poder, glitch para erro/mistério.
-- Barra de progresso fina no topo; legenda KARAOKÊ grande embaixo na faixa y 1280–1580 (sem tags, títulos ou cards concorrentes na mesma faixa vertical, evitando sobreposição e poluição visual).
+- Barra de progresso fina no topo; legenda KARAOKÊ grande embaixo (palavra falada acesa na cor da marca), na faixa
+  y 1280–1580; contorno/sombra para ler sobre qualquer fundo.
 - Cartão final: marca grande, o que o produto faz, botão de ação, @conta. Animado. O texto do botão diz a MESMA
   ação que a fala do cartão final (`cenas[último].fala`): se a voz diz "chame no direct", o botão diz "CHAME NO
   DIRECT" — nunca uma ação diferente ("link no perfil") da que está sendo falada.
 - Áudio: `<Audio src={staticFile('narracao.mp3')} />` e trilha com intensidade dinâmica (volume ~0.20 no gancho 0–2 s, ~0.12 durante a fala, subindo para ~0.26 no clímax e descendo com fade out para ~0.10 no cartão final, em vez de ducking fixo).
 
-## Zonas seguras (Reels cobre a borda)
-Nada importante acima de y=150 nem abaixo de y=1580; margens laterais de 60 px. Texto nunca cortado. Proibida a sobreposição simultânea de múltiplos blocos textuais independentes (como cards informativos e subtítulos na mesma área vertical e temporal), garantindo que cada elemento visual ou de texto ocupe um espaço exclusivo sem conflitos.
+## Zonas seguras e legibilidade (Reels cobre a borda)
+Nada importante acima de y=180 nem abaixo de y=1520 (zona segura estrita para evitar sobreposição com barras e botões nativos do Reels); margens laterais mínimas de 80 px. Texto nunca cortado ou colidindo com as laterais. Proibida a sobreposição simultânea de múltiplos blocos textuais independentes (como cards informativos e subtítulos na mesma área vertical e temporal), garantindo que cada elemento visual ou de texto ocupe um espaço exclusivo sem conflitos.
 
 ## Aprendido dos verificadores (26/10 — os defeitos que mais derrubaram a nota; evite JÁ na 1ª versão)
 - GANCHO VISUAL em 0–2 s: proibido aspecto de slide corporativo, ritmo estático ou foto parada com texto sobreposto (nada congelado nos primeiros 2,0 s). Zero caixas de texto, containers, molduras, badges, pílulas, selos, widgets, mockups ou títulos secundários antes de 2,0 s (0% de elementos concorrentes). A cena 1 / gancho DEVE ter push-in contínuo de câmera/container cobrindo toda a composição (scale 1.0 → >= 1.18 nos primeiros 2,0 s) para retenção imediata. O texto da dor DEVE ser o ÚNICO elemento textual de destaque (2 a 4 palavras, fonte >= 72 px com palavra-chave na cor da marca, entrando entre 0,1 s e 0,3 s com impacto <Surgir como="pop|carimbo"> ou <Impacto>), renderizado diretamente sobre a cena sem caixa ou fundo de slide, mantendo drift residual (scale 1.0 → 1.06). O gancho foca 100% na dor com estritamente 3 camadas dinâmicas: (1) fundo com push-in contínuo obrigatório (scale 1.0 → >= 1.15); (2) apresentador animado com <RecorteVivo como="aproximar|saltar"> ou Parallax ativo (deslocamento >= 40 px) em movimento contínuo; e (3) o texto gigante da dor limpo. Telas de celular, cards de produto, badges e elementos da solução só entram após 2,0 s (da Cena 2 em diante).
