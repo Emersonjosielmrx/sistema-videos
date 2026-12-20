@@ -1,31 +1,27 @@
-# Vigilância 24 h — 2026-12-20T03:50:55
+# Vigilância 24 h — 2026-12-20T07:50:55
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (27)
+## Alarmes desta volta (23)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
 - tarefa GloboSolar_Reel terminou com erro 267014
 - tarefa GloboSolar_Carrossel terminou com erro 267014
-- tiktok: 4 posts até 03:50, normal ~9
-- facebook: mesmo erro 6x em 6 h
-- facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 378 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 293 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 376 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 251 h (limite 30 h)
+- tiktok: 7 posts até 07:50, normal ~15
+- Carrossel Advance Solar: sem sucesso há 382 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 297 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 380 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 255 h (limite 30 h)
 - Longos no YouTube: sem sucesso há 9999 h (limite 36 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - celulares: 5 celulares fora do adb
-- [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 19 06:10)
-- [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 19 06:20)
+- [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 20 06:10)
+- [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 20 06:20)
 - [ronda] TAREFAS COM ERRO: GloboSolar_Carrossel (0x41306, 19 23:20)
 - [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 19 21:20)
 - [ronda] TAREFAS COM ERRO: RecapCentralCasaLiberar (0x1, 18 21:05)
-- [ronda] PRODUCAO DE VIDEO: !! ia-midia parado ha 13 h (limite 12 h)
-- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 127 h (limite 30 h)
-- [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
+- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 131 h (limite 30 h)
 - [ronda] sti: [sti] !! FORA
 - [ronda] x200ma: !! servicos do usuario falhos: xdg-desktop-portal-gnome.service xdg-desktop-portal-gtk.service xdg-document-portal.service xdg-permission-store.service
 - [ronda] asus: !! servicos falhos: user@113.service

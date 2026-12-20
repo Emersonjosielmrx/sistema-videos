@@ -25,22 +25,19 @@
    "email": "emersonjosiel2030@gmail.com",
    "apelido": "emersonjosiel2030",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-13T04:21",
+   "ultimo_uso": "2026-12-20T08:03",
    "erros_seguidos": 0,
    "volta_exata": true,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 2825,
-    "erros": 515,
-    "seg_total": 104118.5
+    "ok": 2833,
+    "erros": 516,
+    "seg_total": 106701.0
    },
    "voltou_em": "2026-12-13T04:21",
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true,
-   "espera_min": 14,
-   "sem_cota_ate": "2026-12-14T21:18",
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "confirmar_volta": true
   },
   {
    "email": "comoseriasecomia@gmail.com",
@@ -130,13 +127,13 @@
    "email": "solarmundo195@gmail.com",
    "apelido": "solarmundo195",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-20T00:12",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-20T06:13",
+   "erros_seguidos": 1,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 800,
-    "erros": 142,
+    "erros": 143,
     "seg_total": 26561.1
    },
    "voltou_em": "2026-11-08T22:05",
@@ -151,12 +148,12 @@
    "email": "inovaremanhwabr@gmail.com",
    "apelido": "inovaremanhwabr",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-20T00:23",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-20T06:23",
+   "erros_seguidos": 1,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 1527,
-    "erros": 433,
+    "erros": 434,
     "seg_total": 54366.2
    },
    "ultimo_erro": "inovaremanhwabr: ressincronização pelo cofre falhou (conta deslogada?)",
@@ -169,12 +166,12 @@
    "email": "inovaremanhwaverseing@gmail.com",
    "apelido": "inovaremanhwaverseing",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-20T00:46",
-   "erros_seguidos": 2,
+   "ultimo_uso": "2026-12-20T06:47",
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 2020,
-    "erros": 487,
+    "erros": 488,
     "seg_total": 67533.3
    },
    "volta_exata": true,
@@ -190,12 +187,12 @@
    "email": "aulacomia@gmail.com",
    "apelido": "aulacomia",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-20T00:04",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-20T06:06",
+   "erros_seguidos": 1,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 784,
-    "erros": 329,
+    "erros": 330,
     "seg_total": 28588.3
    },
    "volta_exata": false,
@@ -211,12 +208,12 @@
    "email": "aulasrevolution@gmail.com",
    "apelido": "aulasrevolution",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-20T00:25",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-20T06:26",
+   "erros_seguidos": 1,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 332,
-    "erros": 44,
+    "erros": 45,
     "seg_total": 12067.3
    },
    "ultimo_erro": "aulasrevolution: ressincronização pelo cofre falhou (conta deslogada?)",
@@ -308,12 +305,12 @@
    "email": "emersonjosiel1995@gmail.com",
    "apelido": "emersonjosiel1995",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-20T00:06",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-20T06:07",
+   "erros_seguidos": 1,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 477,
-    "erros": 254,
+    "erros": 255,
     "seg_total": 15323.8
    },
    "volta_exata": false,
@@ -489,19 +486,22 @@
    "email": "gameoftroneskingsroadbrasil@gmail.com",
    "apelido": "gameoftroneskingsroadbrasil",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-20T04:01",
+   "ultimo_uso": "2026-12-20T05:41",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 391,
-    "erros": 145,
-    "seg_total": 17109.5
+    "ok": 410,
+    "erros": 154,
+    "seg_total": 19721.2
    },
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "volta_exata": true,
    "voltou_em": "2026-11-30T21:13",
-   "confirmar_volta": true
+   "confirmar_volta": true,
+   "espera_min": 14,
+   "sem_cota_ate": "2026-12-20T06:29",
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "vendeafiliados3@gmail.com",

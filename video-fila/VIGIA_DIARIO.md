@@ -1695,3 +1695,9 @@ STATUS: OK
 - Causa prov�vel: Oscila��o moment�nea de rede ou lentid�o pontual no carregamento da p�gina de upload do YouTube Studio pelo Playwright durante a postagem do canal.
 - CONSERTO PROPOSTO: Nenhum (falha transiente de rede/timeout do YouTube Studio; o pr�ximo ciclo tentar� postar novamente automaticamente).
 - Estado: NADA A FAZER
+
+## 20261220_0755 — Recap longo com 18 de 19 GPUs sem conta verificada e contas verificadas 1 de 90
+- Motivo / O que achei: anime_health_monitor relata recap longo com 18 de 19 GPUs sem conta verificada e contas verificadas 1 de 90, enquanto filas de shorts operam normalmente.
+- Causa provável: Limite de cota diária do YouTube/serviço e controle de contas verificadas.
+- CONSERTO PROPOSTO: Nenhum necessário no código; aguardar renovação de cota e verificação de contas.
+- Estado: NADA A FAZER

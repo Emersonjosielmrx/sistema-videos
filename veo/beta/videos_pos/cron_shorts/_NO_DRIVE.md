@@ -671,3 +671,4 @@ Trazer de volta: `D:\tools\rclone.exe copyto "<no Drive>" "<esta pasta>\<arquivo
 | 2026-12-19 18:35 | motivacao_ia_20261218_023932.mp4 | 7.9 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/motivacao_ia_20261218_023932.mp4` |
 | 2026-12-19 18:35 | stand-up_ia_20261217_203453.mp4 | 9.1 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/stand-up_ia_20261217_203453.mp4` |
 | 2026-12-19 18:35 | stand-up_ia_20261218_131449.mp4 | 6.7 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/stand-up_ia_20261218_131449.mp4` |
+| 2026-12-20 05:10 | cassetadas_ia_20261219_022549.mp4 | 9.6 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/cassetadas_ia_20261219_022549.mp4` |

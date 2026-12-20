@@ -1,24 +1,24 @@
-# 🩺 Médico da recuperação — 19/12 07:10
+# 🩺 Médico da recuperação — 20/12 07:10
 
 Leitura principal (dona 25/11): **ontem x anteontem** — 🟢 subiu 10%+, 🔴 caiu 10%+, ⚪ igual. O % da média de antes do ban fica só de referência.
 
 | Canal | Anteontem | Ontem | Ontem x anteontem | Últimos 3 dias | % da média pré-ban | Situação | Nobre 7 d | Decisão |
 |---|---:|---:|---:|---|---:|---|---:|---|
-| Clínica Lucrativa IA | 356 | 1.056 | +197% 🟢 | 49 / 356 / 1.056 | 106% | ✅ recuperado | 16/16 | observar |
-| Imóvel em Foco | 8 | 14 | +75% 🟢 | 12 / 8 / 14 | 1% | 🔴 restrito | 3/3 | observar |
-| Comédia Noturna | 9 | 14 | +56% 🟢 | 1 / 9 / 14 | 0% | 🔴 restrito | 0/0 | observar |
-| Lei e Lucro | 237 | 306 | +29% 🟢 | 267 / 237 / 306 | 78% | ✅ recuperado | 11/39 | observar |
-| CenaReact | 10 | 12 | +20% 🟢 | 22 / 10 / 12 | 0% | 🔴 restrito | 16/16 | observar |
-| Curiosidades Noturnas | 5 | 6 | +20% 🟢 | 7 / 5 / 6 | 1% | 🔴 restrito | 16/16 | observar |
-| Fio da Meada | 9 | 10 | +11% 🟢 | 5 / 9 / 10 | 0% | 🔴 restrito | 16/16 | observar |
-| HistoriasEmFrames | 10 | 10 | +0% ⚪ | 9 / 10 / 10 | 0% | 🔴 restrito | 16/16 | observar |
-| Assist-IA Investimentos | 4 | 4 | +0% ⚪ | 13 / 4 / 4 | 0% | 🔴 restrito | 16/16 | observar |
-| Mistérios Noturnos | 63 | 50 | -21% 🔴 | 2.922 / 63 / 50 | 1% | 🔴 restrito | 13/69 | observar |
-| Vendas que Escalam | 209 | 119 | -43% 🔴 | 133 / 209 / 119 | 33% | 🟡 parcial | 16/16 | observar |
-| Filme Noturno | 21 | 10 | -52% 🔴 | 28 / 21 / 10 | 1% | 🔴 restrito | 16/16 | observar |
-| inovare manhwa br | 15.703 | 3.686 | -77% 🔴 | 11.958 / 15.703 / 3.686 | 56% | 🟡 parcial | 8/59 | observar |
+| Vendas que Escalam | 119 | 580 | +387% 🟢 | 209 / 119 / 580 | 160% | ✅ recuperado | 16/16 | observar |
+| Assist-IA Investimentos | 4 | 10 | +150% 🟢 | 4 / 4 / 10 | 1% | 🔴 restrito | 16/16 | observar |
+| inovare manhwa br | 3.686 | 7.741 | +110% 🟢 | 15.703 / 3.686 / 7.741 | 118% | ✅ recuperado | 8/59 | observar |
+| CenaReact | 12 | 24 | +100% 🟢 | 10 / 12 / 24 | 0% | 🔴 restrito | 16/16 | observar |
+| HistoriasEmFrames | 10 | 15 | +50% 🟢 | 10 / 10 / 15 | 0% | 🔴 restrito | 16/16 | observar |
+| Curiosidades Noturnas | 6 | 7 | +17% 🟢 | 5 / 6 / 7 | 1% | 🔴 restrito | 16/16 | observar |
+| Fio da Meada | 10 | 11 | +10% 🟢 | 9 / 10 / 11 | 0% | 🔴 restrito | 16/16 | observar |
+| Filme Noturno | 10 | 10 | +0% ⚪ | 21 / 10 / 10 | 1% | 🔴 restrito | 16/16 | observar |
+| Lei e Lucro | 306 | 264 | -14% 🔴 | 237 / 306 / 264 | 67% | 🟡 parcial | 12/34 | observar |
+| Mistérios Noturnos | 50 | 34 | -32% 🔴 | 63 / 50 / 34 | 1% | 🔴 restrito | 12/69 | observar |
+| Clínica Lucrativa IA | 1.056 | 269 | -75% 🔴 | 356 / 1.056 / 269 | 27% | 🔴 restrito | 16/16 | observar |
+| Comédia Noturna | 14 | 2 | -86% 🔴 | 9 / 14 / 2 | 0% | 🔴 restrito | 0/0 | observar |
+| Imóvel em Foco | 14 | 0 | -100% 🔴 | 8 / 14 / 0 | 0% | 🔴 restrito | 4/4 | observar |
 
-**Resumo:** 7 subiram, 4 caíram, 2 iguais (ontem x anteontem).
+**Resumo:** 7 subiram, 5 caíram, 1 iguais (ontem x anteontem).
 
 ## Decisões desta rodada
 - nenhuma
