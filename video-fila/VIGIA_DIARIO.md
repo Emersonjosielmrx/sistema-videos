@@ -1720,3 +1720,8 @@ STATUS: OK
 - Causa provável: Lentidão momentânea de rede ou instabilidade no carregamento da página de upload do YouTube Studio via Playwright no canal Bilionário Noturno.
 - CONSERTO PROPOSTO: Nenhum (Modo só aviso / transitório de rede).
 - Estado: NADA A FAZER
+## 20261220_1355 — recap longo: 19 de 19 GPUs sem conta (sem conta livre/verificada); contas verificadas: 0 de 90
+- Motivo / O que achei: anime_health_monitor.log / vigia_geral.log relatam 'recap longo: 19 de 19 GPUs sem conta (sem conta livre/verificada); contas verificadas: 0 de 90'.
+- Causa provável: Esgotamento temporário das cotas das contas livres/verificadas disponíveis nas plataformas de geração para o lote atual de recaps longos, juntamente com indisponibilidade momentânea das contas verificadas (0 de 90).
+- CONSERTO PROPOSTO: Nenhum necessário no código principal (Modo Só Aviso); aguardar a renovação natural das cotas diárias e verificação das contas pelo sistema.
+- Estado: NADA A FAZER

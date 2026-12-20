@@ -1,6 +1,6 @@
 # Aprendizado com os parceiros — PARA IMPLEMENTAR (refeito a cada rodada; não editar à mão)
 
-Atualizado 20/12/2026 10:16. Gerado por D:\video-fila\aprendizado.py.
+Atualizado 20/12/2026 13:36. Gerado por D:\video-fila\aprendizado.py.
 
 OBRIGATÓRIO (dona 01/11): ninguém implanta isto sozinho — o chat que for melhorar vídeo analisa estes itens
 ANTES de editar e marca cada um. Passo a passo: D:\video-fila\aprendizado\LEIA_ANTES_DE_MELHORAR.md
@@ -14,9 +14,42 @@ com backup) ou descartar com motivo. Depois:
 Candidato = o dono não respondeu em 24 h e a nota era >= 7: é sugestão, não ordem. Cuidado com o que já existe
 na produção, com humor/visual que derruba monetização e com marca do parceiro (não copiar marca).
 
-## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (0)
+## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (5)
 
-(nenhum)
+### 1. [visual] Legenda de nome de personagem com tarja preta e borda amarela
+- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
+- como aplicar: Criar template de introdução de personagem com caixa de texto inferior esquerda com fundo preto semi-transparente e texto amarelo em fonte grossa.
+- por que é novo: Uso de estilo de identificação de personagem com fundo escuro e tipografia destacada em amarelo que ainda não utilizamos dessa forma.
+- exemplos: https://www.youtube.com/watch?v=pc7w9kJEczw seg 153.0 (trecho 2bd8e058.mp4)
+- ids: 2bd8e058
+
+### 2. [efeito] Efeito de impacto em velocidade com riscos brancos dinâmicos (speed lines)
+- visto em 1 vídeo(s) · nota máx. 8 · modelos: claude-sonnet
+- como aplicar: Adicionar overlay de speed lines brancas em momentos de virada de cena ou ação rápida para aumentar o dinamismo.
+- por que é novo: Linhas de velocidade agressivas em estilo mangá cobrindo o primeiro plano durante uma ação brusca.
+- exemplos: https://www.youtube.com/watch?v=pc7w9kJEczw seg 765.0 (trecho a6bebedf.mp4)
+- ids: a6bebedf
+
+### 3. [piada] Inserção de mascote/animal inusitado (gato da sorte) mexendo no celular em meio a escombros
+- visto em 1 vídeo(s) · nota máx. 9 · modelos: claude-sonnet
+- como aplicar: Usar nosso mascote em situações non-sequitur e cômicas contrastando com a seriedade da cena principal.
+- por que é novo: Contraste cômico de um Maneki-neko (gato da sorte) relaxado com smartphone no meio de um cenário destruído.
+- exemplos: https://www.youtube.com/watch?v=pc7w9kJEczw seg 1376.9 (trecho eb2213b2.mp3)
+- ids: eb2213b2
+
+### 4. [visual] Corte dinâmico de close-ups de reações faciais extremas e exageradas de anime (choro, tédio, choque, vergonha)
+- visto em 1 vídeo(s) · nota máx. 8 · modelos: claude-sonnet
+- como aplicar: Utilizar sequências de cortes rápidos entre diferentes reações faciais extremas do nosso banco de imagens/mascote para enfatizar momentos de comédia ou drama sem precisar de fala.
+- por que é novo: Foca em transições rápidas de micro-expressões dramáticas sem narração verbal, usando apenas a linguagem corporal e facial do anime.
+- exemplos: https://www.youtube.com/watch?v=EvaDGJrjKkY seg 9.7 (trecho 2c267450.mp4)
+- ids: 2c267450
+
+### 5. [efeito] Transição de conflito mental (fundo cósmico/estelar com dois personagens de costas)
+- visto em 1 vídeo(s) · nota máx. 9 · modelos: gemini
+- como aplicar: Criar um template de fundo cósmico animado para transições onde há mal-entendido ou distanciamento entre os personagens nas histórias.
+- por que é novo: Representação visual clássica de distanciamento psicológico ou DR (discussão de relacionamento) com fundo de galáxia estilizada.
+- exemplos: https://www.youtube.com/watch?v=EvaDGJrjKkY seg 68.1 (trecho 4087dfbc.mp4)
+- ids: 4087dfbc
 
 ## B. Candidatos (sem resposta em 24 h): 483 grupo(s), os 40 mais fortes
 

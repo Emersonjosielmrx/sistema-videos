@@ -1,5 +1,6 @@
 # CLAUDE-CODE-VIDEO — DECISÕES (mais nova em cima)
 
+- 20/12 14:22 [melhorador] ficou: Garantir margens seguras e espaçamento nas legendas e textos — 1ª versão 6.58 → 7.75
 - 20/12 03:42 [melhorador] APLICADO: Garantir margens seguras e espaçamento nas legendas e textos (remotion/EDITOR.md) — hipótese: Aumentar a margem superior (de 150 para 180) e puxar o limite inferior para cima (de 1580 para 1520) resolve diretamente o defeito recorrente de posicionamento incorreto de legendas e elementos na zona de perigo.; base 1ª versão 6.58; julga em 2 vídeo(s) de anuncio; desfazer: copiar 20261220_034241_EDITOR.md de volta. Modelos: {'analista': 'agy/gemini-3.8-flash-high', 'propositor': 'agy/gemini-3.8-flash-high', 'critico': 'agy/gemini-3.8-flash-high'}
 - 20/12 02:08 [melhorador] DESFEITO — NÃO REPROPOR: evitar_duplicacao_legendas_topo_rodape — 1ª versão caiu 7.5 → 5.62
 - 19/12 23:46 [melhorador] APLICADO: evitar_duplicacao_legendas_topo_rodape (remotion/EDITOR.md) — hipótese: Remove a colisão visual e a redundância de texto na mesma área vertical, resolvendo o defeito de legendas duplicadas ou sobrepostas.; base 1ª versão 7.5; julga em 2 vídeo(s) de anuncio; desfazer: copiar 20261219_234627_EDITOR.md de volta. Modelos: {'analista': 'agy/gemini-3.8-flash-high', 'propositor': 'agy/gemini-3.8-flash-high', 'critico': 'agy/gemini-3.8-flash-high'}

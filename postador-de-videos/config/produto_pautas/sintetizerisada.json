@@ -237,6 +237,69 @@
    "ideia": "Responder sempre as mesmas perguntas sobre tabela de preços e horários disponíveis esgota o profissional; a IA assume isso direto no WhatsApp sem conflito.",
    "pergunta_cliente": "Como automatizar as respostas repetitivas do WhatsApp?",
    "criada": "2026-12-02T13:45:05"
+  },
+  {
+   "id": "parar_procedimento_para_digita",
+   "tipo": "caso_de_uso",
+   "ideia": "O profissional precisa interromper o atendimento na maca para responder quem quer marcar horário, mas a IA agenda sozinha direto no WhatsApp.",
+   "pergunta_cliente": "Consigo atender meus clientes sem parar para mexer no celular?",
+   "criada": "2026-12-20T14:47:02"
+  },
+  {
+   "id": "esquecimento_de_comparecimento",
+   "tipo": "dor",
+   "ideia": "O cliente esquece que tinha horário marcado no dia seguinte e falta, mas a IA confirma sozinha direto no WhatsApp para evitar ausências.",
+   "pergunta_cliente": "Como faço para os clientes não esquecerem o horário marcado?",
+   "criada": "2026-12-20T14:47:02"
+  },
+  {
+   "id": "receio_de_resposta_robotica",
+   "tipo": "objecao",
+   "ideia": "O medo de afastar clientes com respostas travadas é superado por agendamentos automáticos com IA que conduzem o atendimento de forma natural no WhatsApp.",
+   "pergunta_cliente": "O atendimento por inteligência artificial parece natural para quem manda mensagem?",
+   "criada": "2026-12-20T14:47:02"
+  },
+  {
+   "id": "fluxo_completo_passo_a_passo",
+   "tipo": "como_funciona",
+   "ideia": "O cliente envia mensagem querendo atendimento e a IA agenda, confirma e reagenda sozinha direto no WhatsApp, sem conflito e sem duplo agendamento.",
+   "pergunta_cliente": "Qual é o passo a passo desde o 'oi' do cliente até a confirmação na agenda?",
+   "criada": "2026-12-20T14:47:02"
+  },
+  {
+   "id": "horario_de_almoco_sem_parar",
+   "tipo": "caso_de_uso",
+   "ideia": "Durante a pausa do almoço da equipe as mensagens continuam chegando, e a IA agenda sozinha direto no WhatsApp sem deixar ninguém no vácuo.",
+   "pergunta_cliente": "Quem atende as mensagens quando a equipe sai para almoçar?",
+   "criada": "2026-12-20T14:47:02"
+  },
+  {
+   "id": "medo_de_perder_controle",
+   "tipo": "objecao",
+   "ideia": "O receio de perder o controle dos horários cai por terra, pois a IA agenda sem conflito e sem duplo agendamento direto no WhatsApp.",
+   "pergunta_cliente": "Eu ainda consigo ter controle dos meus horários usando automação?",
+   "criada": "2026-12-20T14:47:02"
+  },
+  {
+   "id": "duvida_sobre_instalacao_comple",
+   "tipo": "pergunta_frequente",
+   "ideia": "Empresários se perguntam se precisam trocar de número, mas a IA agenda, confirma e reagenda sozinha direto no WhatsApp do próprio negócio.",
+   "pergunta_cliente": "Preciso trocar o número do WhatsApp da empresa para usar a IA?",
+   "criada": "2026-12-20T14:47:02"
+  },
+  {
+   "id": "como_evitar_buracos_na_grade",
+   "tipo": "como_funciona",
+   "ideia": "A IA confirma atendimentos com antecedência direto no WhatsApp e reagenda sozinha caso o cliente precise alterar, mantendo a grade organizada.",
+   "pergunta_cliente": "Como a inteligência artificial ajuda a manter a grade preenchida?",
+   "criada": "2026-12-20T14:47:02"
+  },
+  {
+   "id": "bloqueio_de_dupla_marcacao",
+   "tipo": "pergunta_frequente",
+   "ideia": "Para quem teme sobreposição de horários, a IA agenda, confirma e reagenda sozinha, sempre sem conflito e sem duplo agendamento.",
+   "pergunta_cliente": "Existe algum risco de o sistema marcar duas pessoas na mesma cadeira?",
+   "criada": "2026-12-20T14:47:02"
   }
  ]
 }
