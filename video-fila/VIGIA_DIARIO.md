@@ -1769,3 +1769,8 @@ STATUS: OK
 - Causa provável: PC2 desligado, inativo ou com gargalo de rede/processamento no worker de transcrição/renderização longa.
 - CONSERTO PROPOSTO: Nenhum necessário no código principal (Modo SÓ AVISO); verificar fisicamente ou via rede se o PC2 está ligado e reiniciar o serviço do worker se necessário.
 - Estado: NADA A FAZER
+## 20261221_1655 — Vigia de anime/parceiro: alerta de worker PC2 inativo e verificação de canais
+- Motivo / O que achei: O anime_health_monitor.log relata constantemente que o worker PC2 não responde (IPs 100.125.7.77 e 192.168.18.7), indicando que os vídeos de anime estão parados por indisponibilidade do PC2. Nos logs de parceiro_postar.log, os canais estão agendados ou com cota cumprida, exceto alguns avisos de timeout ou nada pronto pontual.
+- Causa provável: O segundo computador (PC2) está desligado ou com o daemon parado.
+- CONSERTO PROPOSTO: Nenhum (Modo Sório Aviso - verificar se o PC2 foi ligado ou religar o daemon do worker no PC2 se necessário).
+- Estado: PRECISA REVISÃO

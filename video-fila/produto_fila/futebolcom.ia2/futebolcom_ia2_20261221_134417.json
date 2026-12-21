@@ -1,0 +1,152 @@
+{
+ "conta": "futebolcom.ia2",
+ "produto": "cardapio_digital",
+ "marca": "Cardápio Digital",
+ "titulo": "Açaiteria cheia: cardápio digital com IA no WhatsApp",
+ "legenda": "Na açaiteria cheia, o cliente escolhe os complementos pelas fotos e tira dúvidas com a IA antes de pedir. O pedido chega direto no WhatsApp. Link no perfil. 🍇\n\n👉 Chame no direct • link no perfil\n\n#cardapiodigital #delivery #restaurante #lanchonete #gestaoderestaurante",
+ "roteiro": {
+  "gancho_tela": "Açaiteria cheia, pedido certo",
+  "pergunta_cliente": "Sua açaiteria lota e o WhatsApp não para de apitar?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Na minha açaiteria, quando a fila crescia, eu largava o balcão para responder cliente no WhatsApp.",
+    "visual": "apresentador",
+    "cenario_en": "standing at the clean, tidy counter of a small Brazilian açaí shop, well lit, bright and organized",
+    "prompt_en": "",
+    "real_tema": "acaiteria",
+    "destaques": [
+     "largava o balcão",
+     "responder cliente no WhatsApp"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261217_134712_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "O cliente abre o cardápio digital no celular, vê os complementos em fotos e tira a dúvida com a IA antes de pedir.",
+    "visual": "veo",
+    "prompt_en": "a busy small Brazilian açaí shop, a customer seen from behind holding a phone over a counter with colorful toppings in bowls, warm light, cinematic, no text",
+    "cenario_en": "",
+    "real_tema": "acaiteria",
+    "destaques": [
+     "complementos em fotos"
+    ],
+    "conversa": [
+     {
+      "de": "cliente",
+      "texto": "Qual a diferença de tamanho entre o açaí médio e o grande?"
+     },
+     {
+      "de": "empresa",
+      "texto": "O grande leva mais açaí e comporta mais complementos. Veja a foto de cada copo no cardápio."
+     },
+     {
+      "de": "cliente",
+      "texto": "Entendi! Vou de grande com granola e banana."
+     },
+     {
+      "de": "empresa",
+      "texto": "Perfeito! Seu pedido está pronto para enviar."
+     }
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Agora a fila anda, o cliente chega decidido e o pedido já vem pronto no meu WhatsApp.",
+    "visual": "apresentador",
+    "cenario_en": "standing at the clean, tidy counter of a small Brazilian açaí shop, well lit, bright and organized",
+    "prompt_en": "",
+    "real_tema": "acaiteria",
+    "destaques": [
+     "a fila anda",
+     "pedido já vem pronto"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261217_134712_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261217_134712_1.png"
+   }
+  ],
+  "legenda": "Na açaiteria cheia, o cliente escolhe os complementos pelas fotos e tira dúvidas com a IA antes de pedir. O pedido chega direto no WhatsApp. Link no perfil. 🍇",
+  "titulo": "Açaiteria cheia: cardápio digital com IA no WhatsApp",
+  "modelo_roteiro": "gemini-4-argon",
+  "pauta_id": "pauta_acaiteria_tamanho",
+  "pauta_tipo": "caso_de_uso",
+  "tempo_roteiro_s": 101,
+  "tentativas_roteiro": 3
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "pica_pau",
+ "efeito_transicao": "fogo",
+ "trilha": "calm_chill.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\futebolcom.ia2_20261221_134417\\dono_3.mp4",
+ "duracao_s": 30.63,
+ "trava_final": {
+  "ok": true,
+  "motivos": [],
+  "obs": "versão do editor (nota dos verificadores)"
+ },
+ "formato": "explicativo+veo+editor",
+ "gerado_em": "2026-12-21T15:29:34",
+ "variante": "dono_abre_fecha_veo_meio",
+ "cenas_dono_feitas": [
+  1,
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [
+  2
+ ],
+ "veo_extra_feitos": [],
+ "veo_total": 3,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.34,
+   "fala": "Sua açaiteria lota e o WhatsApp não para de apitar?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.34,
+   "fim": 11.49,
+   "fala": "Na minha açaiteria, quando a fila crescia, eu largava o balcão para responder cliente no WhatsApp.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 11.49,
+   "fim": 20.15,
+   "fala": "O cliente abre o cardápio digital no celular, vê os complementos em fotos e tira a dúvida com a IA antes de pedir.",
+   "tipo": "veo"
+  },
+  {
+   "n": 3,
+   "ini": 20.15,
+   "fim": 26.78,
+   "fala": "Agora a fila anda, o cliente chega decidido e o pedido já vem pronto no meu WhatsApp.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 26.78,
+   "fim": 30.63,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ],
+ "lapidar": {
+  "nota": 9.25,
+  "notas": {
+   "legibilidade": 10.0,
+   "movimento": 10.0,
+   "roteiro_marca": 10.0,
+   "diretor": 7.0
+  },
+  "graves": 1,
+  "reprovar": false,
+  "motivo": ""
+ },
+ "editor": true
+}

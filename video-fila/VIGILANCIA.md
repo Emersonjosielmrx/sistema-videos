@@ -1,34 +1,32 @@
-# Vigilância 24 h — 2026-12-21T15:50:51
+# Vigilância 24 h — 2026-12-21T19:51:04
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (24)
+## Alarmes desta volta (22)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
 - tarefa GloboSolar_Reel terminou com erro 267014
-- tiktok: 13 posts até 15:50, normal ~28
 - facebook: mesmo erro 10x em 6 h
 - facebook: mesmo erro 6x em 6 h
 - facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 414 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 329 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 412 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 287 h (limite 30 h)
+- Carrossel Advance Solar: sem sucesso há 418 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 333 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 416 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 291 h (limite 30 h)
 - Longos no YouTube: sem sucesso há 9999 h (limite 36 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
-- canal imovelemfoco com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - celulares: 5 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 21 06:10)
 - [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 21 06:20)
-- [ronda] TAREFAS COM ERRO: FacebookPaginas (0x1, 21 15:20)
-- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 21 13:20)
-- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 163 h (limite 30 h)
+- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 21 17:20)
+- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 167 h (limite 30 h)
+- [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 - [ronda] sti: [sti] !! FORA
 - [ronda] asus: !! servicos falhos: user@113.service
 - [ronda] asus: !! servicos do usuario falhos: filter-chain.service
 
-## Casos abertos (105)
+## Casos abertos (107)
 - [revisar] celulares: guarda com problema: A2_proxy (gemini-4-argon)
 - [revisar] tarefa ClaudeCodeVideo terminou com erro 1 (gemini-4-argon)
 - [revisar] [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 04 01:30) (gemini-4-argon)
@@ -134,6 +132,8 @@
 - [consertar] [ronda] TAREFAS COM ERRO: MonitorArgon (0x41306, 21 03:14) (-)
 - [consertar] tarefa AdvanceSolar_Carrossel DESLIGADA (-)
 - [consertar] tarefa AdvanceSolar_Reel DESLIGADA (-)
+- [consertar] [ronda] TAREFAS COM ERRO: ComentariosProducao (0x1, 21 16:52) (-)
+- [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): Logar2037 (-)
 
 ## Últimos fechados
 - [falso] Facebook Inovare Manhwa Hindi: 0 Reels hoje — - / -

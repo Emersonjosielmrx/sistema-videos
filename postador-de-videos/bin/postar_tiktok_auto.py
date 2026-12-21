@@ -97,6 +97,13 @@ def post_via_cdp(video_path, port, desc=None):
                            timeout=630, encoding="utf-8", errors="replace")
         out = (r.stdout or "") + (r.stderr or "")
         if "Post confirmed" in out:
+            try:  # 21/12 (ciclo TikTok): grava a medida de banda do tiktok_cdp_poster (so registro)
+                _bl = [x.strip() for x in out.splitlines() if "BANDA baixada" in x]
+                if _bl:
+                    with open(Path(__file__).resolve().parent.parent / "logs" / "tiktok_banda.log", "a", encoding="utf-8") as _f:
+                        _f.write(time.strftime("%d/%m %H:%M:%S") + f" porta {port} " + _bl[-1] + "\n")
+            except Exception:
+                pass
             return True, out
         if "not logged in" in out.lower():
             return False, "not_logged_in"

@@ -3,8 +3,11 @@
 // Uso: import {FotoViva, Parallax, Camera, Entrar, Flutuar, Pulsar, Tremor, Mergulho, Flash, Particulas,
 //        Surgir, Curvas} from '../../lib/efeitos';
 // `dur` = duração da cena em quadros (dentro de um <Sequence>, o quadro 0 é o começo da cena).
+// (02/11) também: TextoQueCabe (tamanho de fonte calculado pra caber) e BorraoMovimento (motion blur de câmera).
 import React from 'react';
 import {AbsoluteFill, Easing, Img, interpolate, random, spring, useCurrentFrame, useVideoConfig} from 'remotion';
+import {fitText} from '@remotion/layout-utils';
+import {CameraMotionBlur} from '@remotion/motion-blur';
 
 const trava = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 
@@ -198,17 +201,55 @@ export const Particulas: React.FC<{qtd?: number; cor?: string; tamanho?: number}
   return (
     <AbsoluteFill style={{pointerEvents: 'none'}}>
       {Array.from({length: qtd}).map((_, i) => {
-        const seed = i * 133.7;
-        const x = (random(seed) * 1080);
-        const yBase = (random(seed + 1) * 1920);
-        const y = (yBase - f * (2 + random(seed + 2) * 3)) % 1920;
-        const curY = y < 0 ? y + 1920 : y;
-        const op = Math.sin((f + seed) * 0.05) * 0.4 + 0.5;
-        return (
-          <div key={i} style={{position: 'absolute', left: x, top: curY, width: tamanho, height: tamanho,
-            borderRadius: '50%', backgroundColor: cor, opacity: op}} />
-        );
+        const x = random(`px${i}`) * 1080;
+        const vel = 1 + random(`pv${i}`) * 2.5;
+        const y = 1920 - ((f * vel + random(`py${i}`) * 1920) % 2100);
+        const t = tamanho * (0.5 + random(`pt${i}`));
+        return <div key={i} style={{position: 'absolute', left: x, top: y, width: t, height: t, borderRadius: '50%',
+          background: cor, opacity: 0.25 + 0.35 * random(`po${i}`)}} />;
       })}
     </AbsoluteFill>
   );
 };
+
+/** (02/11) Texto que CABE: quebra em até `linhas` linhas equilibradas e escolhe o maior tamanho de fonte que cabe
+ *  na `largura` (@remotion/layout-utils fitText), limitado a `max`. Acaba com título estourando a caixa.
+ *  `fonte` tem que ser a MESMA família carregada (loadFont) — senão mede com outra letra. */
+export const TextoQueCabe: React.FC<{texto: string; largura?: number; linhas?: number; max?: number; fonte?: string;
+  peso?: string; altura?: number; style?: React.CSSProperties}> = (
+  {texto, largura = 940, linhas = 2, max = 140, fonte = 'Montserrat', peso = '900', altura = 1.05, style}) => {
+  const palavras = texto.trim().split(/\s+/);
+  let melhor = {tam: 0, partes: [texto]};
+  for (let n = 1; n <= Math.min(linhas, palavras.length); n++) {
+    // divide as palavras em n linhas de tamanho parecido (por número de letras)
+    const alvo = texto.length / n;
+    const partes: string[] = [];
+    let atual = '';
+    for (const w of palavras) {
+      if (atual && (atual + ' ' + w).length > alvo * 1.15 && partes.length < n - 1) {
+        partes.push(atual);
+        atual = w;
+      } else {
+        atual = atual ? atual + ' ' + w : w;
+      }
+    }
+    partes.push(atual);
+    const tam = Math.min(max, ...partes.map((p) => fitText({text: p, withinWidth: largura, fontFamily: fonte,
+      fontWeight: peso}).fontSize));
+    if (tam > melhor.tam * 1.08) melhor = {tam, partes};  // só aceita mais linhas se a letra crescer de verdade
+  }
+  return (
+    <div style={{width: largura, textAlign: 'center', fontFamily: fonte, fontWeight: peso as React.CSSProperties['fontWeight'],
+      fontSize: melhor.tam, lineHeight: altura, whiteSpace: 'nowrap', ...style}}>
+      {melhor.partes.map((p, i) => <div key={i}>{p}</div>)}
+    </div>
+  );
+};
+
+/** (02/11) Motion blur de câmera (@remotion/motion-blur): o movimento rápido (chicote, zoom, entrada) borra como
+ *  numa câmera de verdade. Envolva SÓ o trecho rápido (um <Sequence>), não a cena inteira: o render da parte
+ *  envolvida custa `amostras` vezes mais. */
+export const BorraoMovimento: React.FC<Filhos & {angulo?: number; amostras?: number}> = (
+  {angulo = 180, amostras = 8, children}) => (
+  <CameraMotionBlur shutterAngle={angulo} samples={amostras}>{children}</CameraMotionBlur>
+);

@@ -2580,3 +2580,5 @@
 - 2026-12-21 05:23 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): tarefa AdvanceSolar_Carrossel DESLIGADA EVIDÊNCIA: Get-ScheduledTask AdvanceSolar → [20261221_052117_b259.md](20261221_052117_b259.md)
 - 2026-12-21 08:31 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): facebook: mesmo erro 6x em 6 h EVIDÊNCIA: logs\facebook_20261221.log: upload não  → [20261221_083058_3309.md](20261221_083058_3309.md)
 - 2026-12-21 11:22 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): tarefa AdvanceSolar_Reel DESLIGADA EVIDÊNCIA: Get-ScheduledTask AdvanceSolar_Reel → [20261221_112119_2278.md](20261221_112119_2278.md)
+- 2026-12-21 17:32 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: ComentariosProducao (0x1, 21 16:52) EVIDÊNCIA: Achado p → [20261221_173141_25ec.md](20261221_173141_25ec.md)
+- 2026-12-21 18:31 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): Logar → [20261221_183107_36dd.md](20261221_183107_36dd.md)

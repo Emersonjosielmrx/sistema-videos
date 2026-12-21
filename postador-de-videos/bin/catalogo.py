@@ -364,6 +364,20 @@ def _views_tiktok():
         return {}
 
 
+def _nunca_ok(v, cfg):
+    """21/12 chefe (dona: "por que está sem postar? resolva agora"): TikTok com 0 disponíveis (já postou os 3.689 que
+    saíram em outra rede). Com "nunca_postados_dias": N na rede, vídeo final NUNCA postado em rede nenhuma, com a data
+    da pasta (_AAAAMMDD) de N+ dias atrás, também entra (o YouTube teve a vez dele). 0/ausente = como antes."""
+    n = cfg.get("nunca_postados_dias")
+    if not n or v["postagens"]:
+        return False
+    m = re.search(r"_(20\d{6})(?:\D|$)", v["caminho"])
+    if not m:
+        return False
+    from datetime import datetime as _dt, timedelta as _td
+    return m.group(1) <= (_dt.now() - _td(days=int(n))).strftime("%Y%m%d")
+
+
 def disponiveis(plataforma, cat=None):
     """Videos finais ja postados em outra rede e ainda nao nesta, com a conta de destino; os postados mais recentes primeiro."""
     cat = cat or sincronizar()
@@ -388,7 +402,7 @@ def disponiveis(plataforma, cat=None):
             any(p["plataforma"] == plataforma and p["conta"] == destino for p in v["postagens"])
 
     for v in cat["videos"]:
-        if (v["tipo"] != "final" or not v["postagens"] or not (v["no_pc"] or v["drive"]) or v["bytes"] > cfg.get("bytes_max", 200e6)
+        if (v["tipo"] != "final" or (not v["postagens"] and not _nunca_ok(v, cfg)) or not (v["no_pc"] or v["drive"]) or v["bytes"] > cfg.get("bytes_max", 200e6)
                 or v["nome"].casefold() in bloq or v["caminho"].casefold() in bloq
                 or ja_na_rede(v) or historia(v) in pastas - {None}):
             continue
@@ -406,7 +420,7 @@ def disponiveis(plataforma, cat=None):
             # ("Na fila hoje: nada"). Ultima leitura de logs\tiktok_views; lista vazia/erro = todas as ativas (como antes).
             if plataforma == "tiktok":
                 _vw = _views_tiktok()
-                _boas = [k for k in _ativas if _vw.get(k, 0) >= 50]
+                _boas = [k for k in _ativas if isinstance(_vw.get(k, 0), (int, float)) and _vw.get(k, 0) >= int(cfg.get("redistribuir_min_views", 50))]
                 if _boas:
                     _ativas = _boas
             if _ativas:
@@ -427,7 +441,7 @@ def disponiveis(plataforma, cat=None):
     # primeiro o que esta neste PC, depois o deste PC que ja foi pro Drive, por ultimo o que so o outro PC postou (dono,
     # 16/10); dentro de cada um o mais recente primeiro; empate (ex.: VO3 antigo sem data) em ordem embaralhada fixa para
     # nao sair um tema em sequencia
-    out.sort(key=lambda v: (v["no_pc"], v["caminho"] != v["drive"], max(p["quando"] or "" for p in v["postagens"]),
+    out.sort(key=lambda v: (v["no_pc"], v["caminho"] != v["drive"], max([p["quando"] or "" for p in v["postagens"]] or [""]),
                             hashlib.md5(v["nome"].encode()).hexdigest()), reverse=True)
     return out
 

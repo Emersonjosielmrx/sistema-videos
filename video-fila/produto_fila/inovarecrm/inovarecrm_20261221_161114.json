@@ -1,0 +1,148 @@
+{
+ "conta": "inovarecrm",
+ "produto": "crm_chatwoot",
+ "marca": "Inovare CRM",
+ "titulo": "Sistema de tickets simples e integrado ao atendimento",
+ "legenda": "Sistema de tickets não precisa ser complicado para quem atende no dia a dia.\nCom o CRM Chatwoot IA, atendimento, tickets e histórico ficam reunidos em um só lugar, com apoio de inteligência artificial.\nQuer ver como funciona na prática? Acesse o link no perfil. 👇\n\n👉 Chame no direct • link no perfil",
+ "roteiro": {
+  "gancho_tela": "Sistema de tickets é difícil?",
+  "pergunta_cliente": "Meus atendentes vão achar difícil usar um sistema de tickets?",
+  "blocos": [
+   {
+    "rotulo": "O receio",
+    "fala": "Eu evitava usar sistema de tickets achando que a burocracia ia travar a rotina dos meus atendentes.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "standing in a tidy, well lit modern Brazilian office",
+    "real_tema": "objecao_burocracia_tickets",
+    "destaques": [
+     "evitava usar sistema",
+     "travar a rotina"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261221_161310_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "No CRM Chatwoot IA, o atendimento e os tickets funcionam juntos na mesma tela, sem etapas extras para a equipe.",
+    "visual": "conversa",
+    "prompt_en": "",
+    "cenario_en": "",
+    "real_tema": "helpdesk_integrado_simples",
+    "destaques": [],
+    "conversa": [
+     {
+      "de": "cliente",
+      "texto": "Oi, meu pedido veio com um item trocado. Pode me ajudar?"
+     },
+     {
+      "de": "empresa",
+      "texto": "Claro! Já abri seu ticket aqui na nossa conversa e puxei seu histórico."
+     },
+     {
+      "de": "cliente",
+      "texto": "Preciso preencher algum formulário?"
+     },
+     {
+      "de": "empresa",
+      "texto": "Não precisa. Nossa equipe já está cuidando da troca por aqui mesmo."
+     }
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Hoje minha equipe abre e resolve tickets com leveza, direto no atendimento e sem burocracia.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "sitting at a tidy, well lit wooden desk in a modern Brazilian office",
+    "real_tema": "rotina_leve_sem_burocracia",
+    "destaques": [
+     "abre e resolve",
+     "sem burocracia"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261221_161310_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261221_161310_1.png"
+   }
+  ],
+  "legenda": "Sistema de tickets não precisa ser complicado para quem atende no dia a dia.\nCom o CRM Chatwoot IA, atendimento, tickets e histórico ficam reunidos em um só lugar, com apoio de inteligência artificial.\nQuer ver como funciona na prática? Acesse o link no perfil. 👇",
+  "titulo": "Sistema de tickets simples e integrado ao atendimento",
+  "modelo_roteiro": "gemini-4-argon",
+  "pauta_id": "medo_complexidade_helpdesk",
+  "pauta_tipo": "objecao",
+  "tempo_roteiro_s": 116,
+  "tentativas_roteiro": 1
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "moana",
+ "efeito_transicao": "fogo",
+ "trilha": "calm_chill.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\inovarecrm_20261221_161114\\dono_3.mp4",
+ "duracao_s": 33.91,
+ "trava_final": {
+  "ok": true,
+  "motivos": [],
+  "obs": "versão do editor (nota dos verificadores)"
+ },
+ "formato": "explicativo+veo+editor",
+ "gerado_em": "2026-12-21T16:49:14",
+ "variante": "dono_abre_fecha",
+ "cenas_dono_feitas": [
+  1,
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [],
+ "veo_extra_feitos": [],
+ "veo_total": 2,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.96,
+   "fala": "Meus atendentes vão achar difícil usar um sistema de tickets?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.96,
+   "fim": 12.71,
+   "fala": "Eu evitava usar sistema de tickets achando que a burocracia ia travar a rotina dos meus atendentes.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 12.71,
+   "fim": 22.21,
+   "fala": "No CRM Chatwoot IA, o atendimento e os tickets funcionam juntos na mesma tela, sem etapas extras para a equipe.",
+   "tipo": "conversa"
+  },
+  {
+   "n": 3,
+   "ini": 22.21,
+   "fim": 29.96,
+   "fala": "Hoje minha equipe abre e resolve tickets com leveza, direto no atendimento e sem burocracia.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 29.96,
+   "fim": 33.91,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ],
+ "lapidar": {
+  "nota": 9.0,
+  "notas": {
+   "legibilidade": 10.0,
+   "movimento": 9.0,
+   "roteiro_marca": 10.0,
+   "diretor": 7.0
+  },
+  "graves": 1,
+  "reprovar": false,
+  "motivo": ""
+ },
+ "editor": true
+}

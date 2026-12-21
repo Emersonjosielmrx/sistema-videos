@@ -130,7 +130,9 @@ def _estado(d):
     if d.get("pronto"):
         return "pronto"
     rev = str(d.get("revisao") or "").lower()
-    return "reprovado" if ("reprovado" in rev or "segurado" in rev) else "esperando"
+    # 21/12 (ciclo 106): "descartado (automatico: voz fora do nicho/fonte repetida)" caia em "esperando" e contava
+    # como estoque - Imovel em Foco com 15 na fila e 15 descartados = PC2 "filas cheias" e postador "nada pronto".
+    return "reprovado" if ("reprovado" in rev or "segurado" in rev or "descartado" in rev) else "esperando"
 
 
 FONTES_POSTADAS = WS / "_fontes_postadas.json"  # {idioma: {id do vídeo de origem: canal}} — durável (22/10)

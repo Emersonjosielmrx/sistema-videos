@@ -1,0 +1,15 @@
+Narrador (voz clonada): pedro_bial
+Voz base: Kokoro
+Config 2 (timbre forte, como as amostras aprovadas): index_rate 0,80, protect 0,33, volume_envelope 0,80 em todas as frases
+Canal: novo_imovelemfoco  |  título: ESTAGFLAÇÃO em 2027 vai destruir a COMPRA de IMÓVEL?
+Vídeo: D:\hipercool-materiais\animes recap\shorts\sem-obra-ad47be_cap1_20261221\video.mp4
+
+frase 0: kokoro x1.06 | clima normal | tom +1 | index 0.8 | protect 0.33 | vol 0.8 | Boa noite.
+frase 1: kokoro x0.95 | clima tensao | tom -1 | index 0.8 | protect 0.33 | vol 0.8 | O cenário para 2027 ganha contornos complexos, com a possibilidade real de novos juros alt
+frase 2: kokoro x0.87 | clima terror | tom -2 | index 0.8 | protect 0.33 | vol 0.8 | A economia caminha para a estagflação, combinando um crescimento de apenas um por cento co
+frase 3: piper x0.93 | clima triste | tom -1 | index 0.8 | protect 0.33 | vol 0.8 | As projeções indicam uma piora sensível, empurrando o Produto Interno Bruto para baixo.
+frase 4: piper x0.95 | clima tensao | tom -1 | index 0.8 | protect 0.33 | vol 0.8 | Os analistas apontam que a alta dos preços teima em não convergir para a meta central do B
+frase 5: piper x1.17 | clima engracado | tom +0 | index 0.8 | protect 0.33 | vol 0.8 | E aí fica o questionamento, como lidar com juros que caem pouco diante de uma atividade ec
+frase 6: kokoro x1.16 | clima normal | tom +0 | index 0.8 | protect 0.33 | vol 0.8 | A incerteza se instala, exigindo cautela e reflexão sobre os próximos passos da política m
+frase 7: kokoro x0.91 | clima vilao | tom -8 | index 0.8 | protect 0.33 | vol 0.8 | Se o cenário se deteriorar ainda mais, o retorno a ciclos de aperto monetário deixa de ser
+frase 8: piper x0.97 | clima epico | tom -1 | index 0.8 | protect 0.33 | vol 0.8 | E a vida segue, lembrando que a qualidade do ajuste fiscal definirá se teremos um 2027 est

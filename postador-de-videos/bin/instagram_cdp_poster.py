@@ -132,7 +132,7 @@ def post_reel_cdp(video_path, port, caption):
         for attempt in range(15):
             clicked_new = evaluate(
                 '(() => {'
-                '  let labels = ["New post", "Nova publica\\u00e7\\u00e3o", "Criar", "Create"];'
+                '  let labels = ["New post", "Nova publica\\u00e7\\u00e3o", "Criar", "Create", "Postar", "Post"];'  # 21/12: IG trocou o rotulo para "Postar"
                 '  for (let lbl of labels) {'
                 '    let el = document.querySelector("[aria-label=\\"" + lbl + "\\"]");'
                 '    if (el) {'
