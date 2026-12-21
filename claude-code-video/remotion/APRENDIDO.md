@@ -1,7 +1,7 @@
-# Regras aprendidas (atualizado 21/12 01:06, depois de vpsblindada_ia_20261220_232047)
+# Regras aprendidas (atualizado 21/12 05:30, depois de msenergycap_20261221_040046)
 1. Mantenha movimento dinâmico contínuo em 100% das cenas (> 10% de variação de pixels), aplicando Ken Burns ou animações fluidas em todos os elementos e proibindo fundos estáticos por mais de 2 segundos.
-2. Construa o gancho inicial (0.0s–2.0s) com forte impacto visual dinâmico (punch-in > 12%) e entrada imediata, utilizando tela cheia limpa e proibindo split-screen ou PiP poluído na abertura.
-3. Encerre com cartão de CTA altamente dinâmico (variação visual > 10%), com microanimações no botão, @ da marca e convite claro, proibindo final estático.
+2. Construa o gancho inicial (0.0s–2.0s) com forte impacto visual dinâmico (punch-in > 12%) e elemento chamativo imediato, utilizando tela cheia limpa e proibindo split-screen ou PiP poluído na abertura.
+3. Encerre com cartão de CTA altamente dinâmico (variação visual > 10%), com microanimações no botão, @ oficial da marca em destaque e convite claro, proibindo final estático.
 4. Garanta revisão rigorosa de 100% dos textos de tela, títulos, legendas e avatares, proibindo erros ortográficos, falhas gramaticais, truncamentos ou desalinhamento com a locução.
 5. Elimine redundâncias e repetições literais entre elementos na mesma tela, mantendo textos secundários concisos e complementares à locução.
 6. Mantenha 100% do conteúdo estritamente restrito aos fatos do briefing, proibindo inventar dados, números, preços, garantias ou termos superlativos.

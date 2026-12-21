@@ -1,0 +1,1 @@
+- [Inovare CRM Video Project](C:\Users\Haylla\.claude\projects\D--sistema-1-VIDEO-2-postagem-youtube-postador-de-videos\memory\inovarecrm-video-project.md) — Completed agency-level Remotion video editing for Inovare CRM.

@@ -2575,3 +2575,6 @@
 - 2026-12-21 02:25 | propor | OK | CONSERTO PEDIDO PELA VIGILÂNCIA. PROBLEMA: [ronda] TAREFAS COM ERRO: CelularesEncher (0x1, 05 13:04) EVIDÊNCIA: Achado p → [20261221_000100_0034.md](20261221_000100_0034.md)
 - 2026-12-21 02:31 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): facebook: mesmo erro 6x em 6 h EVIDÊNCIA: logs\facebook_20261221.log: upload não  → [20261221_023121_b7a5.md](20261221_023121_b7a5.md)
 - 2026-12-21 03:31 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: MonitorArgon (0x41306, 21 03:14) EVIDÊNCIA: Achado pela → [20261221_033056_d9d3.md](20261221_033056_d9d3.md)
+- 2026-12-21 04:31 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: ShortsNoITAU (0x41306, 21 04:11) EVIDÊNCIA: Achado pela → [20261221_043059_7b26.md](20261221_043059_7b26.md)
+- 2026-12-21 05:22 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): tarefa AdvanceSolar_Reel DESLIGADA EVIDÊNCIA: Get-ScheduledTask AdvanceSolar_Reel → [20261221_052117_c274.md](20261221_052117_c274.md)
+- 2026-12-21 05:23 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): tarefa AdvanceSolar_Carrossel DESLIGADA EVIDÊNCIA: Get-ScheduledTask AdvanceSolar → [20261221_052117_b259.md](20261221_052117_b259.md)

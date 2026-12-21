@@ -1748,3 +1748,8 @@ STATUS: OK
 - Causa provável: Lentidão momentânea de rede ou instabilidade temporal no carregamento da página de upload do YouTube Studio pelo Playwright no canal Bilionário Noturno.
 - CONSERTO PROPOSTO: Nenhum (Modo só aviso / Ocorrência transitória de rede idêntica a casos anteriores, resolvida na tentativa subsequente pelo próprio fluxo).
 - Estado: NADA A FAZER
+## 20261221_0455 — Verificação de modelos de texto descontinuados (agy/gemini-3.8-flash-high)
+- Motivo / O que achei: O prompt inicial indicava alerta sobre o modelo agy/gemini-3.8-flash-high em claude_client.py.
+- Causa provável: Alerta recorrente padrão de inicialização / resquício histórico em casos anteriores já corrigidos no código principal atual.
+- CONSERTO PROPOSTO / O que fez: Verificação completa no repositório confirmou que as referências ao modelo descontinuado já haviam sido substituídas por antigravity/gemini-3-flash em claude_client.py e demais scripts ativos. Nenhum arquivo continha mais a string antiga. Backup preventivo realizado em D:\video-fila\vigia_backups\20261221_0455\.
+- Estado: RESOLVIDO

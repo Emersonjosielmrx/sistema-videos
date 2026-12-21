@@ -1,0 +1,128 @@
+{
+ "conta": "inovareclone",
+ "produto": "avatar_ia",
+ "marca": "Inovare Clone",
+ "titulo": "Avatar IA apresenta as novidades da sua loja",
+ "legenda": "Seu avatar com IA pode apresentar as novidades do estoque todo dia, com fala em português e posturas automáticas. 📲\nCem por cento seu, sem você precisar gravar toda vez.\nLink no perfil.\n\n👉 Chame no direct • link no perfil",
+ "roteiro": {
+  "gancho_tela": "Estoque novo, ninguém sabe?",
+  "pergunta_cliente": "Chegou mercadoria nova e seus clientes nem ficam sabendo?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Chega produto novo na loja, mas eu não tinha tempo de gravar para avisar os clientes no Instagram.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "standing at a tidy, well lit counter of a small Brazilian clothing store, shelves neatly arranged behind him",
+    "real_tema": "novidades do estoque sem divulgação",
+    "destaques": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovareclone_20261219_044841_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "Meu avatar com IA fala em português, com posturas automáticas, e apresenta as novidades do estoque para os clientes.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "sitting at a clean, bright office desk in a modern Brazilian store back office, tidy, well lit",
+    "real_tema": "avatar apresenta novidades do estoque",
+    "destaques": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovareclone_20261219_044841_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovareclone_20261219_044841_1.png"
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Hoje meu avatar aparece todo dia no perfil, cem por cento meu, e a loja mantém os clientes informados.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "standing at the tidy, well lit entrance of a small Brazilian store, displays neatly organized",
+    "real_tema": "presença diária com avatar",
+    "destaques": [],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovareclone_20261219_044841_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovareclone_20261219_044841_1.png"
+   }
+  ],
+  "legenda": "Seu avatar com IA pode apresentar as novidades do estoque todo dia, com fala em português e posturas automáticas. 📲\nCem por cento seu, sem você precisar gravar toda vez.\nLink no perfil.",
+  "titulo": "Avatar IA apresenta as novidades da sua loja",
+  "modelo_roteiro": "gemini-4-argon",
+  "pauta_id": "uso_divulgacao_produtos",
+  "pauta_tipo": "caso_de_uso",
+  "tempo_roteiro_s": 29,
+  "tentativas_roteiro": 1
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "fatos_desconhecidos",
+ "efeito_transicao": "eletrico",
+ "trilha": "calm_chill.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\inovareclone_20261221_044552\\dono_3.mp4",
+ "duracao_s": 30.56,
+ "trava_final": {
+  "ok": true,
+  "motivos": [],
+  "obs": "versão do editor (nota dos verificadores)"
+ },
+ "formato": "explicativo+veo+editor",
+ "gerado_em": "2026-12-21T05:40:27",
+ "variante": "dono_tres_veo_final",
+ "cenas_dono_feitas": [
+  1,
+  2,
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [],
+ "veo_extra_feitos": [
+  "cartao"
+ ],
+ "veo_total": 4,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.53,
+   "fala": "Chegou mercadoria nova e seus clientes nem ficam sabendo?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.53,
+   "fim": 12.29,
+   "fala": "Chega produto novo na loja, mas eu não tinha tempo de gravar para avisar os clientes no Instagram.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 12.29,
+   "fim": 20.04,
+   "fala": "Meu avatar com IA fala em português, com posturas automáticas, e apresenta as novidades do estoque para os clientes.",
+   "tipo": "dono"
+  },
+  {
+   "n": 3,
+   "ini": 20.04,
+   "fim": 26.61,
+   "fala": "Hoje meu avatar aparece todo dia no perfil, cem por cento meu, e a loja mantém os clientes informados.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 26.61,
+   "fim": 30.56,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ],
+ "lapidar": {
+  "nota": 9.0,
+  "notas": {
+   "legibilidade": 10.0,
+   "movimento": 8.0,
+   "roteiro_marca": 10.0,
+   "diretor": 8.0
+  },
+  "graves": 0,
+  "reprovar": false,
+  "motivo": ""
+ },
+ "editor": true
+}
