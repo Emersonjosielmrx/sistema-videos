@@ -1764,3 +1764,8 @@ STATUS: OK
 - Causa provável: Lentidão momentânea de rede ou instabilidade temporal no carregamento da página de upload do YouTube Studio pelo Playwright no canal Bilionário Noturno.
 - CONSERTO PROPOSTO: Aguardar a próxima execução natural do postador ou implementar retry automático com maior timeout na navegação do Playwright em bin/parceiro_diario.py ou no módulo postador.
 - Estado: NADA A FAZER
+## 20261221_1435 — recap longo: worker PC2 sem resposta / timeout nas requisições HTTP 408
+- Motivo / O que achei: anime_health_monitor.log relata "worker PC2 NAO responde em [('100.125.7.77', 8772), ('192.168.18.7', 8771)]" e anime_ocioso_20261221.log mostra `[worker] /run-anime falhou (1/3): HTTPError: HTTP Error 408: Request Timeout`.
+- Causa provável: PC2 desligado, inativo ou com gargalo de rede/processamento no worker de transcrição/renderização longa.
+- CONSERTO PROPOSTO: Nenhum necessário no código principal (Modo SÓ AVISO); verificar fisicamente ou via rede se o PC2 está ligado e reiniciar o serviço do worker se necessário.
+- Estado: NADA A FAZER

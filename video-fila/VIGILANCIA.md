@@ -1,18 +1,19 @@
-# Vigilância 24 h — 2026-12-21T11:50:52
+# Vigilância 24 h — 2026-12-21T15:50:51
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (23)
+## Alarmes desta volta (24)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
 - tarefa GloboSolar_Reel terminou com erro 267014
+- tiktok: 13 posts até 15:50, normal ~28
 - facebook: mesmo erro 10x em 6 h
 - facebook: mesmo erro 6x em 6 h
 - facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 410 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 325 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 408 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 283 h (limite 30 h)
+- Carrossel Advance Solar: sem sucesso há 414 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 329 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 412 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 287 h (limite 30 h)
 - Longos no YouTube: sem sucesso há 9999 h (limite 36 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
@@ -20,9 +21,9 @@
 - celulares: 5 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 21 06:10)
 - [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 21 06:20)
-- [ronda] TAREFAS COM ERRO: FacebookPaginas (0x1, 21 11:20)
-- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 21 09:20)
-- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 159 h (limite 30 h)
+- [ronda] TAREFAS COM ERRO: FacebookPaginas (0x1, 21 15:20)
+- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 21 13:20)
+- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 163 h (limite 30 h)
 - [ronda] sti: [sti] !! FORA
 - [ronda] asus: !! servicos falhos: user@113.service
 - [ronda] asus: !! servicos do usuario falhos: filter-chain.service

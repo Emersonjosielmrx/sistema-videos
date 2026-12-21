@@ -84,13 +84,13 @@
    "email": "inovaremanhwaverseesp@gmail.com",
    "apelido": "inovaremanhwaverseesp",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-19T19:57",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-12-21T14:14",
+   "erros_seguidos": 2,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 1287,
-    "erros": 361,
+    "erros": 362,
     "seg_total": 54882.3
    },
    "voltou_em": "2026-11-18T11:52",
@@ -165,12 +165,12 @@
    "email": "inovaremanhwaverseing@gmail.com",
    "apelido": "inovaremanhwaverseing",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-20T18:55",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-12-21T13:05",
+   "erros_seguidos": 2,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 2020,
-    "erros": 489,
+    "erros": 490,
     "seg_total": 67533.3
    },
    "volta_exata": true,
@@ -325,40 +325,40 @@
    "email": "mentoriaiapro@gmail.com",
    "apelido": "mentoriaiapro",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-21T12:01",
+   "ultimo_uso": "2026-12-21T13:44",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 728,
+    "ok": 736,
     "erros": 262,
-    "seg_total": 35601.5
+    "seg_total": 36338.5
    },
    "volta_exata": false,
    "voltou_em": "2026-12-01T15:08",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "confirmar_volta": true,
-   "espera_min": 14,
-   "sem_cota_ate": "2026-12-21T12:15"
+   "espera_min": 28,
+   "sem_cota_ate": "2026-12-21T14:13",
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "e4487017@gmail.com",
    "apelido": "e4487017",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-18T19:59",
+   "ultimo_uso": "2026-12-21T15:53",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 433,
-    "erros": 183,
-    "seg_total": 25936.8
+    "ok": 442,
+    "erros": 185,
+    "seg_total": 27689.5
    },
-   "ultimo_erro": "e4487017: ressincronização pelo cofre falhou (conta deslogada?)",
+   "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "volta_exata": true,
    "voltou_em": "2026-12-01T00:53",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true,
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "confirmar_volta": true
   },
   {
    "email": "fabricadeautomacoes0@gmail.com",

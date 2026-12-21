@@ -1,4 +1,4 @@
-# Regras aprendidas (atualizado 21/12 11:43, depois de globosolarenergiag_20261221_082051)
+# Regras aprendidas (atualizado 21/12 14:36, depois de msenergycap_20261221_120046)
 1. Mantenha movimento dinâmico contínuo e visível em 100% das cenas, garantindo variação de pixels superior a 4% e proibindo fundos ou cenas estáticas prolongadas.
 2. Construa o gancho inicial (0.0s–2.0s) com forte impacto visual dinâmico, punch-in imediato e elemento chamativo em tela cheia limpa, proibindo aberturas estáticas.
 3. Encerre com cartão de CTA altamente dinâmico, contendo microanimações no botão, @ oficial da marca em destaque e chamada urgente para orçamento, proibindo final estático.
@@ -22,3 +22,5 @@
 21. Mantenha alinhamento geométrico preciso, rótulos limpos e margens internas uniformes (padding >= 24 px) em todos os cards e botões.
 22. Utilize apenas fotos reais e o apresentador autorizado fornecidos no briefing, preservando consistência de identidade visual e mantendo a mesma persona em todo o vídeo.
 23. Remova totalmente manchas de recorte, caixas vazias, resíduos gráficos, elementos duplicados ou artefatos visuais em todos os frames.
+24. Aplique animações de surgimento e transições dinâmicas em todos os textos de título, legendas e elementos visuais de cena, proibindo entradas estáticas ou cortes secos.
+25. Elimine elementos competidores desnecessários no cartão final, mantendo foco visual limpo, dinâmico e direto na chamada para ação e na marca.

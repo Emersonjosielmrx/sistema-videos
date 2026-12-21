@@ -1,12 +1,12 @@
 import React from 'react';
 import {registerRoot, Composition} from 'remotion';
-import {Main} from './videos/followupia_ia_20261220_192058/Video';
+import {Raiz} from './videos/msenergycap_20261221_120046/Video';
 
 export const Root = () => {
   return React.createElement(Composition, {
     id: 'Main',
-    component: Main,
-    durationInFrames: Math.ceil(41.71 * 30),
+    component: Raiz,
+    durationInFrames: Math.ceil(25.5 * 30),
     fps: 30,
     width: 1080,
     height: 1920,

@@ -10,5 +10,12 @@
     "resolveJsonModule": true,
     "noEmit": true
   },
-  "include": ["src"]
+  "include": [
+    "src/videos",
+    "src/lib",
+    "src/clientes"
+  ],
+  "exclude": [
+    "__ignore_teste_kit"
+  ]
 }

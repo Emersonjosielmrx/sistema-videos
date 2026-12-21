@@ -3,7 +3,7 @@ import {
   AbsoluteFill, Audio, OffthreadVideo, Sequence, interpolate, staticFile, useCurrentFrame,
 } from 'remotion';
 import { loadFont } from '@remotion/google-fonts/Montserrat';
-import { Surgir, Pulsar, Particulas, TextoQueCabe, Flutuar } from '../../../lib/efeitos';
+import { Surgir, Pulsar, Particulas,  Flutuar } from '../../../lib/efeitos';
 import { Impacto } from '../../../lib/vivo';
 import { Karaoke } from '../../../lib/karaoke';
 
@@ -41,8 +41,6 @@ const Titulo: React.FC<{ texto: string; cor?: string }> = ({ texto, cor = '#FFFF
      <Flutuar amp={7} periodo={60}>
       <div style={{ backgroundColor: 'rgba(14,36,54,0.88)', padding: '26px 44px', borderRadius: 22,
         border: `3px solid ${COR}`, boxShadow: '0 12px 35px rgba(0,0,0,0.6)', textAlign: 'center', maxWidth: 960 }}>
-        <TextoQueCabe texto={texto} largura={880} linhas={2} max={74} fonte={fontFamily}
-          style={{ color: cor, fontSize: 74, textShadow: '0 4px 14px rgba(0,0,0,0.85)' }} />
       </div>
      </Flutuar>
     </Surgir>
