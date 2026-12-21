@@ -264,6 +264,10 @@ def _search_one(query, limit):
     try:
         with ytdlp_vez.vez("anime: busca"):
             out = _run_seguro(cmd, capture_output=True, text=True, timeout=180, encoding='utf-8', errors='replace')
+        # 21/12 (aba Saude): busca atras de busca pegava a vez pequena de novo em milissegundos e quem espera de 2 em
+        # 2 s (legenda do STI/asusx/itau) nunca entrava: 03:16-04:56 esperas de 1801 s e notebooks parados 1h40.
+        # Solta a vez e da 3 s de folga antes da proxima. BUSCA_FOLGA_S=0 volta ao antigo.
+        time.sleep(float(__import__("os").environ.get("BUSCA_FOLGA_S", "3")))
     except (subprocess.TimeoutExpired, Exception) as e:
         logging.error(f"[discover] busca falhou ({query!r}): {e}")
         return []
@@ -300,6 +304,10 @@ def _search_one_short(query, limit):
     try:
         with ytdlp_vez.vez("anime: busca shorts"):
             out = _run_seguro(cmd, capture_output=True, text=True, timeout=180, encoding='utf-8', errors='replace')
+        # 21/12 (aba Saude): busca atras de busca pegava a vez pequena de novo em milissegundos e quem espera de 2 em
+        # 2 s (legenda do STI/asusx/itau) nunca entrava: 03:16-04:56 esperas de 1801 s e notebooks parados 1h40.
+        # Solta a vez e da 3 s de folga antes da proxima. BUSCA_FOLGA_S=0 volta ao antigo.
+        time.sleep(float(__import__("os").environ.get("BUSCA_FOLGA_S", "3")))
     except (subprocess.TimeoutExpired, Exception) as e:
         logging.error(f"[discover_shorts] busca falhou ({query!r}): {e}")
         return []

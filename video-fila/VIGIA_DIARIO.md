@@ -1753,3 +1753,14 @@ STATUS: OK
 - Causa provável: Alerta recorrente padrão de inicialização / resquício histórico em casos anteriores já corrigidos no código principal atual.
 - CONSERTO PROPOSTO / O que fez: Verificação completa no repositório confirmou que as referências ao modelo descontinuado já haviam sido substituídas por antigravity/gemini-3-flash em claude_client.py e demais scripts ativos. Nenhum arquivo continha mais a string antiga. Backup preventivo realizado em D:\video-fila\vigia_backups\20261221_0455\.
 - Estado: RESOLVIDO
+
+## 20261221_0815 — recap longo: 25 de 25 GPUs sem conta (sem conta livre/verificada); contas verificadas: 0 de 90
+- Motivo / O que achei (`anime_health_monitor.log` / `vigia_geral.log`): `recap longo: 25 de 25 GPUs sem conta (sem conta livre/verificada); contas verificadas: 0 de 90`
+- Causa provável: Esgotamento temporário das cotas das contas livres/verificadas nas plataformas de geração para o lote atual de recaps longos, com 0 contas verificadas disponíveis em 90.
+- CONSERTO PROPOSTO: Nenhum necessário no código principal (Modo Só Aviso — aguardar a renovação natural das cotas de contas verificadas).
+- Estado: NADA A FAZER
+## 20261221_1055 — Bilionário Noturno: timeout no YouTube Studio
+- Motivo / O que achei (trecho de log): [2026-12-21 10:46:27] Bilionário Noturno: não subiu sem-obra-49e6f2_cap1_20261220 (erro: Error: Page.goto: net::ERR_TIMED_OUT at https://studio.youtube.com/channel/UC5a8hc96KXJ62xak5vGYosQ/videos/upload?d=ud&hl=pt-BR)
+- Causa provável: Lentidão momentânea de rede ou instabilidade temporal no carregamento da página de upload do YouTube Studio pelo Playwright no canal Bilionário Noturno.
+- CONSERTO PROPOSTO: Aguardar a próxima execução natural do postador ou implementar retry automático com maior timeout na navegação do Playwright em bin/parceiro_diario.py ou no módulo postador.
+- Estado: NADA A FAZER

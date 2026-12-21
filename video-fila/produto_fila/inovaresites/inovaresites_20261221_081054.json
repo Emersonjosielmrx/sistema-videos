@@ -1,0 +1,135 @@
+{
+ "conta": "inovaresites",
+ "produto": "landing_page",
+ "marca": "Inovare Sites",
+ "titulo": "Como explicar seu produto simples para qualquer cliente",
+ "legenda": "Explicar sua solução de forma clara muda tudo nos negócios. A landing page pronta e o vídeo demo apresentam seu produto do jeito certo. Link no perfil para conhecer. 💡\n\n👉 Chame no direct • link no perfil",
+ "roteiro": {
+  "gancho_tela": "Proposta confusa afasta comprador",
+  "pergunta_cliente": "Como posso explicar meu produto de um jeito simples para qualquer pessoa entender?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Eu gastava tempo tentando descrever os benefícios, mas o visitante saía da página sem ver o valor.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "tidy, well lit modern Brazilian software office desk, professional look",
+    "real_tema": "dor do cliente",
+    "destaques": [
+     "descrever os benefícios",
+     "saía da página"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261207_075611_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "A landing page pronta que vende apresenta a solução de forma visual com um vídeo de demonstração claro.",
+    "visual": "veo",
+    "prompt_en": "a clean minimalist modern laptop screen showing a product demonstration video on a landing page, professional lighting, cinematic",
+    "cenario_en": "",
+    "real_tema": "solucao",
+    "destaques": [
+     "landing page pronta",
+     "vídeo de demonstração"
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Agora o visitante compreende a proposta de valor na hora e a visita se transforma em cliente.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "tidy, well lit modern Brazilian software office desk, professional look",
+    "real_tema": "resultado",
+    "destaques": [
+     "compreende a proposta",
+     "transforma em cliente"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261207_075611_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261207_075611_1.png"
+   }
+  ],
+  "legenda": "Explicar sua solução de forma clara muda tudo nos negócios. A landing page pronta e o vídeo demo apresentam seu produto do jeito certo. Link no perfil para conhecer. 💡",
+  "titulo": "Como explicar seu produto simples para qualquer cliente",
+  "modelo_roteiro": "antigravity/gemini-3.8-flash-tiered (Argon falhou)",
+  "pauta_id": "produto_dificil_explicar",
+  "pauta_tipo": "dor",
+  "tempo_roteiro_s": 226,
+  "tentativas_roteiro": 2
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "fatos_desconhecidos",
+ "efeito_transicao": "fogo",
+ "trilha": "calm_chill.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\inovaresites_20261221_081054\\dono_3.mp4",
+ "duracao_s": 32.03,
+ "trava_final": {
+  "ok": true,
+  "motivos": [],
+  "obs": "versão do editor (nota dos verificadores)"
+ },
+ "formato": "explicativo+veo+editor",
+ "gerado_em": "2026-12-21T10:11:05",
+ "variante": "quatro_veo",
+ "cenas_dono_feitas": [
+  1,
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [],
+ "veo_extra_feitos": [
+  "cartao"
+ ],
+ "veo_total": 3,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 5.54,
+   "fala": "Como posso explicar meu produto de um jeito simples para qualquer pessoa entender?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 5.54,
+   "fim": 13.3,
+   "fala": "Eu gastava tempo tentando descrever os benefícios, mas o visitante saía da página sem ver o valor.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 13.3,
+   "fim": 20.33,
+   "fala": "A landing page pronta que vende apresenta a solução de forma visual com um vídeo de demonstração claro.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 3,
+   "ini": 20.33,
+   "fim": 28.09,
+   "fala": "Agora o visitante compreende a proposta de valor na hora e a visita se transforma em cliente.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 28.09,
+   "fim": 32.03,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ],
+ "lapidar": {
+  "nota": 9.25,
+  "notas": {
+   "legibilidade": 10.0,
+   "movimento": 9.0,
+   "roteiro_marca": 10.0,
+   "diretor": 8.0
+  },
+  "graves": 0,
+  "reprovar": false,
+  "motivo": ""
+ },
+ "editor": true
+}

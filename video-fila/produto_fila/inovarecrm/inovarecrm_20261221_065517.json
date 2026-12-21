@@ -1,0 +1,135 @@
+{
+ "conta": "inovarecrm",
+ "produto": "crm_chatwoot",
+ "marca": "Inovare CRM",
+ "titulo": "Veja suporte e negociação na mesma tela",
+ "legenda": "Unir vendas e suporte em uma única plataforma evita ruídos e melhora a experiência do seu cliente. Deixe sua operação mais clara e eficiente.\n\nLink no perfil.\n\n👉 Chame no direct • link no perfil",
+ "roteiro": {
+  "gancho_tela": "Suporte e vendas juntos",
+  "pergunta_cliente": "Consigo ver os chamados de suporte na mesma tela da negociação?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Eu perdia vendas porque o vendedor não sabia que o cliente estava com um chamado aberto no suporte.",
+    "visual": "apresentador",
+    "cenario_en": "tidy, well lit modern small business office in Brazil",
+    "destaques": [
+     "perdia vendas",
+     "chamado aberto no suporte"
+    ],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261212_200916_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "A união de atendimento, tickets e histórico em um só lugar elimina essa falha e organiza a operação.",
+    "visual": "conversa",
+    "conversa": [
+     {
+      "de": "cliente",
+      "texto": "Meu produto ainda não chegou, posso comprar mais um?"
+     },
+     {
+      "de": "empresa",
+      "texto": "Oi Carlos! Vejo aqui no ticket que o envio foi atualizado hoje."
+     },
+     {
+      "de": "empresa",
+      "texto": "Já passei os detalhes para o seu atendimento continuar."
+     }
+    ],
+    "destaques": []
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Hoje minha equipe negocia com total clareza, pois vê o histórico de tickets na mesma tela.",
+    "visual": "imagem",
+    "cenario_en": "tidy, well lit modern small business office in Brazil",
+    "destaques": [
+     "total clareza",
+     "mesma tela"
+    ],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261212_200916_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261212_200916_1.png",
+    "prompt_en": "tidy, well lit modern small business office in Brazil, no people in focus"
+   }
+  ],
+  "legenda": "Unir vendas e suporte em uma única plataforma evita ruídos e melhora a experiência do seu cliente. Deixe sua operação mais clara e eficiente.\n\nLink no perfil.",
+  "titulo": "Veja suporte e negociação na mesma tela",
+  "modelo_roteiro": "antigravity/gemini-3.8-flash-tiered (Argon falhou)",
+  "pauta_id": "vendas_suporte_separados",
+  "pauta_tipo": "dor",
+  "tempo_roteiro_s": 248,
+  "tentativas_roteiro": 4
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "pica_pau",
+ "efeito_transicao": "eletrico",
+ "trilha": "calm_chill.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\inovarecrm_20261221_065517\\dono_1.mp4",
+ "duracao_s": 29.79,
+ "trava_final": {
+  "ok": true,
+  "motivos": [],
+  "obs": "versão do editor (nota dos verificadores)"
+ },
+ "formato": "explicativo+veo+editor",
+ "gerado_em": "2026-12-21T07:40:15",
+ "variante": "dono_abre_fecha",
+ "cenas_dono_feitas": [
+  1
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [],
+ "veo_extra_feitos": [],
+ "veo_total": 1,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.99,
+   "fala": "Consigo ver os chamados de suporte na mesma tela da negociação?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.99,
+   "fim": 12.32,
+   "fala": "Eu perdia vendas porque o vendedor não sabia que o cliente estava com um chamado aberto no suporte.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 12.32,
+   "fim": 19.39,
+   "fala": "A união de atendimento, tickets e histórico em um só lugar elimina essa falha e organiza a operação.",
+   "tipo": "conversa"
+  },
+  {
+   "n": 3,
+   "ini": 19.39,
+   "fim": 25.85,
+   "fala": "Hoje minha equipe negocia com total clareza, pois vê o histórico de tickets na mesma tela.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 4,
+   "ini": 25.85,
+   "fim": 29.79,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ],
+ "lapidar": {
+  "nota": 9.0,
+  "notas": {
+   "legibilidade": 10.0,
+   "movimento": 8.0,
+   "roteiro_marca": 10.0,
+   "diretor": 8.0
+  },
+  "graves": 1,
+  "reprovar": false,
+  "motivo": ""
+ },
+ "editor": true
+}

@@ -11422,5 +11422,27 @@
    "codigobilhao3d": 1.0,
    "animenoturno": 0.0
   }
+ },
+ "veo:mitos_vs_verdad_20261221_075818": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fatochocante": 8.0,
+   "fiodameada": 6.0,
+   "historiasemframes": 3.0,
+   "cenareact": 2.0,
+   "animenoturno": 1.0,
+   "inovaremanhwabr": 1.0
+  }
+ },
+ "veo:recenas_ia_20261221_081453": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "cenareact": 7.0,
+   "fiodameada": 5.0,
+   "fatochocante": 4.0,
+   "historiasemframes": 3.0,
+   "animenoturno": 2.0,
+   "inovaremanhwabr": 1.0
+  }
  }
 }

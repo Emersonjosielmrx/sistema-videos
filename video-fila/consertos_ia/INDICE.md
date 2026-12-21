@@ -2578,3 +2578,5 @@
 - 2026-12-21 04:31 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: ShortsNoITAU (0x41306, 21 04:11) EVIDÊNCIA: Achado pela → [20261221_043059_7b26.md](20261221_043059_7b26.md)
 - 2026-12-21 05:22 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): tarefa AdvanceSolar_Reel DESLIGADA EVIDÊNCIA: Get-ScheduledTask AdvanceSolar_Reel → [20261221_052117_c274.md](20261221_052117_c274.md)
 - 2026-12-21 05:23 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): tarefa AdvanceSolar_Carrossel DESLIGADA EVIDÊNCIA: Get-ScheduledTask AdvanceSolar → [20261221_052117_b259.md](20261221_052117_b259.md)
+- 2026-12-21 08:31 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): facebook: mesmo erro 6x em 6 h EVIDÊNCIA: logs\facebook_20261221.log: upload não  → [20261221_083058_3309.md](20261221_083058_3309.md)
+- 2026-12-21 11:22 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): tarefa AdvanceSolar_Reel DESLIGADA EVIDÊNCIA: Get-ScheduledTask AdvanceSolar_Reel → [20261221_112119_2278.md](20261221_112119_2278.md)
