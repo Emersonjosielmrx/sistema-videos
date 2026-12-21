@@ -1,31 +1,35 @@
-<!-- gerado por gemini_aprendiz.py destilar em 19/12 21:55 de 39 consertos, 40 falsos alarmes e 25 erros do Gemini -->
-- Quando ocorrer o erro "carga_critica" com RAM insuficiente no Veo, a causa costuma ser o encerramento do processo por falta de memória livre; o certo é respeitar a pausa automática do sistema e não forçar novas execuções até que a RAM normalize.
-- Quando o Whisper travar com timeout de 300s em vídeos longos no recapd, a causa costuma ser o limite estático insuficiente em `bin/_whisper_sub.py`; o certo é ajustar o timeout dinâmico conforme a duração do áudio.
-- Quando o sem_token.py falhar ao comparar inscritos com erro `str > float`, a causa costuma ser a ausência de conversão de tipo em `D:\postador-de-videos\bin\sem_token.py` linha 75; o certo é converter o valor para float antes da comparação.
-- Quando contas do Flow deslogarem durante a geração no Veo, a causa costuma ser expiração de sessão ou bloqueio; o certo é verificar o status da conta no painel e renovar a sessão sem apagar arquivos de configuração.
-- Quando o vigia da voz clonada travar por 90 segundos no PowerShell ao listar processos Python, a causa costuma ser o bloqueio ou lentidão do comando `Get-CimInstance`; o certo é manter o timeout adequado e tratar a exceção `subprocess.TimeoutExpired`.
-- Quando o worker do Veo detectar blocos novos contínuos que são apenas imagens (IMG) e nunca viram vídeo, a causa costuma ser a leitura prematura de itens parciais; o certo é aguardar os ciclos normais de verificação antes de abortar o processo para não desperdiçar créditos.
-- Quando o arquivo `cron_gerar_video_llm.py` falhar com `NameError` por falta do módulo `time`, a causa costuma ser a remoção acidental do import na linha 24; o certo é garantir o `import time` no topo do arquivo.
-- Quando o campo `cooldown_until` não for limpo após expirar em `cron_gerar_video_llm.py`, a causa costuma ser a retenção do status no JSON; o certo é remover o campo expirado para evitar verificações redundantes em massa.
-- Quando ocorrer `PermissionError: [WinError 5]` ao substituir arquivos temporários de métricas em `D:\postador-de-videos\_analise\`, a causa costuma ser a concorrência de escrita no arquivo `.tmp`; o certo é usar blocos protegidos com retry ou fechar os descritores adequadamente.
-- Quando a tarefa TikTokRodadaExtra for encerrada por atingir o limite de tempo (0x7C ou 4h30), a causa costuma ser o estouro do prazo na etapa do Instagram ou TikTok; o certo é otimizar o fluxo da etapa ou ajustar o limite de execução no agendador.
-- Quando a verificação do PowerShell no `vigia_geral.py` estourar o timeout de 60 segundos, a causa costuma ser o travamento do subsistema do Windows; o certo é capturar a exceção de timeout e registrar o estado sem quebrar a execução geral.
-- Quando o disco C: do PC2 atingir nível crítico com pastas órfãs, a causa costuma ser o acúmulo de diretórios duplicados em `C:\recapd-e-animes\saida`; o certo é executar a rotina de limpeza periódica dessas pastas órfãs.
-- Quando o worker do anime no PC2 receber apenas a `video_url` sem os arquivos de suporte, a causa costuma ser a falta de envio da transcrição e roteiro no payload de `anime_auto.py` (linhas 358-364); o certo é incluir os artefatos processados no envio.
-- Quando o YouTube Studio exibir "Visualizações intencionais" em Shorts e quebrar o filtro de strings, a causa costuma ser o uso rígido de `re.fullmatch` em `bin/youtube_studio_extras.py`; o certo é adaptar a regex para aceitar variações de rótulos do painel.
-- Quando o modelo gemini-flash-lite-latest retornar HTTP 400 por argumento inválido, a causa costuma ser a descontinuação ou renomeação do modelo pelo Google em `gemini_llm.py`; o certo é utilizar um modelo ativo e homologado.
-- Nunca remova proteções de código indicadas por comentários como "seria laço", "pra não estourar memória" ou "não posta enquanto refaz".
-- Nunca force a re-renderização ou postagem de capítulos reprovados na análise de nudez e censura; vídeos reprovados devem permanecer rigidamente segurados.
-- Nunca altere, recorte, mova ou apague mídias da dona sem autorização expressa; anote e avise sobre qualquer inconsistência.
-- Nunca mexa em configurações de horários de postagem ou fuso horário para adiantar envios bloqueados por congelamento.
-- Nunca rode rotinas manuais de postagem ou altere o estado das tarefas agendadas do Windows Task Scheduler diretamente no sistema de produção.
-- Nunca substitua modelos do Gemini por versões antigas ou descontinuadas (como `gemini-2.0-flash-exp` ou `1.5-flash`) sem validação real prévia.
-- Nunca copie arquivos de `cookies.txt` de uma ferramenta para outra de forma arbitrária; o gerenciamento de sessões e logins possui regras próprias por plataforma.
-- Nunca adicione limites de aborto prematuro em geração de vídeos (como cortar o Veo com 40s de IMG) sem medir estatisticamente o comportamento de sucesso nos logs.
-- Nunca remova travas de segurança de máquinas ou pausas por RAM (como `VEO_SO_NOTEBOOK`) sem compreender o motivo estrutural de sua existência.
-- Nunca utilize repetição automática em comandos SSH que disparam novos renders no PC2, evitando a duplicação indevida de processos de vídeo.
-- Nunca execute `pip install` no ambiente virtual (`venv`) sem um manifesto validado; mexer diretamente no venv sem controle é proibido.
-- Nunca afirme vantagens de desempenho de bibliotecas ou modelos (como trocar "tiny" por "base" no Whisper) sem testes empíricos de consumo de memória e velocidade.
-- Nunca ignore erros de leitura na análise de quadros de nudez; se o OpenCV ou o revisor falhar ao ler um frame, o vídeo deve ser considerado não analisado e segurado por segurança.
-- Nunca responda "CONSERTEI" em rodadas onde nenhum arquivo de código foi alterado; use "STATUS: OK" quando se tratar de falsos alarmes ou comportamento correto do sistema.
-- Nunca execute alterações estruturais no código de filas ou postadores sem conferir o estado real dos arquivos e logs no momento exato da execução.
+<!-- gerado por gemini_aprendiz.py destilar em 20/12 22:15 de 39 consertos, 40 falsos alarmes e 25 erros do Gemini -->
+- Quando o log mostra RAM livre menor que o limite em D:\veo, a causa costuma ser carga crítica de processos; o certo é deixar o sistema pausado automaticamente pelo arquivo logs\PAUSE_SYSTEM.
+- Quando o Whisper sofre timeout de 300s ou 900s em áudios longos, a causa costuma ser o limite estático em _whisper_sub.py ou anime_fetch.py; o certo é ajustar o timeout dinâmico conforme a duração do vídeo.
+- Quando o sem_token.py da pasta D:\postador-de-videos trava com TypeError ao comparar str e float, a causa costuma ser incompatibilidade de tipos de dados nas métricas; o certo é garantir a conversão numérica antes da comparação.
+- Quando contas do Flow perdem sessão ativa durante a geração, a causa costuma ser expiração de cookie ou bloqueio de IP; o certo é renovar a sessão de forma controlada sem apagar os arquivos de configuração originais.
+- Quando o vigia trava por 90 segundos chamando o PowerShell para listar processos Python, a causa costuma ser o tempo limite excedido no comando CIM/WMI; o certo é usar tratamento de timeout robusto no subprocesso.
+- Quando o worker do Veo detecta blocos novos que nunca viram vídeo baixável, a causa costuma ser o acúmulo de imagens (IMG) sem extensão de vídeo; o certo é validar se a mídia possui URL de vídeo antes de disparar o contador de falhas.
+- Quando o cooldown de contas do Veo expira no JSON mas as contas continuam marcadas como EXHAUSTED, a causa costuma ser a ausência de limpeza automática do campo cooldown_until; o certo é atualizar o status da conta no cron_gerar_video_llm.py.
+- Quando o cron_gerar_video_llm.py falha por NameError no módulo time, a causa costuma ser a remoção acidental do import time no topo do arquivo; o certo é manter as importações essenciais intactas.
+- Quando o PowerShell retorna vazio ou erro via SSH e gera IndexError, a causa costuma ser o desmembramento de uma lista vazia (`txt.strip().splitlines()[-1]`); o certo é verificar o tamanho da lista antes de acessar o último elemento.
+- Quando vídeos limpos do Veo saem com marcas de água (Grok ou Veo), a causa costuma ser a desatualização da rotina de remoção em cron_gerar_video_llm.py; o certo é aplicar os filtros corretos de corte de imagem.
+- Quando a instalação do Pillow no venv do ManhwaReact corrompe arquivos como TiffTags.py, a causa costuma ser alteração indevida no ambiente virtual; nunca mexa no venv ou faça pip install sem manifesto.
+- Quando postar_hipercool.py falha ao verificar censura em vídeos apagados localmente pelo backup_drive.py, a causa costuma ser a ordem incorreta das checagens; o certo é verificar se o arquivo existe localmente antes de rodar a revisão de nudez.
+- Quando capítulos do Hipercool ficam travados porque revisar_pendentes() não atualiza o fila_estado.json, a causa costuma ser falha na condição da situação do capítulo em bin/fila.py; o certo é garantir a transição de estado após a aprovação.
+- Quando a tarefa PostadorDeVideos falha com código 0x40010004, a causa costuma ser a configuração StopIfGoingOnBatteries ativada em notebooks; o certo é desativar essa restrição nas tarefas agendadas do Windows.
+- Quando metricas_rede.py falha com PermissionError ao substituir arquivos temporários em D:\postador-de-videos\_analise, a causa costuma ser arquivo bloqueado por outra instância; o certo é usar escrita atômica segura com tratamento de exceção.
+- Quando a tarefa TikTokRodadaExtra é encerrada pelo Agendador de Tarefas após 4h30min, a causa costuma ser o limite de tempo ExecutionTimeLimit excedido; o certo é ajustar o tempo máximo da tarefa no Windows.
+- Quando o modelo gemini-flash-lite-latest retorna HTTP 400 por argumento inválido, a causa costuma ser descontinuação ou renomeação do modelo pelo provedor; o certo é utilizar apenas modelos validados no model_health.json.
+- Quando o TikTok Studio demora mais que o esperado para carregar o input file, a causa costuma ser timeout insuficiente no script de automação; o certo é subir o range de tentativas de 30 para 40 ciclos de espera.
+- Quando o vigia_geral.py falha na linha 599 ao gravar o estado sem proteção de I/O, a causa costuma ser falta de bloco try/except na serialização do JSON; o certo é blindar a gravação de arquivos de estado.
+- Quando o painel de controle falha ao buscar processos do trader, a causa costuma ser ausência da string vigia_externo na linha de comando; o certo é manter o filtro de processos alinhado com o vigia ativo.
+- Quando o PC2 apresenta disco C: quase cheio com pastas órfãs, a causa costuma ser falha na execução da faxina automática em C:\recapd-e-animes\saida; o certo é limpar diretórios temporários excedentes regularmente.
+- Quando o anime_auto.py despacha jobs para o worker 8772 enviando apenas a url sem a transcrição local, a causa costuma ser o payload incompleto; o certo é incluir os arquivos de legenda e roteiro no envio.
+- Quando youtube_studio_extras.py falha no fullmatch de rótulos de visualizações, a causa costuma ser alteração nos textos da interface do YouTube; o certo é atualizar os padrões de regex para contemplar novas variações de idioma.
+- Quando o wmic falha por CreationDate intermitente e retorna dicionário vazio, a causa costuma ser lentidão do WMI no Windows; o certo é implementar fallback seguro para a listagem de processos do controlador.
+- Nunca tire uma proteção do código explicada em comentário, como travas contra laços infinitos ou controle de memória.
+- Nunca enfraqueça a análise de nudez e censura pulando quadros ou tratando falhas de leitura do OpenCV como aprovado.
+- Nunca altere, recorte, mova ou apague mídias da dona; anote o ocorrido e alerte-a.
+- Nunca mexa em configurações de postagem ou fuso horário para forçar envios antecipados.
+- Nunca rode rotinas de postagem manualmente nem pare ou inicie tarefas agendadas do sistema.
+- Nunca apague arquivos de controle como model_health.json ou substitua modelos do Gemini sem teste prévio de funcionamento real.
+- Nunca copie arquivos de cookies ou realize logins manuais não autorizados em pastas de postagem.
+- Nunca remova travas de segurança da cadeia de execução ou pausas por RAM sem compreender o motivo de sua existência.
+- Nunca repita comandos SSH que disparam renderizações paralelas indevidas no PC2.
+- Nunca execute comandos pip install no venv sem manifesto oficial do projeto.

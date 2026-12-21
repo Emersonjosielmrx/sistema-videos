@@ -1,27 +1,39 @@
-# Vigilância 24 h — 2026-12-20T19:50:58
+# Vigilância 24 h — 2026-12-20T23:50:57
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (22)
+## Alarmes desta volta (34)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
 - tarefa GloboSolar_Reel terminou com erro 267014
 - facebook: mesmo erro 6x em 6 h
 - facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 394 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 309 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 392 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 267 h (limite 30 h)
+- Facebook Assist-IA Investimentos: 0 Reels hoje
+- Facebook Invento React: 0 Reels hoje
+- Facebook Comédia Noturna: 0 Reels hoje
+- Facebook Fio da Meada: 0 Reels hoje
+- Facebook Forja React: 0 Reels hoje
+- Facebook Mundo Que Não Existe: 0 Reels hoje
+- Facebook Inovare Manhwa Hindi: 0 Reels hoje
+- Facebook Inovare Manhwa Thai: 0 Reels hoje
+- Facebook Inovare Manga Indonesia: 0 Reels hoje
+- Facebook Jornal com IA: 0 Reels hoje
+- Facebook Entrevista com IA: 0 Reels hoje
+- Facebook Alucina AI: 0 Reels hoje
+- Facebook Mentoria com IA: 0 Reels hoje
+- Carrossel Advance Solar: sem sucesso há 398 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 313 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 396 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 271 h (limite 30 h)
 - Longos no YouTube: sem sucesso há 9999 h (limite 36 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
+- canal imovelemfoco com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - celulares: 5 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 20 06:10)
 - [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 20 06:20)
-- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 20 17:20)
-- [ronda] TAREFAS COM ERRO: RecapCentralCasaLiberar (0x1, 18 21:05)
-- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 143 h (limite 30 h)
-- [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
+- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 20 21:20)
+- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 147 h (limite 30 h)
 - [ronda] sti: [sti] !! FORA
 - [ronda] asus: !! servicos falhos: user@113.service
 - [ronda] asus: !! servicos do usuario falhos: filter-chain.service
@@ -139,9 +151,6 @@
 - [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): AbrirLoginBilio_20dez (-)
 
 ## Últimos fechados
-- [dona] Facebook Inovare Manhwa Hindi: 0 Reels hoje — gemini-4-argon / -
-- [dona] canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) — gemini-4-argon / -
-- [sem_mudanca] [ronda] asusx: !! servicos falhos: bluetooth.service systemd-coredump@0-3015264-0.service testes-mint.service — gemini-4-argon / -
 - [sem_mudanca] [ronda] TAREFAS COM ERRO: ClaudePonte59 (0x8007042B, 03 13:15) — gemini-4-argon / -
 - [sem_mudanca] [ronda] TAREFAS COM ERRO: JacquelineVeoCards (0x8007042B, 04 14:28) — gemini-4-argon / -
 - [sem_mudanca] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): JacquelineVeoCards — gemini-4-argon / -
@@ -154,6 +163,9 @@
 - [falso] facebook: mesmo erro 6x em 6 h — - / -
 - [falso] [ronda] TAREFAS COM ERRO: MonitorArgon (0x41306, 20 10:14) — - / -
 - [falso] facebook: mesmo erro 6x em 6 h — - / -
+- [falso] facebook: mesmo erro 6x em 6 h — - / -
+- [falso] Facebook Assist-IA Investimentos: 0 Reels hoje — - / -
+- [falso] Facebook Inovare Manhwa Hindi: 0 Reels hoje — - / -
 
 ## Placar dos consertadores
 - **gemini-4-argon**: 155 casos, nota 2% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/28 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/3 (voltou 0), sem-sucesso-longos: 0/3 (voltou 0), sem-sucesso-msenergy: 0/3 (voltou 0), postagem-celulares: 0/17 (voltou 0), ronda-tarefa: 0/55 (voltou 0), ronda-producao-de-video: 0/5 (voltou 0), sem-sucesso-cortes: 0/3 (voltou 0), ronda-asusx: 0/7 (voltou 0), ronda-maquinas: 0/2 (voltou 0), ronda-sti: 0/2 (voltou 0), ronda-estado: 0/1 (voltou 0), postagem-facebook: 0/7 (voltou 0), sem-sucesso-claude-code-video: 0/2 (voltou 0), saude-solar: 0/5 (voltou 0)

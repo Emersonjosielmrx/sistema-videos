@@ -365,13 +365,13 @@
    "email": "fabricadeautomacoes0@gmail.com",
    "apelido": "fabricadeautomacoes0",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-20T13:52",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-12-20T21:58",
+   "erros_seguidos": 2,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 458,
-    "erros": 226,
-    "seg_total": 19021.3
+    "ok": 467,
+    "erros": 231,
+    "seg_total": 21328.6
    },
    "volta_exata": false,
    "voltou_em": "2026-12-07T13:03",
@@ -567,12 +567,12 @@
    "email": "entrevistacomia@gmail.com",
    "apelido": "entrevistacomia",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-20T16:15",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-20T22:25",
+   "erros_seguidos": 2,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 30,
-    "erros": 161,
+    "erros": 163,
     "seg_total": 1313.3
    },
    "ultimo_erro": "entrevistacomia: ressincronização pelo cofre falhou (conta deslogada?)",
