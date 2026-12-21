@@ -1,5 +1,6 @@
 # CLAUDE-CODE-VIDEO — DECISÕES (mais nova em cima)
 
+- 21/12 02:27 [melhorador] APLICADO: exigir_variacao_movimento_elementos_e_cenas (remotion/EDITOR.md) — hipótese: Aumentar a exigência de variação de movimento para 8% combate diretamente cenas estáticas e congeladas, elevando a nota do quesito movimento.; base 1ª versão 8.67; julga em 2 vídeo(s) de anuncio; desfazer: copiar 20261221_022717_EDITOR.md de volta. Modelos: {'analista': 'agy/gemini-3.8-flash-high', 'propositor': 'agy/gemini-3.8-flash-high', 'critico': 'agy/gemini-3.8-flash-high'}
 - 20/12 23:03 [melhorador] ficou: exigir_movimento_continuo_elementos_e_camadas — 1ª versão 7.17 → 8.62
 - 20/12 19:13 [melhorador] APLICADO: exigir_movimento_continuo_elementos_e_camadas (remotion/EDITOR.md) — hipótese: Aumentar rigorosamente o patamar de movimento exigido nas cenas e elementos para combater o defeito recorrente de cenas excessivamente estáticas com baixo movimento (<4%).; base 1ª versão 7.17; julga em 2 vídeo(s) de anuncio; desfazer: copiar 20261220_191318_EDITOR.md de volta. Modelos: {'analista': 'agy/gemini-3.8-flash-high', 'propositor': 'agy/gemini-3.8-flash-high', 'critico': 'agy/gemini-3.8-flash-high'}
 - 20/12 14:22 [melhorador] ficou: Garantir margens seguras e espaçamento nas legendas e textos — 1ª versão 6.58 → 7.75

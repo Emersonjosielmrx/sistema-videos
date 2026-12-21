@@ -1738,3 +1738,13 @@ STATUS: OK
 
 ## 20261220_1955 — recap longo: 19 de 19 GPUs sem conta (sem conta livre/verificada); contas verificadas: 0 de 90
 - Motivo / O que achei: anime_health_monitor.log relata recap longo sem contas livres/verificadas disponíveis (0 de 90). | Causa provável: Esgotamento temporário das cotas das contas nas plataformas de geração para o lote atual de recaps longos. | CONSERTO PROPOSTO: Nenhum (Modo Só Aviso — aguardar a renovação natural das cotas e liberação das contas). | Estado: NADA A FAZER
+## 20261221_0155 — recap longo: 19 de 19 GPUs sem conta (sem conta livre/verificada); contas verificadas: 0 de 90
+- Motivo / O que achei: vigia_geral.log relata "recap longo: 19 de 19 GPUs sem conta (sem conta livre/verificada); contas verificadas: 0 de 90".
+- Causa provável: Esgotamento temporário das cotas das contas livres/verificadas nas plataformas de geração para o lote atual de recaps longos, com 0 contas verificadas disponíveis em 90.
+- CONSERTO PROPOSTO: Nenhum necessário no código principal (Modo Só Aviso); aguardar renovação natural das cotas diárias de contas ou verificação de novas contas.
+- Estado: NADA A FAZER
+## 20261221_0355 — Bilionário Noturno: timeout no YouTube Studio ao carregar página de upload
+- Motivo / O que achei (parceiro_postar.log): [2026-12-21 03:46:22] Bilionário Noturno: não subiu sem-obra-49e6f2_cap1_20261220 (erro: Error: Page.goto: net::ERR_TIMED_OUT at https://studio.youtube.com/channel/UC5a8hc96KXJ62xak5vGYosQ/videos/upload?d=ud&hl=pt-BR)
+- Causa provável: Lentidão momentânea de rede ou instabilidade temporal no carregamento da página de upload do YouTube Studio pelo Playwright no canal Bilionário Noturno.
+- CONSERTO PROPOSTO: Nenhum (Modo só aviso / Ocorrência transitória de rede idêntica a casos anteriores, resolvida na tentativa subsequente pelo próprio fluxo).
+- Estado: NADA A FAZER
