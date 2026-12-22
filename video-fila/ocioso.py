@@ -181,6 +181,25 @@ def _buscar_parceiro_pc2():
     return rodando
 
 
+def _pc2_culpa_do_video(logpc2):
+    """22/12: fonte SEM FALA (a IA marcou a transcricao como LIXO, ou ela veio vazia) e defeito do VIDEO, nao do PC2 -
+    igual ao STI (09/12) e ao PC3 (12/11). 3 fontes mudas seguidas paravam o PC2 por 2 h (22/12 01:52). "roteiro com 0
+    frase" sozinho NAO vale: tambem sai quando a IA esta fora (403 da Antigravity em 20/12), e ai a pausa e certa.
+    PC2_FALHA_VIDEO_NAO_CONTA=0 volta ao antigo."""
+    if os.environ.get("PC2_FALHA_VIDEO_NAO_CONTA", "1") == "0":
+        return False
+    v = _ssh(f'findstr /c:"marcou a transcri" /c:"parece vazia ou sem texto" "{logpc2}"')
+    if not (v.stdout or b"").strip():
+        # 22/12 03h: video mudo de vez ("sem transcricao disponivel"): so vale se o Whisper base RODOU e nao achou texto
+        # (Whisper que quebrou nao escreve estas linhas e continua contando como falha da maquina).
+        v = _ssh(f'findstr /c:"model=base) texto curto demais" /c:"model=base) output inesperado" "{logpc2}"')
+        t = _ssh(f'findstr /c:"[auto] sem transcri" "{logpc2}"')
+        if not ((v.stdout or b"").strip() and (t.stdout or b"").strip()):
+            return False
+    ia = _ssh(f'findstr /c:"auth falhou" /c:"upstream error" "{logpc2}"')
+    return not (ia.stdout or b"").strip()
+
+
 def _fechar_short_pc2(est, trouxe):
     """Registra o fim de um Short do PC2: feito (e chama a postagem) ou falha (máquina = volta pra fila)."""
     vid = est["id"]
@@ -206,6 +225,9 @@ def _fechar_short_pc2(est, trouxe):
             tent = FEITOS / "_feitos_short_attempted.txt"
             tent.write_text("".join(l + "\n" for l in tent.read_text(encoding="utf-8").split() if l != vid),
                             encoding="utf-8")
+        if not maquina and _pc2_culpa_do_video(logpc2):
+            log(f"PC2: o Short {vid} não saiu por causa do VÍDEO (sem fala) — não conta como falha da máquina")
+            return
         seguidas = _pc2_falhas() + 1
         PC2_FALHOU.write_text(json.dumps({"seguidas": seguidas, "id": vid, "log": logpc2,
                                           "quando": datetime.now().isoformat(timespec="seconds")}), encoding="utf-8")
@@ -694,6 +716,52 @@ def encher_pilha(max_seg=600):
     return entrou
 
 
+def _fonte_muda(pasta, tipo):
+    """22/12 chefe: True = fonte SEM FALA (descarta antes de ir pro notebook). De 17 a 22/12, 54 de 127 Shorts de pesca
+    foram enviados e voltaram sem video por falta de fala (~10 min de notebook cada). Transcreve aqui pelo Groq (2-4 s,
+    pelo proxy dele). Fala em portugues vai junto como cap.pt.vtt (o notebook nao precisa do whisper tiny).
+    Groq fora ou qualquer erro = deixa passar, como antes. FONTE_MUDA=0 desliga."""
+    if os.environ.get("FONTE_MUDA", "1") == "0" or tipo == "filme_sem_voz":
+        return False
+    pasta = Path(pasta)
+    if any(pasta.glob("cap*.vtt")):
+        return False
+    video = next(iter(sorted(pasta.glob("*.mp4"))), None)
+    if not video:
+        return False
+    wav = pasta / "_fala.wav"
+    try:
+        r = _run_seguro(["ffmpeg", "-y", "-v", "error", "-t", "600", "-i", str(video), "-vn", "-ac", "1", "-ar", "16000",
+                         str(wav)], capture_output=True, timeout=180, creationflags=_SEM_JANELA)
+        if r.returncode != 0 or not wav.exists():
+            return False
+        if r"D:\manhwa-react" not in sys.path:
+            sys.path.append(r"D:\manhwa-react")
+        from mr import groq_api
+        j = groq_api.transcrever(str(wav), idioma="auto", palavras=False, timeout=60)
+        if not isinstance(j, dict) or not isinstance(j.get("text"), str):
+            return False
+        txt = j["text"].strip()
+        if len(txt) <= 50:  # mesmo corte do anime_fetch.transcribe_whisper
+            return True
+        if str(j.get("language") or "").lower() in ("portuguese", "pt") and len(txt) > 100 and j.get("segments"):
+            def _h(t):
+                ms = int(float(t) * 1000)
+                return f"{ms // 3600000:02d}:{ms // 60000 % 60:02d}:{ms // 1000 % 60:02d}.{ms % 1000:03d}"
+            linhas = ["WEBVTT", ""]
+            for g in j["segments"]:
+                t = " ".join(str(g.get("text", "")).split())
+                if t:
+                    linhas += [f"{_h(g.get('start', 0))} --> {_h(g.get('end', 0))}", t, ""]
+            (pasta / "cap.pt.vtt").write_text("\n".join(linhas), encoding="utf-8")
+    except Exception as e:  # noqa: BLE001
+        log(f"[!] checagem de fala falhou ({type(e).__name__}) - segue sem ela")
+    finally:
+        wav.unlink(missing_ok=True)
+    return False
+
+
+
 def preparar_proximo_pc2():
     """AlimentarPC2 chama quando o PC2 está sem vaga (ou logo depois de disparar): deixa 1 Short pronto aqui. Mesma trava
     do disparo (não escolhe o mesmo vídeo que um disparo em andamento). True se preparou."""
@@ -780,6 +848,10 @@ def preparar_proximo_pc2():
                             encoding="utf-8")
             shutil.rmtree(pasta, ignore_errors=True)
             return False
+        if _fonte_muda(pasta, escolha[1]):  # fica em _attempted: ninguem escolhe de novo
+            log(f"fonte MUDA descartada antes do notebook: {cand['id']} [{escolha[1]}] pra {alvo['nome']}")
+            shutil.rmtree(pasta, ignore_errors=True)
+            return True  # segue pro proximo da rodada (encher_pilha para no False; o '+N' do log dele conta este)
         (pasta / "meta.json").write_text(json.dumps(
             {"cand": cand, "alvo": {k: alvo[k] for k in ("nome", "handle", "canal")}, "fonte": escolha[0],
              "tipo": escolha[1], "rodizio": escolha[2] if len(escolha) == 3 else None, "quando": time.time()},

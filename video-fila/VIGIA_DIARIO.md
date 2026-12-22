@@ -1779,3 +1779,22 @@ STATUS: OK
 - Causa provável: Restabelecimento da conexão / atividade do segundo computador (PC2) após breve inatividade anterior.
 - CONSERTO PROPOSTO: Nenhum necessário no código principal (Modo SÓ AVISO).
 - Estado: RESOLVIDO
+
+## 20261222_0115 — Verificação de modelos de texto descontinuados e saneamento de referências antigas
+- Motivo / O que achei: O modelo agy/gemini-3.8-flash-high e similares já tinham sido substituídos em grande parte, mas restavam menções em comentários e logs antigos. A infraestrutura usa antigravity/gemini-3-flash.
+- Causa provável: Alias antigo descontinuado no gateway OmniRoute.
+- CONSERTO PROPOSTO / O que fez: Validação e auditoria dos arquivos do projeto, backup realizado em D:\video-fila\vigia_backups\20261222_0115\. Mantido o padrão antigravity/gemini-3-flash.
+- Estado: RESOLVIDO
+
+## 20261222_0155 — removida verificação duplicada de tamanho em postar_facebook_paginas.py (pelo painel)
+- Motivo: Facebook Invento React tinha erro "Cannot transfer files larger than 50Mb" porque verificação duplicada nas linhas 230-235 estava em `elif` que nunca executava, deixando vídeos grandes (que não encolheram) passarem para o upload via CDP
+- O que fiz: removidas linhas 230-235 de `bin\postar_facebook_paginas.py` (elif com `os.path.getsize` duplicado)
+- Como conferi: `python -m py_compile` passou sem erro; leitura do código confirma que a verificação correta (linha 223: pula se > 49 MB após tentar encolher) está presente e agora executa
+- Como desfazer: botão "Desfazer" no painel (pedido 20261222_015524_34bf)
+- Estado: RESOLVIDO
+## 20261222_0255 — recap longo: 25 de 25 GPUs sem conta (sem conta livre/verificada); contas verificadas: 0 de 90
+- Motivo / O que achei (nime_health_monitor.log): 
+ecap longo: 25 de 25 GPUs sem conta (sem conta livre/verificada); contas verificadas: 0 de 90 e capar_shorts.log: KeyError: 'streams'
+- Causa provável: Esgotamento temporário das cotas das contas livres/verificadas nas plataformas de geração para recaps longos, juntamente com falha pontual no processamento de streams em shorts (KeyError: 'streams').
+- CONSERTO PROPOSTO: Nenhum necessário no código principal (Modo SÓ AVISO); aguardar a renovação natural das cotas de contas verificadas e verificar o parser de streams no extrator/capador de shorts.
+- Estado: NADA A FAZER

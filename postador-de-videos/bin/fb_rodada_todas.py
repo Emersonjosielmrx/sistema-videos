@@ -3,7 +3,7 @@ Chrome e na saída dela; espera todos e junta a saída no log da tarefa. A conta
 MS energy posta pelo postar_ms_energy, com os vídeos do Instagram).
     python fb_rodada_todas.py
 """
-import json, os, subprocess, sys
+import json, os, subprocess, sys, time
 from pathlib import Path
 
 BIN = Path(__file__).resolve().parent
@@ -31,9 +31,12 @@ for c in contas:
                                 cwd=str(BIN), stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True,
                                 encoding="utf-8", errors="replace", env=dict(os.environ, PYTHONUTF8="1"),
                                 creationflags=0x08000000)
+# 22/12 chefe: prazo UNICO para todas as contas. Antes eram 55 min por conta, uma depois da outra: em 21/12 a
+# mundosolar1995 presa levou a rodada a 75 min e a emersonjosiel02 perdeu a rodada seguinte (FB 81 -> 47 no dia).
+PRAZO = time.time() + float(os.environ.get("FB_RODADA_S", "3300"))
 for c, p in procs.items():
     try:
-        out, _ = p.communicate(timeout=3300)
+        out, _ = p.communicate(timeout=max(1, PRAZO - time.time()))
     except subprocess.TimeoutExpired:
         subprocess.run(["taskkill", "/PID", str(p.pid), "/T", "/F"], capture_output=True)
         # 07/12: antes a saída da rodada morta era jogada fora (o log só dizia "passou de 55 min" mesmo com Reels

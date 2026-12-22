@@ -1,9 +1,9 @@
-Último vídeo do Claude Code Video: Hermes Call (inovarecom.ia) — 21/12 23:21
-Título: Hermes Call: ligações com IA 24h no WhatsApp
-Arquivo original: D:\sistema\1-VIDEO\1-producao\anuncios\claude-code-video\saida\inovarecom.ia\inovarecom_ia_20261221_210046.mp4
-Nota dos verificadores (melhor versão): 8.75
-  rodada 1: 8.75 {'legibilidade': 10.0, 'movimento': 9.0, 'roteiro_marca': 9.0, 'diretor': 7.0}
-  rodada 2: 8.75 {'legibilidade': 10.0, 'movimento': 7.0, 'roteiro_marca': 10.0, 'diretor': 8.0}
-  rodada 3: 8.75 {'legibilidade': 10.0, 'movimento': 7.0, 'roteiro_marca': 10.0, 'diretor': 8.0}
+Último vídeo do Claude Code Video: Globo Solar (globosolarenergiag) — 22/12 03:51
+Título: Energia solar em Concórdia do Pará: casa, comércio e campo
+Arquivo original: D:\sistema\1-VIDEO\1-producao\anuncios\claude-code-video\saida\globosolarenergiag\globosolarenergiag_20261222_022048.mp4
+Nota dos verificadores (melhor versão): 9.0
+  rodada 1: 8.25 {'legibilidade': 9.0, 'movimento': 8.0, 'roteiro_marca': 10.0, 'diretor': 6.0}
+  rodada 2: 7.75 {'legibilidade': 10.0, 'movimento': 6.0, 'roteiro_marca': 9.0, 'diretor': 6.0}
+  rodada 3: 9.0 {'legibilidade': 10.0, 'movimento': 9.0, 'roteiro_marca': 10.0, 'diretor': 7.0}
 
 Quer opinar? Escreva em SUA_OPINIAO.txt (abaixo da linha). O próximo vídeo já usa a sua opinião como regra mais forte que a dos verificadores.

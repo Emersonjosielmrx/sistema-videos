@@ -207,12 +207,12 @@
    "email": "aulasrevolution@gmail.com",
    "apelido": "aulasrevolution",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-20T18:41",
-   "erros_seguidos": 2,
+   "ultimo_uso": "2026-12-22T00:45",
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 332,
-    "erros": 46,
+    "erros": 48,
     "seg_total": 12067.3
    },
    "ultimo_erro": "aulasrevolution: ressincronização pelo cofre falhou (conta deslogada?)",
@@ -339,45 +339,49 @@
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "confirmar_volta": true,
    "espera_min": 14,
-   "sem_cota_ate": "2026-12-21T22:03",
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "sem_cota_ate": "2026-12-21T22:03"
   },
   {
    "email": "e4487017@gmail.com",
    "apelido": "e4487017",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-21T18:52",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-12-22T03:02",
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 448,
-    "erros": 193,
-    "seg_total": 29481.2
+    "ok": 480,
+    "erros": 196,
+    "seg_total": 33280.4
    },
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
-   "volta_exata": true,
+   "volta_exata": false,
    "voltou_em": "2026-12-01T00:53",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "confirmar_volta": true,
+   "espera_min": 14,
+   "sem_cota_ate": "2026-12-22T03:17",
    "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "fabricadeautomacoes0@gmail.com",
    "apelido": "fabricadeautomacoes0",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-22T00:02",
-   "erros_seguidos": 2,
+   "ultimo_uso": "2026-12-22T00:27",
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 472,
-    "erros": 240,
-    "seg_total": 22771.9
+    "ok": 480,
+    "erros": 244,
+    "seg_total": 24741.2
    },
    "volta_exata": false,
    "voltou_em": "2026-12-07T13:03",
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true
+   "confirmar_volta": true,
+   "espera_min": 14,
+   "sem_cota_ate": "2026-12-22T00:42",
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "inovarecap@gmail.com",

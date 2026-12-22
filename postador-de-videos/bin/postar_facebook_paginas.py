@@ -227,12 +227,6 @@ def postar_um(chave, pag, cfg, cat, reg, preview=False):
             continue
         if ok is not None:
             catalogo.liberar(mp4)
-        elif os.path.getsize(str(mp4)) > float(os.environ.get("FB_CHROME_MAX_MB", "48")) * 1e6:
-            # 07/12: o Chrome recusa arquivo > 50 MB ("Cannot transfer files larger than 50MB") e gastava 3 tentativas +
-            # minutos da rodada. Sem API, pula para o próximo vídeo (o grande fica na fila para quando a API voltar).
-            print(f"   pulo pelo Chrome: {os.path.getsize(str(mp4)) / 1e6:.0f} MB > limite do Chrome", flush=True)
-            catalogo.liberar(mp4)
-            continue
         else:
           porta, proc = fb_contas.abrir(conta)
           try:

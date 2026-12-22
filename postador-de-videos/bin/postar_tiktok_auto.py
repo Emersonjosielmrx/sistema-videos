@@ -339,6 +339,10 @@ def filas(cfg, posted):
         elif conta in fortes and vw < 50:
             # 21/12 chefe: conta com <50 views na ultima medicao posta pouco (nao gasta estoque nem a vez do IP das boas).
             base = min(base, int(cfg.get("max_conta_sem_views", 2)))
+        # 22/12 chefe: em dezembro (contas com 300+ views) 60% dos posts das 21-23h tiveram view, contra 21-35% nas outras
+        # faixas; a cota ia embora de madrugada. Antes das 21h guarda reserva_noite posts (padrao 2) das contas com view.
+        if vw >= 50 and datetime.now().hour < int(cfg.get("noite_inicio", 21)):
+            base = max(1, base - int(cfg.get("reserva_noite", 2)))
         resta = max(0, base - feitos[conta])
         m = minutos_desde_ultimo(posted, conta)
         if m is not None and m < gap:
@@ -371,6 +375,32 @@ def como_logar(r):
     if r.get("cofre"):
         return f"deslogada do TikTok: python D:\\logins-google\\cofre.py logar {r['cofre']} e entrar no tiktok.com"
     return f"deslogada do TikTok: abrir o Chrome do perfil chrome-profiles na porta {r.get('porta')} e entrar no tiktok.com"
+
+
+def esperar_posts(futs, lim_min, log_fn):
+    """22/12 chefe: espera os posts da rodada; devolve as contas presas se NENHUM terminar em lim_min minutos.
+    Em 21/12 a emersonjosiel2027 (asus) ficou presa e segurou a rodada das 23:16 as 00:08 (corte de 60 min do etapa.py).
+    Grava onde cada thread esta parada em logs/tiktok_travado.txt."""
+    from concurrent.futures import FIRST_COMPLETED, wait
+    falta, ult = set(futs), time.time()
+    while falta:
+        prontos, falta = wait(falta, timeout=min(30, lim_min * 60), return_when=FIRST_COMPLETED)
+        if prontos:
+            ult = time.time()
+        elif time.time() - ult >= lim_min * 60:
+            presas = sorted(futs[x] for x in falta)
+            log_fn(f"RODADA PRESA: {lim_min:g} min sem nenhum post terminar ({', '.join(presas)})")
+            try:
+                import faulthandler
+                arq = Path(__file__).resolve().parents[1] / "logs" / "tiktok_travado.txt"
+                with open(arq, "a", encoding="utf-8") as a:
+                    a.write(f"\n=== {datetime.now():%d/%m %H:%M} presas: {', '.join(presas)}\n")
+                    a.flush()
+                    faulthandler.dump_traceback(file=a, all_threads=True)
+            except Exception as e:  # noqa: BLE001
+                log_fn(f"  nao gravei o travamento: {e}")
+            return presas
+    return []
 
 
 def main():
@@ -615,7 +645,7 @@ def main():
                        if isinstance(r.get("maquina"), list)}) or 2
     with ThreadPoolExecutor(max_workers=n_notebooks) as pool:
         for rodada in range(max((r for _, r, _ in plano.values()), default=0)):
-            pendentes = []
+            pendentes = {}
             for conta, (r, resta, cand) in plano.items():
                 if conta in dead or rodada >= resta:
                     continue
@@ -627,11 +657,16 @@ def main():
                     no_prazo = False
                     break
                 if r.get("maquina"):
-                    pendentes.append(pool.submit(um_post_seguro, conta, r, cand))
+                    pendentes[pool.submit(um_post_seguro, conta, r, cand)] = conta
                 else:
                     um_post_seguro(conta, r, cand)
-            for f in pendentes:  # a mesma conta não posta 2 de uma vez: a rodada seguinte espera esta acabar
-                f.result()
+            # a mesma conta nao posta 2 de uma vez: a rodada seguinte espera esta acabar (com limite: 22/12)
+            if esperar_posts(pendentes, float(cfg.get("presa_min", 25)), log):
+                trava.acquire(timeout=30)  # nao corta no meio da gravacao do registro
+                log("=== RESUMO TikTok ===")
+                log(f"Postados: {total['ok']} | Erros: {total['err']} | Perfis deslogados: {len(dead)} (rodada cortada)")
+                sys.stdout.flush()
+                os._exit(0)  # thread presa nao encerra sozinha; a proxima rodada comeca no horario
             if not no_prazo:
                 break
     total_ok, total_err = total["ok"], total["err"]

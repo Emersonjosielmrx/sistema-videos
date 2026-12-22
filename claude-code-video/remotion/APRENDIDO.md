@@ -1,4 +1,4 @@
-# Regras aprendidas (atualizado 21/12 23:21, depois de inovarecom_ia_20261221_210046)
+# Regras aprendidas (atualizado 22/12 03:51, depois de globosolarenergiag_20261222_022048)
 1. Construa o gancho inicial (0.0s–2.0s) com forte impacto visual dinâmico, punch-in imediato e selo de urgência/alto contraste em tela cheia, proibindo aberturas estáticas com apresentador parado em fundo genérico.
 2. Mantenha movimento dinâmico contínuo em 100% das cenas, garantindo variação de pixels superior a 4% (incluindo a cena final e cartões de CTA) e proibindo fundos ou quadros estáticos.
 3. Sincronize milimetricamente o término exato de cada áudio, legenda e transição visual no frame exato, proibindo cortes visuais antecipados ou atrasados que atropelem a fala.
@@ -8,7 +8,7 @@
 7. Posicione a legenda karaokê exclusivamente na faixa inferior segura (y=1320 a y=1580) sobre caixa opaca (>= 85%), em blocos de 2–4 palavras completas, sem duplicar texto nem truncar trechos nas bordas.
 8. Garanta respiro mínimo de 40 px e zero sobreposição entre títulos, legendas, cards, botões de CTA e o rosto do apresentador.
 9. Posicione o apresentador oficial ou PIP com recorte limpo, margem mínima de 40 px das bordas e área do rosto 100% livre de sobreposições de textos ou duplicidade no mesmo quadro.
-10. Substitua caixas estáticas estilo slide por motion design com revelação progressiva sincronizada à fala (0.2s–0.3s por item), limite de 3–4 itens e estritamente fiéis aos fatos do briefing.
+10. Substitua caixas estáticas estilo slide por motion design fluido e cartões interativos dinâmicos com revelação progressiva sincronizada à fala (0.2s–0.3s por item) e elementos visuais de destaque (gráficos e simulações comerciais), limitados a 3–4 itens e estritamente fiéis aos fatos do briefing.
 11. Renderize simulações de chat, menus e mockups em escala grande (>= 75% da largura, fonte interna >= 34 px) com moldura nítida e microanimações progressivas.
 12. Alterne enquadramentos, composições, layouts e fundos a cada transição (variação visual > 15%), proibindo repetir composições monótonas consecutivas.
 13. Introduza apresentadores, produtos e fotos com transições fluidas de motion design e movimento pronunciado de câmera/zoom, proibindo entradas secas ou fotos congeladas.

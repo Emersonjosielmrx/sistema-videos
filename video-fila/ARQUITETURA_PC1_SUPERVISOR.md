@@ -556,3 +556,8 @@ Medido: 1.645 Shorts de parceiro PRONTOS; 377 presos em 17 canais travados pelo 
 - 21/12 19h40 CHEFE: DESFEITO instagram 5/165 -> voltou .bak_21dez_max (4/dia, 180). Motivo: 17/12 (1 dia apos 3->4) fakenews.ia4 e inovaremanhwabr4 'inactive' no mesmo dia; dona pediu 'sem prejudicar'.
 - 21/12 21h CHEFE: postar_tiktok_auto.filas: conta com <50 views na ultima medicao = max_conta_sem_views (cfg tiktok, padrao 2)/dia. bak .bak_21dez_semviews
 - 21/12 23h30 CHEFE: tiktok inovaremanhwaversefrench pausada (recusa ao relogar repetida). bak reuso_plataformas.json.bak_21dez_french
+- 22/12 00h30 CHEFE: postar_tiktok_auto.esperar_posts: 25 min (cfg tiktok presa_min) sem post terminar = corta a rodada e grava logs/tiktok_travado.txt. bak .bak_22dez_presa
+- 22/12 01h30 CHEFE: tiktok filmescomia1 (captcha) e inovaremanhwaverseviet (recusa) pausadas. bak reuso_plataformas.json.bak_22dez_recusas
+- 22/12 02h40 CHEFE: postar_tiktok_auto.filas guarda reserva_noite (2) posts das contas com 50+ views para depois das 21h (cfg noite_inicio); bak .bak_22dez_noite. facebook_paginas.json assistia +tags vendas,direito; bak .bak_22dez_vendas
+- 22/12 02h50 CHEFE: fb_rodada_todas.py prazo unico de 55 min para as contas (antes 55 min cada, em sequencia). bak .bak_22dez_prazo
+- 22/12 03h40 CHEFE: ocioso._fonte_muda: ao preparar a pilha transcreve pelo Groq; <=50 letras = descarta antes do notebook; pt vai como cap.pt.vtt. FONTE_MUDA=0 desliga. bak ocioso.py.bak_22dez_muda

@@ -1,465 +1,467 @@
 {
- "_leia": "Páginas do Facebook (dona 19-20/11/2026). Cada conta só abre pela 'saida' dela (fb_contas.abrir confere). Página -> canal(is) do YouTube cujos vídeos ela reposta (catalogo). MS Energy NÃO entra aqui: é produto de cliente, posta pelo postar_ms_energy (trava_empresa).",
- "contas": {
-  "msenergypara": {
-   "fb_user": "100034440531020",
-   "perfil": "D:\\logins-google\\chrome-profiles\\msenergypara",
-   "porta": 9401,
-   "saida": "casa"
+  "_leia": "Páginas do Facebook (dona 19-20/11/2026). Cada conta só abre pela 'saida' dela (fb_contas.abrir confere). Página -> canal(is) do YouTube cujos vídeos ela reposta (catalogo). MS Energy NÃO entra aqui: é produto de cliente, posta pelo postar_ms_energy (trava_empresa).",
+  "contas": {
+    "msenergypara": {
+      "fb_user": "100034440531020",
+      "perfil": "D:\\logins-google\\chrome-profiles\\msenergypara",
+      "porta": 9401,
+      "saida": "casa"
+    },
+    "emersonjosiel02": {
+      "fb_user": "61596623373095",
+      "email": "emersonjosiel02@gmail.com",
+      "porta": 9798,
+      "saida": "rnprmtfo-58"
+    },
+    "mundosolar1995": {
+      "fb_user": "100034294789062",
+      "email": "mundosolar1995@gmail.com",
+      "perfil": "D:\\logins-google\\cofre\\perfis\\mundosolar1995",
+      "porta": 9746,
+      "saida": "rnprmtfo-69",
+      "_obs": "20/11 Mund Solar II; loga pela casa, opera pelo Webshare -69 (testado). Conta pessoal com amigos reais; só reels de entretenimento neutro."
+    },
+    "inovare_rastreio": {
+      "fb_user": "100090904803127",
+      "email": "inovare_rastreio",
+      "perfil": "D:\\logins-google\\cofre\\perfis\\fb_tentar_numeros",
+      "porta": 9757,
+      "saida": "rnprmtfo-37",
+      "_obs": "20/11 Inovare Rastreio conta nova; loga casa opera -37; criar poucas."
+    },
+    "emersonjosiel1995": {
+      "email": "emersonjosiel1995@gmail.com",
+      "porta": 9711,
+      "saida": "rnprmtfo-59",
+      "_obs": "25/11 dona: pode usar. IP antigo rnprmtfo-97 queimado (Kaggle) — só a -59. Páginas pessoais dela (MS energy=cliente, fica com msenergypara)."
+    }
   },
-  "emersonjosiel02": {
-   "fb_user": "61596623373095",
-   "email": "emersonjosiel02@gmail.com",
-   "porta": 9798,
-   "saida": "rnprmtfo-58"
-  },
-  "mundosolar1995": {
-   "fb_user": "100034294789062",
-   "email": "mundosolar1995@gmail.com",
-   "perfil": "D:\\logins-google\\cofre\\perfis\\mundosolar1995",
-   "porta": 9746,
-   "saida": "rnprmtfo-69",
-   "_obs": "20/11 Mund Solar II; loga pela casa, opera pelo Webshare -69 (testado). Conta pessoal com amigos reais; só reels de entretenimento neutro."
-  },
-  "inovare_rastreio": {
-   "fb_user": "100090904803127",
-   "email": "inovare_rastreio",
-   "perfil": "D:\\logins-google\\cofre\\perfis\\fb_tentar_numeros",
-   "porta": 9757,
-   "saida": "rnprmtfo-37",
-   "_obs": "20/11 Inovare Rastreio conta nova; loga casa opera -37; criar poucas."
-  },
-  "emersonjosiel1995": {
-   "email": "emersonjosiel1995@gmail.com",
-   "porta": 9711,
-   "saida": "rnprmtfo-59",
-   "_obs": "25/11 dona: pode usar. IP antigo rnprmtfo-97 queimado (Kaggle) — só a -59. Páginas pessoais dela (MS energy=cliente, fica com msenergypara)."
+  "paginas": {
+    "anime_noturno": {
+      "conta": "emersonjosiel02",
+      "id": "61596515978918",
+      "asset_id": "1417861988084594",
+      "nome": "Anime Noturno",
+      "postados_em": [
+        "Anime Noturno",
+        "Animescomia"
+      ],
+      "tags": [
+        "anime",
+        "animerecap",
+        "resumoanime",
+        "animeacao",
+        "animeshorts",
+        "recap",
+        "manhwa",
+        "manhwarecap",
+        "otaku",
+        "baki",
+        "naruto",
+        "onepiece",
+        "dragonball",
+        "animes"
+      ],
+      "por_dia": 3
+    },
+    "assistia": {
+      "conta": "emersonjosiel02",
+      "id": "61596895973699",
+      "asset_id": "1374366055769626",
+      "nome": "Assist-IA Investimentos",
+      "postados_em": [
+        "Assist-IA Investimentos",
+        "Empresário Inteligente IA",
+        "Lei e Lucro",
+        "Vendas que Escalam",
+        "Bilionário Noturno"
+      ],
+      "_tags": "20/11: o canal Assist-IA do YouTube recebe filme/dorama/anime do parceiro; a Página só leva FINANÇAS (hashtag da legenda).",
+      "tags": [
+        "finanças",
+        "financas",
+        "investimento",
+        "investimentos",
+        "cripto",
+        "trader",
+        "dinheiro",
+        "rendaextra",
+        "educacaofinanceira",
+        "bolsa",
+        "bitcoin",
+        "economia",
+        "empreendedorismo",
+        "negocios",
+        "bilionario",
+        "riqueza",
+        "milionario",
+        "vendas",
+        "direito"
+      ],
+      "por_dia": 3
+    },
+    "curiosidades": {
+      "conta": "emersonjosiel02",
+      "id": "61596465193153",
+      "asset_id": "1512516301935479",
+      "nome": "Curiosidades Noturnas",
+      "_criada": "20/11/2026 madrugada (dona: 'criar novas páginas nos 2 perfis'); tema com mais estoque no catálogo (#fatos 812)",
+      "postados_em": [
+        "Curiosidades Noturnas",
+        "Mistérios Noturnos",
+        "Tech Noturno",
+        "Bicho Noturno",
+        "Plantão das Histórias",
+        "Mundo Que Nao Existe",
+        "Fio da Meada",
+        "Assist-IA Investimentos",
+        "Anime Noturno"
+      ],
+      "tags": [
+        "fatos",
+        "curiosidades",
+        "vocesabia",
+        "misterio",
+        "misterios",
+        "ciencia",
+        "historia",
+        "curiosidade",
+        "tecnologia",
+        "animais",
+        "natureza",
+        "espaco"
+      ],
+      "por_dia": 3
+    },
+    "dorama": {
+      "conta": "emersonjosiel02",
+      "id": "61596836216941",
+      "asset_id": "1500570279800224",
+      "nome": "Dorama Noturno",
+      "_criada": "20/11/2026 madrugada; #dorama 349 no catálogo",
+      "postados_em": [
+        "Dorama Noturno",
+        "Assist-IA Investimentos",
+        "Curiosidades Noturnas",
+        "Filme Noturno",
+        "Anime Noturno"
+      ],
+      "tags": [
+        "dorama",
+        "kdrama",
+        "doramas",
+        "kdramas",
+        "cdrama",
+        "doramacoreano",
+        "novelacoreana"
+      ],
+      "por_dia": 3
+    },
+    "filmes": {
+      "conta": "emersonjosiel02",
+      "id": "61596498791760",
+      "asset_id": "1476150265579471",
+      "nome": "Filme Noturno",
+      "_criada": "20/11/2026 madrugada",
+      "postados_em": [
+        "Filme Noturno",
+        "Assist-IA Investimentos",
+        "CenaReact",
+        "Curiosidades Noturnas",
+        "Anime Noturno"
+      ],
+      "tags": [
+        "filme",
+        "filmes",
+        "cinema",
+        "cena",
+        "cenas",
+        "resumodefilme",
+        "filmeresumo",
+        "acao",
+        "suspense",
+        "terror",
+        "comedia",
+        "netflix",
+        "movie"
+      ],
+      "por_dia": 3
+    },
+    "cenareact": {
+      "conta": "msenergypara",
+      "id": "61596787199961",
+      "asset_id": "1481643501701965",
+      "nome": "Cena React",
+      "_criada": "2026-11-20T10:54 fb_criar_fila (TikTok emersonjosiel2029)",
+      "postados_em": [
+        "CenaReact"
+      ],
+      "tags": [],
+      "por_dia": 3,
+      "pausada": "20/11 dona: MS Energy é comercial — o perfil dela só posta os vídeos do Instagram da MS Energy, sem entretenimento"
+    },
+    "historias_em_frames": {
+      "conta": "msenergypara",
+      "id": "61596977871977",
+      "asset_id": "1479924051868167",
+      "nome": "Histórias em Frames",
+      "_criada": "2026-11-20T13:20 fb_criar_fila (TikTok emersonjosiel2027)",
+      "postados_em": [
+        "HistoriasEmFrames"
+      ],
+      "tags": [],
+      "por_dia": 3,
+      "pausada": "20/11 dona: MS Energy é comercial — o perfil dela só posta os vídeos do Instagram da MS Energy, sem entretenimento"
+    },
+    "bicho_noturno": {
+      "conta": "mundosolar1995",
+      "id": "61596612367790",
+      "asset_id": "1458065010730243",
+      "nome": "Bicho Noturno",
+      "_criada": "2026-11-20T19:41 fb_criar_fila (TikTok revolutionemerson2)",
+      "postados_em": [
+        "Bicho Noturno"
+      ],
+      "tags": [],
+      "por_dia": 4
+    },
+    "misterios_noturnos": {
+      "conta": "mundosolar1995",
+      "id": "61596532211496",
+      "asset_id": "1539363382587114",
+      "nome": "Mistérios Noturnos",
+      "_criada": "2026-11-20T20:40 fb_criar_fila (TikTok revolutionemerson3)",
+      "postados_em": [
+        "Mistérios Noturnos"
+      ],
+      "tags": [],
+      "por_dia": 4
+    },
+    "inventoreact": {
+      "conta": "mundosolar1995",
+      "id": "61596526811600",
+      "asset_id": "1504111332782751",
+      "nome": "Invento React",
+      "_criada": "2026-11-21T01:07 fb_criar_fila (TikTok emersonjosiel2026)",
+      "postados_em": [
+        "InventoReact"
+      ],
+      "tags": [],
+      "por_dia": 3
+    },
+    "comedia_noturna": {
+      "conta": "mundosolar1995",
+      "id": "61596656166640",
+      "asset_id": "1529416700245919",
+      "nome": "Comédia Noturna",
+      "_criada": "2026-11-21T04:35 fb_criar_fila (TikTok mundosolar1995)",
+      "postados_em": [
+        "Comedia Noturna",
+        "Comédia Noturna"
+      ],
+      "tags": [],
+      "por_dia": 3
+    },
+    "esporte_noturno": {
+      "conta": "emersonjosiel02",
+      "id": "61596508213132",
+      "asset_id": "1395768136960531",
+      "nome": "Esporte Noturno",
+      "_criada": "2026-11-21T08:45 fb_criar_fila (TikTok revolutionemerson1)",
+      "postados_em": [
+        "Esporte Noturno"
+      ],
+      "tags": [],
+      "por_dia": 3
+    },
+    "cartucho_react": {
+      "conta": "emersonjosiel02",
+      "id": "61596524354345",
+      "asset_id": "1463248943539824",
+      "nome": "Cartucho React",
+      "_criada": "2026-11-22T23:45 fb_criar_fila (TikTok emersonjosiel2030)",
+      "postados_em": [
+        "CartuchoReact"
+      ],
+      "tags": [],
+      "por_dia": 3
+    },
+    "fio_da_meada": {
+      "conta": "mundosolar1995",
+      "id": "61596454367452",
+      "asset_id": "1484857398042913",
+      "nome": "Fio da Meada",
+      "_criada": "2026-11-22T07:59 fb_criar_fila (TikTok emersonjosiel2031)",
+      "postados_em": [
+        "Fio da Meada"
+      ],
+      "tags": [],
+      "por_dia": 3
+    },
+    "inovare_manhwa_br": {
+      "conta": "emersonjosiel02",
+      "id": "61596777154756",
+      "asset_id": "1443341828865692",
+      "nome": "Inovare Manhwa BR",
+      "_criada": "2026-11-23T16:45 fb_criar_fila (TikTok inovaremanhwabr)",
+      "postados_em": [
+        "inovare manhwa br",
+        "inovaremanhwabr"
+      ],
+      "tags": [],
+      "por_dia": 3
+    },
+    "forja_react": {
+      "conta": "mundosolar1995",
+      "id": "61597072101865",
+      "asset_id": "1410757422125657",
+      "nome": "Forja React",
+      "_criada": "2026-11-23T17:00 fb_criar_fila (TikTok emersongenc)",
+      "postados_em": [
+        "ForjaReact"
+      ],
+      "tags": [],
+      "por_dia": 3
+    },
+    "mundo_que_nao_existe": {
+      "conta": "mundosolar1995",
+      "id": "61596590145789",
+      "asset_id": "1441503615713796",
+      "nome": "Mundo Que Não Existe",
+      "_criada": "2026-11-25T07:03 fb_criar_fila (TikTok comoseriasecomia)",
+      "postados_em": [
+        "MundoQueNaoExiste",
+        "Mundo Que Nao Existe"
+      ],
+      "tags": [],
+      "por_dia": 3
+    },
+    "tech_noturno": {
+      "conta": "emersonjosiel02",
+      "id": "61596895863122",
+      "asset_id": "1450193841512572",
+      "nome": "Tech Noturno",
+      "_criada": "2026-11-25T12:22 fb_criar_fila (TikTok seebotsia)",
+      "postados_em": [
+        "Tech Noturno"
+      ],
+      "tags": [],
+      "por_dia": 3
+    },
+    "manhwa_hindi": {
+      "conta": "mundosolar1995",
+      "id": "61596875493994",
+      "asset_id": "1491486447381716",
+      "nome": "Inovare Manhwa Hindi",
+      "_criada": "2026-11-25T13:27 fb_criar_fila (TikTok inovaremanhwaversehindi)",
+      "postados_em": [
+        "Inovaremanhwaversehindi"
+      ],
+      "tags": [],
+      "por_dia": 3
+    },
+    "manhwa_thai": {
+      "conta": "mundosolar1995",
+      "id": "61597160391775",
+      "asset_id": "1475738312284980",
+      "nome": "Inovare Manhwa Thai",
+      "_criada": "2026-11-25T20:35 fb_criar_fila (TikTok inovaremanhwaversethai)",
+      "postados_em": [
+        "Inovaremanhwaversethai"
+      ],
+      "tags": [],
+      "por_dia": 3
+    },
+    "manhwa_ind": {
+      "conta": "mundosolar1995",
+      "id": "61596818776753",
+      "asset_id": "1386034894602929",
+      "nome": "Inovare Manga Indonesia",
+      "_criada": "2026-12-03T16:14 fb_criar_fila (TikTok inovaremanhwaverseind)",
+      "postados_em": [
+        "YouTube inovaremanhwaverseind",
+        "inovaremanhwaverseind",
+        "Inovare Manga ind"
+      ],
+      "tags": [],
+      "por_dia": 3
+    },
+    "jornal_ia": {
+      "conta": "mundosolar1995",
+      "id": "61597037227181",
+      "asset_id": "1508054562385412",
+      "nome": "Jornal com IA",
+      "_criada": "2026-12-03T21:00 fb_criar_fila (TikTok jornalcomia)",
+      "postados_em": [],
+      "tags": [],
+      "por_dia": 3,
+      "temas_veo": [
+        "noticias_de_ia",
+        "tech_news"
+      ]
+    },
+    "entrevista_ia": {
+      "conta": "mundosolar1995",
+      "id": "61597395680728",
+      "asset_id": "1481489485047889",
+      "nome": "Entrevista com IA",
+      "_criada": "2026-12-04T01:15 fb_criar_fila (TikTok entrevistacomia)",
+      "postados_em": [],
+      "tags": [],
+      "por_dia": 5,
+      "temas_veo": [
+        "stand-up",
+        "humor_de_ia",
+        "cassetadas_ia"
+      ]
+    },
+    "alucina_ai": {
+      "conta": "mundosolar1995",
+      "id": "61597335774669",
+      "asset_id": "1455114837693846",
+      "nome": "Alucina AI",
+      "_criada": "2026-12-04T04:42 fb_criar_fila (TikTok canalalucinaai)",
+      "postados_em": [],
+      "tags": [],
+      "por_dia": 5,
+      "temas_veo": [
+        "surreal",
+        "morphing",
+        "ilusoes",
+        "ilusoes_de_otic",
+        "alucinaai"
+      ]
+    },
+    "mentoria_ia": {
+      "conta": "mundosolar1995",
+      "id": "61597169132642",
+      "asset_id": "1522148007642440",
+      "nome": "Mentoria com IA",
+      "_criada": "2026-12-04T15:19 fb_criar_fila (TikTok aulasrevolution)",
+      "postados_em": [],
+      "tags": [],
+      "por_dia": 3,
+      "temas_veo": [
+        "produtividade",
+        "aulas_ia"
+      ]
+    },
+    "fatos_curiosidades": {
+      "conta": "mundosolar1995",
+      "id": "61597392053381",
+      "asset_id": "1513703875160181",
+      "nome": "Fatos e Curiosidades IA",
+      "_criada": "2026-12-05T01:15 fb_criar_fila (TikTok emersonjosielmrx1995)",
+      "postados_em": [],
+      "tags": [],
+      "por_dia": 5,
+      "temas_veo": [
+        "curiosidades_ia",
+        "fatos_bizarros",
+        "recordes_mundia",
+        "mitos_vs_verdad",
+        "mitos"
+      ]
+    }
   }
- },
- "paginas": {
-  "anime_noturno": {
-   "conta": "emersonjosiel02",
-   "id": "61596515978918",
-   "asset_id": "1417861988084594",
-   "nome": "Anime Noturno",
-   "postados_em": [
-    "Anime Noturno",
-    "Animescomia"
-   ],
-   "tags": [
-    "anime",
-    "animerecap",
-    "resumoanime",
-    "animeacao",
-    "animeshorts",
-    "recap",
-    "manhwa",
-    "manhwarecap",
-    "otaku",
-    "baki",
-    "naruto",
-    "onepiece",
-    "dragonball",
-    "animes"
-   ],
-   "por_dia": 3
-  },
-  "assistia": {
-   "conta": "emersonjosiel02",
-   "id": "61596895973699",
-   "asset_id": "1374366055769626",
-   "nome": "Assist-IA Investimentos",
-   "postados_em": [
-    "Assist-IA Investimentos",
-    "Empresário Inteligente IA",
-    "Lei e Lucro",
-    "Vendas que Escalam",
-    "Bilionário Noturno"
-   ],
-   "_tags": "20/11: o canal Assist-IA do YouTube recebe filme/dorama/anime do parceiro; a Página só leva FINANÇAS (hashtag da legenda).",
-   "tags": [
-    "finanças",
-    "financas",
-    "investimento",
-    "investimentos",
-    "cripto",
-    "trader",
-    "dinheiro",
-    "rendaextra",
-    "educacaofinanceira",
-    "bolsa",
-    "bitcoin",
-    "economia",
-    "empreendedorismo",
-    "negocios",
-    "bilionario",
-    "riqueza",
-    "milionario"
-   ],
-   "por_dia": 3
-  },
-  "curiosidades": {
-   "conta": "emersonjosiel02",
-   "id": "61596465193153",
-   "asset_id": "1512516301935479",
-   "nome": "Curiosidades Noturnas",
-   "_criada": "20/11/2026 madrugada (dona: 'criar novas páginas nos 2 perfis'); tema com mais estoque no catálogo (#fatos 812)",
-   "postados_em": [
-    "Curiosidades Noturnas",
-    "Mistérios Noturnos",
-    "Tech Noturno",
-    "Bicho Noturno",
-    "Plantão das Histórias",
-    "Mundo Que Nao Existe",
-    "Fio da Meada",
-    "Assist-IA Investimentos",
-    "Anime Noturno"
-   ],
-   "tags": [
-    "fatos",
-    "curiosidades",
-    "vocesabia",
-    "misterio",
-    "misterios",
-    "ciencia",
-    "historia",
-    "curiosidade",
-    "tecnologia",
-    "animais",
-    "natureza",
-    "espaco"
-   ],
-   "por_dia": 3
-  },
-  "dorama": {
-   "conta": "emersonjosiel02",
-   "id": "61596836216941",
-   "asset_id": "1500570279800224",
-   "nome": "Dorama Noturno",
-   "_criada": "20/11/2026 madrugada; #dorama 349 no catálogo",
-   "postados_em": [
-    "Dorama Noturno",
-    "Assist-IA Investimentos",
-    "Curiosidades Noturnas",
-    "Filme Noturno",
-    "Anime Noturno"
-   ],
-   "tags": [
-    "dorama",
-    "kdrama",
-    "doramas",
-    "kdramas",
-    "cdrama",
-    "doramacoreano",
-    "novelacoreana"
-   ],
-   "por_dia": 3
-  },
-  "filmes": {
-   "conta": "emersonjosiel02",
-   "id": "61596498791760",
-   "asset_id": "1476150265579471",
-   "nome": "Filme Noturno",
-   "_criada": "20/11/2026 madrugada",
-   "postados_em": [
-    "Filme Noturno",
-    "Assist-IA Investimentos",
-    "CenaReact",
-    "Curiosidades Noturnas",
-    "Anime Noturno"
-   ],
-   "tags": [
-    "filme",
-    "filmes",
-    "cinema",
-    "cena",
-    "cenas",
-    "resumodefilme",
-    "filmeresumo",
-    "acao",
-    "suspense",
-    "terror",
-    "comedia",
-    "netflix",
-    "movie"
-   ],
-   "por_dia": 3
-  },
-  "cenareact": {
-   "conta": "msenergypara",
-   "id": "61596787199961",
-   "asset_id": "1481643501701965",
-   "nome": "Cena React",
-   "_criada": "2026-11-20T10:54 fb_criar_fila (TikTok emersonjosiel2029)",
-   "postados_em": [
-    "CenaReact"
-   ],
-   "tags": [],
-   "por_dia": 3,
-   "pausada": "20/11 dona: MS Energy é comercial — o perfil dela só posta os vídeos do Instagram da MS Energy, sem entretenimento"
-  },
-  "historias_em_frames": {
-   "conta": "msenergypara",
-   "id": "61596977871977",
-   "asset_id": "1479924051868167",
-   "nome": "Histórias em Frames",
-   "_criada": "2026-11-20T13:20 fb_criar_fila (TikTok emersonjosiel2027)",
-   "postados_em": [
-    "HistoriasEmFrames"
-   ],
-   "tags": [],
-   "por_dia": 3,
-   "pausada": "20/11 dona: MS Energy é comercial — o perfil dela só posta os vídeos do Instagram da MS Energy, sem entretenimento"
-  },
-  "bicho_noturno": {
-   "conta": "mundosolar1995",
-   "id": "61596612367790",
-   "asset_id": "1458065010730243",
-   "nome": "Bicho Noturno",
-   "_criada": "2026-11-20T19:41 fb_criar_fila (TikTok revolutionemerson2)",
-   "postados_em": [
-    "Bicho Noturno"
-   ],
-   "tags": [],
-   "por_dia": 4
-  },
-  "misterios_noturnos": {
-   "conta": "mundosolar1995",
-   "id": "61596532211496",
-   "asset_id": "1539363382587114",
-   "nome": "Mistérios Noturnos",
-   "_criada": "2026-11-20T20:40 fb_criar_fila (TikTok revolutionemerson3)",
-   "postados_em": [
-    "Mistérios Noturnos"
-   ],
-   "tags": [],
-   "por_dia": 4
-  },
-  "inventoreact": {
-   "conta": "mundosolar1995",
-   "id": "61596526811600",
-   "asset_id": "1504111332782751",
-   "nome": "Invento React",
-   "_criada": "2026-11-21T01:07 fb_criar_fila (TikTok emersonjosiel2026)",
-   "postados_em": [
-    "InventoReact"
-   ],
-   "tags": [],
-   "por_dia": 3
-  },
-  "comedia_noturna": {
-   "conta": "mundosolar1995",
-   "id": "61596656166640",
-   "asset_id": "1529416700245919",
-   "nome": "Comédia Noturna",
-   "_criada": "2026-11-21T04:35 fb_criar_fila (TikTok mundosolar1995)",
-   "postados_em": [
-    "Comedia Noturna",
-    "Comédia Noturna"
-   ],
-   "tags": [],
-   "por_dia": 3
-  },
-  "esporte_noturno": {
-   "conta": "emersonjosiel02",
-   "id": "61596508213132",
-   "asset_id": "1395768136960531",
-   "nome": "Esporte Noturno",
-   "_criada": "2026-11-21T08:45 fb_criar_fila (TikTok revolutionemerson1)",
-   "postados_em": [
-    "Esporte Noturno"
-   ],
-   "tags": [],
-   "por_dia": 3
-  },
-  "cartucho_react": {
-   "conta": "emersonjosiel02",
-   "id": "61596524354345",
-   "asset_id": "1463248943539824",
-   "nome": "Cartucho React",
-   "_criada": "2026-11-22T23:45 fb_criar_fila (TikTok emersonjosiel2030)",
-   "postados_em": [
-    "CartuchoReact"
-   ],
-   "tags": [],
-   "por_dia": 3
-  },
-  "fio_da_meada": {
-   "conta": "mundosolar1995",
-   "id": "61596454367452",
-   "asset_id": "1484857398042913",
-   "nome": "Fio da Meada",
-   "_criada": "2026-11-22T07:59 fb_criar_fila (TikTok emersonjosiel2031)",
-   "postados_em": [
-    "Fio da Meada"
-   ],
-   "tags": [],
-   "por_dia": 3
-  },
-  "inovare_manhwa_br": {
-   "conta": "emersonjosiel02",
-   "id": "61596777154756",
-   "asset_id": "1443341828865692",
-   "nome": "Inovare Manhwa BR",
-   "_criada": "2026-11-23T16:45 fb_criar_fila (TikTok inovaremanhwabr)",
-   "postados_em": [
-    "inovare manhwa br",
-    "inovaremanhwabr"
-   ],
-   "tags": [],
-   "por_dia": 3
-  },
-  "forja_react": {
-   "conta": "mundosolar1995",
-   "id": "61597072101865",
-   "asset_id": "1410757422125657",
-   "nome": "Forja React",
-   "_criada": "2026-11-23T17:00 fb_criar_fila (TikTok emersongenc)",
-   "postados_em": [
-    "ForjaReact"
-   ],
-   "tags": [],
-   "por_dia": 3
-  },
-  "mundo_que_nao_existe": {
-   "conta": "mundosolar1995",
-   "id": "61596590145789",
-   "asset_id": "1441503615713796",
-   "nome": "Mundo Que Não Existe",
-   "_criada": "2026-11-25T07:03 fb_criar_fila (TikTok comoseriasecomia)",
-   "postados_em": [
-    "MundoQueNaoExiste",
-    "Mundo Que Nao Existe"
-   ],
-   "tags": [],
-   "por_dia": 3
-  },
-  "tech_noturno": {
-   "conta": "emersonjosiel02",
-   "id": "61596895863122",
-   "asset_id": "1450193841512572",
-   "nome": "Tech Noturno",
-   "_criada": "2026-11-25T12:22 fb_criar_fila (TikTok seebotsia)",
-   "postados_em": [
-    "Tech Noturno"
-   ],
-   "tags": [],
-   "por_dia": 3
-  },
-  "manhwa_hindi": {
-   "conta": "mundosolar1995",
-   "id": "61596875493994",
-   "asset_id": "1491486447381716",
-   "nome": "Inovare Manhwa Hindi",
-   "_criada": "2026-11-25T13:27 fb_criar_fila (TikTok inovaremanhwaversehindi)",
-   "postados_em": [
-    "Inovaremanhwaversehindi"
-   ],
-   "tags": [],
-   "por_dia": 3
-  },
-  "manhwa_thai": {
-   "conta": "mundosolar1995",
-   "id": "61597160391775",
-   "asset_id": "1475738312284980",
-   "nome": "Inovare Manhwa Thai",
-   "_criada": "2026-11-25T20:35 fb_criar_fila (TikTok inovaremanhwaversethai)",
-   "postados_em": [
-    "Inovaremanhwaversethai"
-   ],
-   "tags": [],
-   "por_dia": 3
-  },
-  "manhwa_ind": {
-   "conta": "mundosolar1995",
-   "id": "61596818776753",
-   "asset_id": "1386034894602929",
-   "nome": "Inovare Manga Indonesia",
-   "_criada": "2026-12-03T16:14 fb_criar_fila (TikTok inovaremanhwaverseind)",
-   "postados_em": [
-    "YouTube inovaremanhwaverseind",
-    "inovaremanhwaverseind",
-    "Inovare Manga ind"
-   ],
-   "tags": [],
-   "por_dia": 3
-  },
-  "jornal_ia": {
-   "conta": "mundosolar1995",
-   "id": "61597037227181",
-   "asset_id": "1508054562385412",
-   "nome": "Jornal com IA",
-   "_criada": "2026-12-03T21:00 fb_criar_fila (TikTok jornalcomia)",
-   "postados_em": [],
-   "tags": [],
-   "por_dia": 3,
-   "temas_veo": [
-    "noticias_de_ia",
-    "tech_news"
-   ]
-  },
-  "entrevista_ia": {
-   "conta": "mundosolar1995",
-   "id": "61597395680728",
-   "asset_id": "1481489485047889",
-   "nome": "Entrevista com IA",
-   "_criada": "2026-12-04T01:15 fb_criar_fila (TikTok entrevistacomia)",
-   "postados_em": [],
-   "tags": [],
-   "por_dia": 5,
-   "temas_veo": [
-    "stand-up",
-    "humor_de_ia",
-    "cassetadas_ia"
-   ]
-  },
-  "alucina_ai": {
-   "conta": "mundosolar1995",
-   "id": "61597335774669",
-   "asset_id": "1455114837693846",
-   "nome": "Alucina AI",
-   "_criada": "2026-12-04T04:42 fb_criar_fila (TikTok canalalucinaai)",
-   "postados_em": [],
-   "tags": [],
-   "por_dia": 5,
-   "temas_veo": [
-    "surreal",
-    "morphing",
-    "ilusoes",
-    "ilusoes_de_otic",
-    "alucinaai"
-   ]
-  },
-  "mentoria_ia": {
-   "conta": "mundosolar1995",
-   "id": "61597169132642",
-   "asset_id": "1522148007642440",
-   "nome": "Mentoria com IA",
-   "_criada": "2026-12-04T15:19 fb_criar_fila (TikTok aulasrevolution)",
-   "postados_em": [],
-   "tags": [],
-   "por_dia": 3,
-   "temas_veo": [
-    "produtividade",
-    "aulas_ia"
-   ]
-  },
-  "fatos_curiosidades": {
-   "conta": "mundosolar1995",
-   "id": "61597392053381",
-   "asset_id": "1513703875160181",
-   "nome": "Fatos e Curiosidades IA",
-   "_criada": "2026-12-05T01:15 fb_criar_fila (TikTok emersonjosielmrx1995)",
-   "postados_em": [],
-   "tags": [],
-   "por_dia": 5,
-   "temas_veo": [
-    "curiosidades_ia",
-    "fatos_bizarros",
-    "recordes_mundia",
-    "mitos_vs_verdad",
-    "mitos"
-   ]
-  }
- }
 }
