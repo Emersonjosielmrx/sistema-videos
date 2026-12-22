@@ -4914,3 +4914,57 @@ Não mexido: `assets\overlays\elemental`, `mascote_mov`, `memes_img`, `_download
   - transformacao_20261130_044804_intro.mp4
   - transformacao_20261130_044804_prop.mp4
   - transformacao_20261130_044804_punch.mp4
+
+## 2026-12-22 17:10 — 260 MB movidos
+
+- **D:\veo\beta\pos_producao\tmp\_montar_final** -> `manhwa-drive:veo_backups/render_tmp` (260 MB) — 50 arquivos:
+  - aulas_ia_20261130_202726_final.mp4
+  - aulas_ia_20261130_202726_imp.mp4
+  - aulas_ia_20261130_202726_intro.mp4
+  - aulas_ia_20261130_202726_prop.mp4
+  - aulas_ia_20261130_202726_punch.mp4
+  - corpo_humano_20261201_030157_final.mp4
+  - corpo_humano_20261201_030157_imp.mp4
+  - corpo_humano_20261201_030157_intro.mp4
+  - corpo_humano_20261201_030157_prop.mp4
+  - corpo_humano_20261201_030157_punch.mp4
+  - curiosidades_ia_20261201_054847_final.mp4
+  - curiosidades_ia_20261201_054847_imp.mp4
+  - curiosidades_ia_20261201_054847_intro.mp4
+  - curiosidades_ia_20261201_054847_prop.mp4
+  - curiosidades_ia_20261201_054847_punch.mp4
+  - dicas_financeir_20261201_072703_final.mp4
+  - dicas_financeir_20261201_072703_imp.mp4
+  - dicas_financeir_20261201_072703_intro.mp4
+  - dicas_financeir_20261201_072703_prop.mp4
+  - dicas_financeir_20261201_072703_punch.mp4
+  - dicas_fitness_20261201_071424_final.mp4
+  - dicas_fitness_20261201_071424_imp.mp4
+  - dicas_fitness_20261201_071424_intro.mp4
+  - dicas_fitness_20261201_071424_prop.mp4
+  - dicas_fitness_20261201_071424_punch.mp4
+  - dicas_fitness_20261201_194458_final.mp4
+  - dicas_fitness_20261201_194458_imp.mp4
+  - dicas_fitness_20261201_194458_intro.mp4
+  - dicas_fitness_20261201_194458_prop.mp4
+  - dicas_fitness_20261201_194458_punch.mp4
+  - motivacao_ia_20261201_031438_final.mp4
+  - motivacao_ia_20261201_031438_imp.mp4
+  - motivacao_ia_20261201_031438_intro.mp4
+  - motivacao_ia_20261201_031438_prop.mp4
+  - motivacao_ia_20261201_031438_punch.mp4
+  - recordes_mundia_20261201_020600_final.mp4
+  - recordes_mundia_20261201_020600_imp.mp4
+  - recordes_mundia_20261201_020600_intro.mp4
+  - recordes_mundia_20261201_020600_prop.mp4
+  - recordes_mundia_20261201_020600_punch.mp4
+  - stand-up_ia_20261201_191303_final.mp4
+  - stand-up_ia_20261201_191303_imp.mp4
+  - stand-up_ia_20261201_191303_intro.mp4
+  - stand-up_ia_20261201_191303_prop.mp4
+  - stand-up_ia_20261201_191303_punch.mp4
+  - transformacao_20261201_033813_final.mp4
+  - transformacao_20261201_033813_imp.mp4
+  - transformacao_20261201_033813_intro.mp4
+  - transformacao_20261201_033813_prop.mp4
+  - transformacao_20261201_033813_punch.mp4

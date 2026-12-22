@@ -1210,7 +1210,11 @@ def escolher_sessao(etapa=None):
             cands = [s for s in SESSOES
                      if set(cadeia_veo.maquinas_da_conta(contas_mod.perfil_notebook(s["session"]))) & set(_maqs_et)]
         random.shuffle(cands)
-        for s in creditos_contas.ordenar(cands, maquinas=_maqs_et):  # 01/11: saldo real NAS máquinas da etapa
+        # 22/12 (mud 22): mundosolar tinha o maior saldo e era escolhida antes, mas o Flow nao responde nela (0 videos do
+        # Flow desde 16/12). Vai pro FIM da fila, sem sair do rodizio. VEO_CONTAS_POR_ULTIMO="" desliga.
+        _ult = {x.strip().lower() for x in os.environ.get("VEO_CONTAS_POR_ULTIMO", "mundosolar").split(",") if x.strip()}
+        _ordem = list(creditos_contas.ordenar(cands, maquinas=_maqs_et))  # 01/11: saldo real NAS máquinas da etapa
+        for s in sorted(_ordem, key=lambda x: x["session"].lower() in _ult):
             r = _tentar(s)
             if r:
                 return r
@@ -2081,6 +2085,15 @@ def run():
     if not _modo_paralelo:
         etapas, _fora = cadeia_veo.cadeia(pausa_carga=_carga_pc1, pc1_tem_ram=_pc1_ram)
         log(f"[cadeia] {cadeia_veo.resumo(etapas, _fora)}")
+        # 22/12 (mud 23): o Flow pelo Chrome do PC1 deu 0 videos em 65 tentativas de 19 a 22/12 (~18 h perdidas); as mesmas
+        # contas geram no hp/x200ma/pc2. PC1 sai da cadeia; so ele livre = tenta so o Gemini. VEO_FLOW_PC1=1 volta.
+        if etapas and os.environ.get("VEO_FLOW_PC1") != "1":
+            _outras = [e for e in etapas if e[1] != ["pc1"]]
+            if _outras:
+                etapas = _outras
+            else:
+                _so_gemini = True
+                log("[cadeia] so o PC1 livre, e o Flow nao entrega nele: este ciclo tenta so o Gemini")
         if not etapas:
             _MOTIVO = "nenhuma maquina serve: " + "; ".join(f"{n}: {m}" for n, m in _fora)
             if not _pc1_ram and not _carga_pc1:  # comportamento antigo: PC1 sem RAM e nada mais = pausa de carga

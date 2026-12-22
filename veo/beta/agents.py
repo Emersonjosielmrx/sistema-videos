@@ -416,6 +416,11 @@ expressao de choque, cor vibrante ou elemento inesperado que impeca o scroll no
 primeiro frame. Nada de abertura lenta/estatica. Se der, feche o Beat 3
 conectando visualmente com o Beat 1 (gancho de loop pra re-watch).
 
+OBRIGATORIO: a pessoa da foto enviada ("the person in the frame") aparece nas 3 cenas, com o
+rosto visivel de frente (plano medio ou close do rosto) e falando para a camera. Nenhuma cena so
+com objeto, paisagem, efeito ou parte do corpo (olho, mao): o elemento do tema entra AO REDOR
+dela ou ATRAS dela. Comece cada beat com "the person in the frame".
+
 Formato OBRIGATORIO no prompt final:
 'Beat 1: <curta descricao visual>. Beat 2: <curta descricao visual>. Beat 3: <curta descricao visual>. They speak in Brazilian Portuguese: "{falas[0]} ... {falas[1] if len(falas) > 1 else ''} ... {falas[2] if len(falas) > 2 else ''}". 9:16 vertical portrait, ultra HD, neon vibrant lighting.'
 

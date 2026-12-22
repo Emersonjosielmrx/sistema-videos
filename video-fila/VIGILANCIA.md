@@ -1,36 +1,37 @@
-# Vigilância 24 h — 2026-12-22T15:51:04
+# Vigilância 24 h — 2026-12-22T19:50:56
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (26)
+## Alarmes desta volta (27)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
 - tarefa GloboSolar_Reel terminou com erro 267014
-- tiktok: mesmo erro 24x em 6 h
-- tiktok: mesmo erro 22x em 6 h
-- tiktok: mesmo erro 12x em 6 h
-- facebook: mesmo erro 10x em 6 h
+- tiktok: mesmo erro 20x em 6 h
+- tiktok: mesmo erro 20x em 6 h
+- tiktok: mesmo erro 10x em 6 h
+- facebook: mesmo erro 9x em 6 h
 - facebook: mesmo erro 6x em 6 h
 - facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 438 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 353 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 436 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 311 h (limite 30 h)
+- Carrossel Advance Solar: sem sucesso há 442 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 357 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 440 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 315 h (limite 30 h)
 - Longos no YouTube: sem sucesso há 9999 h (limite 36 h)
-- TikTok: sem sucesso há 8 h (limite 8 h)
+- TikTok: sem sucesso há 12 h (limite 8 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - celulares: 5 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 22 06:10)
 - [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 22 06:20)
-- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 22 13:20)
-- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 187 h (limite 30 h)
+- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 22 17:20)
+- [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): RevendaUmAUm
+- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 191 h (limite 30 h)
 - [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 - [ronda] sti: [sti] !! FORA
 - [ronda] asus: !! servicos falhos: user@113.service
 - [ronda] asus: !! servicos do usuario falhos: filter-chain.service
 
-## Casos abertos (109)
+## Casos abertos (112)
 - [revisar] celulares: guarda com problema: A2_proxy (gemini-4-argon)
 - [revisar] tarefa ClaudeCodeVideo terminou com erro 1 (gemini-4-argon)
 - [revisar] [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 04 01:30) (gemini-4-argon)
@@ -140,13 +141,11 @@
 - [consertar] Facebook Inovare Manhwa Hindi: 0 Reels hoje (-)
 - [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): LogarFila21 (-)
 - [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: Logar2037 (-)
+- [consertar] facebook: mesmo erro 5x em 6 h (-)
+- [consertar] [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 188 h (limite 30 h) (-)
+- [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): RevendaUmAUm (-)
 
 ## Últimos fechados
-- [dona] Facebook Inovare Manhwa Hindi: 0 Reels hoje — gemini-4-argon / -
-- [falso] Facebook Assist-IA Investimentos: 0 Reels hoje — - / -
-- [falso] Facebook Dorama Noturno: 0 Reels hoje — - / -
-- [falso] Facebook Mistérios Noturnos: 0 Reels hoje — - / -
-- [dona] tarefa AdvanceSolar_Reel DESLIGADA — gemini-4-argon / -
 - [dona] [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 37 h (limite 30 h) — gemini/gemini-4-hydrogen / -
 - [dona] canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) — gemini-4-argon / -
 - [dona] celulares: 3 celulares fora do adb — gemini-4-argon / -
@@ -157,6 +156,11 @@
 - [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: LogarFila21 — - / -
 - [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): PesquisaNB200 — - / -
 - [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: PesquisaNB200 — - / -
+- [falso] facebook: mesmo erro 6x em 6 h — - / -
+- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): EspiaTikTok_22dez — - / -
+- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): Mv2Pc2_22dez — - / -
+- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: EspiaTikTok_22dez — - / -
+- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: Mv2Pc2_22dez — - / -
 
 ## Placar dos consertadores
 - **gemini-4-argon**: 161 casos, nota 2% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/28 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/3 (voltou 0), sem-sucesso-longos: 0/3 (voltou 0), sem-sucesso-msenergy: 0/3 (voltou 0), postagem-celulares: 0/17 (voltou 0), ronda-tarefa: 0/56 (voltou 0), ronda-producao-de-video: 0/6 (voltou 0), sem-sucesso-cortes: 0/3 (voltou 0), ronda-asusx: 0/7 (voltou 0), ronda-maquinas: 0/2 (voltou 0), ronda-sti: 0/3 (voltou 0), ronda-estado: 0/1 (voltou 0), postagem-facebook: 0/8 (voltou 0), sem-sucesso-claude-code-video: 0/2 (voltou 0), saude-solar: 0/7 (voltou 0)

@@ -12,6 +12,7 @@ bloqueio, saída fixa de cada conta (proxy). Quem já postou o teto do dia é pu
 """
 import subprocess
 import sys
+import threading
 from datetime import datetime
 from pathlib import Path
 
@@ -23,18 +24,23 @@ PY = r"D:\veo\venv\Scripts\python.exe"
 SEM_JANELA = 0x08000000
 TIKTOK_MIN = 50   # prazo do TikTok nesta volta (a tarefa roda de hora em hora)
 INSTA_MIN = 55
+_TRAVA_LOG = threading.Lock()  # TikTok e Instagram gravam juntos: linhas sumiam
 
 
 def log(msg):
     linha = f"[{datetime.now():%d/%m %H:%M:%S}] {msg}"
-    with open(LOGS / "postagem_continua.log", "a", encoding="utf-8") as f:
+    with _TRAVA_LOG, open(LOGS / "postagem_continua.log", "a", encoding="utf-8") as f:
         f.write(linha + "\n")
 
 
 def rodando(script):
-    for p in psutil.process_iter(["cmdline"]):
+    """22/12: so conta processo que tem o script como argumento proprio (antes bastava CITAR o nome, ex.: comando de
+    consulta com o nome no meio do texto) e grava quem bloqueou: 16:08 e 16:38 o TikTok nao rodou e o log nao dizia."""
+    for p in psutil.process_iter(["pid", "cmdline"]):
         try:
-            if any(script in (c or "") for c in (p.info["cmdline"] or [])):
+            cmd = p.info["cmdline"] or []
+            if any((c or "").strip('"').replace("\\", "/").rsplit("/", 1)[-1] == script for c in cmd):
+                log(f"{script}: ja roda no pid {p.info['pid']}: {' '.join(cmd)[:200]}")
                 return True
         except (psutil.Error, TypeError):
             continue

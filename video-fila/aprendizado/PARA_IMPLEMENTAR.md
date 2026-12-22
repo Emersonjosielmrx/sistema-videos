@@ -1,6 +1,6 @@
 # Aprendizado com os parceiros — PARA IMPLEMENTAR (refeito a cada rodada; não editar à mão)
 
-Atualizado 22/12/2026 15:57. Gerado por D:\video-fila\aprendizado.py.
+Atualizado 22/12/2026 19:36. Gerado por D:\video-fila\aprendizado.py.
 
 OBRIGATÓRIO (dona 01/11): ninguém implanta isto sozinho — o chat que for melhorar vídeo analisa estes itens
 ANTES de editar e marca cada um. Passo a passo: D:\video-fila\aprendizado\LEIA_ANTES_DE_MELHORAR.md
@@ -14,9 +14,21 @@ com backup) ou descartar com motivo. Depois:
 Candidato = o dono não respondeu em 24 h e a nota era >= 7: é sugestão, não ordem. Cuidado com o que já existe
 na produção, com humor/visual que derruba monetização e com marca do parceiro (não copiar marca).
 
-## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (0)
+## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (2)
 
-(nenhum)
+### 1. [visual] Tela de UI de jogo/smartphone detalhada com lista de itens colecionáveis e pontuações
+- visto em 1 vídeo(s) · nota máx. 9 · modelos: claude-sonnet
+- como aplicar: Criar templates de cards de inventário ou loja com preços em pontos (pt) para listas de comparação em vídeos de ranking.
+- por que é novo: Mostra interface limpa estilo menu de RPG com ícones de gemas e pontuação em caixas organizadas.
+- exemplos: https://www.youtube.com/watch?v=BLTigDzj4Ds seg 490.9 (trecho d5e4b1ab.mp4)
+- ids: d5e4b1ab
+
+### 2. [visual] Planta baixa arquitetônica 2D com marcações de posicionamento e avatares flutuantes
+- visto em 1 vídeo(s) · nota máx. 9 · modelos: claude-sonnet
+- como aplicar: Usar mapas estilizados de plantas baixas com avatares circulares e setas para explicar estratégias, rotas ou locais em histórias.
+- por que é novo: Usa mapa de planta de edifício (layout de hotel/quarto) com setas indicando posições estratégicas de personagens.
+- exemplos: https://www.youtube.com/watch?v=BLTigDzj4Ds seg 631.2 (trecho 505afffa.mp4)
+- ids: 505afffa
 
 ## B. Candidatos (sem resposta em 24 h): 432 grupo(s), os 40 mais fortes
 
