@@ -2600,3 +2600,5 @@
 - 2026-12-22 01:53 | propor | REVISAR | CONSERTO PEDIDO PELA VIGILÂNCIA. PROBLEMA: Reel Advance Solar: sem sucesso há 30 h (limite 30 h) EVIDÊNCIA: D:\ms-energy → [20261222_000433_3931.md](20261222_000433_3931.md)
 - 2026-12-22 01:55 | propor | PROPOSTA | CONSERTO PEDIDO PELA VIGILÂNCIA. PROBLEMA: Facebook Invento React: mesmo erro 3x em 6 h EVIDÊNCIA: upload não entrou Nx  → [20261222_000433_15b6.md](20261222_000433_15b6.md)
 - 2026-12-22 01:56 | aplicar | CONSERTEI | CONSERTO PEDIDO PELA VIGILÂNCIA. PROBLEMA: Facebook Invento React: mesmo erro 3x em 6 h EVIDÊNCIA: upload não entrou Nx  → [20261222_015524_34bf.md](20261222_015524_34bf.md)
+- 2026-12-22 04:01 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): facebook: mesmo erro 6x em 6 h EVIDÊNCIA: logs\facebook_20261222.log: upload não  → [20261222_040059_eb5f.md](20261222_040059_eb5f.md)
+- 2026-12-22 04:51 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 176 h (limite 30 h) EVIDÊNCI → [20261222_045056_af4f.md](20261222_045056_af4f.md)

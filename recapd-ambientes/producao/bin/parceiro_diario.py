@@ -1625,7 +1625,7 @@ def postar(args):
             # fora dele segue a fila. PARCEIRO_MELHOR_NO_NOBRE=0 desliga.
             if (dst["idioma"] == "pt" and len(livres) > 1 and not x["d"].get("viral_de")
                     and os.environ.get("PARCEIRO_MELHOR_NO_NOBRE", "1") != "0"
-                    and alvo.astimezone(FUSO_BR).hour in horas_nobres()):
+                    and alvo.astimezone(FUSO_BR).hour in (horas_nobres() | set(dst.get("horas_melhor") or []))):  # 22/12: horas_melhor por canal
                 melhor = max(livres, key=lambda y: nota_pronto(y, dst))
                 if melhor is not x:
                     log(f"{nome}: horário nobre {alvo.astimezone(FUSO_BR):%H:%M} -> {melhor['pj'].parent.name} "

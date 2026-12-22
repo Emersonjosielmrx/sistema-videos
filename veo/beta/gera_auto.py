@@ -270,11 +270,28 @@ def _modo_veo_painel_novo(page, ratio, modelo, log=print):
             pass
         return None
 
+def _ligar_agente_flow(page, log=print):
+    """22/12/2026: com o botao 'Agente do Flow' desligado (icone spark_off) o painel do agente nao existe, a caixa fica
+    no Nano Banana e sai IMAGEM (emerson2030: 60 pedidos sem video de 19 a 22/12, sempre 404). So liga; nunca desliga."""
+    try:
+        bt = page.locator("button[aria-label='Agente do Flow'], button[aria-label='Flow agent' i]").filter(
+            has_text=re.compile(r"spark_off")).last
+        if not bt.count():
+            return
+        bt.click(timeout=5000)
+        page.wait_for_timeout(2500)
+        ainda = page.locator("button").filter(has_text=re.compile(r"spark_off")).count()
+        log(f"[veo] Agente do Flow estava desligado - cliquei: {'AINDA DESLIGADO' if ainda else 'ligado'}")
+    except Exception as e:  # noqa: BLE001
+        log(f"[veo] AVISO: nao liguei o Agente do Flow ({type(e).__name__})")
+
+
 def garantir_modo_veo(page, aspect="9:16", modelo="Veo 3.1 - Fast", log=print):
     """Painel 'Configurações do agente' (botao tune ao lado do enviar): video na proporcao pedida, 1 resultado (x1),
     o modelo pedido e 'Confirmar antes de gerar' = Nunca; salva (fica gravado na conta). Sem isso o agente usa o padrao
     da conta (12/10/2026: Veo 3.1 - Lite, 16:9) e para pedindo aprovacao. True se o modelo ficou confirmado na tela."""
     ratio = {"PORTRAIT": "9:16", "LANDSCAPE": "16:9"}.get(aspect.upper(), aspect)
+    _ligar_agente_flow(page, log)
     _novo = _modo_veo_painel_novo(page, ratio, modelo, log)
     if _novo is not None:
         return _novo
@@ -1331,6 +1348,19 @@ def _gerar_impl(prompt, out_path, image, aspect, modelo, duration, log, porta=No
                 caixa = page.locator(bsel).last
                 caixa.click(timeout=8000, force=True)
                 page.wait_for_timeout(500)
+                # 22/12/2026: sem o foco na caixa as letras viravam ATALHOS da pagina (prints texto_falhou 05:12-07:53: a busca
+                # aberta com 'd]' ou a tela /edit/ da foto) e dava 'o texto nao entrou'. So digita com o foco dentro dela.
+                _js_foco = "e => { const a = document.activeElement; return e === a || e.contains(a) }"
+                for _n in range(3):
+                    if caixa.evaluate(_js_foco):
+                        if _n:
+                            log(f"[caixa] foco recuperado (volta {_n})")
+                        break
+                    caixa.evaluate("e => e.focus()")
+                    page.wait_for_timeout(700)
+                else:
+                    if not caixa.evaluate(_js_foco):
+                        raise RuntimeError("caixa sem foco - nao digitei (as letras virariam atalhos do Flow)")
                 if bsel in ("textarea", "input[type='text']"):
                     caixa.fill(final, timeout=30000)
                 else:
@@ -1410,6 +1440,7 @@ def _gerar_impl(prompt, out_path, image, aspect, modelo, duration, log, porta=No
         t0 = time.time()
         vistos = set(before)
         houve_sinal = False
+        diag_404 = False
         deadline = time.time() + config.GEN_TIMEOUT_S + 120
 
         def _tentar_baixar(novos):
@@ -1503,6 +1534,20 @@ def _gerar_impl(prompt, out_path, image, aspect, modelo, duration, log, porta=No
                 except Exception:  # noqa: BLE001
                     pass
                 raise RuntimeError("nada comecou a gerar em 8 min (nenhum bloco novo nem progresso na tela)")
+            if novos and not diag_404 and (time.time() - t0) > 300:
+                # 22/12/2026: so diagnostico - bloco novo ha 5 min sem virar video (404). Guarda print + texto. Nao clica.
+                diag_404 = True
+                try:
+                    pasta = os.path.join(os.path.dirname(os.path.abspath(__file__)), "logs", "bloco_sem_video")
+                    os.makedirs(pasta, exist_ok=True)
+                    base = os.path.join(pasta, time.strftime("%Y%m%d_%H%M%S"))
+                    page.screenshot(path=base + ".png")
+                    with open(base + ".txt", "w", encoding="utf-8") as f:
+                        f.write(page.url + "\n" + "\n".join(f"{k[:12]} {v['tag']} {int(v['w'])}x{int(v['h'])} {v['src'][:110]}"
+                                                            for k, v in novos.items()) + "\n----\n" + (body or "")[-5000:])
+                    log(f"[diag] bloco sem video ha 5 min - print em {base}.png")
+                except Exception:  # noqa: BLE001
+                    pass
             log(f"...aguardando ({int(deadline - time.time())}s, blocos novos: {len(novos)})")
 
         # VARREDURA FINAL: tenta tudo que apareceu no ultimo momento

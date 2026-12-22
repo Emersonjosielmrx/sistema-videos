@@ -1,29 +1,25 @@
-# Vigilância 24 h — 2026-12-22T03:50:59
+# Vigilância 24 h — 2026-12-22T07:51:08
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (25)
+## Alarmes desta volta (21)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel DESLIGADA
 - tarefa GloboSolar_Reel terminou com erro 267014
 - tarefa GloboSolar_Carrossel terminou com erro 267014
-- facebook: mesmo erro 10x em 6 h
-- facebook: mesmo erro 6x em 6 h
-- facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 426 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 341 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 424 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 299 h (limite 30 h)
+- Carrossel Advance Solar: sem sucesso há 430 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 345 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 428 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 303 h (limite 30 h)
 - Longos no YouTube: sem sucesso há 9999 h (limite 36 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - celulares: 5 celulares fora do adb
-- [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 21 06:10)
-- [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 21 06:20)
+- [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 22 06:10)
+- [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 22 06:20)
 - [ronda] TAREFAS COM ERRO: GloboSolar_Carrossel (0x41306, 21 23:20)
 - [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 21 21:20)
-- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 175 h (limite 30 h)
-- [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
+- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 179 h (limite 30 h)
 - [ronda] sti: [sti] !! FORA
 - [ronda] x200ma: [x200ma] !! FORA
 - [ronda] asus: !! servicos falhos: user@113.service
@@ -140,8 +136,6 @@
 - [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): LogarFila21 (-)
 
 ## Últimos fechados
-- [sem_mudanca] [vigia_geral] Assist-IA Investimentos: vídeo sem-obra-401899_cap1_20261204 barrado contra envio em dobro após crash do navegador; conferir no Studio e postar se necessário. — gemini-4-argon / -
-- [sem_mudanca] [ronda] TAREFAS COM ERRO: CelularesEncher (0x1, 05 13:04) — gemini-4-argon / -
 - [falso] facebook: mesmo erro 6x em 6 h — - / -
 - [falso] [ronda] TAREFAS COM ERRO: ShortsNoITAU (0x41306, 21 04:11) — - / -
 - [falso] tarefa AdvanceSolar_Reel DESLIGADA — - / -
@@ -155,6 +149,8 @@
 - [dona] canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar) — gemini-4-argon / -
 - [dona] celulares: 3 celulares fora do adb — gemini-4-argon / -
 - [dona] tarefa AdvanceSolar_Carrossel DESLIGADA — gemini-4-argon / -
+- [falso] facebook: mesmo erro 6x em 6 h — - / -
+- [falso] [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 176 h (limite 30 h) — - / -
 
 ## Placar dos consertadores
 - **gemini-4-argon**: 161 casos, nota 2% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/28 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/3 (voltou 0), sem-sucesso-longos: 0/3 (voltou 0), sem-sucesso-msenergy: 0/3 (voltou 0), postagem-celulares: 0/17 (voltou 0), ronda-tarefa: 0/56 (voltou 0), ronda-producao-de-video: 0/6 (voltou 0), sem-sucesso-cortes: 0/3 (voltou 0), ronda-asusx: 0/7 (voltou 0), ronda-maquinas: 0/2 (voltou 0), ronda-sti: 0/3 (voltou 0), ronda-estado: 0/1 (voltou 0), postagem-facebook: 0/8 (voltou 0), sem-sucesso-claude-code-video: 0/2 (voltou 0), saude-solar: 0/7 (voltou 0)

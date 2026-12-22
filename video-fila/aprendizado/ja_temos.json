@@ -5173,5 +5173,20 @@
   "descricao": "Inclusão de headline jornalística impressa/digital real sobre o tema central (ex: 'Trilionários deveriam existir?' com foto do Elon Musk) no início do vídeo para contextualizar e gerar curiosidade imediata.",
   "origem": "reprovado pela sessão: Video especifico de clinica",
   "em": "2026-12-21T20:55:30"
+ },
+ {
+  "descricao": "Barra de progresso laranja horizontal abaixo do título",
+  "origem": "aplicado pela sessão: futebolcom_ia2: Adicionada barra de progresso horizontal fina animada no topo (estilo item 4)",
+  "em": "2026-12-22T05:33:40"
+ },
+ {
+  "descricao": "Uso de analogia e tom provocativo/irônico comparando a realidade de grandes bilionários globais com o mercado nacional (ex: 'terminaria vendendo cursinho de internet').",
+  "origem": "reprovado pela sessão: Inadequado para B2B",
+  "em": "2026-12-22T07:15:39"
+ },
+ {
+  "descricao": "Mudança de paleta de cor por cena/mood (tons quentes→frios→neutros)",
+  "origem": "reprovado pela sessão: Inadequado para B2B",
+  "em": "2026-12-22T07:15:47"
  }
 ]

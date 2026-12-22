@@ -1,0 +1,141 @@
+{
+ "conta": "futebolcom.ia2",
+ "produto": "cardapio_digital",
+ "marca": "Cardápio Digital",
+ "titulo": "Como responder dúvidas de sabores de borda recheada no WhatsApp",
+ "legenda": "Organize o atendimento da sua pizzaria e deixe a tecnologia trabalhar a favor do seu negócio. Link no perfil\n\n👉 Chame no direct • link no perfil\n\n#cardapiodigital #delivery #restaurante #lanchonete #gestaoderestaurante",
+ "roteiro": {
+  "gancho_tela": "Sabores de borda",
+  "pergunta_cliente": "Perdendo venda porque o cliente demora para escolher o sabor?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "A noite na pizzaria virava uma maratona explicando os sabores de borda recheada um a um no WhatsApp.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "tidy, well lit counter of a cozy Brazilian pizzeria, professional, warm lighting",
+    "real_tema": "problema_pizzaria_bordas",
+    "destaques": [
+     "maratona explicando"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261220_134956_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "O cliente vê as opções no cardápio digital e a inteligência artificial esclarece as dúvidas na hora.",
+    "visual": "conversa",
+    "prompt_en": "",
+    "cenario_en": "",
+    "real_tema": "solucao_cardapio_ia",
+    "destaques": [],
+    "conversa": [
+     {
+      "de": "cliente",
+      "texto": "Quais são os sabores de borda recheada que vocês têm?"
+     },
+     {
+      "de": "empresa",
+      "texto": "Olá! Temos borda de catupiry, cheddar e chocolate. Todas descritas no cardápio."
+     },
+     {
+      "de": "cliente",
+      "texto": "Vou querer catupiry. Já escolhi a pizza pelo link."
+     }
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Agora o atendimento flui sozinho e o pedido completo chega direto no meu WhatsApp sem espera.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "tidy, well lit counter of a cozy Brazilian pizzeria, professional, warm lighting",
+    "real_tema": "resultado_atendimento_fluido",
+    "destaques": [
+     "atendimento flui sozinho",
+     "pedido completo chega"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261220_134956_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261220_134956_1.png"
+   }
+  ],
+  "legenda": "Organize o atendimento da sua pizzaria e deixe a tecnologia trabalhar a favor do seu negócio. Link no perfil",
+  "titulo": "Como responder dúvidas de sabores de borda recheada no WhatsApp",
+  "modelo_roteiro": "antigravity/gemini-3.8-flash-tiered (Argon falhou)",
+  "pauta_id": "pauta_pizzaria_borda",
+  "pauta_tipo": "pergunta_frequente",
+  "tempo_roteiro_s": 162,
+  "tentativas_roteiro": 4
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "moana",
+ "efeito_transicao": "glitch",
+ "trilha": "Beyond - Patrick Patrikios.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\futebolcom.ia2_20261222_044422\\dono_3.mp4",
+ "duracao_s": 30.68,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-22T05:31:03",
+ "variante": "dono_mesma_foto",
+ "cenas_dono_feitas": [
+  1,
+  3
+ ],
+ "mesma_foto": true,
+ "veo_broll_feitos": [],
+ "veo_extra_feitos": [],
+ "veo_total": 2,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.48,
+   "fala": "Perdendo venda porque o cliente demora para escolher o sabor?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.48,
+   "fim": 12.23,
+   "fala": "A noite na pizzaria virava uma maratona explicando os sabores de borda recheada um a um no WhatsApp.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 12.23,
+   "fim": 19.07,
+   "fala": "O cliente vê as opções no cardápio digital e a inteligência artificial esclarece as dúvidas na hora.",
+   "tipo": "conversa"
+  },
+  {
+   "n": 3,
+   "ini": 19.07,
+   "fim": 26.83,
+   "fala": "Agora o atendimento flui sozinho e o pedido completo chega direto no meu WhatsApp sem espera.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 26.83,
+   "fim": 30.68,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ],
+ "lapidar": {
+  "nota": 9.0,
+  "notas": {
+   "legibilidade": 10.0,
+   "movimento": 9.0,
+   "roteiro_marca": 10.0,
+   "diretor": 7.0
+  },
+  "graves": 0,
+  "reprovar": false,
+  "motivo": ""
+ }
+}

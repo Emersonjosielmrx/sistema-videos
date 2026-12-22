@@ -403,12 +403,41 @@ def esperar_posts(futs, lim_min, log_fn):
     return []
 
 
+_TRAVA_RODADA = None  # arquivo aberto = trava; o Windows solta sozinho quando o processo acaba (ate com os._exit)
+
+
+def pegar_vez(arq=None):
+    """22/12 chefe: 1 rodada do TikTok por vez. A postagem_continua confere se ja ha uma no ar, mas os .bat do
+    PostadorDeVideos (06:40) e do TikTokRodadaExtra (14:05, 19:35) nao: em 22/12 06:40 duas rodadas pegaram os mesmos
+    videos e contas (5 erros, inovarecap com 2 OK). TIKTOK_TRAVA=0 desliga."""
+    global _TRAVA_RODADA
+    if os.environ.get("TIKTOK_TRAVA", "1") == "0":
+        return True
+    import msvcrt
+    try:
+        f = open(arq or LOG_FILE.parent / "tiktok_rodada.lock", "a+")
+    except OSError as e:
+        log(f"  trava da rodada nao abriu ({e}) - segue sem ela")
+        return True
+    try:
+        f.seek(0)
+        msvcrt.locking(f.fileno(), msvcrt.LK_NBLCK, 1)
+    except OSError:
+        f.close()
+        return False
+    _TRAVA_RODADA = f
+    return True
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--simular", action="store_true", help="so mostra o que postaria (nao baixa nem posta)")
     ap.add_argument("--ate-min", type=float, default=0,
                     help="nao comeca post novo depois de N min (para dar tempo do resumo/aviso antes do prazo da etapa)")
     args = ap.parse_args()
+    if not args.simular and not pegar_vez():
+        log("Outra rodada do TikTok ja esta no ar - pulo esta")
+        return
     inicio = time.time()
     log("=== INICIO TikTok Auto (reuso pelo catalogo) ===")
     cfg = catalogo._ler(catalogo.REUSO, {}).get("tiktok") or {}

@@ -734,14 +734,17 @@ def _fonte_muda(pasta, tipo):
         r = _run_seguro(["ffmpeg", "-y", "-v", "error", "-t", "600", "-i", str(video), "-vn", "-ac", "1", "-ar", "16000",
                          str(wav)], capture_output=True, timeout=180, creationflags=_SEM_JANELA)
         if r.returncode != 0 or not wav.exists():
+            log(f"[!] checagem de fala: ffmpeg nao tirou o audio de {pasta.name} (rc {r.returncode}) - segue sem ela")
             return False
         if r"D:\manhwa-react" not in sys.path:
             sys.path.append(r"D:\manhwa-react")
         from mr import groq_api
         j = groq_api.transcrever(str(wav), idioma="auto", palavras=False, timeout=60)
         if not isinstance(j, dict) or not isinstance(j.get("text"), str):
+            log(f"[!] checagem de fala: Groq sem resposta pra {pasta.name} ({str(j)[:120]}) - segue sem ela")
             return False
         txt = j["text"].strip()
+        log(f"checagem de fala: {pasta.name} = {len(txt)} letras, idioma {j.get('language')}")
         if len(txt) <= 50:  # mesmo corte do anime_fetch.transcribe_whisper
             return True
         if str(j.get("language") or "").lower() in ("portuguese", "pt") and len(txt) > 100 and j.get("segments"):

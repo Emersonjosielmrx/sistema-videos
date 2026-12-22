@@ -561,3 +561,13 @@ Medido: 1.645 Shorts de parceiro PRONTOS; 377 presos em 17 canais travados pelo 
 - 22/12 02h40 CHEFE: postar_tiktok_auto.filas guarda reserva_noite (2) posts das contas com 50+ views para depois das 21h (cfg noite_inicio); bak .bak_22dez_noite. facebook_paginas.json assistia +tags vendas,direito; bak .bak_22dez_vendas
 - 22/12 02h50 CHEFE: fb_rodada_todas.py prazo unico de 55 min para as contas (antes 55 min cada, em sequencia). bak .bak_22dez_prazo
 - 22/12 03h40 CHEFE: ocioso._fonte_muda: ao preparar a pilha transcreve pelo Groq; <=50 letras = descarta antes do notebook; pt vai como cap.pt.vtt. FONTE_MUDA=0 desliga. bak ocioso.py.bak_22dez_muda
+
+- 22/12/2026 (vigilancia) D:\veo\beta\gera_auto.py mudanca 14: _ligar_agente_flow() liga o botao 'Agente do Flow' quando esta spark_off, antes de escolher o modelo (sem o agente a conta emerson2030 gerava imagem no Nano Banana e o download dava 404: 60 pedidos sem video de 19 a 22/12). Bak .bak-20261222-agente. APLICADO, FALTA PROVAR: worker da emerson2030 com 'Agente do Flow estava desligado' + 'OK video salvo'.
+
+- 22/12 06:30 chefe: ocioso.py `_fonte_muda` agora anota no log o motivo quando a checagem de fala nao decide (ffmpeg/Groq) e o numero de letras. So registro, a regra nao mudou. Voltar: ocioso.py.bak_22dez_mudalog
+
+- 22/12/2026 (vigilancia) gera_auto.py mudanca 14: resultado PARCIAL no worker emerson2030 06:21 - o agente ligou e o Veo 3.1 - Lite foi escolhido, mas o pedido seguiu sem video (221 x 404). Mudanca 15 (bak .bak-20261222-diag404): SO diagnostico, print + texto em D:\veo\beta\logs\bloco_sem_video\ quando o bloco novo fica 5 min sem virar video.
+
+- 22/12 07:35 chefe: postar_tiktok_auto.py so deixa 1 rodada por vez (pegar_vez, logs\tiktok_rodada.lock). Os .bat das 06:40, 14:05 e 19:35 abriam a 2a por cima. TIKTOK_TRAVA=0 desliga. Voltar: postar_tiktok_auto.py.bak_22dez_trava
+
+- 22/12/2026 (vigilancia) gera_auto.py mudanca 16 (bak .bak-20261222-foco): so digita o pedido com o foco dentro da caixa; sem foco as letras viravam atalhos do Flow (busca com 'd]' / tela /edit/ da foto) = 'o texto nao entrou na caixa'. APLICADO, FALTA PROVAR: proximo worker da emersonjosiel649 com 'prompt submetido' e 'OK video salvo'.

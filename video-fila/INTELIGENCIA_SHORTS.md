@@ -1,32 +1,32 @@
-# Inteligência dos Shorts — 21/12/2026 05:40
+# Inteligência dos Shorts — 22/12/2026 05:40
 
-3405 Shorts de parceiro com 48 h+ (Studio). Gerado por `video-fila/inteligencia_ajustada.py` (tarefa FocoShorts, 05:40).
+3452 Shorts de parceiro com 48 h+ (Studio). Gerado por `video-fila/inteligencia_ajustada.py` (tarefa FocoShorts, 05:40).
 
 ## Horário nobre (21-23 h de Brasília) x resto do dia — mediana de views no MESMO canal
 
 | Canal | Noite | n | Resto | n | Noite ÷ resto |
 |---|---|---|---|---|---|
-| filmenoturno | 2 | 77 | 22 | 100 | 0.1x |
-| inovareq8l | 479 | 70 | 320 | 212 | 1.5x |
-| fiodameada | 2 | 59 | 357 | 75 | 0.0x |
-| vendasqueescalam | 44 | 55 | 2 | 27 | 15.0x |
-| historiasemframes | 2 | 53 | 342 | 125 | 0.0x |
-| cenareact | 1 | 51 | 394 | 137 | 0.0x |
+| filmenoturno | 2 | 79 | 22 | 100 | 0.1x |
+| inovareq8l | 454 | 73 | 268 | 222 | 1.7x |
+| fiodameada | 2 | 61 | 357 | 75 | 0.0x |
+| vendasqueescalam | 44 | 57 | 2 | 27 | 15.0x |
+| historiasemframes | 1 | 55 | 342 | 125 | 0.0x |
+| cenareact | 2 | 53 | 394 | 137 | 0.0x |
 | inovareu8b | 970 | 51 | 544 | 181 | 1.8x |
-| curiosidadesnoturnas | 1 | 48 | 1 | 94 | 1.0x |
-| empresariointeligenteia | 26 | 47 | 3 | 32 | 6.8x |
-| inovaremanhwabr | 1000 | 45 | 728 | 234 | 1.4x |
-| assistiainvestimentos | 1 | 44 | 3 | 129 | 0.5x |
-| leielucro | 51 | 40 | 2 | 84 | 17.3x |
-| imovelemfoco | 43 | 39 | 1 | 36 | 22.0x |
-| forjareact | 0 | 35 | 0 | 50 | 1.0x |
-| clinicalucrativaia | 122 | 34 | 4 | 79 | 24.5x |
-| animenoturno | 655 | 29 | 20 | 90 | 30.5x |
+| curiosidadesnoturnas | 1 | 50 | 1 | 94 | 1.0x |
+| empresariointeligenteia | 26 | 49 | 3 | 32 | 6.8x |
+| assistiainvestimentos | 1 | 46 | 3 | 129 | 0.5x |
+| inovaremanhwabr | 1000 | 46 | 750 | 241 | 1.3x |
+| leielucro | 40 | 42 | 2 | 84 | 13.8x |
+| imovelemfoco | 54 | 40 | 1 | 36 | 27.8x |
+| forjareact | 0 | 36 | 0 | 50 | 1.0x |
+| clinicalucrativaia | 122 | 36 | 4 | 79 | 24.5x |
+| animenoturno | 670 | 30 | 20 | 92 | 31.2x |
 | gamenoturno | 284 | 26 | 7 | 46 | 35.6x |
 | bichonoturno | 1259 | 23 | 11 | 72 | 105.0x |
 | esportenoturno | 1292 | 22 | 1216 | 97 | 1.1x |
 | doramanoturno | 5 | 18 | 4 | 70 | 1.2x |
-| fatochocante | 0 | 17 | 0 | 16 | 1.0x |
+| fatochocante | 0 | 18 | 0 | 16 | 1.0x |
 | bilionarionoturno | 63 | 15 | 2 | 12 | 25.6x |
 | cartuchoreact | 1223 | 13 | 6 | 68 | 174.9x |
 | animescomia | 1149 | 11 | 6 | 63 | 164.3x |
@@ -38,13 +38,13 @@
 
 ## Fontes (nota sem o efeito do horário; 1,00 = normal do canal)
 
-Melhores: richan 2.22 (22), xiuliamelo 1.94 (61), Zé Filho Carvalho Pesca Sub🏹🐟 1.88 (5), exploramundofc 1.71 (8), gplottwist09 1.68 (10), Dicas de Pescador, Aprenda Como Pescar 1.57 (10), avidamaravilha 1.56 (6), Pesca e Prosa 1.55 (7), oalfredo 1.52 (25), kaiquebelgames 1.51 (11), Econet Editora 1.5 (8), sobanalisee 1.49 (24)
+Melhores: richan 2.22 (22), xiuliamelo 2.01 (61), Zé Filho Carvalho Pesca Sub🏹🐟 1.97 (5), exploramundofc 1.77 (8), gplottwist09 1.68 (10), oalfredo 1.53 (25), Acordo Certo 1.53 (31), Econet Editora 1.53 (8), sobanalisee 1.51 (24), kaiquebelgames 1.51 (11), avidamaravilha 1.49 (6), animeeditsvnx 1.48 (6)
 
-Piores: conspiracoessecretas 0.4 (18), RecapandoManhwa 0.4 (43), spotniks 0.4 (7), entendenciabr 0.42 (23), FocanaHistória 0.42 (4), nucleotech_ofc 0.45 (24), grananerd-k3r 0.46 (44), king_chan01 0.49 (24), ddedits5 0.5 (4), fabioindaia2006 0.52 (13), caosmetria 0.52 (57), coldfusion 0.54 (5)
+Piores: conspiracoessecretas 0.4 (18), RecapandoManhwa 0.4 (43), spotniks 0.4 (7), entendenciabr 0.42 (23), FocanaHistória 0.42 (4), nucleotech_ofc 0.45 (24), grananerd-k3r 0.46 (44), ddedits5 0.5 (4), king_chan01 0.51 (24), fabioindaia2006 0.52 (13), coldfusion 0.54 (5), caosmetria 0.56 (57)
 
 ## Narradores (log2 da razão ajustada; 0 = normal, +1 = dobro, -1 = metade; entre parênteses, vídeos)
 
-Melhores: ilulu_kobayashi_san_dragon_maid +1.06 (12), jett_valorant +0.90 (11), mei_overwatch +0.88 (16), quico +0.75 (5), julius +0.54 (86), naruto +0.51 (22), buzz_lightyear +0.49 (6), ashley_graham_re4_remake +0.43 (15)
+Melhores: ilulu_kobayashi_san_dragon_maid +1.13 (12), mei_overwatch +0.91 (16), jett_valorant +0.90 (11), quico +0.74 (5), julius +0.59 (87), naruto +0.48 (23), d_va_overwatch +0.43 (8)
 
-Piores: wolverine_bardavid -1.33 (5), mc_melody_brazilian_singer_v2_500 -1.14 (15), bulma -1.04 (5), sukuna -0.89 (5), faustao -0.75 (5), chico_selton -0.70 (14), joao_grilo -0.67 (8)
+Piores: wolverine_bardavid -1.33 (5), mc_melody_brazilian_singer_v2_500 -1.12 (15), bulma -0.97 (5), chico_selton -0.81 (14), sukuna -0.79 (5), faustao -0.75 (5), mestre_kame -0.70 (5)
 
