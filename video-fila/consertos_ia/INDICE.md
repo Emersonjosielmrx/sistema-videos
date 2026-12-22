@@ -2582,3 +2582,8 @@
 - 2026-12-21 11:22 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): tarefa AdvanceSolar_Reel DESLIGADA EVIDÊNCIA: Get-ScheduledTask AdvanceSolar_Reel → [20261221_112119_2278.md](20261221_112119_2278.md)
 - 2026-12-21 17:32 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: ComentariosProducao (0x1, 21 16:52) EVIDÊNCIA: Achado p → [20261221_173141_25ec.md](20261221_173141_25ec.md)
 - 2026-12-21 18:31 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): Logar → [20261221_183107_36dd.md](20261221_183107_36dd.md)
+- 2026-12-21 22:01 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): Facebook Assist-IA Investimentos: 0 Reels hoje EVIDÊNCIA: logs\facebook_paginas.j → [20261221_220115_cca8.md](20261221_220115_cca8.md)
+- 2026-12-21 22:02 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): Facebook Dorama Noturno: 0 Reels hoje EVIDÊNCIA: logs\facebook_paginas.json sem p → [20261221_220115_acb6.md](20261221_220115_acb6.md)
+- 2026-12-21 22:03 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): Facebook Mistérios Noturnos: 0 Reels hoje EVIDÊNCIA: logs\facebook_paginas.json s → [20261221_220115_4b10.md](20261221_220115_4b10.md)
+- 2026-12-21 22:03 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): Facebook Inovare Manhwa Hindi: 0 Reels hoje EVIDÊNCIA: logs\facebook_paginas.json → [20261221_220115_0d3b.md](20261221_220115_0d3b.md)
+- 2026-12-21 23:31 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): Logar → [20261221_233054_fda2.md](20261221_233054_fda2.md)

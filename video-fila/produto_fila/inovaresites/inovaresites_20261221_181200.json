@@ -1,0 +1,156 @@
+{
+ "conta": "inovaresites",
+ "produto": "landing_page",
+ "marca": "Inovare Sites",
+ "titulo": "Landing page e vídeo demo para feiras e reuniões",
+ "legenda": "Em feiras e reuniões presenciais, direcione seus contatos para uma landing page pronta com vídeo demo que reforça a sua proposta comercial. Link no perfil.\n\n👉 Chame no direct • link no perfil",
+ "roteiro": {
+  "gancho_tela": "Feira sem retorno de clientes?",
+  "pergunta_cliente": "Você conhece muita gente na feira, mas como fazer essa conversa continuar?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Eu voltava das feiras com vários cartões na mão, mas sem uma forma clara de apresentar meu produto depois.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "standing in a tidy, well lit exhibition booth at a Brazilian trade fair, clean modern background",
+    "real_tema": "feira",
+    "destaques": [
+     "vários cartões na mão",
+     "apresentar meu produto"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261221_182758_3.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "Hoje eu direciono cada contato para a landing page pronta, com vídeo demo que reforça minha proposta comercial.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "standing in a tidy, well lit modern meeting room of a small Brazilian company",
+    "real_tema": "reunião",
+    "destaques": [
+     "landing page pronta",
+     "vídeo demo"
+    ],
+    "conversa": [
+     {
+      "de": "empresa",
+      "texto": "Foi um prazer conversar com você na feira hoje."
+     },
+     {
+      "de": "empresa",
+      "texto": "Veja nossa página com o vídeo de demonstração do produto."
+     },
+     {
+      "de": "cliente",
+      "texto": "Obrigado! Vou assistir agora mesmo."
+     },
+     {
+      "de": "cliente",
+      "texto": "Gostei da apresentação. Podemos conversar sobre a proposta?"
+     }
+    ],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261221_182758_3.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261221_182758_3.png"
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Agora o contato entende minha proposta com calma, e a visita da feira vira cliente de verdade.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "standing in a tidy, well lit office with a clean desk and a large window, Brazilian small business",
+    "real_tema": "resultado",
+    "destaques": [
+     "entende minha proposta",
+     "vira cliente"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261221_182758_3.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261221_182758_3.png"
+   }
+  ],
+  "legenda": "Em feiras e reuniões presenciais, direcione seus contatos para uma landing page pronta com vídeo demo que reforça a sua proposta comercial. Link no perfil.",
+  "titulo": "Landing page e vídeo demo para feiras e reuniões",
+  "modelo_roteiro": "gemini-4-argon",
+  "pauta_id": "divulgacao_em_eventos",
+  "pauta_tipo": "caso_de_uso",
+  "tempo_roteiro_s": 97,
+  "tentativas_roteiro": 2
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "pica_pau",
+ "efeito_transicao": "fogo",
+ "trilha": "calm_chill.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\inovaresites_20261221_181200\\dono_3.mp4",
+ "duracao_s": 33.01,
+ "trava_final": {
+  "ok": true,
+  "motivos": [],
+  "obs": "versão do editor (nota dos verificadores)"
+ },
+ "formato": "explicativo+veo+editor",
+ "gerado_em": "2026-12-21T19:35:24",
+ "variante": "dono_tres_veo_final",
+ "cenas_dono_feitas": [
+  1,
+  2,
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [],
+ "veo_extra_feitos": [
+  "cartao"
+ ],
+ "veo_total": 4,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 5.56,
+   "fala": "Você conhece muita gente na feira, mas como fazer essa conversa continuar?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 5.56,
+   "fim": 13.4,
+   "fala": "Eu voltava das feiras com vários cartões na mão, mas sem uma forma clara de apresentar meu produto depois.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 13.4,
+   "fim": 21.23,
+   "fala": "Hoje eu direciono cada contato para a landing page pronta, com vídeo demo que reforça minha proposta comercial.",
+   "tipo": "dono"
+  },
+  {
+   "n": 3,
+   "ini": 21.23,
+   "fim": 29.06,
+   "fala": "Agora o contato entende minha proposta com calma, e a visita da feira vira cliente de verdade.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 29.06,
+   "fim": 33.01,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ],
+ "lapidar": {
+  "nota": 9.0,
+  "notas": {
+   "legibilidade": 10.0,
+   "movimento": 8.0,
+   "roteiro_marca": 10.0,
+   "diretor": 8.0
+  },
+  "graves": 0,
+  "reprovar": false,
+  "motivo": ""
+ },
+ "editor": true
+}

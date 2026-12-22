@@ -1774,3 +1774,8 @@ STATUS: OK
 - Causa provável: O segundo computador (PC2) está desligado ou com o daemon parado.
 - CONSERTO PROPOSTO: Nenhum (Modo Sório Aviso - verificar se o PC2 foi ligado ou religar o daemon do worker no PC2 se necessário).
 - Estado: PRECISA REVISÃO
+## 20261221_2035 — Vigia de anime/parceiro: PC2 online e recuperação dos recaps de anime
+- Motivo / O que achei: O anime_health_monitor.log confirmou que o worker do PC2 voltou a responder online (100.125.7.77:8772) às 18:55 e normalizou o fluxo de recaps de anime. Os canais parceiros estão operando normalmente.
+- Causa provável: Restabelecimento da conexão / atividade do segundo computador (PC2) após breve inatividade anterior.
+- CONSERTO PROPOSTO: Nenhum necessário no código principal (Modo SÓ AVISO).
+- Estado: RESOLVIDO

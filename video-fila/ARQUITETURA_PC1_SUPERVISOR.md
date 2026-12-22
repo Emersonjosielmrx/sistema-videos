@@ -554,3 +554,5 @@ Medido: 1.645 Shorts de parceiro PRONTOS; 377 presos em 17 canais travados pelo 
 - 21/12 19h CHEFE: rampa --subir novo_animenoturno e novo_imovelemfoco (crescendo, LIBERADO). bak rampa_canais.json.bak_21dez_max
 - 21/12 19h30 CHEFE: instagram_foco intervalo_min 180->165 (para os 5/dia caberem na janela). bak .bak_21dez_165
 - 21/12 19h40 CHEFE: DESFEITO instagram 5/165 -> voltou .bak_21dez_max (4/dia, 180). Motivo: 17/12 (1 dia apos 3->4) fakenews.ia4 e inovaremanhwabr4 'inactive' no mesmo dia; dona pediu 'sem prejudicar'.
+- 21/12 21h CHEFE: postar_tiktok_auto.filas: conta com <50 views na ultima medicao = max_conta_sem_views (cfg tiktok, padrao 2)/dia. bak .bak_21dez_semviews
+- 21/12 23h30 CHEFE: tiktok inovaremanhwaversefrench pausada (recusa ao relogar repetida). bak reuso_plataformas.json.bak_21dez_french

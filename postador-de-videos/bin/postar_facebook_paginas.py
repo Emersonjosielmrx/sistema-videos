@@ -125,6 +125,33 @@ def hoje_na_pagina(reg, chave):
     return sum(1 for x in reg.get("postados", {}).get(chave, []) if x["quando"].startswith(h))
 
 
+def _encolher(mp4, dur):
+    """21/12: sem a API (mundosolar1995, erro 190) o Chrome recusa > 50 MB e as Paginas que so tinham video grande ficaram
+    com 0 post. Faz uma copia de ~43 MB no cache_reuso (o original nunca e tocado) e devolve ela; None = nao deu.
+    FB_ENCOLHER=0 desliga."""
+    if os.environ.get("FB_ENCOLHER", "1") == "0" or not dur:
+        return None
+    catalogo.CACHE.mkdir(parents=True, exist_ok=True)
+    alvo = catalogo.CACHE / f"fbmenor_{os.getpid()}_{Path(mp4).stem[:60]}.mp4"
+    kb = min(6000, int(43e6 * 8 / float(dur) / 1000) - 140)
+    try:
+        r = subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(mp4), "-c:v", "libx264", "-preset", "veryfast",
+                            "-b:v", f"{kb}k", "-maxrate", f"{int(kb * 1.15)}k", "-bufsize", f"{kb * 2}k",
+                            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(alvo)],
+                           capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=600,
+                           creationflags=getattr(subprocess, "BELOW_NORMAL_PRIORITY_CLASS", 0))
+        d2 = duracao(alvo) if r.returncode == 0 and alvo.exists() else None
+        if d2 and abs(d2 - float(dur)) < 1 and alvo.stat().st_size <= 48e6:
+            print(f"   encolhido para o Chrome: {Path(mp4).stat().st_size / 1e6:.0f} -> {alvo.stat().st_size / 1e6:.0f} MB",
+                  flush=True)
+            return alvo
+        print(f"   nao encolheu ({(r.stderr or 'tamanho/duracao nao bateu').strip()[-120:]})", flush=True)
+    except Exception as e:  # noqa: BLE001
+        print(f"   nao encolheu ({type(e).__name__})", flush=True)
+    alvo.unlink(missing_ok=True)
+    return None
+
+
 def postar_um(chave, pag, cfg, cat, reg, preview=False):
     from playwright.sync_api import sync_playwright
     import fb_contas, fb_reel_bs, fb_entrar_como
@@ -142,7 +169,10 @@ def postar_um(chave, pag, cfg, cat, reg, preview=False):
         import fb_reel_api
         if fb_reel_api.descansando(pag["conta"]):
             lim = float(os.environ.get("FB_CHROME_MAX_MB", "48")) * 1e6
+            grandes = [v for v in cands if lim < int(v.get("bytes") or 0) <= 150e6]
             cands = [v for v in cands if int(v.get("bytes") or 0) <= lim]
+            if os.environ.get("FB_ENCOLHER", "1") != "0":  # 21/12: os pequenos primeiro; depois 3 grandes, encolhidos
+                cands = cands[:12] + sorted(grandes, key=lambda v: int(v.get("bytes") or 0))[:3]
     except Exception:  # noqa: BLE001
         pass
     for v in cands[:15]:
@@ -182,6 +212,11 @@ def postar_um(chave, pag, cfg, cat, reg, preview=False):
         if ok is None and os.environ.get("FB_SO_API") == "1":
             catalogo.liberar(mp4)
             return False, "API indisponível e o Chrome está com a criação de Página — fica para a próxima rodada"
+        if ok is None and Path(mp4).stat().st_size > 48e6:  # 21/12: encolhe em vez de pular (ver _encolher)
+            menor = _encolher(mp4, d)
+            if menor:
+                catalogo.liberar(mp4)
+                mp4 = menor
         # 06/12: com a API fora, o Chrome recusa arquivo > 50 MB ("Cannot transfer files larger than 50Mb"): o mesmo
         # vídeo grande voltava ao topo da fila toda rodada e travava a Página (Invento React/Comédia, 12 erros). Pula SÓ
         # nesta rodada (não marca 'pulados': quando a API voltar ele sai). FB_CHROME_MAX_MB muda o limite.

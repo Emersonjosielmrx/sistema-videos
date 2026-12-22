@@ -1,9 +1,9 @@
-Último vídeo do Claude Code Video: Advance Solar (advance_novoestrela) — 21/12 17:41
-Título: Conta de luz alta no fim do mês?
-Arquivo original: D:\sistema\1-VIDEO\1-producao\anuncios\claude-code-video\saida\advance_novoestrela\advance_novoestrela_20261221_144047.mp4
-Nota dos verificadores (melhor versão): 8.5
-  rodada 1: 8.25 {'legibilidade': 9.0, 'movimento': 7.0, 'roteiro_marca': 10.0, 'diretor': 7.0}
-  rodada 2: 8.5 {'legibilidade': 9.0, 'movimento': 7.0, 'roteiro_marca': 10.0, 'diretor': 8.0}
-  rodada 3: 8.5 {'legibilidade': 10.0, 'movimento': 7.0, 'roteiro_marca': 10.0, 'diretor': 7.0}
+Último vídeo do Claude Code Video: Hermes Call (inovarecom.ia) — 21/12 23:21
+Título: Hermes Call: ligações com IA 24h no WhatsApp
+Arquivo original: D:\sistema\1-VIDEO\1-producao\anuncios\claude-code-video\saida\inovarecom.ia\inovarecom_ia_20261221_210046.mp4
+Nota dos verificadores (melhor versão): 8.75
+  rodada 1: 8.75 {'legibilidade': 10.0, 'movimento': 9.0, 'roteiro_marca': 9.0, 'diretor': 7.0}
+  rodada 2: 8.75 {'legibilidade': 10.0, 'movimento': 7.0, 'roteiro_marca': 10.0, 'diretor': 8.0}
+  rodada 3: 8.75 {'legibilidade': 10.0, 'movimento': 7.0, 'roteiro_marca': 10.0, 'diretor': 8.0}
 
 Quer opinar? Escreva em SUA_OPINIAO.txt (abaixo da linha). O próximo vídeo já usa a sua opinião como regra mais forte que a dos verificadores.

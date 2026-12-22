@@ -336,6 +336,9 @@ def filas(cfg, posted):
             base = max(base, int(os.environ.get("TIKTOK_TETO_FORTE", "6")))
         elif vw >= 50:
             base = max(base, 4)
+        elif conta in fortes and vw < 50:
+            # 21/12 chefe: conta com <50 views na ultima medicao posta pouco (nao gasta estoque nem a vez do IP das boas).
+            base = min(base, int(cfg.get("max_conta_sem_views", 2)))
         resta = max(0, base - feitos[conta])
         m = minutos_desde_ultimo(posted, conta)
         if m is not None and m < gap:
