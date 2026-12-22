@@ -1,22 +1,22 @@
-# Os nossos Shorts medidos — 22/12 11:30
+# Os nossos Shorts medidos — 22/12 15:30
 
-Gerado por `medir_nossos.py` (sem IA). Medidos 906: elegíveis 325, não elegíveis 524, sem dado 57. Elegível = o feed deu o lote de teste (Fable ER_01).
+Gerado por `medir_nossos.py` (sem IA). Medidos 913: elegíveis 325, não elegíveis 529, sem dado 59. Elegível = o feed deu o lote de teste (Fable ER_01).
 
 ## 1. O feed mostrou x não mostrou
 
 ### Geral
 
-| medida | elegível (n 325) | não elegível (n 524) |
+| medida | elegível (n 325) | não elegível (n 529) |
 |---|---|---|
-| dur | 37.50 | 44.15 |
+| dur | 37.50 | 44.00 |
 | cortes_s | 0.56 | 0.49 |
 | cortes_2s | 1.00 | 1.00 |
 | primeiro_corte | 1.46 | 1.23 |
-| maior_plano_s | 5.83 | 6.53 |
+| maior_plano_s | 5.83 | 6.50 |
 | vol_2s | -16.50 | -16.60 |
 | vol_dif | 0.40 | 0.30 |
 | silencio_ini_s | 0.00 | 0.00 |
-| pct_media | 57.29 | 49.60 |
+| pct_media | 57.29 | 49.84 |
 
 ### Elegível (A) x não elegível (B) — no MESMO canal (24 canais)
 
@@ -26,11 +26,11 @@ Gerado por `medir_nossos.py` (sem IA). Medidos 906: elegíveis 325, não elegív
 | cortes_s | +0.02 | 14 / 10 |
 | cortes_2s | +0.00 | 7 / 6 |
 | primeiro_corte | +0.31 | 13 / 11 |
-| maior_plano_s | -0.44 | 10 / 13 |
+| maior_plano_s | -0.44 | 9 / 13 |
 | vol_2s | -0.10 | 11 / 13 |
-| vol_dif | -0.07 | 12 / 12 |
+| vol_dif | -0.10 | 12 / 12 |
 | silencio_ini_s | +0.00 | 2 / 0 |
-| pct_media | +4.32 | 14 / 10 |
+| pct_media | +4.03 | 14 / 10 |
 
 ## 2. Entre os elegíveis: 2º lote x só o 1º
 
@@ -66,9 +66,9 @@ Gerado por `medir_nossos.py` (sem IA). Medidos 906: elegíveis 325, não elegív
 
 | duração | n | % elegível | mediana % assistido (elegíveis) |
 |---|---|---|---|
-| 0–20 s | 85 | 42% | 105.66 |
-| 20–30 s | 200 | 40% | 66.43 |
-| 30–45 s | 212 | 47% | 56.27 |
-| 45–60 s | 128 | 34% | 46.42 |
-| 60–90 s | 170 | 37% | 39.17 |
+| 0–20 s | 87 | 42% | 105.66 |
+| 20–30 s | 201 | 40% | 66.43 |
+| 30–45 s | 214 | 47% | 56.27 |
+| 45–60 s | 129 | 34% | 46.42 |
+| 60–90 s | 171 | 37% | 39.17 |
 | 90–999 s | 111 | 22% | 30.1 |

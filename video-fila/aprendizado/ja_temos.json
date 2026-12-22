@@ -5188,5 +5188,40 @@
   "descricao": "Mudança de paleta de cor por cena/mood (tons quentes→frios→neutros)",
   "origem": "reprovado pela sessão: Inadequado para B2B",
   "em": "2026-12-22T07:15:47"
+ },
+ {
+  "descricao": "Alternância rápida entre cenas de jogos (Devil May Cry) e painéis de mangá em preto e branco.",
+  "origem": "reprovado pela sessão: InovareCRM: video corporativo, manga/anime/meme nao se aplica",
+  "em": "2026-12-22T15:45:39"
+ },
+ {
+  "descricao": "Inclusão de meme real sobreposto (Elon Musk) no segundo 268.1 em tela de chamada em vídeo do anime",
+  "origem": "reprovado pela sessão: InovareCRM: video corporativo, manga/anime/meme nao se aplica",
+  "em": "2026-12-22T15:45:42"
+ },
+ {
+  "descricao": "Inclusão de meme de rosto real (Elon Musk) sobreposto em personagem de animação durante ligação/comunicação",
+  "origem": "reprovado pela sessão: InovareCRM: video corporativo, manga/anime/meme nao se aplica",
+  "em": "2026-12-22T15:45:46"
+ },
+ {
+  "descricao": "Arco de energia/magia animado com texto sobreposto",
+  "origem": "reprovado pela sessão: Video do InovareCRM eh corporativo/B2B de CRM e helpdesk, expressao coloquial de rosquinha e arco magico nao combinam com CRM",
+  "em": "2026-12-22T15:57:38"
+ },
+ {
+  "descricao": "Uso de expressões coloquiais e bem-humoradas ('Minha nossa senhora da rosquinha recheada')",
+  "origem": "reprovado pela sessão: Video do InovareCRM eh corporativo/B2B de CRM e helpdesk, expressao coloquial de rosquinha e arco magico nao combinam com CRM",
+  "em": "2026-12-22T15:57:38"
+ },
+ {
+  "descricao": "Quebra de expectativa com interjeição ('hihihi, levei vantagem!')",
+  "origem": "reprovado pela sessão: Video do InovareCRM eh corporativo/B2B de CRM e helpdesk, expressao coloquial de rosquinha e arco magico nao combinam com CRM",
+  "em": "2026-12-22T15:57:39"
+ },
+ {
+  "descricao": "Legendas minimalistas: uma palavra por cena (cidade, garoto, eliminado, soldados, segurou, correr, pro, apertaram, virou, mas)",
+  "origem": "reprovado pela sessão: Video do InovareCRM eh corporativo/B2B de CRM e helpdesk, expressao coloquial de rosquinha e arco magico nao combinam com CRM",
+  "em": "2026-12-22T15:57:39"
  }
 ]

@@ -357,6 +357,11 @@ def run_anime_task(payload):
 
 # ── HTTP Handler ─────────────────────────────────────────────────────
 
+import time
+TASK_ESPERA_S = float(os.environ.get("ANIME_TASK_ESPERA_S", "7500"))
+_TAREFAS = {}  # work_dir -> {t, r, fim}
+
+
 class AnimeWorkerHandler(http.server.BaseHTTPRequestHandler):
     def log_message(self, fmt, *args):
         log.info(fmt % args)
@@ -410,20 +415,36 @@ class AnimeWorkerHandler(http.server.BaseHTTPRequestHandler):
                 self.send_json({"ok": False, "error": f"bad_request: {e}"}, 400)
                 return
 
-            # Rodar em thread separada para não bloquear
-            def run_in_thread():
-                result = run_anime_task(payload)
-                self._result = result
+            # Rodar em thread separada. 22/12: a espera acaba em TASK_ESPERA_S com 408, mas o trabalho segue; o PC1
+            # reenviava o MESMO video 60 s depois e os dois mexiam na mesma pasta (longos de 20, 21 e 22/12 sem final).
+            # Agora o reenvio da mesma work_dir se junta ao trabalho que ja esta rodando.
+            chave = str(payload.get("work_dir") or "").replace("\\", "/").rstrip("/").lower()
+            tar = _TAREFAS.get(chave) if chave else None
+            if tar and not tar["t"].is_alive() and time.time() - tar.get("fim", 0) > 600:
+                tar = None  # resultado velho que ninguem buscou: comeca de novo
+            if tar:
+                log.info(f"[reenvio] {chave} ja esta rodando ou acabou agora: junto, nao comeco outro")
+            else:
+                tar = {"r": None}
 
-            self._result = None
-            t = threading.Thread(target=run_in_thread)
-            t.start()
-            t.join(timeout=7500)  # 2h 5min — cobre subprocess timeout de 7200s
+                def run_in_thread(tar=tar):
+                    try:
+                        tar["r"] = run_anime_task(payload)
+                    except Exception as e:  # noqa: BLE001
+                        tar["r"] = {"ok": False, "error": f"excecao: {e}"}
+                    tar["fim"] = time.time()
 
-            if self._result is None:
+                tar["t"] = threading.Thread(target=run_in_thread)
+                if chave:
+                    _TAREFAS[chave] = tar
+                tar["t"].start()
+            tar["t"].join(timeout=TASK_ESPERA_S)
+
+            if tar["t"].is_alive() or tar["r"] is None:
                 self.send_json({"ok": False, "error": "task_timeout"}, 408)
             else:
-                self.send_json(self._result)
+                self.send_json(tar["r"])
+                _TAREFAS.pop(chave, None)
         elif self.path == "/cleanup":
             # Apaga um work_dir do PC2 DEPOIS que o PC1 confirmou que baixou.
             # PC2 e SO worker: nada pode ficar guardado apos o video pronto.

@@ -1,5 +1,6 @@
 # CLAUDE-CODE-VIDEO — DECISÕES (mais nova em cima)
 
+- 22/12 14:12 [melhorador] ficou: Sincronizacao de transicao e audio — 1ª versão 8.33 → 8.0
 - 22/12 08:36 [melhorador] APLICADO: Sincronizacao de transicao e audio (remotion/EDITOR.md) — hipótese: Evita o desalinhamento temporal entre a transição visual e o áudio da fala corrente, combatendo diretamente o defeito de cortes visuais antecipados ou transições secas que atropelam o áudio e a legenda.; base 1ª versão 8.33; julga em 2 vídeo(s) de anuncio; desfazer: copiar 20261222_083636_EDITOR.md de volta. Modelos: {'analista': 'agy/gemini-3.8-flash-high', 'propositor': 'agy/gemini-3.8-flash-high', 'critico': 'agy/gemini-3.8-flash-high'}
 - 22/12 08:36 [melhorador] ficou: Evitar cortes visuais antecipados garantindo sincronia entre audio e transicao — 1ª versão 7.33 → 8.12
 - 22/12 00:37 [melhorador] APLICADO: Evitar cortes visuais antecipados garantindo sincronia entre audio e transicao (remotion/EDITOR.md) — hipótese: Garante que a troca de quadros e cenas respeite o término do áudio e da legenda da cena anterior, resolvendo o defeito de cortes antecipados.; base 1ª versão 7.33; julga em 2 vídeo(s) de anuncio; desfazer: copiar 20261222_003723_EDITOR.md de volta. Modelos: {'analista': 'agy/gemini-3.8-flash-high', 'propositor': 'agy/gemini-3.8-flash-high', 'critico': 'agy/gemini-3.8-flash-high'}

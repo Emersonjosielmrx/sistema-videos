@@ -360,7 +360,9 @@ def filas(cfg, posted):
         if (r.get("cofre") or r.get("porta") or r.get("maquina")) and resta:
             out[conta] = (r, resta, cand[conta])
     reserva_veo.completar("tiktok", {c: (resta, lst) for c, (_, resta, lst) in out.items()}, dispo, cat, log)
-    return {c: x for c, x in out.items() if x[2]}
+    # 22/12: contas com mais views primeiro (maior total das 3 ultimas medicoes). Com pouca banda no proxy, a ordem do
+    # cadastro gastava a banda em conta zerada antes das boas. Nenhuma conta sai da fila; so muda a ordem.
+    return {c: out[c] for c in sorted(out, key=lambda c: -fortes.get(c, 0)) if out[c][2]}
 
 
 def avisar_paradas(rede, postados, paradas, log_fn):

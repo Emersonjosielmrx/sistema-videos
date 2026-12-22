@@ -1,5 +1,6 @@
 {
- "restam": 1,
- "todas": false,
- "_obs": "22/12 teste em 1 post; aprovar com todas=true so se o post sair confirmado"
+ "restam": 0,
+ "todas": true,
+ "_obs": "22/12 ligado para todas: teste MS Energy 12:11 confirmado, 9,3 MB, sem effectcdn. Voltar: todas=false",
+ "ultimo_uso": "22/12 12:10:21"
 }

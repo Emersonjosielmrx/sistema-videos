@@ -282,16 +282,17 @@ def _tag_do_arquivo(caminho):
     return m.group(1) if m else None
 
 
-def do_estoque(cenario, tag=None):
+def do_estoque(cenario, tag=None, minimo=0.5):
     """Foto aprovada antes, do MESMO tema (tag; registro antigo sem o campo: tag pelo nome do arquivo), cujo cenario
-    divide >= 50% das palavras de conteudo, usada menos de ESTOQUE_MAX_USOS vezes; ou None."""
+    divide >= 50% das palavras de conteudo, usada menos de ESTOQUE_MAX_USOS vezes; ou None.
+    minimo (22/12): 0 = a mais parecida do mesmo tema, mesmo com outro cenario (so o cron dos canais do Veo usa)."""
     regs = _registros()
     usos = {}
     for r in regs:
         if r.get("estoque_usada"):
             usos[r["estoque_usada"]] = usos.get(r["estoque_usada"], 0) + 1
     alvo, melhor = _palavras(cenario), None
-    if not alvo:
+    if not alvo and minimo > 0:
         return None
     for r in regs:
         a = r.get("arquivo")
@@ -301,7 +302,7 @@ def do_estoque(cenario, tag=None):
             continue
         p = _palavras(r.get("cenario"))
         sim = len(alvo & p) / max(1, len(alvo | p))
-        if sim >= 0.5 and (melhor is None or sim > melhor[0]):
+        if sim >= minimo and (melhor is None or sim > melhor[0]):
             melhor = (sim, a)
     if melhor:
         _registrar({"estoque_usada": melhor[1], "cenario": cenario, "tag": tag, "semelhanca": round(melhor[0], 2)})

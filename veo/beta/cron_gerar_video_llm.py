@@ -51,6 +51,9 @@ os.environ.setdefault("FLOW_MODEL", "Veo 3.1 - Fast")
 os.environ.setdefault("FLOW_DURATION", "8S")
 os.environ.setdefault("FLOW_PORT", "9250")
 os.environ.setdefault("FLOW_PROFILE", "chrome_gen_seebotsia")
+# 22/12/2026: sem a foto anexada o Flow gera outra pessoa e o revisor de rosto reprova (16 a 22/12: 23 de 23, 10 creditos
+# cada). Com 1 o gera_auto recarrega a pagina e tenta anexar de novo (ate 3x) e desiste sem gastar. 0 volta ao de antes.
+os.environ.setdefault("VEO_EXIGIR_FOTO", "1")
 
 # Pool de sessoes (failover automatico).
 # FONTE UNICA: contas.py. Nao redefina a lista aqui — edite contas.py.
@@ -2167,7 +2170,15 @@ def run():
                 log(f"[foto_na_hora] foto no cenario aprovada pelo revisor de rosto: {os.path.basename(_fh)}")
                 foto = _fh
             else:
-                log("[foto_na_hora] sem foto aprovada - usando a foto antiga")
+                # 22/12 (mud 20): de 01 a 22/12, com a foto anexada, a foto antiga deu 33 reprovados no rosto em 69 videos
+                # e a foto aprovada 29 em 231: antes da antiga, usa a aprovada do MESMO tema. VEO_ESTOQUE_TEMA=0 desliga.
+                if os.environ.get("VEO_ESTOQUE_TEMA", "1") != "0":
+                    _fh = foto_na_hora.do_estoque(formula.get("cenario") or "", _slug_tema(canal), minimo=0.0)
+                if _fh:
+                    log(f"[foto_na_hora] foto do ESTOQUE do tema, aprovada pelo revisor de rosto: {os.path.basename(_fh)}")
+                    foto = _fh
+                else:
+                    log("[foto_na_hora] sem foto aprovada - usando a foto antiga")
         except Exception as e:
             log(f"[foto_na_hora] erro ({str(e)[:100]}) - usando a foto antiga")
         # a foto leva ate ~7 min; somada ao roteiro do agente passava da reserva de 12 min feita no comeco do ciclo e o

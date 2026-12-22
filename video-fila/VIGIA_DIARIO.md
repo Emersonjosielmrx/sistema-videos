@@ -1803,3 +1803,14 @@ ecap longo: 25 de 25 GPUs sem conta (sem conta livre/verificada); contas verific
 - Causa provável: Esgotamento temporário das cotas das contas livres/verificadas nas plataformas de geração para o lote atual de recaps longos, com 0 contas verificadas disponíveis em 90.
 - CONSERTO PROPOSTO: Nenhum necessário no código principal (Modo SÓ AVISO); aguardar a renovação natural das cotas/créditos das contas verificadas e verificar o status dos tokens de autenticação nas plataformas externas.
 - Estado: NADA A FAZER
+## 20261222_1535 — Recap longo sem contas verificadas disponíveis (0 de 90)
+- Motivo / O que achei (igia_geral.log): 
+ecap longo: 25 de 25 GPUs sem conta (sem conta livre/verificada); contas verificadas: 0 de 90 | Causa provável: Esgotamento temporal das contas/cotas livres/verificadas nas plataformas de geração de vídeo para o lote atual de recaps longos. | CONSERTO PROPOSTO: Nenhum necessário no código principal (Modo Só Aviso); aguardar renovação automática das cotas/contas ou verificação externa. | O que fez: Modo Só Aviso - Nenhuma alteração realizada.
+- Estado: NADA A FAZER
+
+## 20261222_1555 — recap longo: alimentador (cliente.py alimentar) não está rodando no PC1 — religando RecapAlimentar
+- Motivo / O que achei (anime_health_monitor.log): B) worker: worker PC2 NAO responde em [('100.125.7.77', 8772), ('192.168.18.7', 8771)] — cheque se o PC2 esta ligado e o daemon rodando
+- Causa provável: O segundo computador (PC2) ou o daemon/cliente alimentador correspondente está offline ou sem resposta na rede local.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso — nenhuma intervenção ou alteração de código realizada; verificar se o PC2 está ligado, conectado à rede e com o serviço/daemon correspondente ativo).
+- O que fez: Modo Só Aviso — Apenas verificação de logs e status, sem alterações ou reinicializações.
+- Estado: NADA A FAZER

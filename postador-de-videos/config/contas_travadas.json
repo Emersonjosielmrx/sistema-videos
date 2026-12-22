@@ -154,9 +154,9 @@
   "bilionarionoturno": {
     "nome": "Bilionário Noturno",
     "tipo": "identidade",
-    "ate": "2026-12-23",
+    "ate": "2026-12-30",
     "desde": "2026-12-18T09:11",
     "print": "D:\\tmp\\login_bilionarionoturno.png",
-    "trecho": "18/12 (cron YouTube): perfil emersonjosiel2037 deslogado desde 00:25 ('morto: perfil nao esta logado'), robô retentava a cada 10-30 min. Tela de senha aberta no pc1 para a dona. Trava 1 dia; tirar antes se a dona logar. | 21/12 17:20 (cron YouTube): trava venceu 19/12, segue deslogado, 97 tentativas em 21/12 -> renovada até 23/12."
+    "trecho": "18/12 (cron YouTube): perfil emersonjosiel2037 deslogado desde 00:25 ('morto: perfil nao esta logado'), robô retentava a cada 10-30 min. Tela de senha aberta no pc1 para a dona. Trava 1 dia; tirar antes se a dona logar. | 21/12 17:20 (cron YouTube): trava venceu 19/12, segue deslogado, 97 tentativas em 21/12 -> renovada até 23/12. | 22/12 13:13 (cron YouTube): segue deslogado (checar_canais 05:05) -> renovada ate 30/12; a dona logou = apagar esta linha."
   }
 }
