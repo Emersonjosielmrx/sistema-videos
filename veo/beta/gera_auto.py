@@ -183,6 +183,10 @@ _RE_MODELO = re.compile(r"^\s*(Veo \d|Omni )")
 # Cartao "Quer que eu inicie essa geracao, que custa N creditos?" (so aparece se 'Confirmar antes de gerar' = Sempre)
 _ROTULOS_APROVAR = ("Sempre aprovar", "Always approve", "Aprovar e não perguntar de novo", "Aprovar", "Approve")
 _SEL_APROVAR = ", ".join(f"[aria-label='{r}']" for r in _ROTULOS_APROVAR)
+# 22/12/2026: o cartao novo ('Gerar 1 video, que custa 10 creditos?') tem 'Aprovar' / 'Sempre aprovar no projeto' so no
+# TEXTO do botao; sem o clique o Flow cancela ('the confirmation timed out', print bloco_sem_video 08:23).
+_SEL_APROVAR += ", button:has-text('Aprovar'):visible, button:has-text('Approve'):visible"
+_RE_APROVAR = re.compile(r"^\s*(check)?\s*(Aprovar|Approve)\s*$")
 
 
 def _abrir_conversa(page, log=print):
@@ -369,6 +373,14 @@ def _aprovar_se_pedir(page, ja_vistos, log=print):
                 break
         except Exception as e:
             log(f"[aprovacao] clique em '{rotulo}' falhou: {type(e).__name__}")
+    else:
+        try:  # cartao novo: aprova SO este pedido
+            page.locator("button:visible").filter(has_text=_RE_APROVAR).last.click(timeout=5000)
+            log("[aprovacao] cliquei 'Aprovar' (cartao novo, pelo texto)")
+            page.wait_for_timeout(1500)
+        except Exception as e:  # noqa: BLE001
+            log(f"[aprovacao] cartao novo: nao cliquei ({type(e).__name__}) - tento de novo")
+            return ja_vistos
     try:
         return page.locator(_SEL_APROVAR).count()
     except Exception:

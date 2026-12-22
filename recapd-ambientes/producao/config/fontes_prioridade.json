@@ -2,30 +2,6 @@
  "_leia": "09/11 dona: 'prioridade aos vídeos que dão mais visualizações, independente do canal' + autorização dos canais novos (8 escolhidos pela dona 09/11 21h30 (lista colada), pesquisa de 09/11, conferida na página). O alimentador (cliente.py alimentar) pega DESTA lista primeiro, do mais visto pro menos, 1 por vez; vídeo já feito/enviado é pulado; lista vazia = só o canal normal. FONTES_PRIORIDADE=0 desliga. tipo: anime | manhwa.",
  "videos": [
   {
-   "id": "lD1pT5wjzIQ",
-   "canal": "ZeroVerse",
-   "views": 220383,
-   "min": 38,
-   "titulo": "My 5 BILLIONAIRE Sisters Heard My Thoughts… 7 Days Before I Disappear | Manhwa Recap",
-   "tipo": "manhwa",
-   "canal_destino": "novo_ia_agora_h3n",
-   "tema": "sistema_dinheiro",
-   "garimpado": "2026-12-22",
-   "parecido": true
-  },
-  {
-   "id": "UWxSTtcSH3A",
-   "canal": "Night Coffee Stories",
-   "views": 150119,
-   "min": 84,
-   "titulo": "I Hid My Billionaire Sisters to Live Like a Broke Kid… Then a Poor Girl Fell for Me! | Manhwa Recap",
-   "tipo": "manhwa",
-   "canal_destino": "novo_ia_agora_h3n",
-   "tema": "sistema_dinheiro",
-   "garimpado": "2026-12-22",
-   "parecido": true
-  },
-  {
    "id": "eO8D0v-bqQ4",
    "canal": "Manhwa Fresh",
    "views": 672417,
@@ -166,6 +142,30 @@
    "canal_destino": "novo_codigo_inteligente_n7j",
    "tema": "medieval_tecnologia",
    "garimpado": "2026-11-12",
+   "parecido": true
+  },
+  {
+   "id": "lD1pT5wjzIQ",
+   "canal": "ZeroVerse",
+   "views": 220383,
+   "min": 38,
+   "titulo": "My 5 BILLIONAIRE Sisters Heard My Thoughts… 7 Days Before I Disappear | Manhwa Recap",
+   "tipo": "manhwa",
+   "canal_destino": "novo_ia_agora_h3n",
+   "tema": "sistema_dinheiro",
+   "garimpado": "2026-12-22",
+   "parecido": true
+  },
+  {
+   "id": "UWxSTtcSH3A",
+   "canal": "Night Coffee Stories",
+   "views": 150119,
+   "min": 84,
+   "titulo": "I Hid My Billionaire Sisters to Live Like a Broke Kid… Then a Poor Girl Fell for Me! | Manhwa Recap",
+   "tipo": "manhwa",
+   "canal_destino": "novo_ia_agora_h3n",
+   "tema": "sistema_dinheiro",
+   "garimpado": "2026-12-22",
    "parecido": true
   },
   {
@@ -2356,6 +2356,15 @@
    "garimpado": "2026-12-19"
   },
   {
+   "id": "qOa1CguEe6U",
+   "tipo": "anime",
+   "canal": "Ani On",
+   "views": 383309,
+   "min": 54,
+   "titulo": "Boy Accidentally Rizzed Up His Office Boss, Now She Wants to Marry Him | Anime Recap",
+   "garimpado": "2026-12-22"
+  },
+  {
    "id": "PReloN5HWSI",
    "tipo": "manhwa",
    "canal": "@Manhwa_Fresh",
@@ -2403,15 +2412,6 @@
    "min": 62,
    "titulo": "(6) He got into the Medieval Age - SÉRIE da dona",
    "serie": "medieval"
-  },
-  {
-   "id": "qOa1CguEe6U",
-   "tipo": "anime",
-   "canal": "Ani On",
-   "views": 383309,
-   "min": 54,
-   "titulo": "Boy Accidentally Rizzed Up His Office Boss, Now She Wants to Marry Him | Anime Recap",
-   "garimpado": "2026-12-22"
   }
  ],
  "_leia_medieval": "10/11 dona: a série 'He got into the Medieval Age' interessa a ela — completar o COMEÇO (partes 4, 6, 8 faltavam; 1-2, 3, 5, 7 já postadas) antes de continuação. Avisar com ênfase quando postar. | 13/11 23h dona: \"pode parar de focar no Medieval Age, já temos muitos por hora pra eu ir assistindo; foco nos mais vistos\" -> série foi pro FIM da lista; a (16-17) já está no Kaggle e segue normal.",

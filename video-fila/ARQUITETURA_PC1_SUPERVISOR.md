@@ -571,3 +571,19 @@ Medido: 1.645 Shorts de parceiro PRONTOS; 377 presos em 17 canais travados pelo 
 - 22/12 07:35 chefe: postar_tiktok_auto.py so deixa 1 rodada por vez (pegar_vez, logs\tiktok_rodada.lock). Os .bat das 06:40, 14:05 e 19:35 abriam a 2a por cima. TIKTOK_TRAVA=0 desliga. Voltar: postar_tiktok_auto.py.bak_22dez_trava
 
 - 22/12/2026 (vigilancia) gera_auto.py mudanca 16 (bak .bak-20261222-foco): so digita o pedido com o foco dentro da caixa; sem foco as letras viravam atalhos do Flow (busca com 'd]' / tela /edit/ da foto) = 'o texto nao entrou na caixa'. APLICADO, FALTA PROVAR: proximo worker da emersonjosiel649 com 'prompt submetido' e 'OK video salvo'.
+
+- 22/12 08:07 chefe: parceiro_diario.py postar() nao sobe mais Short pronto de fonte "pausada" enquanto o canal tiver outro pronto (sem_fonte_pausada). Antes a pausa so valia na producao. PARCEIRO_PAUSADA_POSTA=1 desliga. Voltar: parceiro_diario.py.bak_22dez_pausada
+
+- 22/12/2026 08:50 (MELHORIAS) gera_auto.py mudanca 17 (bak .bak-20261222-aprovar): CAUSA do Flow sem video = o cartao 'Gerar 1 video, que custa 10 creditos?' pede 'Aprovar' e o robo procurava pelo aria-label antigo; sem clique o Flow cancela ('confirmation timed out') e o robo ficava baixando a FOTO (404). Agora acha pelo texto e aprova so aquele pedido. APLICADO, FALTA PROVAR: proximo worker com '[aprovacao] cliquei' + 'OK video salvo'.
+
+- 22/12 09:3x tiktok_cdp_poster.py: `_corta_efeitos()` bloqueia *effectcdn* (~17 MB por post) conforme config/tiktok_corta_efeitos.json (restam=1: teste em 1 post; todas=true liga geral; apagar o arquivo desliga). Bak .bak_22dez_efeitos + D:\tmp. FALTA PROVA em post real.
+
+- 22/12 09:55 (vigilância) gera_auto.py mudanças 14 + 17 PROVADAS: worker emerson2030 09:27 com '[aprovacao] cliquei Aprovar (cartao novo, pelo texto)' + 'OK video salvo' (segredos_do_oce_20261222_092724.mp4, 720x1280, 8 s, com áudio), 1º vídeo dessa conta pelo Flow depois de mais de 60 pedidos sem nenhum desde 19/12. Desde 08:45: 4 pedidos, 4 vídeos (3 da emersonjosiel649), 2 a 3 min cada no Flow (antes 33 min até o timeout). Mudança 16 (foco): nenhum 'texto nao entrou' desde então; fica. Mudança 15 (print de diagnóstico) fica ligada.
+
+- 22/12 10:08 (ciclo TikTok): postar_tiktok_auto.py filas(): o teto diario por views usa o MAIOR total das 3 ultimas medicoes (antes so a ultima; leitura parcial da grade baixava o teto de contas boas). Bak .bak_22dez_teto + D:\tmp. FALTA PROVA em rodada real.
+
+- 22/12/2026 10:52 (MELHORIAS) mudanca 18 (TESTE, so 1 conta): tirei a mundosolar de D:\veo\beta\logs\flow_projetos.json (bak .bak-20261222-mundosolar + D:\tmp) para o gera_auto criar um projeto novo no Flow. MOTIVO: 0 videos pelo Flow nos 19 logs da conta (21 e 22/12); o pedido entra no chat e o agente nao responde nada (prints nada_comecou 21/12 14:32, 17:41 e 22/12 10:43), com 1050 creditos; o projeto tem dezenas de colecoes vazias. HIPOTESE: projeto travado (nao provada). FALTA PROVAR: proximo worker da mundosolar com 'novo projeto click' + 'OK video salvo'. Se continuar 'nada comecou', o problema e da conta: voltar o .bak e propor tira-la do rodizio. OBS: 'caixa do pedido AINDA ESCONDIDA' e 'botao de nova sessao nao apareceu' saem tambem nos workers que deram video (83 de 83): nao sao a causa.
+
+- 22/12 10:55 (aba saude) anime_fetch.py: folga de 3 s FORA da vez do yt-dlp depois de cada consulta de legenda (22/12 01:20-01:26 um processo repegou a vez seguido e 2 outros esperaram 704 e 778 s). LEGENDA_FOLGA_S=0 desliga. Voltar: anime_fetch.py.bak_22dez_folga (copia em D:\tmp). FALTA PROVA: ytdlp_vez_uso.log na proxima producao com 2+ processos.
+
+- 22/12 11:01 (celulares): canal_pronto\views_diarias.py: ganho de views compara com a ultima leitura de cada Short nos 7 dias anteriores (antes so com a de ontem; canal que falhou ontem saia com o TOTAL como ganho). Bak .bak_22dez_ganho + D:\tmp. Ensaio com dados salvos OK; falta ver o relatorio de 23/12 08:30.

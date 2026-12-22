@@ -1,6 +1,6 @@
 # Aprendizado com os parceiros — PARA IMPLEMENTAR (refeito a cada rodada; não editar à mão)
 
-Atualizado 22/12/2026 07:15. Gerado por D:\video-fila\aprendizado.py.
+Atualizado 22/12/2026 08:56. Gerado por D:\video-fila\aprendizado.py.
 
 OBRIGATÓRIO (dona 01/11): ninguém implanta isto sozinho — o chat que for melhorar vídeo analisa estes itens
 ANTES de editar e marca cada um. Passo a passo: D:\video-fila\aprendizado\LEIA_ANTES_DE_MELHORAR.md
@@ -14,9 +14,14 @@ com backup) ou descartar com motivo. Depois:
 Candidato = o dono não respondeu em 24 h e a nota era >= 7: é sugestão, não ordem. Cuidado com o que já existe
 na produção, com humor/visual que derruba monetização e com marca do parceiro (não copiar marca).
 
-## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (0)
+## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (1)
 
-(nenhum)
+### 1. [visual] Alternância rápida entre cenas de jogos (Devil May Cry) e painéis de mangá em preto e branco.
+- visto em 1 vídeo(s) · nota máx. 8 · modelos: claude-sonnet
+- como aplicar: Importar screenshots de mangás e alternar rapidamente com vídeos de gameplay usando zooms e sacudidas de tela.
+- por que é novo: Não temos esse estilo de edição misturando gameplay 3D real com recortes de quadrinhos/mangá com efeitos de transição dinâmicos.
+- exemplos: https://www.youtube.com/watch?v=upzWztulGkM seg 500.8 (trecho cace64b6.mp4)
+- ids: cace64b6
 
 ## B. Candidatos (sem resposta em 24 h): 436 grupo(s), os 40 mais fortes
 

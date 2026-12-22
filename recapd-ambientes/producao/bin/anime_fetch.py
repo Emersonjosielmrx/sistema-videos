@@ -354,8 +354,11 @@ def fetch_captions(url, out_dir, langs=("pt", "es")):
                 "--no-warnings", "--no-playlist",
             ] + (["--proxy", proxy] if proxy else [])
             try:
-                with ytdlp_vez.vez("anime: legenda"):
-                    _run_seguro(cmd, check=True, capture_output=True, text=True, timeout=180)
+                try:
+                    with ytdlp_vez.vez("anime: legenda"):
+                        _run_seguro(cmd, check=True, capture_output=True, text=True, timeout=180)
+                finally:  # 22/12: folga FORA da vez; sem ela o mesmo processo repegava a vez e os outros esperavam 12-13 min
+                    time.sleep(float(os.environ.get("LEGENDA_FOLGA_S", "3")))
                 break
             except Exception as e:  # noqa: BLE001 — sem legenda do YT o Whisper transcreve
                 motivo = _motivo_ytdlp(e)

@@ -323,10 +323,12 @@ def filas(cfg, posted):
     fortes = {}
     if os.environ.get("TIKTOK_AMPLIFICAR", "1") != "0":
         try:
-            ult = sorted(Path(r"D:\postador-de-videos\logs\tiktok_views").glob("*.json"))[-1]
-            for k, v in json.loads(ult.read_text(encoding="utf-8")).items():
-                if v.get("abriu"):
-                    fortes[k] = v.get("views") or 0
+            # 22/12: maior total das 3 ultimas medicoes; a grade as vezes carrega 16 videos em vez de 48 e o total cai
+            # sem a conta ter perdido views (22/12: 35.791 -> 14.142), baixando o teto de contas boas.
+            for ult in sorted(Path(r"D:\postador-de-videos\logs\tiktok_views").glob("*.json"))[-3:]:
+                for k, v in json.loads(ult.read_text(encoding="utf-8")).items():
+                    if isinstance(v, dict) and v.get("abriu"):
+                        fortes[k] = max(fortes.get(k, 0), v.get("views") or 0)
         except (OSError, ValueError, IndexError):
             fortes = {}
     for conta, r in cfg.get("contas", {}).items():

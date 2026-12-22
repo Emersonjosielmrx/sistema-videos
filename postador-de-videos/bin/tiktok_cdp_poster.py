@@ -68,6 +68,27 @@ def check_chrome(port):
         return False
 
 
+def _corta_efeitos():
+    """22/12: config/tiktok_corta_efeitos.json -> {"todas": true} corta sempre; {"restam": N} corta so nos proximos N posts
+    (teste). Sem arquivo ou com erro = nao corta."""
+    try:
+        arq = Path(__file__).resolve().parent.parent / 'config' / 'tiktok_corta_efeitos.json'
+        c = json.loads(arq.read_text(encoding='utf-8'))
+        if c.get('todas') is True:
+            return True
+        n = int(c.get('restam') or 0)
+        if n <= 0:
+            return False
+        c['restam'] = n - 1
+        c['ultimo_uso'] = time.strftime('%d/%m %H:%M:%S')
+        tmp = str(arq) + '.tmp'
+        Path(tmp).write_text(json.dumps(c, ensure_ascii=False, indent=1), encoding='utf-8')
+        os.replace(tmp, arq)
+        return True
+    except Exception:
+        return False
+
+
 def post_one_cdp(video_path, port, description):
     from politica import garantir_1080 as _g1080  # 31/10 REGRA da dona: nada sai com menos de 1080p
     import os as _os
@@ -150,6 +171,9 @@ def post_one_cdp(video_path, port, description):
             send(browser_ws, 'Network.enable', {}, session_id)
         except Exception:
             pass
+        if _corta_efeitos():  # 22/12: nao baixa os efeitos do editor (~17 MB) pelo proxy
+            r = send(browser_ws, 'Network.setBlockedURLs', {'urls': ['*effectcdn*']}, session_id)
+            print(f"  CORTA EFEITOS ligado: {'erro ' + str(r['error']) if 'error' in r else 'ok'}", flush=True)
 
         send_no_wait(browser_ws, 'Page.navigate', {'url': 'https://www.tiktok.com/tiktokstudio/upload'}, session_id)
         time.sleep(15)

@@ -2602,3 +2602,7 @@
 - 2026-12-22 01:56 | aplicar | CONSERTEI | CONSERTO PEDIDO PELA VIGILÂNCIA. PROBLEMA: Facebook Invento React: mesmo erro 3x em 6 h EVIDÊNCIA: upload não entrou Nx  → [20261222_015524_34bf.md](20261222_015524_34bf.md)
 - 2026-12-22 04:01 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): facebook: mesmo erro 6x em 6 h EVIDÊNCIA: logs\facebook_20261222.log: upload não  → [20261222_040059_eb5f.md](20261222_040059_eb5f.md)
 - 2026-12-22 04:51 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 176 h (limite 30 h) EVIDÊNCI → [20261222_045056_af4f.md](20261222_045056_af4f.md)
+- 2026-12-22 10:52 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 182 h (limite 30 h) EVIDÊNCI → [20261222_105052_4e32.md](20261222_105052_4e32.md)
+- 2026-12-22 11:35 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: LogarFila21 EVIDÊNCIA: Achado  → [20261222_113118_4522.md](20261222_113118_4522.md)
+- 2026-12-22 11:36 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: Logar2037 EVIDÊNCIA: Achado pe → [20261222_113118_2c98.md](20261222_113118_2c98.md)
+- 2026-12-22 11:49 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): Pesqu → [20261222_113118_01a4.md](20261222_113118_01a4.md)

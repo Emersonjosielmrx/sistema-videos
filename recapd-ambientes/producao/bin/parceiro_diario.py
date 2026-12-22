@@ -1347,6 +1347,17 @@ def _horarios_para(horarios, por_dia):
     return [f"{m // 60:02d}:{m % 60:02d}" for m in mins]
 
 
+def sem_fonte_pausada(prontos, c):
+    """22/12 chefe: fonte com "pausada": true parava so a PRODUCAO; o que ja estava pronto seguia subindo (17-22/12: 14 no
+    inovare manhwa br e 5 no Misterios, das fontes de dorama pausadas em 17/12 pra proteger os canais). Agora esses ficam
+    guardados enquanto o canal tiver outro pronto. So tem pausado = sobe (canal nunca fica sem post).
+    PARCEIRO_PAUSADA_POSTA=1 volta ao antigo."""
+    if os.environ.get("PARCEIRO_PAUSADA_POSTA", "0") == "1":
+        return prontos
+    pausadas = {f.get("nome") for f in (c.get("fontes") or []) if f.get("pausada") and f.get("nome")}
+    return [x for x in prontos if x["d"].get("parceiro") not in pausadas] or prontos
+
+
 def postar(args):
     if not args.ensaio and _outro_postar_rodando():
         log("postagem: outra rodada ainda subindo — pulando")
@@ -1591,6 +1602,7 @@ def postar(args):
                 pendentes_pt = {_id_fonte(y["fonte"]) for y in its if y["lang"] == "pt"
                                 and y["estado"] in ("pronto", "esperando") and _id_fonte(y["fonte"])}
                 prontos = [x for x in prontos if _id_fonte(x["fonte"]) not in pendentes_pt or _fonte_lingua(x)]
+            prontos = sem_fonte_pausada(prontos, c)
             livres = [x for x in prontos if x["fonte"] not in usados[(dia, dst["idioma"])]]
             livres.sort(key=lambda x: not x["d"].get("viral_de"))  # 30/10: a versão do viral sai antes do Short comum
             # 19/11 dona ("os Shorts do motor antigo viram RESERVA em vez de fila; produzir/postar só os novos com o motor

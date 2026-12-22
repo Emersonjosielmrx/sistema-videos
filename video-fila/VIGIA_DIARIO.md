@@ -1798,3 +1798,8 @@ ecap longo: 25 de 25 GPUs sem conta (sem conta livre/verificada); contas verific
 - Causa provável: Esgotamento temporário das cotas das contas livres/verificadas nas plataformas de geração para recaps longos, juntamente com falha pontual no processamento de streams em shorts (KeyError: 'streams').
 - CONSERTO PROPOSTO: Nenhum necessário no código principal (Modo SÓ AVISO); aguardar a renovação natural das cotas de contas verificadas e verificar o parser de streams no extrator/capador de shorts.
 - Estado: NADA A FAZER
+## 20261222_0915 — recap longo: 25 de 25 GPUs sem conta (sem conta livre/verificada); contas verificadas: 0 de 90
+- Motivo / O que achei (vigia_geral.log / anime_health_monitor): recap longo: 25 de 25 GPUs sem conta (sem conta livre/verificada); contas verificadas: 0 de 90
+- Causa provável: Esgotamento temporário das cotas das contas livres/verificadas nas plataformas de geração para o lote atual de recaps longos, com 0 contas verificadas disponíveis em 90.
+- CONSERTO PROPOSTO: Nenhum necessário no código principal (Modo SÓ AVISO); aguardar a renovação natural das cotas/créditos das contas verificadas e verificar o status dos tokens de autenticação nas plataformas externas.
+- Estado: NADA A FAZER
