@@ -624,3 +624,11 @@ Medido: 1.645 Shorts de parceiro PRONTOS; 377 presos em 17 canais travados pelo 
 - 23/12 02:4x (CHEFE): matar_travados.py nao mata mais anime_auto/render que esta so ESPERANDO o PC2 (conexao viva na 8772 ou 22, ate 16 h). Matou 12 longos de 13 a 23/12 e deixou 5 finais prontos orfaos no PC2 (resgate: D:\tmp\resgate_23dez.py). bak .bak_23dez_esperapc2.
 
 - 23/12 03:5x (CHEFE): 31 pastas remotion-webpack-bundle-* (2,6 GB, sem uso ha > 1 h) MOVIDAS de D:\hipercool-materiais\tmp\claude-code-video para C:\temp-movido-23dez\remotion-bundles (D: estava em 7,6 GB). Sem mudanca de codigo: motor.py ja limpa as de mais de 2 h.
+
+- 23/12 04:4x (CHEFE): postar_tiktok_auto.py ordem_so_notebook() + reuso_plataformas.json tiktok.so_notebook = jornalcomia, entrevistacomia, jogoscomia (perfil do PC1 deslogado, posta bem pelos notebooks): esperam notebook livre (4 voltas de 75 s) e nunca caem no PC1. Tirar da lista depois de logar no PC1. bak .bak_23dez_sonotebook nos 2.
+
+- 23/12 05:4x (CHEFE): anime_auto.py _subir_do_pc2() (longo pro Drive conferido pelo rclone do PC1, sem depender do ssh do PC2 fechar; bak .bak_23dez_drive). parceiro_diario.py _origens_drive(): Short que nao esta no lugar anotado e procurado em 2_tiktok/3_instagram/1_youtube/_reserva_1112 (bak .bak_23dez_voltadrive).
+
+- 23/12 05:5x (CHEFE): tiktok revolutionemerson2 pausada (login pelo Google recusado 03:43-05:45). bak .bak_23dez_rev2.
+
+- 23/12 06:4x (CHEFE): anime_discover.discover() guarda a lista de candidatos do longo por 24 h (workspace\cache\discover_deitado.json; so com 200+ achados; DISCOVER_LISTA_H=0 desliga). Antes 55-166 min de busca por longo. bak .bak_23dez_lista.

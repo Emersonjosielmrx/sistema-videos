@@ -755,7 +755,8 @@
     ],
     "_obs_postados_em": "04/11 23:50 dona ('por que não posta no TikTok o mesmo do Instagram?'): canal sem conta TikTok ligada -> esta conta (vazia)",
     "pausada_antes_02dez": "30/11: vigia_tiktok_ip — a boa doramanoturno do IP 7 caiu (67 vs normal 479.2)",
-    "despausada": "02/12 dona ('resolva tudo e deixe tudo postando'): vigia pausou por queda de conta boa que posta por casa (sem_proxy) ou esta deslogada - nao e sinal do IP compartilhado"
+    "despausada": "02/12 dona ('resolva tudo e deixe tudo postando'): vigia pausou por queda de conta boa que posta por casa (sem_proxy) ou esta deslogada - nao e sinal do IP compartilhado",
+    "pausada": "23/12 chefe: deslogada; 'o TikTok nao confirmou a conta depois do Google' em pc1 e notebooks (03:43 a 05:45). Dona loga no TikTok e tira esta linha"
    },
    "revolutionemerson3": {
     "cofre": "revolutionemerson3",
@@ -1193,7 +1194,12 @@
   "nunca_postados_dias": 3,
   "_nunca_21dez": "21/12 chefe: TikTok com 0 disponiveis; video final nunca postado com pasta de 3+ dias tambem entra (catalogo._nunca_ok). Voltar: tirar a chave ou .bak_21dez_nunca.",
   "redistribuir_min_views": 0,
-  "_max_21dez": "dona 21/12 'poste o maximo possivel de todos pra compensar': estoque redistribuido vai para TODAS as ativas (antes so >=50 views). Voltar: 50."
+  "_max_21dez": "dona 21/12 'poste o maximo possivel de todos pra compensar': estoque redistribuido vai para TODAS as ativas (antes so >=50 views). Voltar: 50.",
+  "so_notebook": [
+   "jornalcomia",
+   "entrevistacomia",
+   "jogoscomia"
+  ]
  },
  "instagram": {
   "veo_so_limpo": true,

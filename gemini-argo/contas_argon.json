@@ -44,13 +44,13 @@
    "email": "comoseriasecomia@gmail.com",
    "apelido": "comoseriasecomia",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-21T19:04",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-12-23T07:19",
+   "erros_seguidos": 2,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 1190,
-    "erros": 241,
+    "erros": 242,
     "seg_total": 44351.8
    },
    "ultimo_erro": "comoseriasecomia: ressincronização pelo cofre falhou (conta deslogada?)",
@@ -264,12 +264,12 @@
    "email": "msenergypara@gmail.com",
    "apelido": "msenergypara",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-16T15:28",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-23T04:29",
+   "erros_seguidos": 1,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 248,
-    "erros": 805,
+    "erros": 806,
     "seg_total": 7809.0
    },
    "volta_exata": false,
@@ -285,13 +285,13 @@
    "email": "murilodoctor192@gmail.com",
    "apelido": "murilodoctor192",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-21T22:11",
-   "erros_seguidos": 2,
+   "ultimo_uso": "2026-12-23T04:19",
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "volta_exata": false,
    "stats": {
     "ok": 17,
-    "erros": 60,
+    "erros": 61,
     "seg_total": 508.1
    },
    "ultimo_erro": "murilodoctor192: ressincronização pelo cofre falhou (conta deslogada?)",
@@ -346,41 +346,37 @@
    "email": "e4487017@gmail.com",
    "apelido": "e4487017",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-23T01:35",
+   "ultimo_uso": "2026-12-23T07:59",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 505,
+    "ok": 508,
     "erros": 207,
-    "seg_total": 37824.2
+    "seg_total": 38674.4
    },
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "volta_exata": false,
    "voltou_em": "2026-12-01T00:53",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true,
-   "espera_min": 14,
-   "sem_cota_ate": "2026-12-23T01:50",
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "confirmar_volta": true
   },
   {
    "email": "fabricadeautomacoes0@gmail.com",
    "apelido": "fabricadeautomacoes0",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-22T22:45",
+   "ultimo_uso": "2026-12-23T07:18",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 549,
-    "erros": 254,
-    "seg_total": 31738.3
+    "ok": 569,
+    "erros": 261,
+    "seg_total": 34639.6
    },
    "volta_exata": false,
    "voltou_em": "2026-12-07T13:03",
-   "ultimo_erro": "HTTPSConnectionPool(host='gemini.google.com', port=443): Max retries exceeded with url: /_/BardChatUi/data/assistant.lam",
+   "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true,
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "confirmar_volta": true
   },
   {
    "email": "inovarecap@gmail.com",
@@ -466,15 +462,15 @@
    "email": "fabiovideoseducativos@gmail.com",
    "apelido": "fabiovideoseducativos",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-16T14:18",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-23T04:37",
+   "erros_seguidos": 1,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 253,
-    "erros": 151,
+    "erros": 152,
     "seg_total": 11980.5
    },
-   "ultimo_erro": "passou de 580s (a VPS já desistiu)",
+   "ultimo_erro": "fabiovideoseducativos: ressincronização pelo cofre falhou (conta deslogada?)",
    "volta_exata": false,
    "voltou_em": "2026-12-07T18:28",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",

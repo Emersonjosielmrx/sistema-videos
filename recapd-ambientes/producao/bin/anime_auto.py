@@ -299,17 +299,67 @@ DRIVE_ANIME = "manhwa-drive:videos-backup/anime/1_youtube_pendente"
 R_RCLONE = r"C:\recapd-e-animes\tools\rclone.exe --config C:\recapd-e-animes\secrets\rclone.conf"
 
 
+RCLONE_PC1 = r"D:\tools\rclone.exe"
+
+
+def _tam_no_drive(destino):
+    """Tamanho (bytes) do arquivo no Drive visto DAQUI; 0 = nao existe ou sem resposta."""
+    try:
+        r = subprocess.run([RCLONE_PC1, "lsjson", destino], capture_output=True, stdin=subprocess.DEVNULL, timeout=120)
+        return int(json.loads(r.stdout.decode("utf-8", "replace"))[0]["Size"])
+    except Exception:  # noqa: BLE001
+        return 0
+
+
+def _tam_no_pc2(remoto):
+    """Tamanho do arquivo no PC2. O ssh do PC2 as vezes responde e nao fecha: vale o que ja veio na saida."""
+    cmd = ["ssh", "-o", "BatchMode=yes", "-o", "ConnectTimeout=15", "pc2",
+           f"powershell -NoProfile -c \"(Get-Item -LiteralPath '{remoto}').Length\""]
+    for _ in range(3):
+        try:
+            sai = subprocess.run(cmd, capture_output=True, stdin=subprocess.DEVNULL, timeout=60).stdout or b""
+        except subprocess.TimeoutExpired as e:
+            sai = e.stdout or b""
+        achou = [x.strip() for x in sai.decode("utf-8", "replace").splitlines() if x.strip().isdigit()]
+        if achou:
+            return int(achou[0])
+        time.sleep(10)
+    return 0
+
+
+def _subir_do_pc2(remoto, destino, limite_s=4 * 3600):
+    """23/12: a copia terminava e o ssh ficava pendurado (25 min no m5JvbY-l5Yw), e a conferencia por ssh voltava vazia
+    = "FALHA" com o video ja no Drive. Agora olha o Drive pelo PC1: tamanho igual ao do PC2 = pronto."""
+    tam = _tam_no_pc2(remoto)
+    if not tam:
+        return False, "nao li o tamanho do video no PC2"
+    if _tam_no_drive(destino) == tam:
+        return True, ""
+    p = subprocess.Popen(["ssh", "-o", "BatchMode=yes", "pc2", f'{R_RCLONE} copyto "{remoto}" "{destino}"'],
+                         stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    fim = time.time() + limite_s
+    try:
+        while time.time() < fim:
+            saiu = p.poll() is not None
+            if _tam_no_drive(destino) == tam:
+                return True, ""
+            if saiu:
+                return False, f"rclone do PC2 saiu (rc={p.returncode}) e o tamanho no Drive nao bate com {tam}"
+            time.sleep(20)
+        return False, "passou do prazo"
+    finally:
+        if p.poll() is None:
+            p.kill()
+
+
 def _deitado_pro_drive(cand, work, remoto, remote_wd, host, port, orig_dur, n):
     """PC2 -> Drive (rclone lá), confere, apaga no PC2 e grava a ficha aqui. True/False."""
     import json as _json
     nome = f"{cand['id']}_{_slug(cand['title'])}"
     destino = f"{DRIVE_ANIME}/{nome}/video.mp4"
-    r = subprocess.run(["ssh", "-o", "BatchMode=yes", "pc2", f'{R_RCLONE} copyto "{remoto}" "{destino}"'],
-                       capture_output=True, text=True, timeout=4 * 3600)
-    chk = subprocess.run(["ssh", "-o", "BatchMode=yes", "pc2", f'{R_RCLONE} lsl "{destino}"'],
-                         capture_output=True, text=True, timeout=300)
-    if r.returncode != 0 or "video.mp4" not in (chk.stdout or ""):
-        logging.error(f"[auto|deitado] FALHA ao subir do PC2 pro Drive — NÃO apago lá: {(r.stderr or '')[-300:]}")
+    subiu, motivo = _subir_do_pc2(remoto, destino)
+    if not subiu:
+        logging.error(f"[auto|deitado] FALHA ao subir do PC2 pro Drive — NÃO apago lá: {motivo}")
         anime_metrics.record_job(cand["id"], cand["title"], "deitado", "FALHA", "upload Drive falhou",
                                  orig_dur=orig_dur, lines=n)
         return False

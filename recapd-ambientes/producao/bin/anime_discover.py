@@ -438,6 +438,10 @@ def _rank_pool(queries, per_query, min_dur, max_dur, top, tag):
     return pool[:top]
 
 
+DEITADO_LISTA = Path(__file__).resolve().parent.parent / "workspace" / "cache" / "discover_deitado.json"
+DEITADO_LISTA_MIN = 200  # busca ruim (IP barrado, 0-150 achados) nao fica guardada
+
+
 def discover(queries=None, per_query=15, min_dur=180, max_dur=14400, top=10):
     """Busca e ranqueia recaps de anime LONGOS (produto DEITADO 16:9).
 
@@ -445,8 +449,31 @@ def discover(queries=None, per_query=15, min_dur=180, max_dur=14400, top=10):
     Retorna [dicts] ordenados por views (desc), sem duplicatas.
     V2: queries reshuffled a cada chamada pra variar resultados do YouTube.
     """
-    qs = queries or _build_queries()
-    return _rank_pool(qs, per_query, min_dur, max_dur, top, "discover")
+    # 23/12 chefe: as 86 buscas levavam 55-166 min por longo (54 medicoes em dez.) e achavam 500-800 candidatos para usar
+    # 1; o PC2 ficava parado e a vez do yt-dlp presa. A lista boa vale DISCOVER_LISTA_H horas. 0 = busca sempre.
+    import json as _json
+    import os as _os
+    horas = float(_os.environ.get("DISCOVER_LISTA_H", "24"))
+    chave = f"{per_query}-{min_dur}-{max_dur}"
+    if not queries and horas > 0:
+        try:
+            idade = (time.time() - DEITADO_LISTA.stat().st_mtime) / 3600
+            d = _json.loads(DEITADO_LISTA.read_text(encoding="utf-8"))
+            if 0 <= idade < horas and d.get("chave") == chave and len(d["pool"]) >= DEITADO_LISTA_MIN:
+                logging.info(f"[discover] lista guardada ha {idade:.1f} h: {len(d['pool'])} candidatos (sem buscar)")
+                return d["pool"][:top]
+        except (OSError, ValueError, KeyError, TypeError):
+            pass
+    pool = _rank_pool(queries or _build_queries(), per_query, min_dur, max_dur, None, "discover")
+    if not queries and len(pool) >= DEITADO_LISTA_MIN:
+        try:
+            DEITADO_LISTA.parent.mkdir(parents=True, exist_ok=True)
+            tmp = DEITADO_LISTA.with_suffix(".tmp")
+            tmp.write_text(_json.dumps({"chave": chave, "pool": pool}, ensure_ascii=False), encoding="utf-8")
+            _os.replace(tmp, DEITADO_LISTA)
+        except OSError as e:
+            logging.warning(f"[discover] nao guardei a lista: {e}")
+    return pool[:top]
 
 
 def _rank_pool_short(queries, per_query, top):

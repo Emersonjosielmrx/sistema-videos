@@ -433,6 +433,25 @@ def pegar_vez(arq=None):
     return True
 
 
+def ordem_so_notebook(tentar, passou_prazo, voltas=4, espera_s=75):
+    """23/12 chefe: conta logada SO nos notebooks (config tiktok "so_notebook"). Com todos ocupados ela caia no PC1, onde o
+    perfil esta deslogado, e saia da rodada como DESLOGADO (jornalcomia, entrevistacomia e jogoscomia: 43 vezes em 10
+    dias, 0 post pelo PC1). Agora espera um notebook vagar e nunca passa pro PC1. Se algum chegou a abrir, nao repete."""
+    for n in range(voltas):
+        abriu, dentro = False, tentar()
+        try:
+            for rem in dentro:
+                if rem is None:
+                    break
+                abriu = True
+                yield rem
+        finally:
+            dentro.close()
+        if abriu or n == voltas - 1 or passou_prazo():
+            return
+        time.sleep(espera_s)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--simular", action="store_true", help="so mostra o que postaria (nao baixa nem posta)")
@@ -528,6 +547,16 @@ def main():
                     ordem = maquina_remota.tentativas(r["maquina"], r.get("perfil_remoto"), log_fn=log, proxy_n=n_px)
                 else:
                     ordem = iter([None])
+                if r.get("maquina") and conta in (cfg.get("so_notebook") or []):
+                    msg = "notebooks ocupados ou proxy fora (conta so logada neles): fica para a proxima rodada"
+                    if n_px is None:
+                        ordem = iter([])
+                    else:
+                        ordem.close()
+                        ordem = ordem_so_notebook(
+                            lambda n=n_px: maquina_remota.tentativas(r["maquina"], r.get("perfil_remoto"), log_fn=log,
+                                                                     proxy_n=n),
+                            lambda: bool(args.ate_min) and time.time() - inicio > args.ate_min * 60)
                 try:
                     from politica import garantir_1080 as _g1080
                     _arq_base = com["arquivo"] if com else local

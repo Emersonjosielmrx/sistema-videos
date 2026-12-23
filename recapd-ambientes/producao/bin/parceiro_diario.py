@@ -972,6 +972,17 @@ def _origem_drive(x):
     return None
 
 
+def _origens_drive(origem):
+    """23/12 chefe: o TikTok/Instagram posta e MOVE o video.mp4 no Drive para a pasta da etapa dele (2_tiktok...), e a
+    anotacao do Short continua no lugar velho. 7 Shorts do Anime "nao voltavam do Drive" e o canal ficou sem subir.
+    Devolve o lugar anotado e depois a mesma pasta do Short nas outras etapas."""
+    m = re.match(r"(.*/videos-backup/parceiro/|[^:]+:videos-backup/parceiro/)[^/]+/(.+)$", origem)
+    out = [origem]
+    if m:
+        out += [f"{m.group(1)}{e}/{m.group(2)}" for e in ("2_tiktok", "3_instagram", "1_youtube", "_reserva_1112")]
+    return list(dict.fromkeys(out))
+
+
 def _trazer_do_drive(x, nome):
     """Traz de volta do Drive o video.mp4 de UM Short da reserva (reserva_shorts_drive.py deixa _NO_DRIVE.txt com o
     caminho). True se o arquivo está no lugar. 12/11 dona: "pode mandar as reservas pro Drive"."""
@@ -980,8 +991,13 @@ def _trazer_do_drive(x, nome):
         origem = _origem_drive(x)
         if not origem:
             raise FileNotFoundError("sem caminho do Drive")
-        subprocess.run([r"D:\tools\rclone.exe", "copyto", origem, str(x["mp4"]), "--retries", "3"],
-                       capture_output=True, timeout=900, creationflags=0x08000000)
+        for lugar in _origens_drive(origem):
+            subprocess.run([r"D:\tools\rclone.exe", "copyto", lugar, str(x["mp4"]), "--retries", "3"],
+                           capture_output=True, timeout=900, creationflags=0x08000000)
+            if x["mp4"].exists():
+                if lugar != origem:
+                    log(f"{nome}: {x['pj'].parent.name} achado em outra pasta do Drive ({lugar.split('/')[-3]})")
+                break
     except Exception as e:  # noqa: BLE001
         log(f"{nome}: {x['pj'].parent.name} não voltou do Drive ({type(e).__name__})")
         return False
