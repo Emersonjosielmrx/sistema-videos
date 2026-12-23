@@ -217,6 +217,9 @@ def postar_um(chave, pag, cfg, cat, reg, preview=False):
             if menor:
                 catalogo.liberar(mp4)
                 mp4 = menor
+            else:
+                # _encolher falhou: arquivo continua grande, vai cair na verificação seguinte (linha 223)
+                pass
         # 06/12: com a API fora, o Chrome recusa arquivo > 50 MB ("Cannot transfer files larger than 50Mb"): o mesmo
         # vídeo grande voltava ao topo da fila toda rodada e travava a Página (Invento React/Comédia, 12 erros). Pula SÓ
         # nesta rodada (não marca 'pulados': quando a API voltar ele sai). FB_CHROME_MAX_MB muda o limite.

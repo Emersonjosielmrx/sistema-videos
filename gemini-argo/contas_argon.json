@@ -84,13 +84,13 @@
    "email": "inovaremanhwaverseesp@gmail.com",
    "apelido": "inovaremanhwaverseesp",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-22T20:24",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-23T02:24",
+   "erros_seguidos": 1,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 1287,
-    "erros": 363,
+    "erros": 364,
     "seg_total": 54882.3
    },
    "voltou_em": "2026-11-18T11:52",
@@ -346,19 +346,22 @@
    "email": "e4487017@gmail.com",
    "apelido": "e4487017",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-23T00:02",
+   "ultimo_uso": "2026-12-23T01:35",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 496,
-    "erros": 206,
-    "seg_total": 36365.6
+    "ok": 505,
+    "erros": 207,
+    "seg_total": 37824.2
    },
-   "ultimo_erro": "passou de 580s (a VPS já desistiu): corto para não gastar cota",
+   "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "volta_exata": false,
    "voltou_em": "2026-12-01T00:53",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true
+   "confirmar_volta": true,
+   "espera_min": 14,
+   "sem_cota_ate": "2026-12-23T01:50",
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "fabricadeautomacoes0@gmail.com",
@@ -404,12 +407,12 @@
    "email": "emersongenc@gmail.com",
    "apelido": "emersongenc",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-20T19:55",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-12-23T02:15",
+   "erros_seguidos": 2,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 290,
-    "erros": 180,
+    "erros": 181,
     "seg_total": 11075.8
    },
    "ultimo_erro": "emersongenc: ressincronização pelo cofre falhou (conta deslogada?)",
@@ -526,12 +529,12 @@
    "email": "en1653964@gmail.com",
    "apelido": "en1653964",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-22T13:55",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-12-23T01:58",
+   "erros_seguidos": 2,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 231,
-    "erros": 137,
+    "erros": 138,
     "seg_total": 19217.2
    },
    "ultimo_erro": "en1653964: ressincronização pelo cofre falhou (conta deslogada?)",

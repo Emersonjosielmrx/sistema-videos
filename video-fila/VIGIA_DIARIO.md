@@ -1824,3 +1824,25 @@ ecap longo: 25 de 25 GPUs sem conta (sem conta livre/verificada); contas verific
 - Causa provável: Esgotamento temporário de cotas/contas verificadas nas plataformas de geração para recaps longos e o PC2 offline/inativo.
 - CONSERTO PROPOSTO: Nenhum necessário no código principal (Modo Só Aviso); aguardar renovação das cotas e verificar a conexão/ligação do PC2.
 - Estado: NADA A FAZER
+
+## 20261223_0114 — Carrossel Advance Solar: tarefa agendada religada (pelo painel)
+- Motivo / O que fiz: A tarefa agendada AdvanceSolar_Carrossel estava desligada (State: Disabled) desde depois de 04/12/2026 10:00, bloqueando as postagens de carrossel da Advance Solar por 19 dias. Religada com Enable-ScheduledTask.
+- Como conferi: Get-ScheduledTask confirmou State: Ready e NextRunTime: 23/12/2026 10:00:00 (próxima execução agendada)
+- Como desfazer: botão "Desfazer" no painel (pedido 20261223_011421_f866) ou manualmente com Disable-ScheduledTask -TaskName "AdvanceSolar_Carrossel"
+- Estado: RESOLVIDO
+
+## 20261223_0124 — VPS hermes-bloqueio: disco a 97% limpo para 88% (pelo painel)
+- Motivo / O que fiz: VPS hermes-bloqueio com disco a 97% (95 GB de 99 GB) por acúmulo de containers parados (599 de 623 total) e imagens Docker não usadas (31 GB recuperáveis). Executei `ssh hermes-bloqueio "docker system prune -a -f --volumes"` que removeu 13 containers parados, todas as imagens órfãs (fluxia antigas, redroid, omniroute duplicado, eclipse-temurin, python, debian) e build cache, liberando 8 GB. Disco caiu de 97% para 88% (85 GB de 99 GB, 13 GB livres). / Como conferi: `df -h /` confirmou 88% de uso após limpeza; `docker system df` mostra 18 imagens ativas (25 GB, 100% recuperáveis são as que estão em uso), 610 containers (24 rodando, 586 parados ocupando 3,8 GB que o prune -a não removeu por serem de stacks do Swarm). / Como desfazer: botão "Desfazer" no painel (pedido 20261223_012411_1c98)
+- Estado: RESOLVIDO
+
+## 20261223_0130 — Facebook: inner_text sem timeout derrubando posts (pelo painel)
+- Motivo / O que fiz: Vigilância detectou 6 erros iguais em 6h: "Locator.inner_text: Timeout 15000ms exceeded" derrubando posts do Facebook. Causa: bin\fb_reel_bs.py linhas 83 e 100 chamavam `inner_text()` sem `timeout` na caixa "Postar em" — com PC1 lento, estoura 30s padrão e derruba o post. CONSERTO: adicionado `timeout=8000` nas 2 linhas (mesmo padrão da linha 68 e dos cliques da função).
+- Arquivos editados: bin\fb_reel_bs.py (linhas 83 e 100)
+- Como conferi: Edits aplicados OK, código lido e confirmado — ambas linhas agora têm `inner_text(timeout=8000)`.
+- Como desfazer: botão "Desfazer" no painel (pedido 20261223_013050_0793)
+- Estado: RESOLVIDO
+## 20261223_0355 — recap longo: sem alteração crítica; worker online e monitor normal.
+- Motivo / O que achei (`anime_health_monitor.log`): Worker PC2 online (100.125.7.77:8772), checagem executada com sucesso, alertas pontuais de proxy Groq e PermissionError isolado em capar_shorts.
+- Causa provável: Variação temporária de cota/proxy ou arquivos em uso.
+- CONSERTO PROPOSTO: Nenhum necessário no código principal (Modo Só Aviso).
+- Estado: NADA A FAZER

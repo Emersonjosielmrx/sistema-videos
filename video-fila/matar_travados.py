@@ -25,6 +25,7 @@ LOG = BASE / "estado" / "matar_travados.log"
 SSH = r"C:\Program Files\Git\usr\bin\ssh.exe" if Path(r"C:\Program Files\Git\usr\bin\ssh.exe").exists() else "ssh"
 TRAVADO_H = 6
 CPU_MIN_S = 5
+ESPERA_MAX_H = 16  # 23/12: teto de quem so espera o PC2 pela rede (ver PS)
 MAQS = ("pc1", "pc2", "desktop")
 
 PS = r"""
@@ -40,7 +41,11 @@ foreach ($c in $cand) {
   $r = $c[0]; $a = $c[1]; $gasto = (CpuS $a) - $c[2]
   $h = [math]::Round(((Get-Date) - $r.CreationDate).TotalHours, 1)
   $cmd = $r.CommandLine.Substring(0, [Math]::Min(140, $r.CommandLine.Length))
-  if ($gasto -lt __CPU__) {
+  # 23/12: anime_auto --engine worker fica HORAS com CPU zero so esperando o PC2 renderizar (HTTP 8772) ou subir pro
+  # Drive (ssh 22). Isso nao e travado: 12 longos orfaos de 13 a 23/12. Conexao viva + menos de 16 h = deixa.
+  $rede = @(Get-NetTCPConnection -State Established -ErrorAction SilentlyContinue | Where-Object { $a -contains $_.OwningProcess -and @(8772, 22) -contains $_.RemotePort }).Count
+  if ($gasto -lt __CPU__ -and $rede -gt 0 -and $h -lt __ESP__) { $acao = 'esperando o PC2' }
+  elseif ($gasto -lt __CPU__) {
     if ('__MATAR__' -eq '1') { taskkill /PID $r.ProcessId /T /F | Out-Null; $acao = 'MATOU' } else { $acao = 'MATARIA' }
   } else { $acao = 'trabalhando' }
   Write-Output ("$acao|$($r.ProcessId)|$h|$([math]::Round($gasto,1))|$cmd")
@@ -50,7 +55,7 @@ Write-Output "FIM"
 
 
 def rodar(host, matar):
-    s = PS.replace("__H__", str(TRAVADO_H)).replace("__CPU__", str(CPU_MIN_S)).replace("__MATAR__", "1" if matar else "0")
+    s = PS.replace("__H__", str(TRAVADO_H)).replace("__CPU__", str(CPU_MIN_S)).replace("__ESP__", str(ESPERA_MAX_H)).replace("__MATAR__", "1" if matar else "0")
     enc = base64.b64encode(s.encode("utf-16-le")).decode()
     cmd = ["powershell", "-NoProfile", "-EncodedCommand", enc]
     if host != "pc1":

@@ -28,6 +28,7 @@ from pathlib import Path
 PROXIES = Path(r"D:\postador-de-videos\secrets\proxies.txt")
 MAPA = Path(r"D:\postador-de-videos\config\proxy_tiktok.json")
 ESTADO = Path(r"D:\postador-de-videos\logs\proxy_tiktok_estado.json")
+SAUDE = Path(r"D:\video-fila\estado\webshare.json")
 UPSTREAM = ("p.webshare.io", 80)
 PORTA_PAC = 18200
 IPS = range(1, 11)  # 12/11: são 10 IPs fixos — o "-10" responde 200 (64.137.96.74) com login que tem banda; o 403 de
@@ -114,9 +115,27 @@ def _ler_estado():
         pass
 
 
+def _reviver():
+    """23/12 chefe: 402 marca a credencial por 24 h, mas a banda pode voltar antes (23/12 00:24: 5 com banda e o TikTok
+    parado). O webshare_saude.py mede todas de 6 em 6 h: "ok" medido DEPOIS da marca tira a marca. Sem teste extra."""
+    try:
+        ws = json.loads(SAUDE.read_text(encoding="utf-8"))
+        em = datetime.fromisoformat(ws["em"][:19])
+        boas = {c["conta"] for lista in ws.values() if isinstance(lista, list) for c in lista if c.get("estado") == "ok"}
+    except (OSError, ValueError, KeyError, TypeError, AttributeError):
+        return []
+    with _trava:
+        vivas = [u for u in boas if u in _estado["mortas"]
+                 and datetime.fromisoformat(_estado["mortas"][u]["ate"]) - timedelta(hours=24) < em]
+        for u in vivas:
+            del _estado["mortas"][u]
+    return vivas
+
+
 def _gravar_estado():
     while True:
         time.sleep(30)
+        _reviver()
         with _trava:
             _estado["uso"] = {d: v for d, v in _estado["uso"].items() if d >= str(date.today() - timedelta(days=40))}
             dados = json.dumps(_estado, ensure_ascii=False, indent=1)
@@ -271,6 +290,7 @@ def _pac(cli):
 
 def main():
     _ler_estado()
+    _reviver()
     pool = credenciais()
     for n in IPS:
         threading.Thread(target=_servir, args=(porta(n), lambda c, n=n: _atender(c, n, pool)), daemon=True).start()

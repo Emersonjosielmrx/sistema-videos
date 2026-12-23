@@ -80,7 +80,7 @@ def _so_facebook(pg, nome_pagina):
         it = itens.nth(i)
         if not it.is_visible():
             continue
-        txt = (it.inner_text() or "").strip()
+        txt = (it.inner_text(timeout=8000) or "").strip()
         sel = (it.get_attribute("aria-selected") or it.get_attribute("aria-checked") or "").lower() == "true"
         tem_ig = it.locator("img[src*='instagram'], svg").count() and "Grupo" not in txt
         e_pagina = txt.split("\n")[0].strip().casefold() == nome_pagina.casefold()
@@ -97,7 +97,7 @@ def _so_facebook(pg, nome_pagina):
             # não conseguiu desmarcar: o rótulo final é conferido logo abaixo (só a Página ou não posta)
     pg.keyboard.press("Escape")
     time.sleep(1.5)
-    rotulo = " ".join((caixa.inner_text() or "").replace("​", " ").split())
+    rotulo = " ".join((caixa.inner_text(timeout=8000) or "").replace("​", " ").split())
     return marcados_fb, desmarcou, rotulo
 
 

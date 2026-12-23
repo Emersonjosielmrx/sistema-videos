@@ -426,6 +426,8 @@ def fazer_deitado(cand, target_lines, dry_run, use_worker=False,
         if not result or not result.get("ok"):
             err = result.get("error", "desconhecido") if result else "sem resposta"
             logging.error(f"[auto|deitado] Worker falhou: {err}")
+            if result and result.get("log"):  # 23/12: o motivo do pipeline_failed vinha do PC2 e se perdia
+                logging.error("[worker] fim do log do PC2: " + str(result["log"])[-1800:])
             anime_metrics.record_job(cand["id"], cand["title"], "deitado", "FALHA",
                                    f"Worker error: {err}", orig_dur=orig_dur, lines=n)
             if work.exists(): shutil.rmtree(work)
@@ -951,6 +953,8 @@ def fazer_short(cand, target_lines, dry_run, use_worker=False,
         if not result or not result.get("ok"):
             err = result.get("error", "desconhecido") if result else "sem resposta"
             logging.error(f"[auto|short] Worker falhou: {err}")
+            if result and result.get("log"):  # 23/12: o motivo do pipeline_failed vinha do PC2 e se perdia
+                logging.error("[worker] fim do log do PC2: " + str(result["log"])[-1800:])
             anime_metrics.record_job(cand["id"], cand["title"], "short", "FALHA",
                                    f"Worker error: {err}", orig_dur=orig_dur, lines=n, ar=ar)
             if work.exists(): shutil.rmtree(work)
