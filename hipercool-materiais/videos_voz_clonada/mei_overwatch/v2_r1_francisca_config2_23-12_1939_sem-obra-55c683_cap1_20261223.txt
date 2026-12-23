@@ -1,0 +1,11 @@
+Narrador (voz clonada): mei_overwatch
+Voz base: edge Francisca
+Config 2 (timbre forte, como as amostras aprovadas): index_rate 0,80, protect 0,33, volume_envelope 0,80 em todas as frases
+Canal: novo_fatochocante  |  título: Como o navio considerado INAFUNDÁVEL afundou tão RÁPIDO no OCEANO
+Vídeo: D:\hipercool-materiais\animes recap\shorts\sem-obra-55c683_cap1_20261223\video.mp4
+
+frase 0: kokoro x1.1 | clima engracado | tom +0 | index 0.8 | protect 0.33 | vol 0.8 | Oie, pessoal!
+frase 1: francisca +4% | clima normal | tom +0 | index 0.8 | protect 0.33 | vol 0.8 | O Titanic tinha dezesseis compartimentos estanques, e mesmo assim afundou, num cálculo que
+frase 2: francisca -3% | clima tensao | tom -1 | index 0.8 | protect 0.33 | vol 0.8 | Ele podia flutuar com quatro cheios, mas o iceberg abriu fendas em seis, e a proa inclinou
+frase 3: kokoro x0.97 | clima epico | tom -1 | index 0.8 | protect 0.33 | vol 0.8 | Olha que loucura, as paredes internas simplesmente não chegavam até o topo de jeito nenhum
+frase 4: kokoro x0.87 | clima terror | tom -2 | index 0.8 | protect 0.33 | vol 0.8 | A água transbordava de uma caixa pra outra, exatamente como num experimento científico que

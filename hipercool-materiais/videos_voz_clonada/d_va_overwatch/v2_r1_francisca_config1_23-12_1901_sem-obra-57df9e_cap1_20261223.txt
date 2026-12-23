@@ -1,0 +1,10 @@
+Narrador (voz clonada): d_va_overwatch
+Voz base: edge Francisca
+Config 1 (produção): curva de locutor por frase — index_rate 0,30-0,85 (~0,38 nas normais), protect 0,22-0,41, volume_envelope 0,6-0,9
+Canal: novo_fatochocante  |  título: ELE TENTOU colocar de VOLTA mas o PERIGO era MUITO GRANDE
+Vídeo: D:\hipercool-materiais\animes recap\shorts\sem-obra-57df9e_cap1_20261223\video.mp4
+
+frase 0: kokoro x0.97 | clima epico | tom -1 | index 0.51 | protect 0.22 | vol 0.68 | D.Va na área, acionando!
+frase 1: piper x1.21 | clima normal | tom +1 | index 0.47 | protect 0.28 | vol 0.75 | Se tu puxar o pino de segurança de uma granada, dá pra colocar de volta se a alavanca de c
+frase 2: kokoro x0.95 | clima tensao | tom -1 | index 0.75 | protect 0.22 | vol 0.73 | Isso pede um cuidado absurdamente insano, mas vai dar ruim se tu não colar com a gente no 
+frase 3: kokoro x1.51 | clima engracado | tom +2 | index 0.79 | protect 0.22 | vol 0.73 | Quer a parte dois? Escreve 'quero' nos comentários!

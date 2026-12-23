@@ -643,3 +643,5 @@ Medido: 1.645 Shorts de parceiro PRONTOS; 377 presos em 17 canais travados pelo 
 - 23/12 CHEFE: postar_facebook_paginas.py _temas_livres() + "temas_livres" em 6 Paginas (config\facebook_paginas.json): estoque < 3 completa com Short de parceiro ja publico no YouTube e nunca postado no Facebook, do tema da Pagina. bak .bak_23dez_temas nos 2; tirar a chave desliga.
 
 - 23/12 CHEFE: anime_worker_daemon.py limite do render 14400 -> 22500 s (= as 3 esperas do pc1). pc1 e pc2, bak .bak_23dez_6h. Vale quando a tarefa ReligaDaemon23dez religar o daemon do pc2 livre.
+
+- 23/12 17:29 (CHEFE): anime_worker_daemon do pc2 religado com o limite de render 22500 s em vigor; tarefa ReligaDaemon23dez apagada. HTTP 408 a cada 2 h no /run-anime e normal: o pc1 repete e se junta ao mesmo trabalho.

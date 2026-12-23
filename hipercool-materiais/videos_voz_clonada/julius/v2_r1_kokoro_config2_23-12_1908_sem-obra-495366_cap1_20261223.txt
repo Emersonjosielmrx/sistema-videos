@@ -1,0 +1,9 @@
+Narrador (voz clonada): julius
+Voz base: Kokoro
+Config 2 (timbre forte, como as amostras aprovadas): index_rate 0,80, protect 0,33, volume_envelope 0,80 em todas as frases
+Canal: novo_curiosidadesnoturnas  |  título: Como fazer PESCA submarina e usar ISCA de SAPO na pescaria
+Vídeo: D:\hipercool-materiais\animes recap\shorts\sem-obra-495366_cap1_20261223\video.mp4
+
+frase 0: kokoro x1.36 | clima engracado | tom +0 | index 0.8 | protect 0.33 | vol 0.8 | Os caras tão montando uma engenhoca e o pessoal já duvida se vai prestar.
+frase 1: kokoro x0.95 | clima tensao | tom -1 | index 0.8 | protect 0.33 | vol 0.8 | Só que a estrutura tá quase pronta e a hélice já tá no lugar.
+frase 2: kokoro x0.97 | clima epico | tom -1 | index 0.8 | protect 0.33 | vol 0.8 | E não é que a engenhoca funcionou direitinho, rapaz, e tudo começou quando...

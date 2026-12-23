@@ -1,0 +1,13 @@
+Narrador (voz clonada): d_va_overwatch
+Voz base: edge Francisca
+Config 1 (produção): curva de locutor por frase — index_rate 0,30-0,85 (~0,38 nas normais), protect 0,22-0,41, volume_envelope 0,6-0,9
+Canal: novo_codigo_inteligente_n7j  |  título: ELE ERA CONSIDERADO o MAIS ESPERTO mas SURPREendeu A TODOS com UM QI IMPOSSÍVEL de acreditar
+Vídeo: D:\hipercool-materiais\animes recap\shorts\sem-obra-b584bb_cap1_20261223\video.mp4
+
+frase 0: kokoro x1.14 | clima engracado | tom +0 | index 0.55 | protect 0.28 | vol 0.68 | E aí, galera, D.Va na área, e hoje a gente vai falar de inteligência, tipo, quem será o ma
+frase 1: francisca +9% | clima normal | tom +0 | index 0.52 | protect 0.28 | vol 0.78 | Olha só, a média da galera é 100, e quem passa de 140 já é considerado um verdadeiro gênio
+frase 2: kokoro x0.97 | clima epico | tom -1 | index 0.49 | protect 0.28 | vol 0.82 | A Marylin Vossavants tem um QI de 228, o que já deixa o Albert Einstein lá no chinelo, gen
+frase 3: kokoro x0.95 | clima tensao | tom -1 | index 0.52 | protect 0.22 | vol 0.76 | Só que a pessoa mais inteligente do mundo já lia jornal com um ano e meio e entrou em Harv
+frase 4: kokoro x0.97 | clima epico | tom -1 | index 0.45 | protect 0.28 | vol 0.74 | O nome dele é William James Seedis, e o cara simplesmente dominava 40 línguas diferentes, 
+frase 5: kokoro x1.34 | clima acao | tom +1 | index 0.55 | protect 0.22 | vol 0.78 | E o QI dele era 250, D.Va, acionando!, porque esse cara aí com certeza jogava no modo impo
+frase 6: francisca -1% | clima engracado | tom -2 | index 0.38 | protect 0.38 | vol 0.78 | Gostou? Segue o canal que amanhã tem mais história assim.

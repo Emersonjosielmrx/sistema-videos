@@ -4968,3 +4968,52 @@ Não mexido: `assets\overlays\elemental`, `mascote_mov`, `memes_img`, `_download
   - transformacao_20261201_033813_intro.mp4
   - transformacao_20261201_033813_prop.mp4
   - transformacao_20261201_033813_punch.mp4
+
+## 2026-12-23 17:10 — 217 MB movidos
+
+- **D:\veo\beta\pos_producao\tmp\_montar_final** -> `manhwa-drive:veo_backups/render_tmp` (217 MB) — 45 arquivos:
+  - cerebro_digital_20261201_204700_final.mp4
+  - cerebro_digital_20261201_204700_imp.mp4
+  - cerebro_digital_20261201_204700_intro.mp4
+  - cerebro_digital_20261201_204700_prop.mp4
+  - cerebro_digital_20261201_204700_punch.mp4
+  - e_se..._20261201_195857_final.mp4
+  - e_se..._20261201_195857_imp.mp4
+  - e_se..._20261201_195857_intro.mp4
+  - e_se..._20261201_195857_prop.mp4
+  - e_se..._20261201_195857_punch.mp4
+  - humor_de_ia_20261201_235908_final.mp4
+  - humor_de_ia_20261201_235908_imp.mp4
+  - humor_de_ia_20261201_235908_intro.mp4
+  - humor_de_ia_20261201_235908_prop.mp4
+  - humor_de_ia_20261201_235908_punch.mp4
+  - motivacao_ia_20261201_231010_final.mp4
+  - motivacao_ia_20261201_231010_imp.mp4
+  - motivacao_ia_20261201_231010_intro.mp4
+  - motivacao_ia_20261201_231010_prop.mp4
+  - motivacao_ia_20261201_231010_punch.mp4
+  - recordes_mundia_20261202_064743_final.mp4
+  - recordes_mundia_20261202_064743_imp.mp4
+  - recordes_mundia_20261202_064743_intro.mp4
+  - recordes_mundia_20261202_064743_prop.mp4
+  - recordes_mundia_20261202_064743_punch.mp4
+  - segredos_do_oce_20261202_053752_final.mp4
+  - segredos_do_oce_20261202_053752_imp.mp4
+  - segredos_do_oce_20261202_053752_intro.mp4
+  - segredos_do_oce_20261202_053752_prop.mp4
+  - segredos_do_oce_20261202_053752_punch.mp4
+  - stand-up_ia_20261201_215119_final.mp4
+  - stand-up_ia_20261201_215119_imp.mp4
+  - stand-up_ia_20261201_215119_intro.mp4
+  - stand-up_ia_20261201_215119_prop.mp4
+  - stand-up_ia_20261201_215119_punch.mp4
+  - super_slow_ia_20261202_034114_final.mp4
+  - super_slow_ia_20261202_034114_imp.mp4
+  - super_slow_ia_20261202_034114_intro.mp4
+  - super_slow_ia_20261202_034114_prop.mp4
+  - super_slow_ia_20261202_034114_punch.mp4
+  - transformacao_20261201_232638_final.mp4
+  - transformacao_20261201_232638_imp.mp4
+  - transformacao_20261201_232638_intro.mp4
+  - transformacao_20261201_232638_prop.mp4
+  - transformacao_20261201_232638_punch.mp4
