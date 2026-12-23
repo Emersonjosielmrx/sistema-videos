@@ -1846,3 +1846,9 @@ ecap longo: 25 de 25 GPUs sem conta (sem conta livre/verificada); contas verific
 - Causa provável: Variação temporária de cota/proxy ou arquivos em uso.
 - CONSERTO PROPOSTO: Nenhum necessário no código principal (Modo Só Aviso).
 - Estado: NADA A FAZER
+
+## 20261223_1015 — recap longo: 24 de 25 GPUs sem conta (sem conta livre/verificada); contas verificadas: 1 de 90
+- Motivo / O que achei: anime_health_monitor.log / logs recentes indicam recap longo com 24 de 25 GPUs sem conta livre/verificada e apenas 1 conta verificada de 90 disponiveis.
+- Causa provável: Esgotamento temporal / limite de cotas das contas verificadas nas plataformas de geracao para recaps longos, mantendo o monitoramento ativo.
+- CONSERTO PROPOSTO: Nenhum necessário no código principal (Modo Só Aviso); aguardar renovacao automatica das cotas e re-verificacao de contas.
+- Estado: NADA A FAZER

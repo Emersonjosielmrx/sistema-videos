@@ -2642,3 +2642,4 @@
 - 2026-12-23 02:31 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: ReligaDaemon22dez EVIDÊNCIA: A → [20261223_023117_1b50.md](20261223_023117_1b50.md)
 - 2026-12-23 03:31 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): Resga → [20261223_033059_0b9f.md](20261223_033059_0b9f.md)
 - 2026-12-23 04:31 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: Resgate23dez EVIDÊNCIA: Achado → [20261223_043058_b90b.md](20261223_043058_b90b.md)
+- 2026-12-23 08:22 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): facebook: mesmo erro 6x em 6 h EVIDÊNCIA: logs\facebook_20261223.log: upload não  → [20261223_082122_edd6.md](20261223_082122_edd6.md)

@@ -1223,7 +1223,8 @@ def burn_subtitles_ass(video_in, entries, video_out, words_per_card=None,
             if ok:
                 break
             try:
-                subprocess.run(cmd, check=True, capture_output=True, timeout=to, cwd=str(ass_path.parent))
+                subprocess.run(_cmd_curto(cmd, video_out), check=True, capture_output=True, timeout=to,
+                               cwd=str(ass_path.parent))
                 if Path(video_out).exists() and Path(video_out).stat().st_size > 0:
                     ok = True
                     break
@@ -1243,6 +1244,21 @@ def burn_subtitles_ass(video_in, entries, video_out, words_per_card=None,
         except Exception:
             pass
     return ok
+
+
+def _cmd_curto(cmd, video_out):
+    """23/12: no Windows a linha de comando para em 32.767 letras; longo com muitos efeitos passava disso e a queima
+    morria com WinError 206 (Fk96OWT0_q8, 1h50 de render perdido). Filtro grande vai num arquivo (-/vf, ffmpeg 7+)."""
+    if os.name != "nt" or len(subprocess.list2cmdline(cmd)) < 30000:
+        return cmd
+    novo = list(cmd)
+    for op in ("-vf", "-filter_complex"):
+        if op in novo:
+            k = novo.index(op)
+            arq = Path(str(video_out)).with_suffix(".filtro.txt")
+            arq.write_text(novo[k + 1], encoding="utf-8")
+            novo[k:k + 2] = ["-/filter:v" if op == "-vf" else "-/filter_complex", str(arq)]
+    return novo
 
 
 def _queima_em_fatias(cmd, video_in, video_out, vdur, n, fps60, to, cwd, fx=None):

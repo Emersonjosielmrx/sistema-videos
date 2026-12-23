@@ -99,7 +99,53 @@ def candidatos(chave, pag, cat, reg):
     out.sort(key=lambda v: (v["no_pc"], v["quando_yt"]), reverse=True)
     # 24/11: no PC primeiro (não baixa do Drive lento), depois pequeno primeiro; o sort de 23/11 passava por cima do no_pc
     out.sort(key=lambda v: (not v["no_pc"], (v.get("bytes") or 0) > corte))
+    if pag.get("veo_novo") and len(out) < 3:
+        out += _veo_novo(pag, cat, reg, ja)
+    if len(out) < 3:
+        out += _invisiveis(chave, pag, cat, reg, {v["caminho"].casefold() for v in out})
     return out
+
+
+def _invisiveis(chave, pag, cat, reg, fora):
+    """23/12 chefe: Reel postado pela API na conta com "api_invisivel_ate" nao abre para o publico (0 views em ~830), mas
+    contava como postado e deixava Dorama e Tech com 0 disponiveis. Com estoque < 3, o que ESTA Pagina so postou assim
+    volta a valer (os mais antigos primeiro). Tirar a chave da conta em facebook_paginas.json desliga."""
+    ate = ((_ler(CFG, {}).get("contas") or {}).get(pag.get("conta")) or {}).get("api_invisivel_ate")
+    if not ate:
+        return []
+    inv = lambda x: x.get("via") == "api" and x["quando"] <= ate  # noqa: E731
+    meus = {x["caminho"].casefold(): x["quando"] for x in reg.get("postados", {}).get(chave, []) if inv(x)}
+    if not meus:
+        return []
+    limpo = {k: [x for x in ps if not (k == chave and inv(x))] for k, ps in reg.get("postados", {}).items()}
+    pag2 = {k: v for k, v in pag.items() if k not in ("conta", "veo_novo")}
+    vs = [v for v in candidatos(chave, pag2, cat, dict(reg, postados=limpo))
+          if v["caminho"].casefold() in meus and v["caminho"].casefold() not in fora]
+    return sorted(vs, key=lambda v: meus[v["caminho"].casefold()])
+
+
+def _veo_novo(pag, cat, reg, ja):
+    """23/12 chefe: as Paginas de Veo so aceitavam o que ja saiu no YouTube, e o Veo parou de sair la: Entrevista, Alucina e
+    Jornal com 0 disponiveis e 363 limpos aprovados sem uso. Com "veo_novo" na Pagina, estoque < 3 completa com limpo
+    aprovado do tema (reserva_veo, a mesma fonte do Instagram; guarda os 10 mais novos). Fala ja postada nao repete."""
+    try:
+        import reserva_veo
+        falas = {str(x.get("legenda") or "")[:80].casefold() for ps in reg.get("postados", {}).values() for x in ps}
+        nomes = {Path(x).name.casefold() for x in ja}
+        novos = []
+        for v in reserva_veo.nunca_postados("instagram", cat, 10):
+            if not any(v["nome"].startswith(t) for t in pag.get("temas_veo") or []) or v["nome"].casefold() in nomes:
+                continue
+            fala = catalogo.legenda_reuso(v)[:80].casefold()
+            if not fala or fala in falas:
+                continue
+            falas.add(fala)
+            novos.append(dict(v, quando_yt=""))
+        novos.sort(key=lambda v: not v["no_pc"])
+        return novos
+    except Exception as e:  # noqa: BLE001  (reserva com defeito nao derruba a rodada)
+        print(f"   reserva Veo da Pagina falhou ({type(e).__name__}: {str(e)[:80]})", flush=True)
+        return []
 
 
 def _avisar_token(conta, msg):
@@ -267,6 +313,12 @@ def postar_um(chave, pag, cfg, cat, reg, preview=False):
                 {"caminho": v["caminho"], "quando": datetime.now().isoformat(timespec="seconds"), "legenda": legenda[:200],
                  "duracao": round(d, 1), "via": via, **({"video_id": vid} if vid else {})})
             _gravar(reg)
+            if v.get("reserva") == "limpo":
+                try:  # 23/12: saiu primeiro no Facebook = nunca sobe no YouTube (igual TikTok/Instagram)
+                    import reserva_veo
+                    reserva_veo.usado(v, "facebook", pag["nome"])
+                except Exception as e:  # noqa: BLE001
+                    print(f"   nao marquei o Veo como usado: {str(e)[:100]}", flush=True)
             try:  # rede nova nas etapas (Drive por etapa)
                 import etapas
                 etapas.registrar(v["caminho"], "facebook", conta=pag["nome"])

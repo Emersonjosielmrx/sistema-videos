@@ -11827,5 +11827,82 @@
    "cenareact": 2.0,
    "animenoturno": 0.0
   }
+ },
+ "veo:recenas_ia_20261223_080141": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "animenoturno": 0.0,
+   "cenareact": 0.0,
+   "fatochocante": 0.0,
+   "historiasemframes": 0.0,
+   "inovaremanhwabr": 0.0,
+   "fiodameada": 0.0
+  }
+ },
+ "veo:transformacao_20261223_065832": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fatochocante": 3.0,
+   "cenareact": 0.0,
+   "historiasemframes": 0.0,
+   "fiodameada": 0.0,
+   "animenoturno": 0.0,
+   "inovaremanhwabr": 0.0
+  }
+ },
+ "veo:fofos_e_absurdo_20261223_084756": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fiodameada": 4.0,
+   "fatochocante": 3.0,
+   "cenareact": 2.0,
+   "animenoturno": 1.0,
+   "historiasemframes": 1.0,
+   "inovaremanhwabr": 0.0
+  }
+ },
+ "veo:humor_de_ia_20261223_083754": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fiodameada": 4.0,
+   "fatochocante": 3.0,
+   "cenareact": 2.0,
+   "empresariointeligenteia": 1.0,
+   "assistiainvestimentos": 0.0,
+   "animenoturno": 0.0
+  }
+ },
+ "veo:mitos_vs_verdad_20261223_100713": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fatochocante": 8.0,
+   "fiodameada": 7.0,
+   "historiasemframes": 5.0,
+   "cenareact": 3.0,
+   "animenoturno": 2.0,
+   "codigobilhao3d": 2.0
+  }
+ },
+ "veo:stand-up_ia_20261223_092855": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fiodameada": 6.0,
+   "fatochocante": 5.0,
+   "empresariointeligenteia": 4.0,
+   "assistiainvestimentos": 3.0,
+   "vendasqueescalam": 3.0,
+   "cenareact": 3.0
+  }
+ },
+ "veo:alucinaai_20261223_104555": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fatochocante": 8.0,
+   "fiodameada": 5.0,
+   "animenoturno": 2.0,
+   "historiasemframes": 1.0,
+   "cenareact": 1.0,
+   "inovaremanhwabr": 0.0
+  }
  }
 }

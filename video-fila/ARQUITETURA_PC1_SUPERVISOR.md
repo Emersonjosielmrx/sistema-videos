@@ -632,3 +632,10 @@ Medido: 1.645 Shorts de parceiro PRONTOS; 377 presos em 17 canais travados pelo 
 - 23/12 05:5x (CHEFE): tiktok revolutionemerson2 pausada (login pelo Google recusado 03:43-05:45). bak .bak_23dez_rev2.
 
 - 23/12 06:4x (CHEFE): anime_discover.discover() guarda a lista de candidatos do longo por 24 h (workspace\cache\discover_deitado.json; so com 200+ achados; DISCOVER_LISTA_H=0 desliga). Antes 55-166 min de busca por longo. bak .bak_23dez_lista.
+
+- 23/12 08:5x (CHEFE): postar_facebook_paginas.py _veo_novo() + "veo_novo": true em entrevista_ia, alucina_ai, jornal_ia, fatos_curiosidades (facebook_paginas.json): Pagina com < 3 videos completa com Veo limpo aprovado que nao saiu no YouTube. Mentoria fora (5 views em 10 Reels). bak .bak_23dez_veonovo nos 2.
+
+- 23/12 09:45 CHEFE: logs\fb_api_descanso.json emersonjosiel02 = 31/01/2027 -> posta pelo Chrome. Motivo: Reel postado pelo app 'post2' da Meta diz published mas nao abre para quem nao esta logado (3 de 3 testados; todos os posts pela API da conta com 0 views desde 24/11). Volta = .bak_23dez_app_invisivel; so voltar se um Reel da API abrir sem login.
+- 23/12 09:36 CHEFE: fx_subtitles.py _cmd_curto(): filtro com linha > 30.000 letras vai em arquivo (-/filter), pc1 e pc2. Motivo: WinError 206 matou longo pronto Fk96OWT0_q8. bak .bak_23dez_cmdlongo.
+
+- 23/12 CHEFE: postar_facebook_paginas.py _invisiveis() + contas.emersonjosiel02.api_invisivel_ate em config\facebook_paginas.json: Pagina com < 3 videos volta a usar o que ela so postou pela API invisivel. bak .bak_23dez_invisivel nos 2. Se o app post2 for publicado e os antigos aparecerem, tirar a chave (evita repetido).

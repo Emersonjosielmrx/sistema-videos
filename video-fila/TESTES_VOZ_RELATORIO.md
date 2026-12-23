@@ -1,8 +1,8 @@
-# Teste gradual de formatos e vozes — 23/12 05:35
+# Teste gradual de formatos e vozes — 23/12 11:35
 
 Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: recapd `bin\anime_testes.py`, config `config\testes_voz.json` (ligado=True, 15% dos Shorts com clone + 15% pros promovidos).
 
-**Controle (solo):** 1382.5 de 2862 Shorts medidos passaram da mediana do canal (taxa 0.48). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
+**Controle (solo):** 1385.0 de 2866 Shorts medidos passaram da mediana do canal (taxa 0.48). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
 
 | Item | Estado | Produzidos | Refeitos solo | Segurados | Postados | Medidos 48 h | Vitórias | Taxa | Views (mediana) | Continuaram (mediana) | Áudio ok/ruim | Falhas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -13,7 +13,7 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | voz:chamber_valorant | promovido | 2 | 0 | 0 | 1 | 0 | 11.0/16 | 0.67 | - | 36% (1) | 2/0 | 0 |
 | voz:magneto_santa_cruz | testando | 0 | 0 | 0 | 0 | 0 | 4.5/9 | 0.50 | - | - | 0/0 | 0 |
 | formato:joao_chico | testando | 7 | 0 | 0 | 4 | 1 | 3.5/7 | 0.50 | 1 | - | 4/0 | 0 |
-| formato:fofoca | testando | 12 | 0 | 0 | 7 | 4 | 2.5/5 | 0.50 | 275 | 50% (3) | 8/0 | 0 |
+| formato:fofoca | testando | 12 | 0 | 0 | 7 | 3 | 2.5/5 | 0.50 | 2 | 50% (3) | 8/0 | 0 |
 | formato:show_do_milhao | testando | 4 | 0 | 0 | 4 | 0 | 2.0/5 | 0.43 | - | 66% (2) | 4/0 | 0 |
 | voz:chaves_chapolin | testando | 8 | 0 | 0 | 6 | 5 | 2.5/5 | 0.50 | 2 | 38% (1) | 8/0 | 0 |
 | voz:chiquinha | testando | 6 | 0 | 0 | 6 | 5 | 2.0/5 | 0.43 | 1011 | 30% (3) | 6/0 | 0 |
