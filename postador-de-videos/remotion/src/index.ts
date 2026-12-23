@@ -1,4 +1,18 @@
-import {registerRoot} from 'remotion';
-import {Raiz} from './videos/inovarecrm_20261222_134952/Video';
+import {registerRoot, Composition} from 'remotion';
+import {Main} from './videos/sintetizerisada_20261223_134744/Video';
+import briefing from './videos/sintetizerisada_20261223_134744/brief.json';
 
-registerRoot(Raiz);
+export const Root = () => {
+  return (
+    React.createElement(Composition, {
+      id: "Main",
+      component: Main,
+      fps: 30,
+      width: 1080,
+      height: 1920,
+      durationInFrames: Math.ceil(briefing.duracao_s * 30)
+    })
+  );
+};
+
+registerRoot(Root);

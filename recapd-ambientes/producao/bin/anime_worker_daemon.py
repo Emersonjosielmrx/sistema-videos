@@ -318,7 +318,7 @@ def run_anime_task(payload):
             "--formato", formato,
         ]
         env = dict(os.environ, PYTHONPATH=str(PROJECT_DIR))
-        r = subprocess.run(cmd, env=env, capture_output=True, text=True, timeout=14400)  # 22/12: 7200 perdia longo pronto (Ky_1Dz7WXlY levou 2h32)
+        r = subprocess.run(cmd, env=env, capture_output=True, text=True, timeout=22500)  # 22/12: 7200 perdia longo pronto (Ky_1Dz7WXlY levou 2h32)
         if r.returncode != 0:
             return {
                 "ok": False,

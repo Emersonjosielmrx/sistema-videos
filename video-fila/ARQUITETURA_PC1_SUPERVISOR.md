@@ -639,3 +639,7 @@ Medido: 1.645 Shorts de parceiro PRONTOS; 377 presos em 17 canais travados pelo 
 - 23/12 09:36 CHEFE: fx_subtitles.py _cmd_curto(): filtro com linha > 30.000 letras vai em arquivo (-/filter), pc1 e pc2. Motivo: WinError 206 matou longo pronto Fk96OWT0_q8. bak .bak_23dez_cmdlongo.
 
 - 23/12 CHEFE: postar_facebook_paginas.py _invisiveis() + contas.emersonjosiel02.api_invisivel_ate em config\facebook_paginas.json: Pagina com < 3 videos volta a usar o que ela so postou pela API invisivel. bak .bak_23dez_invisivel nos 2. Se o app post2 for publicado e os antigos aparecerem, tirar a chave (evita repetido).
+
+- 23/12 CHEFE: postar_facebook_paginas.py _temas_livres() + "temas_livres" em 6 Paginas (config\facebook_paginas.json): estoque < 3 completa com Short de parceiro ja publico no YouTube e nunca postado no Facebook, do tema da Pagina. bak .bak_23dez_temas nos 2; tirar a chave desliga.
+
+- 23/12 CHEFE: anime_worker_daemon.py limite do render 14400 -> 22500 s (= as 3 esperas do pc1). pc1 e pc2, bak .bak_23dez_6h. Vale quando a tarefa ReligaDaemon23dez religar o daemon do pc2 livre.

@@ -2643,3 +2643,7 @@
 - 2026-12-23 03:31 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): Resga → [20261223_033059_0b9f.md](20261223_033059_0b9f.md)
 - 2026-12-23 04:31 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: Resgate23dez EVIDÊNCIA: Achado → [20261223_043058_b90b.md](20261223_043058_b90b.md)
 - 2026-12-23 08:22 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): facebook: mesmo erro 6x em 6 h EVIDÊNCIA: logs\facebook_20261223.log: upload não  → [20261223_082122_edd6.md](20261223_082122_edd6.md)
+- 2026-12-23 12:01 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): tarefa AdvanceSolar_Carrossel terminou com erro 267014 EVIDÊNCIA: última rodada 2 → [20261223_120100_c301.md](20261223_120100_c301.md)
+- 2026-12-23 12:36 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: AdvanceSolar_Carrossel (0x41306, 23 10:00) EVIDÊNCIA: A → [20261223_123135_7287.md](20261223_123135_7287.md)
+- 2026-12-23 14:35 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): Relig → [20261223_143109_d67c.md](20261223_143109_d67c.md)
+- 2026-12-23 15:36 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): Resga → [20261223_153137_e85e.md](20261223_153137_e85e.md)

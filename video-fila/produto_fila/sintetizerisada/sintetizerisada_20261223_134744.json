@@ -1,0 +1,150 @@
+{
+ "conta": "sintetizerisada",
+ "produto": "agenda_ia",
+ "marca": "Agenda IA",
+ "titulo": "Como atender sem parar para mexer no celular",
+ "legenda": "Mantenha o foco em quem está na sua mesa ou na maca. A Agenda IA cuida dos horários enquanto você trabalha. Link no perfil.\n\n👉 Chame no direct • link no perfil\n\n#agendamentoonline #clinica #salaodebeleza #barbearia #inteligenciaartificial",
+ "roteiro": {
+  "gancho_tela": "Atendimento sem interrupção",
+  "pergunta_cliente": "Consigo atender meus clientes sem parar para mexer no celular?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Eu precisava parar o atendimento na maca para responder quem queria marcar horário.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "a clean and modern aesthetic clinic treatment room, tidy, well lit, professional",
+    "destaques": [
+     "parar o atendimento",
+     "marcar horário"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_sintetizerisada_20261223_134828_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "A Agenda IA conversa direto no chat, acha um horário livre e organiza tudo sem pausas.",
+    "visual": "veo",
+    "prompt_en": "a focused Brazilian aesthetic professional performing a facial treatment, warm cinematic light, professional environment, medium shot",
+    "cenario_en": "",
+    "destaques": [
+     "conversa direto",
+     "organiza tudo"
+    ],
+    "conversa": [
+     {
+      "de": "cliente",
+      "texto": "Tem horário para limpeza de pele amanhã à tarde?"
+     },
+     {
+      "de": "empresa",
+      "texto": "Olá! Temos às 15h. Posso confirmar?"
+     },
+     {
+      "de": "cliente",
+      "texto": "Pode sim, por favor."
+     },
+     {
+      "de": "empresa",
+      "texto": "Agendado com sucesso para amanhã às 15h!"
+     }
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Agora foco total em quem está na minha frente enquanto a tecnologia cuida da agenda.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "a clean and modern aesthetic clinic reception desk, tidy, well lit, professional",
+    "destaques": [
+     "foco total",
+     "cuida da agenda"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_sintetizerisada_20261223_134828_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_sintetizerisada_20261223_134828_1.png"
+   }
+  ],
+  "legenda": "Mantenha o foco em quem está na sua mesa ou na maca. A Agenda IA cuida dos horários enquanto você trabalha. Link no perfil.",
+  "titulo": "Como atender sem parar para mexer no celular",
+  "modelo_roteiro": "antigravity/gemini-3.8-flash-tiered (Argon falhou)",
+  "pauta_id": "parar_procedimento_para_digita",
+  "pauta_tipo": "caso_de_uso",
+  "tempo_roteiro_s": 44,
+  "tentativas_roteiro": 2
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "fatos_desconhecidos",
+ "efeito_transicao": "eletrico",
+ "trilha": "calm_chill.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\sintetizerisada_20261223_134744\\dono_3.mp4",
+ "duracao_s": 31.46,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-23T14:59:32",
+ "variante": "quatro_veo",
+ "cenas_dono_feitas": [
+  1,
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [
+  2
+ ],
+ "veo_extra_feitos": [
+  "cartao"
+ ],
+ "veo_total": 4,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.87,
+   "fala": "Consigo atender meus clientes sem parar para mexer no celular?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.87,
+   "fim": 12.62,
+   "fala": "Eu precisava parar o atendimento na maca para responder quem queria marcar horário.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 12.62,
+   "fim": 20.65,
+   "fala": "A Agenda IA conversa direto no chat, acha um horário livre e organiza tudo sem pausas.",
+   "tipo": "veo"
+  },
+  {
+   "n": 3,
+   "ini": 20.65,
+   "fim": 27.46,
+   "fala": "Agora foco total em quem está na minha frente enquanto a tecnologia cuida da agenda.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 27.46,
+   "fim": 31.46,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ],
+ "lapidar": {
+  "nota": 9.25,
+  "notas": {
+   "legibilidade": 10.0,
+   "movimento": 9.0,
+   "roteiro_marca": 10.0,
+   "diretor": 8.0
+  },
+  "graves": 0,
+  "reprovar": false,
+  "motivo": ""
+ }
+}

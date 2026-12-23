@@ -224,7 +224,11 @@
     "Bicho Noturno"
    ],
    "tags": [],
-   "por_dia": 4
+   "por_dia": 4,
+   "temas_livres": [
+    "fatos",
+    "curiosidades"
+   ]
   },
   "misterios_noturnos": {
    "conta": "mundosolar1995",
@@ -236,7 +240,12 @@
     "Mistérios Noturnos"
    ],
    "tags": [],
-   "por_dia": 4
+   "por_dia": 4,
+   "temas_livres": [
+    "fatos",
+    "curiosidades",
+    "misterio"
+   ]
   },
   "inventoreact": {
    "conta": "mundosolar1995",
@@ -248,7 +257,10 @@
     "InventoReact"
    ],
    "tags": [],
-   "por_dia": 3
+   "por_dia": 3,
+   "temas_livres": [
+    "anime"
+   ]
   },
   "comedia_noturna": {
    "conta": "mundosolar1995",
@@ -297,7 +309,11 @@
     "Fio da Meada"
    ],
    "tags": [],
-   "por_dia": 3
+   "por_dia": 3,
+   "temas_livres": [
+    "fatos",
+    "curiosidades"
+   ]
   },
   "inovare_manhwa_br": {
    "conta": "emersonjosiel02",
@@ -322,7 +338,10 @@
     "ForjaReact"
    ],
    "tags": [],
-   "por_dia": 3
+   "por_dia": 3,
+   "temas_livres": [
+    "manhwa"
+   ]
   },
   "mundo_que_nao_existe": {
    "conta": "mundosolar1995",
@@ -335,7 +354,11 @@
     "Mundo Que Nao Existe"
    ],
    "tags": [],
-   "por_dia": 3
+   "por_dia": 3,
+   "temas_livres": [
+    "fatos",
+    "curiosidades"
+   ]
   },
   "tech_noturno": {
    "conta": "emersonjosiel02",

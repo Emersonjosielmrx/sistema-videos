@@ -1,4 +1,4 @@
 import {registerRoot} from "remotion";
-import {Video as GloboSolarVideo} from "./videos/globosolarenergiag_20261223_072046/Video";
+import {Root as MSEnergyRoot} from "./videos/msenergycap_20261223_104050/index";
 
-registerRoot(GloboSolarVideo);
+registerRoot(MSEnergyRoot);

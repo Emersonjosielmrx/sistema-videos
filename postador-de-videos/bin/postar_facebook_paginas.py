@@ -103,6 +103,43 @@ def candidatos(chave, pag, cat, reg):
         out += _veo_novo(pag, cat, reg, ja)
     if len(out) < 3:
         out += _invisiveis(chave, pag, cat, reg, {v["caminho"].casefold() for v in out})
+    if pag.get("temas_livres") and len(out) < 3:
+        out += _temas_livres(pag, cat, reg, ja | {v["caminho"].casefold() for v in out}, nomes_ja)
+    return out
+
+
+import re  # noqa: E402
+
+_CONTA_FORA = re.compile(r"suspens|verse|viet|thai|hindi|french|eng$|ind$|ita$|\bru$", re.I)  # sem canal suspenso/outra lingua
+
+
+def _temas_livres(pag, cat, reg, ja, nomes_ja):
+    """23/12 chefe (dona: "poste o maximo possivel em todas"): Pagina que da views mas com o canal dela sem video novo ficava
+    com 0 (Bicho, Misterios, Forja...), e 1.100 Shorts aprovados ja publicos no YouTube nunca sairam no Facebook. Com
+    "temas_livres" na Pagina e estoque < 3, completa com esses, so do tema (1a hashtag) que ela ja posta."""
+    temas = {t.casefold() for t in pag["temas_livres"]}
+    agora = datetime.now().isoformat()
+    falas = {str(x.get("legenda") or "")[:80].casefold() for ps in reg.get("postados", {}).values() for x in ps}
+    out = []
+    for v in cat["videos"]:
+        if v["tipo"] != "final" or v["projeto"] != "parceiro" or not (v["no_pc"] or v["drive"]):
+            continue
+        c = v["caminho"].casefold()
+        if c in ja or Path(c).parent.name + "/" + Path(c).name in nomes_ja:
+            continue
+        yt = [p["quando"] or "" for p in v["postagens"] if p["plataforma"] == "youtube" and p["conta"]
+              and not _CONTA_FORA.search(p["conta"])]
+        yt = [q for q in yt if q and q[:16] <= agora[:16]]  # so o que ja abriu ao publico
+        if not yt:
+            continue
+        leg = catalogo.legenda_reuso(v) or ""
+        tags = re.findall(r"#(\w+)", leg)
+        if not tags or tags[0].casefold() not in temas or leg[:80].casefold() in falas:
+            continue
+        falas.add(leg[:80].casefold())
+        out.append(dict(v, quando_yt=max(yt)))
+    out.sort(key=lambda v: v["quando_yt"], reverse=True)
+    out.sort(key=lambda v: (v.get("bytes") or 0) > 38e6)
     return out
 
 
