@@ -1,13 +1,13 @@
-# Regras aprendidas â€” CORTES (atualizado 22/12 06:46; a sessÃ£o da linha aplica no pipeline)
-1. Iniciar o Short nos primeiros 0,1s com um gancho forte, pergunta aberta urgente ou dor imediata alinhada ao título.
+# Regras aprendidas â€” CORTES (atualizado 22/12 23:18; a sessÃ£o da linha aplica no pipeline)
+1. Iniciar o Short nos primeiros 0,1s com gancho forte, pergunta urgente ou dor imediata alinhada ao título.
 2. Garantir margem lateral mínima de 60px e posicionar legendas, tarjas e HUD na zona segura vertical entre y=150 e y=1580.
-3. Exibir o título completo na tarja superior de forma limpa, única e centralizada abaixo de y=150, limitada a uma linha, sem encobrir rostos.
-4. Padronizar legendas com cor forte, alto contraste, tamanho mínimo de 32px e contorno escuro legível.
+3. Exibir o título completo na tarja superior de forma limpa, única e centralizada abaixo de y=150, limitada a uma linha, sem encobrir rostos ou mãos em ação.
+4. Padronizar legendas com cor forte, alto contraste, tamanho mínimo de 32px e contorno escuro legível, garantindo boa leitura sobre fundos claros.
 5. Exibir estritamente uma palavra por vez na legenda correspondente ao roteiro falado, sem duplicar, acumular camadas ou juntar pedaços de quadros diferentes.
 6. Garantir limpeza completa e instantânea de resíduos na transição de cada nova palavra, evitando sobreposições, espaçamentos anômalos ou ghosting.
-7. Posicionar legendas estritamente fora do rosto (nariz, boca e olhos), usando a área superior livre ou inferior dentro da zona segura (y 150-1580) com respiro adequado da base.
+7. Posicionar a legenda dinâmica em área segura livre de rostos, evitando cobrir olhos, nariz, boca ou traços faciais essenciais do personagem.
 8. Restringir tarjas brancas estáticas para cobrir apenas legendas queimadas reais da fonte e resíduos, proibindo prints de redes sociais no topo.
-9. Aplicar zoom dinâmico acentuado ou variação superior a 20% (Ken Burns) e leve animação de pop-in nas palavras principais para prender o olhar.
+9. Aplicar zoom dinâmico acentuado (variação superior a 20% com Ken Burns) e punch-ins graduais na metade das cenas para elevar o dinamismo visual acima de 25%.
 10. Garantir movimento contínuo de câmera ou micro-movimentos em todos os quadros intermediários (mínimo de 4% de variação visual), evitando planos estáticos.
 11. Suavizar transições e entradas de B-rolls através de cortes secos sincronizados ou transições fluidas, proibindo riscos diagonais ou linhas verdes.
 12. Manter loop infinito com ponte perfeita, emendando fluidamente a última palavra com a primeira palavra da cena 1.
@@ -19,4 +19,5 @@
 18. Inserir tarjas e elementos visuais com dados numéricos chocantes, reviravoltas ou perguntas instigantes nas transições de cena e terço final.
 19. Proibir terminantemente filtros de inversão de cores (negativo/raio-X) em qualquer quadro ou cena, mantendo cores naturais.
 20. Evitar repetição estática de uma mesma imagem de fundo por múltiplos blocos consecutivos, variando ângulos, B-rolls e aplicando desfoque.
-21. Posicionar tarjas de inscrição e botões de CTA na parte superior ou fora da zona de legendas e do rosto dos personagens, garantindo animação contínua ou exibição estrita no momento de chamada para ação.
+21. Padronizar o destaque de palavras-chave apenas nos verbos e termos centrais da mensagem, evitando oscilações bruscas sem padrão semântico.
+22. Sincronizar tarjas inferiores dinâmicas ou frases de legenda fixa para acompanharem a narração ou utilizarem ganchos concisos que evitem redundância excessiva.

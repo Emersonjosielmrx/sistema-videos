@@ -47,3 +47,32 @@ Fraco ou sem comparação: S20 FE (400 x 450–700), Xbox Series S, G29, GoPro, 
 Descartados: Galaxy S23 (só com linhas na tela), guitarra Ibanez, iPad 10, MacBook até 2012.
 Mercado Livre: Apple mais caro que a OLX (iPhone 11 900+, 12 1.000, 13 1.700, Watch 7 849).
 Dados: `estado\revenda_olx_apple.json`, `estado\revenda_olx_outros.json`, `estado\ml_revenda.json`, `estado\fb_paragominas2.json`.
+## Um a um, 74 itens (22/12, noite): mais barato de Paragominas x OLX com frete
+Regra da dona: item leve, frete barato, fácil de vender, usado bem abaixo do novo; comparar com o MAIS BARATO da cidade.
+Sobra = mais barato da cidade - (preço OLX + frete). Preço pedido, não vendido.
+
+| Item | OLX | Mais barato aí | Sobra |
+|---|---|---|---|
+| iPhone 12 Pro Max 128 | 1.235 | 1.800 (8+ anúncios) | 565 |
+| iPhone 14 Plus | 1.735 | 2.300 (3) | 565 |
+| iPhone 13 Pro | 1.515–1.540 | 1.900 (3) | 360–385 |
+| iPhone 11 Pro Max 64 | 715 | 1.050 (8+) | 335 |
+| Moto G84 | 485 | 790 (4) | 305 |
+| iPhone XS Max | 534 | 750 (4) | 216 |
+| Galaxy A54 | 485 | 700 (3) | 215 |
+| iPhone 15 128 | 2.035 | 2.500 (4) | 465 |
+| Switch Lite completo | 835 | 1.300 (2) | 465 |
+| iPad 9 | 1.135 | 1.750 (2) | 615 |
+| iPhone 13 mini 256 (bateria 73%) | 1.135 | 1.900 (1) | 765 |
+| iPhone 12 mini | 615 | 1.100 (1) | 485 |
+| Nintendo Switch | 1.033 | 2.000 (1, com jogo) | 967 |
+| JBL Xtreme 3 | 736 | 1.100 (1) | 364 |
+| Galaxy A55 128 | 685 | 1.100 (1, 256 GB) | 415 |
+| PS2 | 302 | 550 (4) | 248 |
+| Controle PS5 | 231 | 400 novo (5) | 169 |
+
+Descartados: Galaxy S21 FE, S21, S24, Z Flip, Edge 50, Redmi Note 13 Pro/14, iPhone 11 Pro, 14 Pro, 15 Pro Max, XR fraco,
+Xbox Series S, 3DS, PSP, PS Vita, PS3, Kindle, JBL Flip/Charge, AirPods, Watch SE, Amazfit, RX 580, GTX 1660, Canon,
+Cyber-shot, Instax, G29, G-Shock, Starlink Mini, controle PS4, Echo Dot, SSD.
+Referência não era o mesmo modelo (sem conclusão): GoPro, DJI, Garmin, Makita, pedaleira, Ryzen, notebook gamer.
+Dados com links: `estado\umaum_res.json` e `estado\umaum2_res.json`. Refazer: `estado\umaum2_olx.py`, `estado\fb_um2.py`.

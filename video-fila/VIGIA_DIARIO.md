@@ -1814,3 +1814,13 @@ ecap longo: 25 de 25 GPUs sem conta (sem conta livre/verificada); contas verific
 - CONSERTO PROPOSTO: Nenhum (Modo Só Aviso — nenhuma intervenção ou alteração de código realizada; verificar se o PC2 está ligado, conectado à rede e com o serviço/daemon correspondente ativo).
 - O que fez: Modo Só Aviso — Apenas verificação de logs e status, sem alterações ou reinicializações.
 - Estado: NADA A FAZER
+## 20261222_2117 — Atualização de referências a modelos de texto descontinuados (agy/gemini-3.8-flash-high -> antigravity/gemini-3-flash)
+- Motivo / O que achei (trecho de log): Prompt do vigia relatou que o modelo agy/gemini-3.8-flash-high (em claude_client.py) não existe mais no gateway OmniRoute.
+- Causa provável: Descontinuação do alias antigo no gateway de IA, gerando falhas e recusas textuais.
+- CONSERTO PROPOSTO / O que fez: Verificado que claude_client.py já se encontra atualizado com antigravity/gemini-3-flash; criado backup em D:\video-fila\vigia_backups\20261222_2117\claude_client.py.
+- Estado: RESOLVIDO
+## 20261222_2155 — Recap longo: 25 de 25 GPUs sem conta (0/90 contas verificadas disponíveis) e PC2 offline
+- Motivo / O que achei (anime_health_monitor.log): recap longo: 25 de 25 GPUs sem conta (sem conta livre/verificada); contas verificadas: 0 de 90 | B) worker: worker PC2 NAO responde em [('100.125.7.77', 8772), ('192.168.18.7', 8771)]
+- Causa provável: Esgotamento temporário de cotas/contas verificadas nas plataformas de geração para recaps longos e o PC2 offline/inativo.
+- CONSERTO PROPOSTO: Nenhum necessário no código principal (Modo Só Aviso); aguardar renovação das cotas e verificar a conexão/ligação do PC2.
+- Estado: NADA A FAZER

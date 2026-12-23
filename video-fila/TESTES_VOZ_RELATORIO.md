@@ -1,15 +1,15 @@
-# Teste gradual de formatos e vozes — 22/12 17:35
+# Teste gradual de formatos e vozes — 22/12 23:35
 
 Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: recapd `bin\anime_testes.py`, config `config\testes_voz.json` (ligado=True, 15% dos Shorts com clone + 15% pros promovidos).
 
-**Controle (solo):** 1365.5 de 2836 Shorts medidos passaram da mediana do canal (taxa 0.48). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
+**Controle (solo):** 1378.5 de 2857 Shorts medidos passaram da mediana do canal (taxa 0.48). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
 
 | Item | Estado | Produzidos | Refeitos solo | Segurados | Postados | Medidos 48 h | Vitórias | Taxa | Views (mediana) | Continuaram (mediana) | Áudio ok/ruim | Falhas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| voz:cintilante_she_ra_flavia_saddy | testando | 60 | 0 | 0 | 53 | 35 | 24.0/50 | 0.48 | 2 | 49% (7) | 59/0 | 0 |
+| voz:cintilante_she_ra_flavia_saddy | testando | 60 | 0 | 0 | 53 | 36 | 25.0/51 | 0.49 | 2 | 49% (7) | 59/0 | 0 |
 | voz:moana | testando | 13 | 0 | 0 | 8 | 8 | 21.0/39 | 0.54 | 278 | 61% (1) | 13/0 | 0 |
 | voz:chapolin_colorado | testando | 9 | 0 | 0 | 8 | 7 | 15.0/35 | 0.43 | 3 | 53% (2) | 9/0 | 0 |
-| formato:chaves_chiquinha | testando | 24 | 0 | 0 | 16 | 7 | 7.0/16 | 0.44 | 0 | 47% (3) | 22/0 | 0 |
+| formato:chaves_chiquinha | testando | 24 | 0 | 0 | 16 | 8 | 7.5/17 | 0.45 | 0 | 47% (3) | 22/0 | 0 |
 | voz:chamber_valorant | promovido | 2 | 0 | 0 | 1 | 0 | 11.0/16 | 0.67 | - | 36% (1) | 2/0 | 0 |
 | voz:magneto_santa_cruz | testando | 0 | 0 | 0 | 0 | 0 | 4.5/9 | 0.50 | - | - | 0/0 | 0 |
 | formato:joao_chico | testando | 7 | 0 | 0 | 4 | 1 | 3.5/7 | 0.50 | 1 | - | 4/0 | 0 |
@@ -17,7 +17,7 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | formato:show_do_milhao | testando | 4 | 0 | 0 | 4 | 0 | 2.0/5 | 0.43 | - | 66% (2) | 4/0 | 0 |
 | voz:chaves_chapolin | testando | 8 | 0 | 0 | 6 | 5 | 2.5/5 | 0.50 | 2 | 38% (1) | 8/0 | 0 |
 | voz:chiquinha | testando | 6 | 0 | 0 | 6 | 5 | 2.0/5 | 0.43 | 1011 | 30% (3) | 6/0 | 0 |
-| voz:woody | testando | 5 | 0 | 0 | 4 | 3 | 3.0/5 | 0.57 | 1378 | - | 5/0 | 0 |
+| voz:woody | testando | 5 | 0 | 0 | 5 | 3 | 3.0/5 | 0.57 | 1378 | - | 5/0 | 0 |
 | formato:escolinha | testando | 5 | 0 | 0 | 4 | 0 | 3.0/4 | 0.67 | - | 28% (1) | 5/0 | 0 |
 | formato:videocassetadas | testando | 2 | 0 | 0 | 2 | 0 | 1.5/4 | 0.42 | - | - | 2/0 | 0 |
 | voz:cell | testando | 3 | 0 | 0 | 3 | 3 | 4.0/4 | 0.83 | 1204 | 51% (2) | 3/0 | 0 |
@@ -31,7 +31,7 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | voz:chico_selton | testando | 3 | 0 | 0 | 3 | 2 | 2.5/3 | 0.70 | 1451 | 44% (1) | 3/0 | 0 |
 | voz:husk_hazbin_hotel | testando | 6 | 0 | 0 | 4 | 3 | 2.0/3 | 0.60 | 1272 | 58% (2) | 6/0 | 0 |
 | voz:mestre_kame | testando | 3 | 0 | 0 | 3 | 2 | 2.0/3 | 0.60 | 1902 | - | 3/0 | 0 |
-| voz:quico | testando | 5 | 0 | 0 | 5 | 1 | 2.5/3 | 0.70 | 1273 | 61% (3) | 5/0 | 0 |
+| voz:quico | testando | 5 | 0 | 0 | 5 | 1 | 2.5/3 | 0.70 | 1273 | 68% (2) | 5/0 | 0 |
 | voz:ram | testando | 2 | 0 | 0 | 2 | 2 | 1.0/3 | 0.40 | 1 | - | 2/0 | 0 |
 | voz:walter_white_breaking_bad | testando | 1 | 0 | 0 | 1 | 0 | 2.0/3 | 0.60 | - | - | 1/0 | 0 |
 | formato:chaves_quico | testando | 8 | 0 | 0 | 3 | 0 | 2.0/2 | 0.75 | - | 47% (1) | 4/0 | 0 |

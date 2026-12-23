@@ -84,13 +84,13 @@
    "email": "inovaremanhwaverseesp@gmail.com",
    "apelido": "inovaremanhwaverseesp",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-21T14:14",
-   "erros_seguidos": 2,
+   "ultimo_uso": "2026-12-22T20:24",
+   "erros_seguidos": 0,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 1287,
-    "erros": 362,
+    "erros": 363,
     "seg_total": 54882.3
    },
    "voltou_em": "2026-11-18T11:52",
@@ -346,40 +346,37 @@
    "email": "e4487017@gmail.com",
    "apelido": "e4487017",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-22T17:30",
+   "ultimo_uso": "2026-12-23T00:02",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 491,
-    "erros": 205,
-    "seg_total": 35629.5
+    "ok": 496,
+    "erros": 206,
+    "seg_total": 36365.6
    },
-   "ultimo_erro": "passou de 580s (a VPS já desistiu)",
+   "ultimo_erro": "passou de 580s (a VPS já desistiu): corto para não gastar cota",
    "volta_exata": false,
    "voltou_em": "2026-12-01T00:53",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true,
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "confirmar_volta": true
   },
   {
    "email": "fabricadeautomacoes0@gmail.com",
    "apelido": "fabricadeautomacoes0",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-22T08:19",
-   "erros_seguidos": 2,
+   "ultimo_uso": "2026-12-22T22:45",
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 510,
-    "erros": 248,
-    "seg_total": 28585.2
+    "ok": 549,
+    "erros": 254,
+    "seg_total": 31738.3
    },
    "volta_exata": false,
    "voltou_em": "2026-12-07T13:03",
-   "ultimo_erro": "passou de 580s (a VPS já desistiu)",
+   "ultimo_erro": "HTTPSConnectionPool(host='gemini.google.com', port=443): Max retries exceeded with url: /_/BardChatUi/data/assistant.lam",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "confirmar_volta": true,
-   "espera_min": 14,
-   "sem_cota_ate": "2026-12-22T08:48",
    "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
