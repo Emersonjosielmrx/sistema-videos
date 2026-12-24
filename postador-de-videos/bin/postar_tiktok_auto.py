@@ -360,6 +360,14 @@ def filas(cfg, posted):
         if (r.get("cofre") or r.get("porta") or r.get("maquina")) and resta:
             out[conta] = (r, resta, cand[conta])
     reserva_veo.completar("tiktok", {c: (resta, lst) for c, (_, resta, lst) in out.items()}, dispo, cat, log)
+    # 24/12 chefe: Webshare quase sem banda e cada post gasta ~42 MB (26 do video). Em 1.043 posts de dezembro os de mais de
+    # 30 MB nao renderam mais que os leves (16 x 16 views de media): nas contas que saem pelo proxy eles vao para o FIM da
+    # fila (a ordem dentro de cada grupo nao muda; nenhum video sai dela). TIKTOK_PESADO_MB=0 desliga.
+    pesado = float(os.environ.get("TIKTOK_PESADO_MB", "30")) * 1e6
+    if pesado > 0:
+        for _r, _, lst in out.values():
+            if not _r.get("sem_proxy"):
+                lst.sort(key=lambda v: (v.get("bytes") or 0) > pesado)
     # 22/12: contas com mais views primeiro (maior total das 3 ultimas medicoes). Com pouca banda no proxy, a ordem do
     # cadastro gastava a banda em conta zerada antes das boas. Nenhuma conta sai da fila; so muda a ordem.
     return {c: out[c] for c in sorted(out, key=lambda c: -fortes.get(c, 0)) if out[c][2]}

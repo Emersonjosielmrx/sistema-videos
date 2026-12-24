@@ -1,6 +1,6 @@
 # Aprendizado com os parceiros — PARA IMPLEMENTAR (refeito a cada rodada; não editar à mão)
 
-Atualizado 23/12/2026 23:36. Gerado por D:\video-fila\aprendizado.py.
+Atualizado 24/12/2026 06:16. Gerado por D:\video-fila\aprendizado.py.
 
 OBRIGATÓRIO (dona 01/11): ninguém implanta isto sozinho — o chat que for melhorar vídeo analisa estes itens
 ANTES de editar e marca cada um. Passo a passo: D:\video-fila\aprendizado\LEIA_ANTES_DE_MELHORAR.md
@@ -14,7 +14,7 @@ com backup) ou descartar com motivo. Depois:
 Candidato = o dono não respondeu em 24 h e a nota era >= 7: é sugestão, não ordem. Cuidado com o que já existe
 na produção, com humor/visual que derruba monetização e com marca do parceiro (não copiar marca).
 
-## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (1)
+## A. Aprovados (pela dona ou sozinho: os melhores de cada dia, nota >= 7) (4)
 
 ### 1. [visual] corte transversal animado mostrando compartimentos internos da água
 - visto em 1 vídeo(s) · nota máx. 10 · modelos: claude-sonnet
@@ -22,6 +22,27 @@ na produção, com humor/visual que derruba monetização e com marca do parceir
 - por que é novo: mostra o interior do navio em corte técnico explicativo em 3D simplificado que ilustra perfeitamente a física do naufrágio
 - exemplos: https://www.youtube.com/watch?v=DnksNC9EVq8 seg 5.5 (trecho 6d4522b9.mp4)
 - ids: 6d4522b9
+
+### 2. [visual] Alternância rápida entre POV de toque físico íntimo (mãos entrelaçadas, cabelo, banho relaxante) e close-ups de expressão melancólica/romântica em clima de fim de mundo
+- visto em 1 vídeo(s) · nota máx. 8 · modelos: claude-sonnet
+- como aplicar: Inserir clipes de close-up ultra-detalhados de interações táteis (mãos, texturas) em momentos de alta carga emocional na edição dos nossos vídeos.
+- por que é novo: Foca em interações táteis detalhadas (como segurar o cabelo e mãos dadas em close extreme macro) combinadas com estética anime slice-of-life/apocalíptica que gera forte engajamento emocional e retenção.
+- exemplos: https://www.youtube.com/watch?v=KifDoIX0WbE seg 9.1 (trecho 8b37c16f.mp4)
+- ids: 8b37c16f
+
+### 3. [visual] Cena de banho/imersão da personagem com água e balde (lavagem de orelhas/cabelo em tom íntimo/relaxante)
+- visto em 1 vídeo(s) · nota máx. 8 · modelos: gemini
+- como aplicar: Incorporar cenas de interação física suave e cuidado entre personagens em vídeos românticos ou slice-of-life usando recortes de anime similares no pipeline.
+- por que é novo: Uso de planos detalhe focados em interações táteis de cuidado (lavar o cabelo/orelhas numa bacia) com clima romântico/relaxante de anime, que gera forte engajamento visual.
+- exemplos: https://www.youtube.com/watch?v=KifDoIX0WbE seg 100.0 (trecho a9c52085.mp4)
+- ids: a9c52085
+
+### 4. [visual] Close em mãos entrelaçadas (handholding) sobre o lençol/cama
+- visto em 1 vídeo(s) · nota máx. 7 · modelos: gemini
+- como aplicar: Utilizar frames de transição focados em detalhes táteis (como mãos dadas) para pontuar momentos de clímax emocional na narrativa.
+- por que é novo: Foco macro dramático em mãos dadas num cenário íntimo para enfatizar romance e conexão emocional.
+- exemplos: https://www.youtube.com/watch?v=KifDoIX0WbE seg 154.5 (trecho dd2f21e1.mp4)
+- ids: dd2f21e1
 
 ## B. Candidatos (sem resposta em 24 h): 440 grupo(s), os 40 mais fortes
 

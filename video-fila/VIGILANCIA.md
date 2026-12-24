@@ -1,33 +1,28 @@
-# Vigilância 24 h — 2026-12-24T03:51:25
+# Vigilância 24 h — 2026-12-24T07:50:52
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (28)
+## Alarmes desta volta (23)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel terminou com erro 267014
 - tarefa GloboSolar_Reel terminou com erro 267014
 - tarefa GloboSolar_Carrossel terminou com erro 267014
-- facebook: mesmo erro 10x em 6 h
-- facebook: mesmo erro 9x em 6 h
-- facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 474 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 389 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 472 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 347 h (limite 30 h)
+- Carrossel Advance Solar: sem sucesso há 478 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 393 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 476 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 351 h (limite 30 h)
 - Longos no YouTube: sem sucesso há 9999 h (limite 36 h)
-- Rede: reagendar pro horário nobre: sem sucesso há 34 h (limite 30 h)
+- Rede: reagendar pro horário nobre: sem sucesso há 38 h (limite 30 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - celulares: 5 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: AdvanceSolar_Carrossel (0x41306, 23 22:00)
-- [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 23 06:10)
-- [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 23 06:20)
+- [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 24 06:10)
+- [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 24 06:20)
 - [ronda] TAREFAS COM ERRO: GloboSolar_Carrossel (0x41306, 23 23:20)
 - [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 23 21:20)
-- [ronda] TAREFAS COM ERRO: VigiaVideos (0x1, 24 03:15)
 - [ronda] PRODUCAO DE VIDEO: !! anuncios sem nenhum mp4
-- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 223 h (limite 30 h)
-- [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
+- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 227 h (limite 30 h)
 - [ronda] sti: [sti] !! FORA
 - [ronda] asus: !! servicos falhos: user@113.service
 - [ronda] asus: !! servicos do usuario falhos: filter-chain.service
@@ -153,7 +148,6 @@
 - [consertar] [ronda] TAREFAS COM ERRO: VigiaVideos (0x1, 24 03:15) (-)
 
 ## Últimos fechados
-- [falso] [ronda] TAREFAS COM ERRO: VigiaVideos (0x1, 22 22:15) — - / -
 - [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): ReligaDaemon22dez — - / -
 - [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: ReligaDaemon22dez — - / -
 - [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): Resgate23dez — - / -
@@ -168,6 +162,7 @@
 - [dona] [ronda] sti: !! DISCO ACIMA DE 85% (85%) — gemini/gemini-4-hydrogen / -
 - [dona] facebook: mesmo erro 6x em 6 h — gemini/gemini-4-hydrogen / -
 - [falso] [ronda] TAREFAS COM ERRO: ShortsNoASUSX (0x1, 24 01:16) — - / -
+- [falso] facebook: mesmo erro 6x em 6 h — - / -
 
 ## Placar dos consertadores
 - **gemini-4-argon**: 161 casos, nota 2% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/28 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/3 (voltou 0), sem-sucesso-longos: 0/3 (voltou 0), sem-sucesso-msenergy: 0/3 (voltou 0), postagem-celulares: 0/17 (voltou 0), ronda-tarefa: 0/56 (voltou 0), ronda-producao-de-video: 0/6 (voltou 0), sem-sucesso-cortes: 0/3 (voltou 0), ronda-asusx: 0/7 (voltou 0), ronda-maquinas: 0/2 (voltou 0), ronda-sti: 0/3 (voltou 0), ronda-estado: 0/1 (voltou 0), postagem-facebook: 0/8 (voltou 0), sem-sucesso-claude-code-video: 0/2 (voltou 0), saude-solar: 0/7 (voltou 0)

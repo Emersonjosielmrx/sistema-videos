@@ -39,16 +39,26 @@ def run_anime(host, port, payload, timeout=4000):
         method="POST",
     )
     import logging
+    import os
     import time
     # 3 tentativas: 17/10 09:44 a 1ª chamada falhou na hora ("sem resposta") com o worker no ar, e o anime longo
     # perdeu 1 h de roteiro. O erro agora vai pro log em vez de sumir.
-    for tent in range(3):
+    # 24/12: 408 = o PC2 segue trabalhando (devolve a espera a cada ~2 h). Contava como falha e o PC1 desistia em 6h15, com
+    # o PC2 podendo levar 6h15 so de render + ~1 h de transcricao. Agora 408 so repete, ate ANIME_ESPERA_MAX_H (9) horas.
+    fim_408 = time.time() + float(os.environ.get("ANIME_ESPERA_MAX_H", "9")) * 3600
+    tent = 0
+    while tent < 3:
         try:
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 return json.loads(r.read().decode("utf-8"))
         except Exception as e:  # noqa: BLE001
+            if getattr(e, "code", None) == 408 and time.time() < fim_408:
+                logging.info("[worker] PC2 ainda trabalhando (408): sigo esperando o mesmo trabalho")
+                time.sleep(5)
+                continue
             logging.warning(f"[worker] /run-anime falhou ({tent + 1}/3): {type(e).__name__}: {str(e)[:200]}")
-            if tent < 2:
+            tent += 1
+            if tent < 3:
                 time.sleep(60)
     return None
 

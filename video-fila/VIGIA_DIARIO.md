@@ -1878,3 +1878,8 @@ ecap longo: 25 de 25 GPUs sem conta (sem conta livre/verificada); contas verific
 - Causa prov�vel: Limite de cota di�ria / controle de contas verificadas no YouTube, e PC2 desligado ou com servi�o/daemon inativo na rede Tailscale.
 - CONSERTO PROPOSTO: Nenhum necess�rio no c�digo; aguardar renova��o de cota de contas verificadas e verificar se o PC2 est� ligado com o worker ativo na Tailscale.
 - Estado: NADA A FAZER
+## 20261224_0435 � Recap longo sem GPUs verificadas e PC2 offline/sem resposta
+- Motivo / O que achei: anime_health_monitor.log relata "recap longo: 25 de 25 GPUs sem conta (sem conta livre/verificada); contas verificadas: 0 de 90" e aviso de worker PC2 n�o respondendo.
+- Causa prov�vel: Limite de cota di�ria / controle de contas verificadas e PC2 desligado ou daemon inativo.
+- CONSERTO PROPOSTO: Nenhum necess�rio no c�digo; aguardar renova��o de cota de contas e verificar estado f�sico do PC2.
+- Estado: NADA A FAZER

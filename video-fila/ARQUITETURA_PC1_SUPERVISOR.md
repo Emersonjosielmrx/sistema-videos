@@ -651,3 +651,7 @@ Medido: 1.645 Shorts de parceiro PRONTOS; 377 presos em 17 canais travados pelo 
 - 24/12 (CHEFE): postar_tiktok_auto.py: login recusado pelo TikTok ("nao confirmou a conta" ou captcha) = sem novo relogin por 24 h (logs/tiktok_relogin_recusado.json; TIKTOK_RELOGIN_H muda; apagar a conta do json libera). Conta logada em outra maquina posta igual. Volta: .bak_24dez_recusa.
 
 - 24/12 03:3x (CHEFE): postar_tiktok_auto.py: com 2+ contas recusadas em 24 h, nenhuma conta tenta relogar no TikTok (regra da dona 27/11). Contas logadas postam normal. Volta: .bak_24dez_recusa2.
+
+- 24/12 04:3x (CHEFE): anime_worker_client.py: HTTP 408 do pc2 (ainda trabalhando) nao conta mais como falha; espera ate ANIME_ESPERA_MAX_H=9 h. Vale para anime_auto aberto depois. Volta: .bak_24dez_408.
+
+- 24/12 07:3x (CHEFE): postar_tiktok_auto.py: nas contas que usam o proxy, video com mais de 30 MB vai para o fim da fila (economia de banda Webshare; TIKTOK_PESADO_MB=0 desliga). Volta: .bak_24dez_pesado.
