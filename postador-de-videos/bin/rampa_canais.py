@@ -113,6 +113,31 @@ VIRAL_MIN = 300
 VIRAL_MAX_H = 18
 
 
+def _salto_normal(slug, ate=None):
+    """24/12: o contador do YouTube so anda ~2x por dia, entao meio dia de views cai numa leitura so e parecia
+    "decolando" (g[0] = 12 h contra media de 6 h = 2x sempre). Compara salto com salto: True = o ultimo salto foi menor
+    que VIRAL_X vezes a media dos 4 anteriores (dia comum). Sem 5 saltos em 5 dias, ou contador continuo: False (vale a
+    regra antiga). RAMPA_VIRAL_SALTO=0 desliga."""
+    if os.environ.get("RAMPA_VIRAL_SALTO", "1") == "0":
+        return False
+    pontos = []
+    try:
+        for linha in HISTORICO.read_text(encoding="utf-8").splitlines()[-4000:]:
+            if f'"slug": "{slug}"' in linha:
+                r = json.loads(linha)
+                t = politica._dt(r.get("ts") or "")
+                if t and (ate is None or t <= ate):
+                    pontos.append((t, int(r.get("views") or 0)))
+    except (OSError, ValueError):
+        return False
+    pontos.sort()
+    pontos = [p for p in pontos if (pontos[-1][0] - p[0]).total_seconds() <= 5 * 86400]
+    saltos = [y[1] - x[1] for x, y in zip(pontos, pontos[1:]) if y[1] > x[1]]
+    if len(saltos) < 5 or len(saltos) > 0.5 * len(pontos):
+        return False
+    return saltos[-1] < VIRAL_X * (sum(saltos[-5:-1]) / 4)
+
+
 def segurar_viral(canal_id):
     """Motivo (texto) se o canal deve segurar novos envios porque um vídeo dele está decolando agora; None senão."""
     cad = (politica.ler_json(politica.CONFIG_DIR / "canais.json", {}).get("canais") or {})
@@ -122,7 +147,7 @@ def segurar_viral(canal_id):
     c = d["canais"].get(canal_id) or {}
     agora = politica.agora()
     desde = politica._dt(c.get("viral_desde") or "")
-    if not g or g[0] < max(VIRAL_MIN, VIRAL_X * g[1]):
+    if not g or g[0] < max(VIRAL_MIN, VIRAL_X * g[1]) or _salto_normal(slug):
         if desde:  # esfriou: solta
             c.pop("viral_desde", None)
             d["canais"][canal_id] = c

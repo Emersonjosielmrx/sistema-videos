@@ -1,28 +1,29 @@
-# Vigilância 24 h — 2026-12-24T11:51:05
+# Vigilância 24 h — 2026-12-24T15:51:07
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (25)
+## Alarmes desta volta (26)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa GloboSolar_Reel terminou com erro 267014
-- instagram: 0 posts até 11:50, normal ~8
+- instagram: 7 posts até 15:50, normal ~16
 - facebook: mesmo erro 10x em 6 h
 - facebook: mesmo erro 9x em 6 h
 - facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 482 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 397 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 480 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 355 h (limite 30 h)
+- Carrossel Advance Solar: sem sucesso há 486 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 401 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 484 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 359 h (limite 30 h)
 - Longos no YouTube: sem sucesso há 9999 h (limite 36 h)
+- TikTok: sem sucesso há 8 h (limite 8 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - celulares: 5 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: AnimeShortV2UmaVez (0x41306, 24 09:04)
-- [ronda] TAREFAS COM ERRO: AnimeSoloTesteUmaVez (0x1, 24 09:52)
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 24 06:10)
 - [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 24 06:20)
-- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 24 09:20)
-- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 231 h (limite 30 h)
+- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 24 13:20)
+- [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): ReligaDaemon24dez
+- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 235 h (limite 30 h)
 - [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 - [ronda] hp: !! servicos falhos: systemd-coredump@4-1306338-0.service
 - [ronda] sti: [sti] !! FORA

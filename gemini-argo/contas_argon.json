@@ -105,20 +105,19 @@
    "email": "inovaremanhwaversethai@gmail.com",
    "apelido": "inovaremanhwaversethai",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-23T12:54",
+   "ultimo_uso": "2026-12-24T16:00",
    "erros_seguidos": 0,
    "volta_exata": true,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 2014,
-    "erros": 634,
-    "seg_total": 82962.2
+    "ok": 2034,
+    "erros": 642,
+    "seg_total": 87096.8
    },
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "voltou_em": "2026-12-13T07:46",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true,
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "confirmar_volta": true
   },
   {
    "email": "solarmundo195@gmail.com",
@@ -241,12 +240,12 @@
    "email": "filmescomia1@gmail.com",
    "apelido": "filmescomia1",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-22T18:32",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-24T13:15",
+   "erros_seguidos": 1,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 450,
-    "erros": 267,
+    "erros": 268,
     "seg_total": 19723.0
    },
    "volta_exata": false,

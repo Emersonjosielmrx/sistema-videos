@@ -49,9 +49,9 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-31T07:08:03",
     "ultimo_sinal": {
-     "em": "2026-12-16T02:21:04",
-     "tipo": "saude_morto",
-     "maquina": "pc2"
+     "em": "2026-12-24T11:48:09",
+     "tipo": "sessao_expirada",
+     "maquina": "?"
     },
     "historico": [
      {
@@ -404,7 +404,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-29T22:09:34",
     "ultimo_sinal": {
-     "em": "2026-12-24T02:18:02",
+     "em": "2026-12-24T12:01:18",
      "tipo": "sessao_expirada",
      "maquina": "?"
     },
@@ -645,13 +645,13 @@
     "base": 90,
     "nivel": 6,
     "teto": 180,
-    "estado": "subindo",
+    "estado": "segurando",
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-11-30T08:07:58",
     "ultimo_sinal": {
-     "em": "2026-12-04T22:24:54",
-     "tipo": "saude_morto",
-     "maquina": "pc2"
+     "em": "2026-12-24T12:01:18",
+     "tipo": "sessao_expirada",
+     "maquina": "?"
     },
     "historico": [
      {
@@ -723,6 +723,11 @@
       "em": "2026-12-04T23:07:59",
       "o_que": "sinal de login/recusa: segurando (não sobe nesta janela)",
       "teto": 180
+     },
+     {
+      "em": "2026-12-24T12:07:58",
+      "o_que": "sinal de login/recusa: segurando (não sobe nesta janela)",
+      "teto": 180
      }
     ]
    },
@@ -734,7 +739,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-29T22:09:34",
     "ultimo_sinal": {
-     "em": "2026-12-17T19:58:58",
+     "em": "2026-12-24T12:52:00",
      "tipo": "sessao_expirada",
      "maquina": "?"
     },
@@ -2349,9 +2354,9 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-31T01:07:58",
     "ultimo_sinal": {
-     "em": "2026-12-24T09:30:44",
+     "em": "2026-12-24T13:26:29",
      "tipo": "sessao_expirada",
-     "maquina": "?"
+     "maquina": "pc1"
     },
     "historico": [
      {
@@ -4647,9 +4652,9 @@
    "desde": "2026-10-29T22:09:34",
    "ultimo_degrau": "2026-10-29T22:09:34",
    "ultimo_sinal": {
-    "em": "2026-12-24T10:45:26",
+    "em": "2026-12-24T13:26:29",
     "tipo": "sessao_expirada",
-    "conta": "e4487017"
+    "conta": "solarmundo195"
    },
    "historico": [
     {

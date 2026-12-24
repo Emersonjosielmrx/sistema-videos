@@ -1,0 +1,420 @@
+{
+ "marca": "Agenda IA",
+ "produto": "Agenda IA",
+ "publico": "clínicas, consultórios, salões, barbearias, estúdios e prestadores de serviço que vivem de horário marcado",
+ "fatos": [
+  "Agendamentos automaticos com IA",
+  "Agendamentos automáticos 24h",
+  "IA agenda, confirma e reagenda sozinha, direto no WhatsApp, sem conflito e sem duplo agendamento. Recepção humana custa 2500 por mês; a Agenda IA trabalha 24 horas a partir de 199."
+ ],
+ "cliente_real": false,
+ "cores": {
+  "marca": "#FFA94D",
+  "apoio": "#1F2937",
+  "fundo_escuro": "#1F2937",
+  "destaque": "#FFA94D",
+  "texto_sobre_marca": "#1F2937"
+ },
+ "arroba": "@sintetizerisada",
+ "convite": "Chame no direct",
+ "convite_voz": "Chame a gente no direct.",
+ "titulo": "Agende clientes enquanto atende",
+ "gancho_tela": "Agendamentos automáticos 24h",
+ "duracao_s": 28.95,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.74,
+   "tipo": "pergunta",
+   "fala": "Como agendar clientes enquanto estou ocupado atendendo?",
+   "rotulo": null,
+   "conversa": null,
+   "foto": "img_0.jpg"
+  },
+  {
+   "n": 1,
+   "ini": 4.39,
+   "fim": 11.46,
+   "tipo": "dono",
+   "fala": "Cortando cabelo com a tesoura na mão e o WhatsApp apitando sem parar no balcão.",
+   "rotulo": "O problema",
+   "conversa": null,
+   "video": "dono_1.mp4"
+  },
+  {
+   "n": 2,
+   "ini": 11.11,
+   "fim": 18.82,
+   "tipo": "veo",
+   "fala": "A inteligência artificial assume a conversa no chat, verifica o horário livre e marca tudo na hora.",
+   "rotulo": "Como funciona",
+   "conversa": null,
+   "video": "video_2.mp4"
+  },
+  {
+   "n": 3,
+   "ini": 18.47,
+   "fim": 25.31,
+   "tipo": "dono",
+   "fala": "Meu atendimento flui sem interrupções e a agenda fica cheia de forma automática.",
+   "rotulo": "O resultado",
+   "conversa": null,
+   "video": "dono_3.mp4"
+  },
+  {
+   "n": 4,
+   "ini": 24.96,
+   "fim": 28.95,
+   "tipo": "cartao",
+   "fala": "Chame a gente no direct.",
+   "rotulo": null,
+   "conversa": null,
+   "foto": "img_4.jpg"
+  }
+ ],
+ "palavras": [
+  {
+   "p": "Como",
+   "ini": 0.319,
+   "fim": 0.515,
+   "cena": 0
+  },
+  {
+   "p": "agendar",
+   "ini": 0.527,
+   "fim": 0.956,
+   "cena": 0
+  },
+  {
+   "p": "clientes",
+   "ini": 0.969,
+   "fim": 1.422,
+   "cena": 0
+  },
+  {
+   "p": "enquanto",
+   "ini": 1.434,
+   "fim": 1.888,
+   "cena": 0
+  },
+  {
+   "p": "estou",
+   "ini": 1.9,
+   "fim": 2.133,
+   "cena": 0
+  },
+  {
+   "p": "ocupado",
+   "ini": 2.145,
+   "fim": 2.611,
+   "cena": 0
+  },
+  {
+   "p": "atendendo",
+   "ini": 2.623,
+   "fim": 3.248,
+   "cena": 0
+  },
+  {
+   "p": "Cortando",
+   "ini": 5.298,
+   "fim": 6.118,
+   "cena": 1
+  },
+  {
+   "p": "cabelo",
+   "ini": 6.318,
+   "fim": 6.518,
+   "cena": 1
+  },
+  {
+   "p": "com",
+   "ini": 6.518,
+   "fim": 6.658,
+   "cena": 1
+  },
+  {
+   "p": "a",
+   "ini": 6.658,
+   "fim": 6.798,
+   "cena": 1
+  },
+  {
+   "p": "tesoura",
+   "ini": 6.798,
+   "fim": 7.178,
+   "cena": 1
+  },
+  {
+   "p": "na",
+   "ini": 7.178,
+   "fim": 7.338,
+   "cena": 1
+  },
+  {
+   "p": "mão",
+   "ini": 7.338,
+   "fim": 7.578,
+   "cena": 1
+  },
+  {
+   "p": "e",
+   "ini": 7.578,
+   "fim": 8.118,
+   "cena": 1
+  },
+  {
+   "p": "o",
+   "ini": 8.118,
+   "fim": 8.198,
+   "cena": 1
+  },
+  {
+   "p": "WhatsApp",
+   "ini": 8.198,
+   "fim": 8.718,
+   "cena": 1
+  },
+  {
+   "p": "apitando",
+   "ini": 8.718,
+   "fim": 9.358,
+   "cena": 1
+  },
+  {
+   "p": "sem",
+   "ini": 9.358,
+   "fim": 9.658,
+   "cena": 1
+  },
+  {
+   "p": "parar",
+   "ini": 9.658,
+   "fim": 9.938,
+   "cena": 1
+  },
+  {
+   "p": "no",
+   "ini": 9.938,
+   "fim": 10.118,
+   "cena": 1
+  },
+  {
+   "p": "balcão.",
+   "ini": 10.118,
+   "fim": 10.658,
+   "cena": 1
+  },
+  {
+   "p": "A",
+   "ini": 11.602,
+   "fim": 11.676,
+   "cena": 2
+  },
+  {
+   "p": "inteligência",
+   "ini": 11.688,
+   "fim": 12.35,
+   "cena": 2
+  },
+  {
+   "p": "artificial",
+   "ini": 12.362,
+   "fim": 13.024,
+   "cena": 2
+  },
+  {
+   "p": "assume",
+   "ini": 13.048,
+   "fim": 13.391,
+   "cena": 2
+  },
+  {
+   "p": "a",
+   "ini": 13.404,
+   "fim": 13.44,
+   "cena": 2
+  },
+  {
+   "p": "conversa",
+   "ini": 13.453,
+   "fim": 13.967,
+   "cena": 2
+  },
+  {
+   "p": "no",
+   "ini": 13.979,
+   "fim": 14.065,
+   "cena": 2
+  },
+  {
+   "p": "chat",
+   "ini": 14.078,
+   "fim": 14.568,
+   "cena": 2
+  },
+  {
+   "p": "verifica",
+   "ini": 14.825,
+   "fim": 15.376,
+   "cena": 2
+  },
+  {
+   "p": "o",
+   "ini": 15.389,
+   "fim": 15.413,
+   "cena": 2
+  },
+  {
+   "p": "horário",
+   "ini": 15.426,
+   "fim": 15.793,
+   "cena": 2
+  },
+  {
+   "p": "livre",
+   "ini": 15.805,
+   "fim": 16.222,
+   "cena": 2
+  },
+  {
+   "p": "e",
+   "ini": 16.247,
+   "fim": 16.308,
+   "cena": 2
+  },
+  {
+   "p": "marca",
+   "ini": 16.32,
+   "fim": 16.7,
+   "cena": 2
+  },
+  {
+   "p": "tudo",
+   "ini": 16.774,
+   "fim": 17.043,
+   "cena": 2
+  },
+  {
+   "p": "na",
+   "ini": 17.055,
+   "fim": 17.19,
+   "cena": 2
+  },
+  {
+   "p": "hora",
+   "ini": 17.202,
+   "fim": 17.509,
+   "cena": 2
+  },
+  {
+   "p": "Meu",
+   "ini": 18.472,
+   "fim": 18.792,
+   "cena": 3
+  },
+  {
+   "p": "atendimento",
+   "ini": 18.792,
+   "fim": 19.512,
+   "cena": 3
+  },
+  {
+   "p": "flui",
+   "ini": 19.512,
+   "fim": 19.932,
+   "cena": 3
+  },
+  {
+   "p": "sem",
+   "ini": 19.932,
+   "fim": 20.292,
+   "cena": 3
+  },
+  {
+   "p": "interrupções",
+   "ini": 20.292,
+   "fim": 21.072,
+   "cena": 3
+  },
+  {
+   "p": "e",
+   "ini": 21.072,
+   "fim": 21.572,
+   "cena": 3
+  },
+  {
+   "p": "a",
+   "ini": 21.572,
+   "fim": 21.712,
+   "cena": 3
+  },
+  {
+   "p": "agenda",
+   "ini": 21.712,
+   "fim": 21.992,
+   "cena": 3
+  },
+  {
+   "p": "fica",
+   "ini": 21.992,
+   "fim": 22.472,
+   "cena": 3
+  },
+  {
+   "p": "cheia",
+   "ini": 22.472,
+   "fim": 22.932,
+   "cena": 3
+  },
+  {
+   "p": "de",
+   "ini": 22.932,
+   "fim": 23.132,
+   "cena": 3
+  },
+  {
+   "p": "forma",
+   "ini": 23.132,
+   "fim": 23.672,
+   "cena": 3
+  },
+  {
+   "p": "automática.",
+   "ini": 23.672,
+   "fim": 24.512,
+   "cena": 3
+  },
+  {
+   "p": "Chame",
+   "ini": 25.456,
+   "fim": 25.811,
+   "cena": 4
+  },
+  {
+   "p": "a",
+   "ini": 25.824,
+   "fim": 25.885,
+   "cena": 4
+  },
+  {
+   "p": "gente",
+   "ini": 25.897,
+   "fim": 26.228,
+   "cena": 4
+  },
+  {
+   "p": "no",
+   "ini": 26.24,
+   "fim": 26.338,
+   "cena": 4
+  },
+  {
+   "p": "direct",
+   "ini": 26.351,
+   "fim": 26.976,
+   "cena": 4
+  }
+ ]
+}

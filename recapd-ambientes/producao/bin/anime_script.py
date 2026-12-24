@@ -645,6 +645,17 @@ def _clean_lines(raw):
     return out
 
 
+def _n_letras(s):
+    """24/12: so contava a-z e acentos: japones e coreano davam 0 = "transcricao vazia". Outro alfabeto conta quando e a
+    maior parte do texto (>= 50%); transcricao de virgulas/ruido com meia duzia de letras continua barrada."""
+    s = s or ""
+    latinas = len(re.sub(r"[^a-zA-ZáéíóúãõçÁÉÍÓÚÃÕÇ]", "", s))
+    todas = sum(c.isalpha() for c in s)
+    cheias = sum(not c.isspace() for c in re.sub(r"\[\d+s?\]", "", s))
+    return todas if todas >= 0.5 * max(1, cheias) else latinas
+
+
+
 def rewrite(transcript, target_lines=40):
     """Reescreve a transcrição num roteiro PT-BR (lista de frases).
 
@@ -652,7 +663,7 @@ def rewrite(transcript, target_lines=40):
     Para vídeos longos (1h+), use target_lines >= 800 (cada frase ≈ ~4s de narração).
     Retorna [str]. Lista vazia se a IA não estiver disponível ou a transcrição for inválida.
     """
-    if len(re.sub(r'[^a-zA-ZáéíóúãõçÁÉÍÓÚÃÕÇ]', '', transcript)) < 50:
+    if _n_letras(transcript) < 50:
         logging.error("[script] transcrição parece vazia ou sem texto real (só ruído/símbolos). Abortando.")
         return []
 
@@ -767,7 +778,7 @@ def rewrite_curto_com_tempo(cues, target_lines, src_dur=None):
     if atual:
         blocos.append(f"[{t0:.0f}s] {' '.join(atual)}")
     transcricao = "\n".join(blocos)
-    if len(re.sub(r"[^a-zA-ZáéíóúãõçÁÉÍÓÚÃÕÇ]", "", transcricao)) < 50:
+    if _n_letras(transcricao) < 50:
         return [], []
     prompt = (
         f"Transcrição de um vídeo curto{f' de {src_dur:.0f} s' if src_dur else ''}, com o segundo em que cada trecho "
@@ -920,7 +931,7 @@ def rewrite_longo_com_tempo(cues, target_lines, src_dur=None):
                      "(LONGO_TETO_FRASES) pra caber na sessão")
     marcados = _cues_marcados(cues)
     texto_total = "\n".join(m for _t, m in marcados)
-    if len(re.sub(r"[^a-zA-ZáéíóúãõçÁÉÍÓÚÃÕÇ]", "", texto_total)) < 200:
+    if _n_letras(texto_total) < 200:
         return [], []
     chave_cache = "<SEGREDO_REMOVIDO>" + texto_total
     guardado = _cache_get(chave_cache, target_lines)

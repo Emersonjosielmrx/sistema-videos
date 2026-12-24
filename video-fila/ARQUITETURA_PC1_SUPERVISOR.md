@@ -659,3 +659,7 @@ Medido: 1.645 Shorts de parceiro PRONTOS; 377 presos em 17 canais travados pelo 
 - 24/12 09:4x (CHEFE): rampa_canais.py --subir inovaremanhwabr 1 (extra 1 -> 2): views 3.959 -> 6.040 em 23/12 e so 4-5 videos/dia agendados de 24 a 29/12. Desce sozinha no limite diario do YouTube. Volta: rampa_canais.json.bak_24dez_br.
 
 - 24/12 12:0x (CHEFE): instagram_poster.upload_video_publico: se litterbox, catbox e uguu falham, usa link publico temporario do Drive (bin/drive_link_temp.py; so o arquivo, retirado no fim do processo e conferido; pendentes em logs/drive_link_temp.json; `python drive_link_temp.py --limpar` fecha todos). IG_LINK_DRIVE=0 desliga. Volta: .bak_24dez_drive.
+
+- 24/12 12:3x (CHEFE): rampa_canais.segurar_viral: o contador do YouTube anda ~2x/dia e meio dia de views parecia 'video decolando'; agora compara o ultimo salto com a media dos 4 anteriores (_salto_normal). Alta real (2x) continua segurando. RAMPA_VIRAL_SALTO=0 desliga. Volta: .bak_24dez_salto.
+
+- 24/12 15:0x (CHEFE): anime_script.py (pc1 e pc2): _n_letras aceita transcricao em outro alfabeto (japones com 14 mil letras era barrado como 'vazia'); ruido so de virgulas segue barrado. No pc2 vale depois de religar o anime_worker_daemon. Volta: .bak_24dez_letras nos dois.

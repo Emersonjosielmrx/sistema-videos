@@ -13,7 +13,8 @@ from pathlib import Path
 sys.path.insert(0, r"D:\veo\beta")
 os.chdir(r"D:\veo\beta")
 BASE = Path(r"D:\hipercool-materiais\anime_ia_teste\solo")
-OUT = BASE / "cadeia"
+OUT = BASE / "cadeia2"
+ATE = int(sys.argv[1]) if len(sys.argv) > 1 else 7  # para depois desta cena, para revisar antes de gastar mais
 OUT.mkdir(exist_ok=True)
 LOGS = Path(r"D:\veo\beta\logs")
 FF = r"D:\hipercool-materiais\bin\ffmpeg.exe"
@@ -28,7 +29,8 @@ os.environ["VEO_EXIGIR_FOTO"] = "1"
 os.environ["MAQUINA_VEZ_DE"] = "veo"  # 24/12: sem isto o worker era barrado pela reserva feita pelo proprio gerar_video
 sys.path.append(r"D:\postador-de-videos\bin")
 
-ELE = "the young man (short messy black hair, blue hoodie with orange lining, blue jeans, white sneakers)"
+ELE = ("the young man already visible in the starting image (slim adult, short messy black hair, plain dark navy-blue hoodie "
+       "whose hood is the same dark navy blue, dark jeans)")
 REGRA = (" One single continuous take that continues directly from the starting image: same hall, same statue, same blue "
          "torches, same lighting and same 2D anime cel-shaded style, no cuts. He is alone in the hall and his eyes stay "
          "fixed on the statue the whole time; he is filmed only from behind or in side profile. The statue stays seated "
@@ -37,24 +39,35 @@ REGRA = (" One single continuous take that continues directly from the starting 
 
 # (movimento, fala) - cada cena termina num enquadramento de onde a seguinte pode partir
 CENAS = {
-    2: (f"The statue's dark eyes slowly light up white and stone dust falls from its face. The camera then glides back and "
-        f"down until {ELE} is seen from behind at the bottom center, small, looking up at the statue. He takes half a step "
-        "back and whispers: {fala} Audio: stone grinding, low drone, heartbeat.",
+    2: (f"Static camera. {ELE} stays at the bottom center, seen strictly from behind, never leaving the frame and never "
+        "turning around; his face is not visible. He keeps the same realistic proportions, muted dark colors and dim blue "
+        "lighting as in the starting image. The statue's dark eyes slowly light up white and stone dust falls. He flinches "
+        "and takes half a step back. He whispers: {fala} Audio: stone grinding, low drone, heartbeat.",
         "Os olhos dela... se mexeram!"),
-    3: (f"The statue's white eyes flare and a wall of orange fire sweeps across the floor on both sides of {ELE}. Seen from "
-        "behind, he drops into a low crouch, unharmed, one hand on the floor, head raised toward the statue. He shouts: "
-        "{fala} Audio: energy blast, roaring fire, rumbling stone.",
+    3: (f"Static camera. The statue's white eyes flare and orange fire sweeps across the floor on both sides of {ELE}. Seen "
+        "strictly from behind, never turning around, he drops into a low crouch, unharmed, head raised toward the statue. "
+        "Same realistic proportions and muted dark colors. He shouts: {fala} "
+        "Audio: energy blast, roaring fire, rumbling stone.",
         "Não! Ela vai atacar!"),
-    4: (f"The fire dies down to embers. The camera slowly arcs around {ELE} until he is seen in side profile, still "
-        "crouching, looking up at the statue in the background. His expression changes from fear to understanding. He "
-        "says: {fala} Audio: crackling embers, heartbeat, deep echo.",
+    4: (f"Static camera. {ELE} stays at the bottom center, always in frame, seen from behind, never turning toward the "
+        "viewer. Same realistic proportions, muted dark colors and dim blue lighting as in the starting image. The last "
+        "embers fade. He breathes heavily, then slowly straightens his shoulders as he understands something, still looking "
+        "up at the statue. He says: {fala} Audio: crackling embers, heartbeat, deep echo.",
         "Eu entendi. São regras. Eu tenho que obedecer."),
-    5: (f"{ELE[0].upper() + ELE[1:]} stays still in side profile while the camera rises past him toward the statue's face. "
-        "The stone cracks and its closed mouth stretches into a terrifying huge grin full of teeth, eyes glowing. The "
-        "statue is silent. He whispers: {fala} Audio: stone cracking, rising horror strings.",
+    5: (f"Static camera. {ELE} stays at the bottom center, always in frame, seen strictly from behind, never turning toward "
+        "the viewer. Same realistic proportions, muted dark colors and dim blue lighting as in the starting image. He slowly "
+        "goes down on one knee before the statue and bows his head in respect, and stays kneeling until the end. The white "
+        "glow of the statue's eyes dims. He says: {fala} Audio: cloth rustling, slow heartbeat, deep echo.",
+        "Primeira regra: adorar o deus. Abaixe a cabeça."),
+    6: (f"Static camera. {ELE} stays at the bottom center, always in frame, kneeling, seen strictly from behind, never "
+        "turning toward the viewer. Same realistic proportions and muted dark colors. He lifts his head toward the statue "
+        "and freezes. The statue's stone face cracks and its closed mouth slowly stretches into a terrifying huge grin full "
+        "of teeth, eyes glowing white again. The statue is silent. He whispers: {fala} "
+        "Audio: stone cracking, rising horror strings.",
         "Ela está... sorrindo."),
-    6: (f"The camera glides back and down from the grinning statue until {ELE} is seen from behind at the bottom center. He "
-        "slowly stands up, clenches his fists and faces the statue. He says: {fala} "
+    7: (f"Static camera. {ELE} stays at the bottom center, always in frame, seen strictly from behind, never turning toward "
+        "the viewer. Same realistic proportions and muted dark colors. He rises from his knee to his feet, clenches both "
+        "fists and raises his head to face the grinning statue, whose eyes glow brighter. He says: {fala} "
         "Audio: deep rumble, epic drums, one dramatic final hit.",
         "Eu não vou morrer aqui. Eu vou ficar mais forte!"),
 }
@@ -88,7 +101,7 @@ def preparar_maquina():
     import maquina_remota
     for nome, maqs in etapas:
         # maquina reservada por qualquer um (inclusive o Veo da producao) fica de fora: a producao passa na frente
-        etapa = (nome, [m for m in maqs if m != "pc1" and not maquina_remota.reservado(m)][:1])
+        etapa = (nome, [m for m in maqs if m == "x200ma" and not maquina_remota.reservado(m)][:1])  # 24/12: no hp a foto nao anexa
         s = cron.escolher_sessao(etapa) if etapa[1] else None
         if s:
             cron._aplicar_etapa(etapa)
@@ -125,7 +138,7 @@ def gerar_cena(n, quadro):
         return final
     molde, fala = CENAS[n]
     prompt = molde.replace("{fala}", fala) + REGRA
-    reserva, prontos, falhas, ocupadas = None, 0, 0, 0
+    reserva, prontos, falhas, ocupadas, sem_foto = None, 0, 0, 0, 0
     while prontos < TENTATIVAS and falhas < FALHAS_MAX and time.time() < LIMITE:
         sessao, maqs = preparar_maquina()
         if not sessao:
@@ -149,6 +162,10 @@ def gerar_cena(n, quadro):
             continue
         falhas += 1
         log(f"  sem video (retorno {r!r})")
+        sem_foto += "VEO_EXIGIR_FOTO=1" in txt
+        if sem_foto >= 2:
+            log("PAROU: a foto nao anexou em 2 rodadas")
+            return None
         ocupadas = ocupadas + 1 if r == "MAQUINA_OCUPADA" else 0
         if ocupadas >= 3:  # cada recusa tira a conta do rodizio da producao por 15 min: nao insistir
             log("PAROU: 3 recusas seguidas de maquina ocupada")
@@ -178,14 +195,19 @@ def ultimo_quadro(arq, n):
 def main():
     c1 = OUT / "cena_1.mp4"
     if not c1.exists():
-        shutil.copy2(BASE / "cena_1.mp4", c1)
+        # corta aos 3,6 s: depois disso o rapaz sai do quadro e o Veo inventa outro
+        run(FF, "-y", "-v", "error", "-i", BASE / "cena_1.mp4", "-t", "3.6", "-c:v", "libx264", "-crf", "14",
+            "-c:a", "aac", "-b:a", "192k", c1)
     cenas = [c1]
-    for n in sorted(CENAS):
+    for n in [x for x in sorted(CENAS) if x <= ATE]:
         c = gerar_cena(n, ultimo_quadro(cenas[-1], n - 1))
         if not c:
             log(f"PAROU na cena {n}")
             sys.exit(1)
         cenas.append(c)
+    if ATE < max(CENAS):
+        log(f"PAUSA_REVISAO depois da cena {ATE}")
+        return
     ent, fil = [], ""
     for n, c in enumerate(cenas):
         ent += ["-i", c]
