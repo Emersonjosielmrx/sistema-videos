@@ -168,6 +168,18 @@ def upload_video_publico(video_path):
                 print(f"  {name} falhou{' (link não é vídeo)' if url else ''}, tentando proximo...")
             except Exception as e:
                 print(f"  {name} erro: {e}, tentando proximo...")
+        if volta == 1 and str(video_path).lower().endswith(".mp4") and os.environ.get("IG_LINK_DRIVE", "1") != "0":
+            # 24/12: os 3 sites fora ao mesmo tempo = 4 contas da API sem postar. Link temporario do Drive, so deste
+            # arquivo, retirado no fim do processo (drive_link_temp.py). IG_LINK_DRIVE=0 desliga.
+            try:
+                import drive_link_temp
+                url = drive_link_temp.subir(video_path)
+                if _e_video(url) and _link_inteiro(url, os.path.getsize(video_path)):
+                    print("  link temporario pelo Drive")
+                    return url
+                print("  drive falhou (link nao entrega o video)")
+            except Exception as e:  # noqa: BLE001
+                print(f"  drive erro: {type(e).__name__}: {str(e)[:120]}")
         if volta == 1:
             time.sleep(20)
     return None

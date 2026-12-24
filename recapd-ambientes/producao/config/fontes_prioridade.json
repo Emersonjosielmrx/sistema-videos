@@ -2,18 +2,6 @@
  "_leia": "09/11 dona: 'prioridade aos vídeos que dão mais visualizações, independente do canal' + autorização dos canais novos (8 escolhidos pela dona 09/11 21h30 (lista colada), pesquisa de 09/11, conferida na página). O alimentador (cliente.py alimentar) pega DESTA lista primeiro, do mais visto pro menos, 1 por vez; vídeo já feito/enviado é pulado; lista vazia = só o canal normal. FONTES_PRIORIDADE=0 desliga. tipo: anime | manhwa.",
  "videos": [
   {
-   "id": "Lf6CUgnASV8",
-   "canal": "Stiles Manhwa",
-   "views": 157271,
-   "min": 118,
-   "titulo": "He Was Betrayed by His Girlfriend... But Now He Can Summon Undead Infinitely! - Manhwa Recap",
-   "tipo": "manhwa",
-   "canal_destino": "novo_ia_agora_h3n",
-   "tema": "ex_arrependida",
-   "garimpado": "2026-12-24",
-   "parecido": true
-  },
-  {
    "id": "eO8D0v-bqQ4",
    "canal": "Manhwa Fresh",
    "views": 672417,
@@ -463,6 +451,18 @@
    "canal_destino": "novo_codigo_inteligente_n7j",
    "tema": "loot_box_sistema",
    "garimpado": "2026-11-18",
+   "parecido": true
+  },
+  {
+   "id": "Lf6CUgnASV8",
+   "canal": "Stiles Manhwa",
+   "views": 157271,
+   "min": 118,
+   "titulo": "He Was Betrayed by His Girlfriend... But Now He Can Summon Undead Infinitely! - Manhwa Recap",
+   "tipo": "manhwa",
+   "canal_destino": "novo_ia_agora_h3n",
+   "tema": "ex_arrependida",
+   "garimpado": "2026-12-24",
    "parecido": true
   },
   {

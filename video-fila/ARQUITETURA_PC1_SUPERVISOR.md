@@ -655,3 +655,7 @@ Medido: 1.645 Shorts de parceiro PRONTOS; 377 presos em 17 canais travados pelo 
 - 24/12 04:3x (CHEFE): anime_worker_client.py: HTTP 408 do pc2 (ainda trabalhando) nao conta mais como falha; espera ate ANIME_ESPERA_MAX_H=9 h. Vale para anime_auto aberto depois. Volta: .bak_24dez_408.
 
 - 24/12 07:3x (CHEFE): postar_tiktok_auto.py: nas contas que usam o proxy, video com mais de 30 MB vai para o fim da fila (economia de banda Webshare; TIKTOK_PESADO_MB=0 desliga). Volta: .bak_24dez_pesado.
+
+- 24/12 09:4x (CHEFE): rampa_canais.py --subir inovaremanhwabr 1 (extra 1 -> 2): views 3.959 -> 6.040 em 23/12 e so 4-5 videos/dia agendados de 24 a 29/12. Desce sozinha no limite diario do YouTube. Volta: rampa_canais.json.bak_24dez_br.
+
+- 24/12 12:0x (CHEFE): instagram_poster.upload_video_publico: se litterbox, catbox e uguu falham, usa link publico temporario do Drive (bin/drive_link_temp.py; so o arquivo, retirado no fim do processo e conferido; pendentes em logs/drive_link_temp.json; `python drive_link_temp.py --limpar` fecha todos). IG_LINK_DRIVE=0 desliga. Volta: .bak_24dez_drive.
