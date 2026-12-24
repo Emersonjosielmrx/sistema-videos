@@ -1868,3 +1868,13 @@ ecap longo: 25 de 25 GPUs sem conta (sem conta livre/verificada); contas verific
 - Causa prov�vel: Varia��o normal de postagem dos canais parceiros combinada com o bloqueio preventivo de IP do YouTube (tratado pela pausa autom�tica).
 - CONSERTO PROPOSTO: Nenhum (Modo S� Aviso).
 - Estado: NADA A FAZER
+## 20261223_2035 — parceiro-render: anime_auto.py em execução com ciclos normais de discover de shorts e pausa controlada por IP
+- Motivo / O que achei (workspace/anime/_parceiro_20261223.log): O log mostra que o parceiro-render concluiu shorts com sucesso (DnksNC9EVq8 às 19:39) e seguiu fazendo os ciclos normais de discover verificando canais (explicaaii1, etc.), registrando pausas/avisos quando não há novos candidatos.
+- Causa provável: Comportamento normal de varredura e espera por novos vídeos/shorts dos canais configurados, sem travamento real do processo (processos ativos e atualizados).
+- CONSERTO PROPOSTO: Nenhum necessário (Modo Só Aviso).
+- Estado: NADA A FAZER
+## 20261223_2215 � Recap longo sem GPUs verificadas e worker PC2 inativo/desconectado
+- Motivo / O que achei (trecho de log): anime_health_monitor.log relata "recap longo: 25 de 25 GPUs sem conta (sem conta livre/verificada); contas verificadas: 0 de 90" e aviso "worker PC2 NAO responde em 100.125.7.77:8772". parceiro_postar.log relata postagens operando com canais em cooldown ou rajada, e aviso transiente de proxy webshare.
+- Causa prov�vel: Limite de cota di�ria / controle de contas verificadas no YouTube, e PC2 desligado ou com servi�o/daemon inativo na rede Tailscale.
+- CONSERTO PROPOSTO: Nenhum necess�rio no c�digo; aguardar renova��o de cota de contas verificadas e verificar se o PC2 est� ligado com o worker ativo na Tailscale.
+- Estado: NADA A FAZER

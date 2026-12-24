@@ -953,3 +953,16 @@ efazer_caps.log mostra histórico recente de processamento de capítulos. Nenhum
 - Como desfazer: N/A.
 - CONSERTO PROPOSTO: nenhum
 - Estado: NADA A FAZER
+## 20261223_2155 — Ronda de rotina e verificação da fila automática (Modo Só Aviso)
+- Motivo: Ronda de rotina do vigia para verificar se a fila está andando de verdade, checar travamentos e relatar o estado da produção.
+- O que achei (com trecho de log): O arquivo  registra ciclos contínuos e regulares a cada 20 minutos (último às 21:46:24 com verificação de janela de disco e shorts). Os processos e ciclos rodam normalmente conforme o esperado.
+- O que fiz: Nenhum código alterado (Modo Só Aviso). Apenas verificação dos logs e registro no diário.
+- CONSERTO PROPOSTO: Nenhum.
+- Estado: NADA A FAZER
+## 20261223_2155 — Ronda de rotina e verificação da fila automática (Modo Só Aviso)
+- Motivo: Ronda de rotina do vigia para verificar se a fila está andando de verdade, checar travamentos e relatar o estado da produção.
+- O que achei (com trecho de log): O arquivo  registra ciclos contínuos e regulares a cada 20 minutos (último às 21:46:24 com verificação de janela de disco e shorts). Os processos e ciclos rodam normalmente conforme o esperado.
+- O que fiz: Nenhum código alterado (Modo Só Aviso). Apenas verificação dos logs e registro no diário.
+- CONSERTO PROPOSTO: Nenhum.
+- Estado: NADA A FAZER
+
