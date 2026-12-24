@@ -379,9 +379,9 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-29T22:09:34",
     "ultimo_sinal": {
-     "em": "2026-12-06T03:24:27",
-     "tipo": "saude_morto",
-     "maquina": "sti"
+     "em": "2026-12-24T02:18:02",
+     "tipo": "sessao_expirada",
+     "maquina": "?"
     },
     "historico": [
      {
@@ -404,7 +404,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-29T22:09:34",
     "ultimo_sinal": {
-     "em": "2026-12-23T04:52:28",
+     "em": "2026-12-24T02:18:02",
      "tipo": "sessao_expirada",
      "maquina": "?"
     },
@@ -4647,9 +4647,9 @@
    "desde": "2026-10-29T22:09:34",
    "ultimo_degrau": "2026-10-29T22:09:34",
    "ultimo_sinal": {
-    "em": "2026-12-23T17:17:51",
+    "em": "2026-12-24T02:18:02",
     "tipo": "sessao_expirada",
-    "conta": "maiteanajessicajesus"
+    "conta": "emersongenc"
    },
    "historico": [
     {

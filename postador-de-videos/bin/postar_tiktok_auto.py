@@ -365,6 +365,47 @@ def filas(cfg, posted):
     return {c: out[c] for c in sorted(out, key=lambda c: -fortes.get(c, 0)) if out[c][2]}
 
 
+RECUSAS = Path(__file__).resolve().parent.parent / "logs" / "tiktok_relogin_recusado.json"
+_TRAVA_REC = __import__("threading").Lock()
+
+
+def _recusas():
+    try:
+        return json.loads(RECUSAS.read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001  (sem arquivo ou ilegivel = ninguem recusado, como antes)
+        return {}
+
+
+def relogin_recusado(conta):
+    """24/12 chefe: recusa do TikTok no relogin pelo Google (34 casos nos logs, insistir no mesmo dia so deu certo em 2;
+    1 conta tentou 103x em 22/11). Recusado ha menos de TIKTOK_RELOGIN_H (24) horas = hora da recusa; senao None.
+    So impede o RELOGIN: conta logada em outra maquina posta igual. Apagar a conta do json libera na hora."""
+    lim = float(os.environ.get("TIKTOK_RELOGIN_H", "24"))
+    rec = {}
+    for c, x in _recusas().items():
+        try:
+            if (datetime.now() - datetime.fromisoformat(x["quando"])).total_seconds() / 3600 < lim:
+                rec[c] = x["quando"][:16].replace("T", " ")
+        except Exception:  # noqa: BLE001
+            continue
+    if conta in rec:
+        return rec[conta]
+    # regra da dona (27/11): recusa em 2+ contas no mesmo dia = para tudo; nenhuma outra conta tenta relogar
+    return f"em {len(rec)} contas ({', '.join(sorted(rec))})" if len(rec) >= 2 else None
+
+
+def anotar_recusa(conta, motivo):
+    try:
+        with _TRAVA_REC:
+            d = _recusas()
+            d[conta] = {"quando": datetime.now().isoformat(timespec="seconds"), "motivo": str(motivo)[:120]}
+            tmp = RECUSAS.with_suffix(".tmp")
+            tmp.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
+            os.replace(tmp, RECUSAS)
+    except Exception as e:  # noqa: BLE001
+        log(f"  recusa de {conta} nao anotada: {str(e)[:100]}")
+
+
 def avisar_paradas(rede, postados, paradas, log_fn):
     """Impedimento so avisa (dono 18/10: nenhuma conta para sem o dono saber): contas que nao postaram hoje e por que."""
     if not paradas:
@@ -613,7 +654,13 @@ def main():
                                     "not_logged_in" in str(msg)
                                     or re.search(r"Entrar no TikTok|Log in to TikTok|tiktok\.com/login", str(msg))):
                                 import tiktok_relogar
-                                res = tiktok_relogar.relogar(porta_post, tiktok_relogar.email_da_conta(conta, r), log)
+                                rec = relogin_recusado(conta)
+                                if rec:  # 24/12: nao insiste; se outra maquina ja tiver a conta logada, ainda posta por la
+                                    res = f"recusado {rec}, sem insistir por 24 h"
+                                else:
+                                    res = tiktok_relogar.relogar(porta_post, tiktok_relogar.email_da_conta(conta, r), log)
+                                    if "o TikTok não confirmou a conta" in str(res) or str(res) == "captcha":
+                                        anotar_recusa(conta, res)
                                 log(f"  {conta}: estava deslogado — relogar pelo Google: {res}")
                                 if res == "ok":
                                     ok, msg = post_via_cdp(arquivo, porta_post, legenda_tt)

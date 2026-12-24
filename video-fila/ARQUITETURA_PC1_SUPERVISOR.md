@@ -645,3 +645,9 @@ Medido: 1.645 Shorts de parceiro PRONTOS; 377 presos em 17 canais travados pelo 
 - 23/12 CHEFE: anime_worker_daemon.py limite do render 14400 -> 22500 s (= as 3 esperas do pc1). pc1 e pc2, bak .bak_23dez_6h. Vale quando a tarefa ReligaDaemon23dez religar o daemon do pc2 livre.
 
 - 23/12 17:29 (CHEFE): anime_worker_daemon do pc2 religado com o limite de render 22500 s em vigor; tarefa ReligaDaemon23dez apagada. HTTP 408 a cada 2 h no /run-anime e normal: o pc1 repete e se junta ao mesmo trabalho.
+
+- 24/12 00:28 (CHEFE): reuso_plataformas.json: tiktok/inovaremanhwaverse2 com "pausada" (login recusado 4x em 5 min em 4 maquinas). Volta: apagar o campo depois do login da dona (.bak_24dez_verse2).
+
+- 24/12 (CHEFE): postar_tiktok_auto.py: login recusado pelo TikTok ("nao confirmou a conta" ou captcha) = sem novo relogin por 24 h (logs/tiktok_relogin_recusado.json; TIKTOK_RELOGIN_H muda; apagar a conta do json libera). Conta logada em outra maquina posta igual. Volta: .bak_24dez_recusa.
+
+- 24/12 03:3x (CHEFE): postar_tiktok_auto.py: com 2+ contas recusadas em 24 h, nenhuma conta tenta relogar no TikTok (regra da dona 27/11). Contas logadas postam normal. Volta: .bak_24dez_recusa2.
