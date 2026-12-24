@@ -1889,3 +1889,13 @@ ecap longo: 25 de 25 GPUs sem conta (sem conta livre/verificada); contas verific
 - Causa prov�vel: Esgotamento tempor�rio de cota/contas verificadas nas plataformas de gera��o e PC2 desligado ou com servi�o/daemon inativo na rede Tailscale.
 - CONSERTO PROPOSTO: Nenhum necess�rio no c�digo (Modo S� Aviso); aguardar renova��o de cota das contas e verificar se o PC2 est� ligado e o daemon ativo.
 - Estado: NADA A FAZER
+## 20261224_1715 — Recap longo com 25 de 25 GPUs sem conta verificada e worker PC2 inativo
+- Motivo / O que achei (anime_health_monitor.log): Relata "recap longo: 25 de 25 GPUs sem conta (sem conta livre/verificada); contas verificadas: 0 de 90" e aviso "worker PC2 NAO responde em [('100.125.7.77', 8772), ('192.168.18.7', 8771)]". Postagens do parceiro e rotinas de Short operando com ciclos normais de verificação.
+- Causa provável: Limite de cota diária / controle de contas verificadas e PC2 desligado ou daemon inativo na rede Tailscale.
+- CONSERTO PROPOSTO: Nenhum necessário no código (Modo Só Aviso); aguardar renovação de cota das contas e verificar se o PC2 está ligado e o daemon ativo.
+- Estado: NADA A FAZER
+## 20261224_1955 — Recap longo normalizado com PC2 online e espaco em disco estavel
+- Motivo / O que achei (anime_health_monitor.log): Relata worker online em 100.125.7.77:8772 ("Vídeos de anime voltaram ao normal: o segundo computador (PC2) voltou a responder") e operacao normal das rotinas do parceiro e shorts.
+- Causa provável: Retorno da comunicacao com o PC2 via Tailscale e normalizacao dos ciclos de processamento de anime.
+- CONSERTO PROPOSTO: Nenhum necessário (Modo Só Aviso); manter o monitoramento de rede e espaço em disco.
+- Estado: NADA A FAZER

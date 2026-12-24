@@ -1,0 +1,22 @@
+{
+ "conta": "inovarecrm",
+ "marca": "Inovare CRM",
+ "capa": "Como a inteligência artificial ajuda a direcionar os chamados?",
+ "origem": "roteiro do vídeo de produto",
+ "slides": [
+  {
+   "titulo": "O problema",
+   "texto": "Eu perdia muito tempo classificando chamados manuais enquanto o cliente esperava uma resposta urgente na fila."
+  },
+  {
+   "titulo": "Como funciona",
+   "texto": "O CRM Chatwoot IA analisa a mensagem inicial e abre o ticket direcionando para o setor certo automaticamente."
+  },
+  {
+   "titulo": "O resultado",
+   "texto": "Hoje a triagem é imediata e cada chamado chega direto para o atendente capacitado resolver."
+  }
+ ],
+ "legenda": "Organize o atendimento da sua empresa com inteligência artificial e tickets integrados.\n\nSaiba mais no link no perfil.\n\n👉 Chame no direct • link no perfil",
+ "gerado_em": "2026-12-24T17:03:54"
+}

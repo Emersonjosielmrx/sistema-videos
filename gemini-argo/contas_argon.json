@@ -105,14 +105,14 @@
    "email": "inovaremanhwaversethai@gmail.com",
    "apelido": "inovaremanhwaversethai",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-24T16:00",
+   "ultimo_uso": "2026-12-24T19:53",
    "erros_seguidos": 0,
-   "volta_exata": true,
+   "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 2034,
-    "erros": 642,
-    "seg_total": 87096.8
+    "ok": 2069,
+    "erros": 648,
+    "seg_total": 94643.8
    },
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "voltou_em": "2026-12-13T07:46",

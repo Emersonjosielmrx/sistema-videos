@@ -12347,5 +12347,76 @@
    "animenoturno": 1.0,
    "codigobilhao3d": 1.0
   }
+ },
+ "veo:robos_desastrad_20261224_155842": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fatochocante": 7.0,
+   "fiodameada": 5.0,
+   "cenareact": 4.0,
+   "historiasemframes": 3.0,
+   "animenoturno": 2.0,
+   "codigobilhao3d": 2.0
+  }
+ },
+ "veo:cerebro_digital_20261224_153826": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fatochocante": 8.0,
+   "fiodameada": 6.0,
+   "cenareact": 4.0,
+   "historiasemframes": 3.0,
+   "animenoturno": 2.0,
+   "codigobilhao3d": 2.0
+  }
+ },
+ "veo:cerebro_digital_20261224_151447": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fatochocante": 8.0,
+   "fiodameada": 6.0,
+   "cenareact": 4.0,
+   "historiasemframes": 3.0,
+   "animenoturno": 2.0,
+   "codigobilhao3d": 2.0
+  }
+ },
+ "veo:stand-up_ia_20261224_165714": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fiodameada": 4.0,
+   "fatochocante": 3.0,
+   "cenareact": 2.0,
+   "historiasemframes": 1.0,
+   "animenoturno": 0.0,
+   "inovaremanhwabr": 0.0
+  }
+ },
+ "veo:cerebro_digital_20261224_162849": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fatochocante": 5.0,
+   "fiodameada": 4.0,
+   "cenareact": 2.0,
+   "historiasemframes": 1.0,
+   "animenoturno": 0.0,
+   "inovaremanhwabr": 0.0
+  }
+ },
+ "veo:dicas_fitness_20261224_175620": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fatochocante": 4.0,
+   "fiodameada": 2.0,
+   "historiasemframes": 2.0
+  }
+ },
+ "veo:ilusoes_de_otic_20261224_172855": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fatochocante": 7.0,
+   "fiodameada": 4.0,
+   "cenareact": 3.0
+  }
  }
 }

@@ -1,29 +1,27 @@
-# Vigilância 24 h — 2026-12-24T15:51:07
+# Vigilância 24 h — 2026-12-24T19:51:12
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (26)
+## Alarmes desta volta (24)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa GloboSolar_Reel terminou com erro 267014
-- instagram: 7 posts até 15:50, normal ~16
 - facebook: mesmo erro 10x em 6 h
 - facebook: mesmo erro 9x em 6 h
 - facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 486 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 401 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 484 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 359 h (limite 30 h)
+- Carrossel Advance Solar: sem sucesso há 490 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 405 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 488 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 363 h (limite 30 h)
 - Longos no YouTube: sem sucesso há 9999 h (limite 36 h)
-- TikTok: sem sucesso há 8 h (limite 8 h)
+- TikTok: sem sucesso há 12 h (limite 8 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - celulares: 5 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: AnimeShortV2UmaVez (0x41306, 24 09:04)
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 24 06:10)
 - [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 24 06:20)
-- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 24 13:20)
-- [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): ReligaDaemon24dez
-- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 235 h (limite 30 h)
+- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 24 17:20)
+- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 239 h (limite 30 h)
 - [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 - [ronda] hp: !! servicos falhos: systemd-coredump@4-1306338-0.service
 - [ronda] sti: [sti] !! FORA
@@ -154,7 +152,6 @@
 - [consertar] facebook: mesmo erro 6x em 6 h (-)
 
 ## Últimos fechados
-- [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: Resgate23dez — - / -
 - [falso] facebook: mesmo erro 6x em 6 h — - / -
 - [falso] [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: ReligaDaemon23dez — - / -
 - [falso] [ronda] TAREFAS COM ERRO: AnimeShortTesteUmaVez (0x1, 23 21:01) — - / -
@@ -169,6 +166,7 @@
 - [falso] facebook: mesmo erro 6x em 6 h — - / -
 - [falso] [ronda] hp: !! servicos falhos: systemd-coredump@4-1306338-0.service — - / -
 - [falso] [ronda] TAREFAS COM ERRO: AnimeSoloTesteUmaVez (0x1, 24 09:52) — - / -
+- [falso] [ronda] hp: !! servicos falhos: systemd-coredump@4-1306338-0.service — - / -
 
 ## Placar dos consertadores
 - **gemini-4-argon**: 161 casos, nota 2% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/28 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/3 (voltou 0), sem-sucesso-longos: 0/3 (voltou 0), sem-sucesso-msenergy: 0/3 (voltou 0), postagem-celulares: 0/17 (voltou 0), ronda-tarefa: 0/56 (voltou 0), ronda-producao-de-video: 0/6 (voltou 0), sem-sucesso-cortes: 0/3 (voltou 0), ronda-asusx: 0/7 (voltou 0), ronda-maquinas: 0/2 (voltou 0), ronda-sti: 0/3 (voltou 0), ronda-estado: 0/1 (voltou 0), postagem-facebook: 0/8 (voltou 0), sem-sucesso-claude-code-video: 0/2 (voltou 0), saude-solar: 0/7 (voltou 0)

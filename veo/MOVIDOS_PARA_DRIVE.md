@@ -5017,3 +5017,42 @@ Não mexido: `assets\overlays\elemental`, `mascote_mov`, `memes_img`, `_download
   - transformacao_20261201_232638_intro.mp4
   - transformacao_20261201_232638_prop.mp4
   - transformacao_20261201_232638_punch.mp4
+
+## 2026-12-24 17:10 — 161 MB movidos
+
+- **D:\veo\beta\pos_producao\tmp\_montar_final** -> `manhwa-drive:veo_backups/render_tmp` (161 MB) — 35 arquivos:
+  - alienigenas_20261202_215701_final.mp4
+  - alienigenas_20261202_215701_imp.mp4
+  - alienigenas_20261202_215701_intro.mp4
+  - alienigenas_20261202_215701_prop.mp4
+  - alienigenas_20261202_215701_punch.mp4
+  - dicas_financeir_20261202_165153_final.mp4
+  - dicas_financeir_20261202_165153_imp.mp4
+  - dicas_financeir_20261202_165153_intro.mp4
+  - dicas_financeir_20261202_165153_prop.mp4
+  - dicas_financeir_20261202_165153_punch.mp4
+  - dicas_fitness_20261202_185215_final.mp4
+  - dicas_fitness_20261202_185215_imp.mp4
+  - dicas_fitness_20261202_185215_intro.mp4
+  - dicas_fitness_20261202_185215_prop.mp4
+  - dicas_fitness_20261202_185215_punch.mp4
+  - fofos_e_absurdo_20261202_182000_final.mp4
+  - fofos_e_absurdo_20261202_182000_imp.mp4
+  - fofos_e_absurdo_20261202_182000_intro.mp4
+  - fofos_e_absurdo_20261202_182000_prop.mp4
+  - fofos_e_absurdo_20261202_182000_punch.mp4
+  - recenas_ia_20261202_212604_final.mp4
+  - recenas_ia_20261202_212604_imp.mp4
+  - recenas_ia_20261202_212604_intro.mp4
+  - recenas_ia_20261202_212604_prop.mp4
+  - recenas_ia_20261202_212604_punch.mp4
+  - robos_desastrad_20261202_233723_final.mp4
+  - robos_desastrad_20261202_233723_imp.mp4
+  - robos_desastrad_20261202_233723_intro.mp4
+  - robos_desastrad_20261202_233723_prop.mp4
+  - robos_desastrad_20261202_233723_punch.mp4
+  - stand-up_ia_20261203_062009_final.mp4
+  - stand-up_ia_20261203_062009_imp.mp4
+  - stand-up_ia_20261203_062009_intro.mp4
+  - stand-up_ia_20261203_062009_prop.mp4
+  - stand-up_ia_20261203_062009_punch.mp4
