@@ -4,16 +4,16 @@
    "email": "emersonjosiel2029@gmail.com",
    "apelido": "emersonjosiel2029",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-18T19:21",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-25T09:16",
+   "erros_seguidos": 1,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 5292,
-    "erros": 587,
+    "erros": 588,
     "seg_total": 167557.5
    },
-   "ultimo_erro": "passou de 580s (a VPS já desistiu)",
+   "ultimo_erro": "HTTPSConnectionPool(host='gemini.google.com', port=443): Max retries exceeded with url: /app (Caused by SSLError(SSLEOFE",
    "voltou_em": "2026-12-12T19:26",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "confirmar_volta": true,
@@ -225,17 +225,17 @@
    "email": "inovaremultiatendimento@gmail.com",
    "apelido": "inovaremultiatendimento",
    "bloqueada": false,
-   "ultimo_uso": "2026-11-30T14:02",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-12-25T09:49",
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 594,
-    "erros": 328,
-    "seg_total": 26163.3
+    "ok": 601,
+    "erros": 331,
+    "seg_total": 27862.7
    },
    "volta_exata": false,
    "voltou_em": "2026-11-28T21:06",
-   "ultimo_erro": "HTTPSConnectionPool(host='gemini.google.com', port=443): Max retries exceeded with url: /_/BardChatUi/data/assistant.lam",
+   "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
@@ -285,13 +285,13 @@
    "email": "murilodoctor192@gmail.com",
    "apelido": "murilodoctor192",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-23T04:19",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-25T10:47",
+   "erros_seguidos": 1,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "volta_exata": false,
    "stats": {
     "ok": 17,
-    "erros": 61,
+    "erros": 62,
     "seg_total": 508.1
    },
    "ultimo_erro": "murilodoctor192: ressincronização pelo cofre falhou (conta deslogada?)",
@@ -441,19 +441,20 @@
    "email": "empressinovare@gmail.com",
    "apelido": "empressinovare",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-25T08:02",
+   "ultimo_uso": "2026-12-25T08:25",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "volta_exata": false,
    "stats": {
-    "ok": 234,
-    "erros": 167,
-    "seg_total": 10104.9
+    "ok": 235,
+    "erros": 170,
+    "seg_total": 10680.0
    },
-   "ultimo_erro": "passou de 580s (a VPS já desistiu)",
+   "ultimo_erro": "HTTPSConnectionPool(host='gemini.google.com', port=443): Max retries exceeded with url: /_/BardChatUi/data/assistant.lam",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "voltou_em": "2026-12-04T02:55",
-   "confirmar_volta": true
+   "confirmar_volta": true,
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "fabiovideoseducativos@gmail.com",
@@ -539,20 +540,19 @@
    "email": "emersonjosiel2031@gmail.com",
    "apelido": "emersonjosiel2031",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-25T04:45",
+   "ultimo_uso": "2026-12-25T11:48",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 452,
-    "erros": 164,
-    "seg_total": 32325.6
+    "ok": 460,
+    "erros": 165,
+    "seg_total": 33527.9
    },
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "volta_exata": false,
    "voltou_em": "2026-12-14T03:14",
-   "confirmar_volta": true,
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "confirmar_volta": true
   },
   {
    "email": "entrevistacomia@gmail.com",

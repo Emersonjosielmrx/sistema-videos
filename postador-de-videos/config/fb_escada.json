@@ -228,8 +228,8 @@
   ]
  },
  "inventoreact": {
-  "degrau": 3,
-  "mudou_em": "2026-12-04T08:30:49",
+  "degrau": 4,
+  "mudou_em": "2026-12-25T08:31:18",
   "historico": [
    {
     "quando": "2026-11-27T08:30:56",
@@ -243,6 +243,11 @@
    },
    {
     "quando": "2026-12-04T08:30:49",
+    "delta": 1,
+    "motivo": "encheu o teto, sem bloqueio"
+   },
+   {
+    "quando": "2026-12-25T08:31:18",
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
@@ -299,8 +304,7 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ],
-  "viral_desde": "2026-12-24T17:33:11"
+  ]
  },
  "cartucho_react": {
   "degrau": 5,
@@ -527,8 +531,8 @@
   ]
  },
  "jornal_ia": {
-  "degrau": 3,
-  "mudou_em": "2026-12-17T08:30:59",
+  "degrau": 4,
+  "mudou_em": "2026-12-25T08:31:19",
   "historico": [
    {
     "quando": "2026-12-05T08:31:36",
@@ -544,12 +548,17 @@
     "quando": "2026-12-17T08:30:59",
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
+   },
+   {
+    "quando": "2026-12-25T08:31:19",
+    "delta": 1,
+    "motivo": "encheu o teto, sem bloqueio"
    }
   ]
  },
  "entrevista_ia": {
-  "degrau": 2,
-  "mudou_em": "2026-12-17T08:30:59",
+  "degrau": 3,
+  "mudou_em": "2026-12-25T08:31:19",
   "historico": [
    {
     "quando": "2026-12-14T08:31:09",
@@ -558,14 +567,19 @@
    },
    {
     "quando": "2026-12-17T08:30:59",
+    "delta": 1,
+    "motivo": "encheu o teto, sem bloqueio"
+   },
+   {
+    "quando": "2026-12-25T08:31:19",
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
   ]
  },
  "alucina_ai": {
-  "degrau": 2,
-  "mudou_em": "2026-12-17T08:30:59",
+  "degrau": 3,
+  "mudou_em": "2026-12-25T08:31:19",
   "historico": [
    {
     "quando": "2026-12-14T08:31:09",
@@ -574,6 +588,11 @@
    },
    {
     "quando": "2026-12-17T08:30:59",
+    "delta": 1,
+    "motivo": "encheu o teto, sem bloqueio"
+   },
+   {
+    "quando": "2026-12-25T08:31:19",
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }

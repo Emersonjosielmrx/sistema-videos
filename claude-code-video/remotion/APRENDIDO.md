@@ -1,22 +1,22 @@
-# Regras aprendidas (atualizado 24/12 21:32, depois de futebolcom_ia2_20261224_192046)
-1. Mantenha 100% do conteúdo estritamente restrito aos fatos reais do briefing, proibindo inventar dados, preços, prazos ou garantias.
-2. Proíba absolutamente caixas de texto duplicadas, sobrepostas ou com conteúdo parcial repetido na mesma cena, garantindo blocos de texto únicos e limpos.
-3. Garanta movimento dinâmico contínuo, progressivo e superior a 4% em 100% das cenas, incluindo a inicial (com zoom e pan pronunciado nos primeiros 2s), a final e os ganchos, proibindo quadros estáticos.
-4. Mantenha todos os textos, títulos, badges, cards e legendas na Zona Segura estrita (y=150 a y=1580) com margem lateral mínima de 60 px, garantindo que nenhum elemento invada as margens ou o rodapé de respiro.
-5. Aplique piso tipográfico mínimo de 32 px para textos/legendas e 48 px para títulos principais.
-6. Posicione a legenda karaokê exclusivamente na faixa inferior (y=1320 a y=1520), sobre caixa opaca (>= 85%), em blocos limpos de 2–4 palavras, sem preposições ou letras soltas isoladas.
-7. Sincronize milimetricamente o término de cada áudio, legenda e transição visual no frame exato, evitando cortes abruptos ou preposições isoladas cortadas no cartão final.
-8. Encerre com cartão de CTA limpo, dinâmico (movimento > 4%) e de alto destaque para WhatsApp, usando botão simulado chamativo, cor contrastante forte ou ícone evidente do WhatsApp e manutenção de handle, ocultando a legenda.
-9. Garante respiro mínimo de 40 px e zero sobreposição entre títulos, legendas, cards, botões de CTA e a área de respiro do rosto ou elementos do apresentador/técnico.
-10. Posicione o apresentador oficial ou PIP com recorte limpo, margem mínima de 40 px das bordas e rosto 100% livre de textos ou elementos sobrepostos, variando enquadramentos e molduras dinâmicas.
-11. Introduza fotos, produtos e apresentadores com transições fluidas de motion design com wipe/elementos gráficos e zoom/pan pronunciado, proibindo entradas secas ou imagens estáticas genéricas.
-12. Substitua caixas estáticas por motion design fluido com revelação progressiva e stagger escalonado (0.2s–0.3s por item, máximo 3–4 itens concisos), evitando poluição visual.
-13. Alterne enquadramentos, composições e fundos a cada transição com variação visual superior a 15% entre cenas consecutivas, adicionando elementos gráficos de reforço.
-14. Assegure contraste mínimo de 4.5:1 desde o frame 0.0s em todos os textos usando caixas de fundo opacas (>= 85%) ou sombras densas para leitura instantânea sobre fundos claros.
-15. Renderize simulações de chat, telas e mockups em escala grande (>= 75% da largura, fonte interna >= 34 px) com moldura nítida e microanimações progressivas.
-16. Anime textos cinéticos e destaques com entrada marcante e variação contínua de escala ou drift sutil, evitando formatação excessivamente densa na primeira cena.
-17. Posicione badges e tarjas superiores estritamente a partir de y >= 150 com texto curto, centralizado e complemento dinâmico, sem invadir a área de respiro lateral ou superior.
-18. Garante revisão rigorosa de 100% dos textos de tela, títulos e legendas, proibindo duplicação entre topo e legenda, erros ortográficos, truncamentos ou quebras de linha defeituosas e desalinhamentos.
-19. Utilize apenas fotos reais e o apresentador autorizado fornecidos no briefing, preservando identidade visual consistente.
-20. Remova totalmente manchas de recorte, caixas vazias, resíduos gráficos ou elementos duplicados em todos os frames.
-21. Mantenha alinhamento geométrico preciso, rótulos limpos e margens internas uniformes (padding >= 24 px) em todos os cards e botões.
+# Regras aprendidas (atualizado 25/12 08:19, depois de msenergycap_20261225_040106)
+1. Mantenha 100% do conteúdo estritamente restrito aos fatos reais do briefing, sendo terminantemente proibido inventar dados, prazos, preços ou garantias não informadas.
+2. Posicione todos os textos, títulos, badges, cards e legendas estritamente na Zona Segura (y=150 a y=1580 com margem lateral mínima de 60 px), proibindo qualquer elemento abaixo de y=1580 onde a interface do Instagram Reels cobre o conteúdo.
+3. Garanta recorte milimétrico do apresentador ou PIP, eliminando 100% de rebarbas, telhas, prateleiras, vasos ou sobras da foto original, e proíba montagens artificiais com mesas ou móveis flutuando fora de contexto.
+4. Aplique piso tipográfico mínimo de 32 px para qualquer texto secundário, explicativo ou legenda e 48 px para títulos, banindo fontes finas (thin/light) ou itálicos que prejudicam a leitura rápida em celulares.
+5. Substitua blocos estáticos densos estilo slides por cards flutuantes leves em motion design nativo, animando a entrada com stagger progressivo (0.2s–0.3s por item) e tiques/ícones que surgem no exato momento da locução de cada item.
+6. Garanta movimento dinâmico contínuo superior a 4% em 100% das cenas, aplicando entrada cinética, efeitos visuais de alerta ou destaque e zoom/pan pronunciado nos primeiros 2s a 5s, proibindo cards ou quadros congelados.
+7. Encerre com cartão de CTA de alto movimento (> 5%), apresentador ativo, botão para WhatsApp com pulso ou brilho contínuo e fundo institucional limpo, ocultando a legenda karaokê e proibindo reaproveitar imagens de clientes de cenas anteriores.
+8. Posicione a legenda karaokê exclusivamente na faixa y=1320 a y=1520 sobre caixa opaca (>= 85%), em blocos limpos de 2 a 4 palavras sincronizadas, proibindo palavras órfãs, fragmentação de nomes de marcas entre quadros ou preposições isoladas.
+9. Proíba duplicar textualmente o conteúdo de títulos ou cards centrais na legenda karaokê na mesma cena; caso a mensagem principal já esteja destacada em tela, oculte a legenda ou restrinja-a a complemento sem repetição idêntica.
+10. Mantenha respiro mínimo de 40 px e zero sobreposição entre caixas de texto, títulos, legendas e o corpo ou rosto do apresentador ou pessoas em cena, proibindo cards que cubram o assunto principal ou disputem espaço vertical com a legenda.
+11. Assegure contraste mínimo de 4.5:1 desde o frame 0.0s em todos os textos sobre imagens, utilizando caixas de fundo opacas (>= 85%) ou sombras densas para leitura instantânea e sem ofuscação.
+12. Varie a composição, o enquadramento e o formato visual entre cenas consecutivas com diferença superior a 15%, proibindo repetir o mesmo modelo de caixa escura com borda fina em mais de uma cena consecutiva.
+13. Enriqueça cenas com elementos gráficos animados (ícones vetoriais, linhas de movimento, gráficos ou ilustrações temáticas), proibindo caixas opacas e textos estáticos cobrindo fotos por mais de 2 segundos.
+14. Sincronize o término de cada fala, legenda e transição visual no frame exato do corte, evitando áudios truncados, preposições cortadas no encerramento ou cards persistindo após o fim do tema narrado.
+15. Revise 100% dos textos em tela garantindo perfeita concordância e paralelismo gramatical em listas (substantivos com substantivos), ortografia impecável e fidelidade conceitual à locução.
+16. Renderize mockups, faturas e conversas de chat simuladas ocupando pelo menos 75% da largura da tela, com fontes internas >= 34 px, moldura nítida e microanimações progressivas de preenchimento ou rolagem.
+17. Introduza fotos, produtos e personagens com transições fluidas de motion design (wipe suave, drift, push ou zoom/pan), proibindo entradas secas ou imagens estáticas genéricas.
+18. Posicione badges e tarjas superiores estritamente a partir de y >= 150 com texto curto e centralizado, respeitando margem lateral mínima de 60 px e sem invadir a área superior de respiro.
+19. Utilize apenas fotos reais, materiais autorizados e o apresentador oficial designado no briefing, preservando identidade visual consistente e sem misturar porta-vozes ou fotos aleatórias.
+20. Mantenha alinhamento geométrico rigoroso, cantos arredondados consistentes e margens internas uniformes (padding >= 24 px) em todos os cards e botões, eliminando resíduos gráficos ou caixas vazias.
+21. Aplique animação cinética em títulos e destaques com entrada marcante (scale-in ou slide suave) e movimento contínuo (drift sutil de 2% a 4%), evitando blocos densos de texto que sobrecarreguem a tela.

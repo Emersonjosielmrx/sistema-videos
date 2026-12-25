@@ -1,0 +1,144 @@
+{
+ "conta": "futebolcom.ia2",
+ "produto": "cardapio_digital",
+ "marca": "Cardápio Digital",
+ "titulo": "Atendimento com IA e Cardápio Digital no WhatsApp",
+ "legenda": "Dúvidas rápidas sobre pagamento não precisam travar seu atendimento. Com a IA respondendo no WhatsApp e o cardápio digital com fotos, seu cliente escolhe com clareza. Toque no link do perfil para saber mais.\n\n👉 Chame no direct • link no perfil\n\n#cardapiodigital #delivery #restaurante #lanchonete #gestaoderestaurante",
+ "roteiro": {
+  "gancho_tela": "Cliente desistindo antes de pedir?",
+  "pergunta_cliente": "Demora para responder sobre pagamento e o cliente desiste?",
+  "blocos": [
+   {
+    "rotulo": "A dúvida",
+    "fala": "Eu perdia vendas quando demorava para responder formas de pagamento no WhatsApp.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "a friendly Brazilian restaurant owner with glasses standing behind a tidy, well-lit counter of a small Brazilian restaurant",
+    "destaques": [
+     "perdia vendas",
+     "demorava para responder"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261220_134956_1.png"
+   },
+   {
+    "rotulo": "Atendimento rápido",
+    "fala": "A IA esclarece se aceitamos cartão na hora e apresenta o cardápio digital com fotos.",
+    "visual": "veo",
+    "prompt_en": "a warm, cinematic view from the side of a customer holding a smartphone at a cozy Brazilian restaurant table, soft lighting",
+    "destaques": [
+     "cardápio digital com fotos"
+    ],
+    "conversa": [
+     {
+      "de": "cliente",
+      "texto": "Vocês aceitam vale-refeição no delivery?"
+     },
+     {
+      "de": "empresa",
+      "texto": "Aceitamos sim! Você pode conferir nosso cardápio com fotos e pedir por aqui:"
+     },
+     {
+      "de": "cliente",
+      "texto": "Perfeito, vou escolher o prato agora."
+     }
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Hoje o cliente vê tudo no celular e envia o pedido direto pelo WhatsApp.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "a friendly Brazilian restaurant owner with glasses standing behind a tidy, well-lit counter of a small Brazilian restaurant",
+    "destaques": [
+     "vê tudo no celular",
+     "pedido direto pelo WhatsApp"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261220_134956_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261220_134956_1.png"
+   }
+  ],
+  "legenda": "Dúvidas rápidas sobre pagamento não precisam travar seu atendimento. Com a IA respondendo no WhatsApp e o cardápio digital com fotos, seu cliente escolhe com clareza. Toque no link do perfil para saber mais.",
+  "titulo": "Atendimento com IA e Cardápio Digital no WhatsApp",
+  "modelo_roteiro": "antigravity/gemini-3.8-flash-tiered (Argon falhou)",
+  "pauta_id": "pauta_forma_pagamento",
+  "pauta_tipo": "dor",
+  "tempo_roteiro_s": 79,
+  "tentativas_roteiro": 2
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "moana",
+ "efeito_transicao": "fogo",
+ "trilha": "Beyond - Patrick Patrikios.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\futebolcom.ia2_20261225_045513\\dono_3.mp4",
+ "duracao_s": 29.35,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-25T07:43:36",
+ "variante": "quatro_veo",
+ "cenas_dono_feitas": [
+  1,
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [
+  2
+ ],
+ "veo_extra_feitos": [
+  "cartao"
+ ],
+ "veo_total": 4,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.58,
+   "fala": "Demora para responder sobre pagamento e o cliente desiste?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.58,
+   "fim": 12.33,
+   "fala": "Eu perdia vendas quando demorava para responder formas de pagamento no WhatsApp.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 12.33,
+   "fim": 19.33,
+   "fala": "A IA esclarece se aceitamos cartão na hora e apresenta o cardápio digital com fotos.",
+   "tipo": "veo"
+  },
+  {
+   "n": 3,
+   "ini": 19.33,
+   "fim": 25.5,
+   "fala": "Hoje o cliente vê tudo no celular e envia o pedido direto pelo WhatsApp.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 25.5,
+   "fim": 29.35,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ],
+ "lapidar": {
+  "nota": 7.0,
+  "notas": {
+   "legibilidade": 8.0,
+   "movimento": 5.0,
+   "roteiro_marca": 10.0,
+   "diretor": 5.0
+  },
+  "graves": 3,
+  "reprovar": false,
+  "motivo": ""
+ }
+}

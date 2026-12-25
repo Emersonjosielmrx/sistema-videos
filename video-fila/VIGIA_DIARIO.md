@@ -1936,3 +1936,8 @@ ecap longo: 25 de 25 GPUs sem conta (sem conta livre/verificada); contas verific
 
 ## 20261225_0518 — recap longo: alimentador inativo no PC1 (religado) e 25/25 GPUs sem conta verificada
 - Motivo / O que achei: Recap longo com 25 de 25 GPUs sem conta livre/verificada e alimentador inativo no PC1. | Causa provável: Limite de cota diária do YouTube/serviço e estado de parada do alimentador. | CONSERTO PROPOSTO: Nenhum necessário no código; aguardar renovação de cota/contas e verificação do PC2. | Estado: NADA A FAZER
+## 20261225_0956 � Valida��o e confirma��o de modelo de texto (antigravity/gemini-3-flash)
+- Motivo / O que achei: Alerta de motivo da chamada sobre a descontinua��o do modelo `agy/gemini-3.8-flash-high` em `claude_client.py`. Verifica��o no c�digo atual revelou que as refer�ncias j� foram devidamente atualizadas para `antigravity/gemini-3-flash` em ciclos anteriores (conforme evidenciado em auditorias passadas), n�o existindo mais o alias antigo em nenhum script ativo.
+- Causa prov�vel: Refer�ncia hist�rica antiga no prompt/gatilho da chamada do vigia, j� resolvida no c�digo do projeto.
+- CONSERTO PROPOSTO: Nenhum necess�rio no c�digo (modelo correto j� em uso). Backup preventivo de `bin\claude_client.py` gerado em `D:\video-fila\vigia_backups\20261225_0956\claude_client.py`.
+- Estado: NADA A FAZER
