@@ -1,12 +1,12 @@
-# Teste gradual de formatos e vozes — 25/12 11:35
+# Teste gradual de formatos e vozes — 25/12 14:35
 
 Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: recapd `bin\anime_testes.py`, config `config\testes_voz.json` (ligado=True, 15% dos Shorts com clone + 15% pros promovidos).
 
-**Controle (solo):** 1430.5 de 2970 Shorts medidos passaram da mediana do canal (taxa 0.48). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
+**Controle (solo):** 1431.5 de 2972 Shorts medidos passaram da mediana do canal (taxa 0.48). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
 
 | Item | Estado | Produzidos | Refeitos solo | Segurados | Postados | Medidos 48 h | Vitórias | Taxa | Views (mediana) | Continuaram (mediana) | Áudio ok/ruim | Falhas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| voz:cintilante_she_ra_flavia_saddy | testando | 60 | 0 | 0 | 53 | 32 | 25.0/51 | 0.49 | 2 | 49% (7) | 59/0 | 0 |
+| voz:cintilante_she_ra_flavia_saddy | testando | 60 | 0 | 0 | 53 | 30 | 25.0/51 | 0.49 | 2 | 49% (7) | 59/0 | 0 |
 | voz:moana | testando | 13 | 0 | 0 | 8 | 8 | 21.0/39 | 0.54 | 278 | 61% (1) | 13/0 | 0 |
 | voz:chapolin_colorado | testando | 9 | 0 | 0 | 8 | 5 | 15.0/35 | 0.43 | 2 | 53% (2) | 9/0 | 0 |
 | formato:chaves_chiquinha | testando | 24 | 0 | 0 | 16 | 8 | 7.5/17 | 0.45 | 0 | 47% (3) | 22/0 | 0 |
@@ -15,22 +15,22 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | formato:joao_chico | testando | 7 | 0 | 0 | 4 | 1 | 3.5/7 | 0.50 | 1 | - | 4/0 | 0 |
 | formato:fofoca | testando | 12 | 0 | 0 | 8 | 4 | 3.5/6 | 0.56 | 2 | 50% (3) | 8/0 | 0 |
 | formato:show_do_milhao | testando | 4 | 0 | 0 | 4 | 0 | 2.0/5 | 0.43 | - | 66% (2) | 4/0 | 0 |
-| voz:chaves_chapolin | testando | 8 | 0 | 0 | 6 | 5 | 2.5/5 | 0.50 | 2 | 38% (1) | 8/0 | 0 |
+| voz:chaves_chapolin | testando | 8 | 0 | 0 | 6 | 4 | 2.5/5 | 0.50 | 18 | 38% (1) | 8/0 | 0 |
 | voz:chiquinha | testando | 6 | 0 | 0 | 6 | 5 | 2.0/5 | 0.43 | 1011 | 30% (3) | 6/0 | 0 |
 | voz:woody | testando | 5 | 0 | 0 | 5 | 3 | 3.0/5 | 0.57 | 1378 | - | 5/0 | 0 |
 | formato:escolinha | testando | 5 | 0 | 0 | 4 | 0 | 3.0/4 | 0.67 | - | 28% (1) | 5/0 | 0 |
 | formato:madruga_chaves | testando | 12 | 1 | 0 | 4 | 2 | 2.5/4 | 0.58 | 986 | 23% (1) | 7/0 | 0 |
 | formato:videocassetadas | testando | 2 | 0 | 0 | 2 | 0 | 1.5/4 | 0.42 | - | - | 2/0 | 0 |
 | voz:cell | testando | 3 | 0 | 0 | 3 | 2 | 4.0/4 | 0.83 | 1314 | 51% (2) | 3/0 | 0 |
-| voz:homem_de_ferro_tony_stark | testando | 3 | 0 | 0 | 3 | 3 | 2.0/4 | 0.50 | 1600 | 65% (2) | 3/0 | 0 |
+| voz:homem_de_ferro_tony_stark | testando | 3 | 0 | 0 | 3 | 2 | 2.0/4 | 0.50 | 1600 | 65% (2) | 3/0 | 0 |
 | voz:naruto | testando | 7 | 0 | 0 | 5 | 3 | 4.0/4 | 0.83 | 1097 | 67% (1) | 6/0 | 0 |
-| voz:pato_donald | testando | 3 | 0 | 0 | 3 | 1 | 1.0/4 | 0.33 | 14 | - | 3/0 | 0 |
+| voz:pato_donald | testando | 3 | 0 | 0 | 3 | 0 | 1.0/4 | 0.33 | - | - | 3/0 | 0 |
 | formato:cameo_interrupcao | testando | 3 | 0 | 0 | 2 | 0 | 1.0/3 | 0.40 | - | - | 2/0 | 0 |
 | formato:chaves_quico | testando | 8 | 0 | 0 | 3 | 1 | 3.0/3 | 0.80 | 1 | 47% (1) | 4/0 | 0 |
 | voz:aracy_top_therm | testando | 2 | 0 | 0 | 2 | 0 | 1.5/3 | 0.50 | - | - | 2/0 | 0 |
 | voz:bills | testando | 3 | 0 | 0 | 3 | 0 | 1.0/3 | 0.40 | - | 81% (1) | 3/0 | 0 |
 | voz:chico_selton | testando | 3 | 0 | 0 | 3 | 2 | 2.5/3 | 0.70 | 1451 | 44% (1) | 3/0 | 0 |
-| voz:husk_hazbin_hotel | testando | 6 | 0 | 0 | 4 | 3 | 2.0/3 | 0.60 | 1272 | 58% (2) | 6/0 | 0 |
+| voz:husk_hazbin_hotel | testando | 6 | 0 | 0 | 4 | 2 | 2.0/3 | 0.60 | 1272 | 58% (2) | 6/0 | 0 |
 | voz:mestre_kame | testando | 3 | 0 | 0 | 3 | 1 | 2.0/3 | 0.60 | 1902 | - | 3/0 | 0 |
 | voz:mulher_maravilha | testando | 2 | 0 | 0 | 2 | 1 | 2.0/3 | 0.60 | 277 | 22% (1) | 2/0 | 0 |
 | voz:quico | testando | 5 | 0 | 0 | 5 | 1 | 2.5/3 | 0.70 | 1273 | 68% (2) | 5/0 | 0 |
@@ -44,7 +44,7 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | voz:kratos_god_of_war_2018 | testando | 2 | 0 | 0 | 2 | 1 | 1.5/2 | 0.62 | 1537 | 53% (1) | 2/0 | 0 |
 | voz:pan_dbz | testando | 2 | 0 | 0 | 1 | 1 | 1.0/2 | 0.50 | 0 | - | 2/0 | 0 |
 | voz:puss_in_boots_gato_de_botas_portuguese_d | testando | 2 | 0 | 0 | 2 | 1 | 1.0/2 | 0.50 | 131 | - | 2/0 | 0 |
-| voz:seu_madruga | testando | 2 | 0 | 0 | 1 | 1 | 1.0/2 | 0.50 | 83 | 35% (1) | 2/0 | 0 |
+| voz:seu_madruga | testando | 2 | 0 | 0 | 1 | 0 | 1.0/2 | 0.50 | - | 35% (1) | 2/0 | 0 |
 | voz:verosika_helluva_boss_fandub | testando | 2 | 0 | 0 | 2 | 2 | 0.0/2 | 0.25 | 1 | - | 2/0 | 0 |
 | formato:trio_chaves | testando | 4 | 0 | 0 | 2 | 1 | 0.5/1 | 0.50 | 0 | - | 2/0 | 0 |
 | voz:akali_lol | testando | 1 | 0 | 0 | 1 | 1 | 0.0/1 | 0.33 | 0 | - | 1/0 | 0 |

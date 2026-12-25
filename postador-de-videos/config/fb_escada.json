@@ -141,7 +141,8 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ]
+  ],
+  "viral_desde": "2026-12-25T15:26:57"
  },
  "filmes": {
   "degrau": 5,
@@ -304,7 +305,8 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ]
+  ],
+  "viral_desde": "2026-12-25T14:32:41"
  },
  "cartucho_react": {
   "degrau": 5,
@@ -336,7 +338,8 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ]
+  ],
+  "viral_desde": "2026-12-25T14:32:43"
  },
  "fio_da_meada": {
   "degrau": 4,

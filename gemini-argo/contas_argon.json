@@ -186,12 +186,12 @@
    "email": "aulacomia@gmail.com",
    "apelido": "aulacomia",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-20T06:06",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-12-25T14:26",
+   "erros_seguidos": 2,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 784,
-    "erros": 330,
+    "erros": 331,
     "seg_total": 28588.3
    },
    "volta_exata": false,
@@ -243,12 +243,12 @@
    "email": "filmescomia1@gmail.com",
    "apelido": "filmescomia1",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-24T13:15",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-12-25T13:18",
+   "erros_seguidos": 2,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 450,
-    "erros": 268,
+    "erros": 269,
     "seg_total": 19723.0
    },
    "volta_exata": false,
@@ -304,12 +304,12 @@
    "email": "emersonjosiel1995@gmail.com",
    "apelido": "emersonjosiel1995",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-24T07:15",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-25T13:21",
+   "erros_seguidos": 1,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 477,
-    "erros": 260,
+    "erros": 261,
     "seg_total": 15323.8
    },
    "volta_exata": false,
@@ -422,12 +422,12 @@
    "email": "emersongencshin@gmail.com",
    "apelido": "emersongencshin",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-23T21:16",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-25T15:55",
+   "erros_seguidos": 1,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 345,
-    "erros": 167,
+    "erros": 168,
     "seg_total": 22532.4
    },
    "ultimo_erro": "emersongencshin: ressincronização pelo cofre falhou (conta deslogada?)",
@@ -540,19 +540,20 @@
    "email": "emersonjosiel2031@gmail.com",
    "apelido": "emersonjosiel2031",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-25T11:48",
+   "ultimo_uso": "2026-12-25T13:08",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 460,
-    "erros": 165,
-    "seg_total": 33527.9
+    "ok": 465,
+    "erros": 168,
+    "seg_total": 33840.5
    },
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "volta_exata": false,
    "voltou_em": "2026-12-14T03:14",
-   "confirmar_volta": true
+   "confirmar_volta": true,
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "entrevistacomia@gmail.com",

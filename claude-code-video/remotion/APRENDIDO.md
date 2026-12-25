@@ -1,22 +1,21 @@
-# Regras aprendidas (atualizado 25/12 08:19, depois de msenergycap_20261225_040106)
-1. Mantenha 100% do conteúdo estritamente restrito aos fatos reais do briefing, sendo terminantemente proibido inventar dados, prazos, preços ou garantias não informadas.
-2. Posicione todos os textos, títulos, badges, cards e legendas estritamente na Zona Segura (y=150 a y=1580 com margem lateral mínima de 60 px), proibindo qualquer elemento abaixo de y=1580 onde a interface do Instagram Reels cobre o conteúdo.
-3. Garanta recorte milimétrico do apresentador ou PIP, eliminando 100% de rebarbas, telhas, prateleiras, vasos ou sobras da foto original, e proíba montagens artificiais com mesas ou móveis flutuando fora de contexto.
-4. Aplique piso tipográfico mínimo de 32 px para qualquer texto secundário, explicativo ou legenda e 48 px para títulos, banindo fontes finas (thin/light) ou itálicos que prejudicam a leitura rápida em celulares.
-5. Substitua blocos estáticos densos estilo slides por cards flutuantes leves em motion design nativo, animando a entrada com stagger progressivo (0.2s–0.3s por item) e tiques/ícones que surgem no exato momento da locução de cada item.
-6. Garanta movimento dinâmico contínuo superior a 4% em 100% das cenas, aplicando entrada cinética, efeitos visuais de alerta ou destaque e zoom/pan pronunciado nos primeiros 2s a 5s, proibindo cards ou quadros congelados.
-7. Encerre com cartão de CTA de alto movimento (> 5%), apresentador ativo, botão para WhatsApp com pulso ou brilho contínuo e fundo institucional limpo, ocultando a legenda karaokê e proibindo reaproveitar imagens de clientes de cenas anteriores.
-8. Posicione a legenda karaokê exclusivamente na faixa y=1320 a y=1520 sobre caixa opaca (>= 85%), em blocos limpos de 2 a 4 palavras sincronizadas, proibindo palavras órfãs, fragmentação de nomes de marcas entre quadros ou preposições isoladas.
-9. Proíba duplicar textualmente o conteúdo de títulos ou cards centrais na legenda karaokê na mesma cena; caso a mensagem principal já esteja destacada em tela, oculte a legenda ou restrinja-a a complemento sem repetição idêntica.
-10. Mantenha respiro mínimo de 40 px e zero sobreposição entre caixas de texto, títulos, legendas e o corpo ou rosto do apresentador ou pessoas em cena, proibindo cards que cubram o assunto principal ou disputem espaço vertical com a legenda.
-11. Assegure contraste mínimo de 4.5:1 desde o frame 0.0s em todos os textos sobre imagens, utilizando caixas de fundo opacas (>= 85%) ou sombras densas para leitura instantânea e sem ofuscação.
-12. Varie a composição, o enquadramento e o formato visual entre cenas consecutivas com diferença superior a 15%, proibindo repetir o mesmo modelo de caixa escura com borda fina em mais de uma cena consecutiva.
-13. Enriqueça cenas com elementos gráficos animados (ícones vetoriais, linhas de movimento, gráficos ou ilustrações temáticas), proibindo caixas opacas e textos estáticos cobrindo fotos por mais de 2 segundos.
-14. Sincronize o término de cada fala, legenda e transição visual no frame exato do corte, evitando áudios truncados, preposições cortadas no encerramento ou cards persistindo após o fim do tema narrado.
-15. Revise 100% dos textos em tela garantindo perfeita concordância e paralelismo gramatical em listas (substantivos com substantivos), ortografia impecável e fidelidade conceitual à locução.
-16. Renderize mockups, faturas e conversas de chat simuladas ocupando pelo menos 75% da largura da tela, com fontes internas >= 34 px, moldura nítida e microanimações progressivas de preenchimento ou rolagem.
-17. Introduza fotos, produtos e personagens com transições fluidas de motion design (wipe suave, drift, push ou zoom/pan), proibindo entradas secas ou imagens estáticas genéricas.
-18. Posicione badges e tarjas superiores estritamente a partir de y >= 150 com texto curto e centralizado, respeitando margem lateral mínima de 60 px e sem invadir a área superior de respiro.
-19. Utilize apenas fotos reais, materiais autorizados e o apresentador oficial designado no briefing, preservando identidade visual consistente e sem misturar porta-vozes ou fotos aleatórias.
-20. Mantenha alinhamento geométrico rigoroso, cantos arredondados consistentes e margens internas uniformes (padding >= 24 px) em todos os cards e botões, eliminando resíduos gráficos ou caixas vazias.
-21. Aplique animação cinética em títulos e destaques com entrada marcante (scale-in ou slide suave) e movimento contínuo (drift sutil de 2% a 4%), evitando blocos densos de texto que sobrecarreguem a tela.
+# Regras aprendidas (atualizado 25/12 15:42, depois de globosolarenergiag_20261225_132052)
+1. Restrinja o conteúdo estritamente aos fatos do briefing, proibindo invenção de dados, preços ou garantias.
+2. Posicione elementos apenas na Zona Segura (y=150 a y=1580, margem lateral >= 60 px).
+3. Garanta gancho dinâmico com >10% de movimento nos primeiros 2s para retenção imediata.
+4. Mantenha >4% de movimento contínuo em 100% das cenas, proibindo frames estáticos ou estilo PowerPoint.
+5. Exiba obrigatoriamente o handle da marca em destaque e legível no cartão final.
+6. Alterne layouts entre cenas consecutivas com variação mínima de 15%, proibindo repetição de moldes.
+7. Aplique transições fluidas e orgânicas (wipe, drift, push) entre cenas e elementos, banindo cortes secos.
+8. Respeite o piso tipográfico: min 32 px (legendas), 48 px (títulos); proíba fontes finas ou itálicas.
+9. Posicione legenda karaokê em caixa opaca (>= 85%) entre y=1320 e y=1520, com 2 a 4 palavras.
+10. Garanta contraste >= 4.5:1 em todos os textos sobre imagem usando caixas de fundo opacas (>= 85%).
+11. Controle quebras de linha para evitar preposições, artigos ou conjunções isoladas ao final.
+12. Enriqueça cenas com elementos gráficos animados (ícones, indicadores, gráficos), proibindo cenas estáticas.
+13. Mantenha respiro de 40 px e zero sobreposição entre caixas de texto e elementos principais da imagem.
+14. Cartão final deve ter >5% de movimento, apresentador ativo, botão WhatsApp e brand handle claro.
+15. Sincronize o término de fala, legenda e elementos visuais com o frame exato do corte.
+16. Revise ortografia e gramática, garantindo paralelismo gramatical perfeito em todas as listas.
+17. Renderize mockups com largura >= 75% da tela e fontes internas >= 34 px com nitidez.
+18. Utilize apenas fotos reais e apresentador oficial do briefing, preservando identidade visual.
+19. Mantenha alinhamento geométrico rigoroso com cantos arredondados e padding interno >= 24 px.
+20. Aplique animação cinética (scale-in ou slide) com movimento de drift (2-4%) em títulos e destaques.

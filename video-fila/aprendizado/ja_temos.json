@@ -5358,5 +5358,65 @@
   "descricao": "Mistura de cenas de anime clássico (Inuyasha) com filtros/tratamento nostálgico",
   "origem": "reprovado pela sessão: Incompatível com software B2B",
   "em": "2026-12-24T19:52:58"
+ },
+ {
+  "descricao": "Legendas em coreano com formatação bold amarela/vermelha integradas à cena",
+  "origem": "reprovado pela sessão: Incompatível com nicho B2B (CRM IA Chatwoot)",
+  "em": "2026-12-25T12:49:57"
+ },
+ {
+  "descricao": "Filtro de hachura/desenho (sketch) em momentos de tensão",
+  "origem": "reprovado pela sessão: Incompatível com nicho B2B (CRM IA Chatwoot)",
+  "em": "2026-12-25T12:49:57"
+ },
+ {
+  "descricao": "Inserção de áudios de memes clássicos brasileiros (Poeira, Poeira)",
+  "origem": "reprovado pela sessão: Incompatível com nicho B2B (CRM IA Chatwoot)",
+  "em": "2026-12-25T12:49:57"
+ },
+ {
+  "descricao": "Narrativa totalmente visual sem narração, construída apenas com cortes rápidos e legendas de palavra única",
+  "origem": "reprovado pela sessão: Incompatível com nicho B2B (CRM IA Chatwoot)",
+  "em": "2026-12-25T12:49:57"
+ },
+ {
+  "descricao": "Balão de fala/pensamento com texto curto saindo do personagem",
+  "origem": "reprovado pela sessão: Incompatível com nicho B2B (CRM IA Chatwoot)",
+  "em": "2026-12-25T12:49:57"
+ },
+ {
+  "descricao": "Tela com fundo de bolinhas coloridas e texto em japonês sobreposto",
+  "origem": "reprovado pela sessão: Incompatível com nicho B2B (CRM IA Chatwoot)",
+  "em": "2026-12-25T12:49:58"
+ },
+ {
+  "descricao": "Emojis de exclamação rastreados na cabeça do personagem",
+  "origem": "reprovado pela sessão: Incompatível com nicho B2B (CRM IA Chatwoot)",
+  "em": "2026-12-25T12:49:58"
+ },
+ {
+  "descricao": "Inserção de meme de cultura pop real (Thanos) no meio de conteúdo de anime",
+  "origem": "reprovado pela sessão: Incompatível com nicho B2B (CRM IA Chatwoot)",
+  "em": "2026-12-25T12:49:58"
+ },
+ {
+  "descricao": "Uso de legendas centralizadas na parte inferior com fonte fina e elegante",
+  "origem": "aplicado pela sessão: Aplicação em src/videos/inovarecrm_20261225_111313/Video.tsx para CRM",
+  "em": "2026-12-25T12:50:01"
+ },
+ {
+  "descricao": "Transição de flash branco intenso para introduzir mudança de cena/momento dramático",
+  "origem": "aplicado pela sessão: Aplicação em src/videos/inovarecrm_20261225_111313/Video.tsx para CRM",
+  "em": "2026-12-25T12:50:01"
+ },
+ {
+  "descricao": "Cabeçalho superior esquerdo com numeração e nome do personagem",
+  "origem": "aplicado pela sessão: Aplicação em src/videos/inovarecrm_20261225_111313/Video.tsx para CRM",
+  "em": "2026-12-25T12:50:01"
+ },
+ {
+  "descricao": "Código/debug text sobreposto na parte superior (linhas de script coloridas em magenta/amarelo/azul) enquanto gameplay acontece embaixo",
+  "origem": "aplicado pela sessão: Aplicação em src/videos/inovarecrm_20261225_111313/Video.tsx para CRM",
+  "em": "2026-12-25T12:50:01"
  }
 ]

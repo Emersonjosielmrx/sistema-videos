@@ -1,8 +1,5 @@
 import {Config} from '@remotion/cli/config';
+import path from 'path';
 
-Config.setEntryPoint(`src/index.ts`);
-Config.setPublicDir(`../trabalhos/advance_novoestrela_20261225_082101/public`);
-
-
-
-
+Config.setEntryPoint(`src/videos/globosolarenergiag_20261225_132052/index.ts`);
+Config.setPublicDir(path.join('../trabalhos/globosolarenergiag_20261225_132052/public'));

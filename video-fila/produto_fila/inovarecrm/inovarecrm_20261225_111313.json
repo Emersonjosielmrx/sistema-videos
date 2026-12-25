@@ -1,0 +1,137 @@
+{
+ "conta": "inovarecrm",
+ "produto": "crm_chatwoot",
+ "marca": "Inovare CRM",
+ "titulo": "Como a IA alivia a digitação no atendimento",
+ "legenda": "Chega de perder tempo com registros manuais no atendimento. Conheça a IA que organiza tudo para você. Link no perfil. 🤖📋\n\n👉 Chame no direct • link no perfil",
+ "roteiro": {
+  "gancho_tela": "Fluxo de atendimento ágil",
+  "pergunta_cliente": "Como a IA pode aliviar a sobrecarga de digitação da minha equipe?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Minha equipe perdia horas digitando dados manualmente, sem conseguir manter o fluxo de atendimento atualizado.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "a clean, well-lit modern Brazilian office desk, professional look, tidy",
+    "real_tema": "O problema",
+    "destaques": [
+     "perdia horas",
+     "fluxo de atendimento"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261224_150337_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "O CRM Chatwoot IA usa inteligência artificial para organizar o fluxo de atendimento e registrar as informações automaticamente.",
+    "visual": "veo",
+    "prompt_en": "a busy Brazilian small business office team working smoothly, warm lighting, cinematic, realistic",
+    "cenario_en": "",
+    "real_tema": "Como funciona",
+    "destaques": [
+     "organizar o fluxo"
+    ],
+    "conversa": [
+     {
+      "de": "cliente",
+      "texto": "Boa tarde, quero fechar o orçamento."
+     },
+     {
+      "de": "empresa",
+      "texto": "Olá! Dados salvos e ticket gerado pela IA."
+     },
+     {
+      "de": "cliente",
+      "texto": "Muito rápido, obrigado!"
+     }
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Hoje a IA alivia a sobrecarga de digitação, e minha equipe foca no que realmente importa.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "a clean, well-lit modern Brazilian office desk, professional look, tidy",
+    "real_tema": "O resultado",
+    "destaques": [
+     "alivia a sobrecarga",
+     "realmente importa"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261224_150337_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261224_150337_1.png"
+   }
+  ],
+  "legenda": "Chega de perder tempo com registros manuais no atendimento. Conheça a IA que organiza tudo para você. Link no perfil. 🤖📋",
+  "titulo": "Como a IA alivia a digitação no atendimento",
+  "modelo_roteiro": "antigravity/gemini-3.8-flash-tiered (Argon falhou)",
+  "pauta_id": "atendente_sobrecarregado_ia",
+  "pauta_tipo": "dor",
+  "tempo_roteiro_s": 196,
+  "tentativas_roteiro": 1
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "fatos_desconhecidos",
+ "efeito_transicao": "fogo",
+ "trilha": "Beyond - Patrick Patrikios.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\inovarecrm_20261225_111313\\dono_3.mp4",
+ "duracao_s": 35.35,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-25T12:41:19",
+ "variante": "cinco_veo",
+ "cenas_dono_feitas": [
+  1,
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [
+  2
+ ],
+ "veo_extra_feitos": [
+  "abertura",
+  "cartao"
+ ],
+ "veo_total": 5,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 5.85,
+   "fala": "Como a IA pode aliviar a sobrecarga de digitação da minha equipe?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 5.85,
+   "fim": 13.6,
+   "fala": "Minha equipe perdia horas digitando dados manualmente, sem conseguir manter o fluxo de atendimento atualizado.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 13.6,
+   "fim": 23.65,
+   "fala": "O CRM Chatwoot IA usa inteligência artificial para organizar o fluxo de atendimento e registrar as informações automaticamente.",
+   "tipo": "veo"
+  },
+  {
+   "n": 3,
+   "ini": 23.65,
+   "fim": 31.4,
+   "fala": "Hoje a IA alivia a sobrecarga de digitação, e minha equipe foca no que realmente importa.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 31.4,
+   "fim": 35.35,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ]
+}

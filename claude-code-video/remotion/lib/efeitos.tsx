@@ -1,4 +1,4 @@
-import {AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame, useVideoConfig, spring} from 'remotion';
 
 export const FotoViva: React.FC<{ src: string; dur: number; panX?: number; panY?: number; }>
  = ({src, dur, panX = 0, panY = 0}) => {
@@ -64,7 +64,7 @@ export const Flutuar: React.FC<{children: React.ReactNode}> = ({children}) => {
     easing: spring({fps, duration: 2, delay: 0, config: {damping: 10}}),
   });
 
-  return <div style={{transform: `translateY(${translatey}px)`}}>{children}</div>;
+  return <div style={{transform: `translateY(${translateY}px)`}}>{children}</div>;
 };
 
 export const Pulsar: React.FC<{children: React.ReactNode}> = ({children}) => {
@@ -74,14 +74,13 @@ export const Pulsar: React.FC<{children: React.ReactNode}> = ({children}) => {
   const scale = spring({
     frame: frame,
     fps: fps,
-    from: {scale: 1},
-    to: {scale: 1.08},
+    from: 1,
+    to: 1.08,
     config: {damping: 10, mass: 1, stiffness: 100},
-    duration: 1,
-    loop: true,
+    durationInFrames: fps,
   });
 
-  return <div style={{transform: `scale(${scale.scale})`}}>{children}</div>;
+  return <div style={{transform: `scale(${scale})`}}>{children}</div>;
 };
 
 // Placeholder for other effects if needed from EDITOR.md

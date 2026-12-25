@@ -1,37 +1,38 @@
-# Vigilância 24 h — 2026-12-25T11:50:54
+# Vigilância 24 h — 2026-12-25T15:51:12
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (27)
+## Alarmes desta volta (28)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa GloboSolar_Reel terminou com erro 267014
-- tiktok: 8 posts até 11:50, normal ~18
-- tiktok: mesmo erro 192x em 6 h
-- tiktok: mesmo erro 60x em 6 h
+- tiktok: 8 posts até 15:50, normal ~22
+- tiktok: mesmo erro 203x em 6 h
+- tiktok: mesmo erro 66x em 6 h
 - tiktok: mesmo erro 46x em 6 h
 - facebook: mesmo erro 11x em 6 h
 - facebook: mesmo erro 9x em 6 h
 - facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 506 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 421 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 504 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 379 h (limite 30 h)
+- Carrossel Advance Solar: sem sucesso há 510 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 425 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 508 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 383 h (limite 30 h)
 - Longos no YouTube: sem sucesso há 9999 h (limite 36 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - celulares: 5 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: AnimeShortV2UmaVez (0x41306, 24 09:04)
+- [ronda] TAREFAS COM ERRO: BackupDriveVideos (0x1, 25 14:40)
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 25 06:10)
 - [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 25 06:20)
-- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 25 09:20)
-- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 255 h (limite 30 h)
+- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 25 13:20)
+- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 259 h (limite 30 h)
 - [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 - [ronda] hp: !! servicos falhos: systemd-coredump@4-1306338-0.service
 - [ronda] sti: [sti] !! FORA
 - [ronda] asus: !! servicos falhos: user@113.service
 - [ronda] asus: !! servicos do usuario falhos: filter-chain.service
 
-## Casos abertos (121)
+## Casos abertos (122)
 - [revisar] tarefa ClaudeCodeVideo terminou com erro 1 (gemini-4-argon)
 - [revisar] [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 04 01:30) (gemini-4-argon)
 - [revisar] [ronda] TAREFAS COM ERRO: RecapCentralCasaLiberar (0x1, 04 21:05) (gemini-4-argon)
@@ -153,6 +154,7 @@
 - [consertar] Reel Advance Solar: sem sucesso há 497 h (limite 30 h) (-)
 - [consertar] [ronda] TAREFAS COM ERRO: DriveChaveConferir (0x1, 25 09:54) (-)
 - [consertar] [ronda] TAREFAS COM ERRO: VigiaChats (0x41306, 25 10:10) (-)
+- [vigia_rodando] [ronda] TAREFAS COM ERRO: BackupDriveVideos (0x1, 25 14:40) (-)
 
 ## Últimos fechados
 - [falso] [ronda] hp: !! servicos falhos: systemd-coredump@4-1306338-0.service — - / -
