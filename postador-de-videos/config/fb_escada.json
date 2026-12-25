@@ -141,8 +141,7 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ],
-  "viral_desde": "2026-12-25T15:26:57"
+  ]
  },
  "filmes": {
   "degrau": 5,
@@ -483,7 +482,8 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ]
+  ],
+  "viral_desde": "2026-12-25T17:31:10"
  },
  "manhwa_hindi": {
   "degrau": 1,

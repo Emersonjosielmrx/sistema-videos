@@ -1,38 +1,41 @@
-# Vigilância 24 h — 2026-12-25T15:51:12
+# Vigilância 24 h — 2026-12-25T19:51:17
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (28)
+## Alarmes desta volta (31)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa GloboSolar_Reel terminou com erro 267014
-- tiktok: 8 posts até 15:50, normal ~22
-- tiktok: mesmo erro 203x em 6 h
-- tiktok: mesmo erro 66x em 6 h
-- tiktok: mesmo erro 46x em 6 h
+- tiktok: 8 posts até 19:50, normal ~47
+- tiktok: mesmo erro 216x em 6 h
+- tiktok: mesmo erro 72x em 6 h
+- tiktok: mesmo erro 49x em 6 h
 - facebook: mesmo erro 11x em 6 h
 - facebook: mesmo erro 9x em 6 h
 - facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 510 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 425 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 508 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 383 h (limite 30 h)
+- Carrossel Advance Solar: sem sucesso há 514 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 429 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 512 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 387 h (limite 30 h)
 - Longos no YouTube: sem sucesso há 9999 h (limite 36 h)
+- TikTok: sem sucesso há 21 h (limite 8 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
+- _parceiro_20261225.log: mesmo erro 16x
+- _parceiro_20261225.log: mesmo erro 7x
 - celulares: 5 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: AnimeShortV2UmaVez (0x41306, 24 09:04)
-- [ronda] TAREFAS COM ERRO: BackupDriveVideos (0x1, 25 14:40)
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 25 06:10)
 - [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 25 06:20)
-- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 25 13:20)
-- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 259 h (limite 30 h)
+- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 25 17:20)
+- [ronda] TAREFAS COM ERRO: MonitorArgon (0x41306, 25 19:14)
+- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 263 h (limite 30 h)
 - [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 - [ronda] hp: !! servicos falhos: systemd-coredump@4-1306338-0.service
 - [ronda] sti: [sti] !! FORA
 - [ronda] asus: !! servicos falhos: user@113.service
 - [ronda] asus: !! servicos do usuario falhos: filter-chain.service
 
-## Casos abertos (122)
+## Casos abertos (125)
 - [revisar] tarefa ClaudeCodeVideo terminou com erro 1 (gemini-4-argon)
 - [revisar] [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 04 01:30) (gemini-4-argon)
 - [revisar] [ronda] TAREFAS COM ERRO: RecapCentralCasaLiberar (0x1, 04 21:05) (gemini-4-argon)
@@ -154,7 +157,10 @@
 - [consertar] Reel Advance Solar: sem sucesso há 497 h (limite 30 h) (-)
 - [consertar] [ronda] TAREFAS COM ERRO: DriveChaveConferir (0x1, 25 09:54) (-)
 - [consertar] [ronda] TAREFAS COM ERRO: VigiaChats (0x41306, 25 10:10) (-)
-- [vigia_rodando] [ronda] TAREFAS COM ERRO: BackupDriveVideos (0x1, 25 14:40) (-)
+- [consertar] [ronda] TAREFAS COM ERRO: BackupDriveVideos (0x1, 25 14:40) (-)
+- [consertar] _parceiro_20261225.log: mesmo erro 5x (-)
+- [consertar] TikTok: sem sucesso há 20 h (limite 8 h) (-)
+- [vigia] _parceiro_20261225.log: mesmo erro 6x (-)
 
 ## Últimos fechados
 - [falso] [ronda] hp: !! servicos falhos: systemd-coredump@4-1306338-0.service — - / -

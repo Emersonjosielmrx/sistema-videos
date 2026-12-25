@@ -36,13 +36,12 @@ do botão). Pode aparecer em mais cenas. Nunca cubra, estique, espelhe, recolora
   título com espessura que entra girando, partículas em profundidade, foto do produto girando num cartão. No máximo
   1 peça 3D por cena (pesa no render).
 
-## PERSONAGENS E BORDÕES (28/10)
-Se `cenas[i].quem` existe, o anúncio é falado por personagens (voz clonada): mostre QUEM fala (nome pequeno no
-canto/pílula na cor dele) e passe `cores={{Nome: '#cor'}}` ao Karaoke (cada palavra já vem com `falante`). Se
-`cenas[i].bordao` existe, o áudio original dele toca de `bordao.ini` a `bordao.fim` (já está na narração): escreva
-`bordao.texto` ENORME na tela nesse tempo com `<Surgir como="carimbo">` + `<Impacto em>`; é o momento da piada.
-`bordao.texto` vazio = não escreva nada (só o Impacto). Nunca escreva `bordao.nome` nem descrição do áudio
-("(risada de...)"): em 28/10 "RISADA DE PICA-PAU" vazou na vertical e 3 jurados deram grave.
+## PERSONAGENS, BORDÕES, MEMES E ENGAJAMENTO (25/12)
+Se `cenas[i].quem` existe, o anúncio é falado por personagens: identifique QUEM fala no canto/pílula na cor dele. Se `cenas[i].bordao` existe, o áudio original toca de `bordao.ini` a `bordao.fim` (já está na narração): escreva `bordao.texto` ENORME com `<Surgir como="carimbo">` + `<Impacto em>`. Nunca escreva `bordao.nome` ou descrição do áudio.
+
+### Memes e Engajamento (Obrigatório)
+- **Memes (1s):** insira memes visuais ligados à emoção da cena (catálogo: `D:\hipercool-videos\config\memes_catalogo.json`). Use com `<Surgir como="pop" />` por apenas 1s para não quebrar o ritmo.
+- **Engajamento:** inclua uma pergunta de engajamento no meio do vídeo (referência: `community_hooks.py`) para estimular comentários, de forma integrada ao tema e com movimento (flutuar).
 
 ## VIVO — a foto se mexe por dentro (28/10, do historias-em-frames)
 `cenas[i].vivo` traz o que já foi preparado da foto: `profundidade`, `camadas`, `recorte` + `fundo_limpo` +

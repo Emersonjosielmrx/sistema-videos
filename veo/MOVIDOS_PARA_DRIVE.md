@@ -5056,3 +5056,47 @@ Não mexido: `assets\overlays\elemental`, `mascote_mov`, `memes_img`, `_download
   - stand-up_ia_20261203_062009_intro.mp4
   - stand-up_ia_20261203_062009_prop.mp4
   - stand-up_ia_20261203_062009_punch.mp4
+
+## 2026-12-25 17:10 — 233 MB movidos
+
+- **D:\veo\beta\pos_producao\tmp\_montar_final** -> `manhwa-drive:veo_backups/render_tmp` (233 MB) — 40 arquivos:
+  - aulas_ia_20261203_194213_final.mp4
+  - aulas_ia_20261203_194213_imp.mp4
+  - aulas_ia_20261203_194213_intro.mp4
+  - aulas_ia_20261203_194213_prop.mp4
+  - aulas_ia_20261203_194213_punch.mp4
+  - cassetadas_ia_20261203_165919_final.mp4
+  - cassetadas_ia_20261203_165919_imp.mp4
+  - cassetadas_ia_20261203_165919_intro.mp4
+  - cassetadas_ia_20261203_165919_prop.mp4
+  - cassetadas_ia_20261203_165919_punch.mp4
+  - danca_e_musica__20261203_174136_final.mp4
+  - danca_e_musica__20261203_174136_imp.mp4
+  - danca_e_musica__20261203_174136_intro.mp4
+  - danca_e_musica__20261203_174136_prop.mp4
+  - danca_e_musica__20261203_174136_punch.mp4
+  - danca_e_musica__20261203_201004_final.mp4
+  - danca_e_musica__20261203_201004_imp.mp4
+  - danca_e_musica__20261203_201004_intro.mp4
+  - danca_e_musica__20261203_201004_prop.mp4
+  - danca_e_musica__20261203_201004_punch.mp4
+  - fofos_e_absurdo_20261203_185432_final.mp4
+  - fofos_e_absurdo_20261203_185432_imp.mp4
+  - fofos_e_absurdo_20261203_185432_intro.mp4
+  - fofos_e_absurdo_20261203_185432_prop.mp4
+  - fofos_e_absurdo_20261203_185432_punch.mp4
+  - ilusoes_de_otic_20261203_162750_final.mp4
+  - ilusoes_de_otic_20261203_162750_imp.mp4
+  - ilusoes_de_otic_20261203_162750_intro.mp4
+  - ilusoes_de_otic_20261203_162750_prop.mp4
+  - ilusoes_de_otic_20261203_162750_punch.mp4
+  - motivacao_ia_20261203_155709_final.mp4
+  - motivacao_ia_20261203_155709_imp.mp4
+  - motivacao_ia_20261203_155709_intro.mp4
+  - motivacao_ia_20261203_155709_prop.mp4
+  - motivacao_ia_20261203_155709_punch.mp4
+  - transformacao_20261203_065531_final.mp4
+  - transformacao_20261203_065531_imp.mp4
+  - transformacao_20261203_065531_intro.mp4
+  - transformacao_20261203_065531_prop.mp4
+  - transformacao_20261203_065531_punch.mp4

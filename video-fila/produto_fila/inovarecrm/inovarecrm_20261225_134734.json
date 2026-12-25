@@ -1,0 +1,132 @@
+{
+ "conta": "inovarecrm",
+ "produto": "crm_chatwoot",
+ "marca": "Inovare CRM",
+ "titulo": "CRM para agências: tickets e vendas separados",
+ "legenda": "Organize seu atendimento e mantenha o foco comercial. Entenda como o CRM Chatwoot IA separa tickets de vendas.\n\nConfira o link no perfil.\n\n👉 Chame no direct • link no perfil",
+ "roteiro": {
+  "gancho_tela": "Gestão de tickets e vendas",
+  "pergunta_cliente": "Dá para separar os pedidos de ajustes das novas vendas dos clientes?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Eu perdia o controle quando pedidos de alteração se misturavam com o histórico de vendas.",
+    "visual": "apresentador",
+    "cenario_en": "a clean and modern office, well lit, professional atmosphere",
+    "destaques": [
+     "perdia o controle",
+     "pedidos de alteração"
+    ],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261224_150337_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "O CRM Chatwoot IA organiza chamados e vendas em fluxos distintos, mantendo cada histórico separado.",
+    "visual": "veo",
+    "prompt_en": "a professional creative agency office desk with a laptop, clean workspace, soft natural light, cinematic shot",
+    "destaques": [
+     "organiza chamados",
+     "fluxos distintos"
+    ],
+    "conversa": [
+     {
+      "de": "cliente",
+      "texto": "Preciso ajustar o layout desse post."
+     },
+     {
+      "de": "empresa",
+      "texto": "Ticket criado. Nossa equipe de suporte já recebeu seu pedido."
+     },
+     {
+      "de": "cliente",
+      "texto": "Obrigado! E sobre o novo contrato?"
+     },
+     {
+      "de": "empresa",
+      "texto": "O comercial já está cuidando disso na sua ficha de cliente."
+     }
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Hoje minha equipe atende demandas de suporte sem perder o foco nas novas oportunidades comerciais.",
+    "visual": "apresentador",
+    "cenario_en": "a clean and modern office, well lit, professional atmosphere",
+    "destaques": [
+     "atende demandas"
+    ],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261224_150337_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261224_150337_1.png"
+   }
+  ],
+  "legenda": "Organize seu atendimento e mantenha o foco comercial. Entenda como o CRM Chatwoot IA separa tickets de vendas.\n\nConfira o link no perfil.",
+  "titulo": "CRM para agências: tickets e vendas separados",
+  "modelo_roteiro": "antigravity/gemini-3.8-flash-tiered (Argon falhou)",
+  "pauta_id": "agencia_projetos_suporte",
+  "pauta_tipo": "caso_de_uso",
+  "tempo_roteiro_s": 38,
+  "tentativas_roteiro": 1
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "pica_pau",
+ "efeito_transicao": "fogo",
+ "trilha": "Beyond - Patrick Patrikios.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\inovarecrm_20261225_134734\\dono_3.mp4",
+ "duracao_s": 33.52,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-25T15:38:19",
+ "variante": "quatro_veo",
+ "cenas_dono_feitas": [
+  1,
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [
+  2
+ ],
+ "veo_extra_feitos": [
+  "cartao"
+ ],
+ "veo_total": 4,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 5.16,
+   "fala": "Dá para separar os pedidos de ajustes das novas vendas dos clientes?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 5.16,
+   "fim": 12.91,
+   "fala": "Eu perdia o controle quando pedidos de alteração se misturavam com o histórico de vendas.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 12.91,
+   "fim": 21.83,
+   "fala": "O CRM Chatwoot IA organiza chamados e vendas em fluxos distintos, mantendo cada histórico separado.",
+   "tipo": "veo"
+  },
+  {
+   "n": 3,
+   "ini": 21.83,
+   "fim": 29.58,
+   "fala": "Hoje minha equipe atende demandas de suporte sem perder o foco nas novas oportunidades comerciais.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 29.58,
+   "fim": 33.52,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ]
+}

@@ -5418,5 +5418,15 @@
   "descricao": "Código/debug text sobreposto na parte superior (linhas de script coloridas em magenta/amarelo/azul) enquanto gameplay acontece embaixo",
   "origem": "aplicado pela sessão: Aplicação em src/videos/inovarecrm_20261225_111313/Video.tsx para CRM",
   "em": "2026-12-25T12:50:01"
+ },
+ {
+  "descricao": "Cor amarela/verde limão vibrante no texto em tela",
+  "origem": "aplicado pela sessão: claude-code-video/advance_novoestrela_20261225_190047/Video.tsx: Usei cor amarela vibrante #DFFF00 nas palavras-chave das legendas para contraste.",
+  "em": "2026-12-25T19:58:42"
+ },
+ {
+  "descricao": "Sobreposição de imagens (transparência) para comparar cenas ou mostrar evolução",
+  "origem": "aplicado pela sessão: claude-code-video/advance_novoestrela_20261225_190047/Video.tsx: Usei sobreposição de imagens com transparência para comparar antes e depois na cena de projeto.",
+  "em": "2026-12-25T19:58:43"
  }
 ]

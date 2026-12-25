@@ -264,12 +264,12 @@
    "email": "msenergypara@gmail.com",
    "apelido": "msenergypara",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-25T04:49",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-12-25T16:50",
+   "erros_seguidos": 2,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 248,
-    "erros": 809,
+    "erros": 810,
     "seg_total": 7809.0
    },
    "volta_exata": false,
@@ -285,13 +285,13 @@
    "email": "murilodoctor192@gmail.com",
    "apelido": "murilodoctor192",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-25T10:47",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-12-25T16:49",
+   "erros_seguidos": 2,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "volta_exata": false,
    "stats": {
     "ok": 17,
-    "erros": 62,
+    "erros": 63,
     "seg_total": 508.1
    },
    "ultimo_erro": "murilodoctor192: ressincronização pelo cofre falhou (conta deslogada?)",
@@ -460,12 +460,12 @@
    "email": "fabiovideoseducativos@gmail.com",
    "apelido": "fabiovideoseducativos",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-25T06:18",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-25T18:25",
+   "erros_seguidos": 1,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 253,
-    "erros": 154,
+    "erros": 155,
     "seg_total": 11980.5
    },
    "ultimo_erro": "fabiovideoseducativos: ressincronização pelo cofre falhou (conta deslogada?)",
@@ -500,22 +500,19 @@
    "email": "vendeafiliados3@gmail.com",
    "apelido": "vendeafiliados3",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-20T16:24",
-   "erros_seguidos": 2,
+   "ultimo_uso": "2026-12-25T19:54",
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 67,
-    "erros": 166,
-    "seg_total": 2673.4
+    "ok": 81,
+    "erros": 167,
+    "seg_total": 5152.1
    },
-   "ultimo_erro": "vendeafiliados3: ressincronização pelo cofre falhou (conta deslogada?)",
+   "ultimo_erro": "passou de 580s (a VPS já desistiu): corto para não gastar cota",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "volta_exata": false,
    "voltou_em": "2026-11-16T03:52",
-   "confirmar_volta": true,
-   "espera_min": 180,
-   "sem_cota_ate": "2026-11-26T14:55",
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "confirmar_volta": true
   },
   {
    "email": "en1653964@gmail.com",
