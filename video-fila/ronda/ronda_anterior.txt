@@ -1,41 +1,37 @@
-RONDA AUTOMATICA 25/12 02:20 (PC1)
+RONDA AUTOMATICA 25/12 06:20 (PC1)
 ########## PC1
-RONDA PC1 25/12 02:21
-[MAQUINA] D livre 7,7 GB | C livre 18,7 GB | RAM livre 8 GB | commit 21,9 GB | CPU 100%
+RONDA PC1 25/12 06:20
+[MAQUINA] D livre 7,2 GB | C livre 19,4 GB | RAM livre 5,8 GB | commit 25,9 GB | CPU 100%
 [POSTAGEM] ligada
-[TAREFAS COM ERRO] 13
+[TAREFAS COM ERRO] 12
   - AdvanceSolar_Carrossel (0x41306, 24 22:00)
   - AnimeShortV2UmaVez (0x41306, 24 09:04)
-  - BuscarFontesCampeas (0x1, 24 06:10)
-  - DecisorAB (0x1, 24 06:20)
+  - BuscarFontesCampeas (0x1, 25 06:10)
+  - DecisorAB (0x1, 25 06:20)
+  - EscadaCelulares (0x1, 25 05:10)
   - GloboSolar_Carrossel (0x41306, 24 23:20)
   - GloboSolar_Reel (0x41306, 24 21:20)
-  - MSEnergy_VigiaClientes (0x1, 25 02:15)
-  - PrioridadeVSCode (0x41306, 25 02:12)
-  - Produto_Videos (0x41306, 24 13:41)
-  - SincronizarPoolKaggle (0x41306, 25 02:10)
-  - VigiaChats (0x41306, 25 02:10)
-  - VigiaMemoria (0x41306, 25 02:13)
-  - VigiaVideos (0x1, 25 02:15)
+  - MSEnergy_VigiaClientes (0x1, 25 06:15)
+  - PrioridadeVSCode (0x41306, 25 06:12)
+  - VigiaChats (0x41306, 25 06:10)
+  - VigiaMemoria (0x41306, 25 06:13)
+  - VigiaVideos (0x1, 25 06:15)
 [LACOS] todos vivos
 [PONTES KAGGLE/COLAB] 69 portas abertas
 [CELULARES adb] 0 conectados (esperado 5: A2 G20 A3 S20 S20U): 
-[ALARMES DO VIGIA] (relatorio de 8 min atras)
+[ALARMES DO VIGIA] (relatorio de -1 min atras)
   - tarefa AdvanceSolar_Reel DESLIGADA
   - tarefa AdvanceSolar_Carrossel terminou com erro 267014
   - tarefa GloboSolar_Reel terminou com erro 267014
   - tarefa GloboSolar_Carrossel terminou com erro 267014
-  - tiktok: 2 posts até 02:10, normal ~7
-  - tiktok: mesmo erro 72x em 6 h
-  - tiktok: mesmo erro 22x em 6 h
-  - tiktok: mesmo erro 17x em 6 h
-  - facebook: mesmo erro 10x em 6 h
-  - facebook: mesmo erro 9x em 6 h
-  - facebook: mesmo erro 6x em 6 h
-  - Carrossel Advance Solar: sem sucesso há 496 h (limite 30 h)
-  - Carrossel Globo Solar: sem sucesso há 411 h (limite 30 h)
-  - Reel Advance Solar: sem sucesso há 494 h (limite 30 h)
-  - Reel Globo Solar: sem sucesso há 369 h (limite 30 h)
+  - tiktok: 6 posts até 06:20, normal ~14
+  - tiktok: mesmo erro 184x em 6 h
+  - tiktok: mesmo erro 54x em 6 h
+  - tiktok: mesmo erro 45x em 6 h
+  - Carrossel Advance Solar: sem sucesso há 500 h (limite 30 h)
+  - Carrossel Globo Solar: sem sucesso há 415 h (limite 30 h)
+  - Reel Advance Solar: sem sucesso há 498 h (limite 30 h)
+  - Reel Globo Solar: sem sucesso há 373 h (limite 30 h)
   - Longos no YouTube: sem sucesso há 9999 h (limite 36 h)
   - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
   - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
@@ -44,26 +40,30 @@ RONDA PC1 25/12 02:21
   - [ronda] TAREFAS COM ERRO: AnimeShortV2UmaVez (0x41306, 24 09:04)
   - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 24 06:10)
   - [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 24 06:20)
+  - [ronda] TAREFAS COM ERRO: EscadaCelulares (0x1, 25 05:10)
   - [ronda] TAREFAS COM ERRO: GloboSolar_Carrossel (0x41306, 24 23:20)
   - [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 24 21:20)
-  - [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 245 h (limite 30 h)
+  - [ronda] TAREFAS COM ERRO: PrioridadeVSCode (0x41306, 25 05:12)
+  - [ronda] TAREFAS COM ERRO: VigiaChats (0x41306, 25 05:10)
+  - [ronda] TAREFAS COM ERRO: VigiaMemoria (0x41306, 25 05:13)
+  - [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 249 h (limite 30 h)
   - [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
   - [ronda] hp: !! servicos falhos: systemd-coredump@4-1306338-0.service
   - [ronda] sti: [sti] !! FORA
   - [ronda] asus: !! servicos falhos: user@113.service
   - [ronda] asus: !! servicos do usuario falhos: filter-chain.service
-[RELATORIOS VELHOS] Diario supervisor (11 h), Estado fila Facebook (6 h)
-[ANUNCIOS REMOTION] ultimo: globosolarenergiag_20261225_000046 (0,3 h atras)
-[LOGS COM TRACEBACK no fim do log (mexidos na ultima hora)] gerar_diario.log (1), vigia_clientes.log (6), lote_noturno.log (1)
+[RELATORIOS VELHOS] Diario supervisor (15 h), Estado fila Facebook (10 h)
+[ANUNCIOS REMOTION] ultimo: msenergycap_20261225_040106 (0,2 h atras)
+[LOGS COM TRACEBACK no fim do log (mexidos na ultima hora)] buscar_fontes_campeas.log (12), vigia_clientes.log (6)
 [FACEBOOK] pontes: 18558 ok, 18569 ok / travas de PID morto: 0 / bloqueios 368 em 2h: 0
 [CELULARES] posts PRONTO hoje: 0 / ultimo: 17/12 18:58:15 20261219_2105_A3_el2054: PRONTO 
-[SUPERVISOR] Shorts parceiro AGENDADO hoje: 15 / TikTok OK hoje: 2
+[SUPERVISOR] Shorts parceiro AGENDADO hoje: 15 / TikTok OK hoje: 6
 [INSTAGRAM] OK hoje: 0 / falhas de link publico (uguu/litterbox): 0 / ultimo OK: nenhum
 [TAREFAS ATRASADAS] nenhuma
 [INVENTARIO] 294 tarefas / novas: 0 / sumiram: 0
 [HANDOFFS 24h no PC1] 
 [VIEWS 24h x 24h antes] 25 canais medidos | coleta de 1 h atras
-[KAGGLE] GPUs curto 0/46 | longo 0/11 | reserva na meta 1/21 | balanco de 0.1 h atras | canais sem estoque: 4
+[KAGGLE] GPUs curto 0/46 | longo 0/11 | reserva na meta 1/21 | balanco de 0.2 h atras | canais sem estoque: 4
   !! NENHUMA GPU do Kaggle rodando
 [ESTADO] arquivos .json de controle conferidos em 15 pastas | vazios/quebrados: 0
 [CATALOGO] 41 projetos (ativo 32, parado 4, parcial 4, teste 1) | 221 tarefas com dono | 24 avulsas | sem dono: 35 | avisos: 36
@@ -92,41 +92,39 @@ RONDA PC1 25/12 02:21
   !! AVISO catalogo: TAREFA SEM DONO no catalogo (ligada): JacquelineXttsRvc
   !! AVISO catalogo: TAREFA SEM DONO no catalogo (ligada): LogarColab7
   !! AVISO catalogo: TAREFA SEM DONO no catalogo (ligada): LogarFilaDona
-[PRODUCAO DE VIDEO] (do catalogo) ok: parceiro 0h, anuncios 5h, empresas 0h, produtos 7h, ia-midia 7h, celulares 0h
-  !! manhwa-react parado ha 246 h (limite 30 h)
+[PRODUCAO DE VIDEO] (do catalogo) ok: parceiro 0h, anuncios 0h, empresas 3h, produtos 11h, ia-midia 1h, celulares 1h
+  !! manhwa-react parado ha 250 h (limite 30 h)
 !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 ########## NOTEBOOKS
-[asusx] disco 28% | carga 3.78 | ram livre 9341 MB | ligado desde 2026-12-19 08:13:05
-  temperatura max 71 C
-[hp] disco 40% | carga 0.00 | ram livre 6323 MB | ligado desde 2026-12-19 08:13:56
+[asusx] disco 28% | carga 0.00 | ram livre 10219 MB | ligado desde 2026-12-19 08:13:05
+  temperatura max 43 C
+[hp] disco 40% | carga 0.12 | ram livre 6097 MB | ligado desde 2026-12-19 08:13:56
   !! servicos falhos: systemd-coredump@4-1306338-0.service 
   temperatura max 58 C
 [sti] !! FORA
-[x200ma] disco 19% | carga 0.32 | ram livre 1154 MB | ligado desde 2026-12-22 11:42:36
-  temperatura max 51 C
-[itau] disco 40% | carga 4.59 | ram livre 9241 MB | ligado desde 2026-12-19 08:13:18
-  temperatura max 94 C
-  !! TEMPERATURA ACIMA DE 90 C (94 C)
-[asus] disco 10% | carga 0.02 | ram livre 935 MB | ligado desde 2026-11-27 12:12:25
+[x200ma] disco 19% | carga 1.46 | ram livre 747 MB | ligado desde 2026-12-22 11:42:36
+  temperatura max 52 C
+[itau] disco 40% | carga 0.08 | ram livre 10534 MB | ligado desde 2026-12-19 08:13:18
+  temperatura max 53 C
+[asus] disco 10% | carga 0.00 | ram livre 926 MB | ligado desde 2026-11-27 12:12:25
   !! servicos falhos: user@113.service 
   !! servicos do usuario falhos: filter-chain.service 
-  temperatura max 79 C
+  temperatura max 75 C
 ########## VPS
-[hermes-prod] disco 69% | ram livre 5615 MB
-  !! servico falho: hermes-backup-vps.service
+[hermes-prod] disco 69% | ram livre 5598 MB
   !! backup_v2.log: [backup] ERRO: container infra_postgres não encontrado
-[hermes-staging] disco 36% | ram livre 16493 MB
-  !! container parou recente: evo3_evolution.1.p9shgajxnfx4c58ietrdosnov Exited (137) 2 hours ago
-  !! container parou recente: evo3_evolution.1.fu9mtrz8q2pxadtl7z1f9xrg1 Exited (137) 8 hours ago
-  !! container parou recente: evo3_evolution.1.ezunfgz8r5f06nncdb45rku7u Exited (137) 14 hours ago
-  !! container parou recente: evo3_evolution.1.yjgrup02wnz4vhsh8ztgmj6qt Exited (137) 20 hours ago
-[hermes-bloqueio] disco 89% | ram livre 5119 MB
+[hermes-staging] disco 36% | ram livre 16536 MB
+  !! container parou recente: evo3_evolution.1.jylkm8hl0snaj3ckf47nuxrel Exited (137) 26 minutes ago
+  !! container parou recente: evo3_evolution.1.p9shgajxnfx4c58ietrdosnov Exited (137) 6 hours ago
+  !! container parou recente: evo3_evolution.1.fu9mtrz8q2pxadtl7z1f9xrg1 Exited (137) 12 hours ago
+  !! container parou recente: evo3_evolution.1.ezunfgz8r5f06nncdb45rku7u Exited (137) 18 hours ago
+[hermes-bloqueio] disco 88% | ram livre 5488 MB
   !! servico falho: systemd-networkd-wait-online.service
-  !! VPS hermes-bloqueio DISCO ACIMA DE 85% (89%)
+  !! VPS hermes-bloqueio DISCO ACIMA DE 85% (88%)
 ########## CELULARES
 [s20] !! sem ssh
-[s20ultra] ok | bateria 100% FULL | 36.6 C
-[a2] ok | bateria 100% FULL | 34.4 C
+[s20ultra] ok | bateria 100% FULL | 35.8 C
+[a2] ok | bateria 100% FULL | 34.1 C
 [a3] !! sem ssh
 [g20] !! sem ssh
 ########## OMARCHY (creditos das IAs, vigias, chats - gravado pela Omarchy)
@@ -191,4 +189,4 @@ RONDA PC1 25/12 02:21
    dona: oi
    chat: Oi! Como posso ajudar?
 (omarchy.txt gravado 28/11 13:47)
-  !! parte da Omarchy velha ha 38200 min (Omarchy desligada ou timer ronda-omarchy parado)
+  !! parte da Omarchy velha ha 38438 min (Omarchy desligada ou timer ronda-omarchy parado)

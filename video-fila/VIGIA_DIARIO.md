@@ -1933,3 +1933,6 @@ ecap longo: 25 de 25 GPUs sem conta (sem conta livre/verificada); contas verific
 - Causa provável: Consumo normal de espaço pela produção e cache de vídeos, mantendo-se acima do patamar mínimo de 8 GB.
 - CONSERTO PROPOSTO: Nenhum (Modo Só Aviso ativo — nenhuma limpeza ou alteração de código realizada).
 - Estado: NADA A FAZER
+
+## 20261225_0518 — recap longo: alimentador inativo no PC1 (religado) e 25/25 GPUs sem conta verificada
+- Motivo / O que achei: Recap longo com 25 de 25 GPUs sem conta livre/verificada e alimentador inativo no PC1. | Causa provável: Limite de cota diária do YouTube/serviço e estado de parada do alimentador. | CONSERTO PROPOSTO: Nenhum necessário no código; aguardar renovação de cota/contas e verificação do PC2. | Estado: NADA A FAZER

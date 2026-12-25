@@ -21110,5 +21110,75 @@
     "tamanho": 20152011,
     "em": "2026-12-25T03:27:42-03:00",
     "nota": "parceiro @kaijinre: análise do vídeo pronto ok; dono liberou a produção em 16/10"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\veo\\limpos\\curiosidades_ia_20261225_032631.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\veo\\limpos\\curiosidades_ia_20261225_032631.mp4",
+    "status": "aprovado",
+    "tamanho": 6825799,
+    "em": "2026-12-25T04:29:35-03:00",
+    "nota": "Veo limpo (bin/limpar_veo.py): pedido do dono 15/10, InventoReact/ManhwaReact"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\veo\\limpos\\curiosidades_ia_20261225_034929.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\veo\\limpos\\curiosidades_ia_20261225_034929.mp4",
+    "status": "aprovado",
+    "tamanho": 7986186,
+    "em": "2026-12-25T04:33:59-03:00",
+    "nota": "Veo limpo (bin/limpar_veo.py): pedido do dono 15/10, InventoReact/ManhwaReact"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\veo\\limpos\\segredos_do_oce_20261225_033616.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\veo\\limpos\\segredos_do_oce_20261225_033616.mp4",
+    "status": "aprovado",
+    "tamanho": 6603311,
+    "em": "2026-12-25T04:49:10-03:00",
+    "nota": "Veo limpo (bin/limpar_veo.py): pedido do dono 15/10, InventoReact/ManhwaReact"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\veo\\limpos\\robos_desastrad_20261225_042825.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\veo\\limpos\\robos_desastrad_20261225_042825.mp4",
+    "status": "aprovado",
+    "tamanho": 6998176,
+    "em": "2026-12-25T05:32:21-03:00",
+    "nota": "Veo limpo (bin/limpar_veo.py): pedido do dono 15/10, InventoReact/ManhwaReact"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\animes recap\\shorts\\sem-obra-172087_cap1_20261219\\video.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\animes recap\\shorts\\sem-obra-172087_cap1_20261219\\video.mp4",
+    "status": "aprovado",
+    "tamanho": 22583834,
+    "em": "2026-12-25T05:34:39-03:00",
+    "nota": "parceiro @kaijinre: análise do vídeo pronto ok; dono liberou a produção em 16/10"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\animes recap\\shorts\\sem-obra-9380fb_cap1_20261203\\video.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\animes recap\\shorts\\sem-obra-9380fb_cap1_20261203\\video.mp4",
+    "status": "aprovado",
+    "tamanho": 18005440,
+    "em": "2026-12-25T05:38:36-03:00",
+    "nota": "parceiro @kaijinre: análise do vídeo pronto ok; dono liberou a produção em 16/10"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\veo\\limpos\\ilusoes_de_otic_20261225_050736.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\veo\\limpos\\ilusoes_de_otic_20261225_050736.mp4",
+    "status": "aprovado",
+    "tamanho": 8450469,
+    "em": "2026-12-25T06:28:32-03:00",
+    "nota": "Veo limpo (bin/limpar_veo.py): pedido do dono 15/10, InventoReact/ManhwaReact"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\animes recap\\shorts\\sem-obra-878c22_cap1_20261222\\video.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\animes recap\\shorts\\sem-obra-878c22_cap1_20261222\\video.mp4",
+    "status": "aprovado",
+    "tamanho": 40853918,
+    "em": "2026-12-25T06:30:14-03:00",
+    "nota": "parceiro @kaijinre: análise do vídeo pronto ok; dono liberou a produção em 16/10"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\veo\\limpos\\dicas_financeir_20261225_063734.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\veo\\limpos\\dicas_financeir_20261225_063734.mp4",
+    "status": "aprovado",
+    "tamanho": 8844070,
+    "em": "2026-12-25T07:28:42-03:00",
+    "nota": "Veo limpo (bin/limpar_veo.py): pedido do dono 15/10, InventoReact/ManhwaReact"
+  },
+  "d:\\sistema\\0-base-compartilhada\\hipercool-materiais\\veo\\limpos\\robos_desastrad_20261225_060645.mp4": {
+    "arquivo": "D:\\sistema\\0-BASE-COMPARTILHADA\\hipercool-materiais\\veo\\limpos\\robos_desastrad_20261225_060645.mp4",
+    "status": "aprovado",
+    "tamanho": 8974757,
+    "em": "2026-12-25T07:35:21-03:00",
+    "nota": "Veo limpo (bin/limpar_veo.py): pedido do dono 15/10, InventoReact/ManhwaReact"
   }
 }

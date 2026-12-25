@@ -1,4 +1,4 @@
-# Vigilância 24 h — 2026-12-25T04:01:28
+# Vigilância 24 h — 2026-12-25T08:01:30
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
@@ -7,35 +7,35 @@
 - tarefa AdvanceSolar_Carrossel terminou com erro 267014
 - tarefa GloboSolar_Reel terminou com erro 267014
 - tarefa GloboSolar_Carrossel terminou com erro 267014
-- tiktok: 4 posts até 04:00, normal ~10
-- tiktok: mesmo erro 117x em 6 h
-- tiktok: mesmo erro 38x em 6 h
-- tiktok: mesmo erro 27x em 6 h
-- facebook: mesmo erro 10x em 6 h
-- facebook: mesmo erro 9x em 6 h
-- facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 498 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 413 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 496 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 371 h (limite 30 h)
+- tiktok: mesmo erro 185x em 6 h
+- tiktok: mesmo erro 58x em 6 h
+- tiktok: mesmo erro 44x em 6 h
+- Carrossel Advance Solar: sem sucesso há 502 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 417 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 500 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 375 h (limite 30 h)
 - Longos no YouTube: sem sucesso há 9999 h (limite 36 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - celulares: 5 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: AdvanceSolar_Carrossel (0x41306, 24 22:00)
 - [ronda] TAREFAS COM ERRO: AnimeShortV2UmaVez (0x41306, 24 09:04)
-- [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 24 06:10)
-- [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 24 06:20)
+- [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 25 06:10)
+- [ronda] TAREFAS COM ERRO: ClaudeCodeVideo (0x41306, 25 07:00)
+- [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 25 06:20)
 - [ronda] TAREFAS COM ERRO: GloboSolar_Carrossel (0x41306, 24 23:20)
 - [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 24 21:20)
-- [ronda] PRODUCAO DE VIDEO: !! anuncios sem nenhum mp4
-- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 247 h (limite 30 h)
+- [ronda] TAREFAS COM ERRO: PrioridadeVSCode (0x41306, 25 07:12)
+- [ronda] TAREFAS COM ERRO: VigiaChats (0x41306, 25 07:10)
+- [ronda] TAREFAS COM ERRO: VigiaMemoria (0x41306, 25 07:13)
+- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 251 h (limite 30 h)
+- [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 - [ronda] hp: !! servicos falhos: systemd-coredump@4-1306338-0.service
 - [ronda] sti: [sti] !! FORA
 - [ronda] asus: !! servicos falhos: user@113.service
 - [ronda] asus: !! servicos do usuario falhos: filter-chain.service
 
-## Casos abertos (118)
+## Casos abertos (119)
 - [revisar] tarefa ClaudeCodeVideo terminou com erro 1 (gemini-4-argon)
 - [revisar] [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 04 01:30) (gemini-4-argon)
 - [revisar] [ronda] TAREFAS COM ERRO: RecapCentralCasaLiberar (0x1, 04 21:05) (gemini-4-argon)
@@ -154,9 +154,9 @@
 - [consertar] tiktok: mesmo erro 6x em 6 h (-)
 - [consertar] [ronda] TAREFAS COM ERRO: VigiaMemoria (0x41306, 25 00:13) (-)
 - [consertar] Carrossel Advance Solar: sem sucesso há 496 h (limite 30 h) (-)
+- [consertar] Reel Advance Solar: sem sucesso há 497 h (limite 30 h) (-)
 
 ## Últimos fechados
-- [falso] [ronda] hp: !! servicos falhos: systemd-coredump@4-1306338-0.service — - / -
 - [falso] [ronda] TAREFAS COM ERRO: AnimeSoloTesteUmaVez (0x1, 24 09:52) — - / -
 - [falso] [ronda] hp: !! servicos falhos: systemd-coredump@4-1306338-0.service — - / -
 - [falso] [ronda] TAREFAS COM ERRO: VigiaChats (0x41306, 24 21:10) — - / -
@@ -171,6 +171,7 @@
 - [dona] tarefa AdvanceSolar_Reel DESLIGADA — gemini-4-argon / -
 - [dona] [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 37 h (limite 30 h) — gemini/gemini-4-hydrogen / -
 - [dona] facebook: mesmo erro 6x em 6 h — gemini/gemini-4-hydrogen / -
+- [falso] [ronda] TAREFAS COM ERRO: VigiaChats (0x41306, 25 04:10) — - / -
 
 ## Placar dos consertadores
 - **gemini-4-argon**: 171 casos, nota 2% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/28 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/4 (voltou 0), sem-sucesso-longos: 0/3 (voltou 0), sem-sucesso-msenergy: 0/5 (voltou 0), postagem-celulares: 0/17 (voltou 0), ronda-tarefa: 0/59 (voltou 0), ronda-producao-de-video: 0/6 (voltou 0), sem-sucesso-cortes: 0/3 (voltou 0), ronda-asusx: 0/7 (voltou 0), ronda-maquinas: 0/2 (voltou 0), ronda-sti: 0/3 (voltou 0), ronda-estado: 0/1 (voltou 0), postagem-facebook: 0/11 (voltou 0), sem-sucesso-claude-code-video: 0/2 (voltou 0), saude-solar: 0/7 (voltou 0), sem-sucesso-postador: 0/1 (voltou 0)

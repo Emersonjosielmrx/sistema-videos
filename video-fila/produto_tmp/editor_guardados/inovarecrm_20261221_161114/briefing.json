@@ -1,0 +1,497 @@
+{
+ "marca": "Inovare CRM",
+ "produto": "CRM Chatwoot IA",
+ "publico": "",
+ "fatos": [
+  "CRM personalizado a partir do Chatwoot, integracao CRM e helpdesk/tickets",
+  "CRM personalizado com IA",
+  "Um CRM feito para o seu negócio a partir do Chatwoot, com atendimento, tickets e histórico de cada cliente em um só lugar."
+ ],
+ "cliente_real": false,
+ "cores": {
+  "marca": "#0284C7",
+  "apoio": "#0F172A",
+  "fundo_escuro": "#0F172A",
+  "destaque": "#0284C7",
+  "texto_sobre_marca": "#FFFFFF"
+ },
+ "arroba": "@inovarecrm",
+ "convite": "Chame no direct",
+ "convite_voz": "Chame a gente no direct.",
+ "titulo": "Sistema de tickets simples e integrado ao atendimento",
+ "gancho_tela": "Sistema de tickets é difícil?",
+ "duracao_s": 33.91,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 5.31,
+   "tipo": "pergunta",
+   "fala": "Meus atendentes vão achar difícil usar um sistema de tickets?",
+   "rotulo": null,
+   "conversa": null,
+   "foto": "img_0.jpg"
+  },
+  {
+   "n": 1,
+   "ini": 4.96,
+   "fim": 13.06,
+   "tipo": "dono",
+   "fala": "Eu evitava usar sistema de tickets achando que a burocracia ia travar a rotina dos meus atendentes.",
+   "rotulo": "O receio",
+   "conversa": null,
+   "video": "dono_1.mp4"
+  },
+  {
+   "n": 2,
+   "ini": 12.71,
+   "fim": 22.56,
+   "tipo": "conversa",
+   "fala": "No CRM Chatwoot IA, o atendimento e os tickets funcionam juntos na mesma tela, sem etapas extras para a equipe.",
+   "rotulo": "Como funciona",
+   "conversa": [
+    {
+     "de": "cliente",
+     "texto": "Oi, meu pedido veio com um item trocado. Pode me ajudar?"
+    },
+    {
+     "de": "empresa",
+     "texto": "Claro! Já abri seu ticket aqui na nossa conversa e puxei seu histórico."
+    },
+    {
+     "de": "cliente",
+     "texto": "Preciso preencher algum formulário?"
+    },
+    {
+     "de": "empresa",
+     "texto": "Não precisa. Nossa equipe já está cuidando da troca por aqui mesmo."
+    }
+   ],
+   "foto": "img_2.jpg"
+  },
+  {
+   "n": 3,
+   "ini": 22.21,
+   "fim": 30.31,
+   "tipo": "dono",
+   "fala": "Hoje minha equipe abre e resolve tickets com leveza, direto no atendimento e sem burocracia.",
+   "rotulo": "O resultado",
+   "conversa": null,
+   "video": "dono_3.mp4"
+  },
+  {
+   "n": 4,
+   "ini": 29.96,
+   "fim": 33.91,
+   "tipo": "cartao",
+   "fala": "Chame a gente no direct.",
+   "rotulo": null,
+   "conversa": null,
+   "foto": "img_4.jpg"
+  }
+ ],
+ "palavras": [
+  {
+   "p": "Meus",
+   "ini": 0.318,
+   "fim": 0.498,
+   "cena": 0
+  },
+  {
+   "p": "atendentes",
+   "ini": 0.51,
+   "fim": 1.208,
+   "cena": 0
+  },
+  {
+   "p": "vão",
+   "ini": 1.22,
+   "fim": 1.376,
+   "cena": 0
+  },
+  {
+   "p": "achar",
+   "ini": 1.388,
+   "fim": 1.676,
+   "cena": 0
+  },
+  {
+   "p": "difícil",
+   "ini": 1.688,
+   "fim": 2.217,
+   "cena": 0
+  },
+  {
+   "p": "usar",
+   "ini": 2.229,
+   "fim": 2.506,
+   "cena": 0
+  },
+  {
+   "p": "um",
+   "ini": 2.518,
+   "fim": 2.578,
+   "cena": 0
+  },
+  {
+   "p": "sistema",
+   "ini": 2.59,
+   "fim": 3.01,
+   "cena": 0
+  },
+  {
+   "p": "de",
+   "ini": 3.022,
+   "fim": 3.131,
+   "cena": 0
+  },
+  {
+   "p": "tickets",
+   "ini": 3.143,
+   "fim": 3.84,
+   "cena": 0
+  },
+  {
+   "p": "Eu",
+   "ini": 4.964,
+   "fim": 5.844,
+   "cena": 1
+  },
+  {
+   "p": "evitava",
+   "ini": 5.844,
+   "fim": 6.564,
+   "cena": 1
+  },
+  {
+   "p": "usar",
+   "ini": 6.564,
+   "fim": 6.844,
+   "cena": 1
+  },
+  {
+   "p": "sistema",
+   "ini": 7.024,
+   "fim": 7.304,
+   "cena": 1
+  },
+  {
+   "p": "de",
+   "ini": 7.304,
+   "fim": 7.544,
+   "cena": 1
+  },
+  {
+   "p": "tickets",
+   "ini": 7.544,
+   "fim": 7.924,
+   "cena": 1
+  },
+  {
+   "p": "achando",
+   "ini": 7.924,
+   "fim": 8.544,
+   "cena": 1
+  },
+  {
+   "p": "que",
+   "ini": 8.544,
+   "fim": 8.684,
+   "cena": 1
+  },
+  {
+   "p": "a",
+   "ini": 8.684,
+   "fim": 8.824,
+   "cena": 1
+  },
+  {
+   "p": "burocracia",
+   "ini": 8.824,
+   "fim": 9.684,
+   "cena": 1
+  },
+  {
+   "p": "ia",
+   "ini": 9.684,
+   "fim": 10.164,
+   "cena": 1
+  },
+  {
+   "p": "travar",
+   "ini": 10.164,
+   "fim": 10.684,
+   "cena": 1
+  },
+  {
+   "p": "a",
+   "ini": 10.684,
+   "fim": 10.844,
+   "cena": 1
+  },
+  {
+   "p": "rotina",
+   "ini": 10.844,
+   "fim": 11.344,
+   "cena": 1
+  },
+  {
+   "p": "dos",
+   "ini": 11.344,
+   "fim": 11.564,
+   "cena": 1
+  },
+  {
+   "p": "meus",
+   "ini": 11.564,
+   "fim": 11.824,
+   "cena": 1
+  },
+  {
+   "p": "atendentes.",
+   "ini": 11.824,
+   "fim": 12.404,
+   "cena": 1
+  },
+  {
+   "p": "No",
+   "ini": 13.207,
+   "fim": 13.327,
+   "cena": 2
+  },
+  {
+   "p": "CRM",
+   "ini": 13.339,
+   "fim": 13.952,
+   "cena": 2
+  },
+  {
+   "p": "Chatwoot",
+   "ini": 13.964,
+   "fim": 14.565,
+   "cena": 2
+  },
+  {
+   "p": "IA",
+   "ini": 14.577,
+   "fim": 15.875,
+   "cena": 2
+  },
+  {
+   "p": "o",
+   "ini": 16.128,
+   "fim": 16.188,
+   "cena": 2
+  },
+  {
+   "p": "atendimento",
+   "ini": 16.2,
+   "fim": 16.873,
+   "cena": 2
+  },
+  {
+   "p": "e",
+   "ini": 16.885,
+   "fim": 16.945,
+   "cena": 2
+  },
+  {
+   "p": "os",
+   "ini": 16.957,
+   "fim": 17.077,
+   "cena": 2
+  },
+  {
+   "p": "tickets",
+   "ini": 17.089,
+   "fim": 17.51,
+   "cena": 2
+  },
+  {
+   "p": "funcionam",
+   "ini": 17.522,
+   "fim": 18.075,
+   "cena": 2
+  },
+  {
+   "p": "juntos",
+   "ini": 18.087,
+   "fim": 18.496,
+   "cena": 2
+  },
+  {
+   "p": "na",
+   "ini": 18.508,
+   "fim": 18.616,
+   "cena": 2
+  },
+  {
+   "p": "mesma",
+   "ini": 18.628,
+   "fim": 19.0,
+   "cena": 2
+  },
+  {
+   "p": "tela",
+   "ini": 19.012,
+   "fim": 19.373,
+   "cena": 2
+  },
+  {
+   "p": "sem",
+   "ini": 19.529,
+   "fim": 19.721,
+   "cena": 2
+  },
+  {
+   "p": "etapas",
+   "ini": 19.734,
+   "fim": 20.13,
+   "cena": 2
+  },
+  {
+   "p": "extras",
+   "ini": 20.142,
+   "fim": 20.599,
+   "cena": 2
+  },
+  {
+   "p": "para",
+   "ini": 20.611,
+   "fim": 20.767,
+   "cena": 2
+  },
+  {
+   "p": "a",
+   "ini": 20.779,
+   "fim": 20.803,
+   "cena": 2
+  },
+  {
+   "p": "equipe",
+   "ini": 20.815,
+   "fim": 21.26,
+   "cena": 2
+  },
+  {
+   "p": "Hoje",
+   "ini": 22.214,
+   "fim": 22.474,
+   "cena": 3
+  },
+  {
+   "p": "minha",
+   "ini": 22.474,
+   "fim": 22.694,
+   "cena": 3
+  },
+  {
+   "p": "equipe",
+   "ini": 22.694,
+   "fim": 23.314,
+   "cena": 3
+  },
+  {
+   "p": "abre",
+   "ini": 23.314,
+   "fim": 23.774,
+   "cena": 3
+  },
+  {
+   "p": "e",
+   "ini": 23.774,
+   "fim": 23.934,
+   "cena": 3
+  },
+  {
+   "p": "resolve",
+   "ini": 23.934,
+   "fim": 24.414,
+   "cena": 3
+  },
+  {
+   "p": "tickets",
+   "ini": 24.414,
+   "fim": 25.034,
+   "cena": 3
+  },
+  {
+   "p": "com",
+   "ini": 25.034,
+   "fim": 25.574,
+   "cena": 3
+  },
+  {
+   "p": "leveza,",
+   "ini": 25.574,
+   "fim": 26.354,
+   "cena": 3
+  },
+  {
+   "p": "direto",
+   "ini": 26.754,
+   "fim": 27.034,
+   "cena": 3
+  },
+  {
+   "p": "no",
+   "ini": 27.034,
+   "fim": 27.174,
+   "cena": 3
+  },
+  {
+   "p": "atendimento",
+   "ini": 27.174,
+   "fim": 27.874,
+   "cena": 3
+  },
+  {
+   "p": "e",
+   "ini": 27.874,
+   "fim": 28.374,
+   "cena": 3
+  },
+  {
+   "p": "sem",
+   "ini": 28.374,
+   "fim": 28.634,
+   "cena": 3
+  },
+  {
+   "p": "burocracia.",
+   "ini": 28.634,
+   "fim": 29.374,
+   "cena": 3
+  },
+  {
+   "p": "Chame",
+   "ini": 30.457,
+   "fim": 30.806,
+   "cena": 4
+  },
+  {
+   "p": "a",
+   "ini": 30.818,
+   "fim": 30.878,
+   "cena": 4
+  },
+  {
+   "p": "gente",
+   "ini": 30.89,
+   "fim": 31.214,
+   "cena": 4
+  },
+  {
+   "p": "no",
+   "ini": 31.226,
+   "fim": 31.322,
+   "cena": 4
+  },
+  {
+   "p": "direct",
+   "ini": 31.335,
+   "fim": 31.948,
+   "cena": 4
+  }
+ ]
+}

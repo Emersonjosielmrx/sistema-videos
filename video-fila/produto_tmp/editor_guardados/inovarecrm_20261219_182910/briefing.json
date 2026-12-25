@@ -1,0 +1,498 @@
+{
+ "marca": "Inovare CRM",
+ "produto": "CRM Chatwoot IA",
+ "publico": "",
+ "fatos": [
+  "CRM personalizado a partir do Chatwoot, integracao CRM e helpdesk/tickets",
+  "CRM personalizado com IA",
+  "Um CRM feito para o seu negócio a partir do Chatwoot, com atendimento, tickets e histórico de cada cliente em um só lugar."
+ ],
+ "cliente_real": false,
+ "cores": {
+  "marca": "#0284C7",
+  "apoio": "#0F172A",
+  "fundo_escuro": "#0F172A",
+  "destaque": "#0284C7",
+  "texto_sobre_marca": "#FFFFFF"
+ },
+ "arroba": "@inovarecrm",
+ "convite": "Chame no direct",
+ "convite_voz": "Chame a gente no direct.",
+ "titulo": "Seu CRM Chatwoot IA já chega configurado",
+ "gancho_tela": "Seu CRM já chega pronto",
+ "duracao_s": 34.37,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 5.24,
+   "tipo": "pergunta",
+   "fala": "Cansado de perder o controle dos clientes no meio das conversas?",
+   "rotulo": null,
+   "conversa": null,
+   "foto": "img_0.jpg"
+  },
+  {
+   "n": 1,
+   "ini": 4.89,
+   "fim": 12.99,
+   "tipo": "dono",
+   "fala": "Eu achava que ter um CRM significava instalar servidor e mexer em código. Isso me fazia adiar a decisão.",
+   "rotulo": "O problema",
+   "conversa": null,
+   "video": "dono_1.mp4"
+  },
+  {
+   "n": 2,
+   "ini": 12.64,
+   "fim": 23.55,
+   "tipo": "veo",
+   "fala": "No CRM Chatwoot IA, você recebe tudo configurado e personalizado com IA, sem lidar com código do Chatwoot.",
+   "rotulo": "Como funciona",
+   "conversa": null,
+   "video": "video_2.mp4"
+  },
+  {
+   "n": 3,
+   "ini": 23.2,
+   "fim": 30.78,
+   "tipo": "dono",
+   "fala": "Hoje minha equipe só usa o sistema e atende melhor, com tudo organizado em um só lugar.",
+   "rotulo": "O resultado",
+   "conversa": null,
+   "video": "dono_3.mp4"
+  },
+  {
+   "n": 4,
+   "ini": 30.43,
+   "fim": 34.37,
+   "tipo": "cartao",
+   "fala": "Chame a gente no direct.",
+   "rotulo": null,
+   "conversa": null,
+   "foto": "img_4.jpg"
+  }
+ ],
+ "palavras": [
+  {
+   "p": "Cansado",
+   "ini": 0.318,
+   "fim": 0.823,
+   "cena": 0
+  },
+  {
+   "p": "de",
+   "ini": 0.835,
+   "fim": 0.931,
+   "cena": 0
+  },
+  {
+   "p": "perder",
+   "ini": 0.943,
+   "fim": 1.304,
+   "cena": 0
+  },
+  {
+   "p": "o",
+   "ini": 1.316,
+   "fim": 1.364,
+   "cena": 0
+  },
+  {
+   "p": "controle",
+   "ini": 1.376,
+   "fim": 1.857,
+   "cena": 0
+  },
+  {
+   "p": "dos",
+   "ini": 1.869,
+   "fim": 2.025,
+   "cena": 0
+  },
+  {
+   "p": "clientes",
+   "ini": 2.037,
+   "fim": 2.506,
+   "cena": 0
+  },
+  {
+   "p": "no",
+   "ini": 2.518,
+   "fim": 2.614,
+   "cena": 0
+  },
+  {
+   "p": "meio",
+   "ini": 2.626,
+   "fim": 2.854,
+   "cena": 0
+  },
+  {
+   "p": "das",
+   "ini": 2.866,
+   "fim": 3.022,
+   "cena": 0
+  },
+  {
+   "p": "conversas",
+   "ini": 3.034,
+   "fim": 3.78,
+   "cena": 0
+  },
+  {
+   "p": "Eu",
+   "ini": 4.892,
+   "fim": 5.232,
+   "cena": 1
+  },
+  {
+   "p": "achava",
+   "ini": 5.232,
+   "fim": 5.592,
+   "cena": 1
+  },
+  {
+   "p": "que",
+   "ini": 5.592,
+   "fim": 5.772,
+   "cena": 1
+  },
+  {
+   "p": "ter",
+   "ini": 5.772,
+   "fim": 5.912,
+   "cena": 1
+  },
+  {
+   "p": "um",
+   "ini": 5.912,
+   "fim": 6.152,
+   "cena": 1
+  },
+  {
+   "p": "CRM",
+   "ini": 6.152,
+   "fim": 6.692,
+   "cena": 1
+  },
+  {
+   "p": "significava",
+   "ini": 6.692,
+   "fim": 7.552,
+   "cena": 1
+  },
+  {
+   "p": "instalar",
+   "ini": 7.552,
+   "fim": 8.092,
+   "cena": 1
+  },
+  {
+   "p": "servidor",
+   "ini": 8.092,
+   "fim": 8.752,
+   "cena": 1
+  },
+  {
+   "p": "e",
+   "ini": 8.752,
+   "fim": 9.132,
+   "cena": 1
+  },
+  {
+   "p": "mexer",
+   "ini": 9.132,
+   "fim": 9.452,
+   "cena": 1
+  },
+  {
+   "p": "em",
+   "ini": 9.452,
+   "fim": 9.632,
+   "cena": 1
+  },
+  {
+   "p": "código.",
+   "ini": 9.632,
+   "fim": 9.992,
+   "cena": 1
+  },
+  {
+   "p": "Isso",
+   "ini": 10.392,
+   "fim": 10.612,
+   "cena": 1
+  },
+  {
+   "p": "me",
+   "ini": 10.612,
+   "fim": 10.912,
+   "cena": 1
+  },
+  {
+   "p": "fazia",
+   "ini": 10.912,
+   "fim": 11.392,
+   "cena": 1
+  },
+  {
+   "p": "adiar",
+   "ini": 11.392,
+   "fim": 11.852,
+   "cena": 1
+  },
+  {
+   "p": "a",
+   "ini": 11.852,
+   "fim": 12.052,
+   "cena": 1
+  },
+  {
+   "p": "decisão.",
+   "ini": 12.052,
+   "fim": 12.472,
+   "cena": 1
+  },
+  {
+   "p": "No",
+   "ini": 13.135,
+   "fim": 13.243,
+   "cena": 2
+  },
+  {
+   "p": "CRM",
+   "ini": 13.255,
+   "fim": 13.892,
+   "cena": 2
+  },
+  {
+   "p": "Chatwoot",
+   "ini": 13.904,
+   "fim": 14.505,
+   "cena": 2
+  },
+  {
+   "p": "IA",
+   "ini": 14.517,
+   "fim": 15.803,
+   "cena": 2
+  },
+  {
+   "p": "você",
+   "ini": 16.056,
+   "fim": 16.272,
+   "cena": 2
+  },
+  {
+   "p": "recebe",
+   "ini": 16.284,
+   "fim": 16.717,
+   "cena": 2
+  },
+  {
+   "p": "tudo",
+   "ini": 16.765,
+   "fim": 17.005,
+   "cena": 2
+  },
+  {
+   "p": "configurado",
+   "ini": 17.017,
+   "fim": 17.714,
+   "cena": 2
+  },
+  {
+   "p": "e",
+   "ini": 17.726,
+   "fim": 17.774,
+   "cena": 2
+  },
+  {
+   "p": "personalizado",
+   "ini": 17.787,
+   "fim": 18.64,
+   "cena": 2
+  },
+  {
+   "p": "com",
+   "ini": 18.652,
+   "fim": 18.796,
+   "cena": 2
+  },
+  {
+   "p": "IA",
+   "ini": 18.808,
+   "fim": 20.106,
+   "cena": 2
+  },
+  {
+   "p": "sem",
+   "ini": 20.347,
+   "fim": 20.551,
+   "cena": 2
+  },
+  {
+   "p": "lidar",
+   "ini": 20.563,
+   "fim": 20.875,
+   "cena": 2
+  },
+  {
+   "p": "com",
+   "ini": 20.888,
+   "fim": 21.056,
+   "cena": 2
+  },
+  {
+   "p": "código",
+   "ini": 21.068,
+   "fim": 21.488,
+   "cena": 2
+  },
+  {
+   "p": "do",
+   "ini": 21.5,
+   "fim": 21.573,
+   "cena": 2
+  },
+  {
+   "p": "Chatwoot",
+   "ini": 21.585,
+   "fim": 22.258,
+   "cena": 2
+  },
+  {
+   "p": "Hoje",
+   "ini": 23.198,
+   "fim": 23.718,
+   "cena": 3
+  },
+  {
+   "p": "minha",
+   "ini": 23.718,
+   "fim": 23.938,
+   "cena": 3
+  },
+  {
+   "p": "equipe",
+   "ini": 23.938,
+   "fim": 24.478,
+   "cena": 3
+  },
+  {
+   "p": "só",
+   "ini": 24.478,
+   "fim": 24.838,
+   "cena": 3
+  },
+  {
+   "p": "usa",
+   "ini": 24.838,
+   "fim": 25.118,
+   "cena": 3
+  },
+  {
+   "p": "o",
+   "ini": 25.118,
+   "fim": 25.278,
+   "cena": 3
+  },
+  {
+   "p": "sistema",
+   "ini": 25.278,
+   "fim": 25.738,
+   "cena": 3
+  },
+  {
+   "p": "e",
+   "ini": 25.738,
+   "fim": 26.298,
+   "cena": 3
+  },
+  {
+   "p": "atende",
+   "ini": 26.298,
+   "fim": 26.598,
+   "cena": 3
+  },
+  {
+   "p": "melhor,",
+   "ini": 26.598,
+   "fim": 27.138,
+   "cena": 3
+  },
+  {
+   "p": "com",
+   "ini": 27.578,
+   "fim": 27.818,
+   "cena": 3
+  },
+  {
+   "p": "tudo",
+   "ini": 27.818,
+   "fim": 28.038,
+   "cena": 3
+  },
+  {
+   "p": "organizado",
+   "ini": 28.038,
+   "fim": 28.978,
+   "cena": 3
+  },
+  {
+   "p": "em",
+   "ini": 28.978,
+   "fim": 29.278,
+   "cena": 3
+  },
+  {
+   "p": "um",
+   "ini": 29.278,
+   "fim": 29.498,
+   "cena": 3
+  },
+  {
+   "p": "só",
+   "ini": 29.498,
+   "fim": 29.638,
+   "cena": 3
+  },
+  {
+   "p": "lugar.",
+   "ini": 29.638,
+   "fim": 29.978,
+   "cena": 3
+  },
+  {
+   "p": "Chame",
+   "ini": 30.921,
+   "fim": 31.27,
+   "cena": 4
+  },
+  {
+   "p": "a",
+   "ini": 31.282,
+   "fim": 31.342,
+   "cena": 4
+  },
+  {
+   "p": "gente",
+   "ini": 31.354,
+   "fim": 31.678,
+   "cena": 4
+  },
+  {
+   "p": "no",
+   "ini": 31.69,
+   "fim": 31.786,
+   "cena": 4
+  },
+  {
+   "p": "direct",
+   "ini": 31.799,
+   "fim": 32.412,
+   "cena": 4
+  }
+ ]
+}
