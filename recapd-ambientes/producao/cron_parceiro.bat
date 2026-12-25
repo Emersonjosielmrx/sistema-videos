@@ -12,5 +12,7 @@ set PYTHONUTF8=1
 set PYTHONIOENCODING=utf-8
 cd /d %BASE%
 echo [%date% %time%] ===== %~1 ===== >> "%LOG%"
-"D:\veo\venv\Scripts\python.exe" bin\parceiro_diario.py %~1 >> "%LOG%" 2>&1
+REM Timeout de 25 min (1500s) para evitar colisao com disparos de 30 em 30 min
+set TIMEOUT_SEC=1500
+powershell -NoProfile -Command "$job = Start-Job -ScriptBlock { & 'D:\veo\venv\Scripts\python.exe' 'bin\parceiro_diario.py' '%~1' }; Wait-Job -Job $job -Timeout %TIMEOUT_SEC% | Out-Null; if ($job.State -eq 'Running') { Stop-Job -Job $job; Remove-Job -Job $job; exit 1 } else { $result = Receive-Job -Job $job; Remove-Job -Job $job; Write-Output $result; exit 0 }" >> "%LOG%" 2>&1
 echo [%date% %time%] %~1 terminou (codigo %ERRORLEVEL%) >> "%LOG%"

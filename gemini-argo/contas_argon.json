@@ -343,9 +343,9 @@
   {
    "email": "e4487017@gmail.com",
    "apelido": "e4487017",
-   "bloqueada": true,
+   "bloqueada": false,
    "ultimo_uso": "2026-12-25T00:04",
-   "erros_seguidos": 3,
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 838,
@@ -356,7 +356,8 @@
    "volta_exata": false,
    "voltou_em": "2026-12-01T00:53",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true
+   "confirmar_volta": true,
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "fabricadeautomacoes0@gmail.com",
@@ -539,20 +540,19 @@
    "email": "emersonjosiel2031@gmail.com",
    "apelido": "emersonjosiel2031",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-21T04:04",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-25T03:47",
+   "erros_seguidos": 2,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 424,
-    "erros": 153,
-    "seg_total": 28719.6
+    "ok": 452,
+    "erros": 163,
+    "seg_total": 32325.6
    },
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "volta_exata": false,
    "voltou_em": "2026-12-14T03:14",
-   "confirmar_volta": true,
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "confirmar_volta": true
   },
   {
    "email": "entrevistacomia@gmail.com",

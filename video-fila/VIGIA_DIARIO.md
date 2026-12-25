@@ -1921,3 +1921,15 @@ ecap longo: 25 de 25 GPUs sem conta (sem conta livre/verificada); contas verific
 - Causa prov�vel: Limite de cota di�ria / controle de contas verificadas e PC2 desligado ou daemon inativo na rede Tailscale.
 - CONSERTO PROPOSTO: Nenhum necess�rio no c�digo (Modo S� Aviso); aguardar renova��o de cota das contas e verificar se o PC2 est� ligado e o daemon ativo.
 - Estado: NADA A FAZER
+
+## 20261225_0019 — Timeout de 25 min no cron_parceiro.bat para evitar colisao (pelo painel)
+- Motivo / O que fiz: Tarefa ParceiroKaijinre-Postagem (0x1, 06/12 01:15) travava porque o ciclo de postagem durava mais de 30 min (06/12 00:15-01:49 = 1h34min) e colidia com o disparo agendado seguinte. Editado D:\recapd-ambientes\producao\cron_parceiro.bat:15-17 adicionando timeout de 25 min (1500s) via PowerShell Start-Job/Wait-Job. Agora o processo e interrompido antes do proximo disparo (intervalo de 30 min).
+- Como conferi: Edit aplicado OK, arquivo lido e confirmado (linhas 15-18), teste com 'status' executou normalmente e log gerou saida esperada.
+- Como desfazer: botao "Desfazer" no painel (pedido 20261225_001913_eb5f)
+- Estado: RESOLVIDO
+
+## 20261225_0235 — Espaço em disco D: em 8.71 GB (acima do limite mínimo de 8 GB)
+- Motivo / O que achei (desktop_vigia.log / WmiObject): Unidade D: com 8.71 GB livres (ligeiramente acima do limite crítico de 8 GB), com conexões SSH para PC2 em timeout contínuo (comum no modo offline/noturno).
+- Causa provável: Consumo normal de espaço pela produção e cache de vídeos, mantendo-se acima do patamar mínimo de 8 GB.
+- CONSERTO PROPOSTO: Nenhum (Modo Só Aviso ativo — nenhuma limpeza ou alteração de código realizada).
+- Estado: NADA A FAZER
