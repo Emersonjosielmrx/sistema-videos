@@ -1,0 +1,9 @@
+Narrador (voz clonada): fatos_desconhecidos
+Voz base: Kokoro
+Config 2 (timbre forte, como as amostras aprovadas): index_rate 0,80, protect 0,33, volume_envelope 0,80 em todas as frases
+Canal: novo_vendasqueescalam  |  título: ELA FOI SUBESTIMADA no MUNDO dos NEGÓCIOS mas AUMENTOU as VENDAS e dominou o mercado
+Vídeo: D:\hipercool-materiais\animes recap\shorts\sem-obra-2fccf0_cap1_20261224\video.mp4
+
+frase 0: kokoro x0.97 | clima epico | tom -1 | index 0.8 | protect 0.33 | vol 0.8 | Você não vai acreditar no que aconteceu a seguir, com o Sebrai Delas 2023 trazendo painéis
+frase 1: kokoro x1.2 | clima normal | tom +0 | index 0.8 | protect 0.33 | vol 0.8 | Acontece que o evento premiou mulheres de negócios e renovou a parceria braba com a Mauríc
+frase 2: kokoro x0.95 | clima tensao | tom -1 | index 0.8 | protect 0.33 | vol 0.8 | E o projeto Donas da Rua usa quadrinhos da Turma da Mônica pra focar no comportamento empr

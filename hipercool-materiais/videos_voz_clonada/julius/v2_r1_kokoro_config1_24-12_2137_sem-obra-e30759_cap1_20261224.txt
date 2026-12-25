@@ -1,0 +1,12 @@
+Narrador (voz clonada): julius
+Voz base: Kokoro
+Config 1 (produção): curva de locutor por frase — index_rate 0,30-0,85 (~0,38 nas normais), protect 0,22-0,41, volume_envelope 0,6-0,9
+Canal: novo_curiosidadesnoturnas  |  título: Como fazer PESCARIA com SEGURANÇA e evitar ACIDENTE com ISCA
+Vídeo: D:\hipercool-materiais\animes recap\shorts\sem-obra-e30759_cap1_20261224\video.mp4
+
+frase 0: kokoro x1.18 | clima engracado | tom +1 | index 0.55 | protect 0.28 | vol 0.74 | O cara usa uma isca de pesca e acaba cravando o negócio bem no próprio gosto.
+frase 1: kokoro x1.24 | clima engracado | tom +1 | index 0.52 | protect 0.28 | vol 0.78 | Isso aí custa dinheiro, rapaz.
+frase 2: kokoro x1.22 | clima normal | tom +1 | index 0.53 | protect 0.22 | vol 0.77 | E fica a dica pra galera que gosta de pescar com milhares de acidentes por aí.
+frase 3: francisca -10% | clima normal | tom -1 | index 0.38 | protect 0.35 | vol 0.73 | Tem que usar óculos de proteção e boné pra evitar qualquer acidente feio na cabeça.
+frase 4: francisca -12% | clima normal | tom -1 | index 0.39 | protect 0.36 | vol 0.81 | E aí, você curte pescar ou prefere ficar em casa economizando energia?
+frase 5: francisca +2% | clima normal | tom -1 | index 0.8 | protect 0.22 | vol 0.74 | Se curtiu essa história, deixa o like e me conta nos comentários!

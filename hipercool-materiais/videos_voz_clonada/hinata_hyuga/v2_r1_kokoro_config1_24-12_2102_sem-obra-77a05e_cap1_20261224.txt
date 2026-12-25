@@ -1,0 +1,14 @@
+Narrador (voz clonada): hinata_hyuga
+Voz base: Kokoro
+Config 1 (produção): curva de locutor por frase — index_rate 0,30-0,85 (~0,38 nas normais), protect 0,22-0,41, volume_envelope 0,6-0,9
+Canal: novo_historias_em_frames  |  título: SOBROU APENAS UM na lua após o FIM DO MUNDO e ele FICOU SOBRE-humano
+Vídeo: D:\hipercool-materiais\animes recap\shorts\sem-obra-77a05e_cap1_20261224\video.mp4
+
+frase 0: kokoro x1.21 | clima normal | tom +1 | index 0.51 | protect 0.28 | vol 0.73 | Um asteroide colidiu com a Terra e um astronauta ficou preso na lua.
+frase 1: piper x1.32 | clima engracado | tom +0 | index 0.55 | protect 0.28 | vol 0.68 | Ele foi mandado pra lá sozinho porque todo o resto da equipe pegou gripe.
+frase 2: kokoro x1.46 | clima engracado | tom +1 | index 0.54 | protect 0.28 | vol 0.69 | Os animais que ele cuidava acabaram flutuando e ele ficou sem função nenhuma.
+frase 3: kokoro x0.93 | clima triste | tom -1 | index 0.63 | protect 0.22 | vol 0.75 | A Terra foi destruída pelo impacto e todo mundo esqueceu dele lá em cima.
+frase 4: piper x0.95 | clima tensao | tom -1 | index 0.45 | protect 0.28 | vol 0.74 | Ele tenta desistir de tudo, mas acaba optando por morrer de exaustão.
+frase 5: piper x0.97 | clima epico | tom -1 | index 0.46 | protect 0.28 | vol 0.77 | Só que o treino pesado deixa o cara forte e ele decide tomar uma apagão químico.
+frase 6: kokoro x1.34 | clima acao | tom +1 | index 0.5 | protect 0.28 | vol 0.84 | Com a roupa rasgada, ele entra numa cápsula de escape sem saber pilotar.
+frase 7: kokoro x0.95 | clima tensao | tom -1 | index 0.78 | protect 0.22 | vol 0.72 | Ele rola descontroladamente pelo acampamento e a NASA assiste a tudo pelas câmeras, sem en

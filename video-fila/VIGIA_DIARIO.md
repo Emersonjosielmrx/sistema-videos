@@ -1899,3 +1899,25 @@ ecap longo: 25 de 25 GPUs sem conta (sem conta livre/verificada); contas verific
 - Causa provável: Retorno da comunicacao com o PC2 via Tailscale e normalizacao dos ciclos de processamento de anime.
 - CONSERTO PROPOSTO: Nenhum necessário (Modo Só Aviso); manter o monitoramento de rede e espaço em disco.
 - Estado: NADA A FAZER
+
+## 20261224_2015 � Nenhum Short novo nas ultimas 5h (producao ativa processando video longo)
+- Motivo / O que achei (trecho de log): O log anime_ocioso_20261224.log mostra que o PC2 concluiu com sucesso um v�deo longo pesado (`R5psCImHkpE_Made_in_Abyss_Explained__The_Complete_Ti/video.mp4`) �s 20:02 e logo em seguida iniciou uma nova busca de discover (�s 20:03). O log do parceiro registrou execu��es cont�nuas, por�m alguns comandos de busca do `yt-dlp` sofreram timeout pontual de 180s devido a instabilidade com proxies de teste, retomando em seguida. Nenhum travamento de processo detectado.
+- Causa prov�vel: Processamento de v�deo longo no PC2 (que levou v�rias horas) e timeouts pontuais de rede no yt-dlp.
+- CONSERTO PROPOSTO: nenhum (processo rodando normalmente, apenas aguardando conclus�o das buscas e fila de shorts).
+- Estado: NADA A FAZER
+## 20261224_2055 — Falha pontual em legenda YT (SSL EOF) e 403 Forbidden no yt-dlp recuperada automaticamente pelo fetch
+- Motivo / O que achei (_parceiro_20261224.log): 2026-12-24 20:43:10,417 - WARNING - [fetch] legenda YT (es) falhou: able to download API page: [SSL: UNEXPECTED_EOF_WHILE_READING] ... HTTP Error 403: Forbidden. O disjuntor interno acionou e o sistema seguiu transcrevendo via Whisper local com sucesso, concluindo o ciclo do short (`source_reed.mp4`) sem travamentos.
+- Causa provável: Instabilidade momentânea de conexão SSL/TLS ou bloqueio de requisição pelo YouTube, contornada pelo mecanismo de fallback para o Whisper local.
+- CONSERTO PROPOSTO: nenhum (o código já possui tratamento de fallback automático robusto via disjuntor e Whisper local, sem necessidade de alteração).
+- Estado: NADA A FAZER
+
+## 20261224_2255 — parceiro-render: anime_auto.py em execução contínua com escaneamento ativo de shorts
+- Motivo / O que achei (trecho de log): O log do parceiro registrou a conclusão bem-sucedida do short `-eDU_XT880U` às 21:52, e em seguida continuou rodando normalmente com os ciclos de discover/busca de candidatos (últimas linhas às 21:53 verificando canais e constatando que não há shorts disponíveis no momento). Não há travamento real do processo; as pausas momentâneas ocorrem por indisponibilidade momentânea de novos candidatos nos canais monitorados.
+- Causa provável: Ciclo normal de espera por novos candidatos (canais já visitados sem novos shorts).
+- CONSERTO PROPOSTO: Nenhuma alteração necessária.
+- Estado: NADA A FAZER
+## 20261224_2317 � Recap longo com 25 de 25 GPUs sem conta e worker PC2 offline
+- Motivo / O que achei (anime_health_monitor.log): Relata "recap longo: 25 de 25 GPUs sem conta (sem conta livre/verificada); contas verificadas: 0 de 90" e aviso "worker PC2 NAO responde em [('100.125.7.77', 8772), ('192.168.18.7', 8771)]". Postagens do parceiro e rotinas de Short operando com ciclos normais de verifica��o.
+- Causa prov�vel: Limite de cota di�ria / controle de contas verificadas e PC2 desligado ou daemon inativo na rede Tailscale.
+- CONSERTO PROPOSTO: Nenhum necess�rio no c�digo (Modo S� Aviso); aguardar renova��o de cota das contas e verificar se o PC2 est� ligado e o daemon ativo.
+- Estado: NADA A FAZER

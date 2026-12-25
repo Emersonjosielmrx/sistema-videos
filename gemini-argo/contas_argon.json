@@ -65,14 +65,14 @@
    "email": "emersonjosiel2033@gmail.com",
    "apelido": "emersonjosiel2033",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-20T18:04",
+   "ultimo_uso": "2026-12-24T21:45",
    "erros_seguidos": 0,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 1497,
-    "erros": 351,
-    "seg_total": 63616.7
+    "ok": 1545,
+    "erros": 353,
+    "seg_total": 64661.2
    },
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "voltou_em": "2026-11-30T07:11",
@@ -105,19 +105,22 @@
    "email": "inovaremanhwaversethai@gmail.com",
    "apelido": "inovaremanhwaversethai",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-24T19:53",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-24T20:05",
+   "erros_seguidos": 1,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 2069,
-    "erros": 648,
+    "erros": 649,
     "seg_total": 94643.8
    },
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "voltou_em": "2026-12-13T07:46",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true
+   "confirmar_volta": true,
+   "espera_min": 14,
+   "sem_cota_ate": "2026-12-24T20:18",
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "solarmundo195@gmail.com",
@@ -340,21 +343,20 @@
   {
    "email": "e4487017@gmail.com",
    "apelido": "e4487017",
-   "bloqueada": false,
-   "ultimo_uso": "2026-12-24T04:22",
-   "erros_seguidos": 0,
+   "bloqueada": true,
+   "ultimo_uso": "2026-12-25T00:04",
+   "erros_seguidos": 3,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 638,
-    "erros": 213,
-    "seg_total": 45633.8
+    "ok": 838,
+    "erros": 216,
+    "seg_total": 46993.7
    },
-   "ultimo_erro": "passou de 580s (a VPS já desistiu): corto para não gastar cota",
+   "ultimo_erro": "resposta vazia",
    "volta_exata": false,
    "voltou_em": "2026-12-01T00:53",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true,
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "confirmar_volta": true
   },
   {
    "email": "fabricadeautomacoes0@gmail.com",

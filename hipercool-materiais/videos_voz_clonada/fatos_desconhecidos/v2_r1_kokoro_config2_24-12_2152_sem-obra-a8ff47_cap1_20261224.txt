@@ -1,0 +1,11 @@
+Narrador (voz clonada): fatos_desconhecidos
+Voz base: Kokoro
+Config 2 (timbre forte, como as amostras aprovadas): index_rate 0,80, protect 0,33, volume_envelope 0,80 em todas as frases
+Canal: novo_vendasqueescalam  |  título: ELE SURPREENDEU O CLIENTE no NEGÓCIO e DOMINOU AS VENDAS para lucrar mais
+Vídeo: D:\hipercool-materiais\animes recap\shorts\sem-obra-a8ff47_cap1_20261224\video.mp4
+
+frase 0: kokoro x0.97 | clima epico | tom -1 | index 0.8 | protect 0.33 | vol 0.8 | Você não vai acreditar no que aconteceu a seguir com essa fotógrafa e o cliente dela.
+frase 1: francisca +29% | clima engracado | tom -1 | index 0.8 | protect 0.33 | vol 0.8 | O infeliz confessa que ama aparecer nas fotos e construir memórias com a família.
+frase 2: francisca +24% | clima normal | tom +0 | index 0.8 | protect 0.33 | vol 0.8 | Acontece que a profissional capricha tanto que entrega até caixinhas de madeira que viram 
+frase 3: kokoro x1.33 | clima normal | tom +0 | index 0.8 | protect 0.33 | vol 0.8 | E ela ainda surpreende o pai coruja com fotos reveladas em papel para ele mostrar pro filh
+frase 4: kokoro x0.97 | clima epico | tom -1 | index 0.8 | protect 0.33 | vol 0.8 | No fim das contas, a fotógrafa garante a conexão e fideliza os clientes de um jeito único,
