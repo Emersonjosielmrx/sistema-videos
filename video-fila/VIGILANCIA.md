@@ -1,38 +1,36 @@
-# Vigilância 24 h — 2026-12-26T07:50:56
+# Vigilância 24 h — 2026-12-26T11:50:58
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (28)
+## Alarmes desta volta (26)
 - tarefa AdvanceSolar_Reel DESLIGADA
-- tarefa AdvanceSolar_Carrossel terminou com erro 267014
 - tarefa GloboSolar_Reel terminou com erro 267014
-- tarefa GloboSolar_Carrossel terminou com erro 267014
-- Carrossel Advance Solar: sem sucesso há 526 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 441 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 524 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 399 h (limite 30 h)
+- facebook: mesmo erro 11x em 6 h
+- facebook: mesmo erro 9x em 6 h
+- facebook: mesmo erro 6x em 6 h
+- Carrossel Advance Solar: sem sucesso há 530 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 445 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 528 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 403 h (limite 30 h)
 - Longos no YouTube: sem sucesso há 9999 h (limite 36 h)
-- Shorts no PC2: sem sucesso há 25 h (limite 24 h)
-- Rede: reagendar pro horário nobre: sem sucesso há 38 h (limite 30 h)
+- Shorts no PC2: sem sucesso há 29 h (limite 24 h)
+- Rede: reagendar pro horário nobre: sem sucesso há 42 h (limite 30 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - _parceiro_20261226.log: mesmo erro 5x
 - celulares: 5 celulares fora do adb
-- [ronda] TAREFAS COM ERRO: AdvanceSolar_Carrossel (0x41306, 25 22:00)
-- [ronda] TAREFAS COM ERRO: AnimeShortV2UmaVez (0x41306, 24 09:04)
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 26 06:10)
-- [ronda] TAREFAS COM ERRO: ControladorVideos (0x1, 26 07:10)
 - [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 26 06:20)
-- [ronda] TAREFAS COM ERRO: GloboSolar_Carrossel (0x41306, 25 23:20)
-- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 25 21:20)
-- [ronda] PRODUCAO DE VIDEO: !! parceiro parado ha 32 h (limite 30 h)
-- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 275 h (limite 30 h)
+- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 26 09:20)
+- [ronda] PRODUCAO DE VIDEO: !! parceiro parado ha 36 h (limite 30 h)
+- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 279 h (limite 30 h)
+- [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 - [ronda] hp: !! servicos falhos: systemd-coredump@4-1306338-0.service systemd-coredump@6-1681366-0.service
 - [ronda] sti: [sti] !! FORA
 - [ronda] asus: !! servicos falhos: user@113.service
 - [ronda] asus: !! servicos do usuario falhos: filter-chain.service
 
-## Casos abertos (123)
+## Casos abertos (124)
 - [revisar] tarefa ClaudeCodeVideo terminou com erro 1 (gemini-4-argon)
 - [revisar] [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 04 01:30) (gemini-4-argon)
 - [revisar] [ronda] TAREFAS COM ERRO: RecapCentralCasaLiberar (0x1, 04 21:05) (gemini-4-argon)
@@ -156,6 +154,7 @@
 - [consertar] _parceiro_20261226.log: mesmo erro 5x (-)
 - [consertar] Shorts no PC2: sem sucesso há 24 h (limite 24 h) (-)
 - [consertar] [ronda] PRODUCAO DE VIDEO: !! parceiro parado ha 31 h (limite 30 h) (-)
+- [consertar] facebook: mesmo erro 6x em 6 h (-)
 
 ## Últimos fechados
 - [falso] facebook: mesmo erro 6x em 6 h — - / -

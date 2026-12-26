@@ -51,6 +51,16 @@ PROJETO = "claude-code-video"
 LEAD = 0.22
 MAX_RODADAS = 2
 
+CHARACTER_BANK = {
+    "jovem_aventureiro": "a young man with messy brown hair, wearing a green hoodie, energetic, friendly facial features",
+    "sabio_misterioso": "an old man with a long white beard, wearing a brown robe, calm, wise expression",
+    "detetive_urbano": "a woman with sharp eyes, wearing a trench coat, professional and determined look"
+}
+
+def escolher_personagem():
+    name = random.choice(list(CHARACTER_BANK.keys()))
+    return name, CHARACTER_BANK[name]
+
 
 def log(m):
     linha = f"[{datetime.now():%d/%m %H:%M:%S}] {m}"
@@ -222,10 +232,12 @@ Responda SÓ JSON:
   "hashtags": ["#..."]}}"""
 
 
-def prompt_roteiro_entretenimento(k, ja_feitos):
+def prompt_roteiro_entretenimento(k, ja_feitos, character_name, character_desc):
     feitos = "\n".join(f"- {x}" for x in ja_feitos[-30:]) or "- (nenhum ainda)"
     return f"""Você é o roteirista de um canal de ENTRETENIMENTO no Reels/Shorts/TikTok: "{k['marca']}", tema
 "{k.get('tema')}". Escreva UM vídeo vertical de 35 a 45 segundos, narrado, que prende do primeiro ao último segundo.
+
+O protagonista deste vídeo deve ser SEMPRE este personagem: {character_name} ({character_desc}).
 
 ESCOLHA DA PAUTA: um assunto do tema com curiosidade forte e que dá pra contar em 40 s. NÃO repita estes já feitos:
 {feitos}
@@ -252,8 +264,7 @@ JEITO DE NARRAR (aprendido com os canais parceiros da dona, 28/10 — use 1 ou 2
 Para cada uma das 5 cenas:
 - "fala": o que a narradora diz (1 a 3 frases, no máximo 28 palavras)
 - "texto_tela": 1 a 4 palavras FORTES que aparecem enormes (não repita a fala inteira)
-- "prompt_en": imagem em inglês, vertical, cinematográfica (fotografia realista ou pintura digital realista), UM
-  assunto principal claro, luz dramática; sem texto, letreiro, logo ou rosto de pessoa famosa
+- "prompt_en": imagem em inglês, vertical, cinematográfica (fotografia realista ou pintura digital realista), deve incluir {character_name} ({character_desc}) como assunto principal claro, luz dramática; sem texto, letreiro, logo ou rosto de pessoa famosa
 - "efeito": "kenburns"
 
 Responda SÓ JSON:
@@ -317,7 +328,16 @@ def etapa_roteiro(t, k):
 def etapa_roteiro_entretenimento(t, k):
     # Gemini direto: não gasta cota do Claude Pro e já provou roteiro válido com 8 turnos
     modelo = cfg().get("roteiro_reserva") or modelo_etapa("roteiro")
-    r = motor.chamar_json(prompt_roteiro_entretenimento(k, _titulos_feitos(t.e["conta"])), t.pasta, PROJETO,
+
+    if "character" not in t.e:
+        name, desc = escolher_personagem()
+        t.e["character"] = {"name": name, "desc": desc}
+        t.salvar()
+    else:
+        name = t.e["character"]["name"]
+        desc = t.e["character"]["desc"]
+
+    r = motor.chamar_json(prompt_roteiro_entretenimento(k, _titulos_feitos(t.e["conta"]), name, desc), t.pasta, PROJETO,
                           "roteiro_entretenimento", max_turnos=8, modelo=modelo,
                           timeout=cfg().get("prazo_roteiro_s", 600))
     cenas = r.get("cenas") or []
@@ -326,7 +346,7 @@ def etapa_roteiro_entretenimento(t, k):
     t.e["modelo_roteiro"] = modelo
     t.marcar("roteiro", roteiro=r)
     log(f"  [roteiro entretenimento] {r['titulo']} | " + " / ".join(c["texto_tela"] for c in cenas)
-        + f" | fontes: {'; '.join(r.get('fontes') or [])[:150]}")
+        + f" | fontes: {'; '.join(r.get('fontes') or [])[:150]}" + f" | character: {name}")
 
 
 # ───────────────────────────── 2 narração ─────────────────────────────

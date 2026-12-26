@@ -2747,3 +2747,6 @@
 - 2026-12-26 06:51 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] PRODUCAO DE VIDEO: !! parceiro parado ha 31 h (limite 30 h) EVIDÊNCIA: Ac → [20261226_065105_4102.md](20261226_065105_4102.md)
 - 2026-12-26 07:11 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] PRODUCAO DE VIDEO: !! parceiro parado ha 31 h (limite 30 h) EVIDÊNCIA: Ac → [20261226_071117_fbb7.md](20261226_071117_fbb7.md)
 - 2026-12-26 07:12 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): Shorts no PC2: sem sucesso há 24 h (limite 24 h) EVIDÊNCIA: D:\video-fila\logs\al → [20261226_071117_0404.md](20261226_071117_0404.md)
+- 2026-12-26 08:26 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): facebook: mesmo erro 6x em 6 h EVIDÊNCIA: logs\facebook_20261226.log: upload não  → [20261226_082132_a3e7.md](20261226_082132_a3e7.md)
+- 2026-12-26 08:42 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): facebook: mesmo erro 6x em 6 h EVIDÊNCIA: logs\facebook_20261226.log: upload não  → [20261226_084133_d351.md](20261226_084133_d351.md)
+- 2026-12-26 09:02 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): facebook: mesmo erro 6x em 6 h EVIDÊNCIA: logs\facebook_20261226.log: upload não  → [20261226_090115_b7b0.md](20261226_090115_b7b0.md)

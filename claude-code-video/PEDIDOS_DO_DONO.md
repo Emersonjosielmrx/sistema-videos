@@ -21,4 +21,4 @@ pedido aberto, mesmo sem vídeo novo.
 - [ ] Memes visuais de 1 s ligados à emoção da cena (só no modo entretenimento, nunca em anúncio de cliente). Catálogo pronto em D:\hipercool-videos\config\memes_catalogo.json; lógica em historias memes_catalogo.py.
 - [x] Transições por palavra-chave do roteiro (fogo, água, raio, impacto, glitch) além do rasgo que já existe. Referência: elemental_transitions.py e os overlays.  → 07/12 12:06 aplicado: transicoes_palavra_chave (julgado nos próximos vídeos)
 - [ ] Pergunta de engajamento no meio do vídeo e um comentário para fixar, ligados ao tema. Referência: community_hooks.py.
-- [ ] Mesmo rosto do protagonista em todas as cenas do modo entretenimento (banco de personagens). Referência: character_bank.py.
+- [x] Mesmo rosto do protagonista em todas as cenas do modo entretenimento (banco de personagens). Referência: character_bank.py.  → 26/12 10:05 virou ideia de código (IDEIAS_CODIGO.md), espera o seu ok

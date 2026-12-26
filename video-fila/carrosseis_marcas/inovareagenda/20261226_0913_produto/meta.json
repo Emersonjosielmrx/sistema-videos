@@ -1,0 +1,22 @@
+{
+ "conta": "inovareagenda",
+ "marca": "Inovare Agenda",
+ "capa": "Cliente quer marcar horário de madrugada?",
+ "origem": "roteiro do vídeo de produto",
+ "slides": [
+  {
+   "titulo": "O problema",
+   "texto": "Eu perdia pacientes que mandavam mensagem tarde da noite. Ficavam sem resposta até o dia seguinte."
+  },
+  {
+   "titulo": "Como funciona",
+   "texto": "O cliente manda mensagem normal no WhatsApp. A IA mostra os horários livres e marca na hora."
+  },
+  {
+   "titulo": "O resultado",
+   "texto": "Enquanto eu foco nos atendimentos do dia, o sistema cuida da agenda e fecha os horários."
+  }
+ ],
+ "legenda": "Organize seus horários no WhatsApp de forma automática e sem dor de cabeça. Saiba mais no link do perfil.\n\n👉 Chame no direct • link no perfil\n\n#agendamentoonline #clinica #salaodebeleza #barbearia #inteligenciaartificial",
+ "gerado_em": "2026-12-26T09:13:01"
+}
