@@ -325,19 +325,22 @@
    "email": "mentoriaiapro@gmail.com",
    "apelido": "mentoriaiapro",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-23T18:40",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-26T05:57",
+   "erros_seguidos": 1,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 759,
-    "erros": 278,
-    "seg_total": 40546.9
+    "ok": 776,
+    "erros": 283,
+    "seg_total": 42543.5
    },
    "volta_exata": false,
    "voltou_em": "2026-12-01T15:08",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "ultimo_erro": "StreamGenerate HTTP 502: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-sc",
-   "confirmar_volta": true
+   "ultimo_erro": "resposta vazia",
+   "confirmar_volta": true,
+   "espera_min": 14,
+   "sem_cota_ate": "2026-12-26T06:11",
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "e4487017@gmail.com",
@@ -459,12 +462,12 @@
    "email": "fabiovideoseducativos@gmail.com",
    "apelido": "fabiovideoseducativos",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-26T00:26",
-   "erros_seguidos": 2,
+   "ultimo_uso": "2026-12-26T06:27",
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 253,
-    "erros": 156,
+    "erros": 157,
     "seg_total": 11980.5
    },
    "ultimo_erro": "fabiovideoseducativos: ressincronização pelo cofre falhou (conta deslogada?)",
@@ -558,12 +561,12 @@
    "email": "entrevistacomia@gmail.com",
    "apelido": "entrevistacomia",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-26T01:06",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-26T07:07",
+   "erros_seguidos": 1,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 30,
-    "erros": 170,
+    "erros": 171,
     "seg_total": 1313.3
    },
    "ultimo_erro": "entrevistacomia: ressincronização pelo cofre falhou (conta deslogada?)",

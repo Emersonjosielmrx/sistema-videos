@@ -1,14 +1,14 @@
-# 📦 Inventário de vídeos — 26/12 03:54
+# 📦 Inventário de vídeos — 26/12 07:54
 
-Disco D livre: **6.0 GB**. Gerado por `video-fila\gerente_videos.py` (tarefa GerenteVideos, 2 em 2 h). Log do que foi apagado/movido: `video-fila\logs\gerente_videos.jsonl`.
+Disco D livre: **6.9 GB**. Gerado por `video-fila\gerente_videos.py` (tarefa GerenteVideos, 2 em 2 h). Log do que foi apagado/movido: `video-fila\logs\gerente_videos.jsonl`.
 
 ## Pastas de produção (com regra)
 
 | Onde | Tipo | Regra | Arquivos | GB |
 |---|---|---|---:|---:|
-| shorts | video.mp4 | FILA (não postado) | 102 | 2.67 |
+| shorts | video.mp4 | FILA (não postado) | 94 | 2.52 |
 | shorts | video_versao_hoje.mp4 | fica (outro) | 31 | 0.79 |
-| shorts | video_sem_capa.mp4 | fica (refazer capa antes de postar) | 27 | 0.61 |
+| shorts | video_sem_capa.mp4 | fica (refazer capa antes de postar) | 26 | 0.60 |
 | shorts | video_sem_capa_versao_hoje.mp4 | fica (outro) | 19 | 0.53 |
 | fila_celulares | fila_celulares | fica (pedido pendente) | 14 | 0.30 |
 | shorts | video_1080p.mp4 | fica | 2 | 0.08 |
@@ -18,9 +18,9 @@ Disco D livre: **6.0 GB**. Gerado por `video-fila\gerente_videos.py` (tarefa Ger
 | Pasta | Vídeos | GB |
 |---|---:|---:|
 | `D:\hipercool-materiais\assets` | 551 | 5.79 |
-| `D:\video-fila\produto_fila` | 167 | 2.99 |
-| `D:\veo\beta\videos` | 629 | 2.87 |
-| `D:\veo\beta\videos_pos` | 226 | 2.27 |
+| `D:\video-fila\produto_fila` | 169 | 3.03 |
+| `D:\veo\beta\videos` | 636 | 2.91 |
+| `D:\veo\beta\videos_pos` | 232 | 2.33 |
 | `D:\hipercool-materiais\historias-em-frames` | 22 | 0.53 |
 | `D:\claude-code-video\saida` | 6 | 0.10 |
 | `D:\tmp` | 14 | 0.08 |
@@ -29,5 +29,4 @@ Disco D livre: **6.0 GB**. Gerado por `video-fila\gerente_videos.py` (tarefa Ger
 
 ## Última limpeza
 
-- R1 apagar: 1 arquivo(s), 0.03 GB
 - R4 Drive+apagar (mover_shorts_postados): 0 arquivo(s), 0.00 GB

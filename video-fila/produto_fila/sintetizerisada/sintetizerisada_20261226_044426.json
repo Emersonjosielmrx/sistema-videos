@@ -1,0 +1,115 @@
+{
+ "conta": "sintetizerisada",
+ "produto": "agenda_ia",
+ "marca": "Agenda IA",
+ "titulo": "Como evitar agendamentos duplicados",
+ "legenda": "Chega de perder tempo organizando agenda manualmente. A IA faz o trabalho pesado enquanto você foca no que realmente importa. Link no perfil. 📅\n\n👉 Chame no direct • link no perfil\n\n#agendamentoonline #clinica #salaodebeleza #barbearia #inteligenciaartificial",
+ "roteiro": {
+  "gancho_tela": "Agenda sem conflitos",
+  "pergunta_cliente": "Tem risco de marcar dois clientes no mesmo horário?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Eu vivia com medo de marcar duas pessoas no mesmo horário e causar confusão.",
+    "visual": "apresentador",
+    "cenario_en": "a professional, well-lit modern office space, tidy desk, owner standing, looking at camera",
+    "destaques": [
+     "medo de marcar",
+     "causar confusão"
+    ],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_sintetizerisada_20261226_044820_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "A tecnologia gerencia o WhatsApp, agenda e reagenda sozinha, bloqueando o horário para evitar conflitos.",
+    "visual": "veo",
+    "prompt_en": "a high-end, clean, aesthetic clinic reception area, natural light, cinematic, focus on organized space, no people",
+    "destaques": [
+     "agenda e reagenda",
+     "evitar conflitos"
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Hoje minha agenda funciona vinte e quatro horas a partir de cento e noventa e nove reais.",
+    "visual": "apresentador",
+    "cenario_en": "a professional, well-lit modern office space, tidy desk, owner standing, looking at camera",
+    "destaques": [
+     "vinte e quatro horas"
+    ],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_sintetizerisada_20261226_044820_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_sintetizerisada_20261226_044820_1.png"
+   }
+  ],
+  "legenda": "Chega de perder tempo organizando agenda manualmente. A IA faz o trabalho pesado enquanto você foca no que realmente importa. Link no perfil. 📅",
+  "titulo": "Como evitar agendamentos duplicados",
+  "modelo_roteiro": "antigravity/gemini-3.8-flash-tiered (Argon falhou)",
+  "pauta_id": "faq_duplo_agendamento",
+  "pauta_tipo": "pergunta_frequente",
+  "tempo_roteiro_s": 234,
+  "tentativas_roteiro": 4
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "moana",
+ "efeito_transicao": "eletrico",
+ "trilha": "calm_chill.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\sintetizerisada_20261226_044426\\dono_3.mp4",
+ "duracao_s": 28.58,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-26T05:39:40",
+ "variante": "cinco_veo",
+ "cenas_dono_feitas": [
+  1,
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [
+  2
+ ],
+ "veo_extra_feitos": [
+  "abertura",
+  "cartao"
+ ],
+ "veo_total": 5,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.17,
+   "fala": "Tem risco de marcar dois clientes no mesmo horário?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.17,
+   "fim": 9.74,
+   "fala": "Eu vivia com medo de marcar duas pessoas no mesmo horário e causar confusão.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 9.74,
+   "fim": 17.56,
+   "fala": "A tecnologia gerencia o WhatsApp, agenda e reagenda sozinha, bloqueando o horário para evitar conflitos.",
+   "tipo": "veo"
+  },
+  {
+   "n": 3,
+   "ini": 17.56,
+   "fim": 24.59,
+   "fala": "Hoje minha agenda funciona vinte e quatro horas a partir de cento e noventa e nove reais.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 24.59,
+   "fim": 28.58,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ]
+}

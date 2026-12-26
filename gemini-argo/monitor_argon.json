@@ -1,9 +1,9 @@
 {
   "funcionando": false,
-  "previsao_avisada": null,
+  "previsao_avisada": "2026-12-26T06:11",
   "teste_falhou_em": null,
   "leitura": {
-    "em": "2026-12-26T03:44:59",
+    "em": "2026-12-26T07:54:57",
     "contas": 29,
     "prontas": 0,
     "voltas": [],

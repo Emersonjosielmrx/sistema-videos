@@ -1,0 +1,124 @@
+{
+ "conta": "inovaresites",
+ "produto": "landing_page",
+ "marca": "Inovare Sites",
+ "titulo": "Tenha sua página pronta sem dor de cabeça",
+ "legenda": "Tenha sua página pronta sem o trabalho de escrever tudo do zero. Apresente seu produto do jeito certo e transforme visitas em clientes.\n\nConfira os detalhes no link no perfil. 📈\n\n👉 Chame no direct • link no perfil",
+ "roteiro": {
+  "gancho_tela": "Textos prontos no site",
+  "pergunta_cliente": "Preciso escrever os textos do site ou vocês já entregam tudo pronto?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Eu adiava o site porque achava que teria que redigir e estruturar tudo do zero.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "tidy, well lit modern Brazilian office, professional background",
+    "real_tema": "O empreendedor adia o site achando que precisa escrever tudo.",
+    "destaques": [
+     "adiava o site",
+     "estruturar tudo do zero"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261203_085530_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "A proposta entrega a página pronta com a comunicação inteira alinhada para o meu negócio.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "tidy, well lit modern Brazilian office, professional background",
+    "real_tema": "A entrega da landing page com comunicação pronta.",
+    "destaques": [
+     "página pronta",
+     "comunicação inteira alinhada"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261203_085530_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261203_085530_1.png"
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Sem perder tempo escrevendo, agora apresento bem meu produto e transformo visitantes em clientes.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "tidy, well lit modern Brazilian office, professional background",
+    "real_tema": "Economia de tempo e conversão de visitantes em clientes.",
+    "destaques": [
+     "sem perder tempo"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261203_085530_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261203_085530_1.png"
+   }
+  ],
+  "legenda": "Tenha sua página pronta sem o trabalho de escrever tudo do zero. Apresente seu produto do jeito certo e transforme visitas em clientes.\n\nConfira os detalhes no link no perfil. 📈",
+  "titulo": "Tenha sua página pronta sem dor de cabeça",
+  "modelo_roteiro": "antigravity/gemini-3.8-flash-tiered (Argon falhou)",
+  "pauta_id": "falta_de_tempo_site",
+  "pauta_tipo": "objecao",
+  "tempo_roteiro_s": 114,
+  "tentativas_roteiro": 4
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "moana",
+ "efeito_transicao": "glitch",
+ "trilha": "Beyond - Patrick Patrikios.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\inovaresites_20261226_062401\\dono_3.mp4",
+ "duracao_s": 31.88,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-26T07:35:22",
+ "variante": "dono_tres_veo_final",
+ "cenas_dono_feitas": [
+  1,
+  2,
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [],
+ "veo_extra_feitos": [
+  "cartao"
+ ],
+ "veo_total": 4,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 5.3,
+   "fala": "Preciso escrever os textos do site ou vocês já entregam tudo pronto?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 5.3,
+   "fim": 12.43,
+   "fala": "Eu adiava o site porque achava que teria que redigir e estruturar tudo do zero.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 12.43,
+   "fim": 20.18,
+   "fala": "A proposta entrega a página pronta com a comunicação inteira alinhada para o meu negócio.",
+   "tipo": "dono"
+  },
+  {
+   "n": 3,
+   "ini": 20.18,
+   "fim": 27.94,
+   "fala": "Sem perder tempo escrevendo, agora apresento bem meu produto e transformo visitantes em clientes.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 27.94,
+   "fim": 31.88,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ]
+}

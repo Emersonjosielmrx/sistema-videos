@@ -5428,5 +5428,45 @@
   "descricao": "Sobreposição de imagens (transparência) para comparar cenas ou mostrar evolução",
   "origem": "aplicado pela sessão: claude-code-video/advance_novoestrela_20261225_190047/Video.tsx: Usei sobreposição de imagens com transparência para comparar antes e depois na cena de projeto.",
   "em": "2026-12-25T19:58:43"
+ },
+ {
+  "descricao": "Máscara circular centralizada com fundo escuro/desfocado ao redor (efeito holofote)",
+  "origem": "aplicado pela sessão: Agenda IA: efeito holofote no gancho (cena 0)",
+  "em": "2026-12-26T06:01:08"
+ },
+ {
+  "descricao": "Modal/popup interativo fake (formulário com campos, botão amarelo 'PRÓXIMA ETAPA') sobreposto no gameplay aos 25.5-28.5s",
+  "origem": "aplicado pela sessão: Agenda IA: modal de agendamento na demo (cena 2)",
+  "em": "2026-12-26T06:01:11"
+ },
+ {
+  "descricao": "Vinheta vertical de equalizer/barras animadas no fundo",
+  "origem": "aplicado pela sessão: Aplicação em Agenda IA para visual de tech, usando barras verticais.",
+  "em": "2026-12-26T06:02:26"
+ },
+ {
+  "descricao": "Círculos vermelhos animados destacando personagens específicos em diagrama",
+  "origem": "aplicado pela sessão: Aplicação em Agenda IA para destacar funções no diagrama.",
+  "em": "2026-12-26T06:02:31"
+ },
+ {
+  "descricao": "Transição de 'cortina' ou 'wipe' suave entre cenas de impacto",
+  "origem": "aplicado pela sessão: transição suave entre cenas de produto no Remotion",
+  "em": "2026-12-26T07:42:54"
+ },
+ {
+  "descricao": "Demonstração prática de acidente com isca artificial direto na orelha/rosto logo nos primeiros segundos para prender a atenção",
+  "origem": "reprovado pela sessão: nao se aplica ao nicho de landing page corporativa",
+  "em": "2026-12-26T07:43:13"
+ },
+ {
+  "descricao": "Filtro de dessaturação seletiva (Preto e Branco) para flashbacks ou contexto histórico",
+  "origem": "reprovado pela sessão: nao se aplica ao nicho de landing page corporativa",
+  "em": "2026-12-26T07:43:13"
+ },
+ {
+  "descricao": "Transição de cena com efeito de 'filme antigo' (ruído/risco vertical)",
+  "origem": "reprovado pela sessão: nao se aplica ao nicho de landing page corporativa",
+  "em": "2026-12-26T07:43:14"
  }
 ]
