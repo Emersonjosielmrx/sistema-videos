@@ -1,19 +1,20 @@
-# Regras aprendidas (atualizado 25/12 18:47, depois de msenergycap_20261225_160047)
-1. Restrinja conteúdo estritamente aos fatos do briefing, proibindo invenção de dados, preços ou garantias.
-2. Posicione todos os elementos rigorosamente dentro da zona segura (y=150 a y=1580, margem lateral >= 60px).
-3. Garanta gancho inicial com >20% de movimento intenso nos primeiros 2s para retenção imediata.
-4. Mantenha >15% de movimento contínuo em todas as cenas; proíba cenas estáticas (<10%) e estilo 'slideshow'.
-5. Alterne layouts entre cenas consecutivas com variação mínima de 15%, banindo cortes secos e repetição de moldes.
-6. Utilize obrigatoriamente fotos reais e o apresentador oficial do briefing (verificar dono_tag); proibido uso de apresentadores não autorizados.
-7. Garanta contraste >= 4.5:1 em todos os textos sobre imagem usando caixas de fundo opacas (>= 85%).
-8. Proíba sobreposição de textos sobre elementos importantes ou áreas de interface; mantenha respiro de 40px.
-9. Piso tipográfico: mínimo 32px (legendas), 48px (títulos); proíba fontes finas ou itálicas.
-10. Legenda karaokê: em caixa opaca (>= 85%), entre y=1320 e y=1520, com 2 a 4 palavras.
-11. Enriqueça cenas com elementos gráficos animados (ícones, indicadores, gráficos) para guiar o foco visual.
-12. Cartão final deve ter >15% de movimento, apresentador ativo, botão WhatsApp visível e brand handle claro.
-13. Controle quebras de linha para evitar preposições, artigos ou conjunções isoladas ao final.
-14. Sincronize o término de fala, legenda e elementos visuais com o frame exato do corte.
-15. Revise ortografia, gramática e paralelismo gramatical em todas as listas.
-16. Renderize mockups com largura >= 75% da tela e fontes internas >= 34px com nitidez.
-17. Mantenha alinhamento geométrico rigoroso com cantos arredondados e padding interno >= 24px.
-18. Aplique animação cinética (scale-in ou slide) com movimento de drift (2-4%) em títulos e destaques.
+# Regras aprendidas (atualizado 25/12 22:32, depois de advance_novoestrela_20261225_190047)
+1. 1. Safe Zone: All text and UI elements must reside strictly within y=150–1580 and have lateral margin >= 60px.
+2. 2. Factual Content: Use only briefing facts; strictly forbid invented data, prices, or guarantees.
+3. 3. Hook: Ensure >20% motion intensity in the first 2s of the video.
+4. 4. Scene Motion: Maintain >15% motion per scene; forbid static scenes (<10%) and slideshow styles.
+5. 5. Layout & Transitions: Alternate scene layouts consecutively; use fluid animated transitions (no cut-only transitions).
+6. 6. Assets: Use only authorized presenter photos and assets (check dono_tag).
+7. 7. Legibility: All text on image requires contrast >= 4.5:1 with background opacity >= 85%.
+8. 8. Buffering: Maintain a 40px buffer around all interface elements and content boundaries.
+9. 9. Typography: Minimum 32px (subtitles), 48px (titles); forbid thin/italic fonts.
+10. 10. Karaoke: Subtitles in >= 85% opaque boxes at y=1320–1520, with 2–4 words per segment.
+11. 11. Visual Focus: Include animated graphics (icons, pointers) in all scenes to guide attention.
+12. 12. Final Card: Must have >15% motion, official @brand_handle, 'orçamento grátis', and 'WhatsApp' mention.
+13. 13. Text Formatting: Prevent dangling prepositions, articles, or conjunctions at end of lines.
+14. 14. Sync: Audio, subtitles, and visual transitions must align with the exact frame.
+15. 15. Orthography: Correct spelling, grammar, and parallelism in all text.
+16. 16. Mockups: Width >= 75% screen; internal text size >= 34px with high sharpness.
+17. 17. Design System: Rounded corners and padding >= 24px; maintain strict geometric alignment.
+18. 18. Kinetic Animation: Apply scale-in/slide animations with 2–4% drift to all titles/highlights.
+19. 19. CTA Dynamism: Final CTA must generate urgent, high-visibility motion; no static end-cards.
