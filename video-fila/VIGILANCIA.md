@@ -1,38 +1,37 @@
-# Vigilância 24 h — 2026-12-26T15:51:22
+# Vigilância 24 h — 2026-12-26T19:51:15
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (28)
+## Alarmes desta volta (27)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa GloboSolar_Reel terminou com erro 267014
 - facebook: mesmo erro 11x em 6 h
 - facebook: mesmo erro 9x em 6 h
 - facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 534 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 449 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 532 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 407 h (limite 30 h)
+- Carrossel Advance Solar: sem sucesso há 538 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 453 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 536 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 411 h (limite 30 h)
 - Longos no YouTube: sem sucesso há 9999 h (limite 36 h)
-- Shorts no PC2: sem sucesso há 33 h (limite 24 h)
-- Rede: reagendar pro horário nobre: sem sucesso há 46 h (limite 30 h)
+- TikTok: sem sucesso há 12 h (limite 8 h)
+- Shorts no PC2: sem sucesso há 37 h (limite 24 h)
+- Rede: reagendar pro horário nobre: sem sucesso há 50 h (limite 30 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
-- _parceiro_20261226.log: mesmo erro 24x
+- _parceiro_20261226.log: mesmo erro 25x
 - celulares: 5 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 26 06:10)
 - [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 26 06:20)
-- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 26 13:20)
-- [ronda] TAREFAS COM ERRO: MonitorArgon (0x41306, 26 15:14)
-- [ronda] PRODUCAO DE VIDEO: !! parceiro parado ha 40 h (limite 30 h)
-- [ronda] PRODUCAO DE VIDEO: !! anuncios sem nenhum mp4
-- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 283 h (limite 30 h)
+- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 26 17:20)
+- [ronda] PRODUCAO DE VIDEO: !! parceiro parado ha 44 h (limite 30 h)
+- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 287 h (limite 30 h)
 - [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
-- [ronda] hp: !! servicos falhos: systemd-coredump@4-1306338-0.service systemd-coredump@6-1681366-0.service
+- [ronda] hp: !! servicos falhos: systemd-coredump@4-1306338-0.service systemd-coredump@6-1681366-0.service systemd-coredump@8-1885124-0.service
 - [ronda] sti: [sti] !! FORA
 - [ronda] asus: !! servicos falhos: user@113.service
 - [ronda] asus: !! servicos do usuario falhos: filter-chain.service
 
-## Casos abertos (124)
+## Casos abertos (125)
 - [revisar] tarefa ClaudeCodeVideo terminou com erro 1 (gemini-4-argon)
 - [revisar] [ronda] TAREFAS COM ERRO: ReacoesColheita (0x1, 04 01:30) (gemini-4-argon)
 - [revisar] [ronda] TAREFAS COM ERRO: RecapCentralCasaLiberar (0x1, 04 21:05) (gemini-4-argon)
@@ -157,9 +156,9 @@
 - [consertar] Shorts no PC2: sem sucesso há 24 h (limite 24 h) (-)
 - [consertar] [ronda] PRODUCAO DE VIDEO: !! parceiro parado ha 31 h (limite 30 h) (-)
 - [consertar] facebook: mesmo erro 6x em 6 h (-)
+- [consertar] [ronda] hp: !! servicos falhos: systemd-coredump@4-1306338-0.service systemd-coredump@6-1681366-0.service systemd-coredump@8-1885124-0.service (-)
 
 ## Últimos fechados
-- [falso] facebook: mesmo erro 6x em 6 h — - / -
 - [dona] Facebook Inovare Manhwa Hindi: 0 Reels hoje — gemini-4-argon / -
 - [sem_mudanca] tiktok: 35 posts até 22:50, normal ~71 — kr/claude-sonnet-4.5 / -
 - [dona] tarefa AdvanceSolar_Reel DESLIGADA — gemini-4-argon / -
@@ -174,6 +173,7 @@
 - [sem_mudanca] celulares: laço laco_conferir do noite_encher não está rodando — kr/claude-sonnet-4.5 / -
 - [sem_mudanca] [ronda] TAREFAS COM ERRO: EscadaCelulares (0x1, 06 01:10) — kr/claude-sonnet-4.5 / -
 - [dona] facebook: mesmo erro 6x em 6 h — gemini/gemini-4-hydrogen / -
+- [dona] TikTok: sem sucesso há 8 h (limite 8 h) — gemini-4-argon / -
 
 ## Placar dos consertadores
 - **gemini-4-argon**: 171 casos, nota 2% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/28 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/4 (voltou 0), sem-sucesso-longos: 0/3 (voltou 0), sem-sucesso-msenergy: 0/5 (voltou 0), postagem-celulares: 0/17 (voltou 0), ronda-tarefa: 0/59 (voltou 0), ronda-producao-de-video: 0/6 (voltou 0), sem-sucesso-cortes: 0/3 (voltou 0), ronda-asusx: 0/7 (voltou 0), ronda-maquinas: 0/2 (voltou 0), ronda-sti: 0/3 (voltou 0), ronda-estado: 0/1 (voltou 0), postagem-facebook: 0/11 (voltou 0), sem-sucesso-claude-code-video: 0/2 (voltou 0), saude-solar: 0/7 (voltou 0), sem-sucesso-postador: 0/1 (voltou 0)

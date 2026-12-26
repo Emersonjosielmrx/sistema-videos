@@ -5668,5 +5668,25 @@
   "descricao": "Desfoque (blur) em elementos específicos da cena",
   "origem": "reprovado pela sessão: O vídeo é de produto (Cardápio Digital), com regras rígidas de branding e conteúdo, e muitas dessas sugestões de nicho (anime, suspense, gírias pesadas) não se aplicam ao contexto profissional da marca.",
   "em": "2026-12-26T15:18:46"
+ },
+ {
+  "descricao": "Legendas contextuais fixas (ex: 'REPUBLIC OF CHINA' no segundo 94.8)",
+  "origem": "aplicado pela sessão: src/videos/inovarecrm_20261226_154517/Video.tsx: implementado labels contextuais e destaque de texto para CRM Chatwoot IA",
+  "em": "2026-12-26T17:31:19"
+ },
+ {
+  "descricao": "Texto destacado em vermelho dentro da fala do balão",
+  "origem": "aplicado pela sessão: src/videos/inovarecrm_20261226_154517/Video.tsx: implementado labels contextuais e destaque de texto para CRM Chatwoot IA",
+  "em": "2026-12-26T17:31:19"
+ },
+ {
+  "descricao": "Zoom dinâmico com 'shake' (trepidação) em momentos de impacto",
+  "origem": "aplicado pela sessão: inovarecrm_20261226_154517: Aplicado legendas contextuais, zoom com shake, e borda gradiente para melhorar a qualidade visual da agência",
+  "em": "2026-12-26T17:31:36"
+ },
+ {
+  "descricao": "Borda desfocada colorida gradiente ocupando topo e base da tela",
+  "origem": "aplicado pela sessão: inovarecrm_20261226_154517: Aplicado legendas contextuais, zoom com shake, e borda gradiente para melhorar a qualidade visual da agência",
+  "em": "2026-12-26T17:31:36"
  }
 ]

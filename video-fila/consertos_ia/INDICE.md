@@ -2750,3 +2750,6 @@
 - 2026-12-26 08:26 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): facebook: mesmo erro 6x em 6 h EVIDÊNCIA: logs\facebook_20261226.log: upload não  → [20261226_082132_a3e7.md](20261226_082132_a3e7.md)
 - 2026-12-26 08:42 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): facebook: mesmo erro 6x em 6 h EVIDÊNCIA: logs\facebook_20261226.log: upload não  → [20261226_084133_d351.md](20261226_084133_d351.md)
 - 2026-12-26 09:02 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): facebook: mesmo erro 6x em 6 h EVIDÊNCIA: logs\facebook_20261226.log: upload não  → [20261226_090115_b7b0.md](20261226_090115_b7b0.md)
+- 2026-12-26 17:40 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] hp: !! servicos falhos: systemd-coredump@4-1306338-0.service systemd-core → [20261226_173155_f08a.md](20261226_173155_f08a.md)
+- 2026-12-26 17:51 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] hp: !! servicos falhos: systemd-coredump@4-1306338-0.service systemd-core → [20261226_175057_d199.md](20261226_175057_d199.md)
+- 2026-12-26 18:12 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] hp: !! servicos falhos: systemd-coredump@4-1306338-0.service systemd-core → [20261226_181142_3371.md](20261226_181142_3371.md)
