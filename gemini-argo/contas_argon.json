@@ -243,12 +243,12 @@
    "email": "filmescomia1@gmail.com",
    "apelido": "filmescomia1",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-25T13:18",
-   "erros_seguidos": 2,
+   "ultimo_uso": "2026-12-26T01:22",
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 450,
-    "erros": 269,
+    "erros": 270,
     "seg_total": 19723.0
    },
    "volta_exata": false,
@@ -337,8 +337,7 @@
    "voltou_em": "2026-12-01T15:08",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "ultimo_erro": "StreamGenerate HTTP 502: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-sc",
-   "confirmar_volta": true,
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "confirmar_volta": true
   },
   {
    "email": "e4487017@gmail.com",
@@ -382,12 +381,12 @@
    "email": "inovarecap@gmail.com",
    "apelido": "inovarecap",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-17T02:49",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-26T00:39",
+   "erros_seguidos": 1,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 289,
-    "erros": 201,
+    "erros": 202,
     "seg_total": 14921.2
    },
    "volta_exata": false,
@@ -460,12 +459,12 @@
    "email": "fabiovideoseducativos@gmail.com",
    "apelido": "fabiovideoseducativos",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-25T18:25",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-12-26T00:26",
+   "erros_seguidos": 2,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 253,
-    "erros": 155,
+    "erros": 156,
     "seg_total": 11980.5
    },
    "ultimo_erro": "fabiovideoseducativos: ressincronização pelo cofre falhou (conta deslogada?)",
@@ -540,13 +539,13 @@
    "email": "emersonjosiel2031@gmail.com",
    "apelido": "emersonjosiel2031",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-25T13:08",
+   "ultimo_uso": "2026-12-26T03:25",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 465,
-    "erros": 168,
-    "seg_total": 33840.5
+    "ok": 481,
+    "erros": 170,
+    "seg_total": 36274.8
    },
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
@@ -559,12 +558,12 @@
    "email": "entrevistacomia@gmail.com",
    "apelido": "entrevistacomia",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-24T12:01",
-   "erros_seguidos": 2,
+   "ultimo_uso": "2026-12-26T01:06",
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 30,
-    "erros": 169,
+    "erros": 170,
     "seg_total": 1313.3
    },
    "ultimo_erro": "entrevistacomia: ressincronização pelo cofre falhou (conta deslogada?)",

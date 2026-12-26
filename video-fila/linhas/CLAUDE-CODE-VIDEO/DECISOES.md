@@ -1,5 +1,6 @@
 # CLAUDE-CODE-VIDEO — DECISÕES (mais nova em cima)
 
+- 26/12 03:17 [melhorador] ficou: Adicionar Memes e Engajamento — 1ª versão 6.17 → 6.38
 - 25/12 18:56 [melhorador] APLICADO: Adicionar Memes e Engajamento (remotion/EDITOR.md) — hipótese: Atender ao pedido da dona aumenta a retenção e, ao integrar perguntas/memes com movimento obrigatório, resolvemos a estática do meio do vídeo.; base 1ª versão 6.17; julga em 2 vídeo(s) de anuncio; desfazer: copiar 20261225_185614_EDITOR.md de volta. Modelos: {'analista': 'agy/gemini-3.8-flash-high', 'propositor': 'agy/gemini-3.8-flash-high', 'critico': 'agy/gemini-3.8-flash-high'}
 - 23/12 15:55 [melhorador] DESFEITO — NÃO REPROPOR: evitar_blocos_texto_simultaneos — 1ª versão caiu 8.33 → 7.88
 - 23/12 10:30 [melhorador] APLICADO: evitar_blocos_texto_simultaneos (remotion/EDITOR.md) — hipótese: Elimina o excesso de blocos de texto simultâneos e duplicação visual entre legendas, títulos e caixas, forçando hierarquia rígida e restrição de camadas conforme apontado pelo diretor.; base 1ª versão 8.33; julga em 2 vídeo(s) de anuncio; desfazer: copiar 20261223_103026_EDITOR.md de volta. Modelos: {'analista': 'agy/gemini-3.8-flash-high', 'propositor': 'agy/gemini-3.8-flash-high', 'critico': 'agy/gemini-3.8-flash-high'}

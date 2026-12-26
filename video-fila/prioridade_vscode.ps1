@@ -32,6 +32,9 @@ foreach ($p in Get-Process -Name 'ffmpeg', 'ffprobe', 'gera_imagem', 'rclone', '
 try {
     $procs = Get-CimInstance Win32_Process -Filter "Name='python.exe' or Name='pythonw.exe' or Name='chrome.exe' or Name='node.exe'" -OperationTimeoutSec 45 -ErrorAction Stop
 } catch { Add-Content $log ("{0:yyyy-MM-dd HH:mm} WMI nao respondeu em 45 s - so nomes aplicados" -f (Get-Date)); exit }
+# 26/12: pegar TODOS os processos de uma vez (1 chamada só) — antes era 1 Get-Process por processo (240× sob CPU 100% = timeout)
+$todosProcs = @{}
+Get-Process python*, pythonw*, chrome, node -ErrorAction SilentlyContinue | ForEach-Object { $todosProcs[$_.Id] = $_ }
 # do VS Code/Claude (extensões, MCP, pylance, depurador) — esses ficam como estão
 $doEditor = '\\\.vscode|\\\.claude|claude-vscode|pylance|debugpy|\\mcp|mcp[-_]|language[-_]?server|jedi|ms-python|\\Microsoft VS Code\\'
 foreach ($c in $procs) {
@@ -39,7 +42,7 @@ foreach ($c in $procs) {
     if (-not $cl -or $cl -match $doEditor) { continue }
     if ($c.Name -eq 'chrome.exe' -and $cl -notmatch '--user-data-dir=') { continue }   # Chrome pessoal da dona
     if ($c.Name -eq 'node.exe' -and $cl -notmatch 'remotion|postador|tiktok|instagram|manhwa|hipercool|video') { continue }
-    $p = Get-Process -Id $c.ProcessId -ErrorAction SilentlyContinue
+    $p = $todosProcs[$c.ProcessId]
     # 25/11: ponte de proxy (127.0.0.1:185NN) em BelowNormal levava 4-13 s por pedido com o PC1 ocupado (direto: 1,5 s)
     # e o Facebook dava timeout/"upload não entrou". Ela quase não gasta CPU: fica em Normal.
     if ($p -and $cl -match 'ponte_proxy_fixo|ponte_proxy') { $n += Por $p 'Normal'; continue }

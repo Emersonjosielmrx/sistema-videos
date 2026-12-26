@@ -1,8 +1,8 @@
-# Teste gradual de formatos e vozes — 25/12 23:35
+# Teste gradual de formatos e vozes — 26/12 02:35
 
 Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: recapd `bin\anime_testes.py`, config `config\testes_voz.json` (ligado=True, 15% dos Shorts com clone + 15% pros promovidos).
 
-**Controle (solo):** 1451.5 de 3002 Shorts medidos passaram da mediana do canal (taxa 0.48). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
+**Controle (solo):** 1454.0 de 3006 Shorts medidos passaram da mediana do canal (taxa 0.48). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
 
 | Item | Estado | Produzidos | Refeitos solo | Segurados | Postados | Medidos 48 h | Vitórias | Taxa | Views (mediana) | Continuaram (mediana) | Áudio ok/ruim | Falhas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -22,7 +22,7 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | formato:madruga_chaves | testando | 12 | 1 | 0 | 4 | 2 | 2.5/4 | 0.58 | 986 | 23% (1) | 7/0 | 0 |
 | formato:videocassetadas | testando | 2 | 0 | 0 | 2 | 0 | 1.5/4 | 0.42 | - | - | 2/0 | 0 |
 | voz:cell | testando | 3 | 0 | 0 | 3 | 2 | 4.0/4 | 0.83 | 1314 | 51% (2) | 3/0 | 0 |
-| voz:homem_de_ferro_tony_stark | testando | 3 | 0 | 0 | 3 | 2 | 2.0/4 | 0.50 | 1600 | 65% (2) | 3/0 | 0 |
+| voz:homem_de_ferro_tony_stark | testando | 3 | 0 | 0 | 3 | 2 | 2.0/4 | 0.50 | 1600 | 66% (2) | 3/0 | 0 |
 | voz:naruto | testando | 7 | 0 | 0 | 5 | 3 | 4.0/4 | 0.83 | 1097 | 67% (1) | 6/0 | 0 |
 | voz:pato_donald | testando | 3 | 0 | 0 | 3 | 0 | 1.0/4 | 0.33 | - | - | 3/0 | 0 |
 | formato:cameo_interrupcao | testando | 3 | 0 | 0 | 2 | 0 | 1.0/3 | 0.40 | - | - | 2/0 | 0 |

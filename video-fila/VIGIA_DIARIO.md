@@ -1941,3 +1941,26 @@ ecap longo: 25 de 25 GPUs sem conta (sem conta livre/verificada); contas verific
 - Causa prov�vel: Refer�ncia hist�rica antiga no prompt/gatilho da chamada do vigia, j� resolvida no c�digo do projeto.
 - CONSERTO PROPOSTO: Nenhum necess�rio no c�digo (modelo correto j� em uso). Backup preventivo de `bin\claude_client.py` gerado em `D:\video-fila\vigia_backups\20261225_0956\claude_client.py`.
 - Estado: NADA A FAZER
+
+## 20261226_0013 — Facebook limite de upload ajustado de 49 MB para 48 MB (pelo painel)
+- Motivo / O que fiz (arquivos): Brecha entre 48-49 MB onde vídeos não encolhiam (limite 48 MB) mas também não eram pulados (limite 49 MB). Se _encolher() falhasse, vídeo de 48-49 MB chegava no Playwright e gerava erro "Cannot transfer files larger than 50Mb". Editei D:\postador-de-videos\bin\postar_facebook_paginas.py:310 mudando limite de pulo de 49 MB para 48 MB (FB_CHROME_MAX_MB padrão de "49" para "48"). Agora qualquer vídeo > 48 MB que não for encolhido com sucesso é pulado antes de chegar no Chrome/Playwright. / Como conferi: sintaxe OK (py_compile), código lido e confirmado na linha 310 com novo valor "48" e comentário explicativo na linha 309. / Como desfazer: botão "Desfazer" no painel (pedido 20261226_001339_1c79)
+- Estado: RESOLVIDO
+
+## 20261226_0023 — TypeError na comparação de datetime naive vs aware corrigido (pelo painel)
+- Motivo / O que fiz (arquivos): NotificarTelegram falhava a cada 5 min com TypeError ao comparar datetime naive (publish_at sem timezone no ledger) com datetime aware (agora). Adicionei try/except TypeError nas linhas 1765-1769 de D:\postador-de-videosin
+otificar_telegram.py para pular entradas com publish_at sem fuso.
+- Como conferi: Teste em Python confirmou que as 5 entradas problemáticas (linhas 3214-3218 do ledger, canais @OcultoMundial e @FatosOcultos-x8j) são puladas corretamente. Execução manual às 00:24 terminou sem erro (log mostra 'no ar: 29 Short(s)' sem TypeError).
+- Como desfazer: botão "Desfazer" no painel (pedido 20261226_002335_8ebe)
+- Estado: RESOLVIDO
+
+## 20261226_0047 � PrioridadeVSCode: timeout de 4 min por Get-Process individual (pelo painel)
+- Motivo / O que fiz: Tarefa PrioridadeVSCode (0x41306, 06 10:12) estoura timeout de 4 min sob CPU 100%. Causa: linha 42 fazia 1 Get-Process individual por processo (~240� = 48s s� nisso). Troquei por 1 Get-Process �nico + hashtable (linha 35-36). Tempo agora: 14,9s (antes: 90-180s sob carga). Arquivo: prioridade_vscode.ps1 linhas 31-47.
+- Como conferi: script rodou em 14,9s sem erro, sintaxe OK
+- Como desfazer: bot�o "Desfazer" no painel (pedido 20261226_004750_46db)
+- Estado: RESOLVIDO
+
+## 20261226_0051 — cron_parceiro.bat: Set-Location no Start-Job do PowerShell (pelo painel)
+- Motivo / O que fiz: Tarefa ParceiroKaijinre-Postagem (código 267014, 26/12 00:45) falhava porque o Start-Job do PowerShell não herdava o diretório de trabalho (cd /d %BASE%). O Python procurava bin\parceiro_diario.py em C:\Users\Haylla\Documents em vez de D:\recapd-ambientes\producao. Editado D:\recapd-ambientes\producao\cron_parceiro.bat:17 adicionando "Set-Location 'D:\recapd-ambientes\producao';" no ScriptBlock do Start-Job. Teste manual (status) executou com sucesso (código 0).
+- Como conferi: Teste manual via wscript + rodar_oculto.vbs executou corretamente, log parceiro_status.log terminou com código 0.
+- Como desfazer: botão "Desfazer" no painel (pedido 20261226_005140_cf62)
+- Estado: RESOLVIDO

@@ -306,7 +306,8 @@ def postar_um(chave, pag, cfg, cat, reg, preview=False):
         # 06/12: com a API fora, o Chrome recusa arquivo > 50 MB ("Cannot transfer files larger than 50Mb"): o mesmo
         # vídeo grande voltava ao topo da fila toda rodada e travava a Página (Invento React/Comédia, 12 erros). Pula SÓ
         # nesta rodada (não marca 'pulados': quando a API voltar ele sai). FB_CHROME_MAX_MB muda o limite.
-        if ok is None and Path(mp4).stat().st_size > float(os.environ.get("FB_CHROME_MAX_MB", "49")) * 1e6:
+        # 26/12: limite baixado de 49 para 48 MB para fechar brecha (vídeos 48-49 MB passavam mas Playwright rejeita >50).
+        if ok is None and Path(mp4).stat().st_size > float(os.environ.get("FB_CHROME_MAX_MB", "48")) * 1e6:
             print(f"   {Path(mp4).stat().st_size / 1e6:.0f} MB: grande demais para o Chrome sem API - tento o próximo",
                   flush=True)
             catalogo.liberar(mp4)

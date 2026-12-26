@@ -1762,7 +1762,10 @@ def avisar_no_ar(estado):
         except ValueError:
             continue
         vid = r.get("video_id")
-        if not vid or vid in vistos or not (agora - timedelta(hours=6) <= pub <= agora):
+        try:
+            if not vid or vid in vistos or not (agora - timedelta(hours=6) <= pub <= agora):
+                continue
+        except TypeError:
             continue
         info = _video(r.get("caminho"))
         titulo = info.get("titulo") or (estado.get("titulos") or {}).get(vid) or ""
