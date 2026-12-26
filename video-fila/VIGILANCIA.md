@@ -1,29 +1,31 @@
-# Vigilância 24 h — 2026-12-26T11:50:58
+# Vigilância 24 h — 2026-12-26T15:51:22
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (26)
+## Alarmes desta volta (28)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa GloboSolar_Reel terminou com erro 267014
 - facebook: mesmo erro 11x em 6 h
 - facebook: mesmo erro 9x em 6 h
 - facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 530 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 445 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 528 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 403 h (limite 30 h)
+- Carrossel Advance Solar: sem sucesso há 534 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 449 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 532 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 407 h (limite 30 h)
 - Longos no YouTube: sem sucesso há 9999 h (limite 36 h)
-- Shorts no PC2: sem sucesso há 29 h (limite 24 h)
-- Rede: reagendar pro horário nobre: sem sucesso há 42 h (limite 30 h)
+- Shorts no PC2: sem sucesso há 33 h (limite 24 h)
+- Rede: reagendar pro horário nobre: sem sucesso há 46 h (limite 30 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
-- _parceiro_20261226.log: mesmo erro 5x
+- _parceiro_20261226.log: mesmo erro 24x
 - celulares: 5 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 26 06:10)
 - [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 26 06:20)
-- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 26 09:20)
-- [ronda] PRODUCAO DE VIDEO: !! parceiro parado ha 36 h (limite 30 h)
-- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 279 h (limite 30 h)
+- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 26 13:20)
+- [ronda] TAREFAS COM ERRO: MonitorArgon (0x41306, 26 15:14)
+- [ronda] PRODUCAO DE VIDEO: !! parceiro parado ha 40 h (limite 30 h)
+- [ronda] PRODUCAO DE VIDEO: !! anuncios sem nenhum mp4
+- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 283 h (limite 30 h)
 - [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 - [ronda] hp: !! servicos falhos: systemd-coredump@4-1306338-0.service systemd-coredump@6-1681366-0.service
 - [ronda] sti: [sti] !! FORA

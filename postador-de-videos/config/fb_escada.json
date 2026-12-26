@@ -141,7 +141,8 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ]
+  ],
+  "viral_desde": "2026-12-26T14:27:01"
  },
  "filmes": {
   "degrau": 5,
@@ -173,7 +174,8 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ]
+  ],
+  "viral_desde": "2026-12-26T14:27:04"
  },
  "bicho_noturno": {
   "degrau": 4,
@@ -304,7 +306,8 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ]
+  ],
+  "viral_desde": "2026-12-26T15:28:18"
  },
  "cartucho_react": {
   "degrau": 5,

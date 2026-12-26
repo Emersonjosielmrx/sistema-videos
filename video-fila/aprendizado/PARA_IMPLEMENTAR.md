@@ -1,6 +1,6 @@
 # Aprendizado com os parceiros — PARA IMPLEMENTAR (refeito a cada rodada; não editar à mão)
 
-Atualizado 26/12/2026 10:05. Gerado por D:\video-fila\aprendizado.py.
+Atualizado 26/12/2026 15:18. Gerado por D:\video-fila\aprendizado.py.
 
 OBRIGATÓRIO (dona 01/11): ninguém implanta isto sozinho — o chat que for melhorar vídeo analisa estes itens
 ANTES de editar e marca cada um. Passo a passo: D:\video-fila\aprendizado\LEIA_ANTES_DE_MELHORAR.md
@@ -18,286 +18,286 @@ na produção, com humor/visual que derruba monetização e com marca do parceir
 
 (nenhum)
 
-## B. Candidatos (sem resposta em 24 h): 402 grupo(s), os 40 mais fortes
+## B. Candidatos (sem resposta em 24 h): 362 grupo(s), os 40 mais fortes
 
-### 1. [jeito_de_falar] Uso de 'meu amor' como interjeição no meio da narração
+### 1. [visual] Produção cinematográfica completa: atores reais, figurino de época, cenários físicos elaborados
 - visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
-- como aplicar: Inserir 'meu amor', 'meu bem', 'meu anjo' em momentos de contraste ou ironia na narração, especialmente quando contando algo surpreendente ou absurdo
-- por que é novo: Não temos esse tipo de tratamento carinhoso/irônico inserido naturalmente na narração. É diferente de gírias - é um jeito mais pessoal e próximo de falar
-- exemplos: https://www.youtube.com/watch?v=hWvBvihSBBI seg 13.0 (trecho 45ba1f30.mp3)
-- ids: 45ba1f30
+- como aplicar: Para histórias específicas de alto impacto, considerar produção com atores reais ou usar banco de imagens premium com cenas cinematográficas já filmadas (mais viável). Alternativa: IA generativa de vídeo para criar cenas live-action.
+- por que é novo: Usamos principalmente animações, imagens estáticas, mascotes e overlays. Este vídeo tem produção live-action com atores caracterizados, iluminação profissional e ambientação de época.
+- exemplos: https://www.youtube.com/watch?v=CdPgiObcHvk seg 0 (trecho 2668c082.mp4)
+- ids: 2668c082
 
-### 2. [som] Uso de trilha sonora que muda conforme o tom da história
+### 2. [transição] Mudança gradual de temperatura de cor entre cenas (quente→frio)
+- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
+- como aplicar: Criar transições baseadas em shift de cor: cenas positivas→quentes, negativas→frias/azuladas. Pode ser combinado com nossas transições existentes para reforçar mudança de tom emocional.
+- por que é novo: Nossas transições são efeitos visuais (blinds, brushstroke, glitch). Esta usa a própria cor/iluminação para marcar virada narrativa.
+- exemplos: https://www.youtube.com/watch?v=CdPgiObcHvk seg 52.9 (trecho debaed08.mp4)
+- ids: debaed08
+
+### 3. [visual] Texto destacado em vermelho dentro da fala do balão
+- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
+- como aplicar: Nas nossas legendas em português, destacar palavras-chave em vermelho/cor vibrante para ênfase (nomes importantes, conceitos centrais, palavras de impacto). Aplicar em momentos de revelação ou informação crítica.
+- por que é novo: Usam cor vermelha para destacar palavras-chave específicas dentro do texto coreano no balão de fala (ex: '입도조' em vermelho enquanto resto é preto)
+- exemplos: https://www.youtube.com/watch?v=Js46aiJVP-o seg 506.3 (trecho 67565393.mp4)
+- ids: 67565393
+
+### 4. [visual] Legendas contextuais fixas (ex: 'REPUBLIC OF CHINA' no segundo 94.8)
+- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
+- como aplicar: Adicionar identificação visual de personagens, lugares ou conceitos-chave em vídeos explicativos, similar a documentários. Útil para apresentar nomes de mangakás, estúdios, títulos.
+- por que é novo: Vocês têm overlays de texto mas não esse formato de legenda contextual preta com fundo que identifica personagens/lugares de forma fixa e elegante.
+- exemplos: https://www.youtube.com/watch?v=yxaegqvl4aE seg 94.8 (trecho 975e3b5d.mp4)
+- ids: 975e3b5d
+
+### 5. [transição] Split screen vertical com bandeiras de fundo (segundo 40.6)
+- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
+- como aplicar: Usar para comparar dois personagens, dois animes, ou duas versões (mangá vs anime). O background temático (bandeiras, logos, cores) reforça a identidade de cada lado.
+- por que é novo: Vocês têm fx_blinds mas não split screen temático com elementos gráficos contextuais de fundo. É uma forma de comparação visual direta.
+- exemplos: https://www.youtube.com/watch?v=yxaegqvl4aE seg 40.6 (trecho e754f9ab.mp4)
+- ids: e754f9ab
+
+### 6. [outro] Referência cultural brasileira deslocada no final ('Leon, meu Deus, se eu tivesse que lidar com essa gente na Espanha')
+- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
+- como aplicar: Nos momentos de tensão máxima, inserir uma frase quebrando a seriedade com referência cultural BR ou meme do momento. Ex: 'Se o Datena visse isso, jogava a cadeira'. Humaniza e cria identificação.
+- por que é novo: Quebra a quarta parede com piada meta/referência externa ao enredo da história. Momento de alívio cômico que sai do drama.
+- exemplos: https://www.youtube.com/watch?v=IJuMT0agIiE seg 91.0 (trecho b482070a.mp4)
+- ids: b482070a
+
+### 7. [visual] Gradiente de iluminação dramático em fundo (escuro para claro)
+- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
+- como aplicar: Em momentos de virada/revelação, usar transição de cenário iluminado para fundo preto com spotlight frontal para aumentar tensão
+- por que é novo: Transição gradual de ambiente bem iluminado (60s-87s) para fundo completamente preto com iluminação frontal isolada (100s-127s), elevando dramaticidade
+- exemplos: https://www.youtube.com/watch?v=oY0jdRU1wTg seg 60.3 (trecho e9a75c6c.mp4)
+- ids: e9a75c6c
+
+### 8. [efeito] Portal/abertura dimensional roxo animado no segundo 2962
+- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
+- como aplicar: Criar overlay de portal/dimensão para cenas de isekai, teletransporte ou poderes dimensionais. Adicionar aos overlays como fx_portal
+- por que é novo: Efeito de portal dimensional com animação fluida não está na lista atual de overlays
+- exemplos: https://www.youtube.com/watch?v=YI5av9lamHQ seg 2962.9 (trecho 836c5884.mp4)
+- ids: 836c5884
+
+### 9. [visual] Uso de balão de fala estilizado com caracteres abstratos/alienígenas.
 - visto em 1 vídeo(s) · nota máx. 7 · modelos: gemini
-- como aplicar: Sincronizar a trilha sonora com as viradas do roteiro, usando cortes secos na música para enfatizar momentos de impacto.
-- por que é novo: A trilha acompanha a mudança de humor (do engraçado ao emocionante), reforçando a mensagem de cada cena.
-- exemplos: https://www.youtube.com/watch?v=hWvBvihSBBI seg 1.9 (trecho fb5c7241.mp3)
-- ids: fb5c7241
+- como aplicar: Criar um asset de balão de fala com texto ilegível ou símbolos para momentos de magia ou personagens não humanos.
+- por que é novo: Dá um ar de mistério ou linguagem desconhecida que não temos no nosso repertório de legendas.
+- exemplos: https://www.youtube.com/watch?v=YI5av9lamHQ seg 2962.9 (trecho 2a11fedb.mp4)
+- ids: 2a11fedb
 
-### 3. [visual] Filtro preto e branco com destaque em vermelho (color grading seletivo)
+### 10. [jeito_de_falar] Comparação cômica com situação cotidiana brasileira ('igualzinho o Senhor Barriga me cobrando o aluguel atrasado') no meio de explicação técnica/chocante
 - visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
-- como aplicar: Usar em momentos de flashback ou memórias emocionais, aplicando dessaturação total exceto em elementos-chave (sangue, objetos importantes)
-- por que é novo: Não temos esse estilo de color grading dramático com cores seletivas na nossa biblioteca de overlays
-- exemplos: https://www.youtube.com/watch?v=lm seg 15.6 (trecho e2da3e87.mp4)
-- ids: e2da3e87
+- como aplicar: Inserir comparações cômicas com situações cotidianas brasileiras (contas, trânsito, fila de banco) ou referências pop nacionais quando explicar conceitos técnicos ou mostrar conteúdo pesado, criando alívio cômico estratégico
+- por que é novo: A inserção de referência pop brasileira clássica (Chaves) como analogia cômica no meio de conteúdo pesado/técnico cria contraste que alivia a tensão. Vocês usam piadas mas essa técnica específica de analogia com situação cotidiana brasileira em momento técnico é distinta
+- exemplos: https://www.youtube.com/watch?v=B7fObanfoZM seg 7.0 (trecho 9c8e8dec.mp3)
+- ids: 9c8e8dec
 
-### 4. [visual] Texto de apresentação de personagem no quadro (nome do personagem em legenda estilizada)
+### 11. [efeito] Efeito de linhas verticais azuis brilhantes preenchendo a tela
 - visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
-- como aplicar: Criar overlay de texto que apresenta o nome do personagem quando ele aparece pela primeira vez ou em momentos-chave. Usar fonte bold com contorno, posicionado na parte inferior do personagem. Aplicar em vídeos com múltiplos personagens para o público acompanhar melhor.
-- por que é novo: Não temos legendas que identificam/apresentam personagens específicos do anime durante a narração. Nossos overlays são de contexto geral (fx_anger, fx_comment, etc), não de identificação de personagem.
-- exemplos: https://www.youtube.com/watch?v=ksY2B2DuMrM seg 3.5 (trecho eefa94f2.mp4)
-- ids: eefa94f2
+- como aplicar: Usar em momentos de revelação ou tensão máxima - criar overlay 'fx_vertical_lines' com variações de cor (azul, vermelho, dourado)
+- por que é novo: Diferente dos efeitos de glitch e pixelização que vocês têm - são linhas verticais contínuas criando tensão
+- exemplos: https://www.youtube.com/watch?v=bXe7-vR7o5M seg 5488.7 (trecho e82de140.mp4)
+- ids: e82de140
 
-### 5. [visual] Grading cinematográfico pesado com verde/azul dessaturado
-- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
-- como aplicar: Para vídeos de anime/manhwa históricos ou dramáticos, aplicar LUT cinematográfica de época. Eleva percepção de qualidade de produção e diferencia do padrão RGB saturado que usamos
-- por que é novo: Correção de cor profissional estilo filme histórico/drama coreano (tons frios esverdeados nas cenas externas, âmbar escuro nas internas) - não é simples filtro, é grading técnico
-- exemplos: https://www.youtube.com/watch?v=EFKx seg 14.0 (trecho 889537ff.mp4)
-- ids: 889537ff
-
-### 6. [outro] Uso de cenas cinematográficas de cinebiografias como B-Roll
+### 12. [efeito] Zoom dinâmico com 'shake' (trepidação) em momentos de impacto
 - visto em 1 vídeo(s) · nota máx. 7 · modelos: gemini
-- como aplicar: Ao contar histórias de personalidades, buscar cenas de filmes biográficos (biopics) para intercalar com fatos reais, melhorando a estética do Short.
-- por que é novo: Em vez de usar apenas imagens reais (que podem ter qualidade baixa), o vídeo usa cenas de filmes (Pelé: O Nascimento de uma Lenda) para ilustrar a história com alta qualidade visual.
-- exemplos: https://www.youtube.com/watch?v=bkJ1AkPVDdk seg 8.1 (trecho 1d5a8e3e.mp4)
-- ids: 1d5a8e3e
+- como aplicar: Aplicar keyframes de escala rápida (zoom in) combinados com um efeito de 'shake' de 2-3 frames no momento de um soco ou explosão.
+- por que é novo: Usamos zoom simples; este vídeo usa um zoom rápido acompanhado de uma leve trepidação que enfatiza a força do impacto.
+- exemplos: https://www.youtube.com/watch?v=bXe7-vR7o5M seg 3049.3 (trecho f84efb38.mp4)
+- ids: f84efb38
 
-### 7. [jeito_de_falar] Apelidos depreciativos recorrentes: 'pequeno gênio', 'lesado', 'amadora', 'novata' aplicados aos personagens
+### 13. [efeito] Raios/traços de energia conectando personagens
 - visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
-- como aplicar: Criar apelidos irônicos para personagens baseados em suas ações durante o vídeo (ex: 'nosso estrategista', 'a expert', 'o corajoso')
-- por que é novo: Usamos descrições neutras. Esses apelidos irônicos criam voz narrativa mais opinativa e divertida, humanizam a narração
-- exemplos: https://www.youtube.com/watch?v=5q5EvV0mQpM seg 15 (trecho 9ad90965.mp3)
-- ids: 9ad90965
+- como aplicar: Criar overlay de raios/linhas de energia (vermelho, azul, dourado) que conectam dois pontos da tela. Usar em momentos de confronto, conexão emocional ou revelação de relação entre personagens
+- por que é novo: Não temos efeito de raios/energia que conectam visualmente dois personagens ou elementos na cena para mostrar vínculo, ataque ou transferência
+- exemplos: https://www.youtube.com/watch?v=Pd98vMXL seg 4600.7 (trecho 16c0c8fb.mp4)
+- ids: 16c0c8fb
 
-### 8. [visual] Cristal luminoso com efeito prisma iridescente/arco-íris
+### 14. [visual] Linhas de speed radiais em preto/branco saindo do centro (personagem correndo frontalmente)
 - visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
-- como aplicar: Usar quando aparecer itens raros, artefatos mágicos, momentos de revelação de poder especial. Adicionar como overlay com brilho nas bordas para destacar objetos importantes
-- por que é novo: Vocês têm vários efeitos de luz (fx_bokeh, fx_hearts, magic_sparkle) mas não têm esse efeito específico de cristal com refração arco-íris que dá sensação de item raro/místico
-- exemplos: https://www.youtube.com/watch?v=zBc3SQBWSdA seg 1686.1 (trecho d4e4944d.mp4)
-- ids: d4e4944d
+- como aplicar: Adicionar overlay de speed lines radiais para cenas de corrida, fuga ou avanço dramático do personagem em direção à câmera. Combina bem com zoom rápido.
+- por que é novo: Vocês têm fx_anger e outros overlays, mas não este padrão específico de speed lines radiais para movimento frontal intenso de manhwa/webtoon.
+- exemplos: https://www.youtube.com/watch?v=76SYvCtml4k seg 1246.5 (trecho 48eb3225.mp4)
+- ids: 48eb3225
 
-### 9. [visual] Uso de clipes de filme/produção cinematográfica de alta qualidade como base visual
-- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
-- como aplicar: Criar biblioteca de clipes de domínio público ou licenciados de filmes/séries para usar como fundo em narrativas dramáticas. Categorizar por mood: suspense, ação, drama, fantasia. Integrar na pasta 'movie_clips'.
-- por que é novo: Usamos fillers gerados por IA e alguns memes, mas não clipes reais de produções cinematográficas como recurso visual principal para storytelling.
-- exemplos: https://www.youtube.com/watch?v= seg 7.1 (trecho 5616b485.mp4)
-- ids: 5616b485
-
-### 10. [visual] Silhueta dramática com explosão dourada de fundo
-- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
-- como aplicar: Criar overlays de silhueta + explosão de luz para momentos de revelação ou transformação de personagem. Combina com seus fx_impact mas com estética mais limpa
-- por que é novo: Diferente dos seus fundos de anime gerados. É silhueta pura (sem detalhes) com explosão de luz radiante atrás, criando impacto épico
-- exemplos: https://www.youtube.com/watch?v=OD0R2q97wRw seg 210.6 (trecho 6183bab3.mp4)
-- ids: 6183bab3
-
-### 11. [visual] Moldura de painel de mangá sobreposta a fundo texturizado
+### 15. [outro] Resumo ultra-acelerado de arcos longos
 - visto em 1 vídeo(s) · nota máx. 7 · modelos: gemini
-- como aplicar: Em vez de preencher a tela toda com o scan do mangá, centralizar o quadro com um stroke branco e usar um overlay de 'paper texture' ou 'noise' no fundo.
-- por que é novo: O vídeo isola quadros do mangá em uma 'janela' centralizada com borda branca, usando um fundo de ruído/textura cinza para evitar distrações e dar profundidade.
-- exemplos: https://www.youtube.com/watch?v=OD0R2q97wRw seg 1052.8 (trecho c95d5bb4.mp4)
-- ids: c95d5bb4
+- como aplicar: Adotar um roteiro de 'bullet points' narrativos, onde cada frase descreve uma mudança de status do personagem, sem tentar explicar o contexto complexo.
+- por que é novo: O vídeo condensa centenas de episódios em frases curtas e diretas, focando apenas no 'o que aconteceu' sem enrolação.
+- exemplos: https://www.youtube.com/watch?v= seg 32.5 (trecho 3cd2b5ff.mp4)
+- ids: 3cd2b5ff
 
-### 12. [visual] Filtro dessaturado/sépia com grão de filme em cenas dramáticas
+### 16. [visual] Silhueta completa do personagem em fundo branco com elementos gráficos minimalistas (notas musicais, símbolos geométricos)
 - visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
-- como aplicar: Criar preset de cor dessaturada + overlay de grão de filme para momentos de tensão/drama. Aplicar em cenas de backstory ou momentos sérios do anime/manhwa
-- por que é novo: Não temos filtros de cor vintage/cinema aplicados consistentemente. Usamos cores vibrantes e elétricas, mas não esse estilo sépia/dessaturado com textura de grão que dá aspecto cinematográfico
-- exemplos: https://www.youtube.com/watch?v=G3lk2LTYNrA seg 342.7 (trecho d1e04e70.mp4)
-- ids: d1e04e70
+- como aplicar: Usar em momentos de transformação ou revelação dramática. Criar overlay de silhueta com canal alpha + elementos gráficos animados em cores pastéis
+- por que é novo: Não temos transição para silhueta negra total com elementos gráficos flutuantes ao redor
+- exemplos: https://www.youtube.com/watch?v=Dg3k1GQXBPY seg 39.5 (trecho 93d1d541.mp4)
+- ids: 93d1d541
 
-### 13. [outro] Corte seco (hard cut) sincronizado com mudança de cena dramática
+### 17. [visual] Borda desfocada colorida gradiente ocupando topo e base da tela
+- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
+- como aplicar: Criar overlay de moldura com gaussian blur nas bordas superior/inferior, extraindo cores dominantes do frame atual para o gradiente. Mantém atenção no centro sem perder identidade visual
+- por que é novo: Vocês usam máscaras e overlays, mas não esse tipo de moldura com blur gradiente nas cores da cena que mantém foco no centro
+- exemplos: https://www.youtube.com/watch?v=bh3Ad2MApcc seg 3.8 (trecho 586a4ae5.mp4)
+- ids: 586a4ae5
+
+### 18. [efeito] Transição com blur radial forte (motion blur explosivo do centro)
+- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
+- como aplicar: Usar em momentos de ação súbita, ataque de monstro, ou mudança dramática de cena nos vídeos de ação/fantasia
+- por que é novo: Nosso fx_blinds e outros dividers são diferentes. Esse blur radial cria sensação de impacto/explosão instantânea
+- exemplos: https://www.youtube.com/watch?v=X90-SNMMCdg seg 1904.6 (trecho 1dda5618.mp4)
+- ids: 1dda5618
+
+### 19. [visual] Efeito de brilho roxo/azul místico em símbolos de poder (flor de lótus brilhante)
+- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
+- como aplicar: Criar overlay de símbolos místicos brilhantes (círculos mágicos, runas) para momentos de ativação de poder nos vídeos de fantasia/isekai
+- por que é novo: Temos fx_powerup e fx_magic mas não esse estilo de símbolo místico brilhante específico para poderes/habilidades especiais
+- exemplos: https://www.youtube.com/watch?v=X90-SNMMCdg seg 2751.0 (trecho 4b96ed85.mp4)
+- ids: 4b96ed85
+
+### 20. [outro] Narrativa de 'contagem regressiva' para o desastre
 - visto em 1 vídeo(s) · nota máx. 7 · modelos: gemini
-- como aplicar: Eliminar transições entre cenas de ação e usar cortes secos puros, garantindo que a mudança de imagem ocorra exatamente no tempo da batida da trilha sonora.
-- por que é novo: O vídeo utiliza cortes secos sem transições suaves, o que mantém o ritmo acelerado e o impacto visual, algo que muitas vezes suavizamos demais com efeitos de transição padrão.
-- exemplos: https://www.youtube.com/watch?v=G3lk2LTYNrA seg 1028.1 (trecho 22bac0d0.mp4)
-- ids: 22bac0d0
+- como aplicar: Inserir frases recorrentes como 'o tempo urge' ou 'falta pouco para o apocalipse' sempre que o protagonista estiver parado ou em momentos de calmaria.
+- por que é novo: O vídeo mantém a tensão constante lembrando o espectador de que o tempo está acabando, criando um senso de urgência que prende a retenção.
+- exemplos: https://www.youtube.com/watch?v=X90-SNMMCdg seg 1481.3 (trecho 0012f776.mp4)
+- ids: 0012f776
 
-### 14. [visual] Ilustração de anime em tela cheia com frame escurecido nas bordas
+### 21. [visual] Números grandes 3D com profundidade e borda vermelha em grid preto
 - visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
-- como aplicar: Em vez de sempre usar fillers gerados ou boxes de anime, testar colocar cenas de anime em fullscreen com vignette leve nas bordas. Especialmente útil em tops sobre animes específicos (Jujutsu, Naruto, etc).
-- por que é novo: O vídeo usa cenas de anime como fundo principal ocupando toda a tela, com bordas levemente escurecidas (vignette sutil). Não é apenas um recorte ou box, é a cena completa como protagonista.
-- exemplos: https://www.youtube.com/watch?v=ivqzOetILVg seg 61.7 (trecho db7f9550.mp4)
-- ids: db7f9550
+- como aplicar: Criar variação dos big_numbers com efeito 3D e bordas coloridas fortes (vermelho, amarelo) para contagens de top ranking, aumentar impacto visual em momentos de transição entre tópicos numerados.
+- por que é novo: Número com efeito 3D em perspectiva sobre grid, com sombra/borda vermelha intensa. Nossos big_numbers são mais planos.
+- exemplos: https://www.youtube.com/watch?v=sMEkq5bruXw seg 8.7 (trecho 9d8e8b35.mp4)
+- ids: 9d8e8b35
 
-### 15. [visual] Transição para tela completamente branca antes de revelar informação
+### 22. [visual] CTA de inscrição com design divino/épico (Jesus, luz dourada)
 - visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
-- como aplicar: Usar whiteout antes de revelar plot twists ou informações chocantes nos resumos de anime/manhwa. Adicionar som de 'reveal' do sfx_extras junto com o fade.
-- por que é novo: Uso de fade completo para branco (whiteout) antes de apresentar texto explicativo, diferente dos seus dividers coloridos elétricos. Cria pausa dramática.
-- exemplos: https://www.youtube.com/watch?v=sPwbG9fJ9xE seg 1792.9 (trecho 9f392dd5.mp4)
-- ids: 9f392dd5
+- como aplicar: Criar CTAs temáticos que casem com o tema do vídeo: terror (sangue/escuro), épico (luz dourada), tech (neon/grid). Aumenta coerência visual e pode melhorar conversão por contexto.
+- por que é novo: CTA integrado tematicamente ao conteúdo (estética divina/religiosa com luz, nuvens). Nossos CTAs são mais genéricos.
+- exemplos: https://www.youtube.com/watch?v=sMEkq5bruXw seg 49.3 (trecho 34bffffb.mp4)
+- ids: 34bffffb
 
-### 16. [visual] Arte estilo blueprint/esquema técnico em sépia
+### 23. [visual] Quadro vertical dividido ao meio horizontalmente com duas cenas simultâneas
 - visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
-- como aplicar: Usar para explicar planos complexos de vilões, sistemas de magia, ou estruturas de poder em histórias. Criar template de 'blueprint' com filtro sépia + linhas técnicas para overlay em momentos de explicação estratégica.
-- por que é novo: Ilustração técnica estilo diagrama antigo (sépia/marrom) mostrando estruturas e figuras de forma esquemática. Vocês não têm esse estilo visual de 'planta técnica'.
-- exemplos: https://www.youtube.com/watch?v=sPwbG9fJ9xE seg 2031.9 (trecho 41cf5992.mp4)
-- ids: 41cf5992
+- como aplicar: Usar em comparações (antes/depois, personagem A vs B, duas versões da história). Mais eficiente que cortar entre cenas pois mostra ambos ao mesmo tempo
+- por que é novo: Mostra contraste entre dois personagens/momentos sem usar split screen vertical comum. A divisão é limpa com uma linha sutil
+- exemplos: https://www.youtube.com/watch?v=ZIGA4roGbmQ seg 222.2 (trecho 953a34f1.mp4)
+- ids: 953a34f1
 
-### 17. [visual] Corte interno revelando estruturas (líquido, gás, ossos) com cores distintas
+### 24. [visual] Split screen com múltiplos close-ups de expressões faciais
 - visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
-- como aplicar: Adicionar overlays de 'corte técnico' ou 'visão interna' para explicar mecanismos. Pode ser preset do After Effects ou biblioteca de transições técnicas
-- por que é novo: Não temos efeito de 'corte de raio-X' ou visualização de camadas internas sincronizada com narração
-- exemplos: https://www.youtube.com/watch?v=GZgVICTMLms seg 4.6 (trecho cce58cfb.mp4)
-- ids: cce58cfb
+- como aplicar: Em momentos de revelação/choque onde múltiplas reações importam. Mais impactante que mostrar um personagem por vez
+- por que é novo: Não é um split comum - são vários recortes de rostos sobrepostos mostrando reações simultâneas com composição dinâmica
+- exemplos: https://www.youtube.com/watch?v=ZIGA4roGbmQ seg 2444.1 (trecho b15cb8e4.mp4)
+- ids: b15cb8e4
 
-### 18. [outro] Sobreposição de cenas (dissolve) com opacidade variável
+### 25. [jeito_de_falar] Uso de expressões teatrais e indignadas: 'Menina, você não sabe da maior!', 'Gentalha, gentalha! Hmp!'
+- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
+- como aplicar: Adicionar abertura de fofoca ('Menina/Mano, você não vai acreditar!') e interjeições de indignação ('Hmp!', 'Que absurdo!') para criar personalidade dramática na narração
+- por que é novo: Tom de fofoca dramática e interjeições de indignação ('Hmp!', 'Gentalha!'). Vocês usam gírias mas não esse registro de 'fofoca escandalizada'
+- exemplos: https://www.youtube.com/watch?v=9Kplw5BYzSg seg 3 (trecho 17d813bc.mp3)
+- ids: 17d813bc
+
+### 26. [visual] Efeito espelhado/simétrico no personagem (s. 3.4)
+- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
+- como aplicar: Usar em momentos de transformação, poder ou revelação do protagonista - duplicar o frame verticalmente com espelhamento para criar uma imagem icônica e memorável
+- por que é novo: Não temos esse efeito de duplicação simétrica vertical do personagem principal criando uma composição visual impactante
+- exemplos: https://www.youtube.com/watch?v=4L7SOEY8UW4 seg 3.4 (trecho d52047e4.mp4)
+- ids: d52047e4
+
+### 27. [visual] Iluminação dourada dramática com bokeh e brilhos intensos (s. 57.0)
+- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
+- como aplicar: Aplicar em momentos de vitória, transformação ou revelação importante - camada de luz dourada com partículas brilhantes mais densas e saturadas
+- por que é novo: Overlay de luz dourada muito intensa com múltiplos pontos de brilho (bokeh) criando atmosfera épica - mais intenso que nosso fx_bokeh atual
+- exemplos: https://www.youtube.com/watch?v=4L7SOEY8UW4 seg 57.0 (trecho 492cbefc.mp4)
+- ids: 492cbefc
+
+### 28. [transição] Rotação de 180 graus (câmera invertida) na transição de cena
 - visto em 1 vídeo(s) · nota máx. 7 · modelos: gemini
-- como aplicar: Em edições de momentos de 'relembrar' ou 'mistério', aplicar um efeito de transição 'cross-dissolve' com duração de 0.5s a 1s entre cenas de personagens ou locais.
-- por que é novo: Usamos cortes secos ou transições rápidas; o uso de sobreposição lenta cria uma atmosfera mais onírica e narrativa, ideal para momentos de revelação ou flashback.
-- exemplos: https://www.youtube.com/watch?v=XQ8HTbN seg 1206.3 (trecho 09f20788.mp4)
-- ids: 09f20788
+- como aplicar: Usar o efeito de rotação de 180 graus em cortes de transição onde há uma mudança brusca de tom ou revelação importante na narrativa.
+- por que é novo: Dá um dinamismo visual que quebra a monotonia da montagem linear, reforçando o impacto da virada na história.
+- exemplos: https://www.youtube.com/watch?v=4L7SOEY8UW4 seg 36.9 (trecho 684a8ab2.mp4)
+- ids: 684a8ab2
 
-### 19. [visual] Sobreposição de camada vermelha semi-transparente sobre cenas dramáticas
+### 29. [gíria] Vocabulário muito coloquial brasileiro: 'seu mané', 'o maioral', 'panaca', 'meu povo', 'tonto do moleque'
 - visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
-- como aplicar: Adicionar camadas de cor semi-transparentes (vermelho para tensão, azul para tristeza) em momentos emocionais dos vídeos de anime/manhwa para reforçar o clima da cena narrada.
-- por que é novo: Nos segundos 857.4, 1169.1, 1325.0 e 1480.9 há uma camada vermelha translúcida sobre as cenas de anime, intensificando o clima tenso/dramático. Não temos esse tipo de overlay de cor atmosférica nos nossos overlays.
-- exemplos: https://www.youtube.com/watch?v=9VsGhnMixDg seg 857.4 (trecho 6d7ec63c.mp4)
-- ids: 6d7ec63c
+- como aplicar: Incluir no roteiro expressões como 'seu mané', 'panaca', 'meu povo' para soar mais autêntico e próximo do público brasileiro. Especialmente eficaz em momentos de humor ou indignação.
+- por que é novo: Nossa lista de gírias não inclui essas expressões regionais/informais brasileiras que criam proximidade.
+- exemplos: https://www.youtube.com/watch?v=tObDsrj73Kw seg 5.7 (trecho 1a4b210e.mp3)
+- ids: 1a4b210e
 
-### 20. [visual] Overlay de vinheta vermelha pulsante ou fixa para cenas de perigo/morte.
+### 30. [visual] Personagem vista através de múltiplas janelas em sequência horizontal (quadro 3786.7)
+- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
+- como aplicar: Criar overlay de 'janelas repetidas' ou 'grid horizontal' para mostrar personagem isolado/sozinho ou passagem de tempo - funciona bem para momentos de solidão ou reflexão
+- por que é novo: Não temos esse enquadramento de repetição de janelas/frames criando ritmo visual geométrico
+- exemplos: https://www.youtube.com/watch?v=MjLIGOeds14 seg 3786.7 (trecho 411dd327.mp4)
+- ids: 411dd327
+
+### 31. [visual] Perspectiva forçada de baixo para cima (worm's eye view)
 - visto em 1 vídeo(s) · nota máx. 7 · modelos: gemini
-- como aplicar: Aplicar um sólido vermelho com máscara de gradiente radial invertida em cenas de clímax ou violência.
-- por que é novo: Intensifica o clima dramático e 'sangrento' de forma visual constante, além de ajudar a evitar o Content ID por alterar a coloração original.
-- exemplos: https://www.youtube.com/watch?v=9VsGhnMixDg seg 1013.2 (trecho 7356e4c2.mp4)
-- ids: 7356e4c2
+- como aplicar: Aplicar em cenas de luta ou quando um monstro aparece, usando o 'fx_impact' para reforçar a base da imagem.
+- por que é novo: Dá uma sensação de escala gigante e perigo iminente, diferente do nosso enquadramento padrão na linha dos olhos.
+- exemplos: https://www.youtube.com/watch?v=MjLIGOeds14 seg 1113.7 (trecho c8159ea7.mp4)
+- ids: c8159ea7
 
-### 21. [visual] Gradiente colorido cobrindo metade superior da tela (rosa/azul/roxo) criando separação visual entre narração e imagem real
-- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
-- como aplicar: Para temas pesados/imagens chocantes, aplicar gradiente translúcido na parte superior (onde fica legenda) para criar buffer psicológico. Cores quentes para conteúdo triste, frias para tenso
-- por que é novo: Usa overlay de cor não para destacar elemento específico, mas para criar zona de conforto visual que suaviza conteúdo perturbador. Diferente dos nossos overlays pontuais
-- exemplos: https://www.youtube.com/watch?v=NV2yAm9ofwQ seg 0 (trecho 4bdf4ab4.mp4)
-- ids: 4bdf4ab4
-
-### 22. [jeito_de_falar] Abertura com 'E aí, meus manos' + 'foco na missão, zero vacilo'
-- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
-- como aplicar: Testar aberturas com linguagem de quebrada/comunidade seguida de call to action motivacional no início dos vídeos
-- por que é novo: Usa saudação jovem urbana ('manos') + expressões de compromisso/determinação ('foco na missão, zero vacilo') que criam conexão imediata
-- exemplos: https://www.youtube.com/watch?v=oWVyTj0rq-A seg 0.0 (trecho 7fc6026c.mp3)
-- ids: 7fc6026c
-
-### 23. [visual] Legenda com borda amarela/dourada grossa e preenchimento colorido variado
-- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
-- como aplicar: Criar variação de legenda com stroke amarelo/dourado (3-4px) e fill com cores variadas (amarelo, verde, azul) conforme emoção da cena. Usar em vídeos de romance/fantasia para dar ar mais 'nobre'.
-- por que é novo: Nossas legendas não usam borda dourada grossa com preenchimento colorido. O estilo dá destaque premium e diferencia do padrão branco/amarelo simples que temos.
-- exemplos: https://www.youtube.com/watch?v=tAfxqgjorIg seg 4.6 (trecho 17fcb515.mp4)
-- ids: 17fcb515
-
-### 24. [jeito_de_falar] Uso de eufemismos modernos para termos pesados ('desviver' em vez de matar).
+### 32. [visual] Cenário urbano minimalista com cores lavadas (estética desolada)
 - visto em 1 vídeo(s) · nota máx. 7 · modelos: gemini
-- como aplicar: Substituir palavras sensíveis por termos da 'cultura TikTok' (ex: 'de base', 'desviver', 'arrasta pra cima' em contextos irônicos).
-- por que é novo: Nossa narração é direta; o uso de gírias de internet para suavizar temas pesados ajuda na retenção e evita restrições de plataforma.
-- exemplos: https://www.youtube.com/watch?v=tAfxqgjorIg seg 13.9 (trecho 16efcd01.mp3)
-- ids: 16efcd01
+- como aplicar: Reduzir a saturação em 30% e aumentar o brilho em cenas que mostram a pobreza ou tristeza do Denji.
+- por que é novo: Nossos cenários são muito saturados (neon/épico); essa paleta fria e vazia reforça a solidão do protagonista no início da história.
+- exemplos: https://www.youtube.com/watch?v=MjLIGOeds14 seg 3341.2 (trecho 3090cd99.mp4)
+- ids: 3090cd99
 
-### 25. [visual] Close extremo em objetos do cotidiano como evidência
-- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
-- como aplicar: Em histórias de mistério/investigação, usar closes extremos em detalhes (objetos, marcas no corpo, gestos) como 'evidências visuais' que o narrador menciona. Filmar ou buscar stock footage com esse enquadramento fechado e cinematográfico.
-- por que é novo: Close cinematográfico na mão mexendo café (segundos 24-31) e no braço mostrando marca de vacina (segundo 38) como 'prova visual' da narrativa. O enquadramento é muito fechado e estético, tratando objetos comuns como pistas de mistério.
-- exemplos: https://www.youtube.com/watch?v=53kBEy2GiV4 seg 24 (trecho 0c6ba95e.mp4)
-- ids: 0c6ba95e
-
-### 26. [visual] Revelação final com pessoa batendo no vidro por dentro do espelho
-- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
-- como aplicar: Para finais de histórias de terror com duplicatas/impostores, criar ou buscar footage de pessoa batendo em vidro/espelho de dentro, com efeito de reflexo ou separação. Pode ser overlay ou composição que simule alguém 'preso' em outra dimensão.
-- por que é novo: A cena final mostra alguém batendo no vidro pelo lado de dentro (segundos 59-66), criando twist visual onde a 'verdadeira' pessoa está presa. É uma execução física/prática do conceito de doppelganger.
-- exemplos: https://www.youtube.com/watch?v=53kBEy2GiV4 seg 59 (trecho 08dd910e.mp4)
-- ids: 08dd910e
-
-### 27. [efeito] Objeto (chaves) 'voando' na tela como transição ou elemento de impacto.
+### 33. [jeito_de_falar] Uso de gíria regional/informal 'ideia de jegue'
 - visto em 1 vídeo(s) · nota máx. 7 · modelos: gemini
-- como aplicar: Usar recortes (png) de objetos relevantes à história com animação de movimento rápido cruzando a tela em momentos de virada.
-- por que é novo: Usamos transições padrão; esse efeito de 'objeto arremessado' quebra a quarta parede e mantém o espectador atento.
-- exemplos: https://www.youtube.com/watch?v=53kBEy2GiV4 seg 38.2 (trecho e2f5b6ec.mp4)
-- ids: e2f5b6ec
+- como aplicar: Incluir termos como 'ideia de jegue', 'malandragem' ou 'vacilo' no roteiro para humanizar a narração.
+- por que é novo: Quebra a formalidade da narração IA padrão com termos brasileiros muito específicos que geram identificação.
+- exemplos: https://www.youtube.com/watch?v=V9c9vVkjguk seg 12.1 (trecho df8a36fc.mp3)
+- ids: df8a36fc
 
-### 28. [jeito_de_falar] Uso de 'rapaziada' como cumprimento inicial + gírias como 'pira', 'pirralha', 'bicho', 'criançada', 'endiferentão'
-- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
-- como aplicar: Testar 'Salve rapaziada' ou 'E aí rapaziada' como abertura alternativa. Criar neologismos por fusão de palavras para descrever personagens de forma cômica (ex: 'guerreirofoda', 'magiconcrível').
-- por que é novo: 'Rapaziada' é um cumprimento que não usamos. 'Endiferentão' (enviado + diferentão) é neologismo criativo que não temos no repertório.
-- exemplos: https://www.youtube.com/watch?v=G1LPGCWrjDY seg 0 (trecho 15e75ea0.mp3)
-- ids: 15e75ea0
-
-### 29. [jeito_de_falar] Uso de 'minha gente' + 'babado' no gancho inicial
-- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
-- como aplicar: Adicionar aos intros_voz como padrão de gancho para vídeos de curiosidades/absurdos: 'Minha gente, olha só que babado...'
-- por que é novo: Combinação específica de cumprimento + gíria de fofoca que cria intimidade imediata. Não está nas nossas intros_voz catalogadas
-- exemplos: https://www.youtube.com/watch?v=GkTetcMLBZI seg 0
-- ids: f7572de8
-
-### 30. [visual] Layout dividido: ranking à esquerda (70%) + bloco de contexto histórico à direita (30%) com datas grandes e texto explicativo
-- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
-- como aplicar: Usar para vídeos de linha do tempo/história (evolução de animes, cronologia de mangás). O bloco lateral contextualiza cada era enquanto mostra dados.
-- por que é novo: Não temos esse split-screen informativo com contexto temporal. Nossos dividers e overlays não fazem essa divisão informativa.
-- exemplos: https://www.youtube.com/watch?v=CqoUhwT seg 43.7 (trecho 4a8d20d5.mp4)
-- ids: 4a8d20d5
-
-### 31. [jeito_de_falar] Narração em primeira pessoa como testemunha presente
-- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
-- como aplicar: Em roteiros de ficção científica, mistério ou aventura, posicionar o narrador como observador interno da história. Usar 'eu presenciei', 'eu vi', 'diante dos meus olhos'. Aumenta imersão e urgência, especialmente em hooks iniciais.
-- por que é novo: O narrador usa 'eu acompanho', 'eu me viro', 'eu apanho' se colocando fisicamente na cena, como repórter ou testemunha. Diferente da nossa narração típica em terceira pessoa distanciada.
-- exemplos: https://www.youtube.com/watch?v=P48kM-qfIJA seg 0 (trecho 1cd4182c.mp3)
-- ids: 1cd4182c
-
-### 32. [jeito_de_falar] Uso de interjeições temáticas e vocativos épicos ('Pelos deuses do Olimpo', 'bravos guerreiros').
+### 34. [visual] Uso de 'chibi' ou deformação extrema de expressão
 - visto em 1 vídeo(s) · nota máx. 7 · modelos: gemini
-- como aplicar: Incluir no roteiro expressões que remetam ao universo do vídeo (ex: 'Pelas engrenagens de Marte' para sci-fi) logo na intro.
-- por que é novo: Nossa narração é direta. O uso de 'bordões' de nicho cria uma persona mais forte e engaja comunidades de RPG/Fantasia.
-- exemplos: https://www.youtube.com/watch?v=P48kM-qfIJA seg 5.2 (trecho ad067640.mp3)
-- ids: ad067640
+- como aplicar: Em momentos de clímax cômico, aplicar um filtro de 'distorção' ou substituir o frame por uma versão 'cartoon' exagerada da cena.
+- por que é novo: O vídeo usa uma mudança drástica no traço do desenho para enfatizar a raiva/surpresa. Nós usamos apenas o mascote, mas não deformamos o conteúdo principal.
+- exemplos: https://www.youtube.com/watch?v=Y-1wrEyMgF8 seg 1501.0 (trecho 5aa22baa.mp4)
+- ids: 5aa22baa
 
-### 33. [jeito_de_falar] Abertura 'Chega mais pra roda, meu chegado' + 'turma do fundão'
+### 35. [visual] Marcadores de posição com setas coloridas sobre jogadores (triângulos vermelho/verde apontando pra baixo)
 - visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
-- como aplicar: Testar aberturas mais descontraídas tipo 'chega mais', 'meu chegado', 'turma do fundão' em roteiros de histórias brasileiras ou de superação. Deixa menos corporativo
-- por que é novo: Não usamos esse nível de informalidade brasileira de rua. É mais próximo da galera jovem que nosso tom atual
-- exemplos: https://www.youtube.com/watch?v=uxl5YMke1jo seg 1.2 (trecho a3e6b79d.mp3)
-- ids: a3e6b79d
+- como aplicar: Usar em vídeos de anime/batalha para marcar personagens importantes na cena, indicando quem é protagonista/antagonista com triângulos coloridos + nome
+- por que é novo: Não temos esse sistema de indicadores gráficos com setas direcionais coloridas posicionados sobre pessoas/personagens para marcar posição/hierarquia em campo
+- exemplos: https://www.youtube.com/watch?v=y59vHgMh738 seg 8.2 (trecho 2dfce649.mp4)
+- ids: 2dfce649
 
-### 34. [jeito_de_falar] Uso de gíria de nicho/comunidade ('A Horda que lute')
+### 36. [visual] Nome dos personagens aparece em legenda amarela junto com eles (ex: 'AO VELHO', 'FILHO THEO', 'NICOLE')
+- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
+- como aplicar: Quando introduzir personagens importantes em manhwas/animes, adicionar nome em fonte amarela (Bangers ou LuckiestGuy) posicionado próximo ao personagem por 1-2 segundos
+- por que é novo: Não temos o hábito de identificar personagens com nome em legenda durante a narração, apenas usamos texto de fala/narração
+- exemplos: https://www.youtube.com/watch?v=GOAVvJ3TnIY seg 36 (trecho d40862e3.mp4)
+- ids: d40862e3
+
+### 37. [jeito_de_falar] Uso de gírias de nicho ('prota', 'velho', 'maneiro') de forma natural
 - visto em 1 vídeo(s) · nota máx. 7 · modelos: gemini
-- como aplicar: Inserir bordões ou gírias recorrentes do nosso canal no meio da explicação da cena para gerar senso de comunidade.
-- por que é novo: Cria conexão direta com a audiência do canal (internismo) em vez de uma narração puramente descritiva.
-- exemplos: https://www.youtube.com/watch?v=MdIzBlmIXqA seg 115.4 (trecho 3fc75308.mp3)
-- ids: 3fc75308
+- como aplicar: Adaptar os roteiros para incluir termos mais informais e diretos, tratando o espectador como um 'parceiro' de conversa.
+- por que é novo: A linguagem é muito mais próxima do público jovem de webtoons do que uma narração formal.
+- exemplos: https://www.youtube.com/watch?v=GOAVvJ3TnIY seg 4.0 (trecho 2e53b7b9.mp3)
+- ids: 2e53b7b9
 
-### 35. [visual] Personagem usando fantasia de PC (computador físico) sobre o corpo no gameplay
+### 38. [jeito_de_falar] Uso de expressões coloquiais fortes: 'branquinho da Silva', 'bicho do mato mesmo', 'segurar a onda', 'maldita tampa'
 - visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
-- como aplicar: Quando falar de especificações técnicas ou requisitos de sistema, colocar o personagem do jogo usando adereços que representem o conceito (PC velho, console, etc)
-- por que é novo: Usam prop/fantasia 3D criativa dentro do próprio jogo para fazer metáfora visual (personagem É um PC), não apenas overlay externo
-- exemplos: https://www.youtube.com/watch?v=lgbIkIG4ea0 seg 1.9 (trecho 0d7af541.mp4)
-- ids: 0d7af541
+- como aplicar: Inserir nas narrações expressões coloquiais brasileiras intensas ('da Silva', 'no sufoco', 'bicho do mato') nos momentos de reviravolta ou absurdo da história para aumentar identificação e humor
+- por que é novo: O narrador usa gírias e aumentativos muito brasileiros que criam intimidade e humor. 'Branquinho da Silva' e 'bicho do mato' são expressões específicas que não vejo em nossa lista atual
+- exemplos: https://www.youtube.com/watch?v=nB4zlEO73NI seg 8.9 (trecho db28e80f.mp3)
+- ids: db28e80f
 
-### 36. [visual] Filtro de cor cinematográfico variável por cena (verde-azulado para externas, quente para internas)
-- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
-- como aplicar: Aplicar LUTs ou filtros de ajuste de cor em camadas sobre o footage: tons frios (teal/cyan) para cenas de conflito/externas e tons quentes (âmbar/sépia) para momentos íntimos/internos. Usar no DaVinci ou equivalente antes da composição final.
-- por que é novo: O vídeo usa grading de cor consistente que muda conforme o ambiente: tons frios (ciano-verde) para cenas externas/montanha e tons quentes (sépia-rosado) para internas. Vocês têm overlays mas não esse approach de color grading narrativo.
-- exemplos: https://www.youtube.com/watch?v=StMteOasMNk seg 7.7 (trecho 0f14f728.mp4)
-- ids: 0f14f728
-
-### 37. [visual] Enquadramento com foco no contraste visual (pobreza vs. luxo)
+### 39. [visual] Texto de aviso 'This video is education purpose only' no topo
 - visto em 1 vídeo(s) · nota máx. 7 · modelos: gemini
-- como aplicar: Ao editar, selecionar cenas que contrastem visualmente a situação dos personagens para reforçar a mensagem emocional sem precisar de texto.
-- por que é novo: O parceiro usa cortes que alternam entre a avó (tons sóbrios) e o neto (tons mais vivos), reforçando a narrativa visualmente.
-- exemplos: https://www.youtube.com/watch?v=StMteOasMNk seg 23 (trecho d8b9208d.mp4)
-- ids: d8b9208d
+- como aplicar: Inserir uma tarja fina ou texto simples no topo do vídeo em todos os nossos resumos de filmes.
+- por que é novo: Adiciona uma camada de autoridade e segurança para conteúdos de resumo de filmes, evitando problemas de diretrizes.
+- exemplos: https://www.youtube.com/watch?v=nB4zlEO73NI seg 8.9 (trecho 673353d5.mp4)
+- ids: 673353d5
 
-### 38. [visual] Texto 'CANCELADO' com carimbo vermelho girado estilo 'rejected'
+### 40. [visual] Selo 3D animado 'ESTIMATIVA' entrando na tela (18.1-23.0)
 - visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
-- como aplicar: Criar variações de carimbos (CANCELADO, REJEITADO, ENCERRADO) com animação de carimbo (surgir com rotação e som de carimbo). Usar em notícias de cancelamentos, fim de projetos
-- por que é novo: Não temos efeito de carimbo de cancelamento em vermelho. Diferente dos nossos overlays de texto padrão
-- exemplos: https://www.youtube.com/watch?v=fF5E1jL7skY seg 9.8 (trecho 561022d8.mp4)
-- ids: 561022d8
+- como aplicar: Criar selos 3D animados ('RUMOR', 'VAZAMENTO', 'NÃO CONFIRMADO') para marcar informações especulativas em vídeos de notícias/leaks
+- por que é novo: Objeto 3D físico (chip com carimbo) serve como advertência visual para info não-oficial. Mais impactante que texto simples
+- exemplos: https://www.youtube.com/watch?v=9vaDPVT1MGo seg 18.1 (trecho 9c7618a3.mp4)
+- ids: 9c7618a3
 
-### 39. [jeito_de_falar] Uso de expressões brasileiras irônicas ('culpa no cartório', 'fechar com chave de ouro', 'desviver')
-- visto em 1 vídeo(s) · nota máx. 7 · modelos: claude-sonnet
-- como aplicar: Incorporar gírias e expressões idiomáticas brasileiras em momentos tensos/dramáticos dos recaps. Criar glossário de eufemismos criativos para ações violentas ('desviver', 'desativar', 'aposentar')
-- por que é novo: O termo 'desviver' como eufemismo criativo para matar e expressões idiomáticas em contexto dramático criam contraste cômico
-- exemplos: https://www.youtube.com/watch?v=42rmCSvnsvI seg 39 (trecho d8b2caec.mp3)
-- ids: d8b2caec
-
-### 40. [visual] Desfoque (blur) em elementos específicos da cena
-- visto em 1 vídeo(s) · nota máx. 7 · modelos: gemini
-- como aplicar: Aplicar máscara de desfoque em objetos secundários ou mãos que estão manipulando itens, para criar um ar de mistério ou censura proposital.
-- por que é novo: O vídeo usa desfoque para esconder objetos ou ações que não são o foco, mantendo a atenção no personagem principal.
-- exemplos: https://www.youtube.com/watch?v=42rmCSvnsvI seg 5.6 (trecho a913a60f.mp4)
-- ids: a913a60f
-
-(+ 362 grupo(s) mais fracos: vistos em 1 vídeo só; ficam no acervo.jsonl)
+(+ 322 grupo(s) mais fracos: vistos em 1 vídeo só; ficam no acervo.jsonl)
