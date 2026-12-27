@@ -2,28 +2,28 @@
 
 | Página | Seguidores | Reels | Views (soma) | Ganho desde a anterior | Medido |
 |---|---|---|---|---|---|
-| Inovare Manhwa Thai | 3 | 10 | 2362 | +0 | 2026-12-27 11:13 |
-| Comédia Noturna | 17 | 10 | 2306 | +0 | 2026-12-27 11:13 |
-| Mistérios Noturnos | 53 | 10 | 2244 | +533 | 2026-12-27 11:13 |
-| Curiosidades Noturnas | 14 | 10 | 1763 | -14147 | 2026-12-27 11:13 |
-| Cartucho React | 10 | 7 | 1727 | -8225 | 2026-12-27 11:13 |
-| Forja React | 3 | 10 | 1543 | -228 | 2026-12-27 11:13 |
-| Entrevista com IA | 11 | 10 | 1283 | +2 | 2026-12-27 11:13 |
-| Inovare Manga Indonesia | 2 | 10 | 1238 | +0 | 2026-12-27 11:13 |
-| Esporte Noturno | 6 | 10 | 1203 | -10464 | 2026-12-27 11:13 |
-| Inovare Manhwa Hindi | 4 | 10 | 1168 | +0 | 2026-12-27 11:13 |
-| Fio da Meada | 35 | 10 | 1166 | +21 | 2026-12-27 11:13 |
-| Bicho Noturno | 33 | 10 | 1157 | +17 | 2026-12-27 11:13 |
-| Mundo Que Não Existe | 58 | 10 | 1123 | +10 | 2026-12-27 11:13 |
-| Fatos e Curiosidades IA | 8 | 10 | 1033 | +50 | 2026-12-27 11:13 |
-| Tech Noturno | 3 | 10 | 959 | -5803 | 2026-12-27 11:13 |
-| Invento React | 20 | 10 | 944 | -281 | 2026-12-27 11:13 |
-| Inovare Manhwa BR | 7 | 10 | 783 | -3316 | 2026-12-27 11:13 |
-| Jornal com IA | 3 | 10 | 710 | +0 | 2026-12-27 11:13 |
-| Anime Noturno | 0 | 6 | 646 | -4462 | 2026-12-27 11:13 |
-| Dorama Noturno | 22 | 1 | 513 | -8009 | 2026-12-27 11:13 |
-| Assist-IA Investimentos | 1 | 7 | 477 | -5098 | 2026-12-27 11:13 |
-| Alucina AI | 1 | 10 | 340 | +12 | 2026-12-27 11:13 |
-| Filme Noturno | 9 | 1 | 238 | -11949 | 2026-12-27 11:13 |
+| Inovare Manhwa Thai | 3 | 10 | 2362 | +0 | 2026-12-27 15:13 |
+| Cartucho React | 11 | 7 | 1728 | +0 | 2026-12-27 15:13 |
+| Tech Noturno | 5 | 10 | 1704 | +122 | 2026-12-27 15:13 |
+| Forja React | 4 | 10 | 1601 | +171 | 2026-12-27 15:13 |
+| Mistérios Noturnos | 55 | 10 | 1581 | +215 | 2026-12-27 15:13 |
+| Curiosidades Noturnas | 14 | 10 | 1555 | +55 | 2026-12-27 15:13 |
+| Mundo Que Não Existe | 58 | 10 | 1462 | +180 | 2026-12-27 15:13 |
+| Entrevista com IA | 12 | 10 | 1462 | -114 | 2026-12-27 15:13 |
+| Invento React | 21 | 10 | 1429 | +47 | 2026-12-27 15:13 |
+| Inovare Manhwa BR | 7 | 10 | 1240 | +1 | 2026-12-27 15:13 |
+| Inovare Manga Indonesia | 2 | 10 | 1238 | +0 | 2026-12-27 15:13 |
+| Inovare Manhwa Hindi | 4 | 10 | 1168 | +0 | 2026-12-27 15:13 |
+| Comédia Noturna | 17 | 10 | 1101 | -79 | 2026-12-27 15:13 |
+| Fatos e Curiosidades IA | 9 | 10 | 998 | -185 | 2026-12-27 15:13 |
+| Bicho Noturno | 33 | 10 | 986 | +40 | 2026-12-27 15:13 |
+| Esporte Noturno | 6 | 10 | 958 | -245 | 2026-12-27 15:13 |
+| Fio da Meada | 35 | 10 | 692 | -789 | 2026-12-27 15:13 |
+| Anime Noturno | 0 | 7 | 646 | +0 | 2026-12-27 15:13 |
+| Jornal com IA | 3 | 10 | 566 | +72 | 2026-12-27 15:13 |
+| Dorama Noturno | 23 | 2 | 513 | +0 | 2026-12-27 15:13 |
+| Assist-IA Investimentos | 1 | 9 | 486 | +7 | 2026-12-27 15:13 |
+| Alucina AI | 1 | 10 | 320 | +12 | 2026-12-27 15:13 |
+| Filme Noturno | 11 | 1 | 240 | +1 | 2026-12-27 15:13 |
 | Cena React | 0 | 1 | 6 | +1 | 2026-11-20 12:24 |
-| Mentoria com IA | 0 | 10 | 5 | +0 | 2026-12-27 11:13 |
+| Mentoria com IA | 0 | 10 | 1 | +0 | 2026-12-27 15:13 |

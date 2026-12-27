@@ -673,3 +673,5 @@ Medido: 1.645 Shorts de parceiro PRONTOS; 377 presos em 17 canais travados pelo 
 - 27/12 reserva de IA (gemini/gemini-2.5-flash) tambem em comercial_veo, comercial_veo_seguro, limpar_veo, gemini_llm; catalogo.legenda_reuso recusa legenda so de numeros. Volta: .bak_27dez_reserva
 
 - 27/12 postar_facebook_paginas: video de pesca com hashtag #anime nao vai para Pagina de anime/manhwa. Volta: .bak_27dez_pesca
+
+- 27/12 D: cheio: hipercool-materiais\assets\overlays (4,1 GB, 128 arquivos, MD5 conferido) MOVIDA para C:\movido-do-D\hipercool-materiais\assets\overlays; no lugar ficou uma juncao (mesmo caminho). Voltar: apagar a juncao com rmdir e copiar de volta.

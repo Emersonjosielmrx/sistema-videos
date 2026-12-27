@@ -165,12 +165,12 @@
    "email": "inovaremanhwaverseing@gmail.com",
    "apelido": "inovaremanhwaverseing",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-21T19:07",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-27T15:02",
+   "erros_seguidos": 1,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 2020,
-    "erros": 491,
+    "erros": 492,
     "seg_total": 67533.3
    },
    "volta_exata": true,
@@ -344,22 +344,19 @@
    "email": "e4487017@gmail.com",
    "apelido": "e4487017",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-27T09:08",
+   "ultimo_uso": "2026-12-27T15:59",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 846,
-    "erros": 223,
-    "seg_total": 48332.8
+    "ok": 849,
+    "erros": 224,
+    "seg_total": 49022.4
    },
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "volta_exata": false,
    "voltou_em": "2026-12-01T00:53",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true,
-   "espera_min": 14,
-   "sem_cota_ate": "2026-12-27T09:26",
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "confirmar_volta": true
   },
   {
    "email": "fabricadeautomacoes0@gmail.com",
@@ -384,12 +381,12 @@
    "email": "inovarecap@gmail.com",
    "apelido": "inovarecap",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-27T07:01",
-   "erros_seguidos": 2,
+   "ultimo_uso": "2026-12-27T13:01",
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 289,
-    "erros": 203,
+    "erros": 204,
     "seg_total": 14921.2
    },
    "volta_exata": false,
@@ -462,12 +459,12 @@
    "email": "fabiovideoseducativos@gmail.com",
    "apelido": "fabiovideoseducativos",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-27T06:41",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-12-27T12:44",
+   "erros_seguidos": 2,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 253,
-    "erros": 158,
+    "erros": 159,
     "seg_total": 11980.5
    },
    "ultimo_erro": "fabiovideoseducativos: ressincronização pelo cofre falhou (conta deslogada?)",

@@ -1,9 +1,9 @@
-Último vídeo do Claude Code Video: Advance Solar (advance_novoestrela) — 27/12 09:39
-Título: Reduza a conta de luz com energia solar em Castanhal
-Arquivo original: D:\sistema\1-VIDEO\1-producao\anuncios\claude-code-video\saida\advance_novoestrela\advance_novoestrela_20261227_054049.mp4
-Nota dos verificadores (melhor versão): 8.25
-  rodada 1: 6.67 {'movimento': 6.0, 'roteiro_marca': 7.0, 'diretor': 7.0}
-  rodada 2: 8.25 {'legibilidade': 10.0, 'movimento': 6.0, 'roteiro_marca': 10.0, 'diretor': 7.0}
-  rodada 3: 3.75 {'legibilidade': 3.0, 'movimento': 5.0, 'roteiro_marca': 2.0, 'diretor': 5.0}
+Último vídeo do Claude Code Video: Globo Solar (globosolarenergiag) — 27/12 12:55
+Título: Energia solar em Concórdia do Pará com a Globo Solar
+Arquivo original: D:\sistema\1-VIDEO\1-producao\anuncios\claude-code-video\saida\globosolarenergiag\globosolarenergiag_20261227_100045.mp4
+Nota dos verificadores (melhor versão): 7.0
+  rodada 1: 2.5 {'legibilidade': 4.0, 'movimento': 2.0, 'roteiro_marca': 1.0, 'diretor': 3.0}
+  rodada 2: 7.0 {'legibilidade': 10.0, 'movimento': 4.0, 'roteiro_marca': 8.0, 'diretor': 6.0}
+  rodada 3: 4.25 {'legibilidade': 7.0, 'movimento': 3.0, 'roteiro_marca': 4.0, 'diretor': 3.0}
 
 Quer opinar? Escreva em SUA_OPINIAO.txt (abaixo da linha). O próximo vídeo já usa a sua opinião como regra mais forte que a dos verificadores.
