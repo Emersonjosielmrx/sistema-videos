@@ -1,22 +1,22 @@
-# Os nossos Shorts medidos — 26/12 23:29
+# Os nossos Shorts medidos — 27/12 03:28
 
-Gerado por `medir_nossos.py` (sem IA). Medidos 1043: elegíveis 377, não elegíveis 599, sem dado 67. Elegível = o feed deu o lote de teste (Fable ER_01).
+Gerado por `medir_nossos.py` (sem IA). Medidos 1043: elegíveis 376, não elegíveis 600, sem dado 67. Elegível = o feed deu o lote de teste (Fable ER_01).
 
 ## 1. O feed mostrou x não mostrou
 
 ### Geral
 
-| medida | elegível (n 377) | não elegível (n 599) |
+| medida | elegível (n 376) | não elegível (n 600) |
 |---|---|---|
 | dur | 35.20 | 40.60 |
-| cortes_s | 0.58 | 0.50 |
+| cortes_s | 0.58 | 0.51 |
 | cortes_2s | 1.00 | 1.00 |
 | primeiro_corte | 1.13 | 1.03 |
-| maior_plano_s | 5.53 | 6.53 |
+| maior_plano_s | 5.50 | 6.53 |
 | vol_2s | -16.50 | -16.60 |
 | vol_dif | 0.40 | 0.30 |
 | silencio_ini_s | 0.00 | 0.00 |
-| pct_media | 58.74 | 50.55 |
+| pct_media | 58.51 | 50.70 |
 
 ### Elegível (A) x não elegível (B) — no MESMO canal (25 canais)
 
@@ -28,37 +28,37 @@ Gerado por `medir_nossos.py` (sem IA). Medidos 1043: elegíveis 377, não elegí
 | primeiro_corte | +0.00 | 12 / 12 |
 | maior_plano_s | -0.46 | 9 / 14 |
 | vol_2s | +0.10 | 14 / 11 |
-| vol_dif | +0.15 | 13 / 11 |
+| vol_dif | +0.15 | 13 / 12 |
 | silencio_ini_s | +0.00 | 2 / 0 |
-| pct_media | +4.03 | 17 / 8 |
+| pct_media | +3.03 | 17 / 8 |
 
 ## 2. Entre os elegíveis: 2º lote x só o 1º
 
 ### Geral
 
-| medida | 2º lote (n 160) | 1º lote (n 217) |
+| medida | 2º lote (n 159) | 1º lote (n 217) |
 |---|---|---|
 | dur | 25.90 | 43.30 |
-| cortes_s | 0.54 | 0.62 |
+| cortes_s | 0.53 | 0.62 |
 | cortes_2s | 1.00 | 1.00 |
-| primeiro_corte | 0.79 | 1.20 |
-| maior_plano_s | 5.94 | 5.10 |
+| primeiro_corte | 0.80 | 1.20 |
+| maior_plano_s | 5.87 | 5.10 |
 | vol_2s | -16.50 | -16.50 |
-| vol_dif | 0.45 | 0.40 |
+| vol_dif | 0.40 | 0.40 |
 | silencio_ini_s | 0.00 | 0.00 |
-| pct_media | 84.66 | 45.42 |
+| pct_media | 84.38 | 45.42 |
 
 ### 2º lote (A) x 1º lote (B) — no MESMO canal (19 canais)
 
 | medida | mediana da diferença (A − B) | canais A maior / A menor |
 |---|---|---|
 | dur | -11.80 | 2 / 17 |
-| cortes_s | -0.03 | 8 / 11 |
+| cortes_s | -0.09 | 8 / 11 |
 | cortes_2s | +0.00 | 8 / 6 |
 | primeiro_corte | -0.47 | 7 / 10 |
 | maior_plano_s | +0.29 | 12 / 7 |
 | vol_2s | -0.05 | 7 / 10 |
-| vol_dif | -0.10 | 6 / 11 |
+| vol_dif | -0.10 | 5 / 11 |
 | silencio_ini_s | +0.00 | 0 / 1 |
 | pct_media | +33.65 | 19 / 0 |
 
@@ -67,7 +67,7 @@ Gerado por `medir_nossos.py` (sem IA). Medidos 1043: elegíveis 377, não elegí
 | duração | n | % elegível | mediana % assistido (elegíveis) |
 |---|---|---|---|
 | 0–20 s | 138 | 38% | 105.86 |
-| 20–30 s | 239 | 44% | 66.23 |
+| 20–30 s | 239 | 43% | 66.19 |
 | 30–45 s | 243 | 46% | 56.27 |
 | 45–60 s | 136 | 33% | 46.4 |
 | 60–90 s | 176 | 36% | 42.614999999999995 |
