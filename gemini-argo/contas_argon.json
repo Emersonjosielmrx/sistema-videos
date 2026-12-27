@@ -184,12 +184,12 @@
    "email": "aulacomia@gmail.com",
    "apelido": "aulacomia",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-26T14:35",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-12-26T20:37",
+   "erros_seguidos": 2,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 784,
-    "erros": 333,
+    "erros": 334,
     "seg_total": 28588.3
    },
    "volta_exata": false,
@@ -323,19 +323,20 @@
    "email": "mentoriaiapro@gmail.com",
    "apelido": "mentoriaiapro",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-26T19:57",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-12-26T22:33",
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 782,
-    "erros": 284,
-    "seg_total": 43124.9
+    "ok": 787,
+    "erros": 289,
+    "seg_total": 43695.5
    },
    "volta_exata": false,
    "voltou_em": "2026-12-01T15:08",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "ultimo_erro": "StreamGenerate HTTP 502",
-   "confirmar_volta": true
+   "ultimo_erro": "passou de 580s (a VPS já desistiu)",
+   "confirmar_volta": true,
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "e4487017@gmail.com",
@@ -452,7 +453,8 @@
    "voltou_em": "2026-12-04T02:55",
    "confirmar_volta": true,
    "espera_min": 28,
-   "sem_cota_ate": "2026-12-26T19:59"
+   "sem_cota_ate": "2026-12-26T19:59",
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "fabiovideoseducativos@gmail.com",
@@ -498,22 +500,19 @@
    "email": "vendeafiliados3@gmail.com",
    "apelido": "vendeafiliados3",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-25T22:57",
+   "ultimo_uso": "2026-12-27T00:01",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 92,
+    "ok": 93,
     "erros": 170,
-    "seg_total": 7192.0
+    "seg_total": 7214.1
    },
    "ultimo_erro": "passou de 580s (a VPS já desistiu): corto para não gastar cota",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "volta_exata": false,
    "voltou_em": "2026-11-16T03:52",
-   "confirmar_volta": true,
-   "espera_min": 14,
-   "sem_cota_ate": "2026-12-25T23:11",
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "confirmar_volta": true
   },
   {
    "email": "en1653964@gmail.com",
