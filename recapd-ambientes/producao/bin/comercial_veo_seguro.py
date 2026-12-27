@@ -26,11 +26,13 @@ def seguro(mp4, fracs=(0.2, 0.5, 0.8)):
         for f in fracs:
             img = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{dur * f:.2f}", "-i", str(mp4), "-frames:v", "1",
                                   "-vf", "scale=540:-2", "-f", "image2", "-vcodec", "mjpeg", "-"], capture_output=True).stdout
-            corpo = {"model": "antigravity/gemini-3-flash", "max_tokens": 80, "messages": [{"role": "user", "content": [
+            corpo = {"model": "antigravity/gemini-3-flash", "max_tokens": 600, "messages": [{"role": "user", "content": [
                 {"type": "text", "text": PERGUNTA},
                 {"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + base64.b64encode(img).decode()}}]}]}
             txt = None
             for _tent in range(3):
+                if _tent:  # 27/12: gemini-3-flash sem cota (503) = reserva com visao
+                    corpo["model"] = "gemini/gemini-2.5-flash"
                 try:
                     req = urllib.request.Request(url, data=json.dumps(corpo).encode(), headers={
                         "Authorization": "Bearer " + gw["gateway_key"], "Content-Type": "application/json"})

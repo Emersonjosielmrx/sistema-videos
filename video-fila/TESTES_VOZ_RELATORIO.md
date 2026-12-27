@@ -1,21 +1,21 @@
-# Teste gradual de formatos e vozes — 27/12 05:35
+# Teste gradual de formatos e vozes — 27/12 11:35
 
 Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: recapd `bin\anime_testes.py`, config `config\testes_voz.json` (ligado=True, 15% dos Shorts com clone + 15% pros promovidos).
 
-**Controle (solo):** 1471.5 de 3052 Shorts medidos passaram da mediana do canal (taxa 0.48). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
+**Controle (solo):** 1474.5 de 3057 Shorts medidos passaram da mediana do canal (taxa 0.48). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
 
 | Item | Estado | Produzidos | Refeitos solo | Segurados | Postados | Medidos 48 h | Vitórias | Taxa | Views (mediana) | Continuaram (mediana) | Áudio ok/ruim | Falhas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | voz:cintilante_she_ra_flavia_saddy | testando | 60 | 0 | 0 | 53 | 26 | 25.0/51 | 0.49 | 0 | 49% (7) | 59/0 | 0 |
 | voz:moana | testando | 13 | 0 | 0 | 8 | 5 | 22.0/41 | 0.54 | 83 | 61% (1) | 13/0 | 0 |
-| voz:chapolin_colorado | testando | 9 | 0 | 0 | 8 | 5 | 15.0/35 | 0.43 | 2 | 53% (2) | 9/0 | 0 |
+| voz:chapolin_colorado | testando | 9 | 0 | 0 | 8 | 5 | 16.0/36 | 0.45 | 2 | 53% (2) | 9/0 | 0 |
 | formato:chaves_chiquinha | testando | 24 | 0 | 0 | 16 | 8 | 7.5/17 | 0.45 | 0 | 47% (3) | 22/0 | 0 |
 | voz:chamber_valorant | promovido | 2 | 0 | 0 | 1 | 0 | 11.0/16 | 0.67 | - | 36% (1) | 2/0 | 0 |
 | voz:magneto_santa_cruz | testando | 0 | 0 | 0 | 0 | 0 | 4.5/9 | 0.50 | - | - | 0/0 | 0 |
 | formato:fofoca | testando | 12 | 0 | 0 | 8 | 5 | 4.0/7 | 0.56 | 1 | 50% (3) | 8/0 | 0 |
 | formato:joao_chico | testando | 7 | 0 | 0 | 4 | 1 | 3.5/7 | 0.50 | 1 | - | 4/0 | 0 |
 | formato:show_do_milhao | testando | 4 | 0 | 0 | 4 | 0 | 2.0/5 | 0.43 | - | 66% (2) | 4/0 | 0 |
-| voz:chaves_chapolin | testando | 8 | 0 | 0 | 6 | 3 | 2.5/5 | 0.50 | 18 | 38% (1) | 8/0 | 0 |
+| voz:chaves_chapolin | testando | 8 | 0 | 0 | 6 | 2 | 2.5/5 | 0.50 | 18 | 38% (1) | 8/0 | 0 |
 | voz:chiquinha | testando | 6 | 0 | 0 | 6 | 4 | 2.0/5 | 0.43 | 1091 | 30% (3) | 6/0 | 0 |
 | voz:naruto | promovido | 7 | 0 | 0 | 5 | 3 | 4.0/5 | 0.71 | 1097 | 67% (1) | 6/0 | 0 |
 | voz:woody | testando | 5 | 0 | 0 | 5 | 2 | 3.0/5 | 0.57 | 1378 | - | 5/0 | 0 |

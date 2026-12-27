@@ -663,3 +663,13 @@ Medido: 1.645 Shorts de parceiro PRONTOS; 377 presos em 17 canais travados pelo 
 - 24/12 12:3x (CHEFE): rampa_canais.segurar_viral: o contador do YouTube anda ~2x/dia e meio dia de views parecia 'video decolando'; agora compara o ultimo salto com a media dos 4 anteriores (_salto_normal). Alta real (2x) continua segurando. RAMPA_VIRAL_SALTO=0 desliga. Volta: .bak_24dez_salto.
 
 - 24/12 15:0x (CHEFE): anime_script.py (pc1 e pc2): _n_letras aceita transcricao em outro alfabeto (japones com 14 mil letras era barrado como 'vazia'); ruido so de virgulas segue barrado. No pc2 vale depois de religar o anime_worker_daemon. Volta: .bak_24dez_letras nos dois.
+
+- 27/12 11:1x (CHEFE): claude_client.py (producao): Antigravity sem cota (403/503 'reset after') cai em gemini/gemini-2.5-flash e 3.6-flash do AI Studio (CLAUDE_RESERVA; vazio desliga); 403 de cota nao desliga mais o cliente. Volta: .bak_27dez_reserva. disparar_sti.py: IA fora = video volta pra fila em vez de 'sem fala'. Volta: .bak_27dez_ia.
+
+- 27/12 disparar_sti.py: falha 'claude_client indisponivel' tambem devolve o video a fila (antes virava 'sem fala'). Volta: .bak_27dez_ia2
+
+- 27/12 Facebook: 8 Paginas sem/pouco estoque ganharam temas Veo aprovados (veo_novo; .bak_27dez_estoque) e temas_livres passa a aceitar o que ja e publico no TikTok, nao so no YouTube (.bak_27dez_tiktok)
+
+- 27/12 reserva de IA (gemini/gemini-2.5-flash) tambem em comercial_veo, comercial_veo_seguro, limpar_veo, gemini_llm; catalogo.legenda_reuso recusa legenda so de numeros. Volta: .bak_27dez_reserva
+
+- 27/12 postar_facebook_paginas: video de pesca com hashtag #anime nao vai para Pagina de anime/manhwa. Volta: .bak_27dez_pesca

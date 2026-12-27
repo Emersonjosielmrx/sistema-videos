@@ -218,14 +218,23 @@ def marca_ia(mp4):
         img = subprocess.run([FFMPEG, "-v", "error", "-ss", f"{t:.2f}", "-i", str(mp4), "-frames:v", "1", "-vf",
                               "crop=iw*0.45:ih*0.12:iw*0.55:ih*0.88,scale=-1:240", "-f", "image2", "-vcodec", "mjpeg",
                               "-"], capture_output=True, creationflags=_SEM_JANELA).stdout
-        corpo = {"model": "antigravity/gemini-3-flash", "max_tokens": 40, "messages": [{"role": "user", "content": [
+        corpo = {"model": "antigravity/gemini-3-flash", "max_tokens": 600, "messages": [{"role": "user", "content": [
             {"type": "text", "text": _PERG_MARCA},
             {"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + base64.b64encode(img).decode()}}]}]}
-        req = urllib.request.Request(url, data=json.dumps(corpo).encode(), headers={
-            "Authorization": "Bearer " + gw["gateway_key"], "Content-Type": "application/json"})
-        txt = json.loads(urllib.request.urlopen(req, timeout=60).read())["choices"][0]["message"]["content"]
+        for modelo in ("antigravity/gemini-3-flash", "gemini/gemini-2.5-flash"):  # 27/12: 1o sem cota (503) = reserva
+            corpo["model"] = modelo
+            req = urllib.request.Request(url, data=json.dumps(corpo).encode(), headers={
+                "Authorization": "Bearer " + gw["gateway_key"], "Content-Type": "application/json"})
+            try:
+                txt = json.loads(urllib.request.urlopen(req, timeout=60).read())["choices"][0]["message"]["content"]
+                break
+            except Exception:  # noqa: BLE001
+                if modelo.startswith("gemini/"):
+                    raise
         achou = re.search(r'"marca"\s*:\s*"([^"]*)"', txt)
-        nome = (achou.group(1) if achou else txt).strip()
+        if not achou:  # 27/12: resposta cortada nao e marca (rejeitava video bom)
+            raise RuntimeError("resposta sem JSON: " + str(txt)[:60])
+        nome = achou.group(1).strip()
         if nome and not re.fullmatch(r"(?i)nenhuma|none|nao|não|-", nome):
             return nome
     return None

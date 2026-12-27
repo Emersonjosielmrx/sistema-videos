@@ -5043,5 +5043,20 @@
   "em": "2026-12-26T16:56:18",
   "achados": 0,
   "erros": "claude-sonnet: HTTPError HTTP Error 503: Service Unavailable"
+ },
+ "NY6Q3BwDJQ4_MEMBANGUN_PERADABAN_MULAI_DARI_NOL___SEL": {
+  "em": "2026-12-27T08:56:13",
+  "achados": 0,
+  "erros": "claude-sonnet: HTTPError HTTP Error 403: Forbidden"
+ },
+ "I5BGcGKdqCk_What_Happens_When_a__Boy__Who_Can_t_Even": {
+  "em": "2026-12-27T10:16:26",
+  "achados": 0,
+  "erros": "claude-sonnet: HTTPError HTTP Error 503: Service Unavailable"
+ },
+ "yiF33PuOMys_FULL_EP__BINATILYONG_NA_ISEKAI_NA_MAY_SE": {
+  "em": "2026-12-27T11:36:40",
+  "achados": 0,
+  "erros": "claude-sonnet: HTTPError HTTP Error 503: Service Unavailable"
  }
 }

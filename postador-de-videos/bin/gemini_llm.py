@@ -236,6 +236,8 @@ def _gateway_call(prompt, system=None, max_tokens=2048, temperature=1.0, timeout
     # tentativas rápidas aqui do que cair no loop lento de chaves 429 (3min).
     last_err = ""
     for tent in range(3):
+        if tent:  # 27/12: modelo principal sem cota (503) = reserva
+            body = json.dumps(dict(json.loads(body), model=os.environ.get("LLM_GATEWAY_RESERVA", "gemini/gemini-2.5-flash"))).encode("utf-8")
         req = urllib.request.Request(url, data=body, method="POST", headers={
             "Content-Type": "application/json",
             "Authorization": f"Bearer {cfg['key']}",

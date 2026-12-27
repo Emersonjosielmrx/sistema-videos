@@ -372,6 +372,9 @@ def _post(messages, max_tokens=1024, temperature=0.3, model=None, timeout=90,
 
                 pass
 
+            if code == 403 and "reset after" in msg:  # 27/12: cota do Antigravity vem como 403; nao e chave invalida
+                print(f"  [claude] {body['model']} sem cota: {msg[:140]}", flush=True)
+                return None
             if code in (401, 403):
 
                 # key expirou/invÃ¡lida â€” desliga Claude pra esta sessÃ£o
@@ -410,6 +413,34 @@ def _post(messages, max_tokens=1024, temperature=0.3, model=None, timeout=90,
 
 
 
+
+
+# 27/12: sem cota no Antigravity (403/503 "reset after") nao havia reserva: 0 frase em TODAS as maquinas desde 26/12 e o
+# video saia como "sem fala". Falhou o modelo pedido = tenta os Gemini do AI Studio. CLAUDE_RESERVA="" desliga.
+_post_direto = _post
+
+
+def _reservas():
+    return [x.strip() for x in os.environ.get("CLAUDE_RESERVA", "gemini/gemini-2.5-flash,gemini/gemini-3.6-flash").split(",")
+            if x.strip()]
+
+
+def _post(messages, max_tokens=1024, temperature=0.3, model=None, timeout=90, max_retries=3):
+    pedido = model or (_load_cfg() or {}).get("model")
+    res = _reservas()
+    if not pedido or pedido in res or not pedido.startswith(("antigravity/", "gemini-fila")):
+        return _post_direto(messages, max_tokens, temperature, model, timeout, max_retries)
+    if not _modelo_morto(pedido):
+        r = _post_direto(messages, max_tokens, temperature, model, timeout, max_retries)
+        if r or _disabled:
+            return r
+        _modelo_morto(pedido, marcar=True, minutos=10)
+    for alt in res:
+        r = _post_direto(messages, max_tokens, temperature, alt, timeout, 2)
+        if r:
+            print(f"  [claude] {pedido} fora: respondeu {alt}", flush=True)
+            return r
+    return None
 
 
 _TEXTO_VIDEO_ARQ = Path(__file__).resolve().parent.parent / "workspace" / "modelo_texto.jsonl"

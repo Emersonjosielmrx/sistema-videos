@@ -519,7 +519,7 @@ def legenda_reuso(v):
     texto = HASH_RUIM.sub("", texto).strip()
     # 28/10 (dono: "isso não pode acontecer nunca"): nome genérico de arquivo não é legenda -> "" e o postador pula
     miolo = re.sub(r"#\w+", "", texto).strip()  # tamanho em letras: tailandês/japonês não têm espaço entre palavras
-    if len(miolo) < 12 or miolo.lower() in LEGENDA_GENERICA:
+    if len(miolo) < 12 or miolo.lower() in LEGENDA_GENERICA or not re.search(r"[^\W\d_]", miolo):  # 27/12: so numeros
         return ""
     return texto + ("\n\nVídeo feito com IA." if ia else "")
 

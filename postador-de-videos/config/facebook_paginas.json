@@ -228,7 +228,12 @@
    "temas_livres": [
     "fatos",
     "curiosidades"
-   ]
+   ],
+   "temas_veo": [
+    "fofos_e_absurdo"
+   ],
+   "veo_novo": true,
+   "_estoque_27dez": "27/12 chefe: estava sem estoque; temas Veo aprovados que nenhuma Pagina usava. Volta: .bak_27dez_estoque"
   },
   "misterios_noturnos": {
    "conta": "mundosolar1995",
@@ -245,7 +250,12 @@
     "fatos",
     "curiosidades",
     "misterio"
-   ]
+   ],
+   "temas_veo": [
+    "segredos_do_oce"
+   ],
+   "veo_novo": true,
+   "_estoque_27dez": "27/12 chefe: estava sem estoque; temas Veo aprovados que nenhuma Pagina usava. Volta: .bak_27dez_estoque"
   },
   "inventoreact": {
    "conta": "mundosolar1995",
@@ -273,7 +283,12 @@
     "Comédia Noturna"
    ],
    "tags": [],
-   "por_dia": 3
+   "por_dia": 3,
+   "temas_veo": [
+    "robos_desastrad"
+   ],
+   "veo_novo": true,
+   "_estoque_27dez": "27/12 chefe: estava sem estoque; temas Veo aprovados que nenhuma Pagina usava. Volta: .bak_27dez_estoque"
   },
   "esporte_noturno": {
    "conta": "emersonjosiel02",
@@ -313,7 +328,12 @@
    "temas_livres": [
     "fatos",
     "curiosidades"
-   ]
+   ],
+   "temas_veo": [
+    "corpo_humano"
+   ],
+   "veo_novo": true,
+   "_estoque_27dez": "27/12 chefe: estava sem estoque; temas Veo aprovados que nenhuma Pagina usava. Volta: .bak_27dez_estoque"
   },
   "inovare_manhwa_br": {
    "conta": "emersonjosiel02",
@@ -358,7 +378,13 @@
    "temas_livres": [
     "fatos",
     "curiosidades"
-   ]
+   ],
+   "temas_veo": [
+    "e_se",
+    "alienigenas"
+   ],
+   "veo_novo": true,
+   "_estoque_27dez": "27/12 chefe: estava sem estoque; temas Veo aprovados que nenhuma Pagina usava. Volta: .bak_27dez_estoque"
   },
   "tech_noturno": {
    "conta": "emersonjosiel02",
@@ -421,9 +447,11 @@
    "por_dia": 3,
    "temas_veo": [
     "noticias_de_ia",
-    "tech_news"
+    "tech_news",
+    "cerebro_digital"
    ],
-   "veo_novo": true
+   "veo_novo": true,
+   "_estoque_27dez": "27/12 chefe: estava sem estoque; temas Veo aprovados que nenhuma Pagina usava. Volta: .bak_27dez_estoque"
   },
   "entrevista_ia": {
    "conta": "mundosolar1995",
@@ -455,9 +483,13 @@
     "morphing",
     "ilusoes",
     "ilusoes_de_otic",
-    "alucinaai"
+    "alucinaai",
+    "super_slow_ia",
+    "danca_e_musica_",
+    "transformacao"
    ],
-   "veo_novo": true
+   "veo_novo": true,
+   "_estoque_27dez": "27/12 chefe: estava sem estoque; temas Veo aprovados que nenhuma Pagina usava. Volta: .bak_27dez_estoque"
   },
   "mentoria_ia": {
    "conta": "mundosolar1995",
@@ -470,8 +502,12 @@
    "por_dia": 3,
    "temas_veo": [
     "produtividade",
-    "aulas_ia"
-   ]
+    "aulas_ia",
+    "motivacao_ia",
+    "dicas_financeir"
+   ],
+   "veo_novo": true,
+   "_estoque_27dez": "27/12 chefe: estava sem estoque; temas Veo aprovados que nenhuma Pagina usava. Volta: .bak_27dez_estoque"
   },
   "fatos_curiosidades": {
    "conta": "mundosolar1995",

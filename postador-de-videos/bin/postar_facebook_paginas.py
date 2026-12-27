@@ -90,7 +90,7 @@ def candidatos(chave, pag, cat, reg):
             import re
             tags = [t.casefold() for t in re.findall(r"#(\w+)", catalogo.legenda_reuso(v))]
             # 20/11: a 1ª hashtag é o tema (#anime ... #acao não é filme); só ela decide
-            if not tags or tags[0] not in {t.casefold() for t in pag["tags"]}:
+            if not tags or tags[0] not in {t.casefold() for t in pag["tags"]} or _pesca_em_anime(tags[0], catalogo.legenda_reuso(v)):
                 continue
         out.append(dict(v, quando_yt=max(p["quando"] or "" for p in yt), **({"limpo": str(veo)} if veo else {})))
     # 23/11: vídeo pequeno primeiro (todo upload que falhou no dia tinha > 38 MB; todo que passou, <= 38 MB). Os grandes
@@ -113,6 +113,12 @@ import re  # noqa: E402
 _CONTA_FORA = re.compile(r"suspens|verse|viet|thai|hindi|french|eng$|ind$|ita$|\bru$", re.I)  # sem canal suspenso/outra lingua
 
 
+def _pesca_em_anime(tag, leg):
+    """27/12: video de pescaria com 1a hashtag #anime (tema errado na origem) saia na Pagina de anime."""
+    return tag.casefold().startswith(("anime", "resumoanime", "manhwa")) and bool(
+        re.search(r"tarrafa|\bpesca|\bpeixe|pescador|\bisca\b", leg or "", re.I))
+
+
 def _temas_livres(pag, cat, reg, ja, nomes_ja):
     """23/12 chefe (dona: "poste o maximo possivel em todas"): Pagina que da views mas com o canal dela sem video novo ficava
     com 0 (Bicho, Misterios, Forja...), e 1.100 Shorts aprovados ja publicos no YouTube nunca sairam no Facebook. Com
@@ -127,14 +133,14 @@ def _temas_livres(pag, cat, reg, ja, nomes_ja):
         c = v["caminho"].casefold()
         if c in ja or Path(c).parent.name + "/" + Path(c).name in nomes_ja:
             continue
-        yt = [p["quando"] or "" for p in v["postagens"] if p["plataforma"] == "youtube" and p["conta"]
+        yt = [p["quando"] or "" for p in v["postagens"] if p["plataforma"] in ("youtube", "tiktok") and p["conta"]
               and not _CONTA_FORA.search(p["conta"])]
         yt = [q for q in yt if q and q[:16] <= agora[:16]]  # so o que ja abriu ao publico
         if not yt:
             continue
         leg = catalogo.legenda_reuso(v) or ""
         tags = re.findall(r"#(\w+)", leg)
-        if not tags or tags[0].casefold() not in temas or leg[:80].casefold() in falas:
+        if not tags or tags[0].casefold() not in temas or leg[:80].casefold() in falas or _pesca_em_anime(tags[0], leg):
             continue
         falas.add(leg[:80].casefold())
         out.append(dict(v, quando_yt=max(yt)))

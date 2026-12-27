@@ -342,7 +342,11 @@ def buscar():
         rc2, cauda = _ssh(f"tail -c 600 ~/{R_BASE}/logs/sti_short_{shlex.quote(vid)}.log", 60)
         # 09/12 (aba SAUDE): fonte SEM FALA (roteiro com 0/1 frase, transcricao LIXO/vazia) e defeito do VIDEO, nao da
         # maquina — igual ao PC3 desde 12/11. asusx/itau/STI pausavam 2 h a cada 3 fontes mudas. STI_FALHA_VIDEO_NAO_CONTA=0 volta.
-        if os.environ.get("STI_FALHA_VIDEO_NAO_CONTA", "1") != "0" and any(
+        # 27/12: IA do roteiro fora (sem cota) tambem da "0 frase": 217 fontes boas descartadas como "sem fala" em 2 dias.
+        if any(k in cauda for k in ("retornou None", "sem cota", "HTTP 503", "HTTP 403", "auth falhou", "claude_client indispon")):
+            _devolver(vid)
+            log(f"[!] STI: o Short {vid} parou porque a IA do roteiro nao respondeu - volta pra fila")
+        elif os.environ.get("STI_FALHA_VIDEO_NAO_CONTA", "1") != "0" and any(
                 k in cauda for k in ("roteiro com 0 frase", "roteiro com 1 frase", "sem transcrição disponível",
                                      "transcrição como LIXO", "transcrição parece vazia")):
             log(f"STI: o Short {vid} não saiu por causa do VÍDEO (sem fala) — não conta como falha da máquina")

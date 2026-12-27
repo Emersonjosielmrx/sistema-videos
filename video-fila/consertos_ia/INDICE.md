@@ -2765,3 +2765,5 @@
 - 2026-12-27 01:57 | propor | terminou | CONSERTO PEDIDO PELA VIGILÂNCIA. PROBLEMA: tarefa GloboSolar_Carrossel terminou com erro 267014 EVIDÊNCIA: última rodada → [20261227_000132_3cf2.md](20261227_000132_3cf2.md)
 - 2026-12-27 02:08 | propor | terminou | CONSERTO PEDIDO PELA VIGILÂNCIA. PROBLEMA: Facebook Fio da Meada: 0 Reels hoje EVIDÊNCIA: logs\facebook_paginas.json sem → [20261227_000132_2af9.md](20261227_000132_2af9.md)
 - 2026-12-27 02:22 | propor | terminou | CONSERTO PEDIDO PELA VIGILÂNCIA. PROBLEMA: Facebook Bicho Noturno: 0 Reels hoje EVIDÊNCIA: logs\facebook_paginas.json se → [20261227_000132_0c7a.md](20261227_000132_0c7a.md)
+- 2026-12-27 11:37 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: ShortsNoITAU (0x1, 27 11:11) EVIDÊNCIA: Achado pela RON → [20261227_113125_9bec.md](20261227_113125_9bec.md)
+- 2026-12-27 11:51 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: ShortsNoITAU (0x1, 27 11:11) EVIDÊNCIA: Achado pela RON → [20261227_115056_1042.md](20261227_115056_1042.md)

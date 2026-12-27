@@ -59,14 +59,14 @@ CENAS = {
         "goes down on one knee before the statue and bows his head in respect, and stays kneeling until the end. The white "
         "glow of the statue's eyes dims. He says: {fala} Audio: cloth rustling, slow heartbeat, deep echo.",
         "Primeira regra: adorar o deus. Abaixe a cabeça."),
-    6: (f"Static camera. {ELE} stays at the bottom center, always in frame, kneeling, seen strictly from behind, never "
-        "turning toward the viewer. Same realistic proportions and muted dark colors. He lifts his head toward the statue "
+    6: (f"Static camera. {ELE} stays at the bottom center, always in frame, standing still, seen strictly from behind, never "
+        "turning toward the viewer. Same realistic proportions and muted dark colors. He never leaves the frame. He looks up at the statue "
         "and freezes. The statue's stone face cracks and its closed mouth slowly stretches into a terrifying huge grin full "
         "of teeth, eyes glowing white again. The statue is silent. He whispers: {fala} "
         "Audio: stone cracking, rising horror strings.",
         "Ela está... sorrindo."),
     7: (f"Static camera. {ELE} stays at the bottom center, always in frame, seen strictly from behind, never turning toward "
-        "the viewer. Same realistic proportions and muted dark colors. He rises from his knee to his feet, clenches both "
+        "the viewer. Same realistic proportions and muted dark colors. He never leaves the frame. He plants his feet, clenches both "
         "fists and raises his head to face the grinning statue, whose eyes glow brighter. He says: {fala} "
         "Audio: deep rumble, epic drums, one dramatic final hit.",
         "Eu não vou morrer aqui. Eu vou ficar mais forte!"),
