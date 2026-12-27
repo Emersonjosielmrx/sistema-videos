@@ -1,32 +1,29 @@
-# Vigilância 24 h — 2026-12-27T03:51:05
+# Vigilância 24 h — 2026-12-27T07:50:57
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (28)
+## Alarmes desta volta (25)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel terminou com erro 267014
 - tarefa GloboSolar_Reel terminou com erro 267014
 - tarefa GloboSolar_Carrossel terminou com erro 267014
-- facebook: mesmo erro 11x em 6 h
-- facebook: mesmo erro 9x em 6 h
-- facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 546 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 461 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 544 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 419 h (limite 30 h)
+- Carrossel Advance Solar: sem sucesso há 550 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 465 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 548 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 423 h (limite 30 h)
 - Longos no YouTube: sem sucesso há 9999 h (limite 36 h)
-- Shorts no PC2: sem sucesso há 45 h (limite 24 h)
-- Rede: reagendar pro horário nobre: sem sucesso há 58 h (limite 30 h)
+- Shorts no PC2: sem sucesso há 49 h (limite 24 h)
+- Rede: reagendar pro horário nobre: sem sucesso há 62 h (limite 30 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - celulares: 5 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: AdvanceSolar_Carrossel (0x41306, 26 22:00)
-- [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 26 06:10)
-- [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 26 06:20)
+- [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 27 06:10)
+- [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 27 06:20)
 - [ronda] TAREFAS COM ERRO: GloboSolar_Carrossel (0x41306, 26 23:20)
 - [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 26 21:20)
-- [ronda] PRODUCAO DE VIDEO: !! parceiro parado ha 98 h (limite 30 h)
-- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 295 h (limite 30 h)
+- [ronda] PRODUCAO DE VIDEO: !! parceiro parado ha 102 h (limite 30 h)
+- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 299 h (limite 30 h)
 - [ronda] hp: !! servicos falhos: systemd-coredump@4-1306338-0.service systemd-coredump@6-1681366-0.service systemd-coredump@8-1885124-0.service
 - [ronda] sti: [sti] !! FORA
 - [ronda] asus: !! servicos falhos: user@113.service

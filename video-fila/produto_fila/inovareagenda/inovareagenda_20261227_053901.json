@@ -1,0 +1,142 @@
+{
+ "conta": "inovareagenda",
+ "produto": "agenda_ia",
+ "marca": "Inovare Agenda",
+ "titulo": "Configure agendamentos automáticos no WhatsApp",
+ "legenda": "Deixe o WhatsApp da sua empresa funcionando vinte e quatro horas por dia. Agendamentos automáticos sem conflito e sem complicação. 📲 Link no perfil\n\n👉 Chame no direct • link no perfil\n\n#agendamentoonline #clinica #salaodebeleza #barbearia #inteligenciaartificial",
+ "roteiro": {
+  "gancho_tela": "Agenda IA no WhatsApp",
+  "pergunta_cliente": "Perdendo clientes porque o WhatsApp fica sem resposta à noite?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Eu achava que configurar o sistema seria difícil, mas foi muito simples colocar para rodar.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "a tidy, well lit modern clinic reception desk, professional",
+    "real_tema": "configuracao simples",
+    "destaques": [
+     "muito simples",
+     "para rodar"
+    ],
+    "conversa": [],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovareagenda_20261227_054309_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "A inteligência artificial assume o atendimento vinte e quatro horas, marcando e confirmando horários direto no WhatsApp.",
+    "visual": "veo",
+    "prompt_en": "a close up of a smartphone showing a clean messaging app screen on a wooden table, professional lighting",
+    "cenario_en": "",
+    "real_tema": "funcionamento 24h",
+    "destaques": [
+     "vinte e quatro horas",
+     "direto no WhatsApp"
+    ],
+    "conversa": [
+     {
+      "de": "cliente",
+      "texto": "Boa tarde, tem horário amanhã?"
+     },
+     {
+      "de": "empresa",
+      "texto": "Olá! Temos às 14h e às 16h. Qual prefere?"
+     },
+     {
+      "de": "cliente",
+      "texto": "Pode ser às 14h."
+     },
+     {
+      "de": "empresa",
+      "texto": "Horário confirmado às 14h! Até amanhã."
+     }
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Hoje os agendamentos acontecem sozinhos, sem conflito de horário e sem dor de cabeça na rotina.",
+    "visual": "apresentador",
+    "prompt_en": "",
+    "cenario_en": "a tidy, well lit modern clinic reception desk, professional",
+    "real_tema": "resultado rotina",
+    "destaques": [
+     "acontecem sozinhos",
+     "sem conflito de horário"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovareagenda_20261227_054309_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovareagenda_20261227_054309_1.png"
+   }
+  ],
+  "legenda": "Deixe o WhatsApp da sua empresa funcionando vinte e quatro horas por dia. Agendamentos automáticos sem conflito e sem complicação. 📲 Link no perfil",
+  "titulo": "Configure agendamentos automáticos no WhatsApp",
+  "modelo_roteiro": "antigravity/gemini-3.8-flash-tiered (Argon falhou)",
+  "pauta_id": "instalacao_simples",
+  "pauta_tipo": "pergunta_frequente",
+  "tempo_roteiro_s": 248,
+  "tentativas_roteiro": 4
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "pica_pau",
+ "efeito_transicao": "fogo",
+ "trilha": "calm_chill.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\inovareagenda_20261227_053901\\dono_3.mp4",
+ "duracao_s": 32.05,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-27T07:03:20",
+ "variante": "cinco_veo",
+ "cenas_dono_feitas": [
+  1,
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [
+  2
+ ],
+ "veo_extra_feitos": [
+  "abertura",
+  "cartao"
+ ],
+ "veo_total": 5,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.92,
+   "fala": "Perdendo clientes porque o WhatsApp fica sem resposta à noite?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.92,
+   "fim": 12.37,
+   "fala": "Eu achava que configurar o sistema seria difícil, mas foi muito simples colocar para rodar.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 12.37,
+   "fim": 20.35,
+   "fala": "A inteligência artificial assume o atendimento vinte e quatro horas, marcando e confirmando horários direto no WhatsApp.",
+   "tipo": "veo"
+  },
+  {
+   "n": 3,
+   "ini": 20.35,
+   "fim": 28.1,
+   "fala": "Hoje os agendamentos acontecem sozinhos, sem conflito de horário e sem dor de cabeça na rotina.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 28.1,
+   "fim": 32.05,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ]
+}

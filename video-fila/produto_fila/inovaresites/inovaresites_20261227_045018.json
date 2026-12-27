@@ -1,0 +1,115 @@
+{
+ "conta": "inovaresites",
+ "produto": "landing_page",
+ "marca": "Inovare Sites",
+ "titulo": "Sua página pronta com vídeo de demonstração",
+ "legenda": "Não deixe o seu cliente com dúvidas sobre o que você vende. Uma apresentação clara é o primeiro passo para fechar negócio. Link no perfil.\n\n👉 Chame no direct • link no perfil",
+ "roteiro": {
+  "gancho_tela": "Vídeo demo incluso?",
+  "pergunta_cliente": "O vídeo de demonstração já vem incluso na página de vendas pronta?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Eu recebia muitas perguntas sobre como apresentar meu produto de uma maneira profissional e clara.",
+    "visual": "apresentador",
+    "cenario_en": "a professional, well-lit modern office, clean desk, tidy, neutral background",
+    "destaques": [
+     "apresentar meu produto",
+     "maneira profissional"
+    ],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261227_045354_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "Sim, o vídeo de demonstração já é parte da nossa entrega junto com a página pronta.",
+    "visual": "apresentador",
+    "cenario_en": "a professional, well-lit modern office, clean desk, tidy, neutral background",
+    "destaques": [
+     "vídeo de demonstração"
+    ],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261227_045354_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261227_045354_1.png"
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Com o vídeo e a página, minha comunicação ficou organizada e pronta para atender cada cliente.",
+    "visual": "apresentador",
+    "cenario_en": "a professional, well-lit modern office, clean desk, tidy, neutral background",
+    "destaques": [
+     "comunicação ficou organizada",
+     "pronta para atender"
+    ],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261227_045354_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovaresites_20261227_045354_1.png"
+   }
+  ],
+  "legenda": "Não deixe o seu cliente com dúvidas sobre o que você vende. Uma apresentação clara é o primeiro passo para fechar negócio. Link no perfil.",
+  "titulo": "Sua página pronta com vídeo de demonstração",
+  "modelo_roteiro": "antigravity/gemini-3.8-flash-tiered (Argon falhou)",
+  "pauta_id": "video_incluso",
+  "pauta_tipo": "pergunta_frequente",
+  "tempo_roteiro_s": 215,
+  "tentativas_roteiro": 2
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "pica_pau",
+ "efeito_transicao": "glitch",
+ "trilha": "Beyond - Patrick Patrikios.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\inovaresites_20261227_045018\\dono_3.mp4",
+ "duracao_s": 29.57,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-27T05:27:51",
+ "variante": "dono_tres_veo_final",
+ "cenas_dono_feitas": [
+  1,
+  2,
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [],
+ "veo_extra_feitos": [
+  "cartao"
+ ],
+ "veo_total": 4,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 5.11,
+   "fala": "O vídeo de demonstração já vem incluso na página de vendas pronta?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 5.11,
+   "fim": 11.26,
+   "fala": "Eu recebia muitas perguntas sobre como apresentar meu produto de uma maneira profissional e clara.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 11.26,
+   "fim": 18.24,
+   "fala": "Sim, o vídeo de demonstração já é parte da nossa entrega junto com a página pronta.",
+   "tipo": "dono"
+  },
+  {
+   "n": 3,
+   "ini": 18.24,
+   "fim": 25.63,
+   "fala": "Com o vídeo e a página, minha comunicação ficou organizada e pronta para atender cada cliente.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 25.63,
+   "fim": 29.57,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ]
+}
