@@ -2792,3 +2792,8 @@
 - 2026-12-27 14:51 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: FBMundo27dez EVIDÊNCIA: Achado → [20261227_145105_049b.md](20261227_145105_049b.md)
 - 2026-12-27 15:11 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: ReligaDaemon24dez EVIDÊNCIA: A → [20261227_151105_c104.md](20261227_151105_c104.md)
 - 2026-12-27 15:11 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS ATRASADAS: !! TAREFA SUMIU do PC1: FBMundo27dez EVIDÊNCIA: Achado → [20261227_151105_1379.md](20261227_151105_1379.md)
+- 2026-12-27 18:37 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): tarefa ClaudeCodeVideo terminou com erro 2147943467 EVIDÊNCIA: última rodada 2026 → [20261227_183135_260d.md](20261227_183135_260d.md)
+- 2026-12-27 18:52 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): tarefa ClaudeCodeVideo terminou com erro 2147943467 EVIDÊNCIA: última rodada 2026 → [20261227_185105_01c8.md](20261227_185105_01c8.md)
+- 2026-12-27 19:11 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): tarefa ClaudeCodeVideo terminou com erro 2147943467 EVIDÊNCIA: última rodada 2026 → [20261227_191116_ec27.md](20261227_191116_ec27.md)
+- 2026-12-27 19:31 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: AdvanceSolar_Carrossel (0x8007042B, 27 18:00) EVIDÊNCIA → [20261227_193123_84a2.md](20261227_193123_84a2.md)
+- 2026-12-27 19:56 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] TAREFAS COM ERRO: AdvanceSolar_Carrossel (0x8007042B, 27 18:00) EVIDÊNCIA → [20261227_195109_5dde.md](20261227_195109_5dde.md)
