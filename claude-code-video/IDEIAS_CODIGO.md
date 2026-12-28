@@ -10,3 +10,9 @@
 - pedido: Mesmo rosto do protagonista em todas as cenas do modo entretenimento (banco de personagens).
 - Implementar e integrar o banco de personagens para garantir o uso consistente do mesmo rosto do protagonista em todas as cenas dos vídeos no modo entretenimento. [tentativa automática: não mudou nada]
 - estado: ESPERANDO A DONA
+
+## 28/12 01:10 — integrar_memes_e_engajamento_python (agy/gemini-3.8-flash-high)
+- arquivo: gerar.py
+- pedido: Memes visuais de 1 s e pergunta de engajamento no meio do vídeo
+- Carregar memes de D:\hipercool-videos\config\memes_catalogo.json e perguntas de community_hooks.py em gerar.py para popular o briefing.json nos vídeos de entretenimento. [tentativa automática: não mudou nada]
+- estado: ESPERANDO A DONA

@@ -126,13 +126,13 @@
    "email": "solarmundo195@gmail.com",
    "apelido": "solarmundo195",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-26T08:32",
-   "erros_seguidos": 2,
+   "ultimo_uso": "2026-12-28T02:55",
+   "erros_seguidos": 0,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 800,
-    "erros": 144,
+    "erros": 145,
     "seg_total": 26561.1
    },
    "voltou_em": "2026-11-08T22:05",
@@ -165,12 +165,12 @@
    "email": "inovaremanhwaverseing@gmail.com",
    "apelido": "inovaremanhwaverseing",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-27T15:02",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-12-28T03:07",
+   "erros_seguidos": 2,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 2020,
-    "erros": 492,
+    "erros": 493,
     "seg_total": 67533.3
    },
    "volta_exata": true,
@@ -186,12 +186,12 @@
    "email": "aulacomia@gmail.com",
    "apelido": "aulacomia",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-26T20:37",
-   "erros_seguidos": 2,
+   "ultimo_uso": "2026-12-28T02:47",
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 784,
-    "erros": 334,
+    "erros": 335,
     "seg_total": 28588.3
    },
    "volta_exata": false,
@@ -481,19 +481,20 @@
    "email": "gameoftroneskingsroadbrasil@gmail.com",
    "apelido": "gameoftroneskingsroadbrasil",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-28T00:04",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-28T02:10",
+   "erros_seguidos": 2,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 612,
-    "erros": 168,
-    "seg_total": 35365.4
+    "ok": 620,
+    "erros": 175,
+    "seg_total": 36113.4
    },
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "volta_exata": false,
    "voltou_em": "2026-11-30T21:13",
-   "confirmar_volta": true
+   "confirmar_volta": true,
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "vendeafiliados3@gmail.com",

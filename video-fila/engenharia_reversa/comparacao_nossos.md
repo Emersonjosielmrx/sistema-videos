@@ -1,22 +1,22 @@
-# Os nossos Shorts medidos — 27/12 23:28
+# Os nossos Shorts medidos — 28/12 03:29
 
-Gerado por `medir_nossos.py` (sem IA). Medidos 1043: elegíveis 376, não elegíveis 600, sem dado 67. Elegível = o feed deu o lote de teste (Fable ER_01).
+Gerado por `medir_nossos.py` (sem IA). Medidos 1043: elegíveis 377, não elegíveis 599, sem dado 67. Elegível = o feed deu o lote de teste (Fable ER_01).
 
 ## 1. O feed mostrou x não mostrou
 
 ### Geral
 
-| medida | elegível (n 376) | não elegível (n 600) |
+| medida | elegível (n 377) | não elegível (n 599) |
 |---|---|---|
 | dur | 35.20 | 40.60 |
-| cortes_s | 0.58 | 0.51 |
+| cortes_s | 0.58 | 0.50 |
 | cortes_2s | 1.00 | 1.00 |
 | primeiro_corte | 1.13 | 1.03 |
-| maior_plano_s | 5.50 | 6.53 |
+| maior_plano_s | 5.47 | 6.53 |
 | vol_2s | -16.50 | -16.60 |
 | vol_dif | 0.40 | 0.30 |
 | silencio_ini_s | 0.00 | 0.00 |
-| pct_media | 58.51 | 50.70 |
+| pct_media | 58.41 | 50.86 |
 
 ### Elegível (A) x não elegível (B) — no MESMO canal (25 canais)
 
@@ -30,35 +30,35 @@ Gerado por `medir_nossos.py` (sem IA). Medidos 1043: elegíveis 376, não elegí
 | vol_2s | +0.10 | 14 / 11 |
 | vol_dif | +0.15 | 13 / 12 |
 | silencio_ini_s | +0.00 | 2 / 0 |
-| pct_media | +3.03 | 17 / 8 |
+| pct_media | +5.80 | 17 / 8 |
 
 ## 2. Entre os elegíveis: 2º lote x só o 1º
 
 ### Geral
 
-| medida | 2º lote (n 159) | 1º lote (n 217) |
+| medida | 2º lote (n 157) | 1º lote (n 220) |
 |---|---|---|
-| dur | 25.90 | 43.30 |
-| cortes_s | 0.53 | 0.62 |
+| dur | 25.90 | 43.36 |
+| cortes_s | 0.53 | 0.61 |
 | cortes_2s | 1.00 | 1.00 |
-| primeiro_corte | 0.80 | 1.20 |
-| maior_plano_s | 5.87 | 5.10 |
-| vol_2s | -16.50 | -16.50 |
+| primeiro_corte | 0.74 | 1.27 |
+| maior_plano_s | 6.00 | 5.12 |
+| vol_2s | -16.60 | -16.50 |
 | vol_dif | 0.40 | 0.40 |
 | silencio_ini_s | 0.00 | 0.00 |
-| pct_media | 84.38 | 45.42 |
+| pct_media | 84.94 | 45.33 |
 
 ### 2º lote (A) x 1º lote (B) — no MESMO canal (19 canais)
 
 | medida | mediana da diferença (A − B) | canais A maior / A menor |
 |---|---|---|
-| dur | -11.80 | 2 / 17 |
-| cortes_s | -0.09 | 8 / 11 |
+| dur | -12.20 | 2 / 17 |
+| cortes_s | +0.01 | 10 / 9 |
 | cortes_2s | +0.00 | 8 / 6 |
-| primeiro_corte | -0.47 | 7 / 10 |
+| primeiro_corte | -0.47 | 6 / 11 |
 | maior_plano_s | +0.29 | 12 / 7 |
-| vol_2s | -0.05 | 7 / 10 |
-| vol_dif | -0.10 | 5 / 11 |
+| vol_2s | -0.10 | 7 / 10 |
+| vol_dif | -0.10 | 6 / 11 |
 | silencio_ini_s | +0.00 | 0 / 1 |
 | pct_media | +33.65 | 19 / 0 |
 
@@ -70,5 +70,5 @@ Gerado por `medir_nossos.py` (sem IA). Medidos 1043: elegíveis 376, não elegí
 | 20–30 s | 239 | 43% | 66.19 |
 | 30–45 s | 243 | 46% | 56.27 |
 | 45–60 s | 136 | 33% | 46.4 |
-| 60–90 s | 176 | 36% | 42.614999999999995 |
-| 90–999 s | 111 | 22% | 32.1 |
+| 60–90 s | 176 | 36% | 41.375 |
+| 90–999 s | 111 | 23% | 32.650000000000006 |

@@ -1,13 +1,13 @@
-# Teste gradual de formatos e vozes — 27/12 23:35
+# Teste gradual de formatos e vozes — 28/12 02:35
 
 Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: recapd `bin\anime_testes.py`, config `config\testes_voz.json` (ligado=True, 15% dos Shorts com clone + 15% pros promovidos).
 
-**Controle (solo):** 1488.0 de 3084 Shorts medidos passaram da mediana do canal (taxa 0.48). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
+**Controle (solo):** 1490.5 de 3089 Shorts medidos passaram da mediana do canal (taxa 0.48). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
 
 | Item | Estado | Produzidos | Refeitos solo | Segurados | Postados | Medidos 48 h | Vitórias | Taxa | Views (mediana) | Continuaram (mediana) | Áudio ok/ruim | Falhas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| voz:cintilante_she_ra_flavia_saddy | testando | 60 | 0 | 0 | 53 | 25 | 25.0/51 | 0.49 | 0 | 49% (7) | 59/0 | 0 |
-| voz:moana | testando | 13 | 0 | 0 | 8 | 3 | 22.5/42 | 0.53 | 83 | 61% (1) | 13/0 | 0 |
+| voz:cintilante_she_ra_flavia_saddy | testando | 60 | 0 | 0 | 53 | 25 | 25.0/51 | 0.49 | 0 | 49% (6) | 59/0 | 0 |
+| voz:moana | testando | 13 | 0 | 0 | 8 | 3 | 23.5/43 | 0.54 | 83 | 61% (1) | 13/0 | 0 |
 | voz:chapolin_colorado | testando | 9 | 0 | 0 | 8 | 5 | 16.0/36 | 0.45 | 2 | 53% (2) | 9/0 | 0 |
 | formato:chaves_chiquinha | testando | 24 | 0 | 0 | 16 | 8 | 7.5/17 | 0.45 | 0 | 47% (3) | 22/0 | 0 |
 | voz:chamber_valorant | promovido | 2 | 0 | 0 | 1 | 0 | 11.0/16 | 0.67 | - | 36% (1) | 2/0 | 0 |
@@ -17,7 +17,7 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | formato:show_do_milhao | testando | 4 | 0 | 0 | 4 | 0 | 2.0/5 | 0.43 | - | 66% (2) | 4/0 | 0 |
 | voz:chaves_chapolin | testando | 8 | 0 | 0 | 6 | 1 | 2.5/5 | 0.50 | 1 | 38% (1) | 8/0 | 0 |
 | voz:chiquinha | testando | 6 | 0 | 0 | 6 | 2 | 2.0/5 | 0.43 | 8227 | 30% (3) | 6/0 | 0 |
-| voz:homem_de_ferro_tony_stark | testando | 3 | 0 | 0 | 3 | 2 | 2.0/5 | 0.43 | 1600 | 71% (2) | 3/0 | 0 |
+| voz:homem_de_ferro_tony_stark | testando | 3 | 0 | 0 | 3 | 2 | 2.0/5 | 0.43 | 1600 | 89% (2) | 3/0 | 0 |
 | voz:naruto | promovido | 7 | 0 | 0 | 5 | 3 | 4.0/5 | 0.71 | 1097 | 67% (1) | 6/0 | 0 |
 | voz:woody | testando | 5 | 0 | 0 | 5 | 1 | 3.0/5 | 0.57 | 0 | - | 5/0 | 0 |
 | formato:escolinha | testando | 5 | 0 | 0 | 4 | 0 | 3.0/4 | 0.67 | - | 28% (1) | 5/0 | 0 |
@@ -29,7 +29,7 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | formato:chaves_quico | testando | 8 | 0 | 0 | 3 | 1 | 3.0/3 | 0.80 | 1 | 47% (1) | 4/0 | 0 |
 | voz:aracy_top_therm | testando | 2 | 0 | 0 | 2 | 0 | 1.5/3 | 0.50 | - | - | 2/0 | 0 |
 | voz:bills | testando | 3 | 0 | 0 | 3 | 0 | 1.0/3 | 0.40 | - | 81% (1) | 3/0 | 0 |
-| voz:chico_selton | testando | 3 | 0 | 0 | 3 | 1 | 2.5/3 | 0.70 | 1043 | 44% (1) | 3/0 | 0 |
+| voz:chico_selton | testando | 3 | 0 | 0 | 3 | 0 | 2.5/3 | 0.70 | - | 44% (1) | 3/0 | 0 |
 | voz:husk_hazbin_hotel | testando | 6 | 0 | 0 | 4 | 1 | 2.0/3 | 0.60 | 0 | 58% (2) | 6/0 | 0 |
 | voz:mestre_kame | testando | 3 | 0 | 0 | 3 | 0 | 2.0/3 | 0.60 | - | - | 3/0 | 0 |
 | voz:mulher_maravilha | testando | 2 | 0 | 0 | 2 | 1 | 2.0/3 | 0.60 | 277 | 22% (1) | 2/0 | 0 |
@@ -52,7 +52,7 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | voz:alex_madagascar | testando | 1 | 0 | 0 | 1 | 0 | 0.0/1 | 0.33 | - | - | 1/0 | 0 |
 | voz:anya_forger | testando | 1 | 0 | 0 | 1 | 0 | 1.0/1 | 0.67 | - | 61% (1) | 1/0 | 0 |
 | voz:ashe_overwatch | testando | 1 | 0 | 0 | 1 | 0 | 0.0/1 | 0.33 | - | 18% (1) | 1/0 | 0 |
-| voz:ashley_graham_re4_remake | testando | 3 | 0 | 0 | 2 | 1 | 1.0/1 | 0.67 | 1741 | - | 3/0 | 0 |
+| voz:ashley_graham_re4_remake | testando | 3 | 0 | 0 | 2 | 1 | 1.0/1 | 0.67 | 1747 | - | 3/0 | 0 |
 | voz:asta | testando | 1 | 0 | 0 | 1 | 1 | 0.0/1 | 0.33 | 0 | - | 1/0 | 0 |
 | voz:bulma | testando | 1 | 0 | 0 | 1 | 0 | 0.0/1 | 0.33 | - | 11% (1) | 1/0 | 0 |
 | voz:enel | testando | 0 | 0 | 0 | 0 | 0 | 0.5/1 | 0.50 | - | - | 0/0 | 0 |
