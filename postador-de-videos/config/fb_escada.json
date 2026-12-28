@@ -178,8 +178,7 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ],
-  "viral_desde": "2026-12-27T12:32:56"
+  ]
  },
  "bicho_noturno": {
   "degrau": 4,
@@ -501,8 +500,7 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ],
-  "viral_desde": "2026-12-27T15:37:10"
+  ]
  },
  "manhwa_hindi": {
   "degrau": 1,
@@ -553,8 +551,8 @@
   ]
  },
  "jornal_ia": {
-  "degrau": 4,
-  "mudou_em": "2026-12-25T08:31:19",
+  "degrau": 5,
+  "mudou_em": "2026-12-28T08:31:07",
   "historico": [
    {
     "quando": "2026-12-05T08:31:36",
@@ -573,6 +571,11 @@
    },
    {
     "quando": "2026-12-25T08:31:19",
+    "delta": 1,
+    "motivo": "encheu o teto, sem bloqueio"
+   },
+   {
+    "quando": "2026-12-28T08:31:07",
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }

@@ -1626,7 +1626,16 @@ def postar(args):
             # MOTOR_NOVO_DESDE (19/11, Fish como padrão) ou com postar.json motor_voz.fish > 0 vai na FRENTE; o antigo
             # só sai quando o canal não tem nenhum novo pronto. Ordem estável (o viral continua primeiro dentro de cada
             # grupo). PARCEIRO_MOTOR_NOVO_PRIMEIRO=0 desliga.
-            if os.environ.get("PARCEIRO_MOTOR_NOVO_PRIMEIRO", "1") != "0":
+            # 28/12 dona ("postar mais videos dos que estao dando certo"): canal em que a nota pelo resultado medido acerta
+            # no passado escolhe por ela; a regra da voz nova (abaixo) escondia 94 de pesca prontos do inovare manhwa br.
+            # So nos canais validados (nota_resultado.do_canal); nos outros nada muda. NOTA_RESULTADO=0 desliga.
+            try:
+                import nota_resultado as _nr
+                _ef = _nr.do_canal(cid) if dst["idioma"] == "pt" else None
+            except Exception as e:  # noqa: BLE001
+                log(f"{nome}: nota_resultado falhou ({type(e).__name__}) - segue a regra antiga")
+                _ef = None
+            if not _ef and os.environ.get("PARCEIRO_MOTOR_NOVO_PRIMEIRO", "1") != "0":
                 livres.sort(key=lambda x: not _motor_novo(x))
                 # 19/11 tarde dona ("conforme o canal tiver pelo menos 3 Fish na fila, já armazena a fila dos vídeos do
                 # motor anterior pra usar em caso de necessidade"): com >= RESERVA_FISH_MIN (3) novos prontos no canal,
@@ -1646,12 +1655,17 @@ def postar(args):
             # 22/11 dona ("faça o melhor possível"): Tech Noturno perdia a vaga 2x seguidas porque o 1º da fila estava no
             # Drive e não voltou em 15 min (PC/disco lento) — com 56 prontos no disco. Prontos JÁ NO DISCO vão na frente;
             # o do Drive só quando não há nenhum local. PARCEIRO_LOCAL_PRIMEIRO=0 volta.
-            if os.environ.get("PARCEIRO_LOCAL_PRIMEIRO", "1") != "0":
+            if not _ef and os.environ.get("PARCEIRO_LOCAL_PRIMEIRO", "1") != "0":
                 livres = sorted(livres, key=lambda y: 1 if _na_reserva(y) else 0)
             x = livres[0]
+            if _ef and livres and not x["d"].get("viral_de"):
+                _no_dia = [(y["d"].get("midia"), y["d"].get("parceiro") or "") for y in its if y["canal"] == cid
+                           and (_dt(y["d"].get("agendado_para") or "") or agora - timedelta(days=99)).astimezone(FUSO_BR).date() == dia]
+                x, _mot = _nr.escolher(livres, _ef, _no_dia, por_dia)
+                log(f"{nome}: escolhido pelo resultado do canal -> {x['pj'].parent.name} ({_mot})")
             # 13/11: horário nobre (21-22 h de Brasília) = o pronto com mais chance de render neste canal (nota_pronto);
             # fora dele segue a fila. PARCEIRO_MELHOR_NO_NOBRE=0 desliga.
-            if (dst["idioma"] == "pt" and len(livres) > 1 and not x["d"].get("viral_de")
+            if (not _ef and dst["idioma"] == "pt" and len(livres) > 1 and not x["d"].get("viral_de")
                     and os.environ.get("PARCEIRO_MELHOR_NO_NOBRE", "1") != "0"
                     and alvo.astimezone(FUSO_BR).hour in (horas_nobres() | set(dst.get("horas_melhor") or []))):  # 22/12: horas_melhor por canal
                 melhor = max(livres, key=lambda y: nota_pronto(y, dst))

@@ -16,7 +16,8 @@
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "voltou_em": "2026-12-12T19:26",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true
+   "confirmar_volta": true,
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "emersonjosiel2030@gmail.com",
@@ -162,12 +163,12 @@
    "email": "inovaremanhwaverseing@gmail.com",
    "apelido": "inovaremanhwaverseing",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-28T03:07",
-   "erros_seguidos": 2,
+   "ultimo_uso": "2026-12-28T09:15",
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 2020,
-    "erros": 493,
+    "erros": 494,
     "seg_total": 67533.3
    },
    "volta_exata": true,
@@ -353,8 +354,7 @@
    "volta_exata": false,
    "voltou_em": "2026-12-01T00:53",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true,
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "confirmar_volta": true
   },
   {
    "email": "fabricadeautomacoes0@gmail.com",
@@ -419,12 +419,12 @@
    "email": "emersongencshin@gmail.com",
    "apelido": "emersongencshin",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-28T04:15",
-   "erros_seguidos": 2,
+   "ultimo_uso": "2026-12-28T10:16",
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 345,
-    "erros": 169,
+    "erros": 170,
     "seg_total": 22532.4
    },
    "ultimo_erro": "emersongencshin: ressincronização pelo cofre falhou (conta deslogada?)",
@@ -438,20 +438,21 @@
    "email": "empressinovare@gmail.com",
    "apelido": "empressinovare",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-27T10:05",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-28T11:26",
+   "erros_seguidos": 2,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "volta_exata": false,
    "stats": {
-    "ok": 275,
-    "erros": 178,
-    "seg_total": 15407.6
+    "ok": 276,
+    "erros": 180,
+    "seg_total": 15622.4
    },
-   "ultimo_erro": "passou de 580s (a VPS já desistiu)",
+   "ultimo_erro": "passou de 580s (a VPS já desistiu): corto para não gastar cota",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "voltou_em": "2026-12-04T02:55",
    "confirmar_volta": true,
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "espera_min": 28,
+   "sem_cota_ate": "2026-12-28T12:29"
   },
   {
    "email": "fabiovideoseducativos@gmail.com",
@@ -518,12 +519,12 @@
    "email": "en1653964@gmail.com",
    "apelido": "en1653964",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-23T14:05",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-28T10:50",
+   "erros_seguidos": 1,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 231,
-    "erros": 139,
+    "erros": 140,
     "seg_total": 19217.2
    },
    "ultimo_erro": "en1653964: ressincronização pelo cofre falhou (conta deslogada?)",
