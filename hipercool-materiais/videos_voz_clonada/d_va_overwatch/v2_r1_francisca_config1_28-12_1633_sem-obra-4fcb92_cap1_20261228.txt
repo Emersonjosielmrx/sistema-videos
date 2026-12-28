@@ -1,0 +1,9 @@
+Narrador (voz clonada): d_va_overwatch
+Voz base: edge Francisca
+Config 1 (produção): curva de locutor por frase — index_rate 0,30-0,85 (~0,38 nas normais), protect 0,22-0,41, volume_envelope 0,6-0,9
+Canal: novo_fatochocante  |  título: O BOTE PERFEITO: a VÍBORA que USA sua CAUDA como ISCA para caçar
+Vídeo: D:\hipercool-materiais\animes recap\shorts\sem-obra-4fcb92_cap1_20261228\video.mp4
+
+frase 0: kokoro x1.21 | clima engracado | tom +1 | index 0.52 | protect 0.22 | vol 0.68 | Olha só essa víbora com cauda de aranha, que bicho bizarro!
+frase 1: kokoro x1.16 | clima normal | tom +1 | index 0.55 | protect 0.28 | vol 0.68 | Ela usa o rabo pra atrair presas, tipo um combo perfeito de camuflagem e isca.
+frase 2: kokoro x0.95 | clima tensao | tom -1 | index 0.54 | protect 0.22 | vol 0.69 | A presa chega achando que vai jantar, só que acaba sendo caçada, e você já imaginou dar de

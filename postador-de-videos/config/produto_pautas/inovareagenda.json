@@ -237,6 +237,90 @@
    "ideia": "O fisioterapeuta não pode soltar o paciente para responder novas marcações e a Agenda IA realiza agendamentos automáticos com IA em tempo real.",
    "pergunta_cliente": "Como evitar perder novos pacientes enquanto estou aplicando exercícios e terapias?",
    "criada": "2026-12-17T21:33:33"
+  },
+  {
+   "id": "medo_tecnologia_idosos",
+   "tipo": "objecao",
+   "ideia": "Clientes com dificuldade tecnológica não precisam de apps extras, a IA conversa naturalmente pelo WhatsApp, facilitando o agendamento de qualquer pessoa.",
+   "pergunta_cliente": "Meus clientes têm dificuldade com tecnologia, eles vão conseguir usar?",
+   "criada": "2026-12-28T18:38:00"
+  },
+  {
+   "id": "bloqueio_horario_almoco",
+   "tipo": "pergunta_frequente",
+   "ideia": "Mostrando como a IA respeita sua disponibilidade e bloqueia automaticamente seus horários de almoço ou descanso, evitando conflitos na agenda.",
+   "pergunta_cliente": "Consigo configurar meu horário de almoço na IA?",
+   "criada": "2026-12-28T18:38:00"
+  },
+  {
+   "id": "confirmacao_automatica_falhas",
+   "tipo": "caso_de_uso",
+   "ideia": "Pacientes que esquecem consultas causam prejuízo; a IA faz a confirmação automática via WhatsApp e, caso haja cancelamento, abre a vaga imediatamente.",
+   "pergunta_cliente": "A IA avisa o cliente antes do horário marcado?",
+   "criada": "2026-12-28T18:38:00"
+  },
+  {
+   "id": "duplo_agendamento_perigo",
+   "tipo": "caso_de_uso",
+   "ideia": "Dois clientes querem o mesmo horário: a IA processa o primeiro pedido e informa a disponibilidade real, eliminando o risco de duplo agendamento.",
+   "pergunta_cliente": "Como evitar marcar duas pessoas no mesmo horário?",
+   "criada": "2026-12-28T18:38:00"
+  },
+  {
+   "id": "humanizacao_automatizada",
+   "tipo": "objecao",
+   "ideia": "A IA conduz a conversa no WhatsApp de forma tão natural que o cliente nem percebe que é um robô, agendando com a mesma eficiência de um humano.",
+   "pergunta_cliente": "O cliente vai saber que está falando com um robô?",
+   "criada": "2026-12-28T18:38:00"
+  },
+  {
+   "id": "configuracao_sem_tecnico",
+   "tipo": "pergunta_frequente",
+   "ideia": "Sem precisar de programadores ou sistemas complexos, a Agenda IA começa a operar direto no seu WhatsApp prontamente.",
+   "pergunta_cliente": "É difícil configurar a IA para começar a agendar?",
+   "criada": "2026-12-28T18:38:00"
+  },
+  {
+   "id": "prejuizo_cancelamento",
+   "tipo": "dor",
+   "ideia": "Quando um cliente desmarca, a vaga fica aberta e o prejuízo é certo; a IA reagenda sozinha e preenche o espaço vago instantaneamente.",
+   "pergunta_cliente": "Se o cliente desmarcar, a IA avisa?",
+   "criada": "2026-12-28T18:38:00"
+  },
+  {
+   "id": "agenda_papel_vs_ia",
+   "tipo": "antes_depois",
+   "ideia": "Troque a agenda de papel, onde rasuras causam erros e brigas por horário, pela precisão absoluta da Agenda IA trabalhando no WhatsApp.",
+   "pergunta_cliente": "A IA se integra com minha agenda atual?",
+   "criada": "2026-12-28T18:38:00"
+  },
+  {
+   "id": "atendimento_varios_profissiona",
+   "tipo": "caso_de_uso",
+   "ideia": "Em um salão com vários profissionais, a IA agenda, confirma e reagenda para cada um, respeitando a agenda individual sem misturar horários.",
+   "pergunta_cliente": "Posso usar para vários profissionais ao mesmo tempo?",
+   "criada": "2026-12-28T18:38:00"
+  },
+  {
+   "id": "cliente_desistente",
+   "tipo": "dor",
+   "ideia": "Sabe aquele cliente que pergunta o preço e some? A IA mantém o engajamento no WhatsApp até o agendamento ser finalizado.",
+   "pergunta_cliente": "A IA consegue converter quem só pergunta o preço?",
+   "criada": "2026-12-28T18:38:00"
+  },
+  {
+   "id": "duvida_instalacao",
+   "tipo": "objecao",
+   "ideia": "Muitos temem que a IA exija sistemas caros, mas a Agenda IA atua diretamente no seu WhatsApp, sem necessidade de links ou softwares externos.",
+   "pergunta_cliente": "Preciso instalar algum software novo no meu PC?",
+   "criada": "2026-12-28T18:38:00"
+  },
+  {
+   "id": "atendimento_pico",
+   "tipo": "como_funciona",
+   "ideia": "Durante horários de pico, a IA atende todos os clientes simultaneamente, evitando que qualquer um fique sem resposta ou sem agendar.",
+   "pergunta_cliente": "Ela consegue atender mais de um cliente por vez?",
+   "criada": "2026-12-28T18:38:00"
   }
  ]
 }

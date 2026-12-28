@@ -349,6 +349,38 @@ conserto, troca ("troco", "procuro"). Título vago ("vendo", "videogame", "celul
 Responda SÓ um JSON: {{"manter": [ids]}}"""
 
 
+# Última opção (dona 28/12): sem nenhuma IA no ar, o código avisa e ela confere olhando. Busca com "codigo": {"tem": regex, "lixo": regex}
+NEGADO = re.compile(r"(sem|nenhum|nunca (teve|deu|apresentou)|n[ãa]o (tem|possui|apresenta|h[áa]))( nenhum| qualquer| nada de)?"
+                    r" (defeitos?|problemas?|detalhes?|avarias?)", re.I)
+QUEBRADO = re.compile(r"n[ãa]o (est[áa] )?(liga|funciona|d[áa] (v[íi]deo|imagem)|l[êe] (disco|cd|jogo|m[íi]dia))|sucata|(com|tem|apresenta) "
+                      r"(um |algum )?(defeito|problema)|(retirada|retirar|para|pra) (de )?pe[çc]as|superaquec|desliga sozinho|"
+                      r"sem (v[íi]deo|imagem)|luz azul|banid|para conserto|precisa de (reparo|conserto)", re.I)
+
+
+def ia_toda_fora():
+    return all(time.time() < FORA_DO_AR.get(m, 0) for m in cfg().get("modelos_texto", []))
+
+
+def julgar_por_codigo(a, b, det):
+    c = b["codigo"]
+    tit = a.get("subject") or ""
+    txt = NEGADO.sub(" ", f"{tit}\n{det['descricao']}\n" + "\n".join(f"{k}: {v}" for k, v in det["props"].items()))
+    ruim = QUEBRADO.search(txt)
+    nums = {"um": 1, "dois": 2, "duas": 2, "tres": 3, "três": 3, "quatro": 4}
+    ctrl = [nums.get(n.lower()) or int(n) for n in
+            re.findall(r"\b([1-4]|um|dois|duas|tr[êe]s|quatro)\s+(?:controles?|manetes?)", txt, re.I)]
+    hd = [int(n) * 1000 for n in re.findall(r"\b([1-4])\s*(?:tb|tera)", txt, re.I)]
+    hd += [int(n) for n in re.findall(r"\b(\d{3,4})\s*gb", txt, re.I)]
+    produto = bool(re.search(c["tem"], txt, re.I)) and not re.search(c["lixo"], tit, re.I)
+    v = {"e_o_produto": produto, "estado": "defeito" if ruim else "incerto", "aprovar": produto and not ruim,
+         "atende_requisitos": None, "controles": max(ctrl) if ctrl else None, "hd_gb": max(hd) if hd else None,
+         "preco_real": None, "itens": "", "duvidas": "", "sem_ia": True,
+         "resumo": "SEM IA, confira olhando: " + re.sub(r"\s+", " ", det["descricao"])[:300],
+         "alerta": "nenhuma IA leu este anúncio; confirme se é o console, se funciona perfeitamente, quantos controles e o HD",
+         "motivo": f"por código: {ruim.group(0)}" if ruim else "por código"}
+    return v
+
+
 def triagem(ads, b):
     """Corte barato pelos títulos (1 chamada para a página toda). Falhou = mantém todos."""
     if not ads:
@@ -361,6 +393,8 @@ def triagem(ads, b):
             return {str(x) for x in r.get("manter", [])}
         except Exception as e:
             log(f"triagem falhou ({tentativa + 1}/2): {e}")
+    if b.get("codigo"):
+        return {str(a["listId"]) for a in ads if not re.search(b["codigo"]["lixo"], a.get("subject") or "", re.I)}
     raise RuntimeError("IA fora do ar; nada foi marcado como visto, tento na próxima volta")
 
 
@@ -379,8 +413,10 @@ def julgar(a, b, det):
                 return v
         except Exception as e:
             log(f"IA falhou ({tentativa + 1}/3): {e}")
+            if ia_toda_fora():
+                break
             time.sleep(5)
-    return None
+    return julgar_por_codigo(a, b, det) if b.get("codigo") else None
 
 
 def regras(b):

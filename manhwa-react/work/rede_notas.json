@@ -12907,5 +12907,60 @@
    "animenoturno": 0.0,
    "codigobilhao3d": 0.0
   }
+ },
+ "veo:mitos_vs_verdad_20261228_154843": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fatochocante": 8.0,
+   "fiodameada": 7.0,
+   "historiasemframes": 4.0,
+   "cenareact": 3.0,
+   "animenoturno": 2.0,
+   "codigobilhao3d": 2.0
+  }
+ },
+ "veo:aulas_ia_20261228_165606": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "empresariointeligenteia": 7.0,
+   "assistiainvestimentos": 5.0,
+   "vendasqueescalam": 5.0,
+   "clinicalucrativaia": 4.0,
+   "leielucro": 4.0,
+   "codigobilhao3d": 3.0
+  }
+ },
+ "veo:fatos_bizarros_20261228_162513": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fatochocante": 9.0,
+   "fiodameada": 6.0,
+   "historiasemframes": 3.0,
+   "cenareact": 2.0,
+   "animenoturno": 1.0,
+   "inovaremanhwabr": 0.0
+  }
+ },
+ "veo:dicas_financeir_20261228_181014": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "assistiainvestimentos": 9.0,
+   "codigobilhao3d": 8.0,
+   "empresariointeligenteia": 6.0,
+   "vendasqueescalam": 4.0,
+   "leielucro": 4.0,
+   "imovelemfoco": 3.0
+  }
+ },
+ "veo:dicas_fitness_20261228_172021": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fatochocante": 5.0,
+   "clinicalucrativaia": 3.0,
+   "historiasemframes": 2.0,
+   "fiodameada": 2.0,
+   "cenareact": 1.0,
+   "animenoturno": 0.0
+  }
  }
 }

@@ -62,3 +62,10 @@
 ## Pendente
 - Anunciar de volta (revenda): a dona pediu, ainda não foi feito.
 - Usar o botão oficial "Fazer oferta" do anúncio. Hoje o desconto é pedido por mensagem.
+
+
+## PS4 até R$ 800 com frete (28/12/2026)
+- Busca em buscas.json: CEP próprio 68630720, `bonus` (base 800, +50 por controle além do 1º, +100 com HD de 1 TB ou mais), jogos não contam, `chat`: false (só avisa).
+- OLX a cada 5 min (olx_buscas.py); Mercado Livre a cada 60 min (ml_buscas.py, na thread do chat, pelo Chrome da OLX).
+- IA: Gemini, depois Kiro, Sonnet web, Haiku e Opus. Modelo que falha descansa 15 min. Sem nenhuma IA, o código avisa com "SEM IA, confira olhando".
+- Desligar: /pausar N no Telegram. Voltar atrás: olx_buscas.py.bak_28dez e config.json.bak_28dez.

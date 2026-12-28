@@ -5333,3 +5333,77 @@ Não mexido: `assets\overlays\elemental`, `mascote_mov`, `memes_img`, `_download
   - super_slow_ia_20261204_084656_intro.mp4
   - super_slow_ia_20261204_084656_prop.mp4
   - super_slow_ia_20261204_084656_punch.mp4
+
+## 2026-12-28 17:10 — 327 MB movidos
+
+- **D:\veo\beta\pos_producao\tmp\_montar_final** -> `manhwa-drive:veo_backups/render_tmp` (327 MB) — 70 arquivos:
+  - aulas_ia_20261205_133350_final.mp4
+  - aulas_ia_20261205_133350_imp.mp4
+  - aulas_ia_20261205_133350_intro.mp4
+  - aulas_ia_20261205_133350_prop.mp4
+  - aulas_ia_20261205_133350_punch.mp4
+  - cassetadas_ia_20261205_211633_final.mp4
+  - cassetadas_ia_20261205_211633_imp.mp4
+  - cassetadas_ia_20261205_211633_intro.mp4
+  - cassetadas_ia_20261205_211633_prop.mp4
+  - cassetadas_ia_20261205_211633_punch.mp4
+  - cerebro_digital_20261205_230156_final.mp4
+  - cerebro_digital_20261205_230156_imp.mp4
+  - cerebro_digital_20261205_230156_intro.mp4
+  - cerebro_digital_20261205_230156_prop.mp4
+  - cerebro_digital_20261205_230156_punch.mp4
+  - curiosidades_ia_20261205_200242_final.mp4
+  - curiosidades_ia_20261205_200242_imp.mp4
+  - curiosidades_ia_20261205_200242_intro.mp4
+  - curiosidades_ia_20261205_200242_prop.mp4
+  - curiosidades_ia_20261205_200242_punch.mp4
+  - curiosidades_ia_20261206_234439_final.mp4
+  - curiosidades_ia_20261206_234439_imp.mp4
+  - curiosidades_ia_20261206_234439_intro.mp4
+  - curiosidades_ia_20261206_234439_prop.mp4
+  - curiosidades_ia_20261206_234439_punch.mp4
+  - e_se..._20261205_121339_final.mp4
+  - e_se..._20261205_121339_imp.mp4
+  - e_se..._20261205_121339_intro.mp4
+  - e_se..._20261205_121339_prop.mp4
+  - e_se..._20261205_121339_punch.mp4
+  - e_se..._20261206_110025_final.mp4
+  - e_se..._20261206_110025_imp.mp4
+  - e_se..._20261206_110025_intro.mp4
+  - e_se..._20261206_110025_prop.mp4
+  - e_se..._20261206_110025_punch.mp4
+  - fatos_bizarros_20261206_032340_final.mp4
+  - fatos_bizarros_20261206_032340_imp.mp4
+  - fatos_bizarros_20261206_032340_intro.mp4
+  - fatos_bizarros_20261206_032340_prop.mp4
+  - fatos_bizarros_20261206_032340_punch.mp4
+  - fofos_e_absurdo_20261205_115009_final.mp4
+  - fofos_e_absurdo_20261205_115009_imp.mp4
+  - fofos_e_absurdo_20261205_115009_intro.mp4
+  - fofos_e_absurdo_20261205_115009_prop.mp4
+  - fofos_e_absurdo_20261205_115009_punch.mp4
+  - ilusoes_de_otic_20261205_095741_final.mp4
+  - ilusoes_de_otic_20261205_095741_imp.mp4
+  - ilusoes_de_otic_20261205_095741_intro.mp4
+  - ilusoes_de_otic_20261205_095741_prop.mp4
+  - ilusoes_de_otic_20261205_095741_punch.mp4
+  - recenas_ia_20261206_122217_final.mp4
+  - recenas_ia_20261206_122217_imp.mp4
+  - recenas_ia_20261206_122217_intro.mp4
+  - recenas_ia_20261206_122217_prop.mp4
+  - recenas_ia_20261206_122217_punch.mp4
+  - recordes_mundia_20261206_102702_final.mp4
+  - recordes_mundia_20261206_102702_imp.mp4
+  - recordes_mundia_20261206_102702_intro.mp4
+  - recordes_mundia_20261206_102702_prop.mp4
+  - recordes_mundia_20261206_102702_punch.mp4
+  - robos_desastrad_20261205_192605_final.mp4
+  - robos_desastrad_20261205_192605_imp.mp4
+  - robos_desastrad_20261205_192605_intro.mp4
+  - robos_desastrad_20261205_192605_prop.mp4
+  - robos_desastrad_20261205_192605_punch.mp4
+  - stand-up_ia_20261205_204516_final.mp4
+  - stand-up_ia_20261205_204516_imp.mp4
+  - stand-up_ia_20261205_204516_intro.mp4
+  - stand-up_ia_20261205_204516_prop.mp4
+  - stand-up_ia_20261205_204516_punch.mp4

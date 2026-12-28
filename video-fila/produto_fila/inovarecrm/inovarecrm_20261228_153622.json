@@ -1,0 +1,129 @@
+{
+ "conta": "inovarecrm",
+ "produto": "crm_chatwoot",
+ "marca": "Inovare CRM",
+ "titulo": "Organize seu histórico de clientes no CRM",
+ "legenda": "Pare de procurar informações em lugares diferentes.\nCentralize seu atendimento com o CRM Chatwoot IA e ganhe agilidade.\nLink no perfil.\n\n👉 Chame no direct • link no perfil",
+ "roteiro": {
+  "gancho_tela": "Histórico do Cliente",
+  "pergunta_cliente": "Onde fica registrado tudo o que o cliente já conversou conosco?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Eu perdia muito tempo caçando informações de clientes em conversas de WhatsApp e e-mails perdidos.",
+    "visual": "apresentador",
+    "cenario_en": "a clean, modern, and tidy executive office, well lit, professional atmosphere",
+    "destaques": [
+     "caçando informações"
+    ],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261227_163527_1.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "O CRM Chatwoot IA centraliza atendimento e tickets, unindo todo o histórico na mesma linha do tempo.",
+    "visual": "apresentador",
+    "cenario_en": "a clean, modern, and tidy executive office, well lit, professional atmosphere",
+    "destaques": [
+     "centraliza atendimento",
+     "mesma linha do tempo"
+    ],
+    "conversa": [
+     {
+      "de": "cliente",
+      "texto": "Qual o status do meu pedido?"
+     },
+     {
+      "de": "empresa",
+      "texto": "Vi aqui no seu histórico que o chamado foi aberto ontem."
+     },
+     {
+      "de": "cliente",
+      "texto": "Perfeito, obrigado pelo retorno rápido."
+     }
+    ],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261227_163527_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261227_163527_1.png"
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Agora minha equipe tem segurança para negociar, pois vê cada interação do cliente em um só lugar.",
+    "visual": "apresentador",
+    "cenario_en": "a clean, modern, and tidy executive office, well lit, professional atmosphere",
+    "destaques": [
+     "segurança para negociar",
+     "em um só lugar"
+    ],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261227_163527_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261227_163527_1.png"
+   }
+  ],
+  "legenda": "Pare de procurar informações em lugares diferentes.\nCentralize seu atendimento com o CRM Chatwoot IA e ganhe agilidade.\nLink no perfil.",
+  "titulo": "Organize seu histórico de clientes no CRM",
+  "modelo_roteiro": "antigravity/gemini-3.8-flash-tiered (Argon falhou)",
+  "pauta_id": "historico_completo_tela",
+  "pauta_tipo": "como_funciona",
+  "tempo_roteiro_s": 71,
+  "tentativas_roteiro": 2
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "moana",
+ "efeito_transicao": "fogo",
+ "trilha": "calm_chill.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\inovarecrm_20261228_153622\\dono_3.mp4",
+ "duracao_s": 31.54,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-28T17:11:44",
+ "variante": "dono_tres_veo_final",
+ "cenas_dono_feitas": [
+  1,
+  2,
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [],
+ "veo_extra_feitos": [
+  "cartao"
+ ],
+ "veo_total": 4,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.77,
+   "fala": "Onde fica registrado tudo o que o cliente já conversou conosco?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.77,
+   "fim": 12.52,
+   "fala": "Eu perdia muito tempo caçando informações de clientes em conversas de WhatsApp e e-mails perdidos.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 12.52,
+   "fim": 20.28,
+   "fala": "O CRM Chatwoot IA centraliza atendimento e tickets, unindo todo o histórico na mesma linha do tempo.",
+   "tipo": "dono"
+  },
+  {
+   "n": 3,
+   "ini": 20.28,
+   "fim": 27.59,
+   "fala": "Agora minha equipe tem segurança para negociar, pois vê cada interação do cliente em um só lugar.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 27.59,
+   "fim": 31.54,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ]
+}

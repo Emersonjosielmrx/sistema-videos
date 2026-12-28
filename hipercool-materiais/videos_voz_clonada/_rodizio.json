@@ -12167,6 +12167,14 @@
    "config": "2",
    "quando": "24/12 21:52",
    "nicho": "negocios"
+  },
+  "d_va_overwatch:francisca:r1.13": {
+   "video": "D:\\hipercool-materiais\\animes recap\\shorts\\sem-obra-4fcb92_cap1_20261228\\video.mp4",
+   "txt": "D:\\hipercool-materiais\\videos_voz_clonada\\d_va_overwatch\\v2_r1_francisca_config1_28-12_1633_sem-obra-4fcb92_cap1_20261228.txt",
+   "postagem": "D:\\hipercool-materiais\\animes recap\\shorts\\sem-obra-4fcb92_cap1_20261228",
+   "config": "1",
+   "quando": "28/12 16:33",
+   "nicho": "curiosidades"
   }
  },
  "falhas": {
@@ -12174,7 +12182,7 @@
   "guugou:francisca:r1": 1,
   "naruto:francisca:r1": 1
  },
- "proxima_config": "1",
+ "proxima_config": "2",
  "falhas_em": {
   "thomas_shelby_peaky_blinders:kokoro:r1": "2026-11-02T19:30:51",
   "thomas_shelby_peaky_blinders:francisca:r1": "2026-10-22T05:36:33",
