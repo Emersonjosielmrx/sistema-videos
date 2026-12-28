@@ -1,9 +1,7 @@
-Último vídeo do Claude Code Video: MS Energy (msenergycap) — 27/12 17:08
-Título: Sua própria energia com o sol
-Arquivo original: D:\sistema\1-VIDEO\1-producao\anuncios\claude-code-video\saida\msenergycap\msenergycap_20261227_130047.mp4
-Nota dos verificadores (melhor versão): 7.0
-  rodada 1: 4.5 {'legibilidade': 4.0, 'movimento': 4.0, 'roteiro_marca': 5.0, 'diretor': 5.0}
-  rodada 2: 7.0 {'legibilidade': 10.0, 'movimento': 7.0, 'roteiro_marca': 5.0, 'diretor': 6.0}
-  rodada 3: 5.75 {'legibilidade': 10.0, 'movimento': 5.0, 'roteiro_marca': 4.0, 'diretor': 4.0}
+Último vídeo do Claude Code Video: Advance Solar (advance_novoestrela) — 27/12 22:30
+Título: Energia Solar com a Advance em Castanhal
+Arquivo original: D:\sistema\1-VIDEO\1-producao\anuncios\claude-code-video\saida\advance_novoestrela\advance_novoestrela_20261227_172051.mp4
+Nota dos verificadores (melhor versão): 5.25
+  rodada 1: 5.25 {'legibilidade': 7.0, 'movimento': 4.0, 'roteiro_marca': 6.0, 'diretor': 4.0}
 
 Quer opinar? Escreva em SUA_OPINIAO.txt (abaixo da linha). O próximo vídeo já usa a sua opinião como regra mais forte que a dos verificadores.
