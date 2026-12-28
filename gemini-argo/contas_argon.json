@@ -144,13 +144,13 @@
   {
    "email": "inovaremanhwabr@gmail.com",
    "apelido": "inovaremanhwabr",
-   "bloqueada": false,
-   "ultimo_uso": "2026-12-21T18:25",
-   "erros_seguidos": 2,
+   "bloqueada": true,
+   "ultimo_uso": "2026-12-28T15:14",
+   "erros_seguidos": 3,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 1527,
-    "erros": 435,
+    "erros": 436,
     "seg_total": 54366.2
    },
    "ultimo_erro": "inovaremanhwabr: ressincronização pelo cofre falhou (conta deslogada?)",
@@ -163,12 +163,12 @@
    "email": "inovaremanhwaverseing@gmail.com",
    "apelido": "inovaremanhwaverseing",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-28T09:15",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-28T15:23",
+   "erros_seguidos": 1,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 2020,
-    "erros": 494,
+    "erros": 495,
     "seg_total": 67533.3
    },
    "volta_exata": true,
@@ -205,12 +205,12 @@
    "email": "aulasrevolution@gmail.com",
    "apelido": "aulasrevolution",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-26T08:05",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-12-28T14:45",
+   "erros_seguidos": 2,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 332,
-    "erros": 49,
+    "erros": 50,
     "seg_total": 12067.3
    },
    "ultimo_erro": "aulasrevolution: ressincronização pelo cofre falhou (conta deslogada?)",
@@ -342,19 +342,20 @@
    "email": "e4487017@gmail.com",
    "apelido": "e4487017",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-27T17:10",
+   "ultimo_uso": "2026-12-28T14:04",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 850,
-    "erros": 229,
-    "seg_total": 49058.8
+    "ok": 857,
+    "erros": 232,
+    "seg_total": 50701.2
    },
-   "ultimo_erro": "passou de 580s (a VPS já desistiu)",
+   "ultimo_erro": "resposta vazia",
    "volta_exata": false,
    "voltou_em": "2026-12-01T00:53",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true
+   "confirmar_volta": true,
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "fabricadeautomacoes0@gmail.com",
@@ -438,21 +439,22 @@
    "email": "empressinovare@gmail.com",
    "apelido": "empressinovare",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-28T11:26",
-   "erros_seguidos": 2,
+   "ultimo_uso": "2026-12-28T12:05",
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "volta_exata": false,
    "stats": {
     "ok": 276,
-    "erros": 180,
+    "erros": 181,
     "seg_total": 15622.4
    },
-   "ultimo_erro": "passou de 580s (a VPS já desistiu): corto para não gastar cota",
+   "ultimo_erro": "resposta vazia",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "voltou_em": "2026-12-04T02:55",
    "confirmar_volta": true,
    "espera_min": 28,
-   "sem_cota_ate": "2026-12-28T12:29"
+   "sem_cota_ate": "2026-12-28T12:29",
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "fabiovideoseducativos@gmail.com",

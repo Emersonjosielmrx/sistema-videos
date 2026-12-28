@@ -84,7 +84,7 @@ export const Entrar: React.FC<Filhos & {em?: number; de?: 'baixo' | 'cima' | 'es
   {em = 0, de = 'baixo', distancia = 140, children}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
-  const s = spring({frame: f - em, fps, config: {damping: 14, stiffness: 140}});
+  const s = spring({frame: isFinite(f - em) ? f - em : 0, fps, config: {damping: 14, stiffness: 140}});
   const d = (1 - s) * distancia;
   const t = de === 'baixo' ? `translateY(${d}px)` : de === 'cima' ? `translateY(${-d}px)`
     : de === 'esq' ? `translateX(${-d}px)` : de === 'dir' ? `translateX(${d}px)` : `scale(${0.4 + 0.6 * s})`;

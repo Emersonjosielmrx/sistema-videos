@@ -165,14 +165,12 @@ def ler_fotos(fotos, pergunta, max_fotos=6):
             pass
     if len(cont) == 1:
         return None
-    j = ler(OMNI, {})
-    r = cr.post(j["base_url"].rstrip("/") + "/v1/chat/completions", timeout=180,
-                headers={"Authorization": "Bearer " + j["api_key"]},
-                json={"model": cfg()["modelo_ia"], "temperature": 0.1, "max_tokens": 1200,
-                      "messages": [{"role": "user", "content": cont}]})
-    txt = r.json()["choices"][0]["message"]["content"]
-    m = re.search(r"\{.*\}", txt, re.S)
-    return json.loads(m.group(0)) if m else None
+    for modelo in cfg().get("modelos_foto") or [cfg()["modelo_ia"]]:
+        try:
+            return pedir_ia(modelo, cont, 1200, 180)
+        except Exception:
+            pass
+    return None
 
 
 FOTOS_PROMPT = """Fotos de um anúncio da OLX de: {termo}. A compradora quer saber: {duvidas}
@@ -209,7 +207,7 @@ def baixar_anuncios(url):
     return saida
 
 
-def detalhe(url):
+def detalhe(url, cep=None):
     """Abre o anúncio: descrição completa, características e dados de entrega."""
     t = _get(url)
     m = re.search(r'<script id="initial-data"[^>]*data-json="([^"]*)"', t)
@@ -227,15 +225,15 @@ def detalhe(url):
          "fotos": [i.get("original") for i in ad.get("images") or [] if i.get("original")]}
     if d["entrega"]:
         d["frete"] = frete(ad["listId"], ad.get("searchCategoryLevelZero"), ad.get("searchCategoryLevelOne"),
-                           ad.get("searchCategoryLevelTwo"), dl.get("weight") or 1)
+                           ad.get("searchCategoryLevelTwo"), dl.get("weight") or 1, cep)
     return d
 
 
-def frete(list_id, cat0, cat1, cat2, peso):
+def frete(list_id, cat0, cat1, cat2, peso, cep=None):
     """Frete REAL até o CEP da dona (API da própria OLX, a mesma do 'Calcule o frete' do anúncio).
     A dona (04/11): todo anúncio tem frete — até o 'frete grátis' sai pago no Norte; comparar sempre pelo TOTAL.
     Devolve o mais barato entre as opções de envio (ignora 'Retirar'), ou None se a OLX não cotou."""
-    cep = cfg().get("cep", "68625016")
+    cep = cep or cfg().get("cep", "68625016")  # busca pode ter CEP próprio (campo "cep")
     try:
         r = cr.post("https://apigw.olx.com.br/delivery/quote", impersonate="chrome", timeout=30,
                     headers={"Origin": "https://www.olx.com.br", "Referer": "https://www.olx.com.br/"},
@@ -306,23 +304,38 @@ de peças/não funciona/no estado. "funciona" só se o anúncio diz ou deixa cla
 nas características = defeito. Sem informação suficiente = "incerto"."""
 
 
+FORA_DO_AR = {}  # modelo -> hora em que pode tentar de novo
+
+
+def pedir_ia(modelo, conteudo, max_tokens, timeout=120):
+    """Um pedido a um modelo. Modelo que não responde descansa 15 min, para não travar cada anúncio."""
+    if time.time() < FORA_DO_AR.get(modelo, 0):
+        raise RuntimeError("descansando depois de falha")
+    j = ler(OMNI, {})
+    try:
+        r = cr.post(j["base_url"].rstrip("/") + "/v1/chat/completions", timeout=timeout,
+                    headers={"Authorization": "Bearer " + j["api_key"]},
+                    json={"model": modelo, "temperature": 0.1, "max_tokens": max_tokens,
+                          "messages": [{"role": "user", "content": conteudo}]})
+        d = r.json()
+        if not d.get("choices"):
+            raise RuntimeError(f"HTTP {r.status_code} {str((d.get('error') or {}).get('message'))[:90]}")
+    except Exception as e:
+        FORA_DO_AR[modelo] = time.time() + 900
+        log(f"ia {modelo} fora por 15 min: {str(e)[:130]}")
+        raise
+    return json.loads(re.search(r"\{.*\}", d["choices"][0]["message"]["content"], re.S).group(0))
+
+
 def ia(prompt, max_tokens=800):
     """Texto -> JSON. Ordem pedida pela dona (04/11): Sonnet 5.5 web (rende melhor) -> Argon (reserva; cota pequena)
     -> Gemini Flash (nunca deixa parar). Imagem NÃO passa aqui: ler_fotos usa o Gemini, que enxerga."""
-    j = ler(OMNI, {})
     erro = None
     for modelo in cfg().get("modelos_texto", ["sonnet-fila", "gemini/gemini-4-argon", "gemini-fila"]):
         try:
-            r = cr.post(j["base_url"].rstrip("/") + "/v1/chat/completions", timeout=120,
-                        headers={"Authorization": "Bearer " + j["api_key"]},
-                        json={"model": modelo, "temperature": 0.1, "max_tokens": max_tokens,
-                              "messages": [{"role": "user", "content": prompt}]})
-            txt = r.json()["choices"][0]["message"]["content"]
-            m = re.search(r"\{.*\}", txt, re.S)
-            return json.loads(m.group(0))
+            return pedir_ia(modelo, prompt, max_tokens)
         except Exception as e:
             erro = e
-            log(f"ia {modelo} falhou: {str(e)[:120]}")
     raise RuntimeError(f"todas as IAs falharam: {erro}")
 
 
@@ -348,7 +361,7 @@ def triagem(ads, b):
             return {str(x) for x in r.get("manter", [])}
         except Exception as e:
             log(f"triagem falhou ({tentativa + 1}/2): {e}")
-    return {str(a["listId"]) for a in ads}
+    raise RuntimeError("IA fora do ar; nada foi marcado como visto, tento na próxima volta")
 
 
 def julgar(a, b, det):
@@ -357,6 +370,8 @@ def julgar(a, b, det):
                       req="\n".join(f"- {r}" for r in regras(b)) or "- (nenhuma)",
                       titulo=a.get("subject"), preco=a.get("priceValue"), props=props,
                       desc=det["descricao"][:3500])
+    if b.get("json_extra"):
+        p += "\nInclua também no JSON: " + b["json_extra"]
     for tentativa in range(3):
         try:
             v = ia(p)
@@ -373,8 +388,20 @@ def regras(b):
     return [r] if isinstance(r, str) else list(r)
 
 
+def teto(b, v):
+    """Teto do TOTAL. Com "bonus" na busca (28/12): base + valor por controle extra (além do 1º) + valor por HD de 1 TB ou mais."""
+    n = b.get("bonus")
+    if not n:
+        return int(b["max"])
+    num = lambda k: v[k] if isinstance(v.get(k), (int, float)) else 0
+    extras = max(0, int(num("controles")) - 1)
+    return min(int(b["max"]), n["base"] + extras * n["controle"] + (n["hd"] if num("hd_gb") >= 900 else 0))
+
+
 def aprovado(v, b):
     if not v or not v.get("e_o_produto"):
+        return False
+    if v["estado"] != "funciona" and b.get("so_funcionando"):
         return False
     if v["estado"] == "incerto" and not cfg()["avisar_incerto"]:
         return False
@@ -387,11 +414,11 @@ def aprovado(v, b):
 def texto_anuncio(a, b, det, v):
     icone = {"funciona": "✅", "incerto": "⚠️ INCERTO", "defeito": "🛠 DEFEITO"}.get(v["estado"], "")
     antigo = f" <s>{html.escape(a['oldPrice'])}</s>" if a.get("oldPrice") else ""
-    linhas = [f"🔔 <b>{html.escape(b['nome'])}</b> (teto R$ {b['max']})",
+    linhas = [f"🔔 <b>{html.escape(b['nome'])}</b> (teto deste: R$ {teto(b, v)})",
               f"<b>{html.escape(a.get('subject', ''))}</b>",
               (f"💰 <b>{html.escape(a.get('priceValue') or '')}</b>{antigo} + frete "
                + (f"R$ {v['frete']:.2f}".replace(".", ",") if isinstance(v.get("frete"), (int, float)) else "~R$ 50 (estimado)")
-               + f" = <b>R$ {v.get('total', 0):.0f}</b> até Paragominas · 📍 {html.escape(a.get('location') or '')}"),
+               + f" = <b>R$ {v.get('total', 0):.0f}</b> até o CEP {b.get('cep') or cfg().get('cep')} · 📍 {html.escape(a.get('location') or '')}"),
               f"{icone} {html.escape(v.get('resumo') or '')}"]
     if v.get("itens"):
         linhas.append(f"📦 {html.escape(v['itens'])}")
@@ -403,7 +430,7 @@ def texto_anuncio(a, b, det, v):
         linhas.append("❔ anúncio não diz se atende os requisitos — pergunte ao vendedor")
     if v.get("alerta"):
         linhas.append(f"⚠️ {html.escape(v['alerta'])}")
-    linhas.append(f'<a href="{a.get("url")}">Abrir na OLX</a>')
+    linhas.append(f"🔗 {a.get('site', 'OLX')}: {html.escape(a.get('url') or '')}")
     return "\n".join(linhas)
 
 
@@ -417,7 +444,7 @@ def rodar_busca(b, vistos, avisar=True, mostrar=False):
     def abrir_e_julgar(a):
         try:
             time.sleep(cfg()["pausa_entre_anuncios_s"])
-            det = detalhe(a["url"])
+            det = detalhe(a["url"], b.get("cep"))
         except Exception as e:
             log(f"[{b['nome']}] não abriu {a['url']}: {e}")
             return a, None, None
@@ -474,15 +501,15 @@ def rodar_busca(b, vistos, avisar=True, mostrar=False):
             if v["estado"] == "sem entrega":
                 ja[lid] = {"preco": p, "v": "sem entrega"}
                 continue
-            ok = aprovado(v, b)
+            ok = ok_sem_frete = aprovado(v, b)
             pr_item = v.get("preco_real") if isinstance(v.get("preco_real"), (int, float)) else p
             v["frete"] = det.get("frete")
             v["total"] = total(pr_item, det)
-            if ok and v["total"] > int(b["max"]) * (1 + cfg().get("folga_frete", 0.0)):
+            if ok and v["total"] > teto(b, v) * (1 + cfg().get("folga_frete", 0.0)):
                 ok = False  # dona 04/11: o teto vale pelo TOTAL com frete até Paragominas
-                v["motivo"] = f"com frete passa do teto (R$ {v['total']:.0f})"
+                v["motivo"] = f"com frete dá R$ {v['total']:.0f}, teto deste R$ {teto(b, v)}"
             ja[lid] = {"preco": p, "v": v["estado"], "produto": v.get("e_o_produto"), "ok": ok,
-                       "ok_menos_preco": ok, "tit": (a.get("subject") or "")[:60]}
+                       "ok_menos_preco": ok_sem_frete, "tit": (a.get("subject") or "")[:60]}
             if mostrar:
                 print(f"  {'AVISA' if ok else 'pula '} {a.get('priceValue'):>9} {v['estado']:9} "
                       f"prod={v.get('e_o_produto')} req={v.get('atende_requisitos')}  {a.get('subject')}\n"
@@ -497,7 +524,7 @@ def rodar_busca(b, vistos, avisar=True, mostrar=False):
                 if mid:
                     registrar_aviso(mid, b, a, v)
                 avisados += 1
-                if not (antigo and antigo.get("ok")):
+                if b.get("chat", True) and not (antigo and antigo.get("ok")):  # "chat": false = só avisa
                     try:
                         import olx_chat
                         olx_chat.enfileirar(b, a, v)
@@ -834,6 +861,11 @@ def principal():
                 olx_chat.ciclo()
             except Exception as e:
                 log(f"chat: {e}")
+            try:
+                import ml_buscas
+                ml_buscas.ciclo()
+            except Exception as e:
+                log(f"ml: {e}")
             time.sleep(int(cfg().get("chat_ciclo_min", 10)) * 60)
     threading.Thread(target=laco_chat, daemon=True).start()
     erros_seguidos = 0
@@ -843,7 +875,7 @@ def principal():
             n = len([b for b in ler(BUSCAS, []) if b.get("ativa", True)])
             erros_seguidos = erros_seguidos + 1 if (n and falhas == n) else 0
             if erros_seguidos == 3:
-                mandar("⚠️ OLX falhou em todas as buscas 3 vezes seguidas. Veja estado\\olx.log")
+                mandar("⚠️ As buscas falharam 3 vezes seguidas (OLX ou IA fora do ar). Veja estado\\olx.log")
         except Exception:
             log(traceback.format_exc())
         time.sleep(cfg()["intervalo_min"] * 60)

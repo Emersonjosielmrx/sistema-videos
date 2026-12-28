@@ -1,13 +1,14 @@
 import {AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame, useVideoConfig, spring} from 'remotion';
 
-export const FotoViva: React.FC<{ src: string; dur: number; panX?: number; panY?: number; }>
- = ({src, dur, panX = 0, panY = 0}) => {
+export const FotoViva: React.FC<{ src: string; dur: number; panX?: number; panY?: number; de?: number; ate?: number; }>
+ = ({src, dur, panX = 0, panY = 0, de = 1, ate = 1}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const durationInFrames = Math.ceil(dur * fps);
 
   const panXValue = interpolate(frame, [0, durationInFrames], [0, panX]);
   const panYValue = interpolate(frame, [0, durationInFrames], [0, panY]);
+  const scale = interpolate(frame, [0, durationInFrames], [de, ate]);
 
   return (
     <Img
@@ -17,7 +18,7 @@ export const FotoViva: React.FC<{ src: string; dur: number; panX?: number; panY?
         width: '100%',
         height: '100%',
         objectFit: 'cover',
-        transform: `translate(${panXValue}px, ${panYValue}px)`,
+        transform: `translate(${panXValue}px, ${panYValue}px) scale(${scale})`,
       }}
     />
   );

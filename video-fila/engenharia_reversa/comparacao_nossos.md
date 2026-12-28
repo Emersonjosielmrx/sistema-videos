@@ -1,4 +1,4 @@
-# Os nossos Shorts medidos — 28/12 11:29
+# Os nossos Shorts medidos — 28/12 15:29
 
 Gerado por `medir_nossos.py` (sem IA). Medidos 1043: elegíveis 377, não elegíveis 599, sem dado 67. Elegível = o feed deu o lote de teste (Fable ER_01).
 
@@ -36,31 +36,31 @@ Gerado por `medir_nossos.py` (sem IA). Medidos 1043: elegíveis 377, não elegí
 
 ### Geral
 
-| medida | 2º lote (n 157) | 1º lote (n 220) |
+| medida | 2º lote (n 158) | 1º lote (n 219) |
 |---|---|---|
-| dur | 25.90 | 43.36 |
-| cortes_s | 0.53 | 0.61 |
+| dur | 25.90 | 43.43 |
+| cortes_s | 0.54 | 0.61 |
 | cortes_2s | 1.00 | 1.00 |
-| primeiro_corte | 0.74 | 1.27 |
-| maior_plano_s | 6.00 | 5.12 |
+| primeiro_corte | 0.79 | 1.32 |
+| maior_plano_s | 5.94 | 5.13 |
 | vol_2s | -16.60 | -16.50 |
 | vol_dif | 0.40 | 0.40 |
 | silencio_ini_s | 0.00 | 0.00 |
-| pct_media | 84.94 | 45.33 |
+| pct_media | 84.66 | 45.30 |
 
 ### 2º lote (A) x 1º lote (B) — no MESMO canal (19 canais)
 
 | medida | mediana da diferença (A − B) | canais A maior / A menor |
 |---|---|---|
 | dur | -12.20 | 2 / 17 |
-| cortes_s | +0.01 | 10 / 9 |
+| cortes_s | -0.09 | 9 / 10 |
 | cortes_2s | +0.00 | 8 / 6 |
 | primeiro_corte | -0.47 | 6 / 11 |
-| maior_plano_s | +0.29 | 12 / 7 |
+| maior_plano_s | +0.20 | 12 / 7 |
 | vol_2s | -0.10 | 7 / 10 |
 | vol_dif | -0.10 | 6 / 11 |
 | silencio_ini_s | +0.00 | 0 / 1 |
-| pct_media | +33.65 | 19 / 0 |
+| pct_media | +35.42 | 19 / 0 |
 
 ## 3. Duração
 
