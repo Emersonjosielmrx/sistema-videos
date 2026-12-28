@@ -1,0 +1,469 @@
+{
+ "marca": "Inovare CRM",
+ "produto": "CRM Chatwoot IA",
+ "publico": "",
+ "fatos": [
+  "CRM personalizado a partir do Chatwoot, integracao CRM e helpdesk/tickets",
+  "CRM personalizado com IA",
+  "Um CRM feito para o seu negócio a partir do Chatwoot, com atendimento, tickets e histórico de cada cliente em um só lugar."
+ ],
+ "cliente_real": false,
+ "cores": {
+  "marca": "#0284C7",
+  "apoio": "#0F172A",
+  "fundo_escuro": "#0F172A",
+  "destaque": "#0284C7",
+  "texto_sobre_marca": "#FFFFFF"
+ },
+ "arroba": "@inovarecrm",
+ "convite": "Chame no direct",
+ "convite_voz": "Chame a gente no direct.",
+ "titulo": "Como direcionar chamados no atendimento com inteligência artificial",
+ "gancho_tela": "Direcionar atendimento com IA",
+ "duracao_s": 33.52,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 5.05,
+   "tipo": "pergunta",
+   "fala": "Como a inteligência artificial ajuda a direcionar os chamados?",
+   "rotulo": null,
+   "conversa": null,
+   "foto": "img_0.jpg"
+  },
+  {
+   "n": 1,
+   "ini": 4.7,
+   "fim": 12.8,
+   "tipo": "dono",
+   "fala": "Eu perdia muito tempo classificando chamados manuais enquanto o cliente esperava uma resposta urgente na fila.",
+   "rotulo": "O problema",
+   "conversa": null,
+   "video": "dono_1.mp4"
+  },
+  {
+   "n": 2,
+   "ini": 12.45,
+   "fim": 22.18,
+   "tipo": "conversa",
+   "fala": "O CRM Chatwoot IA analisa a mensagem inicial e abre o ticket direcionando para o setor certo automaticamente.",
+   "rotulo": "Como funciona",
+   "conversa": [
+    {
+     "de": "cliente",
+     "texto": "Preciso de suporte técnico."
+    },
+    {
+     "de": "empresa",
+     "texto": "Ticket aberto para o suporte."
+    },
+    {
+     "de": "empresa",
+     "texto": "Especialista chamando."
+    }
+   ],
+   "foto": "img_2.jpg"
+  },
+  {
+   "n": 3,
+   "ini": 21.83,
+   "fim": 29.93,
+   "tipo": "dono",
+   "fala": "Hoje a triagem é imediata e cada chamado chega direto para o atendente capacitado resolver.",
+   "rotulo": "O resultado",
+   "conversa": null,
+   "video": "dono_3.mp4"
+  },
+  {
+   "n": 4,
+   "ini": 29.58,
+   "fim": 33.52,
+   "tipo": "cartao",
+   "fala": "Chame a gente no direct.",
+   "rotulo": null,
+   "conversa": null,
+   "foto": "img_4.jpg"
+  }
+ ],
+ "palavras": [
+  {
+   "p": "Como",
+   "ini": 0.318,
+   "fim": 0.534,
+   "cena": 0
+  },
+  {
+   "p": "a",
+   "ini": 0.546,
+   "fim": 0.582,
+   "cena": 0
+  },
+  {
+   "p": "inteligência",
+   "ini": 0.594,
+   "fim": 1.208,
+   "cena": 0
+  },
+  {
+   "p": "artificial",
+   "ini": 1.22,
+   "fim": 1.833,
+   "cena": 0
+  },
+  {
+   "p": "ajuda",
+   "ini": 1.845,
+   "fim": 2.241,
+   "cena": 0
+  },
+  {
+   "p": "a",
+   "ini": 2.253,
+   "fim": 2.301,
+   "cena": 0
+  },
+  {
+   "p": "direcionar",
+   "ini": 2.313,
+   "fim": 2.854,
+   "cena": 0
+  },
+  {
+   "p": "os",
+   "ini": 2.866,
+   "fim": 2.938,
+   "cena": 0
+  },
+  {
+   "p": "chamados",
+   "ini": 2.95,
+   "fim": 3.587,
+   "cena": 0
+  },
+  {
+   "p": "Eu",
+   "ini": 4.7,
+   "fim": 5.06,
+   "cena": 1
+  },
+  {
+   "p": "perdia",
+   "ini": 5.06,
+   "fim": 5.56,
+   "cena": 1
+  },
+  {
+   "p": "muito",
+   "ini": 5.56,
+   "fim": 6.12,
+   "cena": 1
+  },
+  {
+   "p": "tempo",
+   "ini": 6.12,
+   "fim": 6.46,
+   "cena": 1
+  },
+  {
+   "p": "classificando",
+   "ini": 6.46,
+   "fim": 7.24,
+   "cena": 1
+  },
+  {
+   "p": "chamados",
+   "ini": 7.24,
+   "fim": 7.76,
+   "cena": 1
+  },
+  {
+   "p": "manuais",
+   "ini": 7.76,
+   "fim": 8.44,
+   "cena": 1
+  },
+  {
+   "p": "enquanto",
+   "ini": 8.82,
+   "fim": 9.04,
+   "cena": 1
+  },
+  {
+   "p": "o",
+   "ini": 9.04,
+   "fim": 9.12,
+   "cena": 1
+  },
+  {
+   "p": "cliente",
+   "ini": 9.12,
+   "fim": 9.72,
+   "cena": 1
+  },
+  {
+   "p": "esperava",
+   "ini": 9.72,
+   "fim": 10.06,
+   "cena": 1
+  },
+  {
+   "p": "uma",
+   "ini": 10.06,
+   "fim": 10.3,
+   "cena": 1
+  },
+  {
+   "p": "resposta",
+   "ini": 10.3,
+   "fim": 10.8,
+   "cena": 1
+  },
+  {
+   "p": "urgente",
+   "ini": 10.8,
+   "fim": 11.64,
+   "cena": 1
+  },
+  {
+   "p": "na",
+   "ini": 11.64,
+   "fim": 11.92,
+   "cena": 1
+  },
+  {
+   "p": "fila.",
+   "ini": 11.92,
+   "fim": 12.22,
+   "cena": 1
+  },
+  {
+   "p": "O",
+   "ini": 12.943,
+   "fim": 13.051,
+   "cena": 2
+  },
+  {
+   "p": "CRM",
+   "ini": 13.063,
+   "fim": 13.7,
+   "cena": 2
+  },
+  {
+   "p": "Chatwoot",
+   "ini": 13.712,
+   "fim": 14.253,
+   "cena": 2
+  },
+  {
+   "p": "IA",
+   "ini": 14.265,
+   "fim": 15.527,
+   "cena": 2
+  },
+  {
+   "p": "analisa",
+   "ini": 15.551,
+   "fim": 16.068,
+   "cena": 2
+  },
+  {
+   "p": "a",
+   "ini": 16.08,
+   "fim": 16.104,
+   "cena": 2
+  },
+  {
+   "p": "mensagem",
+   "ini": 16.116,
+   "fim": 16.633,
+   "cena": 2
+  },
+  {
+   "p": "inicial",
+   "ini": 16.645,
+   "fim": 17.222,
+   "cena": 2
+  },
+  {
+   "p": "e",
+   "ini": 17.282,
+   "fim": 17.39,
+   "cena": 2
+  },
+  {
+   "p": "abre",
+   "ini": 17.402,
+   "fim": 17.643,
+   "cena": 2
+  },
+  {
+   "p": "o",
+   "ini": 17.655,
+   "fim": 17.691,
+   "cena": 2
+  },
+  {
+   "p": "ticket",
+   "ini": 17.703,
+   "fim": 18.099,
+   "cena": 2
+  },
+  {
+   "p": "direcionando",
+   "ini": 18.111,
+   "fim": 18.808,
+   "cena": 2
+  },
+  {
+   "p": "para",
+   "ini": 18.821,
+   "fim": 18.977,
+   "cena": 2
+  },
+  {
+   "p": "o",
+   "ini": 18.989,
+   "fim": 19.013,
+   "cena": 2
+  },
+  {
+   "p": "setor",
+   "ini": 19.025,
+   "fim": 19.433,
+   "cena": 2
+  },
+  {
+   "p": "certo",
+   "ini": 19.446,
+   "fim": 19.83,
+   "cena": 2
+  },
+  {
+   "p": "automaticamente",
+   "ini": 19.842,
+   "fim": 20.876,
+   "cena": 2
+  },
+  {
+   "p": "Hoje",
+   "ini": 21.83,
+   "fim": 22.25,
+   "cena": 3
+  },
+  {
+   "p": "a",
+   "ini": 22.47,
+   "fim": 22.63,
+   "cena": 3
+  },
+  {
+   "p": "triagem",
+   "ini": 22.63,
+   "fim": 23.07,
+   "cena": 3
+  },
+  {
+   "p": "é",
+   "ini": 23.07,
+   "fim": 23.41,
+   "cena": 3
+  },
+  {
+   "p": "imediata",
+   "ini": 23.41,
+   "fim": 24.13,
+   "cena": 3
+  },
+  {
+   "p": "e",
+   "ini": 24.13,
+   "fim": 24.55,
+   "cena": 3
+  },
+  {
+   "p": "cada",
+   "ini": 24.55,
+   "fim": 24.85,
+   "cena": 3
+  },
+  {
+   "p": "chamado",
+   "ini": 24.85,
+   "fim": 25.29,
+   "cena": 3
+  },
+  {
+   "p": "chega",
+   "ini": 25.29,
+   "fim": 25.67,
+   "cena": 3
+  },
+  {
+   "p": "direto",
+   "ini": 25.67,
+   "fim": 26.35,
+   "cena": 3
+  },
+  {
+   "p": "para",
+   "ini": 26.35,
+   "fim": 26.49,
+   "cena": 3
+  },
+  {
+   "p": "o",
+   "ini": 26.49,
+   "fim": 26.63,
+   "cena": 3
+  },
+  {
+   "p": "atendente",
+   "ini": 26.63,
+   "fim": 27.35,
+   "cena": 3
+  },
+  {
+   "p": "capacitado",
+   "ini": 27.35,
+   "fim": 28.31,
+   "cena": 3
+  },
+  {
+   "p": "resolver.",
+   "ini": 28.31,
+   "fim": 28.85,
+   "cena": 3
+  },
+  {
+   "p": "Chame",
+   "ini": 30.073,
+   "fim": 30.422,
+   "cena": 4
+  },
+  {
+   "p": "a",
+   "ini": 30.434,
+   "fim": 30.494,
+   "cena": 4
+  },
+  {
+   "p": "gente",
+   "ini": 30.506,
+   "fim": 30.83,
+   "cena": 4
+  },
+  {
+   "p": "no",
+   "ini": 30.842,
+   "fim": 30.938,
+   "cena": 4
+  },
+  {
+   "p": "direct",
+   "ini": 30.951,
+   "fim": 31.564,
+   "cena": 4
+  }
+ ]
+}

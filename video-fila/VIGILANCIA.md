@@ -1,29 +1,26 @@
-# Vigilância 24 h — 2026-12-28T03:51:00
+# Vigilância 24 h — 2026-12-28T07:50:55
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (26)
+## Alarmes desta volta (23)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel terminou com erro 267014
 - tarefa GloboSolar_Reel terminou com erro 267014
 - tarefa GloboSolar_Carrossel terminou com erro 267014
-- facebook: mesmo erro 11x em 6 h
-- facebook: mesmo erro 9x em 6 h
-- facebook: mesmo erro 6x em 6 h
-- Carrossel Advance Solar: sem sucesso há 570 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 485 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 568 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 443 h (limite 30 h)
+- Carrossel Advance Solar: sem sucesso há 574 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 489 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 572 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 447 h (limite 30 h)
 - Longos no YouTube: sem sucesso há 9999 h (limite 36 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - celulares: 5 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: AdvanceSolar_Carrossel (0x41306, 27 22:00)
-- [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 27 06:10)
-- [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 27 06:20)
+- [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 28 06:10)
+- [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 28 06:20)
 - [ronda] TAREFAS COM ERRO: GloboSolar_Carrossel (0x41306, 27 23:20)
 - [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 27 21:20)
-- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 319 h (limite 30 h)
+- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 323 h (limite 30 h)
 - [ronda] PRODUCAO DE VIDEO: !! ronda_geral.ps1 falhou (rc=124, passou de 5 min)
 - [ronda] hp: !! servicos falhos: systemd-coredump@4-1306338-0.service systemd-coredump@6-1681366-0.service systemd-coredump@8-1885124-0.service
 - [ronda] sti: [sti] !! FORA

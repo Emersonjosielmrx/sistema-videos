@@ -4,22 +4,19 @@
    "email": "emersonjosiel2029@gmail.com",
    "apelido": "emersonjosiel2029",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-27T11:48",
+   "ultimo_uso": "2026-12-28T07:16",
    "erros_seguidos": 0,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 5348,
+    "ok": 5352,
     "erros": 609,
-    "seg_total": 177964.1
+    "seg_total": 179414.3
    },
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "voltou_em": "2026-12-12T19:26",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true,
-   "espera_min": 14,
-   "sem_cota_ate": "2026-12-27T12:02",
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "confirmar_volta": true
   },
   {
    "email": "emersonjosiel2030@gmail.com",
@@ -285,13 +282,13 @@
    "email": "murilodoctor192@gmail.com",
    "apelido": "murilodoctor192",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-25T16:49",
-   "erros_seguidos": 2,
+   "ultimo_uso": "2026-12-28T05:05",
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "volta_exata": false,
    "stats": {
     "ok": 17,
-    "erros": 63,
+    "erros": 64,
     "seg_total": 508.1
    },
    "ultimo_erro": "murilodoctor192: ressincronização pelo cofre falhou (conta deslogada?)",
@@ -325,13 +322,13 @@
    "email": "mentoriaiapro@gmail.com",
    "apelido": "mentoriaiapro",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-26T22:33",
+   "ultimo_uso": "2026-12-28T06:33",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 787,
-    "erros": 289,
-    "seg_total": 43695.5
+    "ok": 801,
+    "erros": 291,
+    "seg_total": 47563.7
    },
    "volta_exata": false,
    "voltou_em": "2026-12-01T15:08",
@@ -422,12 +419,12 @@
    "email": "emersongencshin@gmail.com",
    "apelido": "emersongencshin",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-25T15:55",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-12-28T04:15",
+   "erros_seguidos": 2,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 345,
-    "erros": 168,
+    "erros": 169,
     "seg_total": 22532.4
    },
    "ultimo_erro": "emersongencshin: ressincronização pelo cofre falhou (conta deslogada?)",

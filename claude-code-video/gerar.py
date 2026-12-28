@@ -1277,7 +1277,8 @@ def etapa_lapidar(t, k):
     while True:
         n = len(rodadas) + 1
         pasta = base / f"r{n}"
-        itens = _quadros_lapidar(t, pasta)
+        br = json.loads((_pub(t) / "briefing.json").read_text("utf-8"))
+        itens, pcts = quadros_e_movimento(t.pasta / "video.mp4", pasta, br["cenas"])
         juri = VERIFICADORES_ENTRETENIMENTO if t.entretenimento else VERIFICADORES
         with ThreadPoolExecutor(len(juri)) as ex:
             vs = [v for v in ex.map(lambda f: _verificar(t, k, pasta, itens, f, juri[f], modelo), juri) if v]
@@ -1290,7 +1291,9 @@ def etapa_lapidar(t, k):
             from produto import editor as editor_produto
             texto_ruim = editor_produto.problemas_texto(src, k)
         graves = [p for v in vs for p in v["problemas"] if p.get("gravidade") == "grave"] + [
-            {"gravidade": "grave", "problema": f"texto na tela fora dos fatos: {x}"} for x in texto_ruim]
+            {"gravidade": "grave", "problema": f"texto na tela fora dos fatos: {x}"} for x in texto_ruim] + [
+            {"gravidade": "grave", "problema": f"cena parada (movimento medido abaixo de {MOV_MIN}%): {x}"}
+            for x in [f"cena {c['n']} tem apenas {pct}% de movimento" for c, pct in zip(br["cenas"], pcts) if pct < MOV_MIN]]
         rodadas.append({"rodada": n, "nota": nota, "graves": len(graves), "trava_texto": texto_ruim,
                         "notas": {v["foco"]: v["nota"] for v in vs}, "verificadores": vs})
         t.salvar()
@@ -1310,8 +1313,13 @@ def etapa_lapidar(t, k):
         ordem = {"grave": 0, "media": 1, "leve": 2}
         probs = sorted(((p, v["foco"]) for v in vs for p in v["problemas"]),
                        key=lambda x: ordem.get(x[0].get("gravidade"), 1))
+        movimento_ruim = [
+            f"cena {c['n']} tem apenas {pct}% de movimento"
+            for c, pct in zip(br["cenas"], pcts) if pct < MOV_MIN
+        ]
         lista = "\n".join([f"- [grave] (trava de texto) {x} -> troque por texto SEM número/prazo/porcentagem/preço "
                            f"inventado (só o que está nos fatos)" for x in texto_ruim] +
+                          [f"- [grave] (movimento mínimo) {x} -> ponha movimento visível que atinja pelo menos {MOV_MIN}% de mudança." for x in movimento_ruim] +
                           [f"- [{p.get('gravidade')}] ({foco}) {p.get('quadro')} cena {p.get('cena')}: "
                            f"{p.get('problema')} -> {p.get('como_corrigir')}" for p, foco in probs])
         elogios = "\n".join(f"- {e}" for v in vs for e in v["elogios"])

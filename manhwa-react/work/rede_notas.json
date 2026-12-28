@@ -12693,5 +12693,76 @@
    "cenareact": 2.0,
    "inovaremanhwabr": 1.0
   }
+ },
+ "veo:fatos_bizarros_20261228_032536": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fatochocante": 10.0,
+   "fiodameada": 7.0,
+   "historiasemframes": 3.0,
+   "cenareact": 2.0,
+   "animenoturno": 0.0,
+   "inovaremanhwabr": 0.0
+  }
+ },
+ "veo:recordes_mundia_20261228_041657": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fatochocante": 9.0,
+   "fiodameada": 5.0,
+   "cenareact": 4.0,
+   "historiasemframes": 3.0,
+   "animenoturno": 2.0,
+   "inovaremanhwabr": 2.0
+  }
+ },
+ "veo:dicas_fitness_20261228_060957": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fatochocante": 2.0,
+   "fiodameada": 1.0,
+   "historiasemframes": 1.0
+  }
+ },
+ "veo:alucinaai_20261228_054759": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fatochocante": 5.0,
+   "fiodameada": 3.0,
+   "cenareact": 2.0
+  }
+ },
+ "veo:recordes_mundia_20261228_052820": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fatochocante": 7.0,
+   "fiodameada": 4.0,
+   "cenareact": 3.0,
+   "animenoturno": 2.0,
+   "historiasemframes": 2.0,
+   "codigobilhao3d": 2.0
+  }
+ },
+ "veo:noticias_de_ia_20261228_065806": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "empresariointeligenteia": 8.0,
+   "assistiainvestimentos": 6.0,
+   "vendasqueescalam": 6.0,
+   "clinicalucrativaia": 5.0,
+   "leielucro": 5.0,
+   "fatochocante": 4.0
+  }
+ },
+ "veo:noticias_de_ia_20261228_064137": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "empresariointeligenteia": 9.0,
+   "assistiainvestimentos": 6.0,
+   "vendasqueescalam": 6.0,
+   "clinicalucrativaia": 5.0,
+   "leielucro": 5.0,
+   "fatochocante": 4.0
+  }
  }
 }
