@@ -216,7 +216,7 @@ function Cena3D(raiz, opc = {}) {
     const cor = S.conta.cor || '#14B8A6';
     // chão, calçada e rua
     const chao = (c, x, y, z, w, d, o = {}) => peca(predio, 'cubo', c, [x, y, z], [w, .1, d], { semSombra: true, recebe: true, ...o });
-    chao('#A7D98B', 0, -.16, 0, 240, 240); chao('#E9E2D4', 0, -.05, 0, larg + .5, CZ * 2 + LZ * 2 + .5); chao('#F5EFE3', 0, -.03, 0, larg, CZ * 2);
+    chao('#8CC474', 0, -.16, 0, 240, 240); chao('#E9E2D4', 0, -.05, 0, larg + .5, CZ * 2 + LZ * 2 + .5); chao('#F5EFE3', 0, -.03, 0, larg, CZ * 2);
     chao('#D6D3CC', -4, -.08, RUA + .95, larg + 36, 1.9); chao('#565C66', -4, -.1, VIA, 240, 4.2); for (let x = -90; x < 90; x += 4) chao('#F8FAFC', x, -.085, VIA, 1.7, .14);
     fundo.forEach((e, i) => sala(e, x0 + i * LX, -1)); frente.forEach((e, i) => sala(e, x0 + i * LX, 1));
     // letreiro da loja no fundo
@@ -493,7 +493,7 @@ function Cena3D(raiz, opc = {}) {
   }
   requestAnimationFrame(laco);
 
-  function pintaCeu(n) { if (n === noite) return; noite = n; cena.background = new THREE.Color(n ? '#131a2e' : '#CDEBFA'); cena.fog = new THREE.Fog(n ? '#131a2e' : '#CDEBFA', 70, 150); hemi.intensity = n ? .42 : .72; hemi.color.set(n ? '#9db4ff' : '#ffffff'); sol.intensity = n ? .5 : .95; sol.color.set(n ? '#b8c8ff' : '#fff4df'); caixa.classList.toggle('noite', n); }
+  function pintaCeu(n) { if (n === noite) return; noite = n; cena.background = new THREE.Color(n ? '#131a2e' : '#CDEBFA'); cena.fog = new THREE.Fog(n ? '#131a2e' : '#CDEBFA', 70, 150); hemi.intensity = n ? .42 : .6; hemi.color.set(n ? '#9db4ff' : '#ffffff'); sol.intensity = n ? .5 : .78; sol.color.set(n ? '#b8c8ff' : '#fff4df'); caixa.classList.toggle('noite', n); }
   function atualiza(s) {
     const inicio = !S; S = s; pintaCeu(s.conta && s.conta.tema === 'noite'); if (!s.estacoes.length) return;
     s.conta = s.conta || { nome: '' }; const mudouPredio = monta(s.estacoes);

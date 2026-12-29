@@ -1,12 +1,12 @@
-# Teste gradual de formatos e vozes — 29/12 14:35
+# Teste gradual de formatos e vozes — 29/12 17:35
 
 Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: recapd `bin\anime_testes.py`, config `config\testes_voz.json` (ligado=True, 15% dos Shorts com clone + 15% pros promovidos).
 
-**Controle (solo):** 1558.5 de 3227 Shorts medidos passaram da mediana do canal (taxa 0.48). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
+**Controle (solo):** 1558.5 de 3230 Shorts medidos passaram da mediana do canal (taxa 0.48). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
 
 | Item | Estado | Produzidos | Refeitos solo | Segurados | Postados | Medidos 48 h | Vitórias | Taxa | Views (mediana) | Continuaram (mediana) | Áudio ok/ruim | Falhas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| voz:cintilante_she_ra_flavia_saddy | testando | 60 | 0 | 0 | 53 | 22 | 25.0/51 | 0.49 | 0 | 49% (6) | 59/0 | 0 |
+| voz:cintilante_she_ra_flavia_saddy | testando | 60 | 0 | 0 | 53 | 21 | 25.0/51 | 0.49 | 0 | 49% (6) | 59/0 | 0 |
 | voz:moana | testando | 13 | 0 | 0 | 8 | 3 | 23.5/45 | 0.52 | 83 | 61% (1) | 13/0 | 0 |
 | voz:chapolin_colorado | testando | 9 | 0 | 0 | 8 | 5 | 16.0/37 | 0.44 | 2 | 53% (2) | 9/0 | 0 |
 | formato:chaves_chiquinha | testando | 24 | 0 | 0 | 16 | 6 | 7.5/18 | 0.42 | 0 | 47% (3) | 22/0 | 0 |
@@ -18,7 +18,7 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | voz:naruto | promovido | 7 | 0 | 0 | 5 | 2 | 4.5/6 | 0.69 | 962 | 67% (1) | 6/0 | 0 |
 | formato:show_do_milhao | testando | 4 | 0 | 0 | 4 | 0 | 2.0/5 | 0.43 | - | 66% (2) | 4/0 | 0 |
 | voz:chaves_chapolin | testando | 8 | 0 | 0 | 6 | 1 | 2.5/5 | 0.50 | 1 | 38% (1) | 8/0 | 0 |
-| voz:chiquinha | testando | 6 | 0 | 0 | 6 | 1 | 2.0/5 | 0.43 | 8227 | 30% (3) | 6/0 | 0 |
+| voz:chiquinha | testando | 6 | 0 | 0 | 6 | 0 | 2.0/5 | 0.43 | - | 30% (3) | 6/0 | 0 |
 | voz:walter_white_breaking_bad | testando | 1 | 0 | 0 | 1 | 0 | 3.0/5 | 0.57 | - | - | 1/0 | 0 |
 | voz:woody | testando | 5 | 0 | 0 | 5 | 0 | 3.0/5 | 0.57 | - | - | 5/0 | 0 |
 | formato:escolinha | testando | 5 | 0 | 0 | 4 | 0 | 3.0/4 | 0.67 | - | 28% (1) | 5/0 | 0 |

@@ -225,19 +225,18 @@
    "email": "inovaremultiatendimento@gmail.com",
    "apelido": "inovaremultiatendimento",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-29T04:02",
+   "ultimo_uso": "2026-12-29T19:55",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 612,
-    "erros": 335,
-    "seg_total": 28671.6
+    "ok": 636,
+    "erros": 337,
+    "seg_total": 32631.1
    },
    "volta_exata": false,
    "voltou_em": "2026-11-28T21:06",
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
-   "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "filmescomia1@gmail.com",
