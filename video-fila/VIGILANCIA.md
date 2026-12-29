@@ -1,30 +1,27 @@
-# Vigilância 24 h — 2026-12-29T11:52:04
+# Vigilância 24 h — 2026-12-29T15:51:30
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (22)
+## Alarmes desta volta (19)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa GloboSolar_Reel terminou com erro 267014
-- tiktok: mesmo erro 6x em 6 h
 - facebook: mesmo erro 14x em 6 h
 - facebook: mesmo erro 9x em 6 h
 - facebook: mesmo erro 7x em 6 h
-- Carrossel Advance Solar: sem sucesso há 602 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 517 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 600 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 475 h (limite 30 h)
+- Carrossel Advance Solar: sem sucesso há 606 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 521 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 604 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 479 h (limite 30 h)
 - Longos no YouTube: sem sucesso há 9999 h (limite 36 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - celulares: 5 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 29 06:10)
 - [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 29 06:20)
-- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 29 09:20)
+- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 29 13:20)
 - [ronda] TAREFAS COM ERRO: Tendencias30Dias (0x1, 29 06:40)
-- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 351 h (limite 30 h)
+- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 355 h (limite 30 h)
 - [ronda] hp: !! servicos falhos: systemd-coredump@4-1306338-0.service systemd-coredump@6-1681366-0.service systemd-coredump@8-1885124-0.service
-- [ronda] asus: !! servicos falhos: user@113.service
-- [ronda] asus: !! servicos do usuario falhos: filter-chain.service
 
 ## Casos abertos (146)
 - [revisar] [ronda] TAREFAS COM ERRO: RecapCentralCasaLiberar (0x1, 04 21:05) (gemini-4-argon)

@@ -1,0 +1,89 @@
+{
+ "name": "🐶 Pet shop ao vivo v3 3D · 3 SIMULADOR · etapas, leva e traz e interações sem parar (DESATIVE para uso real)",
+ "nodes": [
+  {
+   "parameters": {
+    "content": "## 🐶 PET SHOP AO VIVO v3 3D — 3/3 SIMULADOR 🎮\nA cada **15 segundos** chama 🐘 **pet3_simula()**, só nas contas com **simulação ligada** e tela aberta nos últimos 10 min:\n1. 🐾 pets chegando (1 em cada 3 de **leva e traz**) · 2. 🚶 etapas · 3. 🚐 coleta e entrega\n4. 💕🎾🧹📦👥☕📞 interações da equipe, dos pets e dos agentes de IA · 5. 🧹 faxina dos pets de mentira\n\n**Para usar de verdade:** desligue a simulação no painel (por conta) **ou desative este fluxo** (todas as contas).\nOs pets reais nunca são mexidos pelo simulador de etapas.",
+    "height": 500,
+    "width": 780,
+    "color": 5
+   },
+   "id": "ee9d0de1-2554-5fc9-9493-2beaf8149635",
+   "name": "Nota 1",
+   "type": "n8n-nodes-base.stickyNote",
+   "typeVersion": 1,
+   "position": [
+    -1300,
+    -560
+   ]
+  },
+  {
+   "parameters": {
+    "rule": {
+     "interval": [
+      {
+       "field": "seconds",
+       "secondsInterval": 15
+      }
+     ]
+    }
+   },
+   "id": "01e328f0-2521-5f71-b76b-edcb92ab0b5c",
+   "name": "⏰ A cada 15 segundos",
+   "type": "n8n-nodes-base.scheduleTrigger",
+   "typeVersion": 1.2,
+   "position": [
+    -420,
+    -300
+   ]
+  },
+  {
+   "parameters": {
+    "operation": "executeQuery",
+    "query": "SELECT pet3_simula() AS r",
+    "options": {
+     "queryReplacement": ""
+    }
+   },
+   "id": "9b8fd40e-9857-58e6-96fa-df7ce144a09f",
+   "name": "🐘 pet3_simula()",
+   "type": "n8n-nodes-base.postgres",
+   "typeVersion": 2.6,
+   "position": [
+    -200,
+    -300
+   ],
+   "credentials": {
+    "postgres": {
+     "id": "iG55YIDJm3Q0HLuz",
+     "name": "Postgres apps_aulas (painéis das aulas)"
+    }
+   },
+   "alwaysOutputData": true
+  }
+ ],
+ "connections": {
+  "⏰ A cada 15 segundos": {
+   "main": [
+    [
+     {
+      "node": "🐘 pet3_simula()",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "settings": {
+  "executionOrder": "v1",
+  "saveManualExecutions": false,
+  "executionTimeout": 1500,
+  "saveDataErrorExecution": "all",
+  "saveDataSuccessExecution": "none"
+ },
+ "pinData": {},
+ "meta": {
+  "templateCredsSetupCompleted": true
+ }
+}

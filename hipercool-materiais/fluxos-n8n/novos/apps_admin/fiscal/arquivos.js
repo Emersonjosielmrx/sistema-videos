@@ -37,9 +37,14 @@ async function leArquivos(lista) {
   notas.sort((x, y) => /<(\w+:)?infEvento/.test(x.xml) - /<(\w+:)?infEvento/.test(y.xml));
   return { notas, erros };
 }
-async function emLotes(itens, fn, passo) { // 4 de cada vez
+// até 25 notas ou 2 MB por chamada, 2 chamadas de cada vez. aoItem(arquivo, resposta)
+async function enviaLotes(arqs, acao, extra, aoItem) {
+  const lotes = []; let tam = 0;
+  for (const a of arqs) { if (!lotes.length || lotes[lotes.length - 1].length >= 25 || tam + a.xml.length > 2e6) { lotes.push([]); tam = 0; } lotes[lotes.length - 1].push(a); tam += a.xml.length; }
   let i = 0, feitos = 0;
-  await Promise.all(Array.from({ length: Math.min(4, itens.length) }, async () => { while (i < itens.length) { const n = i++; await fn(itens[n], n); passo && passo(++feitos, itens.length); } }));
+  const vai = async () => { while (i < lotes.length) { const l = lotes[i++], j = await api(acao, { ...extra, xmls: l.map(a => a.xml) });
+    l.forEach((a, n) => aoItem(a, j.ok ? j.itens[n] : { ok: false, erro: j.erro })); andamento(feitos += l.length, arqs.length); } };
+  await Promise.all([vai(), vai()]);
 }
 const zonaHtml = () => `<label class="zona" id="zona">${ic('baixar')}<b>Escolha ou arraste os arquivos</b><span class="mu">XML ou ZIP, quantos quiser</span><input type="file" id="arq" accept=".xml,.zip" multiple></label><div id="prog" hidden><div class="barra-prog"><i style="width:0"></i></div><div class="dica"></div></div>`;
 const andamento = (n, t) => { const p = $('#prog'); if (!p) return; p.hidden = n >= t; $('i', p).style.width = (100 * n / t) + '%'; $('.dica', p).textContent = n + ' de ' + t; };

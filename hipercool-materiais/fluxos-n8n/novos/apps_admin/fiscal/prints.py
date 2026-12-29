@@ -18,6 +18,7 @@ SAI = A / "prints"
 SAI.mkdir(exist_ok=True)
 MAIL = f"teste-af-{int(time.time())}@teste.local"
 erros = []
+LOG = []
 
 z = io.BytesIO()
 with zipfile.ZipFile(z, "w", zipfile.ZIP_DEFLATED) as f:
@@ -41,11 +42,24 @@ try:
     with sync_playwright() as p:
         nav = p.chromium.launch(executable_path=r"C:\Program Files\Google\Chrome\Application\chrome.exe", headless=True)
         ctx = nav.new_context(viewport={"width": 1440, "height": 900}, accept_downloads=True)
-        ctx.set_default_timeout(15000)
+        ctx.set_default_timeout(30000)
         pg = ctx.new_page()
         pg.on("pageerror", lambda e: erros.append(f"JS: {e}"))
+        t0 = time.time()
+        pg.on("request", lambda r: r.method == "POST" and LOG.append(f"{time.time()-t0:.1f} > {(r.post_data or '')[:60]}"))
+        pg.on("requestfinished", lambda r: r.method == "POST" and LOG.append(f"{time.time()-t0:.1f} < {(r.post_data or '')[:60]}"))
+        pg.on("requestfailed", lambda r: LOG.append(f"{time.time()-t0:.1f} X {r.url[:60]} {r.failure}"))
         foto = lambda n: pg.screenshot(path=str(SAI / f"{n}.png"), full_page=True)  # noqa: E731
-        aba = lambda a: (pg.click(f'[data-aba="{a}"]'), pg.wait_for_timeout(1500))  # noqa: E731
+
+        def quieto():
+            pg.wait_for_timeout(500)
+            for _ in range(150):
+                n = sum(" > " in x for x in LOG) - sum(" < " in x for x in LOG)
+                if n <= 0:
+                    break
+                pg.wait_for_timeout(200)
+            pg.wait_for_timeout(200)
+        aba = lambda a: (pg.click(f'[data-aba="{a}"]'), quieto())  # noqa: E731
 
         pg.goto(B + "af-painel")
         pg.click("#criar")
@@ -72,31 +86,36 @@ try:
             pg.select_option("#c3", "presumido")
             pg.click("#c6")
             pg.wait_for_selector(".modal", state="detached")
-            pg.wait_for_timeout(1200)
+            quieto()
         foto("04_clientes")
         aba("notas")
         pg.set_input_files("#arq", ZIP)
         pg.wait_for_selector("#ret .nota")
         t = pg.inner_text("#ret")
         ok("4 nota(s) recebida(s), 1 para revisar, 1 cancelamento(s)" in t and "estranho.xml" in t, "ZIP lido no navegador", t)
-        pg.wait_for_timeout(1000)
+        quieto()
         foto("05_notas")
         with pg.expect_download() as d:
             pg.click("#csv")
         ok(Path(d.value.path()).read_text(encoding="utf-8-sig").count("\n") > 5, "planilha baixada")
+        muitos = [{"name": f"m{i}.xml", "mimeType": "text/xml", "buffer": T.nfe(1000 + i).encode()} for i in range(200)]
+        ini = time.time()
+        pg.set_input_files("#arq", muitos)
+        pg.wait_for_function("document.querySelector('#ret').innerText.includes('200 nota(s) recebida(s)')", timeout=90000)
+        ok(True, f"200 notas de uma vez em {time.time() - ini:.0f} s")
         pg.select_option("#f2", "suspeita")
-        pg.wait_for_timeout(1500)
+        quieto()
         pg.fill("#f0", T.chave(2)[-12:])
-        pg.wait_for_timeout(1800)
+        quieto()
         pg.click("[data-n]")
         pg.wait_for_selector("#nr")
         foto("06_detalhe")
         pg.fill("#rv", "conferido")
         pg.click("#nr")
         pg.wait_for_selector(".modal", state="detached")
-        pg.wait_for_timeout(1500)
+        quieto()
         pg.select_option("#f2", "revisada")
-        pg.wait_for_timeout(1500)
+        quieto()
         ok(pg.locator("[data-n]").count() == 1, "nota revisada")
 
         aba("clientes")
@@ -104,6 +123,7 @@ try:
         pg.wait_for_selector("#lu")
         link = pg.input_value("#lu")
         cel = nav.new_context(viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True).new_page()
+        cel.set_default_timeout(30000)
         cel.on("pageerror", lambda e: erros.append(f"JS celular: {e}"))
         cel.goto(link)
         cel.wait_for_selector("#zona")
@@ -131,11 +151,12 @@ try:
         pg.click("#abre-menu")
         pg.wait_for_timeout(400)
         pg.click('[data-aba="inicio"]')
-        pg.wait_for_timeout(1500)
+        quieto()
         pg.screenshot(path=str(SAI / "11_inicio_cel.png"))
         ok(pg.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), "celular sem rolagem lateral")
         # atalho antigo das notas
         n = ctx.new_page()
+        n.set_default_timeout(30000)
         n.goto(B + "af-notas-view")
         n.wait_for_selector("#em")
         n.fill("#em", MAIL)
@@ -152,4 +173,6 @@ finally:
            "EXECUTE format('DELETE FROM %I WHERE escritorio_id = $1', x) USING i; END LOOP; DELETE FROM af_escritorios WHERE id = i; END $$; SELECT id, nome FROM af_escritorios;")
     r = subprocess.run([sys.executable, str(A.parent / "_ferr" / "sql.py"), "consulta", sql], capture_output=True, timeout=60)
     print("limpeza da conta de teste:", r.stdout.decode("utf-8", "replace")[-400:])
+if erros:
+    print("LOG\n" + "\n".join(LOG[-20:]))
 print("\nTUDO OK" if not erros else "\nPROBLEMAS:\n" + "\n".join(erros))

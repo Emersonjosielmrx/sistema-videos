@@ -19,7 +19,7 @@ const LINK = new URLSearchParams(location.search).get('c') || location.hash.slic
     ${zonaHtml()}<div id="ret"></div><p class="mu pq" style="margin-top:14px;text-align:center">Aceita XML e ZIP. Pode repetir o envio: nota igual não duplica.</p></div></div>`;
   ligaZona(async arqs => {
     let ok = 0, ja = 0; const er = [];
-    await emLotes(arqs, async a => { const j = await api('envio_nota', { link: LINK, xml: a.xml }); if (!j.ok) er.push([a.nome, j.erro]); else if (j.ja_recebida) ja++; else ok++; }, andamento);
+    await enviaLotes(arqs, 'envio_lote', { link: LINK }, (a, j) => { if (!j.ok) er.push([a.nome, j.erro]); else if (j.ja_recebida) ja++; else ok++; });
     $('#ret').innerHTML = `<div class="nota" style="margin-top:12px">${ok} nota(s) recebida(s)${ja ? `, ${ja} já estava(m) no escritório` : ''}.</div>${errosHtml(er)}`;
   });
 })();

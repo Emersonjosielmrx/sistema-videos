@@ -1,0 +1,113 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Pet shop ao vivo</title><meta name="theme-color" content="#CDEBFA">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>__CSS__
+body::before{display:none}
+.tv{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:16px;padding:16px;height:100vh;position:relative;z-index:1}
+.tv>div:first-child{display:flex;flex-direction:column;min-height:0;min-width:0}#cena{flex:1;min-height:0}.lado{min-height:0;overflow:hidden}.lado .feed{min-height:150px}.lado .eqa{max-height:210px}
+@media (max-width:1100px){.tv{grid-template-columns:minmax(0,1fr);height:auto;padding:10px}#cena{height:62vh;flex:none}.lado{overflow:visible}.topo-tv .relogio{display:none}}
+.vans{background:var(--card);border:1px solid var(--borda);border-radius:18px;padding:12px 14px;font-weight:700;font-size:14.5px;display:grid;gap:6px}.vans small{color:var(--mu);font-weight:600}
+.topo-tv{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+.topo-tv .lg{width:58px;height:58px;border-radius:18px;display:grid;place-items:center;font-size:32px;background:linear-gradient(135deg,var(--pri),color-mix(in srgb,var(--pri) 45%,#000));box-shadow:var(--glow);flex:none}
+.topo-tv h1{font-size:clamp(20px,2.6vw,32px);font-weight:800;line-height:1.1}.topo-tv p{color:var(--mu);font-weight:600}
+.relogio{margin-left:auto;font-size:clamp(22px,3vw,40px);font-weight:800;font-variant-numeric:tabular-nums}
+.lado{display:flex;flex-direction:column;gap:14px}
+.kp{display:grid;grid-template-columns:1fr 1fr;gap:10px}.kp div{background:var(--card);border:1px solid var(--borda);border-radius:16px;padding:12px 14px}
+.kp b{display:block;font-size:26px;font-weight:800}.kp span{font-size:12px;color:var(--mu);font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.feed{background:var(--card);border:1px solid var(--borda);border-radius:18px;padding:14px;flex:1;overflow:hidden;min-height:200px}
+.feed h3{font-size:15px;margin-bottom:8px}.feed .it{padding:8px 0;border-bottom:1px solid var(--borda);font-size:14px;font-weight:600;animation:aparece .5s}
+.feed .it small{display:block;color:var(--mu);font-weight:600;font-size:11.5px}
+.faixa{background:linear-gradient(90deg,var(--pri),color-mix(in srgb,var(--pri) 60%,#ec4899));color:#fff;border-radius:16px;padding:14px 18px;font-size:clamp(16px,1.6vw,22px);font-weight:800;text-align:center}
+.prontos{background:var(--card);border:1px solid var(--borda);border-radius:18px;padding:14px}
+.prontos h3{font-size:15px;margin-bottom:8px}.prontos .p{display:flex;align-items:center;gap:10px;padding:6px 0;font-weight:800;font-size:18px;animation:aparece .5s}
+.tutor-card{background:var(--card);border:1px solid var(--borda);border-radius:18px;padding:16px}
+.linha-tempo{display:flex;flex-direction:column;gap:0;margin-top:10px}
+.lt{display:flex;gap:12px;align-items:center;padding:8px 0;position:relative}
+.lt .b{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:17px;background:var(--card3);flex:none;z-index:1}
+.lt.feito .b{background:color-mix(in srgb,var(--ok) 25%,transparent)}.lt.agora .b{background:var(--pri);box-shadow:var(--glow);animation:pulsa 1.6s infinite}
+.lt:not(:last-child)::after{content:"";position:absolute;left:16px;top:38px;bottom:-8px;width:2px;background:var(--borda2)}
+.lt.feito::after{background:var(--ok)!important}.lt .n{font-weight:700}.lt.agora .n{color:var(--pri)}.lt.futuro .n{color:var(--mu)}
+.sim{display:inline-flex;gap:6px;align-items:center;font-size:12px;font-weight:800;background:var(--av-bg);color:var(--av);border-radius:99px;padding:4px 10px}
+.feed .it.ia{background:color-mix(in srgb,#22d3ee 10%,transparent);border-radius:10px;padding:8px;margin:2px 0}
+.eqa{display:grid;gap:2px;max-height:300px;overflow:hidden}.eqa .a{display:flex;gap:10px;align-items:center;padding:5px 0}
+.eqa .av{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-size:18px;flex:none}
+.eqa b{display:block;font-size:14px}.eqa small{display:block;color:var(--mu);font-size:12.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:210px}
+.eqa div{flex:1;min-width:0}.eqa .st{width:10px;height:10px;border-radius:50%;background:#22c55e;flex:none}.eqa .st-pausa{background:#f59e0b}.eqa .st-livre{background:#38bdf8}
+.cheio{position:fixed;right:14px;bottom:14px;z-index:5;opacity:.5}.cheio:hover{opacity:1}
+__CENA_CSS__
+__CENA3_CSS__
+</style></head><body>
+<div id="app"><div class="login"><div class="girando"></div></div></div>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+const API = location.origin + '/webhook/pet3-api';
+__BASE__
+__CENA__
+__CENA3__
+const Q = new URLSearchParams(location.search), TV = Q.get('t') || '', COD = Q.get('a') || '';
+let CENA = null, VISTOS = new Set(), PRIMEIRA = true;
+document.documentElement.dataset.theme = 'light';
+const hora = d => new Date(d).toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
+function falha(msg) { $('#app').innerHTML = `<div class="login"><div class="card" style="text-align:center"><div style="font-size:46px">🐾</div><h2>${esc(msg)}</h2><p class="mu" style="margin-top:8px">Confira o link com o pet shop.</p></div></div>`; }
+function monta(s) {
+  const c = s.conta, tutor = !!COD;
+  document.documentElement.style.setProperty('--pri', c.cor);
+  document.documentElement.dataset.cena = c.tema === 'noite' ? 'noite' : 'dia';
+  document.documentElement.dataset.theme = c.tema === 'noite' ? 'dark' : 'light';
+  document.title = (tutor ? 'Acompanhe seu pet · ' : '') + c.nome;
+  $('#app').innerHTML = `<div class="tv"><div><div class="topo-tv"><div class="lg">${esc(c.mascote_emoji)}</div><div><h1>${esc(c.nome)}</h1><p>${tutor ? 'Acompanhe seu pet ao vivo' : esc(c.mascote_nome) + ' mostra tudo o que está acontecendo agora'}</p></div>
+      <span class="sim" id="demo" ${c.simulando ? '' : 'hidden'}>🎮 demonstração</span><div class="relogio" id="rel"></div></div><div id="cena"></div></div>
+    <div class="lado">${tutor ? '<div class="tutor-card" id="meu"></div>' : `<div class="faixa">${esc(c.mensagem_tv || 'Seu pet está em boas mãos 💚')}</div>`}
+      <div class="kp"><div><span>Pets agora</span><b id="k1">0</b></div><div><span>Hoje</span><b id="k2">0</b></div><div><span>Prontos</span><b id="k3">0</b></div><div><span>Tempo médio</span><b id="k4">—</b></div></div>
+      <div class="vans" id="vans" hidden></div>
+      <div class="prontos"><h3>🎉 Prontos para buscar</h3><div id="pr"></div></div>
+      <div class="prontos"><h3>👥 Equipe agora</h3><div id="eqa" class="eqa"></div></div>
+      <div class="feed"><h3>📣 Acontecendo agora</h3><div id="fd"></div></div></div></div>
+    <button class="btn fant ic cheio" title="Tela cheia" onclick="document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()">⛶</button>`;
+  CENA = abreCena($('#cena'), { publico: true, tv: !tutor, meu: tutor });
+  setInterval(() => { $('#rel').textContent = new Date().toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' }); }, 1000);
+}
+function desenhaLado(s) {
+  const ativos = s.pets.filter(p => p.status !== 'entregue'), prontos = ativos.filter(p => p.status === 'pronto' && !p.leva_traz);
+  $('#vans').innerHTML = textoVans(s); $('#vans').hidden = !(s.vans || []).length;
+  $('#k1').textContent = ativos.filter(p => !['aguardando_coleta', 'coletando', 'em_rota_entrega'].includes(p.logistica)).length; $('#k2').textContent = s.hoje.atendidos; $('#k3').textContent = prontos.length;
+  $('#k4').textContent = s.hoje.tempo_medio ? s.hoje.tempo_medio + ' min' : '—';
+  $('#pr').innerHTML = prontos.length ? prontos.map(p => `<div class="p"><span style="width:14px;height:14px;border-radius:50%;background:${esc(p.cor1)}"></span>${esc(p.nome)}<span class="mu pq" style="font-weight:600">${esc(p.raca || '')}</span></div>`).join('')
+    : '<p class="mu">Ninguém esperando ainda.</p>';
+  const quem = id => (s.equipe.find(q => q.id === id) || {}).nome;
+  $('#fd').innerHTML = s.eventos.slice(0, 8).map(e => `<div class="it${ehIA(s, e) ? ' ia' : ''}">${ehIA(s, e) ? `<b>🤖 ${esc(quem(e.equipe) || 'IA')}</b> ` : ''}${esc(e.texto)}<small>${hora(e.em)}</small></div>`).join('') || '<p class="mu">Aguardando o primeiro pet 🐾</p>';
+  $('#eqa').innerHTML = atividades3(s).filter(a => a.status !== 'fora').map(a => `<div class="a"><span class="av" style="background:${esc(a.cor)}33">${esc(a.emoji)}</span>
+    <div><b>${esc(a.nome)}</b><small>${esc(a.faz)}</small></div><i class="st st-${esc(a.status)}"></i></div>`).join('');
+  if (COD) {
+    const m = s.pets.find(p => p.meu);
+    if (!m) { $('#meu').innerHTML = '<h3>💚 Seu pet já está com você</h3><p class="mu">Obrigado pela visita!</p>'; return; }
+    const est = s.estacoes, rota = m.rota.map(id => est.find(e => e.id === id)).filter(Boolean);
+    if (m.leva_traz) { // leva e traz: coleta e entrega entram na linha do tempo
+      const v = { aguardando_coleta: 0, coletando: 1, na_loja: m.status === 'pronto' ? 3 : 2, em_rota_entrega: 4, entregue_casa: 5 }[m.logistica] ?? 2;
+      $('#meu').innerHTML = `<h3 style="font-size:19px">${esc(m.nome)} 🚐</h3><div class="mu">${esc(m.servico)} · leva e traz</div><div class="linha-tempo">${[['📅', 'Coleta agendada'], ['🚐', 'Van a caminho para buscar'],
+        [(est.find(e => e.id === m.estacao_id) || {}).emoji || '🛁', v === 2 ? 'Na loja: ' + ((est.find(e => e.id === m.estacao_id) || {}).nome || '') + ' (' + m.passo + ' de ' + m.total + ')' : 'Na loja'], ['🎉', 'Pronto, a van já vai sair'], ['🚐', 'Voltando para casa'], ['🏡', 'Entregue em casa']]
+        .map(([e, n], i) => `<div class="lt ${i < v ? 'feito' : i === v ? 'agora' : 'futuro'}"><div class="b">${i < v ? '✓' : esc(e)}</div><div class="n">${esc(n)}</div></div>`).join('')}</div>`; return;
+    }
+    $('#meu').innerHTML = `<h3 style="font-size:19px">${esc(m.nome)} ${m.status === 'pronto' ? '🎉' : '🐾'}</h3><div class="mu">${esc(m.servico)} · etapa ${m.passo} de ${m.total}</div>
+      <div class="barra-prog" style="margin-top:10px"><i style="width:${Math.round(m.passo / m.total * 100)}%"></i></div>
+      <div class="linha-tempo">${rota.map((e, i) => `<div class="lt ${i + 1 < m.passo ? 'feito' : i + 1 === m.passo ? 'agora' : 'futuro'}"><div class="b">${i + 1 < m.passo ? '✓' : esc(e.emoji)}</div>
+        <div class="n">${esc(e.nome)}${i + 1 === m.passo ? ` <span class="mu pq">desde ${hora(m.desde)}</span>` : ''}</div></div>`).join('')}</div>
+      ${m.status === 'pronto' && s.conta.whatsapp ? `<a class="btn pri bl" style="margin-top:12px" target="_blank" href="https://wa.me/55${esc(s.conta.whatsapp)}?text=${encodeURIComponent('Olá! Estou indo buscar o ' + m.nome + ' 🐾')}">${ic('whats')} Avisar que estou indo buscar</a>` : ''}`;
+  }
+}
+let CICLANDO = false;
+async function ciclo() {
+  if (CICLANDO) return; CICLANDO = true; try { await cicloDe(); } finally { CICLANDO = false; } // servidor lento não empilha pedidos
+}
+async function cicloDe() {
+  const j = await api('pub_tela', COD ? { codigo: COD } : { tv: TV }, 1);
+  if (!j.ok) { if (PRIMEIRA) falha(j.erro || 'Não consegui abrir a tela.'); return; }
+  if (PRIMEIRA) { monta(j); PRIMEIRA = false; }
+  CENA.atualiza(j); desenhaLado(j); $('#demo').hidden = !j.conta.simulando;
+  // som suave quando um pet fica pronto (só na TV, depois que alguém tocar na tela)
+  j.eventos.forEach(e => { if (!VISTOS.has(e.id)) { if (VISTOS.size && e.tipo === 'pronto' && !COD && window.SOM) bipe(); VISTOS.add(e.id); } });
+}
+document.addEventListener('click', () => { window.SOM = true; }, { once: true });
+if (!TV && !COD) falha('Link incompleto'); else { ciclo(); setInterval(ciclo, 3000); }
+</script></body></html>

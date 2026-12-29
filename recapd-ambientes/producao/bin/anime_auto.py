@@ -379,6 +379,19 @@ def _avisar_no_drive(vid, titulo, link):
         return None
 
 
+def _avisar_no_zap(titulo, link):
+    """29/12 dono: manda tambem na conversa dele com ele mesmo (WhatsApp pessoal). Falha aqui nunca derruba a producao."""
+    try:
+        sys.path.append(r"D:\sistema\comum")
+        import zap_dono
+        ok = zap_dono.enviar_texto(f"Anime PRONTO no Drive\n{titulo}\n" + (link or "(o link nao saiu; o video esta no Drive)"))
+        logging.info(f"[auto|deitado] aviso no WhatsApp do dono: {'OK' if ok else 'FALHOU'}")
+        return ok
+    except Exception as e:  # noqa: BLE001
+        logging.warning(f"[auto|deitado] aviso no WhatsApp falhou ({type(e).__name__})")
+        return False
+
+
 def _deitado_pro_drive(cand, work, remoto, remote_wd, host, port, orig_dur, n):
     """PC2 -> Drive (rclone lá), confere, apaga no PC2 e grava a ficha aqui. True/False."""
     import json as _json
@@ -408,6 +421,7 @@ def _deitado_pro_drive(cand, work, remoto, remote_wd, host, port, orig_dur, n):
         shutil.rmtree(work, ignore_errors=True)
     anime_metrics.record_job(cand["id"], cand["title"], "deitado", "SUCESSO", orig_dur=orig_dur, lines=n)
     _avisar_no_drive(cand["id"], cand["title"], link)
+    _avisar_no_zap(cand["title"], link)
     return True
 
 

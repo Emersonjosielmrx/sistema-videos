@@ -7,3 +7,5 @@
 .passo{display:flex;gap:12px;align-items:center;padding:10px 0}.passo .n{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-weight:800;background:var(--card3);flex:none}.passo.ok .n{background:var(--ok);color:#04130d}
 .dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:12px 0;font-size:14px}.dl span{color:var(--mu)}.dl b{overflow-wrap:anywhere}
 #folha{display:none}@media print{body.imprime #app,body.imprime .modal-fundo,body.imprime .toast{display:none!important}body.imprime{background:#fff}body.imprime #folha{display:block;color:#111;background:#fff;white-space:pre-line;font-size:12pt;padding:10mm}}
+td.num{white-space:nowrap}
+@media (max-width:600px){.topo{flex-wrap:wrap}.topo h1{flex:1 1 60%}.topo .acoes{width:100%}.topo .acoes #mes{flex:1}}

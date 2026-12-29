@@ -9,14 +9,14 @@ const API = location.origin + '/webhook/af-api';
 __BASE__
 __ARQ__
 tema();
-// O n8n abre a página isolada, sem memória do navegador: a sessão fica no histórico desta aba (sobrevive ao F5, não aparece no endereço).
-const mem = () => { try { return history.state || {}; } catch (e) { return {}; } };
-const lembra = o => { try { history.replaceState({ ...mem(), ...o }, ''); } catch (e) {} };
+// O n8n abre a página isolada, sem memória do navegador: a sessão fica no nome desta aba (sobrevive ao F5, não aparece no endereço).
+const mem = () => { try { return JSON.parse(window.name.startsWith('af:') ? window.name.slice(3) : '{}'); } catch (e) { return {}; } };
+const lembra = o => { window.name = 'af:' + JSON.stringify({ ...mem(), ...o }); };
 let D = null, N = null, ABA = '__ABA__', F = { cnpj: '', status: '', tipo: '', busca: '' };
 const mesAtual = () => { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0'); };
-let PER = mem().per || mesAtual(); ABA = mem().aba || ABA;
+let PER = mem().per || mesAtual(); if (ABA === 'inicio') ABA = mem().aba || ABA;
 window.TOKEN = new URLSearchParams(location.hash.slice(1)).get('s') || mem().s || guarda.ler('af_sessao') || '';
-if (location.hash) try { history.replaceState({ ...mem(), s: window.TOKEN }, '', location.pathname + location.search + '#'); } catch (e) { location.hash = ''; }
+if (location.hash) { lembra({ s: window.TOKEN }); location.hash = ''; }
 
 const numero = v => { const s = String(v ?? '').replace(/[R$\s]/g, ''); return /^\d{1,3}(\.\d{3})+$/.test(s) ? Number(s.replace(/\./g, '')) : numIn(s); };
 const pct = v => Number(String(v).replace('%', '').replace(',', '.')) || 0;
@@ -41,7 +41,7 @@ function imprime(texto) { $('#folha').textContent = texto; document.body.classLi
 
 // ── acesso ──
 function abreSessao(t) { window.TOKEN = t; lembra({ s: t }); guarda.gravar('af_sessao', t); return iniciar(); }
-function sair(s) { if (!s) api('sair'); guarda.gravar('af_sessao', null); lembra({ s: '' }); window.TOKEN = ''; $$('.modal-fundo').forEach(m => m.remove()); entrar(); }
+function sair(s) { if (!s) api('sair'); guarda.gravar('af_sessao', null); window.name = ''; window.TOKEN = ''; $$('.modal-fundo').forEach(m => m.remove()); entrar(); }
 function entrar() {
   telaEntrar({ titulo: 'Assistente Fiscal', emoji: '🧾',
     campos: '<label for="em">E-mail</label><input id="em" type="email" autocomplete="username" autocapitalize="off"><label for="sn">Senha</label><input id="sn" type="password" autocomplete="current-password">',
@@ -64,7 +64,8 @@ const TELAS = { inicio: telaInicio, notas: telaNotas, clientes: telaClientes, ap
 const ABAS = [{ id: 'inicio', nome: 'Início', icone: 'inicio' }, { id: 'notas', nome: 'Notas', icone: 'doc' }, { id: 'clientes', nome: 'Clientes', icone: 'pessoas' }, { id: 'apuracao', nome: 'Apuração', icone: 'alvo' },
   { id: 'relatorios', nome: 'Relatórios', icone: 'mensagem' }, { id: 'simulador', nome: 'Simulador', icone: 'grafico' }, { id: 'conta', nome: 'Minha conta', icone: 'config', grupo: 'Ajustes' }];
 function topo(id, titulo, acoes = '') { $$('[data-aba]').forEach(b => b.classList.toggle('on', b.dataset.aba === id)); $('#titulo').textContent = titulo; $('#acoes-topo').innerHTML = acoes; }
-async function carrega() { const j = await api('listar', { oque: 'painel', periodo: PER }); if (!j.ok) { if (window.TOKEN) aviso(j.erro, true); return false; } D = j; return true; }
+async function carrega() {
+  const [j, n] = await Promise.all([api('listar', { oque: 'painel', periodo: PER }), ABA === 'notas' ? api('listar', { oque: 'notas', periodo: PER, ...F }) : null]); NOVAS = n && n.ok ? n : null; if (!j.ok) { if (window.TOKEN) aviso(j.erro, true); return false; } D = j; return true; }
 async function iniciar() {
   if (!window.TOKEN) return entrar();
   if (!await carrega()) { if (window.TOKEN) entrar(); return; }
@@ -103,7 +104,7 @@ function telaInicio() {
 }
 
 // ── notas ──
-let VEZ = 0;
+let VEZ = 0, NOVAS = null; // NOVAS = lista que já veio junto com o painel
 async function buscaNotas() { const v = ++VEZ, j = await chama('listar', { oque: 'notas', periodo: PER, ...F }); if (!j || v !== VEZ || ABA !== 'notas') return; N = j; listaNotas(); }
 async function telaNotas() {
   topo('notas', 'Notas', campoMes() + `<button class="btn" id="csv">${ic('baixar')}<span>Baixar planilha</span></button>`);
@@ -119,16 +120,16 @@ async function telaNotas() {
     baixaCSV(`notas-${PER}.csv`, [['Emissão', 'Documento', 'Número', 'Série', 'Chave', 'Cliente', 'CNPJ do cliente', 'Tipo', 'Outra empresa', 'Valor', 'IBS', 'CBS', 'Situação', 'Motivo'], ...N.notas.map(n => [dataBR(n.data_emissao), MOD[n.modelo] || n.modelo, n.numero, n.serie, n.chave_nfe, n.razao_social, cnpjBR(n.cliente_cnpj), n.tipo === 'saida' ? 'Saída' : 'Entrada', n.outro, n.valor_total, n.ibs_valor, n.cbs_valor, (SIT[n.status] || [n.status])[0], n.motivo])]); };
   ligaZona(async arqs => {
     let ok = 0, rev = 0, can = 0; const er = [], meses = new Set();
-    await emLotes(arqs, async a => { const j = await api('receber_nota', { xml: a.xml }); if (!j.ok) return er.push([a.nome, j.erro]); if (j.cancelamento) return can++; ok++; if (j.documentos.some(d => d.status === 'suspeita')) rev++;
-      const m = a.xml.match(/<(?:\w+:)?dhEmi>(\d{4}-\d\d)/); if (m) meses.add(m[1]); }, andamento);
+    await enviaLotes(arqs, 'receber_lote', {}, (a, j) => { if (!j.ok) return er.push([a.nome, j.erro]); if (j.cancelamento) return can++; ok++; if (j.documentos.some(d => d.status === 'suspeita')) rev++;
+      const m = a.xml.match(/<(?:\w+:)?dhEmi>(\d{4}-\d\d)/); if (m) meses.add(m[1]); });
     if (!window.TOKEN) return; if (ok && meses.size && !meses.has(PER)) { PER = [...meses].sort().pop(); lembra({ per: PER }); }
-    await atualiza(); $('#ret').innerHTML = `<div class="nota" style="margin-top:12px">${ok} nota(s) recebida(s)${rev ? `, ${rev} para revisar` : ''}${can ? `, ${can} cancelamento(s)` : ''}.</div>${errosHtml(er)}`;
+    await atualiza(); if ($('#ret')) $('#ret').innerHTML = `<div class="nota" style="margin-top:12px">${ok} nota(s) recebida(s)${rev ? `, ${rev} para revisar` : ''}${can ? `, ${can} cancelamento(s)` : ''}.</div>${errosHtml(er)}`;
   });
-  await buscaNotas();
+  if (NOVAS) { VEZ++; N = NOVAS; NOVAS = null; listaNotas(); } else await buscaNotas();
 }
 function listaNotas() {
   const t = N.totais, deb = t.deb_ibs + t.deb_cbs, cre = t.cre_ibs + t.cre_cbs;
-  $('#lista').innerHTML = `<div class="linha" style="margin-bottom:12px"><span class="selo">IBS a pagar menos crédito: ${brl(t.deb_ibs - t.cre_ibs)}</span><span class="selo">CBS a pagar menos crédito: ${brl(t.deb_cbs - t.cre_cbs)}</span><span class="selo pri">Saldo: ${brl(deb - cre)}</span></div>` + (N.notas.length ? `<div class="tabela"><table><thead><tr><th>Emissão</th><th>Nota</th><th>Cliente</th><th>Tipo</th><th>Valor</th><th>IBS</th><th>CBS</th><th>Situação</th></tr></thead><tbody>${N.notas.map(n => `<tr class="clica" data-n="${n.id}" tabindex="0"><td>${dataBR(n.data_emissao)}</td><td><b>${esc(n.numero || n.chave_nfe)}</b><div class="dica">${esc(MOD[n.modelo] || n.modelo)}${n.outro ? ' · ' + esc(n.outro) : ''}</div></td><td>${esc(n.razao_social)}</td><td>${n.tipo === 'saida' ? 'Saída' : 'Entrada'}</td><td class="num">${brl(n.valor_total)}</td><td class="num">${brl(n.ibs_valor)}</td><td class="num">${brl(n.cbs_valor)}</td><td>${sit(n)}${n.motivo && n.status !== 'cancelada' ? `<div class="dica">${esc(n.motivo)}</div>` : ''}</td></tr>`).join('')}</tbody></table></div>${N.notas.length === 1000 ? '<p class="dica">Mostrando as 1.000 mais recentes. Use os filtros para ver as outras.</p>' : ''}` : vazio('🧾', 'Nenhuma nota aqui', 'Envie os arquivos acima ou troque o mês e os filtros.'));
+  $('#lista').innerHTML = `<div class="linha" style="margin-bottom:12px"><span class="selo">Saldo de IBS: ${brl(t.deb_ibs - t.cre_ibs)}</span><span class="selo">Saldo de CBS: ${brl(t.deb_cbs - t.cre_cbs)}</span><span class="selo pri">Total: ${brl(deb - cre)}</span></div>` + (N.notas.length ? `<div class="tabela"><table><thead><tr><th>Emissão</th><th>Nota</th><th>Cliente</th><th>Tipo</th><th>Valor</th><th>IBS</th><th>CBS</th><th>Situação</th></tr></thead><tbody>${N.notas.map(n => `<tr class="clica" data-n="${n.id}" tabindex="0"><td>${dataBR(n.data_emissao)}</td><td><b>${esc(n.numero || n.chave_nfe)}</b><div class="dica">${esc(MOD[n.modelo] || n.modelo)}${n.outro ? ' · ' + esc(n.outro) : ''}</div></td><td>${esc(n.razao_social)}</td><td>${n.tipo === 'saida' ? 'Saída' : 'Entrada'}</td><td class="num">${brl(n.valor_total)}</td><td class="num">${brl(n.ibs_valor)}</td><td class="num">${brl(n.cbs_valor)}</td><td>${sit(n)}${n.motivo && n.status !== 'cancelada' ? `<div class="dica">${esc(n.motivo)}</div>` : ''}</td></tr>`).join('')}</tbody></table></div>${N.notas.length === 1000 ? '<p class="dica">Mostrando as 1.000 mais recentes. Use os filtros para ver as outras.</p>' : ''}` : vazio('🧾', 'Nenhuma nota aqui', 'Envie os arquivos acima ou troque o mês e os filtros.'));
   $$('[data-n]').forEach(l => { l.onclick = () => verNota(+l.dataset.n); l.onkeydown = e => { if (e.key === 'Enter') verNota(+l.dataset.n); }; });
 }
 async function verNota(id) {
@@ -208,13 +209,13 @@ function telaSimulador() {
       <div class="linha"><div class="cr"><label for="s6">IBS + CBS (%)</label><input id="s6" inputmode="decimal" value="10,5"></div><div class="cr"><label id="sic" for="s7">ICMS (%)</label><input id="s7" inputmode="decimal" value="18"></div><div class="cr"><label for="s8">INSS patronal, RAT e terceiros (%)</label><input id="s8" inputmode="decimal" value="27,8"></div></div>
       <button class="btn pri" id="s9" style="margin-top:14px">Simular</button></div><div id="res" style="margin-top:14px"></div><div class="secao"><h2>Últimas simulações</h2></div><div id="hist"></div>`;
   ligaIr();
-  const hist = () => { $('#hist').innerHTML = D.simulacoes.length ? `<div class="tabela"><table><thead><tr><th>Cliente</th><th>Faturamento</th><th>Simples</th><th>Por fora</th><th>Presumido</th><th>Menor imposto</th></tr></thead><tbody>${D.simulacoes.map((s, i) => { const v = s.resultado; return `<tr class="clica" data-h="${i}"><td>${esc(nomeDe(s.cnpj))}<div class="dica">${horaBR(s.created_at)}</div></td><td class="num">${brl0(s.faturamento)}</td><td class="num">${v.simples ? brl0(v.simples.total) : '-'}</td><td class="num">${v.hibrido ? brl0(v.hibrido.total) : '-'}</td><td class="num">${brl0(v.regular.total)}</td><td><span class="selo pri">${NOMEREG[v.menor_carga]}</span></td></tr>`; }).join('')}</tbody></table></div>` : vazio('📊', 'Nenhuma simulação ainda', 'Preencha os valores acima.');
+  const hist = () => { if (!$('#hist')) return; $('#hist').innerHTML = D.simulacoes.length ? `<div class="tabela"><table><thead><tr><th>Cliente</th><th>Faturamento</th><th>Simples</th><th>Por fora</th><th>Presumido</th><th>Menor imposto</th></tr></thead><tbody>${D.simulacoes.map((s, i) => { const v = s.resultado; return `<tr class="clica" data-h="${i}"><td>${esc(nomeDe(s.cnpj))}<div class="dica">${horaBR(s.created_at)}</div></td><td class="num">${brl0(s.faturamento)}</td><td class="num">${v.simples ? brl0(v.simples.total) : '-'}</td><td class="num">${v.hibrido ? brl0(v.hibrido.total) : '-'}</td><td class="num">${brl0(v.regular.total)}</td><td><span class="selo pri">${NOMEREG[v.menor_carga]}</span></td></tr>`; }).join('')}</tbody></table></div>` : vazio('📊', 'Nenhuma simulação ainda', 'Preencha os valores acima.');
     $$('[data-h]').forEach(l => l.onclick = () => { $('#res').innerHTML = cartoes(D.simulacoes[l.dataset.h].resultado); $('#res').scrollIntoView({ block: 'center' }); }); };
   hist();
   $('#s2').onchange = () => { const prod = ['I', 'II'].includes($('#s2').value); $('#sic').textContent = prod ? 'ICMS (%)' : 'ISS (%)'; $('#s7').value = prod ? '18' : '5'; };
   $('#s9').onclick = () => ocupado($('#s9'), async () => { if (!$('#s1').value) return aviso('Cadastre um cliente primeiro.', true);
     const j = await chama('simular_regime', { cnpj: $('#s1').value, anexo: $('#s2').value, faturamento: numero($('#s3').value), folha: numero($('#s4').value), compras_com_credito: numero($('#s5').value), aliq_ibs_cbs: pct($('#s6').value), aliq_icms_iss: pct($('#s7').value), aliq_patronal: pct($('#s8').value) });
-    if (!j) return; $('#res').innerHTML = cartoes(j); if (await carrega()) hist(); });
+    if (!j || !$('#res')) return; $('#res').innerHTML = cartoes(j); if (await carrega()) hist(); });
 }
 
 // ── relatórios ──

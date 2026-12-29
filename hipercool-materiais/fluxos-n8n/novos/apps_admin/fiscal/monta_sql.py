@@ -65,6 +65,19 @@ END $$;
 """
 
 ACESSO = r"""
+  -- várias notas numa chamada só; cada uma entra ou falha sozinha
+  IF a IN ('receber_lote','envio_lote') THEN
+    IF jsonb_typeof(p->'xmls') IS DISTINCT FROM 'array' OR jsonb_array_length(p->'xmls') NOT BETWEEN 1 AND 50 THEN
+      RETURN jsonb_build_object('ok',false,'erro','Mande de 1 a 50 arquivos por vez.'); END IF;
+    FOR v_t IN SELECT value FROM jsonb_array_elements_text(p->'xmls') WITH ORDINALITY ORDER BY ordinality LOOP
+      BEGIN
+        r := af_api(jsonb_build_object('acao', CASE a WHEN 'envio_lote' THEN 'envio_nota' ELSE 'receber_nota' END, 'token',p->>'token','link',p->>'link','ip',v_ip,'xml',v_t));
+      EXCEPTION WHEN OTHERS THEN r := jsonb_build_object('ok',false,'erro','Não consegui ler esta nota.'); END;
+      IF r ? 'sair' THEN RETURN r; END IF;
+      v_itens := v_itens || jsonb_build_array(r);
+    END LOOP;
+    RETURN jsonb_build_object('ok',true,'itens',v_itens);
+  END IF;
   -- link de envio do cliente: só entrega XML, não lê nada do escritório
   IF a IN ('envio_info','envio_nota') THEN
     SELECT * INTO c FROM af_clientes WHERE envio_token = p->>'link' AND length(p->>'link') >= 32;
