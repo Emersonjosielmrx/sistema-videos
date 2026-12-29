@@ -223,19 +223,18 @@
    "email": "inovaremultiatendimento@gmail.com",
    "apelido": "inovaremultiatendimento",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-25T09:49",
+   "ultimo_uso": "2026-12-28T23:58",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 601,
+    "ok": 603,
     "erros": 331,
-    "seg_total": 27862.7
+    "seg_total": 28058.4
    },
    "volta_exata": false,
    "voltou_em": "2026-11-28T21:06",
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
-   "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "cookies_novos_em": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "filmescomia1@gmail.com",
@@ -283,13 +282,13 @@
    "email": "murilodoctor192@gmail.com",
    "apelido": "murilodoctor192",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-28T05:05",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-28T23:16",
+   "erros_seguidos": 1,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "volta_exata": false,
    "stats": {
     "ok": 17,
-    "erros": 64,
+    "erros": 65,
     "seg_total": 508.1
    },
    "ultimo_erro": "murilodoctor192: ressincronização pelo cofre falhou (conta deslogada?)",
@@ -459,9 +458,9 @@
   {
    "email": "fabiovideoseducativos@gmail.com",
    "apelido": "fabiovideoseducativos",
-   "bloqueada": true,
+   "bloqueada": false,
    "ultimo_uso": "2026-12-28T19:01",
-   "erros_seguidos": 3,
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 253,
@@ -481,13 +480,13 @@
    "email": "gameoftroneskingsroadbrasil@gmail.com",
    "apelido": "gameoftroneskingsroadbrasil",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-28T02:10",
-   "erros_seguidos": 2,
+   "ultimo_uso": "2026-12-28T22:37",
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 620,
-    "erros": 175,
-    "seg_total": 36113.4
+    "ok": 625,
+    "erros": 176,
+    "seg_total": 36562.4
    },
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
@@ -521,12 +520,12 @@
    "email": "en1653964@gmail.com",
    "apelido": "en1653964",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-28T10:50",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-12-28T22:56",
+   "erros_seguidos": 2,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 231,
-    "erros": 140,
+    "erros": 141,
     "seg_total": 19217.2
    },
    "ultimo_erro": "en1653964: ressincronização pelo cofre falhou (conta deslogada?)",

@@ -12962,5 +12962,73 @@
    "cenareact": 1.0,
    "animenoturno": 0.0
   }
+ },
+ "veo:cassetadas_ia_20261228_195241": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fatochocante": 4.0,
+   "fiodameada": 3.0,
+   "cenareact": 2.0
+  }
+ },
+ "veo:recenas_ia_20261228_184749": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "cenareact": 5.0,
+   "historiasemframes": 4.0,
+   "animenoturno": 3.0
+  }
+ },
+ "veo:fatos_bizarros_20261228_182910": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fatochocante": 7.0,
+   "fiodameada": 5.0,
+   "clinicalucrativaia": 3.0
+  }
+ },
+ "veo:alienigenas_20261228_205627": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fiodameada": 7.0,
+   "fatochocante": 6.0,
+   "cenareact": 4.0,
+   "historiasemframes": 3.0,
+   "animenoturno": 2.0,
+   "codigobilhao3d": 2.0
+  }
+ },
+ "veo:super_slow_ia_20261228_204438": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fatochocante": 8.0,
+   "fiodameada": 5.0,
+   "cenareact": 4.0,
+   "empresariointeligenteia": 3.0,
+   "assistiainvestimentos": 2.0,
+   "codigobilhao3d": 2.0
+  }
+ },
+ "veo:aulas_ia_20261228_213801": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "empresariointeligenteia": 7.0,
+   "assistiainvestimentos": 4.0,
+   "vendasqueescalam": 4.0,
+   "clinicalucrativaia": 3.0,
+   "leielucro": 3.0,
+   "imovelemfoco": 2.0
+  }
+ },
+ "veo:fatos_bizarros_20261228_211847": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fatochocante": 10.0,
+   "fiodameada": 6.0,
+   "historiasemframes": 3.0,
+   "cenareact": 2.0,
+   "animenoturno": 1.0,
+   "inovaremanhwabr": 0.0
+  }
  }
 }
