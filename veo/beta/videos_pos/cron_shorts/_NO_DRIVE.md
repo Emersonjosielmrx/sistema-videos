@@ -711,3 +711,4 @@ Trazer de volta: `D:\tools\rclone.exe copyto "<no Drive>" "<esta pasta>\<arquivo
 | 2026-12-28 05:10 | danca_e_musica__20261226_050904.mp4 | 10.7 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/danca_e_musica__20261226_050904.mp4` |
 | 2026-12-28 05:10 | danca_e_musica__20261226_115718.mp4 | 12.4 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/danca_e_musica__20261226_115718.mp4` |
 | 2026-12-28 05:10 | danca_e_musica__20261226_125431.mp4 | 12.8 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/danca_e_musica__20261226_125431.mp4` |
+| 2026-12-29 05:11 | danca_e_musica__20261227_053544.mp4 | 11.4 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/danca_e_musica__20261227_053544.mp4` |
