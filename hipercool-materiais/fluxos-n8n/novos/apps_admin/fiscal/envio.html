@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Enviar notas ao contador</title><meta name="theme-color" content="#050507"><meta name="referrer" content="no-referrer">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>__CSS__
+__AFCSS__
+.login .card{max-width:560px}
+</style></head><body>
+<div id="app"><div class="login"><span class="girando"></span></div></div>
+<script>
+const API = location.origin + '/webhook/af-api';
+__BASE__
+__ARQ__
+tema();
+const LINK = new URLSearchParams(location.search).get('c') || location.hash.slice(1);
+(async () => {
+  const i = await api('envio_info', { link: LINK });
+  if (!i.ok) { $('#app').innerHTML = `<div class="login"><div class="card" style="text-align:center"><h2>Link não encontrado</h2><p class="mu" style="margin-top:8px">${esc(i.erro)}</p></div></div>`; return; }
+  $('#app').innerHTML = `<div class="login"><div class="card aparece"><div class="topo-l"><div class="logo">🧾</div><h2>${esc(i.escritorio)}</h2><p class="mu">Envie aqui as notas de <b>${esc(i.cliente)}</b>, de venda e de compra.</p></div>
+    ${zonaHtml()}<div id="ret"></div><p class="mu pq" style="margin-top:14px;text-align:center">Aceita XML e ZIP. Pode repetir o envio: nota igual não duplica.</p></div></div>`;
+  ligaZona(async arqs => {
+    let ok = 0, ja = 0; const er = [];
+    await emLotes(arqs, async a => { const j = await api('envio_nota', { link: LINK, xml: a.xml }); if (!j.ok) er.push([a.nome, j.erro]); else if (j.ja_recebida) ja++; else ok++; }, andamento);
+    $('#ret').innerHTML = `<div class="nota" style="margin-top:12px">${ok} nota(s) recebida(s)${ja ? `, ${ja} já estava(m) no escritório` : ''}.</div>${errosHtml(er)}`;
+  });
+})();
+</script></body></html>

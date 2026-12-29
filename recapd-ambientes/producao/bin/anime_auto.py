@@ -352,6 +352,33 @@ def _subir_do_pc2(remoto, destino, limite_s=4 * 3600):
             p.kill()
 
 
+def _link_publico(destino):
+    """29/12 dona: link do Drive que abre para qualquer pessoa. "" se o Drive nao respondeu."""
+    for _ in range(3):
+        try:
+            r = subprocess.run([RCLONE_PC1, "link", destino], capture_output=True, stdin=subprocess.DEVNULL, timeout=120)
+            url = r.stdout.decode("utf-8", "replace").strip()
+            if r.returncode == 0 and url.startswith("https://"):
+                return url
+            logging.warning(f"[auto|deitado] link do Drive falhou: {(r.stderr or b'')[-200:]!r}")
+        except Exception as e:  # noqa: BLE001
+            logging.warning(f"[auto|deitado] link do Drive falhou ({type(e).__name__})")
+        time.sleep(10)
+    return ""
+
+
+def _avisar_no_drive(vid, titulo, link):
+    """29/12 dona: avisa no Telegram, na hora, com o link. Falha aqui nunca derruba a producao."""
+    try:
+        sys.path.append(r"D:\video-fila")
+        import avisos
+        return avisos.enviar(f"Anime PRONTO no Drive\n{titulo}\n" + (link or "(o link nao saiu; o video esta no Drive)"),
+                             "anime pronto", importante=True, chave=f"anime-pronto-{vid}", html_ok=False)
+    except Exception as e:  # noqa: BLE001
+        logging.warning(f"[auto|deitado] aviso no Telegram falhou ({type(e).__name__}: {e})")
+        return None
+
+
 def _deitado_pro_drive(cand, work, remoto, remote_wd, host, port, orig_dur, n):
     """PC2 -> Drive (rclone lá), confere, apaga no PC2 e grava a ficha aqui. True/False."""
     import json as _json
@@ -370,8 +397,9 @@ def _deitado_pro_drive(cand, work, remoto, remote_wd, host, port, orig_dur, n):
     rot = work / "roteiro.txt"
     if rot.exists():
         shutil.copy2(rot, ficha / "roteiro.txt")
+    link = _link_publico(destino)
     (ficha / "nuvem.json").write_text(_json.dumps(
-        {"drive": destino, "titulo_original": cand.get("title"), "source_url": cand.get("url"), "formato": "deitado",
+        {"drive": destino, "link": link, "titulo_original": cand.get("title"), "source_url": cand.get("url"), "formato": "deitado",
          "anime": _extrair_nome_anime(cand["title"]), "feito_em": time.strftime("%Y-%m-%d %H:%M"),
          "postar": "sem canal ainda (dono vai criar o de anime): baixar do Drive, rodar anime_publish e postar"},
         ensure_ascii=False, indent=2), encoding="utf-8")
@@ -379,6 +407,7 @@ def _deitado_pro_drive(cand, work, remoto, remote_wd, host, port, orig_dur, n):
     if work.exists():
         shutil.rmtree(work, ignore_errors=True)
     anime_metrics.record_job(cand["id"], cand["title"], "deitado", "SUCESSO", orig_dur=orig_dur, lines=n)
+    _avisar_no_drive(cand["id"], cand["title"], link)
     return True
 
 
@@ -452,6 +481,11 @@ def fazer_deitado(cand, target_lines, dry_run, use_worker=False,
                 if cp.returncode == 0:
                     r_wd = r_dir
                     logging.info(f"[auto|deitado] fonte enviada pro PC2 ({Path(video).stat().st_size // 1048576} MB)")
+                    # 29/12: o D: encheu; no modo Drive a fonte daqui nao e mais usada depois que chegou inteira ao PC2
+                    if os.environ.get("ANIME_DESTINO") == "drive" and Path(video).parent == work \
+                            and _tam_no_pc2(f"{r_dir}/source.mp4") == Path(video).stat().st_size:
+                        Path(video).unlink(missing_ok=True)
+                        logging.info("[auto|deitado] fonte apagada do PC1 (ja esta no PC2)")
                 else:
                     logging.warning(f"[auto|deitado] envio da fonte falhou ({(cp.stderr or b'')[:150]!r}) — o PC2 baixa")
             except Exception as e:  # noqa: BLE001

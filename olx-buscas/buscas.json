@@ -31,7 +31,7 @@
    "sem controle ou sem cabo pode aprovar, mas colocar isso no alerta",
    "se o anúncio não diz se funciona, marcar estado incerto, aprovar e pôr no alerta: 'perguntar se funciona perfeitamente'"
   ],
-  "ultima": "29/12 07:58",
+  "ultima": "29/12 12:01",
   "erro": null,
   "codigo": {
    "tem": "ps ?4|play ?station ?4|play ?4",

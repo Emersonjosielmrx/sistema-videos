@@ -58,7 +58,7 @@ ROTA = {  # dono 21–22/10: um bot por assunto (chave em telegram_bots.json); f
     "checar_canais": "pendencias_humanas", "trechos_noite": "pendencias_humanas",
     "hipercool": "producao", "manhwa-react": "producao", "historias": "producao",
     "recapd": "producao", "veo": "producao", "vídeos": "producao",
-    "monitor do anime": "producao", "revisão do anime": "producao",
+    "anime pronto": "producao", "monitor do anime": "producao", "revisão do anime": "producao",
     "produção do parceiro": "producao", "guarda de testes": "producao",
     "vigia de melhorias": "producao", "painel ia": "producao", "vigia mútuo": "producao",
     "tiktok notebooks": "pendencias_humanas",
@@ -110,7 +110,7 @@ DISCO_OK_GB = 8
 # Já simples, ou o texto exato importa (resposta SIM/NÃO, comentário): sai como veio.
 SEM_SIMPLIFICAR = {"aprendizado", "comentarios", "inscritos", "no ar", "no ar longo", "mil views", "opus-monitor",
                    "longo",  # 01/11: a ficha do longo já é simples e tem horas/links que não podem mudar
-                   "postagens", "sonnet-monitor",
+                   "postagens", "sonnet-monitor", "anime pronto",
                    "produto-lead",  # 01/11: a mensagem do cliente sai como ele escreveu
                    "argon-monitor",  # 27/10: hora exata da volta da cota, não pode ser reescrita
                    "resumo dos notebooks",  # 23/10: já escrito simples, com números que não podem mudar
@@ -210,7 +210,8 @@ def _e_erro(texto, origem=""):
 
 # Saem na hora sempre (gente ou o que a dona pediu na hora): inscritos, comentários, lead, série que ela acompanha
 SEMPRE_NA_HORA = {"inscritos", "comentarios", "produto-lead", "aprendizado", "opus-monitor", "argon-monitor",
-                  "sonnet-monitor", "sentinela-credito", "drive-chave"}
+                  "sonnet-monitor", "sentinela-credito", "drive-chave",
+                  "anime pronto"}  # 29/12: a dona pediu na hora, com o link do Drive
 # dona 10/11: "quero ser notificada com ênfase assim que postar" a série que ela acompanha
 SERIE_DONA = re.compile(r"SAIU A SÉRIE QUE VOCÊ ACOMPANHA", re.I)
 ESPERA_ERRO_MIN = int(os.environ.get("AVISOS_ESPERA_ERRO_MIN", "30"))

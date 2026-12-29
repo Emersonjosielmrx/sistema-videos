@@ -1,5 +1,6 @@
 # CLAUDE-CODE-VIDEO — DECISÕES (mais nova em cima)
 
+- 29/12 10:32 [melhorador] DESFEITO — NÃO REPROPOR: Agressividade no Gancho — 1ª versão caiu 6.44 → 5.62
 - 28/12 13:52 [melhorador] APLICADO: Agressividade no Gancho (remotion/EDITOR.md) — hipótese: Aumentar a intensidade visual nos primeiros 2s (flash + impacto + entrada carimbo sincronizada) quebra a estática do estilo slide, forçando a atenção inicial.; base 1ª versão 6.44; julga em 2 vídeo(s) de anuncio; desfazer: copiar 20261228_135241_EDITOR.md de volta. Modelos: {'analista': 'agy/gemini-3.8-flash-high', 'propositor': 'agy/gemini-3.8-flash-high', 'critico': 'agy/gemini-3.8-flash-high'}
 - 28/12 11:36 [melhorador] ficou: Validacao automatica de movimento minimo — 1ª versão 5.0 → 7.04
 - 28/12 04:16 [melhorador] CÓDIGO APLICADO: Validacao automatica de movimento minimo (gerar.py) — Adicionar verificacao programatica em Python para detectar e rejeitar cenas com menos de 4% de movimento antes da aprovacao final, pois instrucoes textuais no manual nao foram suficientes para o editor.; base 1ª versão 5.0; julga em 2 vídeo(s); erro na produção = desfaz na hora; backup em D:\sistema\1-VIDEO\1-producao\anuncios\claude-code-video\estado\melhorador_backup\20261228_041605_codigo. Modelos: {'analista': 'agy/gemini-3.8-flash-high', 'propositor': 'agy/gemini-3.8-flash-high'}

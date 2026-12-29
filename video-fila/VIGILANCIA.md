@@ -1,45 +1,32 @@
-# Vigilância 24 h — 2026-12-29T07:51:24
+# Vigilância 24 h — 2026-12-29T11:52:04
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (35)
+## Alarmes desta volta (22)
 - tarefa AdvanceSolar_Reel DESLIGADA
-- tarefa AdvanceSolar_Carrossel terminou com erro 267014
 - tarefa GloboSolar_Reel terminou com erro 267014
-- tarefa GloboSolar_Carrossel terminou com erro 267014
-- Carrossel Advance Solar: sem sucesso há 598 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 513 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 596 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 471 h (limite 30 h)
+- tiktok: mesmo erro 6x em 6 h
+- facebook: mesmo erro 14x em 6 h
+- facebook: mesmo erro 9x em 6 h
+- facebook: mesmo erro 7x em 6 h
+- Carrossel Advance Solar: sem sucesso há 602 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 517 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 600 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 475 h (limite 30 h)
 - Longos no YouTube: sem sucesso há 9999 h (limite 36 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - celulares: 5 celulares fora do adb
-- [ronda] TAREFAS COM ERRO: AdvanceSolar_Carrossel (0x41306, 28 22:00)
-- [ronda] TAREFAS COM ERRO: BackupDriveVideos (0x1, 29 06:40)
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 29 06:10)
-- [ronda] TAREFAS COM ERRO: CelularesEncher (0x1, 29 07:04)
 - [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 29 06:20)
-- [ronda] TAREFAS COM ERRO: EscadaCelulares (0x1, 29 07:10)
-- [ronda] TAREFAS COM ERRO: GloboSolar_Carrossel (0x41306, 28 23:20)
-- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 28 21:20)
-- [ronda] TAREFAS COM ERRO: NSN_Banimento (0x1, 29 07:07)
-- [ronda] TAREFAS COM ERRO: NSN_Saude (0x1, 29 07:13)
-- [ronda] TAREFAS COM ERRO: PainelCanais (0x1, 29 06:30)
-- [ronda] TAREFAS COM ERRO: ProxiesGratisTeste (0x1, 29 06:00)
+- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 29 09:20)
 - [ronda] TAREFAS COM ERRO: Tendencias30Dias (0x1, 29 06:40)
-- [ronda] TAREFAS COM ERRO: VigiaVideos (0x1, 29 07:15)
-- [ronda] TAREFAS COM ERRO: VigilanciaSistema (0x1, 29 07:10)
-- [ronda] ESTADO: !! ESTADO QUEBRADO (pode travar o projeto; restaurar de .bak/.anterior): D:\video-fila\estado\vigia_estado.json (0 byte)
-- [ronda] ESTADO: !! ESTADO QUEBRADO (pode travar o projeto; restaurar de .bak/.anterior): D:\sonnet web\monitor_sonnet.json (0 byte)
-- [ronda] PRODUCAO DE VIDEO: !! anuncios sem nenhum mp4
-- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 347 h (limite 30 h)
+- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 351 h (limite 30 h)
 - [ronda] hp: !! servicos falhos: systemd-coredump@4-1306338-0.service systemd-coredump@6-1681366-0.service systemd-coredump@8-1885124-0.service
-- [ronda] sti: [sti] !! FORA
 - [ronda] asus: !! servicos falhos: user@113.service
 - [ronda] asus: !! servicos do usuario falhos: filter-chain.service
 
-## Casos abertos (145)
+## Casos abertos (146)
 - [revisar] [ronda] TAREFAS COM ERRO: RecapCentralCasaLiberar (0x1, 04 21:05) (gemini-4-argon)
 - [revisar] Facebook Invento React: mesmo erro 3x em 6 h (kr/claude-sonnet-4.5)
 - [revisar] [ronda] TAREFAS COM ERRO: ParceiroKaijinre-Postagem (0x1, 06 01:15) (kr/claude-sonnet-4.5)
@@ -176,15 +163,16 @@
 - [consertar] [ronda] PRODUCAO DE VIDEO: !! anuncios sem nenhum mp4 (-)
 - [consertar] [ronda] TAREFAS COM ERRO: DesktopVigia (0x1, 29 05:16) (-)
 - [vigia_rodando] [ronda] TAREFAS COM ERRO: NSN_Saude (0x1, 29 05:13) (-)
-- [vigia_rodando] [ronda] TAREFAS COM ERRO: CelularesEncher (0x1, 29 07:04) (-)
-- [vigia_rodando] [ronda] TAREFAS COM ERRO: EscadaCelulares (0x1, 29 07:10) (-)
-- [vigia_rodando] [ronda] TAREFAS COM ERRO: NSN_Banimento (0x1, 29 07:07) (-)
-- [vigia_rodando] [ronda] TAREFAS COM ERRO: PainelCanais (0x1, 29 06:30) (-)
-- [vigia_rodando] [ronda] TAREFAS COM ERRO: ProxiesGratisTeste (0x1, 29 06:00) (-)
-- [vigia_rodando] [ronda] TAREFAS COM ERRO: Tendencias30Dias (0x1, 29 06:40) (-)
-- [vigia_rodando] [ronda] TAREFAS COM ERRO: VigilanciaSistema (0x1, 29 07:10) (-)
-- [vigia_rodando] [ronda] ESTADO: !! ESTADO QUEBRADO (pode travar o projeto; restaurar de .bak/.anterior): D:\video-fila\estado\vigia_estado.json (0 byte) (-)
-- [vigia_rodando] [ronda] ESTADO: !! ESTADO QUEBRADO (pode travar o projeto; restaurar de .bak/.anterior): D:\sonnet web\monitor_sonnet.json (0 byte) (-)
+- [consertar] [ronda] TAREFAS COM ERRO: CelularesEncher (0x1, 29 07:04) (-)
+- [consertar] [ronda] TAREFAS COM ERRO: EscadaCelulares (0x1, 29 07:10) (-)
+- [consertar] [ronda] TAREFAS COM ERRO: NSN_Banimento (0x1, 29 07:07) (-)
+- [consertar] [ronda] TAREFAS COM ERRO: PainelCanais (0x1, 29 06:30) (-)
+- [consertar] [ronda] TAREFAS COM ERRO: ProxiesGratisTeste (0x1, 29 06:00) (-)
+- [consertar] [ronda] TAREFAS COM ERRO: Tendencias30Dias (0x1, 29 06:40) (-)
+- [consertar] [ronda] TAREFAS COM ERRO: VigilanciaSistema (0x1, 29 07:10) (-)
+- [consertar] [ronda] ESTADO: !! ESTADO QUEBRADO (pode travar o projeto; restaurar de .bak/.anterior): D:\video-fila\estado\vigia_estado.json (0 byte) (-)
+- [consertar] [ronda] ESTADO: !! ESTADO QUEBRADO (pode travar o projeto; restaurar de .bak/.anterior): D:\sonnet web\monitor_sonnet.json (0 byte) (-)
+- [consertar] tiktok: mesmo erro 5x em 6 h (-)
 
 ## Últimos fechados
 - [sem_mudanca] [ronda] TAREFAS COM ERRO: NSN_Saude (0x1, 06 15:13) — kr/claude-sonnet-4.5 / -

@@ -44,7 +44,11 @@ def main():
                     if v["agendado_para"] - time.time() < 3600:
                         log("PULA", vid, "abre em menos de 1 h"); continue
                     abrir(pg, vid, yw)
-                    pg.locator("ytcp-video-metadata-visibility #select-button, ytcp-video-metadata-visibility").first.click()
+                    pg.bring_to_front(); pg.wait_for_timeout(1500)  # 29/12: aba de fundo = clique espera para sempre
+                    q = pg.locator("ytcp-video-metadata-visibility #select-button, ytcp-video-metadata-visibility").first
+                    try: q.click(timeout=12000)
+                    except Exception as ec:
+                        log("clique normal falhou, tento pelo DOM:", str(ec).replace("\n", " ")[-350:]); q.evaluate("e => e.click()")
                     pg.wait_for_timeout(2000)
                     if not pg.locator("#datepicker-trigger").first.is_visible():
                         pg.locator("#second-container-expand-button").first.click(timeout=8000); pg.wait_for_timeout(1000)

@@ -404,7 +404,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-29T22:09:34",
     "ultimo_sinal": {
-     "em": "2026-12-28T19:46:39",
+     "em": "2026-12-29T07:20:55",
      "tipo": "sessao_expirada",
      "maquina": "?"
     },
@@ -589,9 +589,9 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-29T22:09:34",
     "ultimo_sinal": {
-     "em": "2026-12-29T00:18:55",
+     "em": "2026-12-29T08:16:51",
      "tipo": "sessao_expirada",
-     "maquina": "pc1"
+     "maquina": "?"
     },
     "historico": [
      {
@@ -1079,7 +1079,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-11-15T05:08:39",
     "ultimo_sinal": {
-     "em": "2026-12-20T16:17:05",
+     "em": "2026-12-29T09:17:15",
      "tipo": "saude_morto",
      "maquina": "acer"
     },
@@ -2354,7 +2354,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-31T01:07:58",
     "ultimo_sinal": {
-     "em": "2026-12-29T00:11:35",
+     "em": "2026-12-29T07:26:49",
      "tipo": "sessao_expirada",
      "maquina": "pc1"
     },
@@ -2625,20 +2625,15 @@
     "base": 90,
     "nivel": 6,
     "teto": 180,
-    "estado": "subindo",
+    "estado": "segurando",
     "desde": "2026-10-30T10:07:57",
     "ultimo_degrau": "2026-11-05T13:08:06",
     "ultimo_sinal": {
-     "em": "2026-12-23T08:15:54",
+     "em": "2026-12-29T09:17:15",
      "tipo": "saude_morto",
-     "maquina": "x200ma"
+     "maquina": "acer"
     },
     "historico": [
-     {
-      "em": "2026-11-05T15:07:59",
-      "o_que": "sinal de login/recusa: segurando (não sobe nesta janela)",
-      "teto": 180
-     },
      {
       "em": "2026-11-05T16:08:19",
       "o_que": "janela limpa: volta a subir",
@@ -2732,6 +2727,11 @@
      {
       "em": "2026-12-24T09:07:58",
       "o_que": "janela limpa: volta a subir",
+      "teto": 180
+     },
+     {
+      "em": "2026-12-29T10:07:59",
+      "o_que": "sinal de login/recusa: segurando (não sobe nesta janela)",
       "teto": 180
      }
     ]
@@ -3145,11 +3145,11 @@
     "base": 90,
     "nivel": 6,
     "teto": 180,
-    "estado": "subindo",
+    "estado": "segurando",
     "desde": "2026-11-20T13:08:06",
     "ultimo_degrau": "2026-11-26T18:09:38",
     "ultimo_sinal": {
-     "em": "2026-12-23T09:50:57",
+     "em": "2026-12-29T07:20:55",
      "tipo": "sessao_expirada",
      "maquina": "?"
     },
@@ -3196,6 +3196,11 @@
      },
      {
       "em": "2026-12-22T15:07:57",
+      "o_que": "sinal de login/recusa: segurando (não sobe nesta janela)",
+      "teto": 180
+     },
+     {
+      "em": "2026-12-29T08:07:57",
       "o_que": "sinal de login/recusa: segurando (não sobe nesta janela)",
       "teto": 180
      }
@@ -4652,9 +4657,9 @@
    "desde": "2026-10-29T22:09:34",
    "ultimo_degrau": "2026-10-29T22:09:34",
    "ultimo_sinal": {
-    "em": "2026-12-29T04:25:52",
-    "tipo": "sessao_expirada",
-    "conta": "en1653964"
+    "em": "2026-12-29T09:17:15",
+    "tipo": "saude_morto",
+    "conta": "filmescomia00"
    },
    "historico": [
     {

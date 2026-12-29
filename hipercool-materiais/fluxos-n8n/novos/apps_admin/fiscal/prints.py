@@ -1,0 +1,155 @@
+# -*- coding: utf-8 -*-
+"""Teste de ponta a ponta no navegador, no ar: conta de teste, ZIP, revisão, link do cliente, apuração, simulador, celular. Apaga a conta no fim."""
+import io
+import subprocess
+import sys
+import time
+import zipfile
+from pathlib import Path
+
+from playwright.sync_api import sync_playwright
+
+import teste as T
+
+A = Path(__file__).parent
+sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+B = "https://n8n6.inovareinteligenciaartificial.com/webhook/"
+SAI = A / "prints"
+SAI.mkdir(exist_ok=True)
+MAIL = f"teste-af-{int(time.time())}@teste.local"
+erros = []
+
+z = io.BytesIO()
+with zipfile.ZipFile(z, "w", zipfile.ZIP_DEFLATED) as f:
+    f.writestr("dez/nota1.xml", T.nfe(1))
+    f.writestr("dez/nota2.xml", T.nfe(2, grupo=False))
+    f.writestr("dez/cte.xml", T.CTE)
+    f.writestr("dez/a_cancela.xml", T.canc(T.chave(3)))
+    f.writestr("dez/nota3.xml", T.nfe(3))
+    f.writestr("dez/leia.txt", "x")
+    f.writestr("dez/estranho.xml", "<a>1</a>")
+ZIP = {"name": "notas.zip", "mimeType": "application/zip", "buffer": z.getvalue()}
+
+
+def ok(c, nome, extra=""):
+    print("ok ·" if c else "FALHOU ·", nome, "" if c else extra)
+    if not c:
+        erros.append(nome)
+
+
+try:
+    with sync_playwright() as p:
+        nav = p.chromium.launch(executable_path=r"C:\Program Files\Google\Chrome\Application\chrome.exe", headless=True)
+        ctx = nav.new_context(viewport={"width": 1440, "height": 900}, accept_downloads=True)
+        ctx.set_default_timeout(15000)
+        pg = ctx.new_page()
+        pg.on("pageerror", lambda e: erros.append(f"JS: {e}"))
+        foto = lambda n: pg.screenshot(path=str(SAI / f"{n}.png"), full_page=True)  # noqa: E731
+        aba = lambda a: (pg.click(f'[data-aba="{a}"]'), pg.wait_for_timeout(1500))  # noqa: E731
+
+        pg.goto(B + "af-painel")
+        pg.click("#criar")
+        for k, v in (("nm", "Contábil Teste"), ("rp", "Ana Teste"), ("em", MAIL), ("sn", "segredo12")):
+            pg.fill("#" + k, v)
+        pg.click("#entrar")
+        pg.wait_for_selector("#exe")
+        foto("01_vazio")
+        pg.click("#exe")
+        pg.wait_for_selector("#lim")
+        foto("02_inicio")
+        aba("apuracao")
+        ok("102" in pg.inner_text("#tela") and "302" in pg.inner_text("#tela"), "apuração aponta as notas 102 e 302")
+        foto("03_apuracao")
+        pg.reload()
+        pg.wait_for_selector("#a4")
+        ok(True, "F5 mantém a sessão e a aba")
+
+        aba("clientes")
+        for cn, no in ((T.E, "Vende SA"), (T.C, "Compra Cia")):
+            pg.click("#novo")
+            pg.fill("#c1", cn)
+            pg.fill("#c2", no)
+            pg.select_option("#c3", "presumido")
+            pg.click("#c6")
+            pg.wait_for_selector(".modal", state="detached")
+            pg.wait_for_timeout(1200)
+        foto("04_clientes")
+        aba("notas")
+        pg.set_input_files("#arq", ZIP)
+        pg.wait_for_selector("#ret .nota")
+        t = pg.inner_text("#ret")
+        ok("4 nota(s) recebida(s), 1 para revisar, 1 cancelamento(s)" in t and "estranho.xml" in t, "ZIP lido no navegador", t)
+        pg.wait_for_timeout(1000)
+        foto("05_notas")
+        with pg.expect_download() as d:
+            pg.click("#csv")
+        ok(Path(d.value.path()).read_text(encoding="utf-8-sig").count("\n") > 5, "planilha baixada")
+        pg.select_option("#f2", "suspeita")
+        pg.wait_for_timeout(1500)
+        pg.fill("#f0", T.chave(2)[-12:])
+        pg.wait_for_timeout(1800)
+        pg.click("[data-n]")
+        pg.wait_for_selector("#nr")
+        foto("06_detalhe")
+        pg.fill("#rv", "conferido")
+        pg.click("#nr")
+        pg.wait_for_selector(".modal", state="detached")
+        pg.wait_for_timeout(1500)
+        pg.select_option("#f2", "revisada")
+        pg.wait_for_timeout(1500)
+        ok(pg.locator("[data-n]").count() == 1, "nota revisada")
+
+        aba("clientes")
+        pg.locator("tr", has_text="Vende SA").locator("[data-lk]").click()
+        pg.wait_for_selector("#lu")
+        link = pg.input_value("#lu")
+        cel = nav.new_context(viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True).new_page()
+        cel.on("pageerror", lambda e: erros.append(f"JS celular: {e}"))
+        cel.goto(link)
+        cel.wait_for_selector("#zona")
+        cel.set_input_files("#arq", [{"name": "n60.xml", "mimeType": "text/xml", "buffer": T.nfe(60).encode()}, {"name": "n1.xml", "mimeType": "text/xml", "buffer": T.nfe(1).encode()}])
+        cel.wait_for_selector("#ret .nota")
+        ok("1 nota(s) recebida(s), 1 já" in cel.inner_text("#ret"), "cliente envia pelo link", cel.inner_text("#ret"))
+        cel.screenshot(path=str(SAI / "07_envio_cel.png"))
+        pg.mouse.click(5, 5)
+
+        aba("simulador")
+        for k, v in (("s3", "1.000.000"), ("s4", "200.000"), ("s5", "300000")):
+            pg.fill("#" + k, v)
+        pg.select_option("#s2", "III")
+        pg.click("#s9")
+        pg.wait_for_selector("#res .g3")
+        ok("124.360,00" in pg.inner_text("#res"), "simulador entende 1.000.000", pg.inner_text("#res")[:200])
+        foto("08_simulador")
+        aba("relatorios")
+        pg.click("#ger")
+        pg.wait_for_selector("[data-im]")
+        foto("09_relatorios")
+        aba("conta")
+        foto("10_conta")
+        pg.set_viewport_size({"width": 390, "height": 844})
+        pg.click("#abre-menu")
+        pg.wait_for_timeout(400)
+        pg.click('[data-aba="inicio"]')
+        pg.wait_for_timeout(1500)
+        pg.screenshot(path=str(SAI / "11_inicio_cel.png"))
+        ok(pg.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), "celular sem rolagem lateral")
+        # atalho antigo das notas
+        n = ctx.new_page()
+        n.goto(B + "af-notas-view")
+        n.wait_for_selector("#em")
+        n.fill("#em", MAIL)
+        n.fill("#sn", "segredo12")
+        n.click("#entrar")
+        n.wait_for_selector("#zona")
+        ok(True, "link antigo de notas abre na aba Notas")
+        nav.close()
+except Exception as e:
+    erros.append(f"PAROU: {e}"[:900])
+finally:
+    sql = (f"DO $$ DECLARE i int; x text; BEGIN SELECT id INTO STRICT i FROM af_escritorios WHERE email = '{MAIL}'; "
+           "FOREACH x IN ARRAY ARRAY['af_sessoes','af_cancelamentos','af_documentos','af_apuracoes','af_divergencias','af_relatorios','af_simulacoes','af_alertas','af_clientes'] LOOP "
+           "EXECUTE format('DELETE FROM %I WHERE escritorio_id = $1', x) USING i; END LOOP; DELETE FROM af_escritorios WHERE id = i; END $$; SELECT id, nome FROM af_escritorios;")
+    r = subprocess.run([sys.executable, str(A.parent / "_ferr" / "sql.py"), "consulta", sql], capture_output=True, timeout=60)
+    print("limpeza da conta de teste:", r.stdout.decode("utf-8", "replace")[-400:])
+print("\nTUDO OK" if not erros else "\nPROBLEMAS:\n" + "\n".join(erros))
