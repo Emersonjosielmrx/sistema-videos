@@ -599,9 +599,12 @@ def _tarefas_estado(nomes):
     ps = (f"@({lista}) | ForEach-Object {{ $t = Get-ScheduledTask -TaskName $_ -ErrorAction SilentlyContinue; "
           "if ($t) { $i = $t | Get-ScheduledTaskInfo; '{0}|{1}|{2}|{3}' -f $t.TaskName, $t.State, $i.LastTaskResult, "
           "$i.LastRunTime.ToString('s') } else { '{0}|SUMIU||' -f $_ } }")
-    r = subprocess.run(["powershell", "-NoProfile", "-Command", ps], capture_output=True, text=True, timeout=120,
-                       encoding="utf-8", errors="replace", creationflags=0x08000000)
-    return [l.split("|") for l in (r.stdout or "").splitlines() if l.count("|") == 3]
+    try:
+        r = subprocess.run(["powershell", "-NoProfile", "-Command", ps], capture_output=True, text=True, timeout=180,
+                           encoding="utf-8", errors="replace", creationflags=0x08000000)
+        return [l.split("|") for l in (r.stdout or "").splitlines() if l.count("|") == 3]
+    except subprocess.TimeoutExpired:
+        return []  # PC carregado: retorna vazio, não quebra o medidor
 
 
 def med_saude_solar(agora):

@@ -589,9 +589,9 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-29T22:09:34",
     "ultimo_sinal": {
-     "em": "2026-12-28T13:44:24",
+     "em": "2026-12-29T00:18:55",
      "tipo": "sessao_expirada",
-     "maquina": "?"
+     "maquina": "pc1"
     },
     "historico": [
      {
@@ -2354,9 +2354,9 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-31T01:07:58",
     "ultimo_sinal": {
-     "em": "2026-12-28T17:47:42",
+     "em": "2026-12-29T00:11:35",
      "tipo": "sessao_expirada",
-     "maquina": "?"
+     "maquina": "pc1"
     },
     "historico": [
      {
@@ -4652,9 +4652,9 @@
    "desde": "2026-10-29T22:09:34",
    "ultimo_degrau": "2026-10-29T22:09:34",
    "ultimo_sinal": {
-    "em": "2026-12-28T20:32:47",
+    "em": "2026-12-29T00:18:55",
     "tipo": "sessao_expirada",
-    "conta": "inovaremanhwaverseviet"
+    "conta": "emersonjosiel2032"
    },
    "historico": [
     {

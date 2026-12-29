@@ -222,14 +222,14 @@
   {
    "email": "inovaremultiatendimento@gmail.com",
    "apelido": "inovaremultiatendimento",
-   "bloqueada": false,
-   "ultimo_uso": "2026-12-28T23:58",
-   "erros_seguidos": 0,
+   "bloqueada": true,
+   "ultimo_uso": "2026-12-29T04:02",
+   "erros_seguidos": 3,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 603,
-    "erros": 331,
-    "seg_total": 28058.4
+    "ok": 612,
+    "erros": 335,
+    "seg_total": 28671.6
    },
    "volta_exata": false,
    "voltou_em": "2026-11-28T21:06",

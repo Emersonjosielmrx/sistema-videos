@@ -1964,3 +1964,13 @@ otificar_telegram.py para pular entradas com publish_at sem fuso.
 - Como conferi: Teste manual via wscript + rodar_oculto.vbs executou corretamente, log parceiro_status.log terminou com código 0.
 - Como desfazer: botão "Desfazer" no painel (pedido 20261226_005140_cf62)
 - Estado: RESOLVIDO
+
+## 20261229_0233 — med_saude_solar: timeout no PowerShell corrigido (pelo painel)
+- Motivo / O que fiz: vigilancia.py linha 597-607 — adicionado try/except TimeoutExpired em _tarefas_estado + timeout 120→180s. Consulta PowerShell (Get-ScheduledTask de 10 tarefas) leva 25-50s normal, mas sob carga chegava a 187s, estourando timeout=120 e quebrando med_saude_solar. Agora com timeout=180s e tratamento: retorna lista vazia em vez de quebrar.
+- Como conferi: Edit aplicado OK, teste da função retornou 2 tarefas, import vigilancia sem erro de sintaxe.
+- Como desfazer: botão "Desfazer" no painel (pedido 20261229_023326_f1c1)
+- Estado: RESOLVIDO
+
+## 20261229_0235 — carrossel_globo: limite de 50 min no insistir (pelo painel)
+- Motivo / O que fiz (arquivos) / Como conferi / Como desfazer: GloboSolar_Carrossel terminava com erro 267014 (limite de 1h da tarefa). CAUSA: carrossel_advance.py:488 função insistir com ate_min=210 (3,5h padrão) > 1h da tarefa. Log 28/12 11:20-14:41 tentou 3h20 até o Agendador matar. MUDANÇA: carrossel_globo.py:118 acrescentei ate_min=50 (50 min < 60 min da tarefa). Compilou OK. botão "Desfazer" no painel (pedido 20261229_023500_de9c)
+- Estado: RESOLVIDO

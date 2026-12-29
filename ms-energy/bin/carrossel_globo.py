@@ -115,7 +115,7 @@ def main():
         if a.so_gerar:
             ca.gerar()
             return
-        ca.insistir(lambda: ca._pendente() or ca.gerar(), ca.postar)
+        ca.insistir(lambda: ca._pendente() or ca.gerar(), ca.postar, ate_min=50)
     except Exception as e:  # noqa: BLE001
         ca.log(f"ERRO: {type(e).__name__}: {e}")
         if any(s in str(e).lower() for s in ca.LIMITE):
