@@ -2,6 +2,18 @@
  "_leia": "09/11 dona: 'prioridade aos vídeos que dão mais visualizações, independente do canal' + autorização dos canais novos (8 escolhidos pela dona 09/11 21h30 (lista colada), pesquisa de 09/11, conferida na página). O alimentador (cliente.py alimentar) pega DESTA lista primeiro, do mais visto pro menos, 1 por vez; vídeo já feito/enviado é pulado; lista vazia = só o canal normal. FONTES_PRIORIDADE=0 desliga. tipo: anime | manhwa.",
  "videos": [
   {
+   "id": "TcoUylgI4qQ",
+   "canal": "Manhwa Myths",
+   "views": 153069,
+   "min": 69,
+   "titulo": "While My Fiancée Returned My Ring, Her Billionaire Boss Asked For My Number - Manhwa Recap",
+   "tipo": "manhwa",
+   "canal_destino": "novo_ia_agora_h3n",
+   "tema": "sistema_dinheiro",
+   "garimpado": "2026-12-30",
+   "parecido": true
+  },
+  {
    "id": "eO8D0v-bqQ4",
    "canal": "Manhwa Fresh",
    "views": 672417,
@@ -2618,6 +2630,7 @@
   "T2JpOcrzuE8",
   "TAvIqS9VzK0",
   "TJ5B55aaYn0",
+  "TcoUylgI4qQ",
   "TknHxBfyajo",
   "Tw61W14wxJI",
   "UTJvEmZ0GPI",

@@ -1,6 +1,6 @@
 # Mapa do Google Drive (mapa_drive.py)
 
-Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos, 1189.1 GB.
+Atualizado 30/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75345 arquivos, 1196.0 GB.
 
 ## Como pegar algo de volta à mão
 
@@ -19,8 +19,8 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `_arquivo_pc1/xtts88_26nov` | 1 | 1.59 | 2026-12-02 |  |
 | `_arquivos_pc1` | 1 | 1.19 | 2026-11-18 |  |
 | `_arquivos_pc1/tmp_t_pesq` | 1 | 1.19 | 2026-11-18 |  |
-| `_instagram_link_temp` | 11 | 0.10 | 2026-12-27 |  |
-| `_registro` | 2 | 0.00 | 2026-12-29 |  |
+| `_instagram_link_temp` | 21 | 0.19 | 2026-12-30 |  |
+| `_registro` | 2 | 0.00 | 2026-12-30 |  |
 | `_sobras_pc2_23dez` | 3287 | 7.46 | 2026-12-23 |  |
 | `_sobras_pc2_23dez/Ky_1Dz7WXlY` | 742 | 2.43 | 2026-12-23 |  |
 | `_sobras_pc2_23dez/Ky_1Dz7WXlY/audio_cache` | 726 | 0.31 | 2026-12-22 |  |
@@ -32,11 +32,12 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `_sobras_pc2_23dez/N4CO_-J7BYo/audio_cache` | 1491 | 0.70 | 2026-12-23 |  |
 | `_sobras_pc2_23dez/N4CO_-J7BYo/cortes_longo` | 6 | 0.05 | 2026-12-23 |  |
 | `_teste_chefe` | 1 | 0.00 | 2019-12-07 |  |
-| `anime` | 839 | 685.77 | 2026-12-29 | pendentes antigos do anime (fora do formato das etapas). |
-| `anime/1_youtube_pendente` | 799 | 679.56 | 2026-12-29 | pendentes antigos do anime (fora do formato das etapas). |
+| `anime` | 846 | 689.35 | 2026-12-30 | pendentes antigos do anime (fora do formato das etapas). |
+| `anime/1_youtube_pendente` | 806 | 683.13 | 2026-12-30 | pendentes antigos do anime (fora do formato das etapas). |
 | `anime/1_youtube_pendente/-gUtUW2woXo_I_Was_Reborn__and_I_Refuse_to_Love_My_Co` | 1 | 0.60 | 2026-12-17 |  |
 | `anime/1_youtube_pendente/0Io4fQN_qSM_While_Everyone_Else_Can_Have_Only_1_Titl` | 7 | 5.94 | 2026-11-14 |  |
 | `anime/1_youtube_pendente/0w1FjXmgX0w_They_Kicked_Him_To_Die_In_The_Apocalypse` | 7 | 5.96 | 2026-11-15 |  |
+| `anime/1_youtube_pendente/1MMSY6jCyy4_Shy_Boy_x_Cosplay_Girl_AMV___Underachiev` | 1 | 0.06 | 2026-12-29 |  |
 | `anime/1_youtube_pendente/1sRs6jWTrG4_She_Rejected_Him_Many_Times___but_in_Th` | 1 | 0.94 | 2026-12-21 |  |
 | `anime/1_youtube_pendente/2c6D9DQlCoY_His_Face_Alone_Makes_Every_Girl_Fall_in` | 1 | 0.41 | 2026-12-14 |  |
 | `anime/1_youtube_pendente/2jtdp4vB1WQ_He_Commands_the_Sand_During_the_Sand_Apo` | 7 | 0.98 | 2026-10-30 |  |
@@ -53,6 +54,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `anime/1_youtube_pendente/5DoGv3EXHgc_REENCARNOU_como_VILÃO____E_tem_uma_ESP` | 7 | 5.72 | 2026-11-16 |  |
 | `anime/1_youtube_pendente/5FDtWi2JmuE_He_Builds_a_Shelter_in_Another_World_Bef` | 8 | 1.38 | 2026-11-02 |  |
 | `anime/1_youtube_pendente/5I98PYBuCx4_Perfect_World_Episode_44_Explained_in_Hi` | 1 | 0.12 | 2026-11-19 |  |
+| `anime/1_youtube_pendente/5MfhpJOkCKc_Dream_VS_Technoblade___100_000_Duel_ANAL` | 1 | 0.36 | 2026-12-29 |  |
 | `anime/1_youtube_pendente/5oxuVYcxks8_He_Was_Lvl_99_But_Got_Reincarnated_So_He` | 5 | 4.10 | 2026-11-11 |  |
 | `anime/1_youtube_pendente/5Zoe0LTQj8k_Badly_Explaining_the_ENTIRE_Plot_of_Blea` | 1 | 0.17 | 2026-12-08 |  |
 | `anime/1_youtube_pendente/65WBxTrMYGQ_Overpowered_Boy_Raised_By_Dragon_Hides_H` | 7 | 4.81 | 2026-11-14 |  |
@@ -94,12 +96,15 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `anime/1_youtube_pendente/BxGFwx_rul8_His_Ex_Girlfriend_wanted_to_Return_when` | 7 | 6.06 | 2026-11-12 |  |
 | `anime/1_youtube_pendente/BxIZfQ8h8Ew_5_He_got_into_the_Medieval_Age___began` | 7 | 3.03 | 2026-11-06 |  |
 | `anime/1_youtube_pendente/C3-yoO8wlU4_His_Home_is_the_Only_Safe_Zone_with_a_Pr` | 3 | 2.33 | 2026-11-04 |  |
+| `anime/1_youtube_pendente/C6xdHDP1dyk_Haite_Kudasai_Takamine_san_AMV___Falling` | 1 | 0.08 | 2026-12-30 |  |
 | `anime/1_youtube_pendente/C6YGjXsJFTI_He_Can_use_the_Portal_at_Home_to_Trade_F` | 1 | 1.13 | 2026-10-27 |  |
 | `anime/1_youtube_pendente/CCJQvNP-23Y_When_He_Took_In_a_Girl_from_1_200_years` | 7 | 0.84 | 2026-10-30 |  |
 | `anime/1_youtube_pendente/CcKF5576UIQ_Summer_Anime_2025_in_a_Nutshell` | 1 | 0.39 | 2026-12-05 |  |
 | `anime/1_youtube_pendente/cLF1aexIye0_He_Gets_the_Rarest_10_Star_Mythical_Tale` | 7 | 11.19 | 2026-11-03 |  |
 | `anime/1_youtube_pendente/CpDHf713inQ_While_Others_Have_One_Elemental_Powers_H` | 7 | 7.30 | 2026-11-04 |  |
 | `anime/1_youtube_pendente/ct6Yu61rlJw_The_Anime_That_Was_Too_Disturbing_For_Th` | 1 | 0.14 | 2026-12-17 |  |
+| `anime/1_youtube_pendente/d_Seo4-PnpQ_His_OP_Mental_Power_Shocks_the_Martial_S` | 1 | 1.46 | 2026-12-29 |  |
+| `anime/1_youtube_pendente/dCyilsnWb5Y_Best_Anime_I_watched___Summer_2025` | 1 | 0.27 | 2026-12-30 |  |
 | `anime/1_youtube_pendente/dLd0uCJVaEc_He_Opens_Loot_Boxes_in_his_Safe_Hideout` | 7 | 5.44 | 2026-11-10 |  |
 | `anime/1_youtube_pendente/DshSnbY3y8s_When_a_LEGENDARY_Mercenary_Goes_Into_Sch` | 4 | 3.89 | 2026-11-02 |  |
 | `anime/1_youtube_pendente/e2nIzNGXvmA_POOR_Guy_Receives_90_BILLION_To_Get_REVE` | 7 | 3.35 | 2026-11-13 |  |
@@ -131,6 +136,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `anime/1_youtube_pendente/hjNH-wf1jgI_No_Mana__No_Skills__He_Knows_What_Hard_W` | 7 | 4.13 | 2026-11-14 |  |
 | `anime/1_youtube_pendente/HZRTnl9uykk_When_the_Slave_Becomes_the__1_Mage_and_E` | 7 | 6.38 | 2026-11-10 |  |
 | `anime/1_youtube_pendente/i0G_8OjfTmw_Mysterious_Creatures_Rise_From_The_Water` | 1 | 0.60 | 2026-12-12 |  |
+| `anime/1_youtube_pendente/IlTF7q78VNs_Soul_Land__Part_1__ep_1_5_Mizo_movie_rec` | 1 | 0.16 | 2026-12-30 |  |
 | `anime/1_youtube_pendente/IqKAserXj3k_এন_ম____Suzume__2022__Anime_Explain_In_B` | 1 | 0.48 | 2026-12-04 |  |
 | `anime/1_youtube_pendente/iWIgK8o9pxE_He_Activated_the_Price_Drop_System___And` | 7 | 13.35 | 2026-11-20 |  |
 | `anime/1_youtube_pendente/iwSwCT20j2M_Perfect_World_Season_1_Episode_16__17__1` | 1 | 0.21 | 2026-11-19 |  |
@@ -206,6 +212,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `anime/1_youtube_pendente/Tv4TcuPT9JI_When_a_Top_Player_Gets_6_Unique_Traits_R` | 7 | 7.84 | 2026-11-14 |  |
 | `anime/1_youtube_pendente/Tv828JN1ZcM_He_Can_Upgrade_Anything_to_Its_Max_Level` | 3 | 5.08 | 2026-11-14 |  |
 | `anime/1_youtube_pendente/twEWDHwgyLU_FULL__Abandoned_By_His_Family_For_3_Yea` | 1 | 1.35 | 2026-12-24 |  |
+| `anime/1_youtube_pendente/tXS8nBfN-9A_Boy_Who_Lost_Everything_Becomes_The_STRO` | 1 | 1.18 | 2026-12-29 |  |
 | `anime/1_youtube_pendente/u7tN75GsgZw_He_Turned_into_a_Piece_of_Land___began_t` | 7 | 1.30 | 2026-10-30 |  |
 | `anime/1_youtube_pendente/uASBc5rNf2M_He_Turned_into_a_Piece_of_Land___began_t` | 7 | 2.78 | 2026-11-05 |  |
 | `anime/1_youtube_pendente/UbpF9WwdC4M_His_Classmates_Bullied_Him_but_Had_No_Id` | 1 | 1.79 | 2026-12-29 |  |
@@ -2498,14 +2505,14 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `cortes_juri_quadros/ypê_cap1_20261114` | 18 | 0.00 | 2026-11-18 |  |
 | `cortes_juri_quadros/zangetsu_cap1_20261102` | 18 | 0.00 | 2026-11-03 |  |
 | `hipercool` | 3299 | 43.56 | 2026-11-02 |  |
-| `hipercool-materiais` | 1384 | 48.73 | 2026-12-26 |  |
+| `hipercool-materiais` | 1385 | 48.78 | 2026-12-29 |  |
 | `hipercool-materiais/amostras_voz` | 156 | 2.74 | 2026-10-22 | sobras de treino/teste de voz já encerrados (pesos do Kaggle, dataset v3, fidelidade, referências). Volta: hipercool-materiais\bin\amostras_drive.py trazer <caminho>. Lista arquivo a arquivo: _NO_DRIVE.md em cada pasta. |
 | `hipercool-materiais/amostras_voz/clone2` | 54 | 0.68 | 2026-10-22 |  |
 | `hipercool-materiais/amostras_voz/dataset_v3` | 4 | 0.30 | 2026-10-22 |  |
 | `hipercool-materiais/amostras_voz/kaggle_conversor` | 6 | 0.19 | 2026-10-22 |  |
 | `hipercool-materiais/amostras_voz/kaggle_piloto` | 1 | 0.67 | 2026-10-22 |  |
 | `hipercool-materiais/amostras_voz/referencias` | 90 | 0.61 | 2026-10-21 |  |
-| `hipercool-materiais/anime` | 1004 | 31.42 | 2026-12-26 | vídeos-fonte do anime já usados (source.*) e vídeos de trabalho de pastas paradas. Volta sozinho quando o recap pede: fontes_drive.trazer. |
+| `hipercool-materiais/anime` | 1005 | 31.47 | 2026-12-29 | vídeos-fonte do anime já usados (source.*) e vídeos de trabalho de pastas paradas. Volta sozinho quando o recap pede: fontes_drive.trazer. |
 | `hipercool-materiais/anime/-6I5pX2GgRA_Henry_Ford_Built_an_American_Town_in_the` | 1 | 0.02 | 2026-11-18 |  |
 | `hipercool-materiais/anime/-efOpr6NrAk_Working_14_hours_a_day__Stop_fooling_you` | 1 | 0.02 | 2026-11-18 |  |
 | `hipercool-materiais/anime/-lHLzPYY1Z0_This_lone_T_Rex_has_been_trapped_on_an_i` | 13 | 0.05 | 2026-10-28 |  |
@@ -2979,6 +2986,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `hipercool-materiais/anime/u6_TwzK0xUc_Which_of_these_would_you_choose_to_live` | 1 | 0.05 | 2026-11-19 |  |
 | `hipercool-materiais/anime/u8OaZoqqtBg_This_Could_Save_Your_LIFE` | 1 | 0.02 | 2026-11-13 |  |
 | `hipercool-materiais/anime/U_wevs13qCQ_Meu_bebê_tem_super_poderes__kdrama__dora` | 3 | 0.08 | 2026-11-05 |  |
+| `hipercool-materiais/anime/UclbgkRA57o_The_Apocalypse_Turned_Vehicles_Into_Mech` | 1 | 0.05 | 2026-12-29 |  |
 | `hipercool-materiais/anime/uCQl_JRdcn4_ÀS_MELHORES_TRANSFORMAÇÕES_DO_NARUTO__na` | 1 | 0.03 | 2026-11-19 |  |
 | `hipercool-materiais/anime/udgzx8T_b9I_scene__clips__fyp__viral__reels` | 1 | 0.02 | 2026-11-18 |  |
 | `hipercool-materiais/anime/UECIHIKgsMM_O_que_é_a_Kangu__Como_Vai_POTENCIALIZAR` | 1 | 0.02 | 2026-11-17 |  |
@@ -3232,6 +3240,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `manhwa-react/postados/historias` | 14 | 0.12 | 2026-10-07 |  |
 | `manhwa-react/postados/react` | 50 | 1.12 | 2026-10-12 |  |
 | `manhwa-react/rede_marca` | 78 | 1.36 | 2026-10-12 | rede de canais react (postados, rede_marca, nao-usados). |
+| `meet` | 2 | 0.02 | 2026-12-29 |  |
 | `ms-energy` | 206 | 1.51 | 2026-11-21 | MS Energy (cliente): postados. |
 | `ms-energy/3_stories` | 31 | 0.06 | 2026-11-20 | MS Energy (cliente): postados. |
 | `ms-energy/3_stories/_` | 31 | 0.06 | 2026-11-20 |  |
@@ -3239,8 +3248,8 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `ms-energy/reels_globo` | 78 | 0.63 | 2026-11-21 | MS Energy (cliente): postados. |
 | `ms-energy/shorts_veo` | 9 | 0.05 | 2026-11-01 | MS Energy (cliente): postados. |
 | `ms-energy/shorts_veo_barrados` | 2 | 0.01 | 2026-10-22 | MS Energy (cliente): postados. |
-| `parceiro` | 12511 | 274.88 | 2026-12-29 | Shorts do recap de parceiros (postar.json fica no PC; sai 3 dias depois de público no YouTube). |
-| `parceiro/1_youtube` | 73 | 0.91 | 2026-11-23 | etapa: já saiu no YouTube (falta TikTok/Instagram) (catálogo/etapas do postador) |
+| `parceiro` | 12642 | 277.67 | 2026-12-30 | Shorts do recap de parceiros (postar.json fica no PC; sai 3 dias depois de público no YouTube). |
+| `parceiro/1_youtube` | 72 | 0.89 | 2026-11-23 | etapa: já saiu no YouTube (falta TikTok/Instagram) (catálogo/etapas do postador) |
 | `parceiro/1_youtube/a-cursed-girl-and-her-protector-pig_cap1_20261018_id` | 2 | 0.04 | 2026-10-19 |  |
 | `parceiro/1_youtube/a-namorada-de-infância_cap1_20261020` | 2 | 0.03 | 2026-10-22 |  |
 | `parceiro/1_youtube/boy-discovered-his_cap1_20261020` | 2 | 0.03 | 2026-10-22 |  |
@@ -3262,7 +3271,6 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/1_youtube/sem-obra-34e3ba_cap1_20261122` | 2 | 0.01 | 2026-11-22 |  |
 | `parceiro/1_youtube/sem-obra-3db133_cap1_20261030` | 1 | 0.00 | 2026-11-02 |  |
 | `parceiro/1_youtube/sem-obra-422806_cap1_20261031` | 1 | 0.02 | 2026-10-31 |  |
-| `parceiro/1_youtube/sem-obra-47e07b_cap1_20261031` | 1 | 0.02 | 2026-10-31 |  |
 | `parceiro/1_youtube/sem-obra-48014e_cap1_20261101` | 2 | 0.02 | 2026-11-03 |  |
 | `parceiro/1_youtube/sem-obra-4c159b_cap1_20261105` | 2 | 0.02 | 2026-11-07 |  |
 | `parceiro/1_youtube/sem-obra-4cf896_cap1_20261031` | 2 | 0.02 | 2026-11-03 |  |
@@ -3285,7 +3293,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/1_youtube/this-manhwa-took_cap1_20261020_it` | 1 | 0.00 | 2026-10-21 |  |
 | `parceiro/1_youtube/was-struck-black_cap1_20261018` | 2 | 0.03 | 2026-10-19 |  |
 | `parceiro/1_youtube/xo-kitty_cap1_20261031` | 1 | 0.02 | 2026-10-31 |  |
-| `parceiro/2_tiktok` | 3569 | 63.77 | 2026-12-25 | etapa: já saiu no YouTube e no TikTok (catálogo/etapas do postador) |
+| `parceiro/2_tiktok` | 3690 | 66.00 | 2026-12-28 | etapa: já saiu no YouTube e no TikTok (catálogo/etapas do postador) |
 | `parceiro/2_tiktok/100meters_cap1_20261219` | 1 | 0.04 | 2026-12-19 |  |
 | `parceiro/2_tiktok/2026-kdrama_cap1_20261215` | 1 | 0.01 | 2026-12-15 |  |
 | `parceiro/2_tiktok/999-aura-moments-in-football_cap1_20261109` | 1 | 0.02 | 2026-11-09 |  |
@@ -3444,6 +3452,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/como-o-míssil-enxerga-o-avião_cap1_20261105` | 2 | 0.01 | 2026-11-06 |  |
 | `parceiro/2_tiktok/conta-a-virada_cap1_20261210` | 1 | 0.01 | 2026-12-10 |  |
 | `parceiro/2_tiktok/conta-a-virada_cap1_20261219` | 1 | 0.02 | 2026-12-19 |  |
+| `parceiro/2_tiktok/copper_cap1_20261124` | 1 | 0.03 | 2026-11-24 |  |
 | `parceiro/2_tiktok/corte-de-papel_cap1_20261114` | 1 | 0.01 | 2026-11-14 |  |
 | `parceiro/2_tiktok/could-this-kid-shut-down-gojo_cap1_20261107` | 1 | 0.02 | 2026-11-07 |  |
 | `parceiro/2_tiktok/counterattack_cap1_20261018` | 2 | 0.04 | 2026-10-18 |  |
@@ -3657,6 +3666,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/homem-aranha_cap1_20261115` | 1 | 0.05 | 2026-11-15 |  |
 | `parceiro/2_tiktok/hometown-cha-cha-cha_cap1_20261221` | 1 | 0.00 | 2026-12-22 |  |
 | `parceiro/2_tiktok/horns-in-the-heat_cap1_20261110` | 1 | 0.03 | 2026-11-19 |  |
+| `parceiro/2_tiktok/how-does-a-snake-rattle-make-sound_cap1_20261109` | 1 | 0.01 | 2026-11-17 |  |
 | `parceiro/2_tiktok/how-dogs-drink-water_cap1_20261109` | 1 | 0.01 | 2026-11-18 |  |
 | `parceiro/2_tiktok/how-far-can-salt-melt-ice_cap1_20261105` | 1 | 0.01 | 2026-11-06 |  |
 | `parceiro/2_tiktok/how-is-a-drum-made-curiosity-curious_cap1_20261106` | 2 | 0.05 | 2026-11-09 |  |
@@ -4008,6 +4018,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/pokémon_cap1_20261114` | 1 | 0.03 | 2026-11-14 |  |
 | `parceiro/2_tiktok/pokémon_cap1_20261202` | 1 | 0.01 | 2026-12-03 |  |
 | `parceiro/2_tiktok/pokémon_cap1_20261221` | 1 | 0.01 | 2026-12-21 |  |
+| `parceiro/2_tiktok/pokémon_cap1_20261227` | 1 | 0.01 | 2026-12-27 |  |
 | `parceiro/2_tiktok/ps6_cap1_20261028` | 3 | 0.00 | 2026-10-31 |  |
 | `parceiro/2_tiktok/quando-ele-morrer-pegue-a-arma_cap1_20261203` | 1 | 0.02 | 2026-12-03 |  |
 | `parceiro/2_tiktok/rakudai-kenja-no-gakuin-musou_cap1_20261105` | 1 | 0.04 | 2026-11-05 |  |
@@ -4050,6 +4061,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-005bbc_cap1_20261202` | 1 | 0.04 | 2026-12-04 |  |
 | `parceiro/2_tiktok/sem-obra-0063b0_cap1_20261103` | 2 | 0.03 | 2026-11-04 |  |
 | `parceiro/2_tiktok/sem-obra-006509_cap1_20261120` | 1 | 0.04 | 2026-11-21 |  |
+| `parceiro/2_tiktok/sem-obra-006858_cap1_20261211` | 1 | 0.01 | 2026-12-11 |  |
 | `parceiro/2_tiktok/sem-obra-007462_cap1_20261124` | 1 | 0.03 | 2026-11-24 |  |
 | `parceiro/2_tiktok/sem-obra-009273_cap1_20261217` | 1 | 0.02 | 2026-12-17 |  |
 | `parceiro/2_tiktok/sem-obra-00bb33_cap1_20261204` | 1 | 0.02 | 2026-12-04 |  |
@@ -4067,6 +4079,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-016a41_cap1_20261111_id` | 1 | 0.05 | 2026-11-11 |  |
 | `parceiro/2_tiktok/sem-obra-016d8d_cap1_20261216` | 1 | 0.01 | 2026-12-16 |  |
 | `parceiro/2_tiktok/sem-obra-0178a9_cap1_20261207` | 1 | 0.02 | 2026-12-07 |  |
+| `parceiro/2_tiktok/sem-obra-01a37f_cap1_20261209` | 1 | 0.02 | 2026-12-09 |  |
 | `parceiro/2_tiktok/sem-obra-01adb6_cap1_20261220` | 1 | 0.01 | 2026-12-21 |  |
 | `parceiro/2_tiktok/sem-obra-01b66c_cap1_20261112` | 1 | 0.03 | 2026-11-16 |  |
 | `parceiro/2_tiktok/sem-obra-01bbee_cap1_20261201` | 1 | 0.02 | 2026-12-01 |  |
@@ -4088,6 +4101,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-0260e0_cap1_20261027` | 2 | 0.01 | 2026-10-28 |  |
 | `parceiro/2_tiktok/sem-obra-028142_cap1_20261215` | 1 | 0.02 | 2026-12-15 |  |
 | `parceiro/2_tiktok/sem-obra-0289a9_cap1_20261114` | 1 | 0.02 | 2026-11-15 |  |
+| `parceiro/2_tiktok/sem-obra-028be0_cap1_20261227` | 1 | 0.02 | 2026-12-27 |  |
 | `parceiro/2_tiktok/sem-obra-02da9d_cap1_20261202` | 1 | 0.03 | 2026-12-02 |  |
 | `parceiro/2_tiktok/sem-obra-02dd36_cap1_20261110` | 1 | 0.01 | 2026-11-10 |  |
 | `parceiro/2_tiktok/sem-obra-02eaaf_cap1_20261108` | 1 | 0.03 | 2026-11-08 |  |
@@ -4098,11 +4112,14 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-0327c5_cap1_20261207` | 1 | 0.02 | 2026-12-07 |  |
 | `parceiro/2_tiktok/sem-obra-0330f4_cap1_20261119` | 1 | 0.01 | 2026-12-01 |  |
 | `parceiro/2_tiktok/sem-obra-033b78_cap1_20261115` | 1 | 0.01 | 2026-11-15 |  |
+| `parceiro/2_tiktok/sem-obra-0356d5_cap1_20261227` | 1 | 0.01 | 2026-12-27 |  |
 | `parceiro/2_tiktok/sem-obra-0357e3_cap1_20261027` | 2 | 0.02 | 2026-10-28 |  |
 | `parceiro/2_tiktok/sem-obra-037748_cap1_20261105` | 2 | 0.01 | 2026-11-07 |  |
 | `parceiro/2_tiktok/sem-obra-038158_cap1_20261217` | 1 | 0.02 | 2026-12-17 |  |
 | `parceiro/2_tiktok/sem-obra-038fb8_cap1_20261030` | 2 | 0.01 | 2026-10-31 |  |
 | `parceiro/2_tiktok/sem-obra-039b46_cap1_20261121` | 1 | 0.06 | 2026-11-21 |  |
+| `parceiro/2_tiktok/sem-obra-03d943_cap1_20261211` | 1 | 0.02 | 2026-12-12 |  |
+| `parceiro/2_tiktok/sem-obra-03f28c_cap1_20261227` | 1 | 0.02 | 2026-12-28 |  |
 | `parceiro/2_tiktok/sem-obra-03f7db_cap1_20261123` | 1 | 0.01 | 2026-11-23 |  |
 | `parceiro/2_tiktok/sem-obra-0401f9_cap1_20261024` | 2 | 0.01 | 2026-10-31 |  |
 | `parceiro/2_tiktok/sem-obra-04039a_cap1_20261112` | 1 | 0.01 | 2026-11-12 |  |
@@ -4126,6 +4143,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-04f19c_cap1_20261026` | 1 | 0.02 | 2026-10-26 |  |
 | `parceiro/2_tiktok/sem-obra-04f343_cap1_20261114` | 1 | 0.03 | 2026-11-14 |  |
 | `parceiro/2_tiktok/sem-obra-050881_cap1_20261219` | 1 | 0.02 | 2026-12-19 |  |
+| `parceiro/2_tiktok/sem-obra-050fe6_cap1_20261220` | 1 | 0.01 | 2026-12-21 |  |
 | `parceiro/2_tiktok/sem-obra-0527ed_cap1_20261210` | 1 | 0.02 | 2026-12-10 |  |
 | `parceiro/2_tiktok/sem-obra-052fe4_cap1_20261209` | 1 | 0.01 | 2026-12-10 |  |
 | `parceiro/2_tiktok/sem-obra-0556c8_cap1_20261210` | 1 | 0.01 | 2026-12-10 |  |
@@ -4221,6 +4239,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-0b88d9_cap1_20261214` | 1 | 0.02 | 2026-12-14 |  |
 | `parceiro/2_tiktok/sem-obra-0ba3da_cap1_20261111` | 1 | 0.03 | 2026-11-11 |  |
 | `parceiro/2_tiktok/sem-obra-0bb7d6_cap1_20261210` | 1 | 0.02 | 2026-12-10 |  |
+| `parceiro/2_tiktok/sem-obra-0bd82e_cap1_20261227` | 1 | 0.03 | 2026-12-27 |  |
 | `parceiro/2_tiktok/sem-obra-0bdd97_cap1_20261212` | 1 | 0.01 | 2026-12-12 |  |
 | `parceiro/2_tiktok/sem-obra-0be25e_cap1_20261105` | 2 | 0.04 | 2026-11-05 |  |
 | `parceiro/2_tiktok/sem-obra-0be896_cap1_20261218` | 1 | 0.01 | 2026-12-18 |  |
@@ -4290,10 +4309,12 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-0ff66f_cap1_20261125` | 1 | 0.03 | 2026-11-25 |  |
 | `parceiro/2_tiktok/sem-obra-10234e_cap1_20261122` | 1 | 0.03 | 2026-11-22 |  |
 | `parceiro/2_tiktok/sem-obra-102f6f_cap1_20261220` | 1 | 0.03 | 2026-12-20 |  |
+| `parceiro/2_tiktok/sem-obra-103b3d_cap1_20261227` | 1 | 0.03 | 2026-12-27 |  |
 | `parceiro/2_tiktok/sem-obra-103e5a_cap1_20261118` | 1 | 0.02 | 2026-11-18 |  |
 | `parceiro/2_tiktok/sem-obra-104869_cap1_20261216` | 1 | 0.02 | 2026-12-16 |  |
 | `parceiro/2_tiktok/sem-obra-105c05_cap1_20261109` | 1 | 0.02 | 2026-11-18 |  |
 | `parceiro/2_tiktok/sem-obra-109802_cap1_20261114` | 1 | 0.05 | 2026-11-14 |  |
+| `parceiro/2_tiktok/sem-obra-10a8fe_cap1_20261210` | 1 | 0.02 | 2026-12-10 |  |
 | `parceiro/2_tiktok/sem-obra-10f3ec_cap1_20261203` | 1 | 0.02 | 2026-12-03 |  |
 | `parceiro/2_tiktok/sem-obra-10fef2_cap1_20261119` | 1 | 0.03 | 2026-11-19 |  |
 | `parceiro/2_tiktok/sem-obra-110e14_cap1_20261027` | 1 | 0.04 | 2026-10-27 |  |
@@ -4305,6 +4326,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-116e63_cap1_20261123` | 1 | 0.02 | 2026-11-23 |  |
 | `parceiro/2_tiktok/sem-obra-11970e_cap1_20261223` | 1 | 0.02 | 2026-12-23 |  |
 | `parceiro/2_tiktok/sem-obra-119c24_cap1_20261114` | 1 | 0.06 | 2026-11-14 |  |
+| `parceiro/2_tiktok/sem-obra-11b2f9_cap1_20261118` | 1 | 0.02 | 2026-11-18 |  |
 | `parceiro/2_tiktok/sem-obra-11e24d_cap1_20261114` | 1 | 0.03 | 2026-11-19 |  |
 | `parceiro/2_tiktok/sem-obra-11f185_cap1_20261223` | 1 | 0.03 | 2026-12-23 |  |
 | `parceiro/2_tiktok/sem-obra-11f247_cap1_20261204` | 1 | 0.02 | 2026-12-04 |  |
@@ -4323,6 +4345,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-12c122_cap1_20261106` | 1 | 0.03 | 2026-11-06 |  |
 | `parceiro/2_tiktok/sem-obra-12e749_cap1_20261117` | 1 | 0.03 | 2026-11-18 |  |
 | `parceiro/2_tiktok/sem-obra-13027d_cap1_20261128` | 1 | 0.01 | 2026-11-29 |  |
+| `parceiro/2_tiktok/sem-obra-130aa2_cap1_20261215` | 1 | 0.03 | 2026-12-15 |  |
 | `parceiro/2_tiktok/sem-obra-130acd_cap1_20261111` | 1 | 0.04 | 2026-11-11 |  |
 | `parceiro/2_tiktok/sem-obra-1321c1_cap1_20261117` | 1 | 0.01 | 2026-11-18 |  |
 | `parceiro/2_tiktok/sem-obra-134397_cap1_20261219` | 1 | 0.01 | 2026-12-20 |  |
@@ -4346,6 +4369,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-145f53_cap1_20261120` | 1 | 0.02 | 2026-11-21 |  |
 | `parceiro/2_tiktok/sem-obra-145f81_cap1_20261119` | 1 | 0.04 | 2026-11-19 |  |
 | `parceiro/2_tiktok/sem-obra-147413_cap1_20261206` | 1 | 0.01 | 2026-12-06 |  |
+| `parceiro/2_tiktok/sem-obra-147bae_cap1_20261114` | 1 | 0.02 | 2026-11-14 |  |
 | `parceiro/2_tiktok/sem-obra-14dfd6_cap1_20261203` | 1 | 0.02 | 2026-12-03 |  |
 | `parceiro/2_tiktok/sem-obra-14e395_cap1_20261116` | 1 | 0.03 | 2026-11-16 |  |
 | `parceiro/2_tiktok/sem-obra-14ebec_cap1_20261123` | 1 | 0.01 | 2026-11-23 |  |
@@ -4356,6 +4380,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-1578f3_cap1_20261204` | 1 | 0.01 | 2026-12-04 |  |
 | `parceiro/2_tiktok/sem-obra-157b61_cap1_20261216` | 1 | 0.02 | 2026-12-16 |  |
 | `parceiro/2_tiktok/sem-obra-159a33_cap1_20261108` | 2 | 0.03 | 2026-11-10 |  |
+| `parceiro/2_tiktok/sem-obra-15bf7f_cap1_20261227` | 1 | 0.01 | 2026-12-27 |  |
 | `parceiro/2_tiktok/sem-obra-15c062_cap1_20261122` | 1 | 0.02 | 2026-11-23 |  |
 | `parceiro/2_tiktok/sem-obra-15dbc4_cap1_20261115` | 1 | 0.02 | 2026-11-15 |  |
 | `parceiro/2_tiktok/sem-obra-15dbe0_cap1_20261122` | 1 | 0.03 | 2026-11-22 |  |
@@ -4369,9 +4394,12 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-163c3d_cap1_20261218` | 1 | 0.02 | 2026-12-18 |  |
 | `parceiro/2_tiktok/sem-obra-164a4b_cap1_20261202` | 1 | 0.02 | 2026-12-04 |  |
 | `parceiro/2_tiktok/sem-obra-1672a5_cap1_20261211` | 1 | 0.04 | 2026-12-11 |  |
+| `parceiro/2_tiktok/sem-obra-1685da_cap1_20261213` | 1 | 0.02 | 2026-12-13 |  |
 | `parceiro/2_tiktok/sem-obra-168ed8_cap1_20261122` | 1 | 0.03 | 2026-11-22 |  |
+| `parceiro/2_tiktok/sem-obra-169bcc_cap1_20261125` | 1 | 0.03 | 2026-11-25 |  |
 | `parceiro/2_tiktok/sem-obra-16ad03_cap1_20261118` | 1 | 0.01 | 2026-11-18 |  |
 | `parceiro/2_tiktok/sem-obra-16b193_cap1_20261114` | 1 | 0.02 | 2026-11-14 |  |
+| `parceiro/2_tiktok/sem-obra-16ba5d_cap1_20261227` | 1 | 0.01 | 2026-12-27 |  |
 | `parceiro/2_tiktok/sem-obra-16c0ab_cap1_20261106` | 2 | 0.03 | 2026-11-08 |  |
 | `parceiro/2_tiktok/sem-obra-16c75c_cap1_20261114` | 1 | 0.04 | 2026-11-14 |  |
 | `parceiro/2_tiktok/sem-obra-16cb35_cap1_20261028` | 2 | 0.02 | 2026-10-28 |  |
@@ -4381,6 +4409,8 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-16f290_cap1_20261220` | 1 | 0.02 | 2026-12-20 |  |
 | `parceiro/2_tiktok/sem-obra-16f5e6_cap1_20261109` | 1 | 0.04 | 2026-11-09 |  |
 | `parceiro/2_tiktok/sem-obra-16fbf1_cap1_20261210` | 1 | 0.02 | 2026-12-10 |  |
+| `parceiro/2_tiktok/sem-obra-16fefb_cap1_20261208` | 1 | 0.03 | 2026-12-08 |  |
+| `parceiro/2_tiktok/sem-obra-171792_cap1_20261227` | 1 | 0.02 | 2026-12-28 |  |
 | `parceiro/2_tiktok/sem-obra-172087_cap1_20261219` | 1 | 0.02 | 2026-12-19 |  |
 | `parceiro/2_tiktok/sem-obra-172a30_cap1_20261122` | 1 | 0.07 | 2026-11-22 |  |
 | `parceiro/2_tiktok/sem-obra-172ad0_cap1_20261108` | 2 | 0.02 | 2026-11-10 |  |
@@ -4399,6 +4429,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-1833b2_cap1_20261213` | 1 | 0.02 | 2026-12-13 |  |
 | `parceiro/2_tiktok/sem-obra-1835e4_cap1_20261114` | 1 | 0.02 | 2026-11-14 |  |
 | `parceiro/2_tiktok/sem-obra-18376e_cap1_20261024` | 2 | 0.01 | 2026-10-24 |  |
+| `parceiro/2_tiktok/sem-obra-18592b_cap1_20261221` | 1 | 0.02 | 2026-12-22 |  |
 | `parceiro/2_tiktok/sem-obra-186f76_cap1_20261124` | 1 | 0.02 | 2026-11-25 |  |
 | `parceiro/2_tiktok/sem-obra-18ac77_cap1_20261208` | 1 | 0.02 | 2026-12-08 |  |
 | `parceiro/2_tiktok/sem-obra-18d760_cap1_20261105` | 2 | 0.03 | 2026-11-06 |  |
@@ -4430,6 +4461,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-1aa688_cap1_20261211` | 1 | 0.02 | 2026-12-12 |  |
 | `parceiro/2_tiktok/sem-obra-1ab0fa_cap1_20261114` | 1 | 0.02 | 2026-11-14 |  |
 | `parceiro/2_tiktok/sem-obra-1ab645_cap1_20261129` | 1 | 0.02 | 2026-11-29 |  |
+| `parceiro/2_tiktok/sem-obra-1adf6a_cap1_20261119` | 1 | 0.03 | 2026-11-19 |  |
 | `parceiro/2_tiktok/sem-obra-1af2cc_cap1_20261122` | 1 | 0.02 | 2026-11-22 |  |
 | `parceiro/2_tiktok/sem-obra-1afdf9_cap1_20261111` | 1 | 0.02 | 2026-11-11 |  |
 | `parceiro/2_tiktok/sem-obra-1b059d_cap1_20261118` | 1 | 0.02 | 2026-11-18 |  |
@@ -4438,6 +4470,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-1b42bf_cap1_20261107` | 1 | 0.04 | 2026-11-07 |  |
 | `parceiro/2_tiktok/sem-obra-1b502d_cap1_20261208` | 1 | 0.01 | 2026-12-08 |  |
 | `parceiro/2_tiktok/sem-obra-1b7f9e_cap1_20261114` | 1 | 0.02 | 2026-11-14 |  |
+| `parceiro/2_tiktok/sem-obra-1ba02c_cap1_20261214` | 1 | 0.02 | 2026-12-15 |  |
 | `parceiro/2_tiktok/sem-obra-1bb207_cap1_20261219` | 1 | 0.02 | 2026-12-19 |  |
 | `parceiro/2_tiktok/sem-obra-1bc764_cap1_20261120` | 2 | 0.02 | 2026-12-04 |  |
 | `parceiro/2_tiktok/sem-obra-1bc811_cap1_20261217` | 1 | 0.01 | 2026-12-17 |  |
@@ -4450,6 +4483,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-1c8e03_cap1_20261209` | 1 | 0.02 | 2026-12-09 |  |
 | `parceiro/2_tiktok/sem-obra-1c955d_cap1_20261224` | 1 | 0.01 | 2026-12-25 |  |
 | `parceiro/2_tiktok/sem-obra-1cc5f4_cap1_20261030` | 2 | 0.02 | 2026-11-02 |  |
+| `parceiro/2_tiktok/sem-obra-1cf432_cap1_20261222` | 1 | 0.02 | 2026-12-22 |  |
 | `parceiro/2_tiktok/sem-obra-1cfabf_cap1_20261120` | 1 | 0.01 | 2026-11-20 |  |
 | `parceiro/2_tiktok/sem-obra-1d0e83_cap1_20261219` | 1 | 0.03 | 2026-12-20 |  |
 | `parceiro/2_tiktok/sem-obra-1d12d1_cap1_20261111_en` | 1 | 0.03 | 2026-11-12 |  |
@@ -4458,6 +4492,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-1d5dd3_cap1_20261029` | 2 | 0.01 | 2026-10-30 |  |
 | `parceiro/2_tiktok/sem-obra-1d9147_cap1_20261123` | 1 | 0.02 | 2026-11-23 |  |
 | `parceiro/2_tiktok/sem-obra-1db415_cap1_20261214` | 1 | 0.04 | 2026-12-15 |  |
+| `parceiro/2_tiktok/sem-obra-1dd0e3_cap1_20261125` | 1 | 0.02 | 2026-11-25 |  |
 | `parceiro/2_tiktok/sem-obra-1dde31_cap1_20261122` | 1 | 0.03 | 2026-11-22 |  |
 | `parceiro/2_tiktok/sem-obra-1de22c_cap1_20261110` | 1 | 0.01 | 2026-11-10 |  |
 | `parceiro/2_tiktok/sem-obra-1def3e_cap1_20261222` | 1 | 0.03 | 2026-12-22 |  |
@@ -4564,6 +4599,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-273abe_cap1_20261204` | 1 | 0.03 | 2026-12-04 |  |
 | `parceiro/2_tiktok/sem-obra-27877d_cap1_20261128` | 1 | 0.02 | 2026-11-29 |  |
 | `parceiro/2_tiktok/sem-obra-278cc0_cap1_20261027_vi` | 2 | 0.01 | 2026-10-29 |  |
+| `parceiro/2_tiktok/sem-obra-2792b9_cap1_20261120` | 1 | 0.02 | 2026-11-20 |  |
 | `parceiro/2_tiktok/sem-obra-2798bb_cap1_20261111` | 1 | 0.01 | 2026-11-11 |  |
 | `parceiro/2_tiktok/sem-obra-27c266_cap1_20261106` | 2 | 0.02 | 2026-11-07 |  |
 | `parceiro/2_tiktok/sem-obra-27c47b_cap1_20261118` | 1 | 0.02 | 2026-11-18 |  |
@@ -4598,9 +4634,11 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-2a1b69_cap1_20261105` | 2 | 0.05 | 2026-11-06 |  |
 | `parceiro/2_tiktok/sem-obra-2a2577_cap1_20261211` | 1 | 0.01 | 2026-12-11 |  |
 | `parceiro/2_tiktok/sem-obra-2a315e_cap1_20261208` | 2 | 0.02 | 2026-12-09 |  |
+| `parceiro/2_tiktok/sem-obra-2a879b_cap1_20261214` | 1 | 0.03 | 2026-12-14 |  |
 | `parceiro/2_tiktok/sem-obra-2a8fde_cap1_20261210` | 1 | 0.02 | 2026-12-10 |  |
 | `parceiro/2_tiktok/sem-obra-2aa514_cap1_20261109` | 1 | 0.03 | 2026-11-09 |  |
 | `parceiro/2_tiktok/sem-obra-2ab1d5_cap1_20261117` | 1 | 0.02 | 2026-11-17 |  |
+| `parceiro/2_tiktok/sem-obra-2acf36_cap1_20261122` | 1 | 0.02 | 2026-11-22 |  |
 | `parceiro/2_tiktok/sem-obra-2afba8_cap1_20261106` | 2 | 0.02 | 2026-11-09 |  |
 | `parceiro/2_tiktok/sem-obra-2afe81_cap1_20261213` | 1 | 0.03 | 2026-12-13 |  |
 | `parceiro/2_tiktok/sem-obra-2b2693_cap1_20261027` | 1 | 0.03 | 2026-10-27 |  |
@@ -4608,6 +4646,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-2b3f2b_cap1_20261029` | 2 | 0.03 | 2026-10-30 |  |
 | `parceiro/2_tiktok/sem-obra-2b4c0a_cap1_20261031` | 2 | 0.01 | 2026-11-02 |  |
 | `parceiro/2_tiktok/sem-obra-2b5a47_cap1_20261118` | 1 | 0.01 | 2026-11-18 |  |
+| `parceiro/2_tiktok/sem-obra-2b6f73_cap1_20261212` | 1 | 0.03 | 2026-12-12 |  |
 | `parceiro/2_tiktok/sem-obra-2b78da_cap1_20261114` | 1 | 0.01 | 2026-11-14 |  |
 | `parceiro/2_tiktok/sem-obra-2bbfd5_cap1_20261120` | 1 | 0.03 | 2026-11-20 |  |
 | `parceiro/2_tiktok/sem-obra-2bc08d_cap1_20261031` | 2 | 0.02 | 2026-11-01 |  |
@@ -4639,6 +4678,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-2eabce_cap1_20261119` | 1 | 0.01 | 2026-11-20 |  |
 | `parceiro/2_tiktok/sem-obra-2ec520_cap1_20261105` | 2 | 0.02 | 2026-11-06 |  |
 | `parceiro/2_tiktok/sem-obra-2f2148_cap1_20261114` | 1 | 0.03 | 2026-11-14 |  |
+| `parceiro/2_tiktok/sem-obra-2f226d_cap1_20261114` | 1 | 0.01 | 2026-11-15 |  |
 | `parceiro/2_tiktok/sem-obra-2f354e_cap1_20261217` | 1 | 0.02 | 2026-12-17 |  |
 | `parceiro/2_tiktok/sem-obra-2f46ce_cap1_20261109` | 1 | 0.03 | 2026-11-09 |  |
 | `parceiro/2_tiktok/sem-obra-2fa76a_cap1_20261116` | 1 | 0.02 | 2026-11-16 |  |
@@ -4653,6 +4693,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-304310_cap1_20261119` | 1 | 0.04 | 2026-11-19 |  |
 | `parceiro/2_tiktok/sem-obra-30a12f_cap1_20261215` | 1 | 0.03 | 2026-12-16 |  |
 | `parceiro/2_tiktok/sem-obra-30a1b0_cap1_20261217` | 1 | 0.02 | 2026-12-17 |  |
+| `parceiro/2_tiktok/sem-obra-30a28b_cap1_20261209` | 1 | 0.02 | 2026-12-09 |  |
 | `parceiro/2_tiktok/sem-obra-30b906_cap1_20261027` | 2 | 0.01 | 2026-10-28 |  |
 | `parceiro/2_tiktok/sem-obra-30bd12_cap1_20261208` | 2 | 0.01 | 2026-12-09 |  |
 | `parceiro/2_tiktok/sem-obra-30e09b_cap1_20261113` | 2 | 0.01 | 2026-11-18 |  |
@@ -4665,6 +4706,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-3147a5_cap1_20261120` | 1 | 0.02 | 2026-11-21 |  |
 | `parceiro/2_tiktok/sem-obra-318934_cap1_20261114` | 1 | 0.02 | 2026-11-14 |  |
 | `parceiro/2_tiktok/sem-obra-31aa54_cap1_20261110` | 1 | 0.02 | 2026-11-15 |  |
+| `parceiro/2_tiktok/sem-obra-31aa54_cap1_20261110_ru` | 1 | 0.02 | 2026-11-15 |  |
 | `parceiro/2_tiktok/sem-obra-31b6ba_cap1_20261212` | 1 | 0.01 | 2026-12-12 |  |
 | `parceiro/2_tiktok/sem-obra-31baa2_cap1_20261025` | 2 | 0.02 | 2026-10-26 |  |
 | `parceiro/2_tiktok/sem-obra-31c93f_cap1_20261218` | 1 | 0.02 | 2026-12-18 |  |
@@ -4682,6 +4724,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-3264d9_cap1_20261122` | 1 | 0.02 | 2026-11-23 |  |
 | `parceiro/2_tiktok/sem-obra-3279fa_cap1_20261104` | 2 | 0.05 | 2026-11-04 |  |
 | `parceiro/2_tiktok/sem-obra-32bc24_cap1_20261116` | 1 | 0.03 | 2026-11-17 |  |
+| `parceiro/2_tiktok/sem-obra-32bd94_cap1_20261121` | 1 | 0.02 | 2026-11-21 |  |
 | `parceiro/2_tiktok/sem-obra-32c589_cap1_20261111` | 1 | 0.01 | 2026-11-11 |  |
 | `parceiro/2_tiktok/sem-obra-32d3a0_cap1_20261114` | 1 | 0.03 | 2026-11-14 |  |
 | `parceiro/2_tiktok/sem-obra-330d42_cap1_20261219` | 1 | 0.02 | 2026-12-19 |  |
@@ -4699,6 +4742,8 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-3471e9_cap1_20261111` | 1 | 0.05 | 2026-11-11 |  |
 | `parceiro/2_tiktok/sem-obra-347c3e_cap1_20261208` | 2 | 0.02 | 2026-12-09 |  |
 | `parceiro/2_tiktok/sem-obra-347e9e_cap1_20261221` | 1 | 0.01 | 2026-12-22 |  |
+| `parceiro/2_tiktok/sem-obra-3482ec_cap1_20261128` | 1 | 0.02 | 2026-11-28 |  |
+| `parceiro/2_tiktok/sem-obra-34979d_cap1_20261206` | 1 | 0.02 | 2026-12-06 |  |
 | `parceiro/2_tiktok/sem-obra-34ae9b_cap1_20261114` | 1 | 0.02 | 2026-11-15 |  |
 | `parceiro/2_tiktok/sem-obra-34cbd1_cap1_20261027_th` | 2 | 0.02 | 2026-10-30 |  |
 | `parceiro/2_tiktok/sem-obra-34ec11_cap1_20261108` | 1 | 0.02 | 2026-11-08 |  |
@@ -4712,6 +4757,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-35b7cc_cap1_20261025` | 1 | 0.01 | 2026-10-25 |  |
 | `parceiro/2_tiktok/sem-obra-35d84b_cap1_20261207` | 1 | 0.02 | 2026-12-07 |  |
 | `parceiro/2_tiktok/sem-obra-35e872_cap1_20261112` | 1 | 0.05 | 2026-11-12 |  |
+| `parceiro/2_tiktok/sem-obra-360a76_cap1_20261204` | 1 | 0.01 | 2026-12-04 |  |
 | `parceiro/2_tiktok/sem-obra-360ee5_cap1_20261031` | 1 | 0.02 | 2026-11-16 |  |
 | `parceiro/2_tiktok/sem-obra-3650ea_cap1_20261031` | 2 | 0.03 | 2026-11-03 |  |
 | `parceiro/2_tiktok/sem-obra-36800d_cap1_20261109` | 1 | 0.02 | 2026-11-09 |  |
@@ -4728,25 +4774,35 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-37f10f_cap1_20261211` | 1 | 0.02 | 2026-12-11 |  |
 | `parceiro/2_tiktok/sem-obra-37feac_cap1_20261118` | 1 | 0.02 | 2026-11-18 |  |
 | `parceiro/2_tiktok/sem-obra-38233d_cap1_20261220` | 1 | 0.01 | 2026-12-20 |  |
+| `parceiro/2_tiktok/sem-obra-383f56_cap1_20261213` | 1 | 0.02 | 2026-12-14 |  |
 | `parceiro/2_tiktok/sem-obra-38bd14_cap1_20261024` | 2 | 0.02 | 2026-10-30 |  |
 | `parceiro/2_tiktok/sem-obra-38c578_cap1_20261124` | 1 | 0.02 | 2026-11-25 |  |
+| `parceiro/2_tiktok/sem-obra-38fd43_cap1_20261220` | 1 | 0.03 | 2026-12-21 |  |
 | `parceiro/2_tiktok/sem-obra-39202b_cap1_20261103` | 2 | 0.04 | 2026-11-03 |  |
+| `parceiro/2_tiktok/sem-obra-393116_cap1_20261213` | 1 | 0.01 | 2026-12-13 |  |
 | `parceiro/2_tiktok/sem-obra-39394a_cap1_20261130` | 1 | 0.02 | 2026-11-30 |  |
 | `parceiro/2_tiktok/sem-obra-3946a6_cap1_20261113` | 1 | 0.02 | 2026-11-13 |  |
+| `parceiro/2_tiktok/sem-obra-3948a8_cap1_20261227` | 1 | 0.01 | 2026-12-27 |  |
 | `parceiro/2_tiktok/sem-obra-39697c_cap1_20261128` | 1 | 0.03 | 2026-12-03 |  |
 | `parceiro/2_tiktok/sem-obra-399b26_cap1_20261105` | 1 | 0.03 | 2026-11-05 |  |
 | `parceiro/2_tiktok/sem-obra-39a0df_cap1_20261201` | 1 | 0.02 | 2026-12-01 |  |
 | `parceiro/2_tiktok/sem-obra-39a7db_cap1_20261112` | 1 | 0.01 | 2026-11-12 |  |
+| `parceiro/2_tiktok/sem-obra-39b03d_cap1_20261124` | 1 | 0.03 | 2026-12-06 |  |
 | `parceiro/2_tiktok/sem-obra-39b0cb_cap1_20261116` | 1 | 0.03 | 2026-11-16 |  |
 | `parceiro/2_tiktok/sem-obra-39b645_cap1_20261129` | 1 | 0.03 | 2026-11-29 |  |
 | `parceiro/2_tiktok/sem-obra-39e0be_cap1_20261111` | 1 | 0.02 | 2026-11-11 |  |
+| `parceiro/2_tiktok/sem-obra-39f98f_cap1_20261205` | 1 | 0.02 | 2026-12-06 |  |
 | `parceiro/2_tiktok/sem-obra-39fd29_cap1_20261207` | 1 | 0.01 | 2026-12-07 |  |
 | `parceiro/2_tiktok/sem-obra-3a0277_cap1_20261111` | 1 | 0.07 | 2026-11-11 |  |
 | `parceiro/2_tiktok/sem-obra-3a07db_cap1_20261209` | 1 | 0.03 | 2026-12-09 |  |
 | `parceiro/2_tiktok/sem-obra-3a1273_cap1_20261117` | 1 | 0.01 | 2026-11-20 |  |
 | `parceiro/2_tiktok/sem-obra-3a43e4_cap1_20261116` | 1 | 0.03 | 2026-11-16 |  |
+| `parceiro/2_tiktok/sem-obra-3a4c4d_cap1_20261227` | 1 | 0.01 | 2026-12-28 |  |
 | `parceiro/2_tiktok/sem-obra-3a8a4d_cap1_20261022` | 2 | 0.01 | 2026-10-23 |  |
+| `parceiro/2_tiktok/sem-obra-3a9506_cap1_20261123` | 1 | 0.03 | 2026-11-23 |  |
 | `parceiro/2_tiktok/sem-obra-3a9a37_cap1_20261111` | 1 | 0.01 | 2026-11-11 |  |
+| `parceiro/2_tiktok/sem-obra-3a9f82_cap1_20261212` | 1 | 0.01 | 2026-12-12 |  |
+| `parceiro/2_tiktok/sem-obra-3aa3da_cap1_20261115` | 1 | 0.02 | 2026-11-15 |  |
 | `parceiro/2_tiktok/sem-obra-3aaa19_cap1_20261130` | 1 | 0.01 | 2026-11-30 |  |
 | `parceiro/2_tiktok/sem-obra-3ae977_cap1_20261024` | 1 | 0.03 | 2026-10-24 |  |
 | `parceiro/2_tiktok/sem-obra-3ae977_cap1_20261024_id` | 2 | 0.04 | 2026-10-25 |  |
@@ -4756,6 +4812,10 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-3b5857_cap1_20261209` | 1 | 0.02 | 2026-12-09 |  |
 | `parceiro/2_tiktok/sem-obra-3b60bb_cap1_20261115` | 1 | 0.02 | 2026-11-15 |  |
 | `parceiro/2_tiktok/sem-obra-3b771b_cap1_20261027` | 2 | 0.03 | 2026-10-27 |  |
+| `parceiro/2_tiktok/sem-obra-3b9692_cap1_20261115` | 1 | 0.02 | 2026-11-16 |  |
+| `parceiro/2_tiktok/sem-obra-3ba2e5_cap1_20261116` | 1 | 0.02 | 2026-11-16 |  |
+| `parceiro/2_tiktok/sem-obra-3ba58a_cap1_20261212` | 1 | 0.02 | 2026-12-12 |  |
+| `parceiro/2_tiktok/sem-obra-3ba9e5_cap1_20261202` | 1 | 0.03 | 2026-12-02 |  |
 | `parceiro/2_tiktok/sem-obra-3bbd5c_cap1_20261129` | 1 | 0.02 | 2026-11-29 |  |
 | `parceiro/2_tiktok/sem-obra-3bbd8d_cap1_20261119` | 1 | 0.03 | 2026-11-19 |  |
 | `parceiro/2_tiktok/sem-obra-3bd053_cap1_20261105` | 2 | 0.02 | 2026-11-06 |  |
@@ -4766,26 +4826,38 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-3c3862_cap1_20261027` | 2 | 0.02 | 2026-10-28 |  |
 | `parceiro/2_tiktok/sem-obra-3c6768_cap1_20261129` | 1 | 0.02 | 2026-11-29 |  |
 | `parceiro/2_tiktok/sem-obra-3c7d48_cap1_20261129` | 1 | 0.02 | 2026-11-29 |  |
+| `parceiro/2_tiktok/sem-obra-3c91f8_cap1_20261208` | 1 | 0.02 | 2026-12-09 |  |
 | `parceiro/2_tiktok/sem-obra-3cecd4_cap1_20261118` | 1 | 0.02 | 2026-11-18 |  |
+| `parceiro/2_tiktok/sem-obra-3cfb62_cap1_20261210` | 1 | 0.01 | 2026-12-10 |  |
+| `parceiro/2_tiktok/sem-obra-3cfd9a_cap1_20261118` | 1 | 0.03 | 2026-11-19 |  |
 | `parceiro/2_tiktok/sem-obra-3cfdde_cap1_20261130` | 1 | 0.01 | 2026-11-30 |  |
+| `parceiro/2_tiktok/sem-obra-3d4af7_cap1_20261202` | 1 | 0.01 | 2026-12-03 |  |
 | `parceiro/2_tiktok/sem-obra-3d6cdc_cap1_20261107` | 1 | 0.02 | 2026-11-07 |  |
 | `parceiro/2_tiktok/sem-obra-3dbd12_cap1_20261221` | 1 | 0.01 | 2026-12-22 |  |
+| `parceiro/2_tiktok/sem-obra-3dd50c_cap1_20261210` | 1 | 0.02 | 2026-12-10 |  |
 | `parceiro/2_tiktok/sem-obra-3dd847_cap1_20261112` | 1 | 0.02 | 2026-11-12 |  |
 | `parceiro/2_tiktok/sem-obra-3dea43_cap1_20261214` | 1 | 0.01 | 2026-12-14 |  |
 | `parceiro/2_tiktok/sem-obra-3df933_cap1_20261110` | 1 | 0.02 | 2026-11-11 |  |
 | `parceiro/2_tiktok/sem-obra-3e15ef_cap1_20261111` | 1 | 0.03 | 2026-11-11 |  |
 | `parceiro/2_tiktok/sem-obra-3e3964_cap1_20261022` | 2 | 0.05 | 2026-10-23 |  |
 | `parceiro/2_tiktok/sem-obra-3e419e_cap1_20261108` | 1 | 0.01 | 2026-11-08 |  |
+| `parceiro/2_tiktok/sem-obra-3e69dc_cap1_20261123` | 1 | 0.02 | 2026-11-23 |  |
+| `parceiro/2_tiktok/sem-obra-3eab21_cap1_20261216` | 1 | 0.01 | 2026-12-17 |  |
 | `parceiro/2_tiktok/sem-obra-3ecde1_cap1_20261206` | 1 | 0.01 | 2026-12-06 |  |
+| `parceiro/2_tiktok/sem-obra-3ef278_cap1_20261227` | 1 | 0.02 | 2026-12-27 |  |
+| `parceiro/2_tiktok/sem-obra-3ef27a_cap1_20261216` | 1 | 0.02 | 2026-12-17 |  |
 | `parceiro/2_tiktok/sem-obra-3f246e_cap1_20261122` | 2 | 0.03 | 2026-11-23 |  |
 | `parceiro/2_tiktok/sem-obra-3f722b_cap1_20261118` | 1 | 0.04 | 2026-11-18 |  |
 | `parceiro/2_tiktok/sem-obra-3f73ef_cap1_20261109` | 1 | 0.02 | 2026-11-09 |  |
+| `parceiro/2_tiktok/sem-obra-3f8137_cap1_20261118` | 1 | 0.02 | 2026-11-18 |  |
 | `parceiro/2_tiktok/sem-obra-401726_cap1_20261022` | 2 | 0.02 | 2026-10-23 |  |
+| `parceiro/2_tiktok/sem-obra-4020b1_cap1_20261211` | 1 | 0.02 | 2026-12-11 |  |
 | `parceiro/2_tiktok/sem-obra-40292d_cap1_20261130` | 1 | 0.02 | 2026-11-30 |  |
 | `parceiro/2_tiktok/sem-obra-403144_cap1_20261103` | 2 | 0.03 | 2026-11-04 |  |
 | `parceiro/2_tiktok/sem-obra-4043f6_cap1_20261122` | 1 | 0.03 | 2026-11-22 |  |
 | `parceiro/2_tiktok/sem-obra-4044b0_cap1_20261111` | 1 | 0.02 | 2026-11-11 |  |
 | `parceiro/2_tiktok/sem-obra-409131_cap1_20261112` | 1 | 0.03 | 2026-11-12 |  |
+| `parceiro/2_tiktok/sem-obra-40b956_cap1_20261124` | 1 | 0.02 | 2026-11-24 |  |
 | `parceiro/2_tiktok/sem-obra-40f9c1_cap1_20261119` | 1 | 0.03 | 2026-11-19 |  |
 | `parceiro/2_tiktok/sem-obra-41033e_cap1_20261115` | 1 | 0.04 | 2026-11-15 |  |
 | `parceiro/2_tiktok/sem-obra-41129c_cap1_20261030` | 2 | 0.01 | 2026-10-31 |  |
@@ -4798,15 +4870,24 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-41acbf_cap1_20261115` | 1 | 0.05 | 2026-11-15 |  |
 | `parceiro/2_tiktok/sem-obra-41b567_cap1_20261207` | 1 | 0.02 | 2026-12-07 |  |
 | `parceiro/2_tiktok/sem-obra-41c5a0_cap1_20261110` | 1 | 0.06 | 2026-11-10 |  |
+| `parceiro/2_tiktok/sem-obra-41e68b_cap1_20261204` | 1 | 0.06 | 2026-12-04 |  |
 | `parceiro/2_tiktok/sem-obra-4245bf_cap1_20261112` | 1 | 0.05 | 2026-11-12 |  |
 | `parceiro/2_tiktok/sem-obra-426d66_cap1_20261209` | 1 | 0.02 | 2026-12-09 |  |
+| `parceiro/2_tiktok/sem-obra-427c72_cap1_20261028` | 3 | 0.00 | 2026-10-31 |  |
 | `parceiro/2_tiktok/sem-obra-42f1b0_cap1_20261205` | 1 | 0.02 | 2026-12-06 |  |
 | `parceiro/2_tiktok/sem-obra-430ff7_cap1_20261028` | 2 | 0.05 | 2026-10-29 |  |
 | `parceiro/2_tiktok/sem-obra-433a40_cap1_20261115` | 1 | 0.02 | 2026-11-15 |  |
 | `parceiro/2_tiktok/sem-obra-4349e8_cap1_20261118` | 1 | 0.02 | 2026-11-19 |  |
+| `parceiro/2_tiktok/sem-obra-4362c6_cap1_20261130` | 1 | 0.03 | 2026-11-30 |  |
+| `parceiro/2_tiktok/sem-obra-4367ab_cap1_20261213` | 1 | 0.01 | 2026-12-13 |  |
+| `parceiro/2_tiktok/sem-obra-438cf2_cap1_20261111` | 1 | 0.02 | 2026-11-11 |  |
 | `parceiro/2_tiktok/sem-obra-43c643_cap1_20261119` | 1 | 0.02 | 2026-11-19 |  |
+| `parceiro/2_tiktok/sem-obra-43e87f_cap1_20261212` | 1 | 0.02 | 2026-12-12 |  |
 | `parceiro/2_tiktok/sem-obra-43e95b_cap1_20261030` | 2 | 0.01 | 2026-10-31 |  |
+| `parceiro/2_tiktok/sem-obra-441601_cap1_20261124` | 1 | 0.02 | 2026-11-24 |  |
+| `parceiro/2_tiktok/sem-obra-44409a_cap1_20261123` | 1 | 0.02 | 2026-11-23 |  |
 | `parceiro/2_tiktok/sem-obra-44514a_cap1_20261031` | 2 | 0.02 | 2026-11-02 |  |
+| `parceiro/2_tiktok/sem-obra-445a22_cap1_20261207` | 1 | 0.01 | 2026-12-07 |  |
 | `parceiro/2_tiktok/sem-obra-4469e3_cap1_20261026` | 1 | 0.03 | 2026-10-26 |  |
 | `parceiro/2_tiktok/sem-obra-447ab1_cap1_20261031` | 2 | 0.02 | 2026-11-02 |  |
 | `parceiro/2_tiktok/sem-obra-448397_cap1_20261105` | 1 | 0.04 | 2026-11-05 |  |
@@ -4814,6 +4895,8 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-44e86b_cap1_20261115` | 1 | 0.03 | 2026-11-15 |  |
 | `parceiro/2_tiktok/sem-obra-44fd11_cap1_20261214` | 1 | 0.01 | 2026-12-15 |  |
 | `parceiro/2_tiktok/sem-obra-450b38_cap1_20261119` | 2 | 0.01 | 2026-12-01 |  |
+| `parceiro/2_tiktok/sem-obra-451d9f_cap1_20261223` | 1 | 0.02 | 2026-12-23 |  |
+| `parceiro/2_tiktok/sem-obra-454ac6_cap1_20261113` | 1 | 0.02 | 2026-11-13 |  |
 | `parceiro/2_tiktok/sem-obra-455091_cap1_20261110` | 1 | 0.03 | 2026-11-11 |  |
 | `parceiro/2_tiktok/sem-obra-45529e_cap1_20261117` | 1 | 0.02 | 2026-11-17 |  |
 | `parceiro/2_tiktok/sem-obra-45771c_cap1_20261111` | 1 | 0.04 | 2026-11-11 |  |
@@ -4826,28 +4909,47 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-46a633_cap1_20261217` | 1 | 0.01 | 2026-12-17 |  |
 | `parceiro/2_tiktok/sem-obra-46be9b_cap1_20261118` | 1 | 0.02 | 2026-11-18 |  |
 | `parceiro/2_tiktok/sem-obra-476af9_cap1_20261209` | 1 | 0.02 | 2026-12-09 |  |
+| `parceiro/2_tiktok/sem-obra-477445_cap1_20261218` | 1 | 0.02 | 2026-12-18 |  |
 | `parceiro/2_tiktok/sem-obra-47a608_cap1_20261108` | 1 | 0.02 | 2026-11-08 |  |
+| `parceiro/2_tiktok/sem-obra-47cdba_cap1_20261219` | 1 | 0.03 | 2026-12-19 |  |
+| `parceiro/2_tiktok/sem-obra-47e07b_cap1_20261031` | 1 | 0.02 | 2026-10-31 |  |
 | `parceiro/2_tiktok/sem-obra-47ee5a_cap1_20261031` | 2 | 0.04 | 2026-11-01 |  |
+| `parceiro/2_tiktok/sem-obra-480bd6_cap1_20261205` | 1 | 0.01 | 2026-12-05 |  |
 | `parceiro/2_tiktok/sem-obra-480ddb_cap1_20261111` | 1 | 0.02 | 2026-11-11 |  |
 | `parceiro/2_tiktok/sem-obra-48227f_cap1_20261025` | 1 | 0.01 | 2026-10-25 |  |
+| `parceiro/2_tiktok/sem-obra-4837d0_cap1_20261116` | 1 | 0.02 | 2026-11-16 |  |
+| `parceiro/2_tiktok/sem-obra-483b10_cap1_20261119` | 1 | 0.01 | 2026-11-19 |  |
 | `parceiro/2_tiktok/sem-obra-484856_cap1_20261104` | 2 | 0.02 | 2026-11-06 |  |
+| `parceiro/2_tiktok/sem-obra-486726_cap1_20261212` | 1 | 0.05 | 2026-12-12 |  |
 | `parceiro/2_tiktok/sem-obra-487f44_cap1_20261116` | 1 | 0.03 | 2026-11-16 |  |
+| `parceiro/2_tiktok/sem-obra-489ee8_cap1_20261211` | 1 | 0.01 | 2026-12-11 |  |
 | `parceiro/2_tiktok/sem-obra-48b6b1_cap1_20261106` | 2 | 0.04 | 2026-11-06 |  |
+| `parceiro/2_tiktok/sem-obra-48d1a0_cap1_20261122` | 1 | 0.03 | 2026-11-22 |  |
+| `parceiro/2_tiktok/sem-obra-490298_cap1_20261210` | 1 | 0.02 | 2026-12-10 |  |
 | `parceiro/2_tiktok/sem-obra-490e61_cap1_20261029` | 2 | 0.01 | 2026-10-30 |  |
+| `parceiro/2_tiktok/sem-obra-492cbc_cap1_20261115` | 1 | 0.01 | 2026-11-15 |  |
 | `parceiro/2_tiktok/sem-obra-4938ec_cap1_20261105` | 2 | 0.03 | 2026-11-09 |  |
+| `parceiro/2_tiktok/sem-obra-495366_cap1_20261223` | 1 | 0.01 | 2026-12-23 |  |
 | `parceiro/2_tiktok/sem-obra-4968d4_cap1_20261125` | 1 | 0.02 | 2026-11-25 |  |
 | `parceiro/2_tiktok/sem-obra-4998a3_cap1_20261108` | 1 | 0.01 | 2026-11-08 |  |
 | `parceiro/2_tiktok/sem-obra-49ae2d_cap1_20261028` | 2 | 0.01 | 2026-10-29 |  |
 | `parceiro/2_tiktok/sem-obra-4a0fc9_cap1_20261114` | 1 | 0.01 | 2026-11-14 |  |
+| `parceiro/2_tiktok/sem-obra-4a652d_cap1_20261212` | 1 | 0.02 | 2026-12-12 |  |
 | `parceiro/2_tiktok/sem-obra-4a6b70_cap1_20261115` | 1 | 0.02 | 2026-11-15 |  |
+| `parceiro/2_tiktok/sem-obra-4a9a06_cap1_20261125` | 1 | 0.01 | 2026-11-25 |  |
+| `parceiro/2_tiktok/sem-obra-4acab1_cap1_20261210` | 1 | 0.02 | 2026-12-10 |  |
 | `parceiro/2_tiktok/sem-obra-4adaca_cap1_20261105` | 2 | 0.03 | 2026-11-06 |  |
+| `parceiro/2_tiktok/sem-obra-4af6da_cap1_20261115` | 1 | 0.02 | 2026-11-16 |  |
 | `parceiro/2_tiktok/sem-obra-4b4e33_cap1_20261031` | 2 | 0.01 | 2026-11-01 |  |
 | `parceiro/2_tiktok/sem-obra-4b93fd_cap1_20261115` | 1 | 0.02 | 2026-11-15 |  |
 | `parceiro/2_tiktok/sem-obra-4b9f28_cap1_20261114` | 1 | 0.04 | 2026-11-14 |  |
 | `parceiro/2_tiktok/sem-obra-4bc36f_cap1_20261027` | 2 | 0.03 | 2026-10-27 |  |
 | `parceiro/2_tiktok/sem-obra-4bc760_cap1_20261104` | 2 | 0.04 | 2026-11-04 |  |
+| `parceiro/2_tiktok/sem-obra-4c247c_cap1_20261124` | 1 | 0.01 | 2026-11-25 |  |
 | `parceiro/2_tiktok/sem-obra-4c8dda_cap1_20261121` | 1 | 0.03 | 2026-11-21 |  |
 | `parceiro/2_tiktok/sem-obra-4c9116_cap1_20261029` | 2 | 0.01 | 2026-10-30 |  |
+| `parceiro/2_tiktok/sem-obra-4cdd7b_cap1_20261123` | 1 | 0.03 | 2026-11-23 |  |
+| `parceiro/2_tiktok/sem-obra-4cf3f4_cap1_20261213` | 1 | 0.02 | 2026-12-13 |  |
 | `parceiro/2_tiktok/sem-obra-4cfeee_cap1_20261106` | 1 | 0.03 | 2026-11-06 |  |
 | `parceiro/2_tiktok/sem-obra-4d0ccd_cap1_20261223` | 1 | 0.02 | 2026-12-24 |  |
 | `parceiro/2_tiktok/sem-obra-4d2160_cap1_20261113` | 1 | 0.02 | 2026-11-16 |  |
@@ -4874,7 +4976,9 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-5043a1_cap1_20261117` | 1 | 0.01 | 2026-11-18 |  |
 | `parceiro/2_tiktok/sem-obra-50517c_cap1_20261213` | 1 | 0.02 | 2026-12-13 |  |
 | `parceiro/2_tiktok/sem-obra-5071b6_cap1_20261113` | 1 | 0.03 | 2026-11-14 |  |
+| `parceiro/2_tiktok/sem-obra-507e1d_cap1_20261029` | 4 | 0.02 | 2026-10-31 |  |
 | `parceiro/2_tiktok/sem-obra-50bba8_cap1_20261021` | 1 | 0.04 | 2026-10-22 |  |
+| `parceiro/2_tiktok/sem-obra-5119f8_cap1_20261220` | 1 | 0.01 | 2026-12-20 |  |
 | `parceiro/2_tiktok/sem-obra-512e02_cap1_20261105` | 2 | 0.03 | 2026-11-06 |  |
 | `parceiro/2_tiktok/sem-obra-51341c_cap1_20261031` | 2 | 0.01 | 2026-10-31 |  |
 | `parceiro/2_tiktok/sem-obra-515193_cap1_20261112` | 1 | 0.02 | 2026-11-12 |  |
@@ -4892,6 +4996,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-52ae24_cap1_20261027` | 2 | 0.01 | 2026-10-28 |  |
 | `parceiro/2_tiktok/sem-obra-52ae24_cap1_20261027_hi` | 2 | 0.01 | 2026-10-28 |  |
 | `parceiro/2_tiktok/sem-obra-52c2e6_cap1_20261106` | 2 | 0.02 | 2026-11-10 |  |
+| `parceiro/2_tiktok/sem-obra-52f7e0_cap1_20261118` | 1 | 0.03 | 2026-11-19 |  |
 | `parceiro/2_tiktok/sem-obra-5324f2_cap1_20261119` | 1 | 0.03 | 2026-11-19 |  |
 | `parceiro/2_tiktok/sem-obra-5333ab_cap1_20261108` | 1 | 0.02 | 2026-11-08 |  |
 | `parceiro/2_tiktok/sem-obra-5369b9_cap1_20261029` | 2 | 0.01 | 2026-10-29 |  |
@@ -4912,6 +5017,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-55d9e5_cap1_20261028` | 2 | 0.03 | 2026-10-29 |  |
 | `parceiro/2_tiktok/sem-obra-55f89e_cap1_20261108` | 2 | 0.02 | 2026-11-10 |  |
 | `parceiro/2_tiktok/sem-obra-5635fc_cap1_20261123` | 1 | 0.02 | 2026-11-23 |  |
+| `parceiro/2_tiktok/sem-obra-564473_cap1_20261210` | 1 | 0.01 | 2026-12-10 |  |
 | `parceiro/2_tiktok/sem-obra-567d14_cap1_20261116` | 1 | 0.02 | 2026-11-16 |  |
 | `parceiro/2_tiktok/sem-obra-5698f5_cap1_20261115` | 1 | 0.03 | 2026-11-16 |  |
 | `parceiro/2_tiktok/sem-obra-56bc3d_cap1_20261111` | 1 | 0.06 | 2026-11-11 |  |
@@ -4921,6 +5027,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-5797cf_cap1_20261205` | 1 | 0.01 | 2026-12-05 |  |
 | `parceiro/2_tiktok/sem-obra-57b857_cap1_20261113` | 1 | 0.04 | 2026-11-13 |  |
 | `parceiro/2_tiktok/sem-obra-57bb0e_cap1_20261111` | 1 | 0.02 | 2026-11-11 |  |
+| `parceiro/2_tiktok/sem-obra-582dbc_cap1_20261222` | 1 | 0.01 | 2026-12-22 |  |
 | `parceiro/2_tiktok/sem-obra-5855e4_cap1_20261217` | 1 | 0.02 | 2026-12-17 |  |
 | `parceiro/2_tiktok/sem-obra-587d86_cap1_20261114` | 1 | 0.05 | 2026-11-14 |  |
 | `parceiro/2_tiktok/sem-obra-589192_cap1_20261104` | 2 | 0.05 | 2026-11-05 |  |
@@ -4929,6 +5036,8 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-58bda0_cap1_20261113` | 1 | 0.06 | 2026-11-13 |  |
 | `parceiro/2_tiktok/sem-obra-58d187_cap1_20261106` | 1 | 0.02 | 2026-11-06 |  |
 | `parceiro/2_tiktok/sem-obra-58d8af_cap1_20261110` | 1 | 0.02 | 2026-11-11 |  |
+| `parceiro/2_tiktok/sem-obra-58de1b_cap1_20261207` | 1 | 0.02 | 2026-12-08 |  |
+| `parceiro/2_tiktok/sem-obra-58e0f6_cap1_20261114` | 1 | 0.01 | 2026-11-14 |  |
 | `parceiro/2_tiktok/sem-obra-58e7d4_cap1_20261122` | 1 | 0.03 | 2026-11-22 |  |
 | `parceiro/2_tiktok/sem-obra-592efa_cap1_20261110` | 1 | 0.07 | 2026-11-11 |  |
 | `parceiro/2_tiktok/sem-obra-593628_cap1_20261106` | 2 | 0.03 | 2026-11-08 |  |
@@ -4938,20 +5047,27 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-5991e3_cap1_20261029` | 2 | 0.01 | 2026-11-01 |  |
 | `parceiro/2_tiktok/sem-obra-5995c9_cap1_20261031` | 2 | 0.05 | 2026-11-02 |  |
 | `parceiro/2_tiktok/sem-obra-599628_cap1_20261111` | 1 | 0.03 | 2026-11-11 |  |
+| `parceiro/2_tiktok/sem-obra-59de6e_cap1_20261117` | 1 | 0.01 | 2026-11-17 |  |
 | `parceiro/2_tiktok/sem-obra-59e205_cap1_20261114` | 1 | 0.02 | 2026-11-14 |  |
+| `parceiro/2_tiktok/sem-obra-59ea0e_cap1_20261205` | 1 | 0.01 | 2026-12-05 |  |
 | `parceiro/2_tiktok/sem-obra-5a011d_cap1_20261030` | 2 | 0.01 | 2026-10-31 |  |
 | `parceiro/2_tiktok/sem-obra-5a05f2_cap1_20261107` | 2 | 0.04 | 2026-11-08 |  |
 | `parceiro/2_tiktok/sem-obra-5a40ac_cap1_20261028` | 2 | 0.02 | 2026-10-31 |  |
 | `parceiro/2_tiktok/sem-obra-5a5978_cap1_20261025` | 2 | 0.01 | 2026-10-26 |  |
 | `parceiro/2_tiktok/sem-obra-5a5978_cap1_20261025_hi` | 2 | 0.01 | 2026-10-27 |  |
 | `parceiro/2_tiktok/sem-obra-5a65e4_cap1_20261122` | 1 | 0.02 | 2026-11-22 |  |
+| `parceiro/2_tiktok/sem-obra-5a7853_cap1_20261227` | 1 | 0.02 | 2026-12-27 |  |
+| `parceiro/2_tiktok/sem-obra-5aa8c8_cap1_20261207` | 1 | 0.02 | 2026-12-08 |  |
 | `parceiro/2_tiktok/sem-obra-5ad61b_cap1_20261114` | 1 | 0.02 | 2026-11-14 |  |
 | `parceiro/2_tiktok/sem-obra-5af67e_cap1_20261112` | 1 | 0.03 | 2026-11-12 |  |
+| `parceiro/2_tiktok/sem-obra-5b18b5_cap1_20261125` | 1 | 0.03 | 2026-11-25 |  |
 | `parceiro/2_tiktok/sem-obra-5b4375_cap1_20261104` | 2 | 0.03 | 2026-11-04 |  |
+| `parceiro/2_tiktok/sem-obra-5b4823_cap1_20261113` | 1 | 0.02 | 2026-11-20 |  |
 | `parceiro/2_tiktok/sem-obra-5b6dc2_cap1_20261108` | 1 | 0.04 | 2026-11-08 |  |
 | `parceiro/2_tiktok/sem-obra-5b80bf_cap1_20261112` | 1 | 0.01 | 2026-11-12 |  |
 | `parceiro/2_tiktok/sem-obra-5b8598_cap1_20261028` | 2 | 0.04 | 2026-10-31 |  |
 | `parceiro/2_tiktok/sem-obra-5c013f_cap1_20261113` | 1 | 0.02 | 2026-11-13 |  |
+| `parceiro/2_tiktok/sem-obra-5ca80f_cap1_20261208` | 1 | 0.02 | 2026-12-08 |  |
 | `parceiro/2_tiktok/sem-obra-5cd8d4_cap1_20261114` | 1 | 0.02 | 2026-11-14 |  |
 | `parceiro/2_tiktok/sem-obra-5cdb91_cap1_20261105` | 2 | 0.02 | 2026-11-07 |  |
 | `parceiro/2_tiktok/sem-obra-5d7e1d_cap1_20261105` | 2 | 0.03 | 2026-11-07 |  |
@@ -4960,6 +5076,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-5de4fa_cap1_20261104` | 2 | 0.02 | 2026-11-08 |  |
 | `parceiro/2_tiktok/sem-obra-5e1b20_cap1_20261108` | 1 | 0.02 | 2026-11-08 |  |
 | `parceiro/2_tiktok/sem-obra-5e88a0_cap1_20261112` | 1 | 0.05 | 2026-11-12 |  |
+| `parceiro/2_tiktok/sem-obra-5ed39b_cap1_20261223` | 1 | 0.01 | 2026-12-23 |  |
 | `parceiro/2_tiktok/sem-obra-5ee2d7_cap1_20261104` | 2 | 0.05 | 2026-11-05 |  |
 | `parceiro/2_tiktok/sem-obra-5efe81_cap1_20261106` | 2 | 0.03 | 2026-11-07 |  |
 | `parceiro/2_tiktok/sem-obra-5f43a1_cap1_20261026` | 1 | 0.00 | 2026-10-27 |  |
@@ -4970,8 +5087,10 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-5f7902_cap1_20261119` | 1 | 0.02 | 2026-11-19 |  |
 | `parceiro/2_tiktok/sem-obra-5f80a5_cap1_20261109` | 1 | 0.02 | 2026-11-09 |  |
 | `parceiro/2_tiktok/sem-obra-5fbaab_cap1_20261107` | 1 | 0.03 | 2026-11-07 |  |
+| `parceiro/2_tiktok/sem-obra-5fd468_cap1_20261210` | 1 | 0.02 | 2026-12-10 |  |
 | `parceiro/2_tiktok/sem-obra-6001c5_cap1_20261114` | 1 | 0.02 | 2026-11-14 |  |
 | `parceiro/2_tiktok/sem-obra-60106d_cap1_20261110_th` | 2 | 0.02 | 2026-11-11 |  |
+| `parceiro/2_tiktok/sem-obra-608293_cap1_20261119` | 1 | 0.03 | 2026-12-04 |  |
 | `parceiro/2_tiktok/sem-obra-608f08_cap1_20261106` | 1 | 0.02 | 2026-11-06 |  |
 | `parceiro/2_tiktok/sem-obra-60b5b1_cap1_20261022` | 2 | 0.02 | 2026-10-23 |  |
 | `parceiro/2_tiktok/sem-obra-60d0c1_cap1_20261031` | 2 | 0.02 | 2026-10-31 |  |
@@ -4988,9 +5107,11 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-6251b6_cap1_20261114` | 1 | 0.05 | 2026-11-14 |  |
 | `parceiro/2_tiktok/sem-obra-628108_cap1_20261103` | 2 | 0.04 | 2026-11-04 |  |
 | `parceiro/2_tiktok/sem-obra-629c64_cap1_20261112` | 1 | 0.04 | 2026-11-12 |  |
+| `parceiro/2_tiktok/sem-obra-62b052_cap1_20261120` | 1 | 0.03 | 2026-11-20 |  |
 | `parceiro/2_tiktok/sem-obra-62e3fc_cap1_20261029` | 2 | 0.01 | 2026-10-30 |  |
 | `parceiro/2_tiktok/sem-obra-62e87c_cap1_20261105` | 2 | 0.02 | 2026-11-07 |  |
 | `parceiro/2_tiktok/sem-obra-631712_cap1_20261113` | 1 | 0.03 | 2026-11-13 |  |
+| `parceiro/2_tiktok/sem-obra-6330c1_cap1_20261205` | 1 | 0.01 | 2026-12-06 |  |
 | `parceiro/2_tiktok/sem-obra-634071_cap1_20261120` | 1 | 0.04 | 2026-11-20 |  |
 | `parceiro/2_tiktok/sem-obra-6342da_cap1_20261108` | 1 | 0.02 | 2026-11-08 |  |
 | `parceiro/2_tiktok/sem-obra-634918_cap1_20261026` | 1 | 0.03 | 2026-10-27 |  |
@@ -5021,12 +5142,14 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-6773aa_cap1_20261025` | 1 | 0.04 | 2026-10-25 |  |
 | `parceiro/2_tiktok/sem-obra-678481_cap1_20261108` | 1 | 0.06 | 2026-11-08 |  |
 | `parceiro/2_tiktok/sem-obra-67a0fb_cap1_20261119` | 1 | 0.03 | 2026-11-19 |  |
+| `parceiro/2_tiktok/sem-obra-67b131_cap1_20261106` | 1 | 0.02 | 2026-11-06 |  |
 | `parceiro/2_tiktok/sem-obra-684704_cap1_20261208` | 1 | 0.02 | 2026-12-08 |  |
 | `parceiro/2_tiktok/sem-obra-6852df_cap1_20261028` | 2 | 0.01 | 2026-10-28 |  |
 | `parceiro/2_tiktok/sem-obra-68a1a1_cap1_20261030` | 2 | 0.04 | 2026-11-02 |  |
 | `parceiro/2_tiktok/sem-obra-691319_cap1_20261107` | 1 | 0.03 | 2026-11-07 |  |
 | `parceiro/2_tiktok/sem-obra-69b7d1_cap1_20261110` | 1 | 0.02 | 2026-11-10 |  |
 | `parceiro/2_tiktok/sem-obra-69c4e0_cap1_20261104` | 2 | 0.03 | 2026-11-05 |  |
+| `parceiro/2_tiktok/sem-obra-6ab21c_cap1_20261213` | 1 | 0.02 | 2026-12-13 |  |
 | `parceiro/2_tiktok/sem-obra-6ad046_cap1_20261112` | 1 | 0.04 | 2026-11-12 |  |
 | `parceiro/2_tiktok/sem-obra-6b26e2_cap1_20261105` | 2 | 0.03 | 2026-11-08 |  |
 | `parceiro/2_tiktok/sem-obra-6b31a0_cap1_20261029` | 2 | 0.02 | 2026-10-30 |  |
@@ -5036,6 +5159,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/2_tiktok/sem-obra-6bd072_cap1_20261105` | 2 | 0.03 | 2026-11-06 |  |
 | `parceiro/2_tiktok/sem-obra-6bd965_cap1_20261108` | 1 | 0.04 | 2026-11-08 |  |
 | `parceiro/2_tiktok/sem-obra-6c0fb7_cap1_20261112` | 1 | 0.02 | 2026-11-15 |  |
+| `parceiro/2_tiktok/sem-obra-6c1c47_cap1_20261214` | 1 | 0.01 | 2026-12-15 |  |
 | `parceiro/2_tiktok/sem-obra-6c6830_cap1_20261114` | 1 | 0.01 | 2026-11-14 |  |
 | `parceiro/2_tiktok/sem-obra-6cba2c_cap1_20261105` | 2 | 0.03 | 2026-11-07 |  |
 | `parceiro/2_tiktok/sem-obra-6ce3d7_cap1_20261105` | 2 | 0.02 | 2026-11-07 |  |
@@ -6493,7 +6617,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_2111/somebody-that-i-used-to-know_cap1_20261113` | 1 | 0.01 | 2026-11-13 |  |
 | `parceiro/_postados_2111/the-maid-faked-sleepwalking_cap1_20261120` | 2 | 0.08 | 2026-11-20 |  |
 | `parceiro/_postados_2111/too-late_cap1_20261119` | 1 | 0.02 | 2026-11-19 |  |
-| `parceiro/_postados_lote_1011` | 1671 | 40.66 | 2026-12-29 | Shorts do recap de parceiros (postar.json fica no PC; sai 3 dias depois de público no YouTube). |
+| `parceiro/_postados_lote_1011` | 1679 | 40.92 | 2026-12-29 | Shorts do recap de parceiros (postar.json fica no PC; sai 3 dias depois de público no YouTube). |
 | `parceiro/_postados_lote_1011/a-curandeira-finge-ficar-sem-mana-para-castigar_cap1_20261202` | 1 | 0.05 | 2026-12-03 |  |
 | `parceiro/_postados_lote_1011/a-gata-falante-virou-mãe-de-uma-bruxa_cap1_20261202` | 1 | 0.03 | 2026-12-03 |  |
 | `parceiro/_postados_lote_1011/a-herbivorous-dragon_cap1_20261202` | 1 | 0.02 | 2026-12-03 |  |
@@ -6508,6 +6632,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/blue-lock_cap1_20261110` | 1 | 0.02 | 2026-11-19 |  |
 | `parceiro/_postados_lote_1011/blue-lock_cap1_20261124` | 1 | 0.02 | 2026-11-24 |  |
 | `parceiro/_postados_lote_1011/bts_cap1_20261111` | 1 | 0.02 | 2026-11-17 |  |
+| `parceiro/_postados_lote_1011/classroom-of-the-elite_cap1_20261228` | 1 | 0.03 | 2026-12-28 |  |
 | `parceiro/_postados_lote_1011/code-geass_cap1_20261202` | 1 | 0.03 | 2026-12-02 |  |
 | `parceiro/_postados_lote_1011/darwin-jihen_cap1_20261104` | 1 | 0.05 | 2026-11-04 |  |
 | `parceiro/_postados_lote_1011/demon-slayer_cap1_20261202` | 1 | 0.03 | 2026-12-03 |  |
@@ -6518,6 +6643,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/dourado-become-active-in-the-spring_cap1_20261127` | 1 | 0.04 | 2026-11-27 |  |
 | `parceiro/_postados_lote_1011/dragon-ball-daima_cap1_20261125` | 1 | 0.01 | 2026-11-25 |  |
 | `parceiro/_postados_lote_1011/dragon-ball-kakumei_cap1_20261216` | 1 | 0.03 | 2026-12-17 |  |
+| `parceiro/_postados_lote_1011/dragon-ball-super_cap1_20261124` | 1 | 0.02 | 2026-11-24 |  |
 | `parceiro/_postados_lote_1011/dragon-ball-super_cap1_20261203` | 1 | 0.02 | 2026-12-03 |  |
 | `parceiro/_postados_lote_1011/dragon-ball-super_cap1_20261218` | 1 | 0.04 | 2026-12-18 |  |
 | `parceiro/_postados_lote_1011/eles-achavam-que-era-só-planta_cap1_20261106` | 1 | 0.03 | 2026-11-16 |  |
@@ -6543,6 +6669,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/is-he-a-genius-anime-otaku_cap1_20261106` | 1 | 0.02 | 2026-11-06 |  |
 | `parceiro/_postados_lote_1011/is-tom-holland-psychic_cap1_20261107` | 1 | 0.03 | 2026-11-08 |  |
 | `parceiro/_postados_lote_1011/jujutsu-kaisen-2_cap1_20261114` | 1 | 0.02 | 2026-11-14 |  |
+| `parceiro/_postados_lote_1011/jujutsu-kaisen_cap1_20261124` | 1 | 0.04 | 2026-11-24 |  |
 | `parceiro/_postados_lote_1011/jujutsu-kaisen_cap1_20261217` | 1 | 0.03 | 2026-12-17 |  |
 | `parceiro/_postados_lote_1011/jujutsu-kaisen_cap1_20261218` | 1 | 0.02 | 2026-12-18 |  |
 | `parceiro/_postados_lote_1011/kimetsu-no-yaiba_cap1_20261112` | 1 | 0.03 | 2026-11-12 |  |
@@ -6568,6 +6695,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/on-the-balance-forever_cap1_20261107` | 1 | 0.01 | 2026-11-07 |  |
 | `parceiro/_postados_lote_1011/one-night-to-escape-hell_cap1_20261212` | 1 | 0.02 | 2026-12-12 |  |
 | `parceiro/_postados_lote_1011/one-piece_cap1_20261112` | 1 | 0.04 | 2026-11-15 |  |
+| `parceiro/_postados_lote_1011/one-piece_cap1_20261124` | 1 | 0.04 | 2026-11-24 |  |
 | `parceiro/_postados_lote_1011/one-piece_cap1_20261201` | 1 | 0.02 | 2026-12-01 |  |
 | `parceiro/_postados_lote_1011/one-piece_cap1_20261202` | 1 | 0.01 | 2026-12-02 |  |
 | `parceiro/_postados_lote_1011/one-piece_cap1_20261203` | 1 | 0.02 | 2026-12-03 |  |
@@ -6586,13 +6714,11 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/sem-obra-003792_cap1_20261111` | 1 | 0.03 | 2026-11-11 |  |
 | `parceiro/_postados_lote_1011/sem-obra-00e197_cap1_20261107` | 1 | 0.02 | 2026-11-07 |  |
 | `parceiro/_postados_lote_1011/sem-obra-018593_cap1_20261108` | 1 | 0.02 | 2026-11-08 |  |
-| `parceiro/_postados_lote_1011/sem-obra-01a37f_cap1_20261209` | 1 | 0.02 | 2026-12-09 |  |
 | `parceiro/_postados_lote_1011/sem-obra-01c4a1_cap1_20261113` | 1 | 0.03 | 2026-11-13 |  |
 | `parceiro/_postados_lote_1011/sem-obra-01d1b5_cap1_20261114` | 1 | 0.03 | 2026-11-14 |  |
 | `parceiro/_postados_lote_1011/sem-obra-0261a7_cap1_20261119` | 1 | 0.03 | 2026-11-19 |  |
-| `parceiro/_postados_lote_1011/sem-obra-028be0_cap1_20261227` | 1 | 0.02 | 2026-12-27 |  |
-| `parceiro/_postados_lote_1011/sem-obra-0356d5_cap1_20261227` | 1 | 0.01 | 2026-12-27 |  |
 | `parceiro/_postados_lote_1011/sem-obra-03bcdc_cap1_20261124` | 1 | 0.03 | 2026-12-02 |  |
+| `parceiro/_postados_lote_1011/sem-obra-04eaef_cap1_20261228` | 1 | 0.03 | 2026-12-28 |  |
 | `parceiro/_postados_lote_1011/sem-obra-055973_cap1_20261115` | 1 | 0.02 | 2026-11-15 |  |
 | `parceiro/_postados_lote_1011/sem-obra-0560f8_cap1_20261119` | 1 | 0.06 | 2026-11-20 |  |
 | `parceiro/_postados_lote_1011/sem-obra-05dac0_cap1_20261114` | 1 | 0.01 | 2026-11-14 |  |
@@ -6602,6 +6728,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/sem-obra-078940_cap1_20261114` | 1 | 0.03 | 2026-11-14 |  |
 | `parceiro/_postados_lote_1011/sem-obra-07c6ed_cap1_20261205` | 1 | 0.03 | 2026-12-05 |  |
 | `parceiro/_postados_lote_1011/sem-obra-07efd5_cap1_20261217` | 1 | 0.03 | 2026-12-17 |  |
+| `parceiro/_postados_lote_1011/sem-obra-087c44_cap1_20261228` | 1 | 0.05 | 2026-12-28 |  |
 | `parceiro/_postados_lote_1011/sem-obra-08fece_cap1_20261117` | 1 | 0.02 | 2026-11-18 |  |
 | `parceiro/_postados_lote_1011/sem-obra-0902f1_cap1_20261209` | 1 | 0.05 | 2026-12-09 |  |
 | `parceiro/_postados_lote_1011/sem-obra-0919ce_cap1_20261204` | 1 | 0.03 | 2026-12-05 |  |
@@ -6612,6 +6739,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/sem-obra-0a23aa_cap1_20261117` | 1 | 0.02 | 2026-11-17 |  |
 | `parceiro/_postados_lote_1011/sem-obra-0a3f56_cap1_20261114` | 1 | 0.01 | 2026-11-14 |  |
 | `parceiro/_postados_lote_1011/sem-obra-0a7e12_cap1_20261209` | 1 | 0.04 | 2026-12-09 |  |
+| `parceiro/_postados_lote_1011/sem-obra-0bb7d6_cap1_20261210` | 1 | 0.02 | 2026-12-10 |  |
 | `parceiro/_postados_lote_1011/sem-obra-0bcaf9_cap1_20261212` | 1 | 0.07 | 2026-12-12 |  |
 | `parceiro/_postados_lote_1011/sem-obra-0bf528_cap1_20261130` | 1 | 0.04 | 2026-11-30 |  |
 | `parceiro/_postados_lote_1011/sem-obra-0c78ad_cap1_20261116` | 1 | 0.01 | 2026-11-16 |  |
@@ -6629,23 +6757,22 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/sem-obra-0fa101_cap1_20261105` | 1 | 0.02 | 2026-11-05 |  |
 | `parceiro/_postados_lote_1011/sem-obra-102e76_cap1_20261105` | 1 | 0.04 | 2026-11-05 |  |
 | `parceiro/_postados_lote_1011/sem-obra-105ba7_cap1_20261108` | 1 | 0.02 | 2026-11-08 |  |
-| `parceiro/_postados_lote_1011/sem-obra-10a8fe_cap1_20261210` | 1 | 0.02 | 2026-12-10 |  |
 | `parceiro/_postados_lote_1011/sem-obra-10bcb9_cap1_20261107` | 1 | 0.03 | 2026-11-07 |  |
 | `parceiro/_postados_lote_1011/sem-obra-10c347_cap1_20261113` | 1 | 0.03 | 2026-11-20 |  |
+| `parceiro/_postados_lote_1011/sem-obra-10f3ec_cap1_20261203` | 1 | 0.02 | 2026-12-03 |  |
 | `parceiro/_postados_lote_1011/sem-obra-111e6f_cap1_20261107` | 1 | 0.03 | 2026-11-07 |  |
 | `parceiro/_postados_lote_1011/sem-obra-116c21_cap1_20261220` | 1 | 0.06 | 2026-12-20 |  |
 | `parceiro/_postados_lote_1011/sem-obra-1174e1_cap1_20261110` | 1 | 0.02 | 2026-11-10 |  |
 | `parceiro/_postados_lote_1011/sem-obra-1191f1_cap1_20261213` | 1 | 0.02 | 2026-12-13 |  |
-| `parceiro/_postados_lote_1011/sem-obra-11b2f9_cap1_20261118` | 1 | 0.02 | 2026-11-18 |  |
 | `parceiro/_postados_lote_1011/sem-obra-11c3b7_cap1_20261104` | 1 | 0.06 | 2026-11-04 |  |
 | `parceiro/_postados_lote_1011/sem-obra-11e5dd_cap1_20261113` | 1 | 0.02 | 2026-11-20 |  |
 | `parceiro/_postados_lote_1011/sem-obra-12160c_cap1_20261119` | 1 | 0.03 | 2026-12-01 |  |
 | `parceiro/_postados_lote_1011/sem-obra-122894_cap1_20261117` | 1 | 0.02 | 2026-11-18 |  |
 | `parceiro/_postados_lote_1011/sem-obra-125d22_cap1_20261113` | 1 | 0.04 | 2026-11-13 |  |
 | `parceiro/_postados_lote_1011/sem-obra-12bcd7_cap1_20261110` | 1 | 0.06 | 2026-11-10 |  |
-| `parceiro/_postados_lote_1011/sem-obra-130aa2_cap1_20261215` | 1 | 0.03 | 2026-12-15 |  |
 | `parceiro/_postados_lote_1011/sem-obra-13b1db_cap1_20261109` | 1 | 0.05 | 2026-11-10 |  |
 | `parceiro/_postados_lote_1011/sem-obra-13b284_cap1_20261129` | 1 | 0.03 | 2026-11-29 |  |
+| `parceiro/_postados_lote_1011/sem-obra-13bfef_cap1_20261217` | 1 | 0.02 | 2026-12-17 |  |
 | `parceiro/_postados_lote_1011/sem-obra-13d748_cap1_20261210` | 1 | 0.02 | 2026-12-10 |  |
 | `parceiro/_postados_lote_1011/sem-obra-14090d_cap1_20261217` | 1 | 0.02 | 2026-12-18 |  |
 | `parceiro/_postados_lote_1011/sem-obra-145f53_cap1_20261120` | 1 | 0.02 | 2026-11-21 |  |
@@ -6661,15 +6788,14 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/sem-obra-168461_cap1_20261208` | 1 | 0.04 | 2026-12-15 |  |
 | `parceiro/_postados_lote_1011/sem-obra-168476_cap1_20261201` | 1 | 0.03 | 2026-12-01 |  |
 | `parceiro/_postados_lote_1011/sem-obra-16ef5f_cap1_20261212` | 1 | 0.03 | 2026-12-12 |  |
-| `parceiro/_postados_lote_1011/sem-obra-16fefb_cap1_20261208` | 1 | 0.03 | 2026-12-08 |  |
 | `parceiro/_postados_lote_1011/sem-obra-1727f4_cap1_20261107` | 1 | 0.04 | 2026-11-07 |  |
 | `parceiro/_postados_lote_1011/sem-obra-174cb8_cap1_20261206` | 1 | 0.02 | 2026-12-06 |  |
 | `parceiro/_postados_lote_1011/sem-obra-17cfd3_cap1_20261208` | 1 | 0.02 | 2026-12-08 |  |
+| `parceiro/_postados_lote_1011/sem-obra-17cfef_cap1_20261212` | 1 | 0.02 | 2026-12-12 |  |
 | `parceiro/_postados_lote_1011/sem-obra-17dca7_cap1_20261113` | 1 | 0.03 | 2026-11-13 |  |
 | `parceiro/_postados_lote_1011/sem-obra-180be3_cap1_20261118` | 1 | 0.03 | 2026-11-18 |  |
 | `parceiro/_postados_lote_1011/sem-obra-1839e2_cap1_20261208` | 1 | 0.05 | 2026-12-08 |  |
 | `parceiro/_postados_lote_1011/sem-obra-184e75_cap1_20261111` | 1 | 0.02 | 2026-11-11 |  |
-| `parceiro/_postados_lote_1011/sem-obra-18592b_cap1_20261221` | 1 | 0.02 | 2026-12-22 |  |
 | `parceiro/_postados_lote_1011/sem-obra-18acf3_cap1_20261202` | 1 | 0.01 | 2026-12-03 |  |
 | `parceiro/_postados_lote_1011/sem-obra-19491c_cap1_20261108` | 1 | 0.02 | 2026-11-08 |  |
 | `parceiro/_postados_lote_1011/sem-obra-195dc3_cap1_20261128` | 1 | 0.01 | 2026-11-28 |  |
@@ -6685,7 +6811,6 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/sem-obra-1b6da3_cap1_20261120` | 1 | 0.02 | 2026-12-01 |  |
 | `parceiro/_postados_lote_1011/sem-obra-1b75f5_cap1_20261108` | 1 | 0.02 | 2026-11-08 |  |
 | `parceiro/_postados_lote_1011/sem-obra-1b7d4f_cap1_20261129` | 1 | 0.04 | 2026-11-29 |  |
-| `parceiro/_postados_lote_1011/sem-obra-1ba02c_cap1_20261214` | 1 | 0.02 | 2026-12-15 |  |
 | `parceiro/_postados_lote_1011/sem-obra-1c36b2_cap1_20261212` | 1 | 0.02 | 2026-12-12 |  |
 | `parceiro/_postados_lote_1011/sem-obra-1c7ff5_cap1_20261211` | 1 | 0.02 | 2026-12-12 |  |
 | `parceiro/_postados_lote_1011/sem-obra-1c8b16_cap1_20261210` | 1 | 0.02 | 2026-12-10 |  |
@@ -6695,11 +6820,11 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/sem-obra-1ca632_cap1_20261128` | 1 | 0.02 | 2026-11-28 |  |
 | `parceiro/_postados_lote_1011/sem-obra-1cd9b7_cap1_20261209` | 1 | 0.03 | 2026-12-09 |  |
 | `parceiro/_postados_lote_1011/sem-obra-1ce694_cap1_20261107` | 1 | 0.02 | 2026-11-08 |  |
+| `parceiro/_postados_lote_1011/sem-obra-1d062c_cap1_20261211` | 1 | 0.04 | 2026-12-11 |  |
 | `parceiro/_postados_lote_1011/sem-obra-1d159a_cap1_20261114` | 1 | 0.02 | 2026-11-14 |  |
 | `parceiro/_postados_lote_1011/sem-obra-1d79b0_cap1_20261207` | 1 | 0.02 | 2026-12-08 |  |
 | `parceiro/_postados_lote_1011/sem-obra-1d83ab_cap1_20261220` | 1 | 0.02 | 2026-12-21 |  |
 | `parceiro/_postados_lote_1011/sem-obra-1dcda1_cap1_20261203` | 1 | 0.02 | 2026-12-03 |  |
-| `parceiro/_postados_lote_1011/sem-obra-1dd0e3_cap1_20261125` | 1 | 0.02 | 2026-11-25 |  |
 | `parceiro/_postados_lote_1011/sem-obra-1ebc7c_cap1_20261213` | 1 | 0.03 | 2026-12-13 |  |
 | `parceiro/_postados_lote_1011/sem-obra-1ec85b_cap1_20261116` | 1 | 0.04 | 2026-11-17 |  |
 | `parceiro/_postados_lote_1011/sem-obra-1edcf6_cap1_20261121` | 1 | 0.02 | 2026-11-21 |  |
@@ -6737,10 +6862,12 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/sem-obra-266189_cap1_20261105` | 1 | 0.02 | 2026-11-06 |  |
 | `parceiro/_postados_lote_1011/sem-obra-26ac49_cap1_20261119` | 1 | 0.03 | 2026-11-19 |  |
 | `parceiro/_postados_lote_1011/sem-obra-2705b5_cap1_20261211` | 1 | 0.02 | 2026-12-11 |  |
+| `parceiro/_postados_lote_1011/sem-obra-2709c6_cap1_20261210` | 1 | 0.02 | 2026-12-10 |  |
 | `parceiro/_postados_lote_1011/sem-obra-270bc1_cap1_20261123` | 1 | 0.02 | 2026-12-04 |  |
 | `parceiro/_postados_lote_1011/sem-obra-276fb6_cap1_20261120` | 1 | 0.04 | 2026-11-20 |  |
 | `parceiro/_postados_lote_1011/sem-obra-2798bb_cap1_20261114` | 1 | 0.02 | 2026-11-19 |  |
 | `parceiro/_postados_lote_1011/sem-obra-27e690_cap1_20261124` | 1 | 0.02 | 2026-11-24 |  |
+| `parceiro/_postados_lote_1011/sem-obra-28127a_cap1_20261221` | 1 | 0.00 | 2026-12-22 |  |
 | `parceiro/_postados_lote_1011/sem-obra-2843b7_cap1_20261207` | 1 | 0.02 | 2026-12-07 |  |
 | `parceiro/_postados_lote_1011/sem-obra-28755a_cap1_20261209` | 1 | 0.02 | 2026-12-09 |  |
 | `parceiro/_postados_lote_1011/sem-obra-28da4c_cap1_20261206` | 1 | 0.05 | 2026-12-06 |  |
@@ -6780,6 +6907,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/sem-obra-30a12f_cap1_20261219` | 1 | 0.01 | 2026-12-19 |  |
 | `parceiro/_postados_lote_1011/sem-obra-30a12f_cap1_20261221` | 1 | 0.01 | 2026-12-22 |  |
 | `parceiro/_postados_lote_1011/sem-obra-30aee3_cap1_20261209` | 1 | 0.02 | 2026-12-09 |  |
+| `parceiro/_postados_lote_1011/sem-obra-30e09b_cap1_20261113` | 1 | 0.01 | 2026-11-13 |  |
 | `parceiro/_postados_lote_1011/sem-obra-30f804_cap1_20261109` | 1 | 0.03 | 2026-11-10 |  |
 | `parceiro/_postados_lote_1011/sem-obra-313010_cap1_20261119` | 1 | 0.03 | 2026-11-19 |  |
 | `parceiro/_postados_lote_1011/sem-obra-3147a5_cap1_20261120` | 1 | 0.02 | 2026-11-21 |  |
@@ -6788,6 +6916,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/sem-obra-318cb9_cap1_20261118` | 1 | 0.02 | 2026-11-18 |  |
 | `parceiro/_postados_lote_1011/sem-obra-31cb2b_cap1_20261118` | 1 | 0.02 | 2026-11-18 |  |
 | `parceiro/_postados_lote_1011/sem-obra-320680_cap1_20261115` | 1 | 0.03 | 2026-11-15 |  |
+| `parceiro/_postados_lote_1011/sem-obra-321db7_cap1_20261124` | 1 | 0.02 | 2026-11-24 |  |
 | `parceiro/_postados_lote_1011/sem-obra-323718_cap1_20261120` | 1 | 0.03 | 2026-11-20 |  |
 | `parceiro/_postados_lote_1011/sem-obra-3238a1_cap1_20261114` | 1 | 0.02 | 2026-11-14 |  |
 | `parceiro/_postados_lote_1011/sem-obra-328980_cap1_20261213` | 1 | 0.02 | 2026-12-14 |  |
@@ -6802,8 +6931,6 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/sem-obra-3418fd_cap1_20261129` | 1 | 0.03 | 2026-11-29 |  |
 | `parceiro/_postados_lote_1011/sem-obra-342db7_cap1_20261227` | 1 | 0.02 | 2026-12-27 |  |
 | `parceiro/_postados_lote_1011/sem-obra-3465fe_cap1_20261115` | 1 | 0.03 | 2026-11-15 |  |
-| `parceiro/_postados_lote_1011/sem-obra-3482ec_cap1_20261128` | 1 | 0.02 | 2026-11-28 |  |
-| `parceiro/_postados_lote_1011/sem-obra-34979d_cap1_20261206` | 1 | 0.02 | 2026-12-06 |  |
 | `parceiro/_postados_lote_1011/sem-obra-34be13_cap1_20261118` | 1 | 0.02 | 2026-11-18 |  |
 | `parceiro/_postados_lote_1011/sem-obra-34c5e8_cap1_20261114` | 1 | 0.01 | 2026-11-14 |  |
 | `parceiro/_postados_lote_1011/sem-obra-34e276_cap1_20261212` | 1 | 0.03 | 2026-12-12 |  |
@@ -6827,10 +6954,8 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/sem-obra-384c32_cap1_20261121` | 1 | 0.03 | 2026-11-21 |  |
 | `parceiro/_postados_lote_1011/sem-obra-38d094_cap1_20261222` | 1 | 0.04 | 2026-12-22 |  |
 | `parceiro/_postados_lote_1011/sem-obra-38f336_cap1_20261111` | 1 | 0.02 | 2026-11-11 |  |
-| `parceiro/_postados_lote_1011/sem-obra-38fd43_cap1_20261220` | 1 | 0.03 | 2026-12-21 |  |
 | `parceiro/_postados_lote_1011/sem-obra-3947e2_cap1_20261220` | 1 | 0.04 | 2026-12-20 |  |
 | `parceiro/_postados_lote_1011/sem-obra-39a829_cap1_20261114` | 1 | 0.04 | 2026-11-14 |  |
-| `parceiro/_postados_lote_1011/sem-obra-39b03d_cap1_20261124` | 1 | 0.03 | 2026-12-06 |  |
 | `parceiro/_postados_lote_1011/sem-obra-39d87e_cap1_20261127` | 1 | 0.03 | 2026-11-27 |  |
 | `parceiro/_postados_lote_1011/sem-obra-39e3fa_cap1_20261108` | 1 | 0.01 | 2026-11-08 |  |
 | `parceiro/_postados_lote_1011/sem-obra-3a3c54_cap1_20261214` | 1 | 0.05 | 2026-12-14 |  |
@@ -6839,17 +6964,13 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/sem-obra-3b2522_cap1_20261203` | 1 | 0.02 | 2026-12-03 |  |
 | `parceiro/_postados_lote_1011/sem-obra-3b2aee_cap1_20261124` | 1 | 0.03 | 2026-11-24 |  |
 | `parceiro/_postados_lote_1011/sem-obra-3b69e2_cap1_20261111` | 1 | 0.03 | 2026-11-11 |  |
-| `parceiro/_postados_lote_1011/sem-obra-3b9692_cap1_20261115` | 1 | 0.02 | 2026-11-16 |  |
-| `parceiro/_postados_lote_1011/sem-obra-3ba9e5_cap1_20261202` | 1 | 0.03 | 2026-12-02 |  |
 | `parceiro/_postados_lote_1011/sem-obra-3bf3d0_cap1_20261111` | 1 | 0.05 | 2026-11-11 |  |
 | `parceiro/_postados_lote_1011/sem-obra-3c26fc_cap1_20261218` | 1 | 0.02 | 2026-12-18 |  |
 | `parceiro/_postados_lote_1011/sem-obra-3c64ff_cap1_20261202` | 1 | 0.04 | 2026-12-02 |  |
 | `parceiro/_postados_lote_1011/sem-obra-3c8c2e_cap1_20261207` | 1 | 0.03 | 2026-12-07 |  |
 | `parceiro/_postados_lote_1011/sem-obra-3cc76a_cap1_20261204` | 1 | 0.02 | 2026-12-05 |  |
-| `parceiro/_postados_lote_1011/sem-obra-3cfd9a_cap1_20261118` | 1 | 0.03 | 2026-11-19 |  |
 | `parceiro/_postados_lote_1011/sem-obra-3d3e4a_cap1_20261115` | 1 | 0.01 | 2026-11-15 |  |
 | `parceiro/_postados_lote_1011/sem-obra-3d45bb_cap1_20261202` | 1 | 0.02 | 2026-12-02 |  |
-| `parceiro/_postados_lote_1011/sem-obra-3d4af7_cap1_20261202` | 1 | 0.01 | 2026-12-03 |  |
 | `parceiro/_postados_lote_1011/sem-obra-3d9819_cap1_20261209` | 1 | 0.01 | 2026-12-09 |  |
 | `parceiro/_postados_lote_1011/sem-obra-3de909_cap1_20261208` | 1 | 0.01 | 2026-12-08 |  |
 | `parceiro/_postados_lote_1011/sem-obra-3df8dc_cap1_20261213` | 1 | 0.04 | 2026-12-14 |  |
@@ -6859,6 +6980,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/sem-obra-3ebb88_cap1_20261208` | 1 | 0.04 | 2026-12-08 |  |
 | `parceiro/_postados_lote_1011/sem-obra-3eea63_cap1_20261113` | 1 | 0.03 | 2026-11-13 |  |
 | `parceiro/_postados_lote_1011/sem-obra-3f246e_cap1_20261122` | 1 | 0.03 | 2026-11-22 |  |
+| `parceiro/_postados_lote_1011/sem-obra-3f722b_cap1_20261118` | 1 | 0.04 | 2026-11-18 |  |
 | `parceiro/_postados_lote_1011/sem-obra-3fbd5f_cap1_20261205` | 1 | 0.03 | 2026-12-05 |  |
 | `parceiro/_postados_lote_1011/sem-obra-3fbfa7_cap1_20261113` | 1 | 0.03 | 2026-11-13 |  |
 | `parceiro/_postados_lote_1011/sem-obra-400923_cap1_20261202` | 1 | 0.02 | 2026-12-02 |  |
@@ -6872,7 +6994,6 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/sem-obra-418f6f_cap1_20261116` | 1 | 0.01 | 2026-11-16 |  |
 | `parceiro/_postados_lote_1011/sem-obra-4192eb_cap1_20261202` | 1 | 0.01 | 2026-12-02 |  |
 | `parceiro/_postados_lote_1011/sem-obra-41bd83_cap1_20261216` | 1 | 0.02 | 2026-12-16 |  |
-| `parceiro/_postados_lote_1011/sem-obra-41e68b_cap1_20261204` | 1 | 0.06 | 2026-12-04 |  |
 | `parceiro/_postados_lote_1011/sem-obra-4202aa_cap1_20261211` | 1 | 0.03 | 2026-12-11 |  |
 | `parceiro/_postados_lote_1011/sem-obra-426478_cap1_20261116` | 1 | 0.03 | 2026-11-17 |  |
 | `parceiro/_postados_lote_1011/sem-obra-42bd81_cap1_20261206` | 1 | 0.03 | 2026-12-06 |  |
@@ -6884,13 +7005,13 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/sem-obra-43c4f8_cap1_20261206` | 1 | 0.01 | 2026-12-06 |  |
 | `parceiro/_postados_lote_1011/sem-obra-43c5fb_cap1_20261204` | 1 | 0.01 | 2026-12-05 |  |
 | `parceiro/_postados_lote_1011/sem-obra-43fe4f_cap1_20261219` | 1 | 0.04 | 2026-12-20 |  |
+| `parceiro/_postados_lote_1011/sem-obra-4407ca_cap1_20261222` | 1 | 0.02 | 2026-12-22 |  |
 | `parceiro/_postados_lote_1011/sem-obra-4416da_cap1_20261202` | 1 | 0.02 | 2026-12-02 |  |
-| `parceiro/_postados_lote_1011/sem-obra-445a22_cap1_20261207` | 1 | 0.01 | 2026-12-07 |  |
 | `parceiro/_postados_lote_1011/sem-obra-448f99_cap1_20261227` | 1 | 0.01 | 2026-12-27 |  |
 | `parceiro/_postados_lote_1011/sem-obra-44be4c_cap1_20261201` | 1 | 0.03 | 2026-12-01 |  |
 | `parceiro/_postados_lote_1011/sem-obra-4500f0_cap1_20261206` | 1 | 0.02 | 2026-12-06 |  |
+| `parceiro/_postados_lote_1011/sem-obra-45028b_cap1_20261227` | 1 | 0.03 | 2026-12-27 |  |
 | `parceiro/_postados_lote_1011/sem-obra-450b38_cap1_20261119` | 1 | 0.01 | 2026-11-30 |  |
-| `parceiro/_postados_lote_1011/sem-obra-451d9f_cap1_20261223` | 1 | 0.02 | 2026-12-23 |  |
 | `parceiro/_postados_lote_1011/sem-obra-454dbb_cap1_20261120` | 1 | 0.02 | 2026-11-20 |  |
 | `parceiro/_postados_lote_1011/sem-obra-458a3a_cap1_20261105` | 1 | 0.02 | 2026-11-05 |  |
 | `parceiro/_postados_lote_1011/sem-obra-458a59_cap1_20261115` | 1 | 0.03 | 2026-11-15 |  |
@@ -6907,12 +7028,11 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/sem-obra-46b2e6_cap1_20261210` | 1 | 0.01 | 2026-12-10 |  |
 | `parceiro/_postados_lote_1011/sem-obra-46e230_cap1_20261110` | 1 | 0.02 | 2026-11-10 |  |
 | `parceiro/_postados_lote_1011/sem-obra-470b5a_cap1_20261120` | 1 | 0.04 | 2026-12-06 |  |
+| `parceiro/_postados_lote_1011/sem-obra-47412e_cap1_20261210` | 1 | 0.02 | 2026-12-10 |  |
 | `parceiro/_postados_lote_1011/sem-obra-4794a2_cap1_20261111_th` | 1 | 0.01 | 2026-11-11 |  |
 | `parceiro/_postados_lote_1011/sem-obra-479c60_cap1_20261128` | 1 | 0.02 | 2026-11-28 |  |
 | `parceiro/_postados_lote_1011/sem-obra-480036_cap1_20261108` | 1 | 0.01 | 2026-11-08 |  |
 | `parceiro/_postados_lote_1011/sem-obra-480b18_cap1_20261105` | 1 | 0.03 | 2026-11-05 |  |
-| `parceiro/_postados_lote_1011/sem-obra-4837d0_cap1_20261116` | 1 | 0.02 | 2026-11-16 |  |
-| `parceiro/_postados_lote_1011/sem-obra-483b10_cap1_20261119` | 1 | 0.01 | 2026-11-19 |  |
 | `parceiro/_postados_lote_1011/sem-obra-4841e3_cap1_20261115` | 1 | 0.01 | 2026-11-15 |  |
 | `parceiro/_postados_lote_1011/sem-obra-4870ad_cap1_20261127` | 1 | 0.03 | 2026-11-27 |  |
 | `parceiro/_postados_lote_1011/sem-obra-48a633_cap1_20261124` | 1 | 0.02 | 2026-11-24 |  |
@@ -6921,17 +7041,16 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/sem-obra-48f86e_cap1_20261212` | 1 | 0.03 | 2026-12-12 |  |
 | `parceiro/_postados_lote_1011/sem-obra-492193_cap1_20261124` | 1 | 0.01 | 2026-11-24 |  |
 | `parceiro/_postados_lote_1011/sem-obra-49445c_cap1_20261118` | 1 | 0.03 | 2026-11-18 |  |
+| `parceiro/_postados_lote_1011/sem-obra-496337_cap1_20261219` | 1 | 0.01 | 2026-12-19 |  |
 | `parceiro/_postados_lote_1011/sem-obra-497c5f_cap1_20261223` | 1 | 0.05 | 2026-12-24 |  |
 | `parceiro/_postados_lote_1011/sem-obra-49c005_cap1_20261215` | 1 | 0.02 | 2026-12-15 |  |
 | `parceiro/_postados_lote_1011/sem-obra-49c8db_cap1_20261216` | 1 | 0.04 | 2026-12-17 |  |
 | `parceiro/_postados_lote_1011/sem-obra-49e8e3_cap1_20261111` | 1 | 0.03 | 2026-11-11 |  |
 | `parceiro/_postados_lote_1011/sem-obra-4a5cf5_cap1_20261209` | 1 | 0.02 | 2026-12-09 |  |
-| `parceiro/_postados_lote_1011/sem-obra-4a652d_cap1_20261212` | 1 | 0.02 | 2026-12-12 |  |
 | `parceiro/_postados_lote_1011/sem-obra-4a6b40_cap1_20261128` | 1 | 0.03 | 2026-11-29 |  |
 | `parceiro/_postados_lote_1011/sem-obra-4aa197_cap1_20261205` | 1 | 0.02 | 2026-12-05 |  |
 | `parceiro/_postados_lote_1011/sem-obra-4aba07_cap1_20261219` | 1 | 0.02 | 2026-12-19 |  |
 | `parceiro/_postados_lote_1011/sem-obra-4abdee_cap1_20261223` | 1 | 0.02 | 2026-12-24 |  |
-| `parceiro/_postados_lote_1011/sem-obra-4af6da_cap1_20261115` | 1 | 0.02 | 2026-11-16 |  |
 | `parceiro/_postados_lote_1011/sem-obra-4afe99_cap1_20261120` | 1 | 0.01 | 2026-11-20 |  |
 | `parceiro/_postados_lote_1011/sem-obra-4b5f6f_cap1_20261222` | 1 | 0.01 | 2026-12-23 |  |
 | `parceiro/_postados_lote_1011/sem-obra-4b6b28_cap1_20261208` | 1 | 0.03 | 2026-12-08 |  |
@@ -6977,6 +7096,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/sem-obra-52d93b_cap1_20261208` | 1 | 0.01 | 2026-12-08 |  |
 | `parceiro/_postados_lote_1011/sem-obra-52ed83_cap1_20261118` | 1 | 0.02 | 2026-11-18 |  |
 | `parceiro/_postados_lote_1011/sem-obra-530d1e_cap1_20261203` | 1 | 0.04 | 2026-12-03 |  |
+| `parceiro/_postados_lote_1011/sem-obra-536495_cap1_20261201` | 1 | 0.04 | 2026-12-01 |  |
 | `parceiro/_postados_lote_1011/sem-obra-53a51c_cap1_20261120` | 1 | 0.03 | 2026-11-20 |  |
 | `parceiro/_postados_lote_1011/sem-obra-53c1e2_cap1_20261117` | 1 | 0.04 | 2026-11-17 |  |
 | `parceiro/_postados_lote_1011/sem-obra-53d902_cap1_20261213` | 1 | 0.01 | 2026-12-13 |  |
@@ -7019,8 +7139,6 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/sem-obra-5a317d_cap1_20261214` | 1 | 0.01 | 2026-12-14 |  |
 | `parceiro/_postados_lote_1011/sem-obra-5a3f0d_cap1_20261217` | 1 | 0.01 | 2026-12-18 |  |
 | `parceiro/_postados_lote_1011/sem-obra-5a42a5_cap1_20261213` | 1 | 0.03 | 2026-12-13 |  |
-| `parceiro/_postados_lote_1011/sem-obra-5a7853_cap1_20261227` | 1 | 0.02 | 2026-12-27 |  |
-| `parceiro/_postados_lote_1011/sem-obra-5aa8c8_cap1_20261207` | 1 | 0.02 | 2026-12-08 |  |
 | `parceiro/_postados_lote_1011/sem-obra-5abf59_cap1_20261113` | 1 | 0.03 | 2026-11-13 |  |
 | `parceiro/_postados_lote_1011/sem-obra-5ac124_cap1_20261119` | 1 | 0.04 | 2026-11-19 |  |
 | `parceiro/_postados_lote_1011/sem-obra-5b02e9_cap1_20261129` | 1 | 0.02 | 2026-11-29 |  |
@@ -7043,7 +7161,6 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/sem-obra-5c61a9_cap1_20261123` | 1 | 0.01 | 2026-11-23 |  |
 | `parceiro/_postados_lote_1011/sem-obra-5c7bf7_cap1_20261227` | 1 | 0.02 | 2026-12-27 |  |
 | `parceiro/_postados_lote_1011/sem-obra-5c8567_cap1_20261204` | 1 | 0.03 | 2026-12-04 |  |
-| `parceiro/_postados_lote_1011/sem-obra-5ca80f_cap1_20261208` | 1 | 0.02 | 2026-12-08 |  |
 | `parceiro/_postados_lote_1011/sem-obra-5ce738_cap1_20261115` | 1 | 0.01 | 2026-11-15 |  |
 | `parceiro/_postados_lote_1011/sem-obra-5cf835_cap1_20261108` | 1 | 0.01 | 2026-11-08 |  |
 | `parceiro/_postados_lote_1011/sem-obra-5d21df_cap1_20261112` | 1 | 0.02 | 2026-11-19 |  |
@@ -7060,6 +7177,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/sem-obra-5efbad_cap1_20261109` | 1 | 0.02 | 2026-11-10 |  |
 | `parceiro/_postados_lote_1011/sem-obra-5f4032_cap1_20261120` | 1 | 0.02 | 2026-11-20 |  |
 | `parceiro/_postados_lote_1011/sem-obra-5f6858_cap1_20261115` | 1 | 0.02 | 2026-11-15 |  |
+| `parceiro/_postados_lote_1011/sem-obra-5f9a18_cap1_20261228` | 1 | 0.03 | 2026-12-28 |  |
 | `parceiro/_postados_lote_1011/sem-obra-5fa15a_cap1_20261106` | 1 | 0.04 | 2026-11-06 |  |
 | `parceiro/_postados_lote_1011/sem-obra-5fe2ad_cap1_20261120` | 1 | 0.01 | 2026-12-07 |  |
 | `parceiro/_postados_lote_1011/sem-obra-60141f_cap1_20261205` | 1 | 0.01 | 2026-12-05 |  |
@@ -7068,6 +7186,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/sem-obra-60b059_cap1_20261115` | 1 | 0.01 | 2026-11-15 |  |
 | `parceiro/_postados_lote_1011/sem-obra-60c70e_cap1_20261206` | 1 | 0.02 | 2026-12-06 |  |
 | `parceiro/_postados_lote_1011/sem-obra-60c9cd_cap1_20261202` | 1 | 0.01 | 2026-12-03 |  |
+| `parceiro/_postados_lote_1011/sem-obra-614b40_cap1_20261227` | 1 | 0.03 | 2026-12-27 |  |
 | `parceiro/_postados_lote_1011/sem-obra-614da4_cap1_20261129` | 1 | 0.02 | 2026-11-29 |  |
 | `parceiro/_postados_lote_1011/sem-obra-6158ad_cap1_20261213` | 1 | 0.01 | 2026-12-14 |  |
 | `parceiro/_postados_lote_1011/sem-obra-6165ed_cap1_20261218` | 1 | 0.02 | 2026-12-18 |  |
@@ -7078,11 +7197,9 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/sem-obra-61f7f4_cap1_20261212` | 1 | 0.01 | 2026-12-12 |  |
 | `parceiro/_postados_lote_1011/sem-obra-621669_cap1_20261114` | 1 | 0.02 | 2026-11-14 |  |
 | `parceiro/_postados_lote_1011/sem-obra-623c94_cap1_20261209` | 1 | 0.01 | 2026-12-09 |  |
-| `parceiro/_postados_lote_1011/sem-obra-62b052_cap1_20261120` | 1 | 0.03 | 2026-11-20 |  |
 | `parceiro/_postados_lote_1011/sem-obra-631804_cap1_20261122` | 1 | 0.02 | 2026-11-22 |  |
 | `parceiro/_postados_lote_1011/sem-obra-632126_cap1_20261118` | 1 | 0.01 | 2026-11-18 |  |
 | `parceiro/_postados_lote_1011/sem-obra-63268b_cap1_20261119` | 1 | 0.04 | 2026-11-19 |  |
-| `parceiro/_postados_lote_1011/sem-obra-6330c1_cap1_20261205` | 1 | 0.01 | 2026-12-06 |  |
 | `parceiro/_postados_lote_1011/sem-obra-633643_cap1_20261203` | 1 | 0.03 | 2026-12-03 |  |
 | `parceiro/_postados_lote_1011/sem-obra-634c0b_cap1_20261129` | 1 | 0.03 | 2026-11-29 |  |
 | `parceiro/_postados_lote_1011/sem-obra-63af3d_cap1_20261202` | 1 | 0.03 | 2026-12-02 |  |
@@ -7092,6 +7209,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/sem-obra-63fb62_cap1_20261223` | 1 | 0.03 | 2026-12-23 |  |
 | `parceiro/_postados_lote_1011/sem-obra-64285d_cap1_20261118` | 1 | 0.02 | 2026-11-18 |  |
 | `parceiro/_postados_lote_1011/sem-obra-644668_cap1_20261115` | 1 | 0.01 | 2026-11-16 |  |
+| `parceiro/_postados_lote_1011/sem-obra-647cab_cap1_20261113` | 1 | 0.01 | 2026-11-13 |  |
 | `parceiro/_postados_lote_1011/sem-obra-64b197_cap1_20261119` | 1 | 0.02 | 2026-12-01 |  |
 | `parceiro/_postados_lote_1011/sem-obra-64c8d2_cap1_20261129` | 1 | 0.03 | 2026-11-29 |  |
 | `parceiro/_postados_lote_1011/sem-obra-64d455_cap1_20261210` | 1 | 0.03 | 2026-12-10 |  |
@@ -7128,6 +7246,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/sem-obra-69c18d_cap1_20261121` | 1 | 0.04 | 2026-11-21 |  |
 | `parceiro/_postados_lote_1011/sem-obra-69d213_cap1_20261118` | 1 | 0.01 | 2026-11-18 |  |
 | `parceiro/_postados_lote_1011/sem-obra-6a3ffb_cap1_20261207` | 1 | 0.02 | 2026-12-07 |  |
+| `parceiro/_postados_lote_1011/sem-obra-6a4405_cap1_20261228` | 1 | 0.05 | 2026-12-28 |  |
 | `parceiro/_postados_lote_1011/sem-obra-6a5099_cap1_20261111` | 1 | 0.03 | 2026-11-11 |  |
 | `parceiro/_postados_lote_1011/sem-obra-6a53bf_cap1_20261124` | 1 | 0.02 | 2026-11-24 |  |
 | `parceiro/_postados_lote_1011/sem-obra-6a5749_cap1_20261205` | 1 | 0.03 | 2026-12-06 |  |
@@ -7146,7 +7265,6 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/sem-obra-6bc114_cap1_20261112` | 1 | 0.03 | 2026-11-19 |  |
 | `parceiro/_postados_lote_1011/sem-obra-6bcb0f_cap1_20261120` | 1 | 0.02 | 2026-12-02 |  |
 | `parceiro/_postados_lote_1011/sem-obra-6bdc40_cap1_20261129` | 1 | 0.03 | 2026-11-29 |  |
-| `parceiro/_postados_lote_1011/sem-obra-6c1c47_cap1_20261214` | 1 | 0.01 | 2026-12-15 |  |
 | `parceiro/_postados_lote_1011/sem-obra-6c5594_cap1_20261213` | 1 | 0.06 | 2026-12-14 |  |
 | `parceiro/_postados_lote_1011/sem-obra-6c58b9_cap1_20261118` | 1 | 0.02 | 2026-11-18 |  |
 | `parceiro/_postados_lote_1011/sem-obra-6ccc5e_cap1_20261207` | 1 | 0.03 | 2026-12-08 |  |
@@ -7203,6 +7321,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/sem-obra-74f81c_cap1_20261123` | 1 | 0.03 | 2026-12-03 |  |
 | `parceiro/_postados_lote_1011/sem-obra-75acdc_cap1_20261209` | 1 | 0.01 | 2026-12-09 |  |
 | `parceiro/_postados_lote_1011/sem-obra-75b6a0_cap1_20261129` | 1 | 0.02 | 2026-11-29 |  |
+| `parceiro/_postados_lote_1011/sem-obra-7648ab_cap1_20261227` | 1 | 0.02 | 2026-12-27 |  |
 | `parceiro/_postados_lote_1011/sem-obra-767d45_cap1_20261118` | 1 | 0.03 | 2026-11-18 |  |
 | `parceiro/_postados_lote_1011/sem-obra-76bfe5_cap1_20261209` | 1 | 0.03 | 2026-12-09 |  |
 | `parceiro/_postados_lote_1011/sem-obra-76cd6a_cap1_20261227` | 1 | 0.01 | 2026-12-27 |  |
@@ -7423,6 +7542,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/sem-obra-977532_cap1_20261205` | 1 | 0.03 | 2026-12-05 |  |
 | `parceiro/_postados_lote_1011/sem-obra-980af4_cap1_20261117` | 1 | 0.01 | 2026-11-18 |  |
 | `parceiro/_postados_lote_1011/sem-obra-984d44_cap1_20261121` | 1 | 0.04 | 2026-11-21 |  |
+| `parceiro/_postados_lote_1011/sem-obra-98a5ee_cap1_20261212` | 1 | 0.01 | 2026-12-12 |  |
 | `parceiro/_postados_lote_1011/sem-obra-98c275_cap1_20261209` | 1 | 0.03 | 2026-12-09 |  |
 | `parceiro/_postados_lote_1011/sem-obra-98f7f2_cap1_20261203` | 1 | 0.05 | 2026-12-03 |  |
 | `parceiro/_postados_lote_1011/sem-obra-991756_cap1_20261118` | 1 | 0.02 | 2026-11-18 |  |
@@ -7455,6 +7575,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/sem-obra-9d163c_cap1_20261211` | 1 | 0.01 | 2026-12-12 |  |
 | `parceiro/_postados_lote_1011/sem-obra-9d1cbe_cap1_20261211` | 1 | 0.02 | 2026-12-11 |  |
 | `parceiro/_postados_lote_1011/sem-obra-9d513c_cap1_20261123` | 1 | 0.02 | 2026-11-24 |  |
+| `parceiro/_postados_lote_1011/sem-obra-9d601d_cap1_20261228` | 1 | 0.03 | 2026-12-29 |  |
 | `parceiro/_postados_lote_1011/sem-obra-9db147_cap1_20261121` | 1 | 0.01 | 2026-11-21 |  |
 | `parceiro/_postados_lote_1011/sem-obra-9e22dd_cap1_20261117` | 1 | 0.02 | 2026-11-17 |  |
 | `parceiro/_postados_lote_1011/sem-obra-9e592c_cap1_20261222` | 1 | 0.04 | 2026-12-23 |  |
@@ -7544,6 +7665,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/sem-obra-ad3213_cap1_20261128` | 1 | 0.04 | 2026-11-29 |  |
 | `parceiro/_postados_lote_1011/sem-obra-ad47be_cap1_20261221` | 1 | 0.03 | 2026-12-21 |  |
 | `parceiro/_postados_lote_1011/sem-obra-ad67ca_cap1_20261214` | 1 | 0.02 | 2026-12-14 |  |
+| `parceiro/_postados_lote_1011/sem-obra-ad7805_cap1_20261202` | 1 | 0.03 | 2026-12-02 |  |
 | `parceiro/_postados_lote_1011/sem-obra-ad7b79_cap1_20261111` | 1 | 0.03 | 2026-11-11 |  |
 | `parceiro/_postados_lote_1011/sem-obra-adccfa_cap1_20261212` | 1 | 0.03 | 2026-12-12 |  |
 | `parceiro/_postados_lote_1011/sem-obra-addbc6_cap1_20261118` | 1 | 0.05 | 2026-11-18 |  |
@@ -7606,6 +7728,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/sem-obra-b6a914_cap1_20261116` | 1 | 0.01 | 2026-11-16 |  |
 | `parceiro/_postados_lote_1011/sem-obra-b6b34b_cap1_20261202` | 1 | 0.01 | 2026-12-03 |  |
 | `parceiro/_postados_lote_1011/sem-obra-b6f260_cap1_20261111_id` | 1 | 0.02 | 2026-11-11 |  |
+| `parceiro/_postados_lote_1011/sem-obra-b7242b_cap1_20261117` | 1 | 0.03 | 2026-11-18 |  |
 | `parceiro/_postados_lote_1011/sem-obra-b7242b_cap1_20261119` | 1 | 0.03 | 2026-11-19 |  |
 | `parceiro/_postados_lote_1011/sem-obra-b7242b_cap1_20261124` | 1 | 0.03 | 2026-11-25 |  |
 | `parceiro/_postados_lote_1011/sem-obra-b75d97_cap1_20261127` | 1 | 0.04 | 2026-11-27 |  |
@@ -7648,6 +7771,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/sem-obra-bbdb41_cap1_20261110` | 1 | 0.02 | 2026-11-19 |  |
 | `parceiro/_postados_lote_1011/sem-obra-bc0d1c_cap1_20261210` | 1 | 0.03 | 2026-12-10 |  |
 | `parceiro/_postados_lote_1011/sem-obra-bc407d_cap1_20261215` | 1 | 0.02 | 2026-12-16 |  |
+| `parceiro/_postados_lote_1011/sem-obra-bc47dd_cap1_20261106` | 1 | 0.01 | 2026-11-20 |  |
 | `parceiro/_postados_lote_1011/sem-obra-bd3f34_cap1_20261209` | 1 | 0.02 | 2026-12-09 |  |
 | `parceiro/_postados_lote_1011/sem-obra-bd42f9_cap1_20261206` | 1 | 0.02 | 2026-12-06 |  |
 | `parceiro/_postados_lote_1011/sem-obra-bd6921_cap1_20261117` | 1 | 0.02 | 2026-11-17 |  |
@@ -7673,6 +7797,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/sem-obra-c1b53e_cap1_20261108` | 1 | 0.01 | 2026-11-08 |  |
 | `parceiro/_postados_lote_1011/sem-obra-c1c22e_cap1_20261105` | 1 | 0.04 | 2026-11-05 |  |
 | `parceiro/_postados_lote_1011/sem-obra-c1fcb1_cap1_20261222` | 1 | 0.02 | 2026-12-23 |  |
+| `parceiro/_postados_lote_1011/sem-obra-c1fe1c_cap1_20261228` | 1 | 0.03 | 2026-12-28 |  |
 | `parceiro/_postados_lote_1011/sem-obra-c24c36_cap1_20261215` | 1 | 0.02 | 2026-12-16 |  |
 | `parceiro/_postados_lote_1011/sem-obra-c2a7af_cap1_20261219` | 1 | 0.01 | 2026-12-20 |  |
 | `parceiro/_postados_lote_1011/sem-obra-c2c5e2_cap1_20261202` | 1 | 0.08 | 2026-12-02 |  |
@@ -7757,6 +7882,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/sem-obra-cec1fc_cap1_20261210` | 1 | 0.03 | 2026-12-11 |  |
 | `parceiro/_postados_lote_1011/sem-obra-cefa10_cap1_20261227` | 1 | 0.06 | 2026-12-27 |  |
 | `parceiro/_postados_lote_1011/sem-obra-cf0255_cap1_20261130` | 1 | 0.04 | 2026-11-30 |  |
+| `parceiro/_postados_lote_1011/sem-obra-cf0327_cap1_20261118` | 1 | 0.02 | 2026-11-18 |  |
 | `parceiro/_postados_lote_1011/sem-obra-cf086d_cap1_20261112` | 1 | 0.02 | 2026-11-12 |  |
 | `parceiro/_postados_lote_1011/sem-obra-cf1790_cap1_20261120` | 1 | 0.02 | 2026-11-21 |  |
 | `parceiro/_postados_lote_1011/sem-obra-cf56df_cap1_20261202` | 1 | 0.02 | 2026-12-03 |  |
@@ -7782,6 +7908,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/sem-obra-d23eb5_cap1_20261207` | 1 | 0.04 | 2026-12-07 |  |
 | `parceiro/_postados_lote_1011/sem-obra-d24289_cap1_20261210` | 1 | 0.02 | 2026-12-10 |  |
 | `parceiro/_postados_lote_1011/sem-obra-d2939a_cap1_20261209` | 1 | 0.01 | 2026-12-09 |  |
+| `parceiro/_postados_lote_1011/sem-obra-d2ad17_cap1_20261221` | 1 | 0.02 | 2026-12-22 |  |
 | `parceiro/_postados_lote_1011/sem-obra-d2bbe7_cap1_20261219` | 1 | 0.05 | 2026-12-19 |  |
 | `parceiro/_postados_lote_1011/sem-obra-d31f4c_cap1_20261114` | 1 | 0.01 | 2026-11-22 |  |
 | `parceiro/_postados_lote_1011/sem-obra-d31f52_cap1_20261114` | 1 | 0.02 | 2026-11-14 |  |
@@ -7874,6 +8001,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/sem-obra-e0545c_cap1_20261110` | 1 | 0.04 | 2026-11-10 |  |
 | `parceiro/_postados_lote_1011/sem-obra-e078be_cap1_20261206` | 1 | 0.02 | 2026-12-06 |  |
 | `parceiro/_postados_lote_1011/sem-obra-e086a2_cap1_20261207` | 1 | 0.01 | 2026-12-08 |  |
+| `parceiro/_postados_lote_1011/sem-obra-e0ecbc_cap1_20261228` | 1 | 0.02 | 2026-12-28 |  |
 | `parceiro/_postados_lote_1011/sem-obra-e0f64a_cap1_20261110` | 1 | 0.01 | 2026-11-10 |  |
 | `parceiro/_postados_lote_1011/sem-obra-e10a0a_cap1_20261125` | 1 | 0.02 | 2026-11-25 |  |
 | `parceiro/_postados_lote_1011/sem-obra-e115af_cap1_20261108` | 1 | 0.06 | 2026-11-08 |  |
@@ -7945,6 +8073,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/sem-obra-eced52_cap1_20261123` | 1 | 0.02 | 2026-11-23 |  |
 | `parceiro/_postados_lote_1011/sem-obra-ed013a_cap1_20261123` | 1 | 0.02 | 2026-11-23 |  |
 | `parceiro/_postados_lote_1011/sem-obra-ed1f07_cap1_20261109` | 1 | 0.02 | 2026-11-09 |  |
+| `parceiro/_postados_lote_1011/sem-obra-ed3467_cap1_20261228` | 1 | 0.03 | 2026-12-28 |  |
 | `parceiro/_postados_lote_1011/sem-obra-ed38a8_cap1_20261205` | 1 | 0.01 | 2026-12-05 |  |
 | `parceiro/_postados_lote_1011/sem-obra-edd59a_cap1_20261118` | 1 | 0.03 | 2026-11-18 |  |
 | `parceiro/_postados_lote_1011/sem-obra-eddae5_cap1_20261217` | 1 | 0.02 | 2026-12-18 |  |
@@ -7989,6 +8118,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/sem-obra-f3d785_cap1_20261212` | 1 | 0.02 | 2026-12-12 |  |
 | `parceiro/_postados_lote_1011/sem-obra-f421bf_cap1_20261128` | 1 | 0.02 | 2026-11-28 |  |
 | `parceiro/_postados_lote_1011/sem-obra-f452ad_cap1_20261110` | 1 | 0.01 | 2026-11-10 |  |
+| `parceiro/_postados_lote_1011/sem-obra-f453d9_cap1_20261211` | 1 | 0.02 | 2026-12-11 |  |
 | `parceiro/_postados_lote_1011/sem-obra-f491ce_cap1_20261121` | 1 | 0.03 | 2026-11-21 |  |
 | `parceiro/_postados_lote_1011/sem-obra-f4a41c_cap1_20261116` | 1 | 0.01 | 2026-11-16 |  |
 | `parceiro/_postados_lote_1011/sem-obra-f4a931_cap1_20261203` | 1 | 0.02 | 2026-12-03 |  |
@@ -8087,6 +8217,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/socrates-at-corinthians_cap1_20261209` | 1 | 0.01 | 2026-12-09 |  |
 | `parceiro/_postados_lote_1011/solo-leveling_cap1_20261117` | 1 | 0.01 | 2026-11-22 |  |
 | `parceiro/_postados_lote_1011/solo-leveling_cap1_20261124` | 1 | 0.01 | 2026-11-24 |  |
+| `parceiro/_postados_lote_1011/solo-leveling_cap1_20261124_sti` | 1 | 0.01 | 2026-11-24 |  |
 | `parceiro/_postados_lote_1011/solo-leveling_cap1_20261201` | 1 | 0.01 | 2026-12-01 |  |
 | `parceiro/_postados_lote_1011/solo-leveling_cap1_20261209` | 1 | 0.03 | 2026-12-09 |  |
 | `parceiro/_postados_lote_1011/solo-leveling_cap1_20261211` | 1 | 0.02 | 2026-12-11 |  |
@@ -8147,6 +8278,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/top-5-deadliest-animals-in-brazil_cap1_20261109` | 1 | 0.02 | 2026-11-18 |  |
 | `parceiro/_postados_lote_1011/trahira_cap1_20261217` | 1 | 0.01 | 2026-12-17 |  |
 | `parceiro/_postados_lote_1011/trail-treta_cap1_20261223` | 1 | 0.03 | 2026-12-23 |  |
+| `parceiro/_postados_lote_1011/traira_cap1_20261118` | 1 | 0.03 | 2026-11-18 |  |
 | `parceiro/_postados_lote_1011/transformers_cap1_20261223` | 1 | 0.02 | 2026-12-24 |  |
 | `parceiro/_postados_lote_1011/untouchable_cap1_20261208` | 1 | 0.01 | 2026-12-08 |  |
 | `parceiro/_postados_lote_1011/vídeos-virais-realmente-vendem-shorts_cap1_20261202` | 1 | 0.01 | 2026-12-02 |  |
@@ -8158,7 +8290,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_postados_lote_1011/why-is-homemade-ice-white-in-the-middle_cap1_20261105` | 1 | 0.02 | 2026-11-06 |  |
 | `parceiro/_postados_lote_1011/wolverine_cap1_20261112` | 1 | 0.06 | 2026-11-19 |  |
 | `parceiro/_postados_lote_1011/zumbi_cap1_20261204` | 1 | 0.02 | 2026-12-04 |  |
-| `parceiro/_reserva_1112` | 5547 | 146.57 | 2026-12-29 | Shorts do recap de parceiros (postar.json fica no PC; sai 3 dias depois de público no YouTube). |
+| `parceiro/_reserva_1112` | 5557 | 146.91 | 2026-12-30 | Shorts do recap de parceiros (postar.json fica no PC; sai 3 dias depois de público no YouTube). |
 | `parceiro/_reserva_1112/1-million-per-head_cap1_20261223` | 2 | 0.06 | 2026-12-23 |  |
 | `parceiro/_reserva_1112/100meters_cap1_20261219` | 1 | 0.04 | 2026-12-19 |  |
 | `parceiro/_reserva_1112/2026-kdrama_cap1_20261215` | 1 | 0.01 | 2026-12-15 |  |
@@ -8168,6 +8300,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/a-garota-perfeita-e-o-valentão-da-escola_cap1_20261110` | 1 | 0.02 | 2026-11-10 |  |
 | `parceiro/_reserva_1112/a-gata-falante-virou-mãe-de-uma-bruxa_cap1_20261202` | 1 | 0.02 | 2026-12-02 |  |
 | `parceiro/_reserva_1112/a-herbivorous-dragon_cap1_20261202` | 1 | 0.02 | 2026-12-02 |  |
+| `parceiro/_reserva_1112/a-love-other-than-yours_cap1_20261228` | 2 | 0.01 | 2026-12-29 |  |
 | `parceiro/_reserva_1112/a-princesa-que-transformou-um-criminoso_cap1_20261210` | 1 | 0.02 | 2026-12-10 |  |
 | `parceiro/_reserva_1112/a-secretária-do-ceo-era-sua-esposa_cap1_20261204` | 1 | 0.03 | 2026-12-08 |  |
 | `parceiro/_reserva_1112/a-whisker-away_cap1_20261202` | 2 | 0.03 | 2026-12-02 |  |
@@ -8246,7 +8379,6 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/classroom-of-the-elite_cap1_20261228` | 1 | 0.03 | 2026-12-28 |  |
 | `parceiro/_reserva_1112/code-geass_cap1_20261202` | 1 | 0.03 | 2026-12-02 |  |
 | `parceiro/_reserva_1112/conta-a-virada_cap1_20261210` | 1 | 0.01 | 2026-12-10 |  |
-| `parceiro/_reserva_1112/copper_cap1_20261124` | 1 | 0.03 | 2026-11-24 |  |
 | `parceiro/_reserva_1112/corte-de-papel_cap1_20261114` | 1 | 0.01 | 2026-11-14 |  |
 | `parceiro/_reserva_1112/crash-landing-on-you_cap1_20261121` | 1 | 0.02 | 2026-11-21 |  |
 | `parceiro/_reserva_1112/cyberpunk-edgerunners_cap1_20261110` | 1 | 0.01 | 2026-11-10 |  |
@@ -8274,10 +8406,12 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/dragon-ball-super_cap1_20261218` | 1 | 0.03 | 2026-12-18 |  |
 | `parceiro/_reserva_1112/dragon-ball-super_cap1_20261219` | 1 | 0.02 | 2026-12-19 |  |
 | `parceiro/_reserva_1112/dragon-ball-super_cap1_20261219_sti` | 1 | 0.02 | 2026-12-19 |  |
+| `parceiro/_reserva_1112/dragon-ball-super_cap1_20261228` | 2 | 0.03 | 2026-12-29 |  |
 | `parceiro/_reserva_1112/dragon-ball-z_cap1_20261116` | 1 | 0.01 | 2026-11-16 |  |
 | `parceiro/_reserva_1112/dragon-ball_cap1_20261129` | 2 | 0.08 | 2026-11-29 |  |
 | `parceiro/_reserva_1112/dragon-ball_cap1_20261201` | 1 | 0.01 | 2026-12-01 |  |
 | `parceiro/_reserva_1112/dragon-ball_cap1_20261202` | 2 | 0.02 | 2026-12-03 |  |
+| `parceiro/_reserva_1112/duty-after-school_cap1_20261229` | 2 | 0.02 | 2026-12-30 |  |
 | `parceiro/_reserva_1112/ela-descobriu-que-era-a-vilã_cap1_20261122` | 1 | 0.04 | 2026-11-23 |  |
 | `parceiro/_reserva_1112/ele-reencarnou_cap1_20261220` | 1 | 0.03 | 2026-12-20 |  |
 | `parceiro/_reserva_1112/eles-achavam-que-era-só-planta_cap1_20261106` | 2 | 0.06 | 2026-11-16 |  |
@@ -8294,6 +8428,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/frozen_cap1_20261118` | 2 | 0.03 | 2026-11-18 |  |
 | `parceiro/_reserva_1112/fuchi-yamada_cap1_20261203` | 1 | 0.02 | 2026-12-03 |  |
 | `parceiro/_reserva_1112/fullmetal-alchemist_cap1_20261203` | 1 | 0.02 | 2026-12-03 |  |
+| `parceiro/_reserva_1112/gareth-bale_cap1_20261212` | 1 | 0.03 | 2026-12-13 |  |
 | `parceiro/_reserva_1112/ghost-dance_cap1_20261217` | 1 | 0.02 | 2026-12-18 |  |
 | `parceiro/_reserva_1112/ghost-tricycle_cap1_20261113` | 1 | 0.02 | 2026-11-13 |  |
 | `parceiro/_reserva_1112/ghost_cap1_20261112` | 1 | 0.01 | 2026-11-12 |  |
@@ -8321,7 +8456,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/his-demon-devours_cap1_20261111` | 1 | 0.03 | 2026-11-11 |  |
 | `parceiro/_reserva_1112/his-girlfriend-came-back-from-hell_cap1_20261129` | 2 | 0.09 | 2026-11-29 |  |
 | `parceiro/_reserva_1112/horns-in-the-heat_cap1_20261110` | 1 | 0.03 | 2026-11-19 |  |
-| `parceiro/_reserva_1112/how-does-a-snake-rattle-make-sound_cap1_20261109` | 1 | 0.01 | 2026-11-17 |  |
+| `parceiro/_reserva_1112/how-does-a-snake-rattle-make-sound_cap1_20261109` | 1 | 0.01 | 2026-11-09 |  |
 | `parceiro/_reserva_1112/how-dogs-drink-water_cap1_20261109` | 2 | 0.01 | 2026-11-18 |  |
 | `parceiro/_reserva_1112/hugo-boss_cap1_20261115` | 1 | 0.03 | 2026-11-15 |  |
 | `parceiro/_reserva_1112/hungry-eyed-creepers_cap1_20261113` | 1 | 0.02 | 2026-11-13 |  |
@@ -8381,6 +8516,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/lego-marvel-super-heroes-2_cap1_20261212` | 1 | 0.03 | 2026-12-12 |  |
 | `parceiro/_reserva_1112/leonardo-da-vinci_cap1_20261114` | 1 | 0.02 | 2026-11-14 |  |
 | `parceiro/_reserva_1112/lisa_cap1_20261121` | 2 | 0.03 | 2026-11-21 |  |
+| `parceiro/_reserva_1112/little-women_cap1_20261229` | 2 | 0.02 | 2026-12-30 |  |
 | `parceiro/_reserva_1112/lookism_cap1_20261222` | 1 | 0.02 | 2026-12-22 |  |
 | `parceiro/_reserva_1112/love-between-lines_cap1_20261213` | 1 | 0.01 | 2026-12-13 |  |
 | `parceiro/_reserva_1112/love-between-lines_cap1_20261220` | 1 | 0.01 | 2026-12-21 |  |
@@ -8473,7 +8609,6 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/pinocchio_cap1_20261121` | 1 | 0.03 | 2026-11-21 |  |
 | `parceiro/_reserva_1112/playstation-vs-xbox-animation_cap1_20261108` | 1 | 0.05 | 2026-11-19 |  |
 | `parceiro/_reserva_1112/pokémon_cap1_20261202` | 1 | 0.01 | 2026-12-03 |  |
-| `parceiro/_reserva_1112/pokémon_cap1_20261227` | 1 | 0.01 | 2026-12-27 |  |
 | `parceiro/_reserva_1112/pokémon_cap1_20261228` | 1 | 0.01 | 2026-12-29 |  |
 | `parceiro/_reserva_1112/profitable-business-with-expired-milk-and-maggots_cap1_20261215` | 2 | 0.06 | 2026-12-15 |  |
 | `parceiro/_reserva_1112/pânico-na-floresta_cap1_20261110` | 2 | 0.02 | 2026-11-16 |  |
@@ -8505,6 +8640,8 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-00e39d_cap1_20261219` | 1 | 0.02 | 2026-12-19 |  |
 | `parceiro/_reserva_1112/sem-obra-010629_cap1_20261111` | 1 | 0.06 | 2026-11-11 |  |
 | `parceiro/_reserva_1112/sem-obra-01086f_cap1_20261120` | 1 | 0.04 | 2026-11-20 |  |
+| `parceiro/_reserva_1112/sem-obra-0126e8_cap1_20261229` | 1 | 0.01 | 2026-12-30 |  |
+| `parceiro/_reserva_1112/sem-obra-014417_cap1_20261227` | 2 | 0.07 | 2026-12-27 |  |
 | `parceiro/_reserva_1112/sem-obra-014b25_cap1_20261211` | 1 | 0.01 | 2026-12-11 |  |
 | `parceiro/_reserva_1112/sem-obra-015b89_cap1_20261115` | 1 | 0.03 | 2026-11-15 |  |
 | `parceiro/_reserva_1112/sem-obra-0178a9_cap1_20261207` | 1 | 0.02 | 2026-12-07 |  |
@@ -8519,6 +8656,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-01e4ca_cap1_20261115` | 1 | 0.02 | 2026-11-16 |  |
 | `parceiro/_reserva_1112/sem-obra-022377_cap1_20261130` | 1 | 0.03 | 2026-11-30 |  |
 | `parceiro/_reserva_1112/sem-obra-022f23_cap1_20261201` | 2 | 0.11 | 2026-12-01 |  |
+| `parceiro/_reserva_1112/sem-obra-023996_cap1_20261229` | 1 | 0.02 | 2026-12-29 |  |
 | `parceiro/_reserva_1112/sem-obra-0242fc_cap1_20261120` | 2 | 0.07 | 2026-11-21 |  |
 | `parceiro/_reserva_1112/sem-obra-0261a7_cap1_20261119` | 1 | 0.03 | 2026-11-19 |  |
 | `parceiro/_reserva_1112/sem-obra-026dd4_cap1_20261206` | 2 | 0.06 | 2026-12-06 |  |
@@ -8535,9 +8673,8 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-039384_cap1_20261114` | 1 | 0.05 | 2026-11-15 |  |
 | `parceiro/_reserva_1112/sem-obra-039b46_cap1_20261121` | 2 | 0.11 | 2026-11-21 |  |
 | `parceiro/_reserva_1112/sem-obra-03bcdc_cap1_20261124` | 2 | 0.03 | 2026-11-25 |  |
-| `parceiro/_reserva_1112/sem-obra-03d943_cap1_20261211` | 2 | 0.05 | 2026-12-12 |  |
+| `parceiro/_reserva_1112/sem-obra-03d943_cap1_20261211` | 1 | 0.02 | 2026-12-11 |  |
 | `parceiro/_reserva_1112/sem-obra-03f02b_cap1_20261129` | 1 | 0.02 | 2026-11-29 |  |
-| `parceiro/_reserva_1112/sem-obra-03f28c_cap1_20261227` | 1 | 0.02 | 2026-12-28 |  |
 | `parceiro/_reserva_1112/sem-obra-042741_cap1_20261118` | 1 | 0.04 | 2026-11-18 |  |
 | `parceiro/_reserva_1112/sem-obra-0434a3_cap1_20261228` | 1 | 0.01 | 2026-12-28 |  |
 | `parceiro/_reserva_1112/sem-obra-04a153_cap1_20261129` | 2 | 0.04 | 2026-11-29 |  |
@@ -8547,12 +8684,12 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-04dd46_cap1_20261208` | 1 | 0.02 | 2026-12-08 |  |
 | `parceiro/_reserva_1112/sem-obra-04e8df_cap1_20261124` | 1 | 0.04 | 2026-11-24 |  |
 | `parceiro/_reserva_1112/sem-obra-04f343_cap1_20261114` | 1 | 0.03 | 2026-11-14 |  |
-| `parceiro/_reserva_1112/sem-obra-050fe6_cap1_20261220` | 1 | 0.01 | 2026-12-21 |  |
 | `parceiro/_reserva_1112/sem-obra-0527ed_cap1_20261210` | 1 | 0.02 | 2026-12-10 |  |
 | `parceiro/_reserva_1112/sem-obra-0545de_cap1_20261203` | 2 | 0.04 | 2026-12-03 |  |
 | `parceiro/_reserva_1112/sem-obra-055e54_cap1_20261212` | 1 | 0.01 | 2026-12-12 |  |
 | `parceiro/_reserva_1112/sem-obra-0593ad_cap1_20261129` | 1 | 0.01 | 2026-11-29 |  |
 | `parceiro/_reserva_1112/sem-obra-05dac0_cap1_20261114` | 1 | 0.01 | 2026-11-14 |  |
+| `parceiro/_reserva_1112/sem-obra-05f3e0_cap1_20261229` | 1 | 0.01 | 2026-12-29 |  |
 | `parceiro/_reserva_1112/sem-obra-060795_cap1_20261117` | 1 | 0.14 | 2026-11-17 |  |
 | `parceiro/_reserva_1112/sem-obra-061900_cap1_20261119` | 1 | 0.04 | 2026-11-19 |  |
 | `parceiro/_reserva_1112/sem-obra-061e3d_cap1_20261110` | 1 | 0.03 | 2026-11-19 |  |
@@ -8606,6 +8743,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-0a15eb_cap1_20261227` | 1 | 0.03 | 2026-12-27 |  |
 | `parceiro/_reserva_1112/sem-obra-0a2329_cap1_20261227` | 1 | 0.01 | 2026-12-28 |  |
 | `parceiro/_reserva_1112/sem-obra-0a23aa_cap1_20261117` | 1 | 0.02 | 2026-11-17 |  |
+| `parceiro/_reserva_1112/sem-obra-0a285a_cap1_20261230` | 1 | 0.02 | 2026-12-30 |  |
 | `parceiro/_reserva_1112/sem-obra-0a3f56_cap1_20261114` | 1 | 0.01 | 2026-11-14 |  |
 | `parceiro/_reserva_1112/sem-obra-0a478e_cap1_20261120` | 1 | 0.03 | 2026-12-07 |  |
 | `parceiro/_reserva_1112/sem-obra-0a67d5_cap1_20261202` | 1 | 0.02 | 2026-12-02 |  |
@@ -8630,7 +8768,6 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-0ba770_cap1_20261115` | 1 | 0.04 | 2026-11-15 |  |
 | `parceiro/_reserva_1112/sem-obra-0bb209_cap1_20261117` | 1 | 0.05 | 2026-11-17 |  |
 | `parceiro/_reserva_1112/sem-obra-0bcaf9_cap1_20261212` | 2 | 0.13 | 2026-12-12 |  |
-| `parceiro/_reserva_1112/sem-obra-0bd82e_cap1_20261227` | 1 | 0.03 | 2026-12-27 |  |
 | `parceiro/_reserva_1112/sem-obra-0bea8c_cap1_20261201` | 1 | 0.02 | 2026-12-01 |  |
 | `parceiro/_reserva_1112/sem-obra-0c0e2f_cap1_20261220` | 1 | 0.01 | 2026-12-20 |  |
 | `parceiro/_reserva_1112/sem-obra-0c1f68_cap1_20261202` | 1 | 0.02 | 2026-12-02 |  |
@@ -8675,12 +8812,12 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-0fd3f7_cap1_20261130` | 1 | 0.02 | 2026-11-30 |  |
 | `parceiro/_reserva_1112/sem-obra-0ff8ab_cap1_20261115` | 1 | 0.04 | 2026-11-15 |  |
 | `parceiro/_reserva_1112/sem-obra-10234e_cap1_20261122` | 1 | 0.03 | 2026-11-22 |  |
-| `parceiro/_reserva_1112/sem-obra-103b3d_cap1_20261227` | 1 | 0.03 | 2026-12-27 |  |
 | `parceiro/_reserva_1112/sem-obra-103e5a_cap1_20261118` | 2 | 0.05 | 2026-11-18 |  |
 | `parceiro/_reserva_1112/sem-obra-105c05_cap1_20261109` | 1 | 0.02 | 2026-11-09 |  |
 | `parceiro/_reserva_1112/sem-obra-109505_cap1_20261219` | 1 | 0.05 | 2026-12-19 |  |
 | `parceiro/_reserva_1112/sem-obra-109802_cap1_20261114` | 1 | 0.05 | 2026-11-14 |  |
 | `parceiro/_reserva_1112/sem-obra-10a8fe_cap1_20261210` | 2 | 0.04 | 2026-12-10 |  |
+| `parceiro/_reserva_1112/sem-obra-10bef4_cap1_20261229` | 1 | 0.02 | 2026-12-29 |  |
 | `parceiro/_reserva_1112/sem-obra-10c347_cap1_20261113` | 2 | 0.06 | 2026-11-20 |  |
 | `parceiro/_reserva_1112/sem-obra-10ca8c_cap1_20261118` | 1 | 0.04 | 2026-11-18 |  |
 | `parceiro/_reserva_1112/sem-obra-10fef2_cap1_20261119` | 1 | 0.03 | 2026-11-19 |  |
@@ -8727,7 +8864,6 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-142d52_cap1_20261222` | 1 | 0.02 | 2026-12-23 |  |
 | `parceiro/_reserva_1112/sem-obra-145f53_cap1_20261120` | 1 | 0.02 | 2026-11-20 |  |
 | `parceiro/_reserva_1112/sem-obra-145f81_cap1_20261119` | 1 | 0.04 | 2026-11-19 |  |
-| `parceiro/_reserva_1112/sem-obra-147bae_cap1_20261114` | 1 | 0.02 | 2026-11-14 |  |
 | `parceiro/_reserva_1112/sem-obra-1482a3_cap1_20261215` | 2 | 0.05 | 2026-12-15 |  |
 | `parceiro/_reserva_1112/sem-obra-148c1c_cap1_20261201` | 2 | 0.06 | 2026-12-01 |  |
 | `parceiro/_reserva_1112/sem-obra-14a901_cap1_20261210` | 1 | 0.05 | 2026-12-10 |  |
@@ -8742,7 +8878,6 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-157b61_cap1_20261216` | 1 | 0.02 | 2026-12-16 |  |
 | `parceiro/_reserva_1112/sem-obra-15adb5_cap1_20261228` | 1 | 0.02 | 2026-12-28 |  |
 | `parceiro/_reserva_1112/sem-obra-15af85_cap1_20261111` | 1 | 0.02 | 2026-11-11 |  |
-| `parceiro/_reserva_1112/sem-obra-15bf7f_cap1_20261227` | 1 | 0.01 | 2026-12-27 |  |
 | `parceiro/_reserva_1112/sem-obra-15dbc4_cap1_20261129` | 1 | 0.03 | 2026-11-29 |  |
 | `parceiro/_reserva_1112/sem-obra-15dbe0_cap1_20261122` | 1 | 0.03 | 2026-11-22 |  |
 | `parceiro/_reserva_1112/sem-obra-160717_cap1_20261113` | 1 | 0.05 | 2026-11-20 |  |
@@ -8753,18 +8888,14 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-1672a5_cap1_20261211` | 2 | 0.08 | 2026-12-11 |  |
 | `parceiro/_reserva_1112/sem-obra-168461_cap1_20261208` | 1 | 0.04 | 2026-12-08 |  |
 | `parceiro/_reserva_1112/sem-obra-168476_cap1_20261201` | 2 | 0.05 | 2026-12-01 |  |
-| `parceiro/_reserva_1112/sem-obra-1685da_cap1_20261213` | 1 | 0.02 | 2026-12-13 |  |
 | `parceiro/_reserva_1112/sem-obra-168f75_cap1_20261122` | 1 | 0.04 | 2026-11-22 |  |
 | `parceiro/_reserva_1112/sem-obra-169321_cap1_20261127` | 1 | 0.05 | 2026-11-27 |  |
-| `parceiro/_reserva_1112/sem-obra-169bcc_cap1_20261125` | 1 | 0.03 | 2026-11-25 |  |
 | `parceiro/_reserva_1112/sem-obra-169d6b_cap1_20261125` | 1 | 0.06 | 2026-11-25 |  |
 | `parceiro/_reserva_1112/sem-obra-16ad03_cap1_20261118` | 2 | 0.04 | 2026-11-18 |  |
 | `parceiro/_reserva_1112/sem-obra-16b193_cap1_20261114` | 1 | 0.02 | 2026-11-14 |  |
-| `parceiro/_reserva_1112/sem-obra-16ba5d_cap1_20261227` | 1 | 0.01 | 2026-12-27 |  |
 | `parceiro/_reserva_1112/sem-obra-16c60d_cap1_20261209` | 1 | 0.01 | 2026-12-09 |  |
 | `parceiro/_reserva_1112/sem-obra-16ef5f_cap1_20261212` | 1 | 0.03 | 2026-12-12 |  |
 | `parceiro/_reserva_1112/sem-obra-16fb73_cap1_20261118` | 1 | 0.02 | 2026-11-18 |  |
-| `parceiro/_reserva_1112/sem-obra-171792_cap1_20261227` | 1 | 0.02 | 2026-12-28 |  |
 | `parceiro/_reserva_1112/sem-obra-172087_cap1_20261219` | 1 | 0.02 | 2026-12-19 |  |
 | `parceiro/_reserva_1112/sem-obra-1738aa_cap1_20261113` | 1 | 0.04 | 2026-11-13 |  |
 | `parceiro/_reserva_1112/sem-obra-174cb8_cap1_20261206` | 2 | 0.04 | 2026-12-06 |  |
@@ -8794,6 +8925,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-19202b_cap1_20261207` | 2 | 0.10 | 2026-12-07 |  |
 | `parceiro/_reserva_1112/sem-obra-192439_cap1_20261214` | 1 | 0.03 | 2026-12-14 |  |
 | `parceiro/_reserva_1112/sem-obra-192b14_cap1_20261116` | 1 | 0.04 | 2026-11-16 |  |
+| `parceiro/_reserva_1112/sem-obra-1934cd_cap1_20261229` | 1 | 0.03 | 2026-12-29 |  |
 | `parceiro/_reserva_1112/sem-obra-194d8d_cap1_20261114` | 1 | 0.03 | 2026-11-14 |  |
 | `parceiro/_reserva_1112/sem-obra-195dc3_cap1_20261128` | 2 | 0.02 | 2026-11-28 |  |
 | `parceiro/_reserva_1112/sem-obra-1988d8_cap1_20261112` | 1 | 0.02 | 2026-11-13 |  |
@@ -8816,7 +8948,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-1ab0fa_cap1_20261114` | 1 | 0.02 | 2026-11-14 |  |
 | `parceiro/_reserva_1112/sem-obra-1ab645_cap1_20261129` | 1 | 0.02 | 2026-11-29 |  |
 | `parceiro/_reserva_1112/sem-obra-1ac2b7_cap1_20261122` | 1 | 0.03 | 2026-11-22 |  |
-| `parceiro/_reserva_1112/sem-obra-1adf6a_cap1_20261119` | 1 | 0.03 | 2026-11-19 |  |
+| `parceiro/_reserva_1112/sem-obra-1ae57f_cap1_20261208` | 1 | 0.02 | 2026-12-08 |  |
 | `parceiro/_reserva_1112/sem-obra-1b059d_cap1_20261118` | 1 | 0.02 | 2026-11-18 |  |
 | `parceiro/_reserva_1112/sem-obra-1b08cc_cap1_20261115` | 1 | 0.01 | 2026-11-16 |  |
 | `parceiro/_reserva_1112/sem-obra-1b2052_cap1_20261124` | 1 | 0.02 | 2026-11-24 |  |
@@ -8843,7 +8975,6 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-1caf9a_cap1_20261122` | 1 | 0.04 | 2026-11-22 |  |
 | `parceiro/_reserva_1112/sem-obra-1cbda4_cap1_20261213` | 1 | 0.02 | 2026-12-13 |  |
 | `parceiro/_reserva_1112/sem-obra-1cd65d_cap1_20261117` | 1 | 0.04 | 2026-11-18 |  |
-| `parceiro/_reserva_1112/sem-obra-1cf432_cap1_20261222` | 1 | 0.02 | 2026-12-22 |  |
 | `parceiro/_reserva_1112/sem-obra-1d062c_cap1_20261211` | 1 | 0.04 | 2026-12-11 |  |
 | `parceiro/_reserva_1112/sem-obra-1d12d1_cap1_20261111` | 1 | 0.05 | 2026-11-12 |  |
 | `parceiro/_reserva_1112/sem-obra-1d1440_cap1_20261228` | 2 | 0.06 | 2026-12-29 |  |
@@ -8999,7 +9130,6 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-277afb_cap1_20261129` | 1 | 0.04 | 2026-11-29 |  |
 | `parceiro/_reserva_1112/sem-obra-278448_cap1_20261116` | 2 | 0.03 | 2026-11-16 |  |
 | `parceiro/_reserva_1112/sem-obra-27877d_cap1_20261128` | 1 | 0.01 | 2026-11-29 |  |
-| `parceiro/_reserva_1112/sem-obra-2792b9_cap1_20261120` | 1 | 0.02 | 2026-11-20 |  |
 | `parceiro/_reserva_1112/sem-obra-2798bb_cap1_20261114` | 2 | 0.04 | 2026-11-19 |  |
 | `parceiro/_reserva_1112/sem-obra-279987_cap1_20261217` | 1 | 0.01 | 2026-12-17 |  |
 | `parceiro/_reserva_1112/sem-obra-27c4b0_cap1_20261118` | 1 | 0.05 | 2026-11-18 |  |
@@ -9026,21 +9156,18 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-2a08c8_cap1_20261116` | 1 | 0.02 | 2026-11-16 |  |
 | `parceiro/_reserva_1112/sem-obra-2a1296_cap1_20261212` | 1 | 0.01 | 2026-12-12 |  |
 | `parceiro/_reserva_1112/sem-obra-2a5ec7_cap1_20261118` | 1 | 0.03 | 2026-11-18 |  |
-| `parceiro/_reserva_1112/sem-obra-2a879b_cap1_20261214` | 1 | 0.03 | 2026-12-14 |  |
 | `parceiro/_reserva_1112/sem-obra-2a8fde_cap1_20261210` | 2 | 0.04 | 2026-12-10 |  |
 | `parceiro/_reserva_1112/sem-obra-2a9bfe_cap1_20261117` | 2 | 0.05 | 2026-11-17 |  |
 | `parceiro/_reserva_1112/sem-obra-2aa16f_cap1_20261203` | 1 | 0.01 | 2026-12-03 |  |
 | `parceiro/_reserva_1112/sem-obra-2aa714_cap1_20261211` | 2 | 0.04 | 2026-12-11 |  |
 | `parceiro/_reserva_1112/sem-obra-2aaa92_cap1_20261121` | 1 | 0.01 | 2026-11-22 |  |
 | `parceiro/_reserva_1112/sem-obra-2ab1d5_cap1_20261117` | 1 | 0.02 | 2026-11-17 |  |
-| `parceiro/_reserva_1112/sem-obra-2acf36_cap1_20261122` | 1 | 0.02 | 2026-11-22 |  |
 | `parceiro/_reserva_1112/sem-obra-2ad34a_cap1_20261125` | 1 | 0.04 | 2026-11-25 |  |
 | `parceiro/_reserva_1112/sem-obra-2add14_cap1_20261124` | 1 | 0.03 | 2026-11-24 |  |
 | `parceiro/_reserva_1112/sem-obra-2b24f7_cap1_20261213` | 1 | 0.03 | 2026-12-13 |  |
 | `parceiro/_reserva_1112/sem-obra-2b3b28_cap1_20261123` | 2 | 0.03 | 2026-12-06 |  |
 | `parceiro/_reserva_1112/sem-obra-2b4b6b_cap1_20261120` | 1 | 0.04 | 2026-11-21 |  |
 | `parceiro/_reserva_1112/sem-obra-2b63b2_cap1_20261217` | 1 | 0.03 | 2026-12-17 |  |
-| `parceiro/_reserva_1112/sem-obra-2b6f73_cap1_20261212` | 1 | 0.03 | 2026-12-12 |  |
 | `parceiro/_reserva_1112/sem-obra-2b73b5_cap1_20261121` | 1 | 0.02 | 2026-11-21 |  |
 | `parceiro/_reserva_1112/sem-obra-2b78da_cap1_20261114` | 1 | 0.01 | 2026-11-14 |  |
 | `parceiro/_reserva_1112/sem-obra-2b801e_cap1_20261114` | 2 | 0.04 | 2026-11-19 |  |
@@ -9098,7 +9225,6 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-2ece90_cap1_20261115` | 1 | 0.02 | 2026-11-15 |  |
 | `parceiro/_reserva_1112/sem-obra-2f0875_cap1_20261118` | 1 | 0.01 | 2026-11-18 |  |
 | `parceiro/_reserva_1112/sem-obra-2f123c_cap1_20261210` | 1 | 0.03 | 2026-12-10 |  |
-| `parceiro/_reserva_1112/sem-obra-2f226d_cap1_20261114` | 1 | 0.01 | 2026-11-15 |  |
 | `parceiro/_reserva_1112/sem-obra-2f2ec5_cap1_20261122` | 1 | 0.03 | 2026-11-22 |  |
 | `parceiro/_reserva_1112/sem-obra-2f354e_cap1_20261217` | 2 | 0.04 | 2026-12-17 |  |
 | `parceiro/_reserva_1112/sem-obra-2f3e92_cap1_20261114` | 1 | 0.01 | 2026-11-14 |  |
@@ -9119,7 +9245,6 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-30a12f_cap1_20261215` | 1 | 0.03 | 2026-12-16 |  |
 | `parceiro/_reserva_1112/sem-obra-30a12f_cap1_20261219` | 1 | 0.01 | 2026-12-19 |  |
 | `parceiro/_reserva_1112/sem-obra-30a12f_cap1_20261221` | 1 | 0.01 | 2026-12-22 |  |
-| `parceiro/_reserva_1112/sem-obra-30a28b_cap1_20261209` | 1 | 0.02 | 2026-12-09 |  |
 | `parceiro/_reserva_1112/sem-obra-30aee3_cap1_20261209` | 2 | 0.03 | 2026-12-09 |  |
 | `parceiro/_reserva_1112/sem-obra-30e09b_cap1_20261113` | 1 | 0.01 | 2026-11-13 |  |
 | `parceiro/_reserva_1112/sem-obra-30e254_cap1_20261228` | 2 | 0.03 | 2026-12-28 |  |
@@ -9134,7 +9259,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-318cb9_cap1_20261118` | 1 | 0.02 | 2026-11-18 |  |
 | `parceiro/_reserva_1112/sem-obra-3192ac_cap1_20261121` | 1 | 0.02 | 2026-11-21 |  |
 | `parceiro/_reserva_1112/sem-obra-31aa54_cap1_20261110` | 1 | 0.01 | 2026-11-11 |  |
-| `parceiro/_reserva_1112/sem-obra-31aa54_cap1_20261110_ru` | 2 | 0.03 | 2026-11-15 |  |
+| `parceiro/_reserva_1112/sem-obra-31aa54_cap1_20261110_ru` | 1 | 0.02 | 2026-11-11 |  |
 | `parceiro/_reserva_1112/sem-obra-31b6ba_cap1_20261212` | 1 | 0.01 | 2026-12-12 |  |
 | `parceiro/_reserva_1112/sem-obra-31c93f_cap1_20261218` | 1 | 0.02 | 2026-12-18 |  |
 | `parceiro/_reserva_1112/sem-obra-31c9be_cap1_20261125` | 1 | 0.03 | 2026-11-25 |  |
@@ -9174,6 +9299,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-3482ec_cap1_20261128` | 1 | 0.02 | 2026-11-28 |  |
 | `parceiro/_reserva_1112/sem-obra-34be13_cap1_20261118` | 1 | 0.02 | 2026-11-18 |  |
 | `parceiro/_reserva_1112/sem-obra-34c5e8_cap1_20261114` | 1 | 0.01 | 2026-11-14 |  |
+| `parceiro/_reserva_1112/sem-obra-34c624_cap1_20261230` | 1 | 0.02 | 2026-12-30 |  |
 | `parceiro/_reserva_1112/sem-obra-34e276_cap1_20261212` | 2 | 0.06 | 2026-12-12 |  |
 | `parceiro/_reserva_1112/sem-obra-34ed77_cap1_20261211` | 1 | 0.01 | 2026-12-11 |  |
 | `parceiro/_reserva_1112/sem-obra-3506e5_cap1_20261116` | 2 | 0.03 | 2026-11-16 |  |
@@ -9195,7 +9321,6 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-35b5b8_cap1_20261223` | 1 | 0.03 | 2026-12-23 |  |
 | `parceiro/_reserva_1112/sem-obra-35c3ab_cap1_20261118` | 1 | 0.03 | 2026-11-19 |  |
 | `parceiro/_reserva_1112/sem-obra-35e872_cap1_20261112` | 1 | 0.05 | 2026-11-12 |  |
-| `parceiro/_reserva_1112/sem-obra-360a76_cap1_20261204` | 1 | 0.01 | 2026-12-04 |  |
 | `parceiro/_reserva_1112/sem-obra-360ee5_cap1_20261031` | 1 | 0.02 | 2026-11-16 |  |
 | `parceiro/_reserva_1112/sem-obra-36127d_cap1_20261128` | 2 | 0.02 | 2026-11-28 |  |
 | `parceiro/_reserva_1112/sem-obra-362ac5_cap1_20261221` | 1 | 0.02 | 2026-12-21 |  |
@@ -9224,7 +9349,6 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-37e1b7_cap1_20261223` | 1 | 0.04 | 2026-12-23 |  |
 | `parceiro/_reserva_1112/sem-obra-37f09b_cap1_20261114` | 2 | 0.03 | 2026-11-14 |  |
 | `parceiro/_reserva_1112/sem-obra-383086_cap1_20261119` | 1 | 0.02 | 2026-11-19 |  |
-| `parceiro/_reserva_1112/sem-obra-383f56_cap1_20261213` | 1 | 0.02 | 2026-12-14 |  |
 | `parceiro/_reserva_1112/sem-obra-384039_cap1_20261125` | 1 | 0.01 | 2026-11-25 |  |
 | `parceiro/_reserva_1112/sem-obra-3841e3_cap1_20261203` | 1 | 0.02 | 2026-12-03 |  |
 | `parceiro/_reserva_1112/sem-obra-3848c3_cap1_20261118` | 1 | 0.02 | 2026-11-18 |  |
@@ -9238,10 +9362,8 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-38f336_cap1_20261111` | 1 | 0.02 | 2026-11-11 |  |
 | `parceiro/_reserva_1112/sem-obra-38fd43_cap1_20261220` | 1 | 0.03 | 2026-12-21 |  |
 | `parceiro/_reserva_1112/sem-obra-391ed2_cap1_20261114` | 1 | 0.04 | 2026-11-15 |  |
-| `parceiro/_reserva_1112/sem-obra-393116_cap1_20261213` | 1 | 0.01 | 2026-12-13 |  |
 | `parceiro/_reserva_1112/sem-obra-3946a6_cap1_20261113` | 1 | 0.02 | 2026-11-13 |  |
 | `parceiro/_reserva_1112/sem-obra-3947e2_cap1_20261220` | 2 | 0.07 | 2026-12-20 |  |
-| `parceiro/_reserva_1112/sem-obra-3948a8_cap1_20261227` | 1 | 0.01 | 2026-12-27 |  |
 | `parceiro/_reserva_1112/sem-obra-39697c_cap1_20261128` | 1 | 0.03 | 2026-11-28 |  |
 | `parceiro/_reserva_1112/sem-obra-399173_cap1_20261210` | 1 | 0.03 | 2026-12-10 |  |
 | `parceiro/_reserva_1112/sem-obra-3995d6_cap1_20261229` | 1 | 0.03 | 2026-12-29 |  |
@@ -9253,22 +9375,20 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-39c395_cap1_20261216` | 1 | 0.03 | 2026-12-17 |  |
 | `parceiro/_reserva_1112/sem-obra-39d87e_cap1_20261127` | 1 | 0.03 | 2026-11-27 |  |
 | `parceiro/_reserva_1112/sem-obra-39e0be_cap1_20261111` | 1 | 0.02 | 2026-11-11 |  |
-| `parceiro/_reserva_1112/sem-obra-39e886_cap1_20261120` | 1 | 0.02 | 2026-11-20 |  |
+| `parceiro/_reserva_1112/sem-obra-39e886_cap1_20261120` | 2 | 0.04 | 2026-11-20 |  |
 | `parceiro/_reserva_1112/sem-obra-39f225_cap1_20261127` | 1 | 0.03 | 2026-11-27 |  |
-| `parceiro/_reserva_1112/sem-obra-39f98f_cap1_20261205` | 2 | 0.04 | 2026-12-06 |  |
+| `parceiro/_reserva_1112/sem-obra-39f98f_cap1_20261205` | 1 | 0.02 | 2026-12-06 |  |
 | `parceiro/_reserva_1112/sem-obra-39fd29_cap1_20261207` | 2 | 0.03 | 2026-12-07 |  |
 | `parceiro/_reserva_1112/sem-obra-3a0277_cap1_20261111` | 1 | 0.07 | 2026-11-11 |  |
 | `parceiro/_reserva_1112/sem-obra-3a1273_cap1_20261117` | 1 | 0.01 | 2026-11-20 |  |
 | `parceiro/_reserva_1112/sem-obra-3a43e4_cap1_20261116` | 1 | 0.03 | 2026-11-16 |  |
 | `parceiro/_reserva_1112/sem-obra-3a48de_cap1_20261201` | 2 | 0.09 | 2026-12-01 |  |
-| `parceiro/_reserva_1112/sem-obra-3a4c4d_cap1_20261227` | 1 | 0.01 | 2026-12-28 |  |
 | `parceiro/_reserva_1112/sem-obra-3a52be_cap1_20261115` | 2 | 0.10 | 2026-11-15 |  |
 | `parceiro/_reserva_1112/sem-obra-3a6b0a_cap1_20261111` | 1 | 0.04 | 2026-11-11 |  |
-| `parceiro/_reserva_1112/sem-obra-3a9506_cap1_20261123` | 2 | 0.06 | 2026-11-23 |  |
+| `parceiro/_reserva_1112/sem-obra-3a9506_cap1_20261123` | 1 | 0.03 | 2026-11-23 |  |
 | `parceiro/_reserva_1112/sem-obra-3a9a37_cap1_20261111` | 1 | 0.01 | 2026-11-11 |  |
 | `parceiro/_reserva_1112/sem-obra-3a9dcb_cap1_20261220` | 1 | 0.01 | 2026-12-21 |  |
 | `parceiro/_reserva_1112/sem-obra-3a9f82_cap1_20261212` | 1 | 0.01 | 2026-12-12 |  |
-| `parceiro/_reserva_1112/sem-obra-3aa3da_cap1_20261115` | 1 | 0.02 | 2026-11-15 |  |
 | `parceiro/_reserva_1112/sem-obra-3aaa19_cap1_20261130` | 1 | 0.01 | 2026-11-30 |  |
 | `parceiro/_reserva_1112/sem-obra-3ab15f_cap1_20261119` | 1 | 0.03 | 2026-11-19 |  |
 | `parceiro/_reserva_1112/sem-obra-3ae205_cap1_20261115` | 1 | 0.01 | 2026-11-15 |  |
@@ -9285,8 +9405,6 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-3b851b_cap1_20261210` | 1 | 0.02 | 2026-12-10 |  |
 | `parceiro/_reserva_1112/sem-obra-3b8b6d_cap1_20261210` | 2 | 0.04 | 2026-12-10 |  |
 | `parceiro/_reserva_1112/sem-obra-3b9692_cap1_20261115` | 1 | 0.02 | 2026-11-16 |  |
-| `parceiro/_reserva_1112/sem-obra-3ba2e5_cap1_20261116` | 1 | 0.02 | 2026-11-16 |  |
-| `parceiro/_reserva_1112/sem-obra-3ba58a_cap1_20261212` | 1 | 0.02 | 2026-12-12 |  |
 | `parceiro/_reserva_1112/sem-obra-3ba9e5_cap1_20261202` | 2 | 0.06 | 2026-12-02 |  |
 | `parceiro/_reserva_1112/sem-obra-3bbd5c_cap1_20261129` | 1 | 0.02 | 2026-11-29 |  |
 | `parceiro/_reserva_1112/sem-obra-3bbd8d_cap1_20261119` | 1 | 0.03 | 2026-11-19 |  |
@@ -9305,18 +9423,17 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-3c6768_cap1_20261129` | 2 | 0.04 | 2026-11-29 |  |
 | `parceiro/_reserva_1112/sem-obra-3c7039_cap1_20261213` | 2 | 0.03 | 2026-12-13 |  |
 | `parceiro/_reserva_1112/sem-obra-3c7d48_cap1_20261129` | 1 | 0.01 | 2026-11-29 |  |
-| `parceiro/_reserva_1112/sem-obra-3c7e56_cap1_20261120` | 1 | 0.02 | 2026-11-20 |  |
-| `parceiro/_reserva_1112/sem-obra-3c91f8_cap1_20261208` | 2 | 0.03 | 2026-12-09 |  |
+| `parceiro/_reserva_1112/sem-obra-3c7e56_cap1_20261120` | 2 | 0.05 | 2026-11-20 |  |
+| `parceiro/_reserva_1112/sem-obra-3c91f8_cap1_20261208` | 1 | 0.01 | 2026-12-09 |  |
 | `parceiro/_reserva_1112/sem-obra-3c932f_cap1_20261210` | 1 | 0.01 | 2026-12-10 |  |
 | `parceiro/_reserva_1112/sem-obra-3cda55_cap1_20261110` | 2 | 0.02 | 2026-11-16 |  |
 | `parceiro/_reserva_1112/sem-obra-3ce87c_cap1_20261122` | 1 | 0.03 | 2026-11-22 |  |
-| `parceiro/_reserva_1112/sem-obra-3cfb62_cap1_20261210` | 1 | 0.01 | 2026-12-10 |  |
 | `parceiro/_reserva_1112/sem-obra-3cfd9a_cap1_20261118` | 2 | 0.06 | 2026-11-19 |  |
 | `parceiro/_reserva_1112/sem-obra-3d3e4a_cap1_20261115` | 1 | 0.01 | 2026-11-15 |  |
 | `parceiro/_reserva_1112/sem-obra-3d45bb_cap1_20261202` | 2 | 0.04 | 2026-12-02 |  |
 | `parceiro/_reserva_1112/sem-obra-3d4af7_cap1_20261202` | 1 | 0.01 | 2026-12-03 |  |
 | `parceiro/_reserva_1112/sem-obra-3d8862_cap1_20261119` | 1 | 0.06 | 2026-11-19 |  |
-| `parceiro/_reserva_1112/sem-obra-3dd50c_cap1_20261210` | 2 | 0.04 | 2026-12-10 |  |
+| `parceiro/_reserva_1112/sem-obra-3dd50c_cap1_20261210` | 1 | 0.02 | 2026-12-10 |  |
 | `parceiro/_reserva_1112/sem-obra-3dd847_cap1_20261112` | 1 | 0.02 | 2026-11-12 |  |
 | `parceiro/_reserva_1112/sem-obra-3e1a31_cap1_20261214` | 1 | 0.01 | 2026-12-14 |  |
 | `parceiro/_reserva_1112/sem-obra-3e2a5e_cap1_20261117` | 2 | 0.04 | 2026-11-17 |  |
@@ -9324,19 +9441,14 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-3e4ebe_cap1_20261225` | 1 | 0.01 | 2026-12-25 |  |
 | `parceiro/_reserva_1112/sem-obra-3e594e_cap1_20261103` | 2 | 0.07 | 2026-11-19 |  |
 | `parceiro/_reserva_1112/sem-obra-3e670d_cap1_20261216` | 1 | 0.03 | 2026-12-16 |  |
-| `parceiro/_reserva_1112/sem-obra-3e69dc_cap1_20261123` | 1 | 0.02 | 2026-11-23 |  |
 | `parceiro/_reserva_1112/sem-obra-3e993e_cap1_20261210` | 1 | 0.02 | 2026-12-10 |  |
-| `parceiro/_reserva_1112/sem-obra-3eab21_cap1_20261216` | 1 | 0.01 | 2026-12-17 |  |
 | `parceiro/_reserva_1112/sem-obra-3ebb88_cap1_20261208` | 1 | 0.04 | 2026-12-08 |  |
 | `parceiro/_reserva_1112/sem-obra-3ecde1_cap1_20261206` | 1 | 0.01 | 2026-12-06 |  |
 | `parceiro/_reserva_1112/sem-obra-3ece2e_cap1_20261121` | 2 | 0.07 | 2026-11-21 |  |
 | `parceiro/_reserva_1112/sem-obra-3ed791_cap1_20261122` | 1 | 0.04 | 2026-12-05 |  |
 | `parceiro/_reserva_1112/sem-obra-3ee4c7_cap1_20261204` | 2 | 0.07 | 2026-12-04 |  |
 | `parceiro/_reserva_1112/sem-obra-3eea63_cap1_20261113` | 1 | 0.03 | 2026-11-13 |  |
-| `parceiro/_reserva_1112/sem-obra-3ef278_cap1_20261227` | 1 | 0.02 | 2026-12-27 |  |
-| `parceiro/_reserva_1112/sem-obra-3ef27a_cap1_20261216` | 1 | 0.02 | 2026-12-17 |  |
 | `parceiro/_reserva_1112/sem-obra-3f58f7_cap1_20261120` | 2 | 0.10 | 2026-12-04 |  |
-| `parceiro/_reserva_1112/sem-obra-3f8137_cap1_20261118` | 1 | 0.02 | 2026-11-18 |  |
 | `parceiro/_reserva_1112/sem-obra-3f97a2_cap1_20261121` | 1 | 0.04 | 2026-11-22 |  |
 | `parceiro/_reserva_1112/sem-obra-3fb11f_cap1_20261207` | 2 | 0.06 | 2026-12-07 |  |
 | `parceiro/_reserva_1112/sem-obra-3fbb9f_cap1_20261115` | 1 | 0.03 | 2026-11-15 |  |
@@ -9347,7 +9459,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-3ff8b2_cap1_20261118` | 1 | 0.01 | 2026-11-18 |  |
 | `parceiro/_reserva_1112/sem-obra-400923_cap1_20261202` | 1 | 0.02 | 2026-12-02 |  |
 | `parceiro/_reserva_1112/sem-obra-400c8d_cap1_20261113` | 1 | 0.02 | 2026-11-13 |  |
-| `parceiro/_reserva_1112/sem-obra-4020b1_cap1_20261211` | 2 | 0.03 | 2026-12-11 |  |
+| `parceiro/_reserva_1112/sem-obra-4020b1_cap1_20261211` | 1 | 0.02 | 2026-12-11 |  |
 | `parceiro/_reserva_1112/sem-obra-402632_cap1_20261120` | 1 | 0.04 | 2026-11-20 |  |
 | `parceiro/_reserva_1112/sem-obra-40292d_cap1_20261130` | 1 | 0.02 | 2026-11-30 |  |
 | `parceiro/_reserva_1112/sem-obra-4043f6_cap1_20261122` | 1 | 0.03 | 2026-11-22 |  |
@@ -9355,7 +9467,6 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-404a84_cap1_20261129` | 2 | 0.07 | 2026-11-29 |  |
 | `parceiro/_reserva_1112/sem-obra-404aa7_cap1_20261221` | 1 | 0.01 | 2026-12-21 |  |
 | `parceiro/_reserva_1112/sem-obra-404afb_cap1_20261217` | 1 | 0.02 | 2026-12-17 |  |
-| `parceiro/_reserva_1112/sem-obra-40b956_cap1_20261124` | 1 | 0.02 | 2026-11-24 |  |
 | `parceiro/_reserva_1112/sem-obra-40cab5_cap1_20261206` | 2 | 0.03 | 2026-12-06 |  |
 | `parceiro/_reserva_1112/sem-obra-40d0fc_cap1_20261210` | 1 | 0.03 | 2026-12-10 |  |
 | `parceiro/_reserva_1112/sem-obra-40f1bc_cap1_20261125` | 1 | 0.03 | 2026-11-25 |  |
@@ -9395,25 +9506,21 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-4329bf_cap1_20261115` | 1 | 0.07 | 2026-11-15 |  |
 | `parceiro/_reserva_1112/sem-obra-4336e5_cap1_20261204` | 1 | 0.02 | 2026-12-04 |  |
 | `parceiro/_reserva_1112/sem-obra-435055_cap1_20261122` | 2 | 0.06 | 2026-11-23 |  |
-| `parceiro/_reserva_1112/sem-obra-4362c6_cap1_20261130` | 1 | 0.03 | 2026-11-30 |  |
 | `parceiro/_reserva_1112/sem-obra-436360_cap1_20261223` | 1 | 0.01 | 2026-12-23 |  |
 | `parceiro/_reserva_1112/sem-obra-4365e0_cap1_20261122` | 1 | 0.03 | 2026-11-23 |  |
-| `parceiro/_reserva_1112/sem-obra-4367ab_cap1_20261213` | 2 | 0.02 | 2026-12-13 |  |
-| `parceiro/_reserva_1112/sem-obra-438cf2_cap1_20261111` | 1 | 0.02 | 2026-11-11 |  |
+| `parceiro/_reserva_1112/sem-obra-4367ab_cap1_20261213` | 1 | 0.01 | 2026-12-13 |  |
 | `parceiro/_reserva_1112/sem-obra-43bb96_cap1_20261220` | 1 | 0.02 | 2026-12-20 |  |
 | `parceiro/_reserva_1112/sem-obra-43c4fa_cap1_20261115` | 1 | 0.05 | 2026-11-15 |  |
 | `parceiro/_reserva_1112/sem-obra-43c5fb_cap1_20261204` | 1 | 0.01 | 2026-12-05 |  |
 | `parceiro/_reserva_1112/sem-obra-43cd81_cap1_20261204` | 2 | 0.07 | 2026-12-04 |  |
 | `parceiro/_reserva_1112/sem-obra-43e6f0_cap1_20261123` | 2 | 0.04 | 2026-11-23 |  |
-| `parceiro/_reserva_1112/sem-obra-43e87f_cap1_20261212` | 1 | 0.02 | 2026-12-12 |  |
 | `parceiro/_reserva_1112/sem-obra-43fd20_cap1_20261112` | 1 | 0.05 | 2026-11-13 |  |
 | `parceiro/_reserva_1112/sem-obra-4407ca_cap1_20261222` | 1 | 0.02 | 2026-12-22 |  |
-| `parceiro/_reserva_1112/sem-obra-441601_cap1_20261124` | 1 | 0.02 | 2026-11-24 |  |
 | `parceiro/_reserva_1112/sem-obra-441677_cap1_20261221` | 1 | 0.02 | 2026-12-22 |  |
 | `parceiro/_reserva_1112/sem-obra-4416da_cap1_20261202` | 2 | 0.04 | 2026-12-02 |  |
 | `parceiro/_reserva_1112/sem-obra-44191f_cap1_20261218` | 1 | 0.03 | 2026-12-18 |  |
 | `parceiro/_reserva_1112/sem-obra-442c75_cap1_20261210` | 1 | 0.05 | 2026-12-10 |  |
-| `parceiro/_reserva_1112/sem-obra-44409a_cap1_20261123` | 2 | 0.03 | 2026-11-23 |  |
+| `parceiro/_reserva_1112/sem-obra-44409a_cap1_20261123` | 1 | 0.02 | 2026-11-23 |  |
 | `parceiro/_reserva_1112/sem-obra-44477e_cap1_20261207` | 2 | 0.03 | 2026-12-07 |  |
 | `parceiro/_reserva_1112/sem-obra-445a47_cap1_20261203` | 2 | 0.15 | 2026-12-03 |  |
 | `parceiro/_reserva_1112/sem-obra-446558_cap1_20261210` | 1 | 0.01 | 2026-12-10 |  |
@@ -9427,7 +9534,6 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-45028b_cap1_20261227` | 1 | 0.03 | 2026-12-27 |  |
 | `parceiro/_reserva_1112/sem-obra-450b38_cap1_20261119` | 1 | 0.03 | 2026-11-19 |  |
 | `parceiro/_reserva_1112/sem-obra-451d9f_cap1_20261223` | 2 | 0.05 | 2026-12-23 |  |
-| `parceiro/_reserva_1112/sem-obra-454ac6_cap1_20261113` | 1 | 0.02 | 2026-11-13 |  |
 | `parceiro/_reserva_1112/sem-obra-454dbb_cap1_20261120` | 1 | 0.02 | 2026-11-20 |  |
 | `parceiro/_reserva_1112/sem-obra-457939_cap1_20261114` | 1 | 0.02 | 2026-11-14 |  |
 | `parceiro/_reserva_1112/sem-obra-458f34_cap1_20261213` | 2 | 0.05 | 2026-12-13 |  |
@@ -9460,13 +9566,11 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-4733e1_cap1_20261217` | 1 | 0.01 | 2026-12-17 |  |
 | `parceiro/_reserva_1112/sem-obra-47412e_cap1_20261210` | 1 | 0.02 | 2026-12-10 |  |
 | `parceiro/_reserva_1112/sem-obra-474657_cap1_20261120` | 1 | 0.01 | 2026-11-21 |  |
-| `parceiro/_reserva_1112/sem-obra-477445_cap1_20261218` | 1 | 0.02 | 2026-12-18 |  |
 | `parceiro/_reserva_1112/sem-obra-4787e3_cap1_20261210` | 2 | 0.12 | 2026-12-10 |  |
 | `parceiro/_reserva_1112/sem-obra-4794a2_cap1_20261111` | 1 | 0.02 | 2026-11-11 |  |
 | `parceiro/_reserva_1112/sem-obra-479c60_cap1_20261128` | 2 | 0.04 | 2026-11-28 |  |
 | `parceiro/_reserva_1112/sem-obra-47c49a_cap1_20261130` | 2 | 0.02 | 2026-11-30 |  |
-| `parceiro/_reserva_1112/sem-obra-47cdba_cap1_20261219` | 1 | 0.03 | 2026-12-19 |  |
-| `parceiro/_reserva_1112/sem-obra-480bd6_cap1_20261205` | 2 | 0.03 | 2026-12-05 |  |
+| `parceiro/_reserva_1112/sem-obra-480bd6_cap1_20261205` | 1 | 0.01 | 2026-12-05 |  |
 | `parceiro/_reserva_1112/sem-obra-480ddb_cap1_20261111` | 1 | 0.02 | 2026-11-11 |  |
 | `parceiro/_reserva_1112/sem-obra-480f4a_cap1_20261122` | 1 | 0.03 | 2026-11-22 |  |
 | `parceiro/_reserva_1112/sem-obra-482a4f_cap1_20261117` | 2 | 0.06 | 2026-11-18 |  |
@@ -9474,27 +9578,21 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-483b10_cap1_20261119` | 1 | 0.01 | 2026-11-19 |  |
 | `parceiro/_reserva_1112/sem-obra-4841e3_cap1_20261115` | 1 | 0.01 | 2026-11-15 |  |
 | `parceiro/_reserva_1112/sem-obra-485375_cap1_20261212` | 1 | 0.01 | 2026-12-12 |  |
-| `parceiro/_reserva_1112/sem-obra-486726_cap1_20261212` | 1 | 0.05 | 2026-12-12 |  |
 | `parceiro/_reserva_1112/sem-obra-4870ad_cap1_20261127` | 1 | 0.03 | 2026-11-27 |  |
 | `parceiro/_reserva_1112/sem-obra-4875a0_cap1_20261207` | 2 | 0.06 | 2026-12-07 |  |
 | `parceiro/_reserva_1112/sem-obra-488805_cap1_20261217` | 1 | 0.04 | 2026-12-17 |  |
 | `parceiro/_reserva_1112/sem-obra-489c9c_cap1_20261120` | 1 | 0.06 | 2026-12-02 |  |
-| `parceiro/_reserva_1112/sem-obra-489ee8_cap1_20261211` | 1 | 0.01 | 2026-12-11 |  |
 | `parceiro/_reserva_1112/sem-obra-48a633_cap1_20261124` | 1 | 0.02 | 2026-11-24 |  |
 | `parceiro/_reserva_1112/sem-obra-48a8ca_cap1_20261219` | 1 | 0.02 | 2026-12-19 |  |
 | `parceiro/_reserva_1112/sem-obra-48abb4_cap1_20261127` | 1 | 0.03 | 2026-11-27 |  |
 | `parceiro/_reserva_1112/sem-obra-48bcdb_cap1_20261209` | 1 | 0.03 | 2026-12-09 |  |
 | `parceiro/_reserva_1112/sem-obra-48c1de_cap1_20261114` | 1 | 0.03 | 2026-11-14 |  |
 | `parceiro/_reserva_1112/sem-obra-48c392_cap1_20261228` | 1 | 0.03 | 2026-12-28 |  |
-| `parceiro/_reserva_1112/sem-obra-48d1a0_cap1_20261122` | 1 | 0.03 | 2026-11-22 |  |
 | `parceiro/_reserva_1112/sem-obra-48f27b_cap1_20261202` | 1 | 0.02 | 2026-12-03 |  |
 | `parceiro/_reserva_1112/sem-obra-48f86e_cap1_20261212` | 2 | 0.06 | 2026-12-12 |  |
-| `parceiro/_reserva_1112/sem-obra-490298_cap1_20261210` | 1 | 0.02 | 2026-12-10 |  |
 | `parceiro/_reserva_1112/sem-obra-492193_cap1_20261124` | 1 | 0.01 | 2026-11-24 |  |
-| `parceiro/_reserva_1112/sem-obra-492cbc_cap1_20261115` | 1 | 0.01 | 2026-11-15 |  |
 | `parceiro/_reserva_1112/sem-obra-49445c_cap1_20261118` | 1 | 0.03 | 2026-11-18 |  |
 | `parceiro/_reserva_1112/sem-obra-4952a9_cap1_20261129` | 2 | 0.04 | 2026-11-29 |  |
-| `parceiro/_reserva_1112/sem-obra-495366_cap1_20261223` | 1 | 0.01 | 2026-12-23 |  |
 | `parceiro/_reserva_1112/sem-obra-4958bd_cap1_20261118` | 1 | 0.01 | 2026-11-18 |  |
 | `parceiro/_reserva_1112/sem-obra-496337_cap1_20261219` | 1 | 0.01 | 2026-12-19 |  |
 | `parceiro/_reserva_1112/sem-obra-4978c9_cap1_20261118` | 1 | 0.03 | 2026-11-18 |  |
@@ -9514,11 +9612,9 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-4a6b40_cap1_20261128` | 2 | 0.06 | 2026-11-29 |  |
 | `parceiro/_reserva_1112/sem-obra-4a6b70_cap1_20261115` | 1 | 0.02 | 2026-11-15 |  |
 | `parceiro/_reserva_1112/sem-obra-4a828c_cap1_20261118` | 1 | 0.03 | 2026-11-18 |  |
-| `parceiro/_reserva_1112/sem-obra-4a9a06_cap1_20261125` | 1 | 0.01 | 2026-11-25 |  |
 | `parceiro/_reserva_1112/sem-obra-4aa197_cap1_20261205` | 2 | 0.03 | 2026-12-05 |  |
 | `parceiro/_reserva_1112/sem-obra-4ab3fa_cap1_20261227` | 1 | 0.01 | 2026-12-27 |  |
 | `parceiro/_reserva_1112/sem-obra-4ab5ac_cap1_20261120` | 1 | 0.03 | 2026-11-20 |  |
-| `parceiro/_reserva_1112/sem-obra-4acab1_cap1_20261210` | 1 | 0.02 | 2026-12-10 |  |
 | `parceiro/_reserva_1112/sem-obra-4af6da_cap1_20261115` | 1 | 0.02 | 2026-11-16 |  |
 | `parceiro/_reserva_1112/sem-obra-4afe99_cap1_20261120` | 1 | 0.01 | 2026-11-20 |  |
 | `parceiro/_reserva_1112/sem-obra-4b401b_cap1_20261117` | 1 | 0.02 | 2026-11-18 |  |
@@ -9529,7 +9625,6 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-4b93fd_cap1_20261115` | 1 | 0.02 | 2026-11-15 |  |
 | `parceiro/_reserva_1112/sem-obra-4b9f28_cap1_20261114` | 1 | 0.04 | 2026-11-14 |  |
 | `parceiro/_reserva_1112/sem-obra-4bf6a8_cap1_20261218` | 1 | 0.03 | 2026-12-18 |  |
-| `parceiro/_reserva_1112/sem-obra-4c247c_cap1_20261124` | 1 | 0.01 | 2026-11-25 |  |
 | `parceiro/_reserva_1112/sem-obra-4c2fc2_cap1_20261120` | 1 | 0.01 | 2026-11-20 |  |
 | `parceiro/_reserva_1112/sem-obra-4c4314_cap1_20261210` | 1 | 0.01 | 2026-12-10 |  |
 | `parceiro/_reserva_1112/sem-obra-4c432d_cap1_20261204` | 1 | 0.01 | 2026-12-04 |  |
@@ -9541,9 +9636,8 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-4cac73_cap1_20261122` | 1 | 0.03 | 2026-11-22 |  |
 | `parceiro/_reserva_1112/sem-obra-4cb58d_cap1_20261220` | 1 | 0.01 | 2026-12-20 |  |
 | `parceiro/_reserva_1112/sem-obra-4cc3ab_cap1_20261122` | 1 | 0.04 | 2026-11-22 |  |
-| `parceiro/_reserva_1112/sem-obra-4cdd7b_cap1_20261123` | 1 | 0.03 | 2026-11-23 |  |
 | `parceiro/_reserva_1112/sem-obra-4cf105_cap1_20261207` | 2 | 0.04 | 2026-12-07 |  |
-| `parceiro/_reserva_1112/sem-obra-4cf3f4_cap1_20261213` | 2 | 0.04 | 2026-12-13 |  |
+| `parceiro/_reserva_1112/sem-obra-4cf3f4_cap1_20261213` | 1 | 0.02 | 2026-12-13 |  |
 | `parceiro/_reserva_1112/sem-obra-4cfd6b_cap1_20261214` | 1 | 0.01 | 2026-12-14 |  |
 | `parceiro/_reserva_1112/sem-obra-4cfeee_cap1_20261106` | 1 | 0.03 | 2026-11-06 |  |
 | `parceiro/_reserva_1112/sem-obra-4d089a_cap1_20261106` | 2 | 0.04 | 2026-11-20 |  |
@@ -9611,9 +9705,9 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-51001e_cap1_20261113` | 2 | 0.08 | 2026-11-17 |  |
 | `parceiro/_reserva_1112/sem-obra-5102cd_cap1_20261119` | 2 | 0.02 | 2026-11-20 |  |
 | `parceiro/_reserva_1112/sem-obra-5103ab_cap1_20261212` | 1 | 0.02 | 2026-12-12 |  |
-| `parceiro/_reserva_1112/sem-obra-5119f8_cap1_20261220` | 1 | 0.01 | 2026-12-20 |  |
 | `parceiro/_reserva_1112/sem-obra-514cc3_cap1_20261116` | 2 | 0.06 | 2026-11-16 |  |
 | `parceiro/_reserva_1112/sem-obra-515193_cap1_20261112` | 1 | 0.02 | 2026-11-12 |  |
+| `parceiro/_reserva_1112/sem-obra-516f03_cap1_20261229` | 1 | 0.02 | 2026-12-29 |  |
 | `parceiro/_reserva_1112/sem-obra-517340_cap1_20261129` | 1 | 0.02 | 2026-11-29 |  |
 | `parceiro/_reserva_1112/sem-obra-5191d5_cap1_20261105` | 2 | 0.09 | 2026-11-14 |  |
 | `parceiro/_reserva_1112/sem-obra-51acae_cap1_20261114` | 1 | 0.03 | 2026-11-15 |  |
@@ -9630,7 +9724,6 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-52bd62_cap1_20261227` | 1 | 0.02 | 2026-12-27 |  |
 | `parceiro/_reserva_1112/sem-obra-52d400_cap1_20261120` | 1 | 0.05 | 2026-11-20 |  |
 | `parceiro/_reserva_1112/sem-obra-52ed83_cap1_20261118` | 1 | 0.02 | 2026-11-18 |  |
-| `parceiro/_reserva_1112/sem-obra-52f7e0_cap1_20261118` | 1 | 0.03 | 2026-11-19 |  |
 | `parceiro/_reserva_1112/sem-obra-530d1e_cap1_20261203` | 2 | 0.07 | 2026-12-03 |  |
 | `parceiro/_reserva_1112/sem-obra-531785_cap1_20261121` | 1 | 0.04 | 2026-12-04 |  |
 | `parceiro/_reserva_1112/sem-obra-5324f2_cap1_20261119` | 1 | 0.03 | 2026-11-19 |  |
@@ -9694,7 +9787,6 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-56152f_cap1_20261118` | 1 | 0.03 | 2026-11-18 |  |
 | `parceiro/_reserva_1112/sem-obra-56257a_cap1_20261214` | 2 | 0.04 | 2026-12-14 |  |
 | `parceiro/_reserva_1112/sem-obra-5635fc_cap1_20261123` | 1 | 0.02 | 2026-11-23 |  |
-| `parceiro/_reserva_1112/sem-obra-564473_cap1_20261210` | 1 | 0.01 | 2026-12-10 |  |
 | `parceiro/_reserva_1112/sem-obra-5647e7_cap1_20261120` | 1 | 0.03 | 2026-11-20 |  |
 | `parceiro/_reserva_1112/sem-obra-564b08_cap1_20261114` | 1 | 0.01 | 2026-11-14 |  |
 | `parceiro/_reserva_1112/sem-obra-565024_cap1_20261115` | 1 | 0.03 | 2026-11-15 |  |
@@ -9708,7 +9800,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-56dbc7_cap1_20261212` | 1 | 0.03 | 2026-12-12 |  |
 | `parceiro/_reserva_1112/sem-obra-56e4e5_cap1_20261114` | 1 | 0.08 | 2026-11-14 |  |
 | `parceiro/_reserva_1112/sem-obra-56e903_cap1_20261115` | 1 | 0.03 | 2026-11-15 |  |
-| `parceiro/_reserva_1112/sem-obra-570d83_cap1_20261119` | 1 | 0.02 | 2026-11-20 |  |
+| `parceiro/_reserva_1112/sem-obra-570d83_cap1_20261119` | 2 | 0.05 | 2026-11-20 |  |
 | `parceiro/_reserva_1112/sem-obra-5716b8_cap1_20261115` | 1 | 0.04 | 2026-11-15 |  |
 | `parceiro/_reserva_1112/sem-obra-571cff_cap1_20261122` | 1 | 0.02 | 2026-11-22 |  |
 | `parceiro/_reserva_1112/sem-obra-57251e_cap1_20261113` | 1 | 0.01 | 2026-11-13 |  |
@@ -9735,7 +9827,6 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-5804f7_cap1_20261124` | 1 | 0.03 | 2026-11-24 |  |
 | `parceiro/_reserva_1112/sem-obra-5818dc_cap1_20261123` | 1 | 0.03 | 2026-11-23 |  |
 | `parceiro/_reserva_1112/sem-obra-582226_cap1_20261123` | 1 | 0.01 | 2026-11-23 |  |
-| `parceiro/_reserva_1112/sem-obra-582dbc_cap1_20261222` | 1 | 0.01 | 2026-12-22 |  |
 | `parceiro/_reserva_1112/sem-obra-587d86_cap1_20261114` | 1 | 0.05 | 2026-11-14 |  |
 | `parceiro/_reserva_1112/sem-obra-587fca_cap1_20261115` | 1 | 0.01 | 2026-11-15 |  |
 | `parceiro/_reserva_1112/sem-obra-588478_cap1_20261205` | 1 | 0.02 | 2026-12-05 |  |
@@ -9743,8 +9834,6 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-58bda0_cap1_20261113` | 1 | 0.06 | 2026-11-13 |  |
 | `parceiro/_reserva_1112/sem-obra-58d8af_cap1_20261110` | 1 | 0.02 | 2026-11-11 |  |
 | `parceiro/_reserva_1112/sem-obra-58db7e_cap1_20261114` | 1 | 0.02 | 2026-11-14 |  |
-| `parceiro/_reserva_1112/sem-obra-58de1b_cap1_20261207` | 1 | 0.02 | 2026-12-08 |  |
-| `parceiro/_reserva_1112/sem-obra-58e0f6_cap1_20261114` | 1 | 0.01 | 2026-11-14 |  |
 | `parceiro/_reserva_1112/sem-obra-58e7d4_cap1_20261122` | 1 | 0.03 | 2026-11-22 |  |
 | `parceiro/_reserva_1112/sem-obra-58e810_cap1_20261121` | 2 | 0.05 | 2026-11-21 |  |
 | `parceiro/_reserva_1112/sem-obra-58eeec_cap1_20261211` | 1 | 0.01 | 2026-12-11 |  |
@@ -9764,10 +9853,10 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-599628_cap1_20261111` | 1 | 0.03 | 2026-11-11 |  |
 | `parceiro/_reserva_1112/sem-obra-59a083_cap1_20261205` | 2 | 0.05 | 2026-12-05 |  |
 | `parceiro/_reserva_1112/sem-obra-59b20d_cap1_20261130` | 1 | 0.01 | 2026-11-30 |  |
-| `parceiro/_reserva_1112/sem-obra-59de6e_cap1_20261117` | 2 | 0.02 | 2026-11-17 |  |
+| `parceiro/_reserva_1112/sem-obra-59de6e_cap1_20261117` | 1 | 0.01 | 2026-11-17 |  |
 | `parceiro/_reserva_1112/sem-obra-59e205_cap1_20261114` | 1 | 0.02 | 2026-11-14 |  |
 | `parceiro/_reserva_1112/sem-obra-59e6e8_cap1_20261117` | 2 | 0.07 | 2026-11-17 |  |
-| `parceiro/_reserva_1112/sem-obra-59ea0e_cap1_20261205` | 2 | 0.03 | 2026-12-05 |  |
+| `parceiro/_reserva_1112/sem-obra-59ea0e_cap1_20261205` | 1 | 0.01 | 2026-12-05 |  |
 | `parceiro/_reserva_1112/sem-obra-5a2389_cap1_20261204` | 1 | 0.07 | 2026-12-04 |  |
 | `parceiro/_reserva_1112/sem-obra-5a2a47_cap1_20261201` | 2 | 0.05 | 2026-12-01 |  |
 | `parceiro/_reserva_1112/sem-obra-5a2ee0_cap1_20261114` | 1 | 0.02 | 2026-11-14 |  |
@@ -9789,12 +9878,11 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-5af5c7_cap1_20261114` | 1 | 0.06 | 2026-11-14 |  |
 | `parceiro/_reserva_1112/sem-obra-5af67e_cap1_20261112` | 1 | 0.03 | 2026-11-12 |  |
 | `parceiro/_reserva_1112/sem-obra-5b02e9_cap1_20261129` | 1 | 0.02 | 2026-11-29 |  |
-| `parceiro/_reserva_1112/sem-obra-5b18b5_cap1_20261125` | 1 | 0.03 | 2026-11-25 |  |
 | `parceiro/_reserva_1112/sem-obra-5b1c0f_cap1_20261123` | 2 | 0.03 | 2026-12-05 |  |
 | `parceiro/_reserva_1112/sem-obra-5b2c2f_cap1_20261215` | 1 | 0.01 | 2026-12-15 |  |
 | `parceiro/_reserva_1112/sem-obra-5b4071_cap1_20261117` | 2 | 0.11 | 2026-11-17 |  |
 | `parceiro/_reserva_1112/sem-obra-5b42f6_cap1_20261114` | 1 | 0.04 | 2026-11-14 |  |
-| `parceiro/_reserva_1112/sem-obra-5b4823_cap1_20261113` | 2 | 0.04 | 2026-11-20 |  |
+| `parceiro/_reserva_1112/sem-obra-5b4823_cap1_20261113` | 1 | 0.02 | 2026-11-14 |  |
 | `parceiro/_reserva_1112/sem-obra-5b4c76_cap1_20261220` | 1 | 0.03 | 2026-12-20 |  |
 | `parceiro/_reserva_1112/sem-obra-5b5606_cap1_20261124` | 1 | 0.02 | 2026-11-24 |  |
 | `parceiro/_reserva_1112/sem-obra-5b5ccb_cap1_20261124` | 2 | 0.07 | 2026-12-06 |  |
@@ -9820,7 +9908,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-5c8460_cap1_20261211` | 1 | 0.02 | 2026-12-11 |  |
 | `parceiro/_reserva_1112/sem-obra-5c8567_cap1_20261204` | 2 | 0.05 | 2026-12-04 |  |
 | `parceiro/_reserva_1112/sem-obra-5cd8d4_cap1_20261114` | 1 | 0.02 | 2026-11-14 |  |
-| `parceiro/_reserva_1112/sem-obra-5cdb1e_cap1_20261113` | 1 | 0.02 | 2026-11-19 |  |
+| `parceiro/_reserva_1112/sem-obra-5cdb1e_cap1_20261113` | 2 | 0.03 | 2026-11-19 |  |
 | `parceiro/_reserva_1112/sem-obra-5d01ff_cap1_20261212` | 1 | 0.02 | 2026-12-12 |  |
 | `parceiro/_reserva_1112/sem-obra-5d0ce2_cap1_20261212` | 1 | 0.01 | 2026-12-12 |  |
 | `parceiro/_reserva_1112/sem-obra-5d0f2e_cap1_20261113` | 1 | 0.03 | 2026-11-14 |  |
@@ -9841,9 +9929,9 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-5e3dd1_cap1_20261229` | 1 | 0.02 | 2026-12-29 |  |
 | `parceiro/_reserva_1112/sem-obra-5e6059_cap1_20261121` | 2 | 0.06 | 2026-11-21 |  |
 | `parceiro/_reserva_1112/sem-obra-5e6fe0_cap1_20261116` | 1 | 0.05 | 2026-11-16 |  |
+| `parceiro/_reserva_1112/sem-obra-5ea06b_cap1_20261227` | 2 | 0.07 | 2026-12-27 |  |
 | `parceiro/_reserva_1112/sem-obra-5ea9b5_cap1_20261119` | 1 | 0.05 | 2026-11-19 |  |
 | `parceiro/_reserva_1112/sem-obra-5ead21_cap1_20261211` | 1 | 0.02 | 2026-12-12 |  |
-| `parceiro/_reserva_1112/sem-obra-5ed39b_cap1_20261223` | 1 | 0.01 | 2026-12-23 |  |
 | `parceiro/_reserva_1112/sem-obra-5ef53d_cap1_20261225` | 1 | 0.03 | 2026-12-25 |  |
 | `parceiro/_reserva_1112/sem-obra-5f0fcb_cap1_20261214` | 1 | 0.03 | 2026-12-14 |  |
 | `parceiro/_reserva_1112/sem-obra-5f2cb8_cap1_20261219` | 1 | 0.02 | 2026-12-19 |  |
@@ -9860,7 +9948,8 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-5f9955_cap1_20261211` | 1 | 0.02 | 2026-12-11 |  |
 | `parceiro/_reserva_1112/sem-obra-5f9a18_cap1_20261228` | 2 | 0.06 | 2026-12-28 |  |
 | `parceiro/_reserva_1112/sem-obra-5fbf6b_cap1_20261128` | 2 | 0.02 | 2026-11-28 |  |
-| `parceiro/_reserva_1112/sem-obra-5fd468_cap1_20261210` | 2 | 0.03 | 2026-12-10 |  |
+| `parceiro/_reserva_1112/sem-obra-5fd468_cap1_20261210` | 1 | 0.02 | 2026-12-10 |  |
+| `parceiro/_reserva_1112/sem-obra-5fd59d_cap1_20261208` | 1 | 0.03 | 2026-12-08 |  |
 | `parceiro/_reserva_1112/sem-obra-5fd6cc_cap1_20261128` | 1 | 0.03 | 2026-11-29 |  |
 | `parceiro/_reserva_1112/sem-obra-5fd982_cap1_20261217` | 1 | 0.02 | 2026-12-18 |  |
 | `parceiro/_reserva_1112/sem-obra-5fe2ad_cap1_20261120` | 1 | 0.01 | 2026-11-21 |  |
@@ -9869,7 +9958,6 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-6001c5_cap1_20261114` | 1 | 0.02 | 2026-11-14 |  |
 | `parceiro/_reserva_1112/sem-obra-60516d_cap1_20261214` | 1 | 0.08 | 2026-12-14 |  |
 | `parceiro/_reserva_1112/sem-obra-60531c_cap1_20261113` | 2 | 0.08 | 2026-11-20 |  |
-| `parceiro/_reserva_1112/sem-obra-608293_cap1_20261119` | 1 | 0.03 | 2026-12-04 |  |
 | `parceiro/_reserva_1112/sem-obra-6086bd_cap1_20261113` | 1 | 0.03 | 2026-11-13 |  |
 | `parceiro/_reserva_1112/sem-obra-609c19_cap1_20261119` | 1 | 0.04 | 2026-12-07 |  |
 | `parceiro/_reserva_1112/sem-obra-609c61_cap1_20261127` | 1 | 0.03 | 2026-11-27 |  |
@@ -9927,7 +10015,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-63e6ee_cap1_20261120` | 2 | 0.13 | 2026-11-20 |  |
 | `parceiro/_reserva_1112/sem-obra-63f2c3_cap1_20261128` | 2 | 0.04 | 2026-11-28 |  |
 | `parceiro/_reserva_1112/sem-obra-63fb62_cap1_20261223` | 1 | 0.03 | 2026-12-23 |  |
-| `parceiro/_reserva_1112/sem-obra-640f87_cap1_20261120` | 1 | 0.02 | 2026-11-20 |  |
+| `parceiro/_reserva_1112/sem-obra-640f87_cap1_20261120` | 2 | 0.07 | 2026-11-20 |  |
 | `parceiro/_reserva_1112/sem-obra-6425f8_cap1_20261213` | 2 | 0.03 | 2026-12-13 |  |
 | `parceiro/_reserva_1112/sem-obra-64285d_cap1_20261118` | 1 | 0.02 | 2026-11-18 |  |
 | `parceiro/_reserva_1112/sem-obra-643fc9_cap1_20261130` | 2 | 0.07 | 2026-11-30 |  |
@@ -9978,22 +10066,24 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-67a0fb_cap1_20261119` | 1 | 0.03 | 2026-11-19 |  |
 | `parceiro/_reserva_1112/sem-obra-67a7b3_cap1_20261115` | 2 | 0.05 | 2026-11-15 |  |
 | `parceiro/_reserva_1112/sem-obra-67a95c_cap1_20261223` | 1 | 0.02 | 2026-12-23 |  |
-| `parceiro/_reserva_1112/sem-obra-67b131_cap1_20261106` | 1 | 0.02 | 2026-11-06 |  |
 | `parceiro/_reserva_1112/sem-obra-67b325_cap1_20261125` | 1 | 0.03 | 2026-11-25 |  |
 | `parceiro/_reserva_1112/sem-obra-67ba03_cap1_20261122` | 1 | 0.03 | 2026-11-22 |  |
 | `parceiro/_reserva_1112/sem-obra-67c07b_cap1_20261217` | 1 | 0.01 | 2026-12-18 |  |
 | `parceiro/_reserva_1112/sem-obra-67ccb9_cap1_20261217` | 1 | 0.03 | 2026-12-17 |  |
+| `parceiro/_reserva_1112/sem-obra-67d477_cap1_20261230` | 1 | 0.01 | 2026-12-30 |  |
 | `parceiro/_reserva_1112/sem-obra-67dd6d_cap1_20261128` | 2 | 0.03 | 2026-11-29 |  |
 | `parceiro/_reserva_1112/sem-obra-67e78d_cap1_20261211` | 1 | 0.01 | 2026-12-11 |  |
 | `parceiro/_reserva_1112/sem-obra-67e78d_cap1_20261216` | 1 | 0.03 | 2026-12-16 |  |
 | `parceiro/_reserva_1112/sem-obra-67e78d_cap1_20261219` | 1 | 0.01 | 2026-12-19 |  |
 | `parceiro/_reserva_1112/sem-obra-681a1b_cap1_20261118` | 1 | 0.02 | 2026-11-18 |  |
+| `parceiro/_reserva_1112/sem-obra-681ec3_cap1_20261229` | 1 | 0.02 | 2026-12-30 |  |
 | `parceiro/_reserva_1112/sem-obra-68292b_cap1_20261219` | 1 | 0.02 | 2026-12-20 |  |
 | `parceiro/_reserva_1112/sem-obra-6840fc_cap1_20261223` | 1 | 0.02 | 2026-12-23 |  |
 | `parceiro/_reserva_1112/sem-obra-684234_cap1_20261220` | 1 | 0.02 | 2026-12-21 |  |
 | `parceiro/_reserva_1112/sem-obra-6857eb_cap1_20261120` | 1 | 0.01 | 2026-11-20 |  |
 | `parceiro/_reserva_1112/sem-obra-687336_cap1_20261130` | 2 | 0.03 | 2026-11-30 |  |
 | `parceiro/_reserva_1112/sem-obra-6873fa_cap1_20261106` | 1 | 0.03 | 2026-11-06 |  |
+| `parceiro/_reserva_1112/sem-obra-6874c5_cap1_20261230` | 1 | 0.03 | 2026-12-30 |  |
 | `parceiro/_reserva_1112/sem-obra-688aa4_cap1_20261112` | 2 | 0.04 | 2026-11-19 |  |
 | `parceiro/_reserva_1112/sem-obra-688dfd_cap1_20261114` | 1 | 0.03 | 2026-11-15 |  |
 | `parceiro/_reserva_1112/sem-obra-689be0_cap1_20261206` | 2 | 0.06 | 2026-12-06 |  |
@@ -10020,10 +10110,10 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-6a5099_cap1_20261111` | 1 | 0.03 | 2026-11-11 |  |
 | `parceiro/_reserva_1112/sem-obra-6a53bf_cap1_20261124` | 1 | 0.02 | 2026-11-24 |  |
 | `parceiro/_reserva_1112/sem-obra-6a665b_cap1_20261112` | 2 | 0.05 | 2026-11-19 |  |
+| `parceiro/_reserva_1112/sem-obra-6a7beb_cap1_20261229` | 2 | 0.04 | 2026-12-30 |  |
 | `parceiro/_reserva_1112/sem-obra-6a8292_cap1_20261122` | 1 | 0.04 | 2026-12-07 |  |
 | `parceiro/_reserva_1112/sem-obra-6a9541_cap1_20261122` | 1 | 0.03 | 2026-11-23 |  |
 | `parceiro/_reserva_1112/sem-obra-6a9621_cap1_20261209` | 1 | 0.01 | 2026-12-09 |  |
-| `parceiro/_reserva_1112/sem-obra-6ab21c_cap1_20261213` | 1 | 0.02 | 2026-12-13 |  |
 | `parceiro/_reserva_1112/sem-obra-6ace85_cap1_20261219` | 1 | 0.01 | 2026-12-19 |  |
 | `parceiro/_reserva_1112/sem-obra-6ad623_cap1_20261215` | 1 | 0.01 | 2026-12-15 |  |
 | `parceiro/_reserva_1112/sem-obra-6ad731_cap1_20261119` | 1 | 0.04 | 2026-11-19 |  |
@@ -10110,7 +10200,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-6eddad_cap1_20261219` | 1 | 0.03 | 2026-12-19 |  |
 | `parceiro/_reserva_1112/sem-obra-6eecc4_cap1_20261114` | 1 | 0.03 | 2026-11-15 |  |
 | `parceiro/_reserva_1112/sem-obra-6f0810_cap1_20261211` | 2 | 0.03 | 2026-12-11 |  |
-| `parceiro/_reserva_1112/sem-obra-6f108e_cap1_20261119` | 1 | 0.03 | 2026-11-19 |  |
+| `parceiro/_reserva_1112/sem-obra-6f108e_cap1_20261119` | 1 | 0.04 | 2026-12-03 |  |
 | `parceiro/_reserva_1112/sem-obra-6f2ecd_cap1_20261120` | 1 | 0.03 | 2026-11-20 |  |
 | `parceiro/_reserva_1112/sem-obra-6f6545_cap1_20261127` | 2 | 0.04 | 2026-11-27 |  |
 | `parceiro/_reserva_1112/sem-obra-6f99be_cap1_20261121` | 2 | 0.08 | 2026-11-21 |  |
@@ -10178,6 +10268,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-736ade_cap1_20261116` | 2 | 0.04 | 2026-11-16 |  |
 | `parceiro/_reserva_1112/sem-obra-7375d2_cap1_20261123` | 2 | 0.03 | 2026-12-05 |  |
 | `parceiro/_reserva_1112/sem-obra-73804e_cap1_20261209` | 1 | 0.01 | 2026-12-09 |  |
+| `parceiro/_reserva_1112/sem-obra-7392e8_cap1_20261230` | 1 | 0.04 | 2026-12-30 |  |
 | `parceiro/_reserva_1112/sem-obra-73a4dd_cap1_20261219` | 2 | 0.08 | 2026-12-19 |  |
 | `parceiro/_reserva_1112/sem-obra-73ad7d_cap1_20261129` | 1 | 0.02 | 2026-11-29 |  |
 | `parceiro/_reserva_1112/sem-obra-73ca09_cap1_20261212` | 2 | 0.05 | 2026-12-12 |  |
@@ -10310,8 +10401,11 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-7b78c4_cap1_20261114` | 1 | 0.03 | 2026-11-14 |  |
 | `parceiro/_reserva_1112/sem-obra-7b865c_cap1_20261116` | 2 | 0.05 | 2026-11-16 |  |
 | `parceiro/_reserva_1112/sem-obra-7b86a2_cap1_20261125` | 1 | 0.03 | 2026-11-25 |  |
+| `parceiro/_reserva_1112/sem-obra-7b958e_cap1_20261208` | 1 | 0.02 | 2026-12-08 |  |
+| `parceiro/_reserva_1112/sem-obra-7bb589_cap1_20261228` | 1 | 0.01 | 2026-12-28 |  |
 | `parceiro/_reserva_1112/sem-obra-7bbdd2_cap1_20261123` | 1 | 0.04 | 2026-11-23 |  |
 | `parceiro/_reserva_1112/sem-obra-7bd437_cap1_20261129` | 1 | 0.01 | 2026-11-29 |  |
+| `parceiro/_reserva_1112/sem-obra-7bd53c_cap1_20261230` | 1 | 0.03 | 2026-12-30 |  |
 | `parceiro/_reserva_1112/sem-obra-7bd8e4_cap1_20261213` | 1 | 0.02 | 2026-12-13 |  |
 | `parceiro/_reserva_1112/sem-obra-7bdae9_cap1_20261209` | 2 | 0.05 | 2026-12-09 |  |
 | `parceiro/_reserva_1112/sem-obra-7bdcc8_cap1_20261123` | 1 | 0.03 | 2026-11-23 |  |
@@ -10328,6 +10422,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-7cfb99_cap1_20261212` | 1 | 0.03 | 2026-12-12 |  |
 | `parceiro/_reserva_1112/sem-obra-7d0715_cap1_20261227` | 1 | 0.02 | 2026-12-27 |  |
 | `parceiro/_reserva_1112/sem-obra-7d0eff_cap1_20261221` | 1 | 0.01 | 2026-12-22 |  |
+| `parceiro/_reserva_1112/sem-obra-7d2cc9_cap1_20261208` | 1 | 0.02 | 2026-12-08 |  |
 | `parceiro/_reserva_1112/sem-obra-7d40db_cap1_20261217` | 1 | 0.01 | 2026-12-17 |  |
 | `parceiro/_reserva_1112/sem-obra-7db12a_cap1_20261119` | 1 | 0.02 | 2026-11-19 |  |
 | `parceiro/_reserva_1112/sem-obra-7db80f_cap1_20261225` | 1 | 0.01 | 2026-12-25 |  |
@@ -10361,6 +10456,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-7ee3a0_cap1_20261129` | 2 | 0.04 | 2026-11-29 |  |
 | `parceiro/_reserva_1112/sem-obra-7eede6_cap1_20261210` | 1 | 0.02 | 2026-12-10 |  |
 | `parceiro/_reserva_1112/sem-obra-7eee58_cap1_20261130` | 1 | 0.01 | 2026-11-30 |  |
+| `parceiro/_reserva_1112/sem-obra-7ef4c1_cap1_20261230` | 1 | 0.01 | 2026-12-30 |  |
 | `parceiro/_reserva_1112/sem-obra-7ef51c_cap1_20261106` | 1 | 0.03 | 2026-11-16 |  |
 | `parceiro/_reserva_1112/sem-obra-7ef52a_cap1_20261207` | 2 | 0.03 | 2026-12-07 |  |
 | `parceiro/_reserva_1112/sem-obra-7f05bf_cap1_20261116` | 1 | 0.05 | 2026-11-16 |  |
@@ -10376,7 +10472,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-7f794b_cap1_20261114` | 1 | 0.01 | 2026-11-14 |  |
 | `parceiro/_reserva_1112/sem-obra-7f9b62_cap1_20261111` | 1 | 0.04 | 2026-11-20 |  |
 | `parceiro/_reserva_1112/sem-obra-7f9e8e_cap1_20261110` | 2 | 0.06 | 2026-11-15 |  |
-| `parceiro/_reserva_1112/sem-obra-7fa4da_cap1_20261120` | 1 | 0.04 | 2026-11-20 |  |
+| `parceiro/_reserva_1112/sem-obra-7fa4da_cap1_20261120` | 1 | 0.04 | 2026-12-02 |  |
 | `parceiro/_reserva_1112/sem-obra-7fac68_cap1_20261214` | 1 | 0.03 | 2026-12-14 |  |
 | `parceiro/_reserva_1112/sem-obra-7faffc_cap1_20261112` | 2 | 0.13 | 2026-11-17 |  |
 | `parceiro/_reserva_1112/sem-obra-7fb2c4_cap1_20261125` | 2 | 0.04 | 2026-11-25 |  |
@@ -10426,6 +10522,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-826e5d_cap1_20261120` | 1 | 0.03 | 2026-11-20 |  |
 | `parceiro/_reserva_1112/sem-obra-827a43_cap1_20261227` | 1 | 0.02 | 2026-12-27 |  |
 | `parceiro/_reserva_1112/sem-obra-829fe8_cap1_20261110` | 1 | 0.02 | 2026-11-11 |  |
+| `parceiro/_reserva_1112/sem-obra-82a1d7_cap1_20261230` | 1 | 0.05 | 2026-12-30 |  |
 | `parceiro/_reserva_1112/sem-obra-82ca2b_cap1_20261202` | 1 | 0.03 | 2026-12-02 |  |
 | `parceiro/_reserva_1112/sem-obra-82e957_cap1_20261115` | 1 | 0.01 | 2026-11-15 |  |
 | `parceiro/_reserva_1112/sem-obra-82e9f1_cap1_20261207` | 1 | 0.01 | 2026-12-07 |  |
@@ -10456,6 +10553,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-84950d_cap1_20261112` | 1 | 0.06 | 2026-11-12 |  |
 | `parceiro/_reserva_1112/sem-obra-84ac6e_cap1_20261128` | 2 | 0.05 | 2026-11-28 |  |
 | `parceiro/_reserva_1112/sem-obra-84af30_cap1_20261113` | 2 | 0.10 | 2026-11-17 |  |
+| `parceiro/_reserva_1112/sem-obra-84e2c9_cap1_20261230` | 1 | 0.02 | 2026-12-30 |  |
 | `parceiro/_reserva_1112/sem-obra-84f4d5_cap1_20261119` | 1 | 0.03 | 2026-11-19 |  |
 | `parceiro/_reserva_1112/sem-obra-85175c_cap1_20261204` | 2 | 0.03 | 2026-12-05 |  |
 | `parceiro/_reserva_1112/sem-obra-8543e7_cap1_20261121` | 2 | 0.04 | 2026-11-21 |  |
@@ -10499,6 +10597,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-881d9a_cap1_20261121` | 1 | 0.03 | 2026-11-21 |  |
 | `parceiro/_reserva_1112/sem-obra-881f7f_cap1_20261124` | 1 | 0.04 | 2026-11-24 |  |
 | `parceiro/_reserva_1112/sem-obra-8829e0_cap1_20261202` | 1 | 0.04 | 2026-12-02 |  |
+| `parceiro/_reserva_1112/sem-obra-8846b8_cap1_20261229` | 1 | 0.03 | 2026-12-29 |  |
 | `parceiro/_reserva_1112/sem-obra-886a62_cap1_20261124` | 1 | 0.04 | 2026-11-24 |  |
 | `parceiro/_reserva_1112/sem-obra-886c9e_cap1_20261220` | 2 | 0.04 | 2026-12-21 |  |
 | `parceiro/_reserva_1112/sem-obra-8870d6_cap1_20261204` | 1 | 0.01 | 2026-12-04 |  |
@@ -10553,6 +10652,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-8bc04c_cap1_20261114` | 2 | 0.07 | 2026-11-19 |  |
 | `parceiro/_reserva_1112/sem-obra-8bdaee_cap1_20261219` | 1 | 0.02 | 2026-12-19 |  |
 | `parceiro/_reserva_1112/sem-obra-8be2b5_cap1_20261217` | 1 | 0.01 | 2026-12-17 |  |
+| `parceiro/_reserva_1112/sem-obra-8be73c_cap1_20261230` | 1 | 0.03 | 2026-12-30 |  |
 | `parceiro/_reserva_1112/sem-obra-8bf1a0_cap1_20261121` | 2 | 0.07 | 2026-11-21 |  |
 | `parceiro/_reserva_1112/sem-obra-8bf440_cap1_20261220` | 1 | 0.01 | 2026-12-21 |  |
 | `parceiro/_reserva_1112/sem-obra-8bf4a5_cap1_20261128` | 1 | 0.04 | 2026-11-29 |  |
@@ -10604,9 +10704,10 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-8f0651_cap1_20261125` | 2 | 0.05 | 2026-11-25 |  |
 | `parceiro/_reserva_1112/sem-obra-8f1b37_cap1_20261122` | 2 | 0.04 | 2026-11-23 |  |
 | `parceiro/_reserva_1112/sem-obra-8f3717_cap1_20261209` | 1 | 0.02 | 2026-12-09 |  |
+| `parceiro/_reserva_1112/sem-obra-8f55ef_cap1_20261230` | 1 | 0.01 | 2026-12-30 |  |
 | `parceiro/_reserva_1112/sem-obra-8f57f2_cap1_20261114` | 1 | 0.01 | 2026-11-14 |  |
 | `parceiro/_reserva_1112/sem-obra-8f6ca9_cap1_20261117` | 1 | 0.04 | 2026-11-17 |  |
-| `parceiro/_reserva_1112/sem-obra-8f7af8_cap1_20261122` | 1 | 0.02 | 2026-11-22 |  |
+| `parceiro/_reserva_1112/sem-obra-8f7af8_cap1_20261122` | 2 | 0.03 | 2026-11-22 |  |
 | `parceiro/_reserva_1112/sem-obra-8f7ba1_cap1_20261110` | 1 | 0.01 | 2026-11-10 |  |
 | `parceiro/_reserva_1112/sem-obra-8f9455_cap1_20261204` | 1 | 0.01 | 2026-12-04 |  |
 | `parceiro/_reserva_1112/sem-obra-8f9c55_cap1_20261120` | 1 | 0.02 | 2026-12-04 |  |
@@ -10653,8 +10754,10 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-923ed7_cap1_20261118` | 1 | 0.02 | 2026-11-18 |  |
 | `parceiro/_reserva_1112/sem-obra-923efb_cap1_20261202` | 1 | 0.02 | 2026-12-02 |  |
 | `parceiro/_reserva_1112/sem-obra-9242ae_cap1_20261203` | 2 | 0.02 | 2026-12-04 |  |
+| `parceiro/_reserva_1112/sem-obra-9253c7_cap1_20261229` | 1 | 0.02 | 2026-12-29 |  |
 | `parceiro/_reserva_1112/sem-obra-927646_cap1_20261202` | 1 | 0.04 | 2026-12-05 |  |
 | `parceiro/_reserva_1112/sem-obra-928651_cap1_20261217` | 1 | 0.02 | 2026-12-18 |  |
+| `parceiro/_reserva_1112/sem-obra-9299cd_cap1_20261230` | 1 | 0.02 | 2026-12-30 |  |
 | `parceiro/_reserva_1112/sem-obra-92af7a_cap1_20261212` | 1 | 0.01 | 2026-12-12 |  |
 | `parceiro/_reserva_1112/sem-obra-92cfdf_cap1_20261110` | 1 | 0.02 | 2026-11-10 |  |
 | `parceiro/_reserva_1112/sem-obra-92dcbb_cap1_20261117` | 1 | 0.02 | 2026-11-17 |  |
@@ -10764,6 +10867,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-98f7f2_cap1_20261203` | 2 | 0.09 | 2026-12-03 |  |
 | `parceiro/_reserva_1112/sem-obra-990d44_cap1_20261123` | 1 | 0.02 | 2026-11-23 |  |
 | `parceiro/_reserva_1112/sem-obra-991756_cap1_20261118` | 2 | 0.04 | 2026-11-18 |  |
+| `parceiro/_reserva_1112/sem-obra-99265c_cap1_20261230` | 2 | 0.04 | 2026-12-30 |  |
 | `parceiro/_reserva_1112/sem-obra-9927de_cap1_20261221` | 1 | 0.02 | 2026-12-22 |  |
 | `parceiro/_reserva_1112/sem-obra-9936c9_cap1_20261125` | 2 | 0.06 | 2026-11-25 |  |
 | `parceiro/_reserva_1112/sem-obra-99440a_cap1_20261206` | 2 | 0.08 | 2026-12-06 |  |
@@ -10866,6 +10970,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-a02fea_cap1_20261118` | 1 | 0.04 | 2026-11-18 |  |
 | `parceiro/_reserva_1112/sem-obra-a06363_cap1_20261118` | 1 | 0.02 | 2026-11-18 |  |
 | `parceiro/_reserva_1112/sem-obra-a07526_cap1_20261208` | 2 | 0.04 | 2026-12-09 |  |
+| `parceiro/_reserva_1112/sem-obra-a0a180_cap1_20261229` | 2 | 0.04 | 2026-12-30 |  |
 | `parceiro/_reserva_1112/sem-obra-a0a42f_cap1_20261215` | 2 | 0.02 | 2026-12-15 |  |
 | `parceiro/_reserva_1112/sem-obra-a0b1f4_cap1_20261115` | 2 | 0.04 | 2026-11-15 |  |
 | `parceiro/_reserva_1112/sem-obra-a0c1fd_cap1_20261217` | 1 | 0.02 | 2026-12-17 |  |
@@ -10911,6 +11016,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-a3734a_cap1_20261210` | 1 | 0.02 | 2026-12-10 |  |
 | `parceiro/_reserva_1112/sem-obra-a382ca_cap1_20261130` | 2 | 0.04 | 2026-11-30 |  |
 | `parceiro/_reserva_1112/sem-obra-a39b74_cap1_20261210` | 2 | 0.10 | 2026-12-10 |  |
+| `parceiro/_reserva_1112/sem-obra-a3b214_cap1_20261230` | 1 | 0.03 | 2026-12-30 |  |
 | `parceiro/_reserva_1112/sem-obra-a3b67e_cap1_20261211` | 1 | 0.03 | 2026-12-11 |  |
 | `parceiro/_reserva_1112/sem-obra-a3cf23_cap1_20261218` | 1 | 0.01 | 2026-12-18 |  |
 | `parceiro/_reserva_1112/sem-obra-a3d29a_cap1_20261114` | 2 | 0.08 | 2026-11-14 |  |
@@ -11114,6 +11220,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-aff19f_cap1_20261204` | 1 | 0.01 | 2026-12-04 |  |
 | `parceiro/_reserva_1112/sem-obra-aff8c2_cap1_20261114` | 1 | 0.03 | 2026-11-14 |  |
 | `parceiro/_reserva_1112/sem-obra-b00171_cap1_20261123` | 1 | 0.02 | 2026-11-23 |  |
+| `parceiro/_reserva_1112/sem-obra-b018a5_cap1_20261230` | 1 | 0.02 | 2026-12-30 |  |
 | `parceiro/_reserva_1112/sem-obra-b02206_cap1_20261115` | 1 | 0.02 | 2026-11-15 |  |
 | `parceiro/_reserva_1112/sem-obra-b02665_cap1_20261210` | 2 | 0.07 | 2026-12-10 |  |
 | `parceiro/_reserva_1112/sem-obra-b0394e_cap1_20261202` | 2 | 0.03 | 2026-12-03 |  |
@@ -11121,6 +11228,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-b0494c_cap1_20261205` | 1 | 0.02 | 2026-12-05 |  |
 | `parceiro/_reserva_1112/sem-obra-b0a033_cap1_20261113` | 2 | 0.05 | 2026-11-17 |  |
 | `parceiro/_reserva_1112/sem-obra-b0a1e2_cap1_20261228` | 1 | 0.02 | 2026-12-28 |  |
+| `parceiro/_reserva_1112/sem-obra-b0c2bf_cap1_20261230` | 2 | 0.03 | 2026-12-30 |  |
 | `parceiro/_reserva_1112/sem-obra-b0c73d_cap1_20261114` | 1 | 0.02 | 2026-11-14 |  |
 | `parceiro/_reserva_1112/sem-obra-b0cffe_cap1_20261115` | 1 | 0.04 | 2026-11-15 |  |
 | `parceiro/_reserva_1112/sem-obra-b0d670_cap1_20261119` | 2 | 0.03 | 2026-11-20 |  |
@@ -11235,6 +11343,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-b7c1ac_cap1_20261130` | 1 | 0.01 | 2026-11-30 |  |
 | `parceiro/_reserva_1112/sem-obra-b7cbf3_cap1_20261121` | 2 | 0.05 | 2026-11-21 |  |
 | `parceiro/_reserva_1112/sem-obra-b7d4b2_cap1_20261106` | 1 | 0.02 | 2026-11-15 |  |
+| `parceiro/_reserva_1112/sem-obra-b7e4eb_cap1_20261229` | 2 | 0.07 | 2026-12-30 |  |
 | `parceiro/_reserva_1112/sem-obra-b7f156_cap1_20261127` | 1 | 0.03 | 2026-11-27 |  |
 | `parceiro/_reserva_1112/sem-obra-b80aa9_cap1_20261124` | 1 | 0.02 | 2026-11-24 |  |
 | `parceiro/_reserva_1112/sem-obra-b80d23_cap1_20261111` | 1 | 0.02 | 2026-11-11 |  |
@@ -11289,6 +11398,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-baf3d8_cap1_20261111` | 1 | 0.02 | 2026-11-11 |  |
 | `parceiro/_reserva_1112/sem-obra-bafca9_cap1_20261113` | 1 | 0.02 | 2026-11-13 |  |
 | `parceiro/_reserva_1112/sem-obra-bb048b_cap1_20261115` | 1 | 0.05 | 2026-11-15 |  |
+| `parceiro/_reserva_1112/sem-obra-bb0490_cap1_20261229` | 1 | 0.02 | 2026-12-30 |  |
 | `parceiro/_reserva_1112/sem-obra-bb1a33_cap1_20261204` | 1 | 0.01 | 2026-12-04 |  |
 | `parceiro/_reserva_1112/sem-obra-bb2bbe_cap1_20261125` | 1 | 0.02 | 2026-11-25 |  |
 | `parceiro/_reserva_1112/sem-obra-bb35b3_cap1_20261211` | 1 | 0.01 | 2026-12-11 |  |
@@ -11360,9 +11470,11 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-beda5d_cap1_20261120` | 1 | 0.04 | 2026-11-20 |  |
 | `parceiro/_reserva_1112/sem-obra-bee2a6_cap1_20261216` | 1 | 0.02 | 2026-12-16 |  |
 | `parceiro/_reserva_1112/sem-obra-befba3_cap1_20261128` | 2 | 0.02 | 2026-11-28 |  |
+| `parceiro/_reserva_1112/sem-obra-befc6b_cap1_20261229` | 1 | 0.01 | 2026-12-29 |  |
 | `parceiro/_reserva_1112/sem-obra-bf0287_cap1_20261207` | 1 | 0.01 | 2026-12-07 |  |
 | `parceiro/_reserva_1112/sem-obra-bf1ddb_cap1_20261114` | 1 | 0.02 | 2026-11-14 |  |
 | `parceiro/_reserva_1112/sem-obra-bf206c_cap1_20261119` | 1 | 0.05 | 2026-12-02 |  |
+| `parceiro/_reserva_1112/sem-obra-bf9730_cap1_20261229` | 2 | 0.03 | 2026-12-30 |  |
 | `parceiro/_reserva_1112/sem-obra-bfb30b_cap1_20261121` | 1 | 0.01 | 2026-11-21 |  |
 | `parceiro/_reserva_1112/sem-obra-bfbb64_cap1_20261214` | 2 | 0.03 | 2026-12-14 |  |
 | `parceiro/_reserva_1112/sem-obra-bfc91a_cap1_20261207` | 1 | 0.01 | 2026-12-07 |  |
@@ -11530,6 +11642,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-ca0d5e_cap1_20261212` | 1 | 0.03 | 2026-12-12 |  |
 | `parceiro/_reserva_1112/sem-obra-ca0f5c_cap1_20261114` | 1 | 0.02 | 2026-11-14 |  |
 | `parceiro/_reserva_1112/sem-obra-ca1c59_cap1_20261208` | 1 | 0.01 | 2026-12-08 |  |
+| `parceiro/_reserva_1112/sem-obra-ca1d95_cap1_20261229` | 2 | 0.04 | 2026-12-30 |  |
 | `parceiro/_reserva_1112/sem-obra-ca379a_cap1_20261205` | 2 | 0.02 | 2026-12-05 |  |
 | `parceiro/_reserva_1112/sem-obra-ca4106_cap1_20261223` | 2 | 0.03 | 2026-12-24 |  |
 | `parceiro/_reserva_1112/sem-obra-ca5f14_cap1_20261227` | 1 | 0.01 | 2026-12-27 |  |
@@ -11640,6 +11753,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-d1bed6_cap1_20261210` | 2 | 0.04 | 2026-12-10 |  |
 | `parceiro/_reserva_1112/sem-obra-d1cbff_cap1_20261202` | 1 | 0.03 | 2026-12-03 |  |
 | `parceiro/_reserva_1112/sem-obra-d1e83a_cap1_20261122` | 1 | 0.04 | 2026-11-22 |  |
+| `parceiro/_reserva_1112/sem-obra-d1ec16_cap1_20261230` | 2 | 0.05 | 2026-12-30 |  |
 | `parceiro/_reserva_1112/sem-obra-d1fe57_cap1_20261112` | 1 | 0.02 | 2026-11-12 |  |
 | `parceiro/_reserva_1112/sem-obra-d1fe57_cap1_20261119` | 1 | 0.02 | 2026-11-19 |  |
 | `parceiro/_reserva_1112/sem-obra-d20c20_cap1_20261115` | 2 | 0.09 | 2026-11-16 |  |
@@ -11675,6 +11789,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-d3e922_cap1_20261118` | 1 | 0.02 | 2026-11-18 |  |
 | `parceiro/_reserva_1112/sem-obra-d3e972_cap1_20261130` | 1 | 0.01 | 2026-11-30 |  |
 | `parceiro/_reserva_1112/sem-obra-d3ebfc_cap1_20261212` | 2 | 0.05 | 2026-12-12 |  |
+| `parceiro/_reserva_1112/sem-obra-d3f18b_cap1_20261230` | 2 | 0.06 | 2026-12-30 |  |
 | `parceiro/_reserva_1112/sem-obra-d3ffce_cap1_20261123` | 2 | 0.05 | 2026-11-23 |  |
 | `parceiro/_reserva_1112/sem-obra-d41a54_cap1_20261204` | 2 | 0.03 | 2026-12-04 |  |
 | `parceiro/_reserva_1112/sem-obra-d430ef_cap1_20261220` | 1 | 0.01 | 2026-12-20 |  |
@@ -11743,6 +11858,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-d8003f_cap1_20261121` | 1 | 0.03 | 2026-11-21 |  |
 | `parceiro/_reserva_1112/sem-obra-d8094b_cap1_20261116` | 2 | 0.03 | 2026-11-16 |  |
 | `parceiro/_reserva_1112/sem-obra-d811ac_cap1_20261113` | 1 | 0.03 | 2026-11-13 |  |
+| `parceiro/_reserva_1112/sem-obra-d82bce_cap1_20261213` | 1 | 0.01 | 2026-12-13 |  |
 | `parceiro/_reserva_1112/sem-obra-d84412_cap1_20261211` | 1 | 0.02 | 2026-12-11 |  |
 | `parceiro/_reserva_1112/sem-obra-d85094_cap1_20261202` | 2 | 0.08 | 2026-12-02 |  |
 | `parceiro/_reserva_1112/sem-obra-d85921_cap1_20261221` | 1 | 0.02 | 2026-12-21 |  |
@@ -11750,6 +11866,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-d86b5b_cap1_20261119` | 1 | 0.03 | 2026-11-19 |  |
 | `parceiro/_reserva_1112/sem-obra-d873af_cap1_20261121` | 2 | 0.03 | 2026-11-21 |  |
 | `parceiro/_reserva_1112/sem-obra-d87b96_cap1_20261210` | 2 | 0.06 | 2026-12-10 |  |
+| `parceiro/_reserva_1112/sem-obra-d887d1_cap1_20261230` | 1 | 0.02 | 2026-12-30 |  |
 | `parceiro/_reserva_1112/sem-obra-d897ba_cap1_20261211` | 1 | 0.01 | 2026-12-11 |  |
 | `parceiro/_reserva_1112/sem-obra-d89a6a_cap1_20261205` | 2 | 0.04 | 2026-12-06 |  |
 | `parceiro/_reserva_1112/sem-obra-d8a94d_cap1_20261207` | 1 | 0.01 | 2026-12-08 |  |
@@ -11843,6 +11960,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-dedbcd_cap1_20261210` | 2 | 0.03 | 2026-12-10 |  |
 | `parceiro/_reserva_1112/sem-obra-dede0e_cap1_20261208` | 1 | 0.01 | 2026-12-08 |  |
 | `parceiro/_reserva_1112/sem-obra-dee251_cap1_20261130` | 2 | 0.04 | 2026-11-30 |  |
+| `parceiro/_reserva_1112/sem-obra-dee774_cap1_20261230` | 1 | 0.01 | 2026-12-30 |  |
 | `parceiro/_reserva_1112/sem-obra-df074e_cap1_20261114` | 1 | 0.03 | 2026-11-15 |  |
 | `parceiro/_reserva_1112/sem-obra-df0e94_cap1_20261221` | 1 | 0.03 | 2026-12-21 |  |
 | `parceiro/_reserva_1112/sem-obra-df2cbb_cap1_20261218` | 1 | 0.02 | 2026-12-18 |  |
@@ -11882,11 +12000,12 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-e0f64a_cap1_20261110` | 1 | 0.01 | 2026-11-10 |  |
 | `parceiro/_reserva_1112/sem-obra-e0faa8_cap1_20261220` | 1 | 0.03 | 2026-12-20 |  |
 | `parceiro/_reserva_1112/sem-obra-e10a0a_cap1_20261125` | 2 | 0.04 | 2026-11-25 |  |
+| `parceiro/_reserva_1112/sem-obra-e13143_cap1_20261228` | 1 | 0.02 | 2026-12-28 |  |
 | `parceiro/_reserva_1112/sem-obra-e16384_cap1_20261211` | 1 | 0.01 | 2026-12-11 |  |
 | `parceiro/_reserva_1112/sem-obra-e16558_cap1_20261204` | 1 | 0.05 | 2026-12-04 |  |
 | `parceiro/_reserva_1112/sem-obra-e1687a_cap1_20261228` | 1 | 0.02 | 2026-12-28 |  |
 | `parceiro/_reserva_1112/sem-obra-e1712f_cap1_20261124` | 1 | 0.04 | 2026-11-25 |  |
-| `parceiro/_reserva_1112/sem-obra-e19534_cap1_20261120` | 1 | 0.03 | 2026-11-20 |  |
+| `parceiro/_reserva_1112/sem-obra-e19534_cap1_20261120` | 2 | 0.07 | 2026-11-20 |  |
 | `parceiro/_reserva_1112/sem-obra-e1b73d_cap1_20261129` | 2 | 0.05 | 2026-11-29 |  |
 | `parceiro/_reserva_1112/sem-obra-e1c43b_cap1_20261217` | 1 | 0.01 | 2026-12-17 |  |
 | `parceiro/_reserva_1112/sem-obra-e1ce63_cap1_20261220` | 1 | 0.02 | 2026-12-20 |  |
@@ -11994,6 +12113,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-e92116_cap1_20261211` | 2 | 0.02 | 2026-12-11 |  |
 | `parceiro/_reserva_1112/sem-obra-e93568_cap1_20261211` | 2 | 0.05 | 2026-12-11 |  |
 | `parceiro/_reserva_1112/sem-obra-e94ed9_cap1_20261129` | 2 | 0.05 | 2026-11-29 |  |
+| `parceiro/_reserva_1112/sem-obra-e95682_cap1_20261208` | 1 | 0.02 | 2026-12-08 |  |
 | `parceiro/_reserva_1112/sem-obra-e96065_cap1_20261227` | 1 | 0.01 | 2026-12-28 |  |
 | `parceiro/_reserva_1112/sem-obra-e96750_cap1_20261114` | 1 | 0.02 | 2026-11-14 |  |
 | `parceiro/_reserva_1112/sem-obra-e97798_cap1_20261109` | 2 | 0.10 | 2026-11-16 |  |
@@ -12046,6 +12166,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-ec8f95_cap1_20261209` | 1 | 0.02 | 2026-12-09 |  |
 | `parceiro/_reserva_1112/sem-obra-ec8fa8_cap1_20261210` | 1 | 0.01 | 2026-12-10 |  |
 | `parceiro/_reserva_1112/sem-obra-ec97c4_cap1_20261211` | 2 | 0.05 | 2026-12-11 |  |
+| `parceiro/_reserva_1112/sem-obra-ec9c49_cap1_20261228` | 2 | 0.03 | 2026-12-29 |  |
 | `parceiro/_reserva_1112/sem-obra-eca09d_cap1_20261107` | 1 | 0.06 | 2026-11-07 |  |
 | `parceiro/_reserva_1112/sem-obra-ecb3d8_cap1_20261122` | 1 | 0.02 | 2026-11-22 |  |
 | `parceiro/_reserva_1112/sem-obra-ecc541_cap1_20261120` | 1 | 0.01 | 2026-11-20 |  |
@@ -12088,6 +12209,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-ee912c_cap1_20261116` | 1 | 0.02 | 2026-11-16 |  |
 | `parceiro/_reserva_1112/sem-obra-ee9c35_cap1_20261209` | 1 | 0.02 | 2026-12-09 |  |
 | `parceiro/_reserva_1112/sem-obra-eeb56d_cap1_20261111` | 1 | 0.02 | 2026-11-11 |  |
+| `parceiro/_reserva_1112/sem-obra-eebc60_cap1_20261229` | 1 | 0.01 | 2026-12-29 |  |
 | `parceiro/_reserva_1112/sem-obra-eec7da_cap1_20261118` | 1 | 0.02 | 2026-11-18 |  |
 | `parceiro/_reserva_1112/sem-obra-eee94a_cap1_20261208` | 2 | 0.03 | 2026-12-09 |  |
 | `parceiro/_reserva_1112/sem-obra-ef0815_cap1_20261219` | 1 | 0.01 | 2026-12-20 |  |
@@ -12118,9 +12240,12 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-f100d1_cap1_20261124` | 1 | 0.01 | 2026-11-24 |  |
 | `parceiro/_reserva_1112/sem-obra-f10a71_cap1_20261202` | 1 | 0.01 | 2026-12-03 |  |
 | `parceiro/_reserva_1112/sem-obra-f112aa_cap1_20261118` | 2 | 0.07 | 2026-11-18 |  |
+| `parceiro/_reserva_1112/sem-obra-f1245c_cap1_20261230` | 1 | 0.02 | 2026-12-30 |  |
 | `parceiro/_reserva_1112/sem-obra-f158cc_cap1_20261213` | 1 | 0.01 | 2026-12-13 |  |
 | `parceiro/_reserva_1112/sem-obra-f15e1d_cap1_20261218` | 1 | 0.02 | 2026-12-18 |  |
 | `parceiro/_reserva_1112/sem-obra-f174bb_cap1_20261119` | 2 | 0.11 | 2026-11-19 |  |
+| `parceiro/_reserva_1112/sem-obra-f17786_cap1_20261229` | 1 | 0.02 | 2026-12-29 |  |
+| `parceiro/_reserva_1112/sem-obra-f17786_cap1_20261230` | 1 | 0.01 | 2026-12-30 |  |
 | `parceiro/_reserva_1112/sem-obra-f17a98_cap1_20261031` | 1 | 0.01 | 2026-10-31 |  |
 | `parceiro/_reserva_1112/sem-obra-f19bed_cap1_20261220` | 1 | 0.01 | 2026-12-20 |  |
 | `parceiro/_reserva_1112/sem-obra-f1a68d_cap1_20261221` | 1 | 0.02 | 2026-12-21 |  |
@@ -12213,6 +12338,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-f6dac0_cap1_20261115` | 1 | 0.02 | 2026-11-15 |  |
 | `parceiro/_reserva_1112/sem-obra-f7281b_cap1_20261130` | 2 | 0.04 | 2026-11-30 |  |
 | `parceiro/_reserva_1112/sem-obra-f73d1e_cap1_20261112` | 1 | 0.01 | 2026-11-13 |  |
+| `parceiro/_reserva_1112/sem-obra-f73dcf_cap1_20261230` | 1 | 0.02 | 2026-12-30 |  |
 | `parceiro/_reserva_1112/sem-obra-f74787_cap1_20261122` | 1 | 0.03 | 2026-11-22 |  |
 | `parceiro/_reserva_1112/sem-obra-f750e8_cap1_20261205` | 1 | 0.02 | 2026-12-05 |  |
 | `parceiro/_reserva_1112/sem-obra-f75fa2_cap1_20261115` | 1 | 0.01 | 2026-11-16 |  |
@@ -12227,6 +12353,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-f85a7e_cap1_20261208` | 1 | 0.02 | 2026-12-08 |  |
 | `parceiro/_reserva_1112/sem-obra-f86146_cap1_20261112` | 1 | 0.02 | 2026-11-12 |  |
 | `parceiro/_reserva_1112/sem-obra-f89fa5_cap1_20261204` | 1 | 0.01 | 2026-12-04 |  |
+| `parceiro/_reserva_1112/sem-obra-f8b1a8_cap1_20261229` | 1 | 0.03 | 2026-12-29 |  |
 | `parceiro/_reserva_1112/sem-obra-f8bed2_cap1_20261206` | 1 | 0.02 | 2026-12-06 |  |
 | `parceiro/_reserva_1112/sem-obra-f8d7e9_cap1_20261129` | 1 | 0.02 | 2026-11-29 |  |
 | `parceiro/_reserva_1112/sem-obra-f8e566_cap1_20261112` | 1 | 0.02 | 2026-11-12 |  |
@@ -12239,6 +12366,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-f94861_cap1_20261111` | 1 | 0.03 | 2026-11-11 |  |
 | `parceiro/_reserva_1112/sem-obra-f95d16_cap1_20261106` | 1 | 0.03 | 2026-11-06 |  |
 | `parceiro/_reserva_1112/sem-obra-f95e64_cap1_20261204` | 2 | 0.04 | 2026-12-04 |  |
+| `parceiro/_reserva_1112/sem-obra-f96186_cap1_20261230` | 1 | 0.02 | 2026-12-30 |  |
 | `parceiro/_reserva_1112/sem-obra-f9633b_cap1_20261121` | 2 | 0.08 | 2026-11-21 |  |
 | `parceiro/_reserva_1112/sem-obra-f97304_cap1_20261221` | 1 | 0.01 | 2026-12-21 |  |
 | `parceiro/_reserva_1112/sem-obra-f97ea0_cap1_20261207` | 1 | 0.00 | 2026-12-08 |  |
@@ -12324,6 +12452,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-fdd78a_cap1_20261114` | 2 | 0.10 | 2026-11-20 |  |
 | `parceiro/_reserva_1112/sem-obra-fddcb1_cap1_20261116` | 1 | 0.02 | 2026-11-16 |  |
 | `parceiro/_reserva_1112/sem-obra-fde425_cap1_20261129` | 2 | 0.03 | 2026-11-29 |  |
+| `parceiro/_reserva_1112/sem-obra-fde557_cap1_20261230` | 1 | 0.01 | 2026-12-30 |  |
 | `parceiro/_reserva_1112/sem-obra-fe171f_cap1_20261210` | 2 | 0.03 | 2026-12-10 |  |
 | `parceiro/_reserva_1112/sem-obra-fe214b_cap1_20261123` | 1 | 0.01 | 2026-11-23 |  |
 | `parceiro/_reserva_1112/sem-obra-fe2fb2_cap1_20261114` | 1 | 0.04 | 2026-11-14 |  |
@@ -12348,6 +12477,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/sem-obra-ff6f3b_cap1_20261122` | 1 | 0.02 | 2026-11-22 |  |
 | `parceiro/_reserva_1112/sem-obra-ff7545_cap1_20261122` | 1 | 0.06 | 2026-11-22 |  |
 | `parceiro/_reserva_1112/sem-obra-ff954e_cap1_20261208` | 1 | 0.04 | 2026-12-08 |  |
+| `parceiro/_reserva_1112/sem-obra-ffa0cf_cap1_20261218` | 1 | 0.01 | 2026-12-19 |  |
 | `parceiro/_reserva_1112/sem-obra-ffb7b5_cap1_20261111` | 1 | 0.03 | 2026-11-11 |  |
 | `parceiro/_reserva_1112/sem-obra-ffb8ba_cap1_20261120` | 1 | 0.03 | 2026-11-20 |  |
 | `parceiro/_reserva_1112/sem-obra-ffbf30_cap1_20261218` | 1 | 0.01 | 2026-12-18 |  |
@@ -12446,6 +12576,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/the-giantess-of-the-ice-mountains_cap1_20261111` | 1 | 0.02 | 2026-11-11 |  |
 | `parceiro/_reserva_1112/the-girl-turned-him-into-her-servant_cap1_20261201` | 2 | 0.09 | 2026-12-01 |  |
 | `parceiro/_reserva_1112/the-glory_cap1_20261213` | 2 | 0.02 | 2026-12-13 |  |
+| `parceiro/_reserva_1112/the-glory_cap1_20261229` | 2 | 0.01 | 2026-12-30 |  |
 | `parceiro/_reserva_1112/the-go-queen_cap1_20261122` | 1 | 0.03 | 2026-11-23 |  |
 | `parceiro/_reserva_1112/the-great-barbarian_cap1_20261114` | 1 | 0.01 | 2026-11-14 |  |
 | `parceiro/_reserva_1112/the-greatest-estate-developer_cap1_20261114` | 1 | 0.02 | 2026-11-14 |  |
@@ -12483,12 +12614,14 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/_reserva_1112/the-world-thought-he-was-crazy-but-his-pig-vision_cap1_20261129` | 2 | 0.05 | 2026-11-29 |  |
 | `parceiro/_reserva_1112/the-world-where-women-run-everything_cap1_20261122` | 2 | 0.04 | 2026-11-22 |  |
 | `parceiro/_reserva_1112/the-worst-golfer-who-became-a-ruthless-hunter_cap1_20261121` | 1 | 0.04 | 2026-11-21 |  |
+| `parceiro/_reserva_1112/thiago-galhardo_cap1_20261223` | 1 | 0.02 | 2026-12-23 |  |
 | `parceiro/_reserva_1112/this-boy-saved-his-father-animation_cap1_20261109` | 2 | 0.02 | 2026-11-19 |  |
 | `parceiro/_reserva_1112/this-magnet-fished-bike-won-a-race_cap1_20261106` | 1 | 0.05 | 2026-11-06 |  |
 | `parceiro/_reserva_1112/this-she-wolf-was-forced-to-marry-the-hunter_cap1_20261123` | 1 | 0.01 | 2026-11-24 |  |
 | `parceiro/_reserva_1112/this-witch-ruined-my-life_cap1_20261223` | 2 | 0.03 | 2026-12-24 |  |
 | `parceiro/_reserva_1112/three-years-married_cap1_20261212` | 2 | 0.04 | 2026-12-12 |  |
 | `parceiro/_reserva_1112/time-and-again_cap1_20261210` | 2 | 0.08 | 2026-12-10 |  |
+| `parceiro/_reserva_1112/tio-patinhas_cap1_20261230` | 1 | 0.01 | 2026-12-30 |  |
 | `parceiro/_reserva_1112/titanic_cap1_20261121` | 2 | 0.06 | 2026-11-21 |  |
 | `parceiro/_reserva_1112/to-be-hero-x_cap1_20261203` | 2 | 0.06 | 2026-12-03 |  |
 | `parceiro/_reserva_1112/tokidoki-bosetto-rushia-go-de-dereru-tonari-no-alya-san_cap1_20261125` | 2 | 0.04 | 2026-11-25 |  |
@@ -12654,7 +12787,7 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/ab_hibrido/the-gary-heidnik-case_cap1_20261124` | 1 | 0.04 | 2026-12-08 |  |
 | `parceiro/ab_hibrido/toy-story_cap1_20261123` | 1 | 0.03 | 2026-11-25 |  |
 | `parceiro/ab_hibrido/trairão_cap1_20261121` | 1 | 0.04 | 2026-12-03 |  |
-| `parceiro/nao-usados` | 211 | 2.01 | 2026-12-27 | Shorts do recap de parceiros (postar.json fica no PC; sai 3 dias depois de público no YouTube). |
+| `parceiro/nao-usados` | 204 | 1.99 | 2026-12-27 | Shorts do recap de parceiros (postar.json fica no PC; sai 3 dias depois de público no YouTube). |
 | `parceiro/nao-usados/felix-is-the-villain-in-wreck-it-ralph_cap1_20261107` | 2 | 0.00 | 2026-11-11 |  |
 | `parceiro/nao-usados/ghost_cap1_20261112_th` | 1 | 0.01 | 2026-11-12 |  |
 | `parceiro/nao-usados/gta-faturou-us_cap1_20261021` | 1 | 0.00 | 2026-10-21 |  |
@@ -12672,10 +12805,8 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `parceiro/nao-usados/sem-obra-2fc0a0_cap1_20261102` | 3 | 0.06 | 2026-11-03 |  |
 | `parceiro/nao-usados/sem-obra-323043_cap1_20261112_id` | 1 | 0.02 | 2026-11-12 |  |
 | `parceiro/nao-usados/sem-obra-3311b3_cap1_20261028` | 3 | 0.00 | 2026-10-31 |  |
-| `parceiro/nao-usados/sem-obra-427c72_cap1_20261028` | 3 | 0.00 | 2026-10-31 |  |
 | `parceiro/nao-usados/sem-obra-438cf2_cap1_20261111` | 2 | 0.00 | 2026-11-14 |  |
 | `parceiro/nao-usados/sem-obra-4d3bf1_cap1_20261029` | 3 | 0.03 | 2026-10-31 |  |
-| `parceiro/nao-usados/sem-obra-507e1d_cap1_20261029` | 4 | 0.02 | 2026-10-31 |  |
 | `parceiro/nao-usados/sem-obra-5119c9_cap1_20261028` | 3 | 0.02 | 2026-10-28 |  |
 | `parceiro/nao-usados/sem-obra-520bad_cap1_20261108_id` | 1 | 0.01 | 2026-11-08 |  |
 | `parceiro/nao-usados/sem-obra-5676c2_cap1_20261028` | 3 | 0.01 | 2026-10-28 |  |
@@ -13002,3 +13133,76 @@ Atualizado 29/12/2026 07:37. Remoto `manhwa-drive:videos-backup`: 75158 arquivos
 | `veo_beta/videos_pos/cron_shorts` | 143 | 1.74 | 2026-11-20 |  |
 | `veo_videos_pos` | 233 | 11.33 | 2026-10-16 |  |
 | `veo_videos_pos/cron_shorts` | 233 | 11.33 | 2026-10-16 |  |
+| `zap-3d` | 36 | 0.44 | 2026-12-29 |  |
+| `zap-3d/zap-acai-orig` | 1 | 0.00 | 2026-12-29 |  |
+| `zap-3d/zap-acai-orig/render` | 1 | 0.00 | 2026-12-29 |  |
+| `zap-3d/zap-acai-v2` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-acai-v2/render` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-boleto-orig` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-boleto-orig/render` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-boleto-v2` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-boleto-v2/render` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-cachorrinha-orig` | 1 | 0.00 | 2026-12-29 |  |
+| `zap-3d/zap-cachorrinha-orig/render` | 1 | 0.00 | 2026-12-29 |  |
+| `zap-3d/zap-cachorrinha-v2` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-cachorrinha-v2/render` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-carona` | 1 | 0.02 | 2026-12-29 |  |
+| `zap-3d/zap-carona-v2` | 1 | 0.02 | 2026-12-29 |  |
+| `zap-3d/zap-carona-v2/render` | 1 | 0.02 | 2026-12-29 |  |
+| `zap-3d/zap-carona/render` | 1 | 0.02 | 2026-12-29 |  |
+| `zap-3d/zap-ceia-v2` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-ceia-v2/render` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-celular-v2` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-celular-v2/render` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-colchao-v2` | 1 | 0.02 | 2026-12-29 |  |
+| `zap-3d/zap-colchao-v2/render` | 1 | 0.02 | 2026-12-29 |  |
+| `zap-3d/zap-consorcio` | 1 | 0.02 | 2026-12-29 |  |
+| `zap-3d/zap-consorcio-v2` | 1 | 0.02 | 2026-12-29 |  |
+| `zap-3d/zap-consorcio-v2/render` | 1 | 0.02 | 2026-12-29 |  |
+| `zap-3d/zap-consorcio/render` | 1 | 0.02 | 2026-12-29 |  |
+| `zap-3d/zap-controle-orig` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-controle-orig/render` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-controle-v2` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-controle-v2/render` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-fome-orig` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-fome-orig/render` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-fome-v2` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-fome-v2/render` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-lavar` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-lavar-v2` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-lavar-v2/render` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-lavar/render` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-mudanca` | 1 | 0.02 | 2026-12-29 |  |
+| `zap-3d/zap-mudanca-v2` | 1 | 0.02 | 2026-12-29 |  |
+| `zap-3d/zap-mudanca-v2/render` | 1 | 0.02 | 2026-12-29 |  |
+| `zap-3d/zap-mudanca/render` | 1 | 0.02 | 2026-12-29 |  |
+| `zap-3d/zap-pijama-orig` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-pijama-orig/render` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-pijama-v2` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-pijama-v2/render` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-play-v2` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-play-v2/render` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-ppf-pintura` | 1 | 0.02 | 2026-12-29 |  |
+| `zap-3d/zap-ppf-pintura/render` | 1 | 0.02 | 2026-12-29 |  |
+| `zap-3d/zap-preguica-v2` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-preguica-v2/render` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-save-v2` | 1 | 0.02 | 2026-12-29 |  |
+| `zap-3d/zap-save-v2/render` | 1 | 0.02 | 2026-12-29 |  |
+| `zap-3d/zap-segredo-v2` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-segredo-v2/render` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-soneca-v2` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-soneca-v2/render` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-tampa` | 1 | 0.02 | 2026-12-29 |  |
+| `zap-3d/zap-tampa-v2` | 1 | 0.02 | 2026-12-29 |  |
+| `zap-3d/zap-tampa-v2/render` | 1 | 0.02 | 2026-12-29 |  |
+| `zap-3d/zap-tampa/render` | 1 | 0.02 | 2026-12-29 |  |
+| `zap-3d/zap-tv-carro-orig` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-tv-carro-orig/render` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-tv-carro-v2` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-tv-carro-v2/render` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-vendedor-v2` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-vendedor-v2/render` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-viajar-orig` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-viajar-orig/render` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-viajar-v2` | 1 | 0.01 | 2026-12-29 |  |
+| `zap-3d/zap-viajar-v2/render` | 1 | 0.01 | 2026-12-29 |  |

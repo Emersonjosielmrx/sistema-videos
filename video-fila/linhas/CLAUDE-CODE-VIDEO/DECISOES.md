@@ -1,5 +1,6 @@
 # CLAUDE-CODE-VIDEO — DECISÕES (mais nova em cima)
 
+- 30/12 07:00 [melhorador] APLICADO: refinar_zona_segura_texto (remotion/EDITOR.md) — hipótese: Aumentar a margem de segurança reduzirá o risco de colisões nos limites da tela, garantindo que o texto nunca seja coberto pelos elementos da interface do Reels.; base 1ª versão 6.33; julga em 2 vídeo(s) de anuncio; desfazer: copiar 20261230_070013_EDITOR.md de volta. Modelos: {'analista': 'agy/gemini-3.8-flash-high', 'propositor': 'agy/gemini-3.8-flash-high', 'critico': 'agy/gemini-3.8-flash-high'}
 - 29/12 19:13 [melhorador] ficou: Obrigatoriedade de movimento de câmera específico — 1ª versão 6.19 → 5.88
 - 29/12 13:28 [melhorador] APLICADO: Obrigatoriedade de movimento de câmera específico (remotion/EDITOR.md) — hipótese: Garante que o movimento exigido seja de câmera/fundo principal (o que mais segura a atenção), evitando 'trapaças' de animações rápidas de texto.; base 1ª versão 6.19; julga em 2 vídeo(s) de anuncio; desfazer: copiar 20261229_132844_EDITOR.md de volta. Modelos: {'analista': 'agy/gemini-3.8-flash-high', 'propositor': 'agy/gemini-3.8-flash-high', 'critico': 'agy/gemini-3.8-flash-high'}
 - 29/12 10:32 [melhorador] DESFEITO — NÃO REPROPOR: Agressividade no Gancho — 1ª versão caiu 6.44 → 5.62

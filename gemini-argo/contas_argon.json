@@ -84,13 +84,13 @@
    "email": "inovaremanhwaverseesp@gmail.com",
    "apelido": "inovaremanhwaverseesp",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-30T00:01",
-   "erros_seguidos": 2,
+   "ultimo_uso": "2026-12-30T06:06",
+   "erros_seguidos": 0,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 1287,
-    "erros": 365,
+    "erros": 366,
     "seg_total": 54882.3
    },
    "voltou_em": "2026-11-18T11:52",
@@ -526,12 +526,12 @@
    "email": "en1653964@gmail.com",
    "apelido": "en1653964",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-29T23:01",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-30T05:02",
+   "erros_seguidos": 1,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 231,
-    "erros": 142,
+    "erros": 143,
     "seg_total": 19217.2
    },
    "ultimo_erro": "en1653964: ressincronização pelo cofre falhou (conta deslogada?)",
@@ -559,7 +559,8 @@
    "voltou_em": "2026-12-14T03:14",
    "confirmar_volta": true,
    "espera_min": 14,
-   "sem_cota_ate": "2026-12-30T04:14"
+   "sem_cota_ate": "2026-12-30T04:14",
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "entrevistacomia@gmail.com",

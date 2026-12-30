@@ -1,9 +1,9 @@
-Último vídeo do Claude Code Video: Advance Solar (advance_novoestrela) — 29/12 23:18
-Título: Sua conta de luz está pesando?
-Arquivo original: D:\sistema\1-VIDEO\1-producao\anuncios\claude-code-video\saida\advance_novoestrela\advance_novoestrela_20261229_192053.mp4
+Último vídeo do Claude Code Video: Globo Solar (globosolarenergiag) — 30/12 05:11
+Título: Energia solar para sua casa ou sítio
+Arquivo original: D:\sistema\1-VIDEO\1-producao\anuncios\claude-code-video\saida\globosolarenergiag\globosolarenergiag_20261229_232051.mp4
 Nota dos verificadores (melhor versão): 8.0
-  rodada 1: 7.0 {'legibilidade': 8.0, 'movimento': 6.0, 'roteiro_marca': 8.0, 'diretor': 6.0}
-  rodada 2: 8.0 {'legibilidade': 10.0, 'movimento': 4.0, 'roteiro_marca': 10.0}
-  rodada 3: 6.0 {'legibilidade': 6.0, 'movimento': 4.0, 'roteiro_marca': 8.0, 'diretor': 6.0}
+  rodada 1: 7.75 {'legibilidade': 9.0, 'movimento': 6.0, 'roteiro_marca': 9.0, 'diretor': 7.0}
+  rodada 2: 8.0 {'legibilidade': 10.0, 'movimento': 6.0, 'roteiro_marca': 10.0, 'diretor': 6.0}
+  rodada 3: 5.75 {'legibilidade': 5.0, 'movimento': 4.0, 'roteiro_marca': 8.0, 'diretor': 6.0}
 
 Quer opinar? Escreva em SUA_OPINIAO.txt (abaixo da linha). O próximo vídeo já usa a sua opinião como regra mais forte que a dos verificadores.

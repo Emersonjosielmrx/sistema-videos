@@ -2897,3 +2897,7 @@
 - 2026-12-30 03:24 | propor | OK | CONSERTO PEDIDO PELA VIGILÂNCIA. PROBLEMA: Facebook Jornal com IA: 0 Reels hoje EVIDÊNCIA: logs\facebook_paginas.json se → [20261230_000308_07ec.md](20261230_000308_07ec.md)
 - 2026-12-30 03:31 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): tarefa MSEnergy_PostarFB SUMIU EVIDÊNCIA: Get-ScheduledTask MSEnergy_PostarFB: SU → [20261230_012138_8621.md](20261230_012138_8621.md)
 - 2026-12-30 03:51 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): tarefa MSEnergy_PostarFB SUMIU EVIDÊNCIA: Get-ScheduledTask MSEnergy_PostarFB: SU → [20261230_035056_58df.md](20261230_035056_58df.md)
+- 2026-12-30 04:11 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): tarefa MSEnergy_PostarFB SUMIU EVIDÊNCIA: Get-ScheduledTask MSEnergy_PostarFB: SU → [20261230_041124_c760.md](20261230_041124_c760.md)
+- 2026-12-30 06:37 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] sti: !! DISCO ACIMA DE 85% (85%) EVIDÊNCIA: Achado pela RONDA GERAL (D:\v → [20261230_063109_0397.md](20261230_063109_0397.md)
+- 2026-12-30 06:51 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] sti: !! DISCO ACIMA DE 85% (85%) EVIDÊNCIA: Achado pela RONDA GERAL (D:\v → [20261230_065118_4076.md](20261230_065118_4076.md)
+- 2026-12-30 07:12 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] sti: !! DISCO ACIMA DE 85% (85%) EVIDÊNCIA: Achado pela RONDA GERAL (D:\v → [20261230_071129_298a.md](20261230_071129_298a.md)
