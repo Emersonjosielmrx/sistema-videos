@@ -5,12 +5,13 @@
   "termo": "ps4",
   "url": "https://www.olx.com.br/games/consoles-de-video-game?q=ps4",
   "id": 1,
-  "max": 1050,
+  "max": 1250,
   "min": 150,
   "bonus": {
    "base": 800,
    "controle": 50,
-   "hd": 100
+   "hd": 100,
+   "jogo": 10
   },
   "so_funcionando": false,
   "cep": "68630720",
@@ -20,23 +21,24 @@
   "ml_consoles": true,
   "ml_tem": "ps ?4|play ?station ?4|play ?4",
   "sem": [],
-  "json_extra": "\"controles\": número de controles de PS4 que vêm junto e funcionam (null se não diz), \"hd_gb\": armazenamento total em GB, interno + HD externo incluso (1TB = 1000; null se não diz)",
+  "json_extra": "\"controles\": número de controles de PS4 que vêm junto e funcionam (null se não diz), \"hd_gb\": armazenamento total em GB, interno + HD externo incluso (1TB = 1000; null se não diz), \"jogos_fisicos\": número de jogos em disco/mídia física que vêm junto (null se não diz; jogo digital não conta)",
   "regras": [
    "só console PlayStation 4 (Fat, Slim ou Pro) inteiro; rejeitar jogo, controle, peça, caixa, PS1, PS2, PS3, PS5 e Xbox",
    "o console tem que estar funcionando perfeitamente: rejeitar qualquer defeito declarado (não liga, sem vídeo, superaquece, desliga sozinho, leitor de disco ruim, HDMI ruim, barulho anormal) e conta ou console banido",
    "marcas de uso na carcaça são aceitáveis; controle com defeito não conta como controle",
-   "jogos não têm valor para ela: não aprovar por causa de jogos",
    "não reprovar por preço: o teto com frete é calculado depois pelo sistema",
    "em itens, dizer modelo, armazenamento, versão do sistema se informada, quantos controles e acessórios",
    "sem controle ou sem cabo pode aprovar, mas colocar isso no alerta",
-   "se o anúncio não diz se funciona, marcar estado incerto, aprovar e pôr no alerta: 'perguntar se funciona perfeitamente'"
+   "se o anúncio não diz se funciona, marcar estado incerto, aprovar e pôr no alerta: 'perguntar se funciona perfeitamente'",
+   "jogo em disco conta como extra pequeno; jogo digital ou em conta não conta"
   ],
-  "ultima": "30/12 08:02",
+  "ultima": "30/12 11:58",
   "erro": null,
   "codigo": {
    "tem": "ps ?4|play ?station ?4|play ?4",
    "lixo": "^\\s*(\\d+ )?(controles?|manetes?|jogos?|cabo|fonte|hd\\b|leitor|placa|carca[çc]a|cooler|volante|headset|fone|suporte|base|case|capa|dualshock|carregador|skin|adesivo|caixa)|jogos? (de |para |do )?(ps|play)|m[íi]dia f[íi]sica|\\bps ?[1235]\\b|play ?station ?[1235]\\b|xbox|lacrado|sucata|defeito|n[ãa]o liga|troco\\b|procuro|compro\\b|aluguel|conserto"
-  }
+  },
+  "negociar_abaixo": 1000
  },
  {
   "id": 2,

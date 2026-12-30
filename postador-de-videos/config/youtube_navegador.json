@@ -569,7 +569,8 @@
    "perfil_existe": false,
    "porta": 9762,
    "channel_id": "UCJTNPiJJax_YdwqdKVb6r8w",
-   "nota": "29/10: canal novo do projeto rede (adicionar_canal.py), só pelo navegador"
+   "nota": "29/10: canal novo do projeto rede (adicionar_canal.py), só pelo navegador",
+   "proxy_gratis_ip": 2
   },
   "inovareu8b": {
    "usar": true,

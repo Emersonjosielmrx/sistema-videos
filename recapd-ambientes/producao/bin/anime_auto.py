@@ -392,6 +392,34 @@ def _avisar_no_zap(titulo, link):
         return False
 
 
+def _narrador_do_pc2(vid):
+    """30/12: nome do narrador clonado que o PC2 registrou para este video. "" = sem prova (o longo nao e postado)."""
+    # o ssh do Windows corta a saida em 1,54 MB e trava; o do Git le inteiro em 6 s (medido 30/12)
+    git_ssh = r"C:\Program Files\Git\usr\bin\ssh.exe"
+    cmd = [git_ssh if Path(git_ssh).exists() else "ssh", "-o", "BatchMode=yes", "-o", "ConnectTimeout=15", "pc2",
+           r"type C:\hipercool-materiais\videos_voz_clonada\_rodizio.json"]
+    try:
+        sai = subprocess.run(cmd, capture_output=True, stdin=subprocess.DEVNULL, timeout=60).stdout or b""
+    except subprocess.TimeoutExpired as e:
+        sai = e.stdout or b""
+    except OSError:
+        return ""
+    try:
+        dados = json.loads(sai.decode("utf-8-sig", "replace"))
+    except ValueError:
+        return ""
+    achou = []
+
+    def anda(o):
+        for k, v in (o.items() if isinstance(o, dict) else []):
+            if isinstance(v, dict):
+                if vid in str(v.get("video")):
+                    achou.append(k)
+                anda(v)
+    anda(dados)
+    return achou[-1] if achou else ""
+
+
 def _deitado_pro_drive(cand, work, remoto, remote_wd, host, port, orig_dur, n):
     """PC2 -> Drive (rclone lá), confere, apaga no PC2 e grava a ficha aqui. True/False."""
     import json as _json
@@ -403,6 +431,17 @@ def _deitado_pro_drive(cand, work, remoto, remote_wd, host, port, orig_dur, n):
         anime_metrics.record_job(cand["id"], cand["title"], "deitado", "FALHA", "upload Drive falhou",
                                  orig_dur=orig_dur, lines=n)
         return False
+    # 30/12: sem legenda do YouTube o roteiro nasce no PC2 e sumia na limpeza; sem ele o titulo saia inventado
+    if not (work / "roteiro.txt").exists():
+        try:
+            work.mkdir(parents=True, exist_ok=True)
+            wd = str(remote_wd).replace(chr(92), "/")
+            cp = subprocess.run(["scp", "-q", "-o", "BatchMode=yes", "-o", "ConnectTimeout=15",
+                                 f"pc2:{wd}/roteiro.txt", str(work / "roteiro.txt")],
+                                capture_output=True, stdin=subprocess.DEVNULL, timeout=90)
+            logging.info(f"[auto|deitado] roteiro do PC2: {'OK' if cp.returncode == 0 else 'NAO VEIO'}")
+        except Exception as e:  # noqa: BLE001
+            logging.warning(f"[auto|deitado] roteiro do PC2 nao veio ({type(e).__name__})")
     logging.info(f"[auto|deitado] no Drive: {destino} | cleanup PC2: "
                  f"{anime_worker_client.limpar(host, port, remote_wd)}")
     ficha = ANIMES_FICHAS / nome
@@ -414,7 +453,8 @@ def _deitado_pro_drive(cand, work, remoto, remote_wd, host, port, orig_dur, n):
     (ficha / "nuvem.json").write_text(_json.dumps(
         {"drive": destino, "link": link, "titulo_original": cand.get("title"), "source_url": cand.get("url"), "formato": "deitado",
          "anime": _extrair_nome_anime(cand["title"]), "feito_em": time.strftime("%Y-%m-%d %H:%M"),
-         "postar": "sem canal ainda (dono vai criar o de anime): baixar do Drive, rodar anime_publish e postar"},
+         "midia": "anime", "canal": "novo_animenoturno", "voz_clonada": _narrador_do_pc2(cand["id"]),
+         "postar": "postar_longos.py: Anime Noturno, 1 por dia (dono 30/12); sem voz_clonada nao sobe"},
         ensure_ascii=False, indent=2), encoding="utf-8")
     _marca_feito(cand["id"], "deitado")
     if work.exists():

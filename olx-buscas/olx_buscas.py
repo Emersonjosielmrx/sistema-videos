@@ -429,9 +429,14 @@ def teto(b, v):
     n = b.get("bonus")
     if not n:
         return int(b["max"])
+    return min(int(b["max"]), n["base"] + valor_extras(b, v))
+
+
+def valor_extras(b, v):
+    n = b.get("bonus") or {}
     num = lambda k: v[k] if isinstance(v.get(k), (int, float)) else 0
-    extras = max(0, int(num("controles")) - 1)
-    return min(int(b["max"]), n["base"] + extras * n["controle"] + (n["hd"] if num("hd_gb") >= 900 else 0))
+    return int(max(0, int(num("controles")) - 1) * n.get("controle", 0) + (n.get("hd", 0) if num("hd_gb") >= 900 else 0)
+               + min(num("jogos_fisicos"), 10) * n.get("jogo", 0))
 
 
 def aprovado(v, b):
@@ -551,6 +556,12 @@ def rodar_busca(b, vistos, avisar=True, mostrar=False):
                       f"prod={v.get('e_o_produto')} req={v.get('atende_requisitos')}  {a.get('subject')}\n"
                       f"         {v.get('resumo')} | {v.get('itens')} | {v.get('alerta')} | {v.get('motivo')}",
                       flush=True)
+            if avisar and ok_sem_frete and not ok and b.get("negociar_abaixo") and pr_item <= b["negociar_abaixo"] + valor_extras(b, v):
+                try:  # acima da meta: o robô pede desconto calado (dona 30/12)
+                    import olx_chat
+                    olx_chat.negociar(b, a, v)
+                except Exception as e:
+                    log(f"negociar falhou: {e}")
             if ok and antigo and antigo.get("ok") and (antigo.get("preco") or 0) <= (p or 0):
                 continue  # já avisado por preço igual/menor
             if ok and avisar:

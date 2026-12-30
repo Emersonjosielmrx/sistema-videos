@@ -448,6 +448,12 @@ def gerar_seo_anime(titulo_original, descricao_original="", tags_originais=(), v
                                            "NINGUÉM ESPERAVA) + 2-3 palavras buscadas da história")
     short = formato == "short"
     limite = 95
+    # 30/12: anime longo do PC2 (listas, recaps soltos) saia com "ELE FOI HUMILHADO MAS DESPERTOU..." inventado e tag de
+    # pesca/imovel. ANIME_SEO_FIEL=1 (so o postar_longos liga, so nesses) = titulo e tags so com o que a narracao diz.
+    fiel = os.environ.get("ANIME_SEO_FIEL") == "1" and not short and not idioma_nome and bool((roteiro or "").strip())
+    if fiel:
+        estilos = {"busca": "diz claramente o assunto do video, do jeito que o publico digita na busca",
+                   "provocacao": "curiosidade sobre algo que a narracao conta de verdade"}
     regras = REGRAS.format(limite=limite, hashtag_extra=" + #shorts" if short else "")
     for de, para in _MIDIAS.get(midia, ()):  # manhwa/dorama trocam os termos de anime (parceiros, 16-17/10)
         regras = regras.replace(de, para)
@@ -462,6 +468,8 @@ def gerar_seo_anime(titulo_original, descricao_original="", tags_originais=(), v
     triade = ver.get("triade")
     if triade is None:
         triade = os.environ.get("ANIME_TITULO_TRIADE", "1") != "0"
+    if fiel:
+        triade = False
     if not short and not idioma_nome and triade:
         # 30/10: variante B do A/B "titulo_triade" (postar_longos passa ANIME_TITULO_TRIADE pelo render.json "ab")
         # L-F1 (LONGOS_MELHORIAS.md) 30/10 (Fable; engenharia reversa de 14 recaps, PADROES_COMUNS item 1): os 3 de 450k-2,1M views usam a tríade
@@ -488,15 +496,15 @@ def gerar_seo_anime(titulo_original, descricao_original="", tags_originais=(), v
                                 f"para o público de {idioma_nome}; as 'palavras buscadas' abaixo são do público "
                                 "brasileiro: use o espírito delas, traduzido/adaptado.")
     obra_txt = f"Nome da obra (PROIBIDO escrever, nem traduzido): {nome_obra}\n" if nome_obra else ""
-    resumo = re.sub(r"\s+", " ", roteiro or "")[:3000]
+    resumo = re.sub(r"\s+", " ", roteiro or "")[:12000 if fiel else 3000]
     # 22/10 (funil): palavras/tags que MAIS renderam nos vídeos já medidos entram no prompt — o LLM encaixa
     # o que o público comprovadamente clica (só em pt; o placar é do público brasileiro)
-    pal_q = quentes("palavras") if not idioma_nome else []
+    pal_q = quentes("palavras") if not idioma_nome and not fiel else []
     contexto = (f"{obra_txt}Título do vídeo-fonte (inglês, só contexto): {titulo_original}\n"
                 f"Descrição do vídeo-fonte: {(descricao_original or '')[:400]}\n"
                 f"Tags do vídeo-fonte: {', '.join(list(tags_originais or [])[:10])}\n"
                 + (f"Narração do nosso vídeo (resumo): {resumo}\n" if resumo else "")
-                + _palavras(b, midia)
+                + ("" if fiel else _palavras(b, midia))
                 + (f"\nPalavras que MAIS renderam nos nossos vídeos medidos (views em 48 h) — encaixe com "
                    f"naturalidade as que tiverem a ver com ESTE vídeo, no título e nas tags: {', '.join(pal_q)}\n"
                    if pal_q else ""))
@@ -520,7 +528,15 @@ def gerar_seo_anime(titulo_original, descricao_original="", tags_originais=(), v
         prompt += (f"\n\nIMPORTANTE: título(s), descrição, tags, hashtags e texto_capa em {idioma_nome}"
                    + (f", escritos no alfabeto {esc}" if esc else "")
                    + ". NÃO escreva em português (o público deste canal não fala português).")
-    chave = f"{VERSAO}{'|' + nome_v if nome_v else ''}|{video_id}|{formato}{'|' + midia if midia != 'anime' else ''}{'|' + idioma_nome if idioma_nome else ''}|{hashlib.md5((titulo_original or '').encode('utf-8')).hexdigest()[:8]}"
+    if fiel:  # no FIM do prompt: e o que mais pesa
+        prompt += ("\n\nREGRA QUE VENCE TODAS AS OUTRAS: titulo, descricao, tags e texto_capa descrevem SOMENTE o que a "
+                   "narracao acima conta. Primeiro decida o que o video e: LISTA/RANKING/ANALISE de varios animes, ou UMA "
+                   "historia. Se for lista ou analise, o titulo diz o tema da lista (quantidade so se a narracao disser) e e "
+                   "PROIBIDO inventar protagonista. Se for uma historia, use fatos concretos dela. E PROIBIDO 'ele foi "
+                   "humilhado', 'subestimado', 'despertou', 'sistema', 'poder oculto', 'o mais forte' e parecidos se a "
+                   "narracao nao contar isso. Nao escreva 'completo' nem 'dublado'. A narracao foi transcrita por maquina: "
+                   "nao copie nome ou palavra estranha. Portugues correto e natural; 10 a 18 tags, todas sobre ESTE video.")
+    chave = ("fiel1|" if fiel else "") + f"{VERSAO}{'|' + nome_v if nome_v else ''}|{video_id}|{formato}{'|' + midia if midia != 'anime' else ''}{'|' + idioma_nome if idioma_nome else ''}|{hashlib.md5((titulo_original or '').encode('utf-8')).hexdigest()[:8]}"
     r = _pedir(chave, prompt, lambda r: isinstance(r.get("titulos"), dict)
                and all(r["titulos"].get(e) for e in estilos) and r.get("tags")
                and _na_lingua(" ".join(str(v) for v in r["titulos"].values()), idioma_nome))
@@ -573,7 +589,9 @@ def gerar_seo_anime(titulo_original, descricao_original="", tags_originais=(), v
         desc = desc.rstrip() + " #shorts"
     # 22/10 (funil): completa as tags com as que mais renderam (sem duplicar, sem passar de 28 e sem obra)
     if not idioma_nome:
-        tags_q = quentes("tags", n=8)
+        tags_q = [] if fiel else quentes("tags", n=8)
+        if fiel:  # nosso video e resumo narrado: nao e dublado, legendado nem completo
+            r["tags"] = [t for t in r.get("tags", []) if not re.search(r"dublad|legendad|complet", str(t), re.I)]
         atuais = {str(t).casefold().strip() for t in r.get("tags", [])}
         extra = [t for t in tags_q if t not in atuais and not (rx and rx.search(t))
                  and tag_do_nicho(t, list(r.get("tags", [])) + [titulo, midia])]

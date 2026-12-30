@@ -2901,3 +2901,6 @@
 - 2026-12-30 06:37 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] sti: !! DISCO ACIMA DE 85% (85%) EVIDÊNCIA: Achado pela RONDA GERAL (D:\v → [20261230_063109_0397.md](20261230_063109_0397.md)
 - 2026-12-30 06:51 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] sti: !! DISCO ACIMA DE 85% (85%) EVIDÊNCIA: Achado pela RONDA GERAL (D:\v → [20261230_065118_4076.md](20261230_065118_4076.md)
 - 2026-12-30 07:12 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): [ronda] sti: !! DISCO ACIMA DE 85% (85%) EVIDÊNCIA: Achado pela RONDA GERAL (D:\v → [20261230_071129_298a.md](20261230_071129_298a.md)
+- 2026-12-30 10:33 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): Gemini sem navegador (imagem/vídeo): sem sucesso há 6 h (limite 6 h) EVIDÊNCIA: D → [20261230_103100_f359.md](20261230_103100_f359.md)
+- 2026-12-30 10:51 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): Gemini sem navegador (imagem/vídeo): sem sucesso há 6 h (limite 6 h) EVIDÊNCIA: D → [20261230_105053_e3d6.md](20261230_105053_e3d6.md)
+- 2026-12-30 11:11 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): Gemini sem navegador (imagem/vídeo): sem sucesso há 6 h (limite 6 h) EVIDÊNCIA: D → [20261230_111058_743b.md](20261230_111058_743b.md)

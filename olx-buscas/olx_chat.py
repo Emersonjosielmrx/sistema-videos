@@ -139,6 +139,7 @@ def enviar(pg, list_id, texto, so_se_vazia=False):
 # ---------------- texto das mensagens (Sonnet) ----------------
 COMO_PERGUNTAR = """Como ela negocia: cada pergunta é uma dúvida REAL deste anúncio que também dá motivo para baixar o preço.
  iPhone: já foi aberto? tela e bateria são originais ou trocadas? saúde da bateria? Face ID e câmeras ok? está sem conta Apple?
+ PS4: SEMPRE pergunte a versão do firmware (Configurações > Sistema > Informações do sistema) se ainda não foi dita, e não explique o motivo. Se ele disser a versão, peça para não atualizar. Pergunte também até o que está na cara, principalmente o que falta: já foi aberto? só tem 1 controle, não tem outro? o HD é de 1 TB? vem jogo físico? esquenta ou faz barulho? lê disco? Depois use a falta como motivo ("só com 1 controle e hd de 500 faz por quanto ?").
  Notebook: qual processador aparece no sistema? todas as teclas funcionam? é HD ou SSD e de quanto (confirmar quando o tamanho parece estranho)? vai com carregador? a bateria segura?
  Escolha só o que o anúncio e a conversa ainda NÃO responderam. Se algo pesa contra (já foi aberto, peça trocada, bateria fraca, falta carregador, marca na foto), cite isso ao pedir desconto.
  Só use argumento verdadeiro, tirado do anúncio ou da resposta do vendedor. Nunca invente defeito nem outra oferta."""
@@ -170,10 +171,15 @@ Responda SÓ um JSON:
   "veredito": "comprar" | "negociando" | "descartar" | "aguardar",
   "motivo": "por quê (defeito revelado, preço, falta info...)",
   "preco_final": número ou null (menor preço que o vendedor aceitou),
+  "firmware": "versão do sistema do PS4 dita pelo vendedor" ou null,
+  "jogos_fisicos": número de jogos em disco que vão junto ou null,
+  "controles": número de controles que vão junto e funcionam, ou null, "hd_gb": armazenamento em GB (1 TB = 1000) ou null,
   "responder": "próxima mensagem curta no estilo dela (informal, sem emoji) ou vazio se não precisa responder"}}
 Regras: pode fazer contraproposta razoável (uns 10-20% abaixo, nunca acima do teto). Se o vendedor revelar defeito que as
-regras não aceitam, veredito "descartar" e responda educado agradecendo ("Blz, obrigado"). Se já está tudo claro e o
-preço é bom, veredito "comprar" e responder vazio (a compradora fecha). NUNCA diga que vai comprar/fechar, nunca passe
+regras não aceitam, veredito "descartar" e responder vazio: a compradora decide. NUNCA dispense o vendedor nem diga que não quer.
+Bateria ruim, viciada ou inchada NÃO é motivo para descartar (troca é barata): use para pedir desconto. Se já está tudo claro e o
+preço é bom, veredito "comprar" e responder vazio (a compradora fecha). preco_final é só o valor do item, sem frete, dito pelo vendedor; null se ele não falou valor.
+NUNCA diga que vai comprar/fechar (nem "fechado", "fechamos", "combinado"), nunca passe
 telefone, Pix, endereço, nem aceite negociar fora da OLX."""
 
 
@@ -199,7 +205,25 @@ def _limpa(t):
 
 
 # ---------------- fila e ciclo ----------------
-def enfileirar(b, a, v):
+DISPENSA = re.compile(r"procurar outro|n[aã]o (vou querer|quero mais|tenho (mais )?interesse|vai dar)|prefiro n[aã]o|deixa (pra|para) l[aá]|(pra|para) (uma )?pr[oó]xima|desist|^\W*(blz|beleza|ok|entendi)?\W*(muito )?(obrigad[oa]|valeu)\W*$", re.I)
+FECHA = re.compile(r"\b(fechad[oa]|fechamos|fecho|combinado|vou (comprar|levar|ficar com)|pode (enviar|postar))\b", re.I)
+
+
+def negociar(b, a, v):
+    """Anúncio bom mas acima da meta (dona 30/12): pergunta e pede desconto calado; só avisa se chegar na meta."""
+    f = v["frete"] if isinstance(v.get("frete"), (int, float)) else o.cfg().get("frete_estimado", 50)
+    meta = o.teto(b, v)
+    enfileirar(b, a, v, {"quieto": True, "frete": f, "meta": meta, "teto": int(meta - f), "falta": round(v["total"] - meta),
+                         "controles": v.get("controles"), "hd_gb": v.get("hd_gb"), "jogos_fisicos": v.get("jogos_fisicos")})
+
+
+def _salva_fila(fila, lidos):
+    """Guarda a fila sem perder o que a busca pôs nela durante o ciclo."""
+    with o.trava_arq:
+        o.gravar(FILA, fila + [i for i in o.ler(FILA, []) if i["listId"] not in lidos])
+
+
+def enfileirar(b, a, v, extra=None):
     """Chamado quando um anúncio é aprovado: agenda a 1ª mensagem."""
     if not o.cfg().get("chat_ligado", True):
         return
@@ -211,7 +235,7 @@ def enfileirar(b, a, v):
             return
         fila.append({"listId": lid, "busca": b["id"], "titulo": a.get("subject"), "preco": a.get("priceValue"),
                      "url": a.get("url"), "resumo": v.get("resumo"), "itens": v.get("itens"),
-                     "duvidas": v.get("duvidas"), "fotos": v.get("fotos_info"), "quando": time.time()})
+                     "duvidas": v.get("duvidas"), "fotos": v.get("fotos_info"), "quando": time.time(), **(extra or {})})
         o.gravar(FILA, fila)
 
 
@@ -226,7 +250,7 @@ def ciclo():
         return
     conv = o.ler(CONVERSAS, {})
     fila = o.ler(FILA, [])
-    ativas = [k for k, x in conv.items() if x.get("status") in ("aguardando", "negociando")]
+    ativas = [k for k, x in conv.items() if x.get("status") in ("aguardando", "negociando", "decidir")]
     if not fila and not ativas:
         return
     limite = int(c.get("chat_max_dia", 20))
@@ -251,6 +275,7 @@ def ciclo():
                 if time.time() - x.get("inicio", time.time()) > 3 * 86400:
                     x["status"] = "sem resposta"
                 continue
+            lidas_antes = x.get("lidas_vendedor", 0)
             x["lidas_vendedor"] = n_vend
             b = buscas.get(x["busca"], {"max": "?", "regras": []})
             b = {**b, "max": x.get("teto", b.get("max")), "regras": x.get("regras") or o.regras(b)}  # teto/regras do próprio anúncio
@@ -261,16 +286,46 @@ def ciclo():
                 d = json.loads(re.search(r"\{.*\}", r or "", re.S).group(0))
             except Exception:
                 o.log(f"chat {lid}: IA não devolveu JSON")
+                x["lidas_vendedor"] = lidas_antes  # lê de novo na próxima volta
                 continue
             ult_vend = next((t for l, t in reversed(bolhas) if l == "vendedor"), "")
-            icone = {"comprar": "🟢 VALE COMPRAR", "negociando": "💬", "descartar": "❌ descartado",
+            icone = {"comprar": "🟢 VALE COMPRAR", "negociando": "💬", "descartar": "🤔 VOCÊ DECIDE",
                      "aguardar": "⏳"}.get(d.get("veredito"), "💬")
             msg = (f"{icone} <b>{html.escape(x['titulo'] or '')}</b> — {html.escape(x['preco'] or '')}\n"
                    f"Vendedor: <i>“{html.escape(ult_vend[:300])}”</i>\n{html.escape(d.get('resumo') or '')}")
             if d.get("preco_final"):
                 msg += f"\n💰 aceitou R$ {d['preco_final']}"
             resp = _limpa(d.get("responder"))
+            if FECHA.search(resp):  # 30/12: escreveu "Fechado então, 180"; quem fecha é a dona
+                resp = _limpa(_txt_ia("Reescreva esta mensagem para um vendedor da OLX, curta e informal, só com as perguntas e o pedido de preço, "
+                                      "sem dizer nem insinuar que a compra está fechada. Responda só o texto: " + resp))
+                resp = "" if FECHA.search(resp) else resp
+            st_antes = x.get("status")
+            decidir = d.get("veredito") == "descartar" or st_antes == "decidir" or bool(DISPENSA.search(resp))
+            if decidir:
+                resp = ""  # dona 30/12: nunca dispensar vendedor; ela vê e decide
+            quieto, chegou = x.get("quieto"), False
+            if quieto:
+                num = lambda k: isinstance(d.get(k), (int, float)) and not isinstance(d.get(k), bool)
+                x["firmware"] = d.get("firmware") or x.get("firmware")
+                for k in ("controles", "hd_gb", "jogos_fisicos"):
+                    if num(k):
+                        x[k] = d[k]
+                x["meta"] = o.teto(buscas.get(x["busca"], {"max": x["meta"]}), x)
+                x["teto"] = int(x["meta"] - x["frete"])
+                chegou = num("preco_final") and 0 < d["preco_final"] <= x["teto"] and d.get("veredito") != "descartar"
+                if chegou:
+                    resp, d["veredito"] = "", "comprar"
+                    msg = (f"🎯 <b>CHEGOU NA META</b>: R$ {d['preco_final']:.0f} + frete {x['frete']:.0f} = "
+                           f"<b>R$ {d['preco_final'] + x['frete']:.0f}</b> (meta R$ {x['meta']})\n"
+                           f"Firmware: {html.escape(str(x['firmware'] or 'ele ainda não disse, perguntar'))}\n" + msg)
+                elif d.get("veredito") == "comprar":
+                    d["veredito"] = "negociando"
             pode = (len(x.get("minhas", [])) < int(c.get("chat_max_por_conversa", 4)) and _enviadas_hoje(conv) < limite)
+            if resp and not pode and quieto:
+                decidir = True  # acabou a cota de mensagens desta conversa: ela decide se continua
+            if decidir and not chegou:
+                msg += f"\n{html.escape(d.get('motivo') or '')}\n✋ Não respondi nada. Se quiser continuar, escreva para ele na conversa."
             if resp and pode:
                 espera = intervalo - (time.time() - ultimo_envio)
                 if espera > 0:
@@ -284,10 +339,18 @@ def ciclo():
                     msg += f"\n⚠️ não consegui responder: {html.escape(str(e))}"
             msg += f'\n<a href="https://chat.olx.com.br/?list-id={lid}">Abrir conversa</a> · <a href="{x["url"]}">anúncio</a>'
             x["status"] = {"comprar": "pronto", "descartar": "descartado"}.get(d.get("veredito"), "negociando")
-            o.mandar(msg)
+            if quieto:
+                o.log(f"chat {lid}: {d.get('veredito')} preco {d.get('preco_final')} meta {x['teto']} | {d.get('resumo')} | resp {resp!r}")
+            if decidir and not chegou:
+                x["status"] = "decidir"
+            if (chegou or decidir or not quieto) and not o.mandar(msg) and (chegou or decidir):
+                x["status"], x["lidas_vendedor"] = st_antes, lidas_antes  # Telegram falhou: tenta de novo
             o.gravar(CONVERSAS, conv)
         # 2) primeiras mensagens da fila
-        while fila and _enviadas_hoje(conv) < limite and time.time() > o.ler(PAUSA, {}).get("ate", 0):
+        lidos, novas = {i["listId"] for i in fila}, 0
+        fila = sorted((i for i in fila if time.time() - i["quando"] < 3 * 86400), key=lambda i: i.get("falta", 0))
+        # até 4 conversas novas por volta e 5 mensagens do dia guardadas para responder vendedor
+        while fila and novas < 4 and _enviadas_hoje(conv) < limite - 5 and time.time() > o.ler(PAUSA, {}).get("ate", 0):
             item = fila.pop(0)
             lid = item["listId"]
             b = buscas.get(item["busca"])
@@ -324,10 +387,12 @@ def ciclo():
                              "lidas_vendedor": sum(1 for l, _ in bolhas if l == "vendedor"),
                              "minhas": [{"t": time.time(), "dia": date.today().isoformat(), "txt": texto}]}
                 ultimo_envio = time.time()
+                novas += 1
                 o.log(f"chat: 1ª msg em {lid}: {texto!r}")
-                o.mandar(f"✉️ Perguntei ao vendedor de <b>{html.escape(item['titulo'] or '')}</b> "
+                if not item.get("quieto"):
+                    o.mandar(f"✉️ Perguntei ao vendedor de <b>{html.escape(item['titulo'] or '')}</b> "
                          f"({html.escape(item['preco'] or '')}):\n<i>{html.escape(texto)}</i>")
             o.gravar(CONVERSAS, conv)
-            o.gravar(FILA, fila)
+            _salva_fila(fila, lidos)
     o.gravar(CONVERSAS, conv)
-    o.gravar(FILA, fila)
+    _salva_fila(fila, lidos)

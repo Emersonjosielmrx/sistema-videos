@@ -81,3 +81,14 @@
 - Notebook: só i5/i7 (ou Ryzen 5/7) com 4 GB+, e com tela, teclado e touchpad funcionando segundo o vendedor. `confere_note` olha as fotos e barra processador fraco, tecla faltando e tela danificada. O campo "processador" da OLX não é confiável.
 - `olx_chat.py`: `COMO_PERGUNTAR` = dúvida real que ajuda a baixar o preço, nunca inventar defeito. Se ela escreveu na conversa, o robô para. Se a OLX recusar envio, pausa 12 h (`estado/chat_pausa.json`).
 - Voltar atrás: arquivos `.bak_30dez_d` (vigia_revenda.py, pesquisa_revenda.py, buscas.json).
+
+## PS4: negociação calada (dona, 30/12/2026)
+- Busca 1 com `negociar_abaixo: 1000`: PS4 bom acima da meta e com preço abaixo de R$ 1.000 vai para a fila do chat (`olx_chat.negociar`), sem aviso no Telegram.
+- O robô pergunta firmware (sempre), se já foi aberto, controles, HD, jogos físicos, e pede desconto. Só avisa quando o vendedor chega na meta com frete (800, +50 por controle extra, +100 com 1 TB).
+- Até 4 conversas novas por volta, 20 mensagens por dia com 5 guardadas para respostas. Nunca escreve "fechado"/"combinado" (trava `FECHA`). Conversa em que a dona escreveu não é tocada.
+- Voltar atrás: `.bak_30dez_f` (antes de tudo isto) e `.bak_30dez_g` (antes do firmware).
+
+## Ajustes de 30/12/2026, 11h (dona)
+- O robô nunca dispensa vendedor: quando não serve, ou acabam as 4 mensagens da conversa, ele não responde e avisa "VOCÊ DECIDE" (status `decidir`; trava `DISPENSA`). Bateria ruim não descarta, é motivo de desconto.
+- PS4: meta = 800 + 50 por controle extra + 100 com 1 TB + 10 por jogo em disco (até 10). Anúncio até R$ 1.000 + esses extras entra na negociação calada. Voltar: `.bak_30dez_h`.
+- PENDENTE: o vigia de notebook não avisa quando o texto não diz se tela/teclado funcionam, mesmo com foto boa (caso Dell 1539528759). Duas tentativas de 30/12 não passaram no teste e foram desfeitas.

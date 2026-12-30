@@ -318,9 +318,16 @@ def _fila(est):
         d = json.loads(nj.read_text(encoding="utf-8"))
         if (d.get("formato") == "deitado" and d.get("feito_em", "") >= DESDE and nj.parent.name not in feitos
                 and (not (nj.parent / "TESTE_NARRADORES.txt").exists() or _revezamento_limpo(nj.parent))
-                and _modelo_novo(nj.parent) and _longo_fish(nj.parent)):
+                and (_anime_com_clone(d, nj.parent) or (_modelo_novo(nj.parent) and _longo_fish(nj.parent)))):
             out.append((d["feito_em"], nj.parent, d))
     return sorted(out, key=lambda x: x[0])
+
+
+def _anime_com_clone(d, ficha):
+    """30/12 dono ("poe pra postar"): anime longo do PC2 sai so no canal da ficha (Anime Noturno). Nao tem render.json nem
+    Fish; vale o narrador clonado que o anime_auto leu no registro do PC2. ANIME_LONGO_POSTAR=0 desliga."""
+    return bool(os.environ.get("ANIME_LONGO_POSTAR", "1") != "0" and d.get("midia") == "anime" and d.get("canal")
+                and d.get("voz_clonada") and (ficha / "roteiro.txt").exists())  # sem roteiro o titulo sai inventado (30/12)
 
 
 def _longo_fish(ficha):
@@ -581,7 +588,7 @@ def _publicar(ficha, d):
     anota = pasta / "_postar_path.txt"
     _n_cap = _parte(ficha.name)
     cmd = [PY, "-X", "utf8", str(PUBLISH), "--video", str(video), "--anime", d.get("anime") or ficha.name[:40],
-           "--cap", str(_n_cap if _n_cap < 999 else 1), "--formato", "deitado", "--midia", "manhwa", "--source-url", d.get("source_url", ""),
+           "--cap", str(_n_cap if _n_cap < 999 else 1), "--formato", "deitado", "--midia", d.get("midia") or "manhwa", "--source-url", d.get("source_url", ""),
            "--titulo-original", d.get("titulo_original", ""), "--anota-postar", str(anota), "--sem-qa"]
     if (pasta / "roteiro.txt").exists():
         cmd += ["--roteiro", str(pasta / "roteiro.txt")]
@@ -595,6 +602,8 @@ def _publicar(ficha, d):
     # 05/11 dona ("resolva o gargalo de postagem"): a capa (Flow, 1 h+) não segura mais o envio — capas_depois.py
     if os.environ.get("CAPA_DEPOIS", "1") == "1":
         env["ANIME_CAPA_DEPOIS"] = "1"
+    if _anime_com_clone(d, ficha):  # 30/12: titulo e tags so com o que o video conta (seo_generator)
+        env["ANIME_SEO_FIEL"] = "1"
     # 02/11 variante RECAP DE ANIME (docs\VARIANTE_ANIME_RECAP.md): título/tags/sufixo próprios no seo_generator
     try:
         if json.loads((ficha / "render.json").read_text(encoding="utf-8")).get("tipo") == "anime_recap" \
@@ -788,7 +797,7 @@ def rodada(ver=False):
         # pronta não conta o limite por dia — só o limite do YouTube segura. SERIE_FURA_INTERVALO=0 desliga.
         serie_vez = os.environ.get("SERIE_FURA_INTERVALO", "1") != "0" and _serie_publicar_ja_pronta()
         if not serie_vez and sum(1 for p in est["postados"] if p["canal"] == cred and p["em"].startswith(hoje)) >= \
-                int(os.environ.get("LONGOS_POR_DIA", "2")):
+                (1 if cred == "novo_animenoturno" else int(os.environ.get("LONGOS_POR_DIA", "2"))):
             log(f"{nome_canal}: já recebeu os longos de hoje")
             return
         # 29/10: o limite/cota só aparecia DEPOIS de baixar e preparar o longo (~5 min e ~1 GB de disco por canal);
@@ -841,7 +850,7 @@ def rodada(ver=False):
                 _solta = os.environ.get("LONGO_CANAL_FIXO_MORTO_SOLTA", "1") != "0"
                 cand = [i for i, (_, f, _d) in enumerate(fila) if _dono_serie(f.name, est) in (None, cred)
                         and (not _d.get("canal") or _d["canal"] == cred
-                             or (_solta and _canal_travado(_d["canal"])))
+                             or (_solta and _d.get("midia") != "anime" and _canal_travado(_d["canal"])))
                         and presos.get(f.name, {}).get("canal", cred) == cred]
                 if not cand:
                     break
