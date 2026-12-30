@@ -354,6 +354,26 @@ NOTA = r"""
     GET DIAGNOSTICS n = ROW_COUNT;
     RETURN CASE WHEN n = 1 THEN jsonb_build_object('ok',true) ELSE jsonb_build_object('ok',false,'erro','A nota não pôde ser mudada.') END;
   END IF;
+  -- a IA recebe só o necessário: nada de nome, CNPJ ou chave
+  IF a IN ('explicar_nota','perguntar') THEN
+    SELECT count(*) INTO n FROM af_tentativas WHERE chave = 'ia:'||v_esc AND created_at > now() - interval '1 hour';
+    IF n >= 40 THEN RETURN jsonb_build_object('ok',false,'erro','Limite de 40 perguntas por hora. Tente mais tarde.'); END IF;
+    IF a = 'explicar_nota' THEN
+      SELECT jsonb_build_object('pedido','explicar nota','documento',modelo,'tipo',tipo,'emissao',to_char(data_emissao,'DD/MM/YYYY'),'valor',valor_total,'ibs',ibs_valor,'cbs',cbs_valor,'cst',csts,'crt_do_emitente',crt,'motivo',motivo)
+        INTO d FROM af_documentos WHERE id = (p->>'id')::int AND escritorio_id = v_esc AND motivo IS NOT NULL;
+      IF d IS NULL THEN RETURN jsonb_build_object('ok',false,'erro','Esta nota não tem problema para explicar.'); END IF;
+    ELSE
+      v_t := left(trim(coalesce(p->>'pergunta','')),500);
+      IF length(v_t) < 5 THEN RETURN jsonb_build_object('ok',false,'erro','Escreva a pergunta.'); END IF;
+      SELECT jsonb_build_object('pedido','pergunta','pergunta',v_t,'mes',v_per,'clientes',(SELECT count(*) FROM af_clientes WHERE escritorio_id = v_esc),'notas',count(*),
+          'para_revisar',count(*) FILTER (WHERE status = 'suspeita'),'debito',coalesce(sum(ibs_valor+cbs_valor) FILTER (WHERE tipo='saida'),0),'credito',coalesce(sum(ibs_valor+cbs_valor) FILTER (WHERE tipo='entrada'),0),
+          'motivos',(SELECT coalesce(jsonb_object_agg(motivo,q),'{}') FROM (SELECT motivo, count(*) q FROM af_documentos WHERE escritorio_id = v_esc AND status = 'suspeita' AND to_char(data_emissao,'YYYY-MM') = v_per GROUP BY motivo ORDER BY 2 DESC LIMIT 10) k),
+          'diferencas_com_o_fisco',(SELECT count(*) FROM af_divergencias WHERE escritorio_id = v_esc AND status = 'aberta' AND periodo = v_per))
+        INTO d FROM af_documentos WHERE escritorio_id = v_esc AND status <> 'cancelada' AND to_char(data_emissao,'YYYY-MM') = v_per;
+    END IF;
+    INSERT INTO af_tentativas (chave) VALUES ('ia:'||v_esc);
+    RETURN jsonb_build_object('ok',true,'ia',true,'contexto',d);
+  END IF;
   IF a = 'alerta_lido' THEN
     UPDATE af_alertas SET status = 'lido' WHERE id = (p->>'id')::int AND escritorio_id = v_esc; RETURN jsonb_build_object('ok',true);
   END IF;

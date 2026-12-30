@@ -1416,8 +1416,13 @@ def main():
         tentados = _ja_feitos("deitado_attempted")
         # 26/10: top=125 cortava ANTES de tirar os 735 feitos/tentados (os mais vistos) -> "nenhum candidato" com 819 na
         # busca; agora filtra a lista inteira (já vem ordenada por views)
+        # 29/12 (dona: "os longos têm que ser com as vozes boas"): no PC2 a voz clonada roda na CPU e só dá conta de ~300
+        # frases (anime-pipeline._voz_do_longo). Original comprido fica na lista pra GPU, sem gastar download nem marcar
+        # como tentado. ANIME_LONGO_DUR_MAX=0 desliga.
+        dur_max = float(os.environ.get("ANIME_LONGO_DUR_MAX", "1500") or 0) if args.engine == "worker" else 0
         cands = [c for c in anime_discover.discover(top=100000)
-                  if c["id"] not in feitos and c["id"] not in tentados][:args.top]
+                  if c["id"] not in feitos and c["id"] not in tentados
+                  and (not dur_max or 0 < float(c.get("duration") or 0) <= dur_max)][:args.top]
         if not cands:
             logging.warning("[auto] Nenhum candidato deitado disponível.")
         else:

@@ -52,9 +52,9 @@ O dono **cria a conta sozinho**, monta o pet shop e opera o dia vendo o **escrit
 
 **Links:** 🆕 `/webhook/pet3-criar` · 🔐 `/webhook/pet3-painel`
 **Os 3 fluxos:** 1 painel (este) · 2 tela 3D `/webhook/pet3-tv?t=<código>` · 3 simulador (desative para usar só dados reais).
-A versão 2D anterior (`pet-criar`, `pet-painel`, `pet-tv`) continua funcionando separada.""", [-1300, -560], 780, 660, 6)
-f.nota("## 1️⃣ PÁGINAS 📄\nCriar conta e painel do dono.", [-460, -560], 560, 520, 7)
-f.nota("## 2️⃣ API 🔌\nTudo passa por 🐘 **pet3_api(jsonb)**: login, cadastros, etapas, leva e traz e interações. As regras ficam no banco.", [160, -560], 760, 420, 4)
+A versão 2D anterior (`pet-criar`, `pet-painel`, `pet-tv`) continua funcionando separada.""", [-1080, -560], 580, 620, 6)
+f.nota("## 1️⃣ PÁGINAS 📄\nCriar conta e painel do dono.", [-460, -560], 560, 500, 7)
+f.nota("## 2️⃣ API 🔌\nTudo passa por 🐘 **pet3_api(jsonb)**: login, cadastros, etapas, leva e traz e interações. As regras ficam no banco.", [160, -560], 700, 360, 4)
 paginas(f, [("Criar conta", "pet3-criar", "cadastro3.html"), ("Painel do dono", "pet3-painel", "painel3.html")])
 w = f.webhook("🔔 API (POST)", "pet3-api", [200, -420], metodo="POST")
 db = postgres(f, "🐘 pet3_api", "SELECT pet3_api($1::jsonb) AS r", API_EXPR, [420, -420])
@@ -73,7 +73,7 @@ Um **escritório virtual em 3D** que mostra o que está no banco agora:
 
 📺 **TV**: `/webhook/pet3-tv?t=<código da TV>` (sem tutor, preço nem endereço)
 📱 **Tutor**: `/webhook/pet3-tv?a=<código do atendimento>` (câmera segue o pet dele)
-Aparelho sem 3D mostra a cena 2D da versão anterior. Pergunta a situação a cada 3 s à API do fluxo 1.""", [-1300, -560], 780, 600, 6)
+Aparelho sem 3D mostra a cena 2D da versão anterior. Pergunta a situação a cada 3 s à API do fluxo 1.""", [-1080, -560], 580, 580, 6)
 paginas(f, [("Tela 3D ao vivo", "pet3-tv", "tela3.html")])
 grava(f, AQUI, "pet3_tela.json")
 
@@ -85,7 +85,7 @@ A cada **15 segundos** chama 🐘 **pet3_simula()**, só nas contas com **simula
 4. 💕🎾🧹📦👥☕📞 interações da equipe, dos pets e dos agentes de IA · 5. 🧹 faxina dos pets de mentira
 
 **Para usar de verdade:** desligue a simulação no painel (por conta) **ou desative este fluxo** (todas as contas).
-Os pets reais nunca são mexidos pelo simulador de etapas.""", [-1300, -560], 780, 500, 5)
+Os pets reais nunca são mexidos pelo simulador de etapas.""", [-1080, -560], 580, 480, 5)
 ag = f.no("⏰ A cada 15 segundos", "n8n-nodes-base.scheduleTrigger", 1.2, {"rule": {"interval": [{"field": "seconds", "secondsInterval": 15}]}}, [-420, -300])
 f.cadeia(ag, postgres(f, "🐘 pet3_simula()", "SELECT pet3_simula() AS r", "", [-200, -300]))
 f.settings["saveDataSuccessExecution"] = "none"

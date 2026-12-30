@@ -27,7 +27,7 @@ LOG = Path(r"D:\tmp\reserva_shorts_drive.log")
 LISTA = Path(r"D:\tmp\reserva_shorts_lista.txt")
 # 14/11 dona ("um MÊS de estoque"): o mês fica no Drive; no PC só RESERVA_DIAS_PC dias (padrão 3) pra postar sem
 # esperar download. Era 7.
-DIAS = int(os.environ.get("RESERVA_DIAS_PC", "3"))
+DIAS = int(os.environ.get("RESERVA_DIAS_PC", "1"))
 
 
 def log(m):

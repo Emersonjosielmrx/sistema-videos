@@ -22,7 +22,8 @@ assert st == 200, w
 (bk / f"fluxo_{q}.json").write_text(json.dumps(w, ensure_ascii=False, indent=1), encoding="utf-8")
 orig = json.loads((A / "fluxo_original_22dez.json").read_text(encoding="utf-8"))
 meu = json.loads((A / "fiscal.json").read_text(encoding="utf-8"))
-if w["updatedAt"] != orig["updatedAt"] and len(w["nodes"]) != len(meu["nodes"]):
+NOSSOS = {n["name"] for n in orig["nodes"] + meu["nodes"]} | {"Nota 5"}
+if {n["name"] for n in w["nodes"]} - NOSSOS:
     sys.exit(f"PAREI: alguém mudou o fluxo em {w['updatedAt']}")
 
 dump = ("C=$(docker ps -q -f name=postgres2_postgres2); docker exec $C pg_dump -U postgres -d apps_aulas -t 'af_*'; "

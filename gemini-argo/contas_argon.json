@@ -84,13 +84,13 @@
    "email": "inovaremanhwaverseesp@gmail.com",
    "apelido": "inovaremanhwaverseesp",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-23T02:24",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-12-30T00:01",
+   "erros_seguidos": 2,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 1287,
-    "erros": 364,
+    "erros": 365,
     "seg_total": 54882.3
    },
    "voltou_em": "2026-11-18T11:52",
@@ -225,18 +225,22 @@
    "email": "inovaremultiatendimento@gmail.com",
    "apelido": "inovaremultiatendimento",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-29T19:55",
+   "ultimo_uso": "2026-12-29T20:21",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 636,
-    "erros": 337,
-    "seg_total": 32631.1
+    "ok": 641,
+    "erros": 338,
+    "seg_total": 33484.5
    },
    "volta_exata": false,
    "voltou_em": "2026-11-28T21:06",
-   "ultimo_erro": "passou de 580s (a VPS já desistiu)",
-   "cookies_novos_em": "<SEGREDO_REMOVIDO>"
+   "ultimo_erro": "Response ended prematurely",
+   "cookies_novos_em": "<SEGREDO_REMOVIDO>",
+   "confirmar_volta": true,
+   "espera_min": 14,
+   "sem_cota_ate": "2026-12-29T20:36",
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "filmescomia1@gmail.com",
@@ -324,21 +328,19 @@
    "email": "mentoriaiapro@gmail.com",
    "apelido": "mentoriaiapro",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-29T13:59",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-29T22:31",
+   "erros_seguidos": 1,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 844,
-    "erros": 293,
-    "seg_total": 54533.2
+    "ok": 862,
+    "erros": 295,
+    "seg_total": 56577.9
    },
    "volta_exata": false,
    "voltou_em": "2026-12-01T15:08",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "ultimo_erro": "passou de 580s (a VPS já desistiu): corto para não gastar cota",
+   "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "confirmar_volta": true,
-   "espera_min": 14,
-   "sem_cota_ate": "2026-12-29T14:13",
    "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
@@ -423,12 +425,12 @@
    "email": "emersongencshin@gmail.com",
    "apelido": "emersongencshin",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-29T10:26",
-   "erros_seguidos": 2,
+   "ultimo_uso": "2026-12-29T22:26",
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 345,
-    "erros": 172,
+    "erros": 173,
     "seg_total": 22532.4
    },
    "ultimo_erro": "emersongencshin: ressincronização pelo cofre falhou (conta deslogada?)",
@@ -524,12 +526,12 @@
    "email": "en1653964@gmail.com",
    "apelido": "en1653964",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-28T22:56",
-   "erros_seguidos": 2,
+   "ultimo_uso": "2026-12-29T23:01",
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 231,
-    "erros": 141,
+    "erros": 142,
     "seg_total": 19217.2
    },
    "ultimo_erro": "en1653964: ressincronização pelo cofre falhou (conta deslogada?)",

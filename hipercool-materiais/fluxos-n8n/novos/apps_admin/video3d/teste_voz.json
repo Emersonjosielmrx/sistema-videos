@@ -1,0 +1,213 @@
+{
+ "name": "🧪 teste de voz do vídeo 3D (temporário, desligado)",
+ "nodes": [
+  {
+   "parameters": {
+    "path": "teste-68781ac96e6f471faf55664382b7dd00",
+    "responseMode": "responseNode",
+    "options": {},
+    "httpMethod": "POST"
+   },
+   "id": "48bf530d-607c-54f2-9797-da2ea9c9f878",
+   "name": "🔔 teste",
+   "type": "n8n-nodes-base.webhook",
+   "typeVersion": 2,
+   "position": [
+    0,
+    0
+   ],
+   "webhookId": "4c773b3f-7b0b-57ad-8de5-129a9756e2aa"
+  },
+  {
+   "parameters": {
+    "url": "http://video-oficina:8000/videos/api/narrar",
+    "options": {
+     "timeout": 60000,
+     "response": {
+      "response": {
+       "neverError": true
+      }
+     }
+    },
+    "method": "POST",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ job: 'z3dtestece69e7bb', segmentos: [{ n: 0, texto: 'Quando a pessoa já avisa que vai sumir.' }] }) }}"
+   },
+   "id": "146d2d65-2e78-5491-89b6-eee4fe2b0fa4",
+   "name": "🛠️ narra",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    220,
+    0
+   ],
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "url": "http://video-oficina:8000/videos/arquivo/trabalho/z3dtestece69e7bb/narra_00.mp3",
+    "options": {
+     "response": {
+      "response": {
+       "responseFormat": "file",
+       "neverError": true
+      }
+     }
+    }
+   },
+   "id": "c06480df-f05d-5b51-aa60-84e90089ddf5",
+   "name": "⬇️ mp3",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    440,
+    0
+   ],
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "method": "POST",
+    "url": "http://157.173.207.22:20128/v1/audio/transcriptions",
+    "authentication": "predefinedCredentialType",
+    "nodeCredentialType": "openAiApi",
+    "sendBody": true,
+    "contentType": "multipart-form-data",
+    "bodyParameters": {
+     "parameters": [
+      {
+       "parameterType": "formBinaryData",
+       "name": "file",
+       "inputDataFieldName": "data"
+      },
+      {
+       "name": "model",
+       "value": "groq/whisper-large-v3-turbo"
+      },
+      {
+       "name": "response_format",
+       "value": "verbose_json"
+      },
+      {
+       "name": "timestamp_granularities[]",
+       "value": "word"
+      }
+     ]
+    },
+    "options": {
+     "timeout": 60000,
+     "response": {
+      "response": {
+       "neverError": true
+      }
+     }
+    }
+   },
+   "id": "da96dc72-8eb1-5258-8c68-fdf867de8c6b",
+   "name": "👂 transcreve",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    660,
+    0
+   ],
+   "credentials": {
+    "openAiApi": {
+     "id": "9L3A8W0GrI5kEyTG",
+     "name": "roteador 20128 (rápido)"
+    }
+   },
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "respondWith": "text",
+    "responseBody": "={{ JSON.stringify({ narra: $('🛠️ narra').first().json, ouviu: $json }) }}",
+    "options": {
+     "responseHeaders": {
+      "entries": [
+       {
+        "name": "Content-Type",
+        "value": "application/json; charset=UTF-8"
+       },
+       {
+        "name": "Cache-Control",
+        "value": "no-store"
+       },
+       {
+        "name": "Access-Control-Allow-Origin",
+        "value": "*"
+       }
+      ]
+     }
+    }
+   },
+   "id": "b314c4ea-779b-59e3-8dc3-6a26ad5cc829",
+   "name": "📤 cru",
+   "type": "n8n-nodes-base.respondToWebhook",
+   "typeVersion": 1.1,
+   "position": [
+    880,
+    0
+   ]
+  }
+ ],
+ "connections": {
+  "🔔 teste": {
+   "main": [
+    [
+     {
+      "node": "🛠️ narra",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🛠️ narra": {
+   "main": [
+    [
+     {
+      "node": "⬇️ mp3",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "⬇️ mp3": {
+   "main": [
+    [
+     {
+      "node": "👂 transcreve",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "👂 transcreve": {
+   "main": [
+    [
+     {
+      "node": "📤 cru",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "settings": {
+  "executionOrder": "v1",
+  "saveManualExecutions": true,
+  "executionTimeout": 120,
+  "saveDataErrorExecution": "all",
+  "saveDataSuccessExecution": "all"
+ },
+ "pinData": {},
+ "meta": {
+  "templateCredsSetupCompleted": true
+ }
+}

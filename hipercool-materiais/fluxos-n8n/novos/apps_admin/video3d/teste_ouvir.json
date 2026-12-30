@@ -1,0 +1,548 @@
+{
+ "name": "🧪 teste de transcrição do vídeo 3D (temporário, desligado)",
+ "nodes": [
+  {
+   "parameters": {
+    "path": "teste-ff21d8f3f25f4e72b4001499d3f45666",
+    "responseMode": "responseNode",
+    "options": {},
+    "httpMethod": "POST"
+   },
+   "id": "e9d38d9e-a7cf-5fa4-b06a-6d168cd29aff",
+   "name": "🔔 teste",
+   "type": "n8n-nodes-base.webhook",
+   "typeVersion": 2,
+   "position": [
+    0,
+    0
+   ],
+   "webhookId": "e4273fbf-f4d9-5063-932f-de31b2c08d74"
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "37a1c462-4192-5221-abda-ebfa7d883cc3",
+       "leftValue": "={{ $json.body.modo === 'narra' }}",
+       "rightValue": "",
+       "operator": {
+        "type": "boolean",
+        "operation": "true",
+        "singleValue": true
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "options": {}
+   },
+   "id": "7bd3de20-2f8e-55c9-af50-42810943af73",
+   "name": "🔀 narra?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    200,
+    0
+   ]
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "dc591d13-e18c-5dd3-952e-0195815108ef",
+       "leftValue": "={{ $json.body.modo === 'lista' }}",
+       "rightValue": "",
+       "operator": {
+        "type": "boolean",
+        "operation": "true",
+        "singleValue": true
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "options": {}
+   },
+   "id": "5cc7b9c9-21f9-5bfb-b908-4a9dcb34f896",
+   "name": "🔀 lista?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    400,
+    100
+   ]
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "loose",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "b3cbc1f9-cfe9-543d-90f9-56d4801bfd61",
+       "leftValue": "={{ $json.body.modo === 'whisper' }}",
+       "rightValue": "",
+       "operator": {
+        "type": "boolean",
+        "operation": "true",
+        "singleValue": true
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "options": {}
+   },
+   "id": "b87a30c1-770d-5140-94ce-fcf14505a2c3",
+   "name": "🔀 whisper?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    600,
+    200
+   ]
+  },
+  {
+   "parameters": {
+    "url": "http://video-oficina:8000/videos/api/narrar",
+    "options": {
+     "timeout": 60000,
+     "response": {
+      "response": {
+       "neverError": true
+      }
+     }
+    },
+    "method": "POST",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ job: 'z3dteste2b8f77ff', segmentos: [{ n: 0, texto: $json.body.texto }] }) }}"
+   },
+   "id": "fb158418-a31a-5889-8717-eef2e193ce8a",
+   "name": "🛠️ narra",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    400,
+    -200
+   ],
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "authentication": "predefinedCredentialType",
+    "nodeCredentialType": "openAiApi",
+    "options": {
+     "timeout": 90000,
+     "response": {
+      "response": {
+       "neverError": true
+      }
+     }
+    },
+    "url": "http://157.173.207.22:20128/v1/models"
+   },
+   "id": "e262f6ff-4beb-5998-843f-357ecd93febc",
+   "name": "🌐 modelos",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    600,
+    0
+   ],
+   "credentials": {
+    "openAiApi": {
+     "id": "9L3A8W0GrI5kEyTG",
+     "name": "roteador 20128 (rápido)"
+    }
+   },
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "operation": "toBinary",
+    "sourceProperty": "body.b64",
+    "binaryPropertyName": "data",
+    "options": {
+     "mimeType": "audio/mpeg",
+     "fileName": "imagem"
+    }
+   },
+   "id": "2cce9081-fbfc-51bd-9ad9-2355232841f7",
+   "name": "🧩 arquivo",
+   "type": "n8n-nodes-base.convertToFile",
+   "typeVersion": 1.1,
+   "position": [
+    800,
+    100
+   ]
+  },
+  {
+   "parameters": {
+    "authentication": "predefinedCredentialType",
+    "nodeCredentialType": "openAiApi",
+    "options": {
+     "timeout": 90000,
+     "response": {
+      "response": {
+       "neverError": true
+      }
+     }
+    },
+    "method": "POST",
+    "url": "http://157.173.207.22:20128/v1/audio/transcriptions",
+    "sendBody": true,
+    "contentType": "multipart-form-data",
+    "bodyParameters": {
+     "parameters": [
+      {
+       "parameterType": "formBinaryData",
+       "name": "file",
+       "inputDataFieldName": "data"
+      },
+      {
+       "name": "model",
+       "value": "={{ $('🔔 teste').first().json.body.m }}"
+      },
+      {
+       "name": "response_format",
+       "value": "verbose_json"
+      },
+      {
+       "name": "timestamp_granularities[]",
+       "value": "word"
+      }
+     ]
+    }
+   },
+   "id": "2e9cf882-c70b-5ec8-a508-e0d15ae1cad6",
+   "name": "👂 whisper",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    1000,
+    100
+   ],
+   "credentials": {
+    "openAiApi": {
+     "id": "9L3A8W0GrI5kEyTG",
+     "name": "roteador 20128 (rápido)"
+    }
+   },
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "authentication": "predefinedCredentialType",
+    "nodeCredentialType": "openAiApi",
+    "options": {
+     "timeout": 90000,
+     "response": {
+      "response": {
+       "neverError": true
+      }
+     }
+    },
+    "method": "POST",
+    "url": "http://157.173.207.22:20128/v1/chat/completions",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ model: $json.body.m, temperature: 0, max_tokens: 4000, messages: [{ role: 'user', content: [{ type: 'text', text: $json.body.p }, { type: 'input_audio', input_audio: { data: $json.body.b64, format: 'mp3' } }] }] }) }}"
+   },
+   "id": "408da49b-6fae-5ff9-96bf-c6a42e7fccea",
+   "name": "🤖 ouve",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    800,
+    300
+   ],
+   "credentials": {
+    "openAiApi": {
+     "id": "9L3A8W0GrI5kEyTG",
+     "name": "roteador 20128 (rápido)"
+    }
+   },
+   "onError": "continueRegularOutput"
+  },
+  {
+   "parameters": {
+    "respondWith": "text",
+    "responseBody": "={{ JSON.stringify(($json.data || []).map(m => m.id).filter(i => /whisper|transcri|audio|speech|stt|scribe|nova-|gemini\\//i.test(i))) }}",
+    "options": {
+     "responseHeaders": {
+      "entries": [
+       {
+        "name": "Content-Type",
+        "value": "application/json; charset=UTF-8"
+       },
+       {
+        "name": "Cache-Control",
+        "value": "no-store"
+       },
+       {
+        "name": "Access-Control-Allow-Origin",
+        "value": "*"
+       }
+      ]
+     }
+    }
+   },
+   "id": "ed195aed-1769-51f6-815c-524bd13ae67c",
+   "name": "📤 modelos",
+   "type": "n8n-nodes-base.respondToWebhook",
+   "typeVersion": 1.1,
+   "position": [
+    800,
+    -100
+   ]
+  },
+  {
+   "parameters": {
+    "respondWith": "text",
+    "responseBody": "={{ JSON.stringify($json) }}",
+    "options": {
+     "responseHeaders": {
+      "entries": [
+       {
+        "name": "Content-Type",
+        "value": "application/json; charset=UTF-8"
+       },
+       {
+        "name": "Cache-Control",
+        "value": "no-store"
+       },
+       {
+        "name": "Access-Control-Allow-Origin",
+        "value": "*"
+       }
+      ]
+     }
+    }
+   },
+   "id": "bf7dab85-af58-5cb1-9998-c95d34019f70",
+   "name": "📤 cru 0",
+   "type": "n8n-nodes-base.respondToWebhook",
+   "typeVersion": 1.1,
+   "position": [
+    1250,
+    -100
+   ]
+  },
+  {
+   "parameters": {
+    "respondWith": "text",
+    "responseBody": "={{ JSON.stringify($json) }}",
+    "options": {
+     "responseHeaders": {
+      "entries": [
+       {
+        "name": "Content-Type",
+        "value": "application/json; charset=UTF-8"
+       },
+       {
+        "name": "Cache-Control",
+        "value": "no-store"
+       },
+       {
+        "name": "Access-Control-Allow-Origin",
+        "value": "*"
+       }
+      ]
+     }
+    }
+   },
+   "id": "22e2d350-46d7-5759-b55e-5519209729c2",
+   "name": "📤 cru 1",
+   "type": "n8n-nodes-base.respondToWebhook",
+   "typeVersion": 1.1,
+   "position": [
+    1250,
+    100
+   ]
+  },
+  {
+   "parameters": {
+    "respondWith": "text",
+    "responseBody": "={{ JSON.stringify($json) }}",
+    "options": {
+     "responseHeaders": {
+      "entries": [
+       {
+        "name": "Content-Type",
+        "value": "application/json; charset=UTF-8"
+       },
+       {
+        "name": "Cache-Control",
+        "value": "no-store"
+       },
+       {
+        "name": "Access-Control-Allow-Origin",
+        "value": "*"
+       }
+      ]
+     }
+    }
+   },
+   "id": "e50ee9c7-8f1c-5e2c-afa7-df33f2dcf59a",
+   "name": "📤 cru 2",
+   "type": "n8n-nodes-base.respondToWebhook",
+   "typeVersion": 1.1,
+   "position": [
+    1250,
+    300
+   ]
+  }
+ ],
+ "connections": {
+  "🔔 teste": {
+   "main": [
+    [
+     {
+      "node": "🔀 narra?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🔀 narra?": {
+   "main": [
+    [
+     {
+      "node": "🛠️ narra",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "🔀 lista?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🔀 lista?": {
+   "main": [
+    [
+     {
+      "node": "🌐 modelos",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "🔀 whisper?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🔀 whisper?": {
+   "main": [
+    [
+     {
+      "node": "🧩 arquivo",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "🤖 ouve",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🧩 arquivo": {
+   "main": [
+    [
+     {
+      "node": "👂 whisper",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🌐 modelos": {
+   "main": [
+    [
+     {
+      "node": "📤 modelos",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🛠️ narra": {
+   "main": [
+    [
+     {
+      "node": "📤 cru 0",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "👂 whisper": {
+   "main": [
+    [
+     {
+      "node": "📤 cru 1",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "🤖 ouve": {
+   "main": [
+    [
+     {
+      "node": "📤 cru 2",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "settings": {
+  "executionOrder": "v1",
+  "saveManualExecutions": true,
+  "executionTimeout": 150,
+  "saveDataErrorExecution": "all",
+  "saveDataSuccessExecution": "all"
+ },
+ "pinData": {},
+ "meta": {
+  "templateCredsSetupCompleted": true
+ }
+}

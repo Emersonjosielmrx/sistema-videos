@@ -31,11 +31,31 @@
    "sem controle ou sem cabo pode aprovar, mas colocar isso no alerta",
    "se o anúncio não diz se funciona, marcar estado incerto, aprovar e pôr no alerta: 'perguntar se funciona perfeitamente'"
   ],
-  "ultima": "29/12 20:01",
+  "ultima": "30/12 00:05",
   "erro": null,
   "codigo": {
    "tem": "ps ?4|play ?station ?4|play ?4",
    "lixo": "^\\s*(\\d+ )?(controles?|manetes?|jogos?|cabo|fonte|hd\\b|leitor|placa|carca[çc]a|cooler|volante|headset|fone|suporte|base|case|capa|dualshock|carregador|skin|adesivo|caixa)|jogos? (de |para |do )?(ps|play)|m[íi]dia f[íi]sica|\\bps ?[1235]\\b|play ?station ?[1235]\\b|xbox|lacrado|sucata|defeito|n[ãa]o liga|troco\\b|procuro|compro\\b|aluguel|conserto"
   }
+ },
+ {
+  "id": 2,
+  "ativa": true,
+  "nome": "Notebook para revenda",
+  "termo": "Notebook para revenda",
+  "tipo": "revenda",
+  "perfil": "note",
+  "max": 350,
+  "regras": []
+ },
+ {
+  "id": 3,
+  "ativa": true,
+  "nome": "iPhone 11 ao 13, 128 GB+",
+  "termo": "iPhone 11 ao 13, 128 GB+",
+  "tipo": "revenda",
+  "perfil": "iphone",
+  "max": 3000,
+  "regras": []
  }
 ]

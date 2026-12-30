@@ -583,7 +583,7 @@ def rodar_todas():
         return 0
     try:
         with trava_arq:
-            buscas = [b for b in ler(BUSCAS, []) if b.get("ativa", True)]
+            buscas = [b for b in ler(BUSCAS, []) if b.get("ativa", True) and not b.get("tipo")]  # tipo revenda = vigia_revenda.py
         falhas = 0
         for b in buscas:
             erro = None
@@ -657,6 +657,10 @@ def descrever(b):
     bons = sorted((x["preco"] for x in v.values() if x.get("ok") and x.get("preco")))
     if bons:
         extra.append(f"{len(bons)} bons achados, mais barato R$ {bons[0]}")
+    if b.get("tipo") == "revenda":
+        e = ler(BASE / "estado" / "vigia_revenda.json", {}).get(b["perfil"]) or {}
+        b = {**b, "ultima": e.get("ultima", "esperando a pesquisa terminar"), "erro": e.get("erro")}
+        extra.append("limites: " + ", ".join(f"{k} R$ {x}" for k, x in (e.get("lim") or {}).items()))
     st = "✅" if b.get("ativa", True) else "⏸"
     err = f"\n   ⚠️ {html.escape(b['erro'][:80])}" if b.get("erro") else ""
     return (f"{st} <b>{b['id']}</b> — {html.escape(b['nome'])} · {html.escape(' · '.join(extra))}"
@@ -904,11 +908,22 @@ def principal():
                 log(f"ml: {e}")
             time.sleep(int(cfg().get("chat_ciclo_min", 10)) * 60)
     threading.Thread(target=laco_chat, daemon=True).start()
+
+    def laco_revenda():
+        while True:
+            time.sleep(60)
+            try:
+                import vigia_revenda
+                vigia_revenda.ciclo()
+            except Exception as e:
+                log(f"revenda: {e}")
+            time.sleep(int(cfg().get("revenda_intervalo_min", 10)) * 60)
+    threading.Thread(target=laco_revenda, daemon=True).start()
     erros_seguidos = 0
     while True:
         try:
             falhas = rodar_todas()
-            n = len([b for b in ler(BUSCAS, []) if b.get("ativa", True)])
+            n = len([b for b in ler(BUSCAS, []) if b.get("ativa", True) and not b.get("tipo")])
             erros_seguidos = erros_seguidos + 1 if (n and falhas == n) else 0
             if erros_seguidos == 3:
                 mandar("⚠️ As buscas falharam 3 vezes seguidas (OLX ou IA fora do ar). Veja estado\\olx.log")

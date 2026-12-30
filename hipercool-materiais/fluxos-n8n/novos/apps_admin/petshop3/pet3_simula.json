@@ -4,8 +4,8 @@
   {
    "parameters": {
     "content": "## 🐶 PET SHOP AO VIVO v3 3D — 3/3 SIMULADOR 🎮\nA cada **15 segundos** chama 🐘 **pet3_simula()**, só nas contas com **simulação ligada** e tela aberta nos últimos 10 min:\n1. 🐾 pets chegando (1 em cada 3 de **leva e traz**) · 2. 🚶 etapas · 3. 🚐 coleta e entrega\n4. 💕🎾🧹📦👥☕📞 interações da equipe, dos pets e dos agentes de IA · 5. 🧹 faxina dos pets de mentira\n\n**Para usar de verdade:** desligue a simulação no painel (por conta) **ou desative este fluxo** (todas as contas).\nOs pets reais nunca são mexidos pelo simulador de etapas.",
-    "height": 500,
-    "width": 780,
+    "height": 480,
+    "width": 580,
     "color": 5
    },
    "id": "ee9d0de1-2554-5fc9-9493-2beaf8149635",
@@ -13,7 +13,7 @@
    "type": "n8n-nodes-base.stickyNote",
    "typeVersion": 1,
    "position": [
-    -1300,
+    -1080,
     -560
    ]
   },

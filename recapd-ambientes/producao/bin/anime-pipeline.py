@@ -1457,6 +1457,33 @@ def _perfil_longo(video_source, titulo):
     return env, tipo
 
 
+def _voz_do_longo(tipo, script):
+    """29/12 (dona: "os longos têm que ser com as vozes boas"): o longo feito no PC2 vinha sem VOZ_CLONADA e saía na Edge
+    pura (Thalita), proibida desde 28/10 — a trava só existia no Short. Aqui o longo escolhe o narrador igual ao Short.
+    Devolve (env, None), ou (None, motivo) = o vídeo não sai. Só age onde existe o venv das vozes (PC1/PC2); Kaggle, outra
+    língua e voz já escolhida por fora seguem como antes. PERMITIR_EDGE_PURO=1 desliga."""
+    e = os.environ
+    if e.get("PERMITIR_EDGE_PURO") == "1" or e.get("VOZ_CLONADA") or e.get("VOZ_CLONADA_LISTA") or e.get("ANIME_OUTRA_LINGUA"):
+        return {}, None
+    try:
+        import anime_voz_clonada as avc
+        if not avc.PY_VOZES.exists():
+            return {}, None
+        # o clone na CPU leva ~30-60 s por frase: acima disto o prazo do PC2 (6h15) estoura e o vídeo se perde
+        teto = int(e.get("ANIME_LONGO_CLONE_MAX", "300") or 0)
+        n = len(parse_txt_script(script))
+        if teto and n > teto:
+            return None, f"{n} frases passam do que a voz clonada faz na CPU ({teto}) — este é pra GPU"
+        clone = avc.proxima(tipo if tipo in avc.NICHOS else "anime")
+        if not clone:
+            return None, "nenhum narrador clonado disponível (Edge pura proibida, dona 28/10)"
+        logging.info(f"[longo] narrador clonado: {clone[0]} ({clone[1]}) — {avc.ULTIMA_ESCOLHA}")
+        return {"VOZ_CLONADA": clone[0], "VOZ_CLONADA_BASE": clone[1], "VOZ_CLONADA_VERSAO": "2",
+                "VOZ_CLONADA_CONFIG": avc.config_da_vez()}, None
+    except Exception as ex:  # noqa: BLE001
+        return None, f"escolha da voz clonada falhou ({type(ex).__name__}: {str(ex)[:120]})"
+
+
 def main():
     parser = argparse.ArgumentParser(description="Recap de anime descaracterizado (narração TTS)")
     parser.add_argument("--video-source", required=True, help="Arquivo de video original mp4")
@@ -1557,6 +1584,12 @@ def main():
             novos = {k: v for k, v in perfil.items() if k not in os.environ}
             env.update(novos)
             logging.info(f"[longo] fonte tipo {tipo}; perfil: {novos or '(nada novo)'}")
+            voz_longo, motivo_voz = _voz_do_longo(tipo, args.script)
+            if voz_longo is None:
+                logging.error(f"[longo] sem voz clonada — o longo não sai: {motivo_voz}")
+                falhou = True
+                continue
+            env.update(voz_longo)
         if hardsub_rect_env:
             env["ANIME_HARDSUB_RECT"] = hardsub_rect_env
         elif hardsub_cover_env:
@@ -1570,6 +1603,15 @@ def main():
         if r.returncode != 0:
             logging.error(f"[{fmt}] subprocesso falhou (rc={r.returncode})")
             falhou = True
+        if fmt == "deitado" and voz_longo:  # entra no rodízio: o próximo longo sai com outro narrador
+            try:
+                import anime_voz_clonada as avc
+                final = Path(args.video_source).parent / out_name
+                avc.registrar(voz_longo["VOZ_CLONADA"], voz_longo["VOZ_CLONADA_BASE"],
+                              video=final if r.returncode == 0 and final.exists() else None,
+                              config=voz_longo["VOZ_CLONADA_CONFIG"], nicho=tipo)
+            except Exception as e:  # noqa: BLE001
+                logging.warning(f"[longo] registro do narrador falhou ({type(e).__name__}: {e})")
 
     sys.exit(1 if falhou else 0)
 

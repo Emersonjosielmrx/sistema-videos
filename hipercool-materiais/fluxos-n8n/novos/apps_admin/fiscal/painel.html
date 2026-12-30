@@ -12,7 +12,7 @@ tema();
 // O n8n abre a página isolada, sem memória do navegador: a sessão fica no nome desta aba (sobrevive ao F5, não aparece no endereço).
 const mem = () => { try { return JSON.parse(window.name.startsWith('af:') ? window.name.slice(3) : '{}'); } catch (e) { return {}; } };
 const lembra = o => { window.name = 'af:' + JSON.stringify({ ...mem(), ...o }); };
-let D = null, N = null, ABA = '__ABA__', F = { cnpj: '', status: '', tipo: '', busca: '' };
+let D = null, N = null, ABA = location.pathname.endsWith('af-notas-view') ? 'notas' : 'inicio', F = { cnpj: '', status: '', tipo: '', busca: '' };
 const mesAtual = () => { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0'); };
 let PER = mem().per || mesAtual(); if (ABA === 'inicio') ABA = mem().aba || ABA;
 window.TOKEN = new URLSearchParams(location.hash.slice(1)).get('s') || mem().s || guarda.ler('af_sessao') || '';
@@ -60,9 +60,9 @@ function criarConta() {
 }
 
 // ── casca ──
-const TELAS = { inicio: telaInicio, notas: telaNotas, clientes: telaClientes, apuracao: telaApuracao, simulador: telaSimulador, relatorios: telaRelatorios, conta: telaConta };
+const TELAS = { inicio: telaInicio, notas: telaNotas, clientes: telaClientes, apuracao: telaApuracao, simulador: telaSimulador, relatorios: telaRelatorios, assistente: telaAssistente, conta: telaConta };
 const ABAS = [{ id: 'inicio', nome: 'Início', icone: 'inicio' }, { id: 'notas', nome: 'Notas', icone: 'doc' }, { id: 'clientes', nome: 'Clientes', icone: 'pessoas' }, { id: 'apuracao', nome: 'Apuração', icone: 'alvo' },
-  { id: 'relatorios', nome: 'Relatórios', icone: 'mensagem' }, { id: 'simulador', nome: 'Simulador', icone: 'grafico' }, { id: 'conta', nome: 'Minha conta', icone: 'config', grupo: 'Ajustes' }];
+  { id: 'relatorios', nome: 'Relatórios', icone: 'mensagem' }, { id: 'simulador', nome: 'Simulador', icone: 'grafico' }, { id: 'assistente', nome: 'Assistente IA', icone: 'varinha' }, { id: 'conta', nome: 'Minha conta', icone: 'config', grupo: 'Ajustes' }];
 function topo(id, titulo, acoes = '') { $$('[data-aba]').forEach(b => b.classList.toggle('on', b.dataset.aba === id)); $('#titulo').textContent = titulo; $('#acoes-topo').innerHTML = acoes; }
 async function carrega() {
   const [j, n] = await Promise.all([api('listar', { oque: 'painel', periodo: PER }), ABA === 'notas' ? api('listar', { oque: 'notas', periodo: PER, ...F }) : null]); NOVAS = n && n.ok ? n : null; if (!j.ok) { if (window.TOKEN) aviso(j.erro, true); return false; } D = j; return true; }
@@ -134,12 +134,13 @@ function listaNotas() {
 }
 async function verNota(id) {
   const j = await chama('nota_detalhe', { id }); if (!j) return; const n = j.nota;
-  const m = modal(`<h3>${esc(MOD[n.modelo] || n.modelo)} ${esc(n.numero || '')}</h3><div>${sit(n)}</div>${n.motivo && n.status !== 'cancelada' ? `<div class="alerta">${esc(n.motivo)}</div>` : ''}${n.revisao ? `<div class="nota" style="margin-top:10px">${esc(n.revisao)}</div>` : ''}
+  const m = modal(`<h3>${esc(MOD[n.modelo] || n.modelo)} ${esc(n.numero || '')}</h3><div>${sit(n)}</div>${n.motivo && n.status !== 'cancelada' ? `<div class="alerta">${esc(n.motivo)}</div><button class="btn pq" id="ne" style="margin-top:10px">${ic('varinha')} Explicar com IA</button><div id="nex"></div>` : ''}${n.revisao ? `<div class="nota" style="margin-top:10px">${esc(n.revisao)}</div>` : ''}
     <div class="dl"><span>Emissão</span><b>${horaBR(n.data_emissao)}</b><span>Emitente</span><b>${esc(n.nome_emitente || '')} ${esc(cnpjBR(n.cnpj_emitente))}</b><span>Destinatário</span><b>${esc(n.nome_destinatario || '')} ${esc(cnpjBR(n.cnpj_destinatario) || 'consumidor')}</b><span>Valor</span><b>${brl(n.valor_total)}</b>
       <span>IBS</span><b>${brl(n.ibs_valor)}</b><span>CBS</span><b>${brl(n.cbs_valor)}</b>${n.is_valor > 0 ? `<span>Imposto Seletivo</span><b>${brl(n.is_valor)}</b>` : ''}<span>Chave</span><b>${esc(n.chave_nfe)}</b>${n.origem === 'cliente' ? '<span>Origem</span><b>enviada pelo cliente</b>' : ''}</div>
     ${n.status === 'suspeita' ? '<label for="rv">O que você conferiu (opcional)</label><input id="rv" maxlength="300" placeholder="ex.: operação isenta, confirmada com o cliente">' : ''}
     <div class="acoes"><button class="btn er fant" id="nx">Excluir</button>${String(n.xml_original).startsWith('<') ? '<button class="btn" id="nb">Baixar XML</button>' : ''}<button class="btn" data-fechar>Fechar</button>${n.status === 'suspeita' ? '<button class="btn pri" id="nr">Está certa</button>' : n.status === 'revisada' ? '<button class="btn" id="na">Voltar para revisar</button>' : ''}</div>`);
   const faz = async (acao, d, ok) => { if (await chama(acao, { id, ...d }, ok)) { m.fechar(); atualiza(); } };
+  if ($('#ne', m)) $('#ne', m).onclick = () => ocupado($('#ne', m), async () => { const j = await api('explicar_nota', { id }, 1); if (!j.ok) return aviso(j.erro, true); $('#nex', m).innerHTML = respostaIA(j.texto); });
   if ($('#nr', m)) $('#nr', m).onclick = () => faz('nota_revisar', { texto: $('#rv', m).value }, 'Nota revisada');
   if ($('#na', m)) $('#na', m).onclick = () => faz('nota_reabrir', {}, 'Voltou para a revisão');
   $('#nx', m).onclick = async () => { if (await confirma('Excluir esta nota do sistema?', 'Excluir')) faz('nota_excluir', {}, 'Nota excluída'); };
@@ -227,6 +228,19 @@ function telaRelatorios() {
   $('#ger').onclick = () => ocupado($('#ger'), async () => { if (await chama('gerar_relatorio', { periodo: PER }, 'Relatórios prontos')) await atualiza(); });
   $$('[data-env]').forEach(b => b.onclick = async () => { if (await chama('gerar_relatorio', { cnpj: b.dataset.env, periodo: PER, enviado: true }, 'Marcado como enviado')) atualiza(); });
   $$('[data-im]').forEach(b => b.onclick = () => imprime(D.escritorio + '\n\n' + D.relatorios[b.dataset.im].resumo)); $$('[data-cp]').forEach(b => b.onclick = () => copiar(D.relatorios[b.dataset.cp].resumo));
+}
+
+// ── assistente ──
+const CONV = [], respostaIA = t => `<div class="nota" style="margin-top:10px;white-space:pre-line">${esc(t)}</div><p class="dica">Resposta de IA: confira antes de usar com o cliente.</p>`;
+function telaAssistente() {
+  topo('assistente', 'Assistente IA', campoMes());
+  const ex = ['O que muda na nota em janeiro de 2027?', 'Quando começa a cobrança de CBS e IBS?', 'O que devo revisar primeiro neste mês?', 'O que muda para o Simples em março de 2027?'];
+  $('#tela').innerHTML = `<div class="card"><h3>Pergunte sobre a reforma ou sobre o seu mês</h3><div class="sub">A IA recebe só totais e motivos de revisão. Nome e CNPJ dos clientes não são enviados.</div>
+    <textarea id="pq" maxlength="500" rows="3" aria-label="Pergunta" placeholder="Escreva a pergunta, sem dados do cliente"></textarea><div class="linha" style="margin-top:12px"><button class="btn pri" id="pv">Perguntar</button>${ex.map(t => `<button class="btn pq" data-px>${t}</button>`).join('')}</div></div><div id="conv"></div>`;
+  const mostra = () => { if ($('#conv')) $('#conv').innerHTML = CONV.map(c => `<div class="card" style="margin-top:14px"><h3>${esc(c.p)}</h3>${respostaIA(c.r)}</div>`).join(''); }; mostra();
+  $('#pv').onclick = () => ocupado($('#pv'), async () => { const p = $('#pq').value.trim(); if (p.length < 5) return aviso('Escreva a pergunta.', true);
+    const j = await api('perguntar', { pergunta: p, periodo: PER }, 1); if (!j.ok) return aviso(j.erro, true); CONV.unshift({ p, r: j.texto }); if ($('#pq')) $('#pq').value = ''; mostra(); });
+  $$('[data-px]').forEach(b => b.onclick = () => { $('#pq').value = b.textContent; $('#pv').click(); });
 }
 
 // ── conta ──

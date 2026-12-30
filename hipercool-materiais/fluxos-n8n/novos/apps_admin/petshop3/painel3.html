@@ -91,7 +91,7 @@ async function telaVivo() {
   if (!EU.estacoes.length) { $('#tela').innerHTML = vazioMontar(); return; }
   $('#tela').innerHTML = `<div class="kpis aparece" id="kp"></div><div class="vivo" style="margin-top:10px"><div><div id="cena"></div>
       <p class="mu pq" style="margin-top:8px">Toque num pet para avançar, voltar ou entregar. Toque num membro da equipe para mudar o status.</p></div>
-    <div style="display:grid;gap:14px;align-content:start"><div class="card"><h3>🐾 Na loja agora</h3><div class="fila" id="fila"></div></div>
+    <div style="display:grid;gap:14px;align-content:start;grid-template-columns:minmax(0,1fr);min-width:0"><div class="card"><h3>🐾 Na loja agora</h3><div class="fila" id="fila"></div></div>
       <div class="card" id="cvan"><h3>🚐 Leva e traz</h3><div id="vans" class="pq" style="display:grid;gap:6px"></div></div>
       <div class="card"><h3>✨ Registrar na tela</h3><div class="linha">${[['limpeza', '🧹 Limpeza'], ['estoque', '📦 Estoque'], ['reuniao', '👥 Reunião']].map(([k, n]) => `<button class="btn pq" onclick="registra('${k}')">${n}</button>`).join('')}</div></div>
       <div class="card"><h3>👥 Equipe agora</h3><div class="fila" id="eqa"></div></div><div class="card"><h3>📣 Últimos eventos</h3><div id="ev" class="pq"></div></div></div></div>`;

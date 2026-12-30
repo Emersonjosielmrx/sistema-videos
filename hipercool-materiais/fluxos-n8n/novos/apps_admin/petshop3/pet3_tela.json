@@ -4,8 +4,8 @@
   {
    "parameters": {
     "content": "## 🐶 PET SHOP AO VIVO v3 3D — 2/3 TELA 3D\nUm **escritório virtual em 3D** que mostra o que está no banco agora:\n- 🐕 cada pet com a **cara da raça**, andando de sala em sala · 👩‍⚕️ pessoas trabalhando no pet que é delas\n- 🤖 agentes de IA na sala deles, mandando mensagem para o tutor · 🚐 van buscando e levando em casa\n- 💕 carinho, 🐶 latido, 🎾 brincadeira, 🧹 limpeza, 📦 estoque, 👥 reunião, ☕ café, 💳 pagamento, 🎉 pronto\n- 🎥 a câmera passeia sozinha na TV; dá para girar, aproximar e tocar num pet para seguir\n\n📺 **TV**: `/webhook/pet3-tv?t=<código da TV>` (sem tutor, preço nem endereço)\n📱 **Tutor**: `/webhook/pet3-tv?a=<código do atendimento>` (câmera segue o pet dele)\nAparelho sem 3D mostra a cena 2D da versão anterior. Pergunta a situação a cada 3 s à API do fluxo 1.",
-    "height": 600,
-    "width": 780,
+    "height": 580,
+    "width": 580,
     "color": 6
    },
    "id": "18a0d6ab-0d7c-55ab-8020-86f7b358a912",
@@ -13,7 +13,7 @@
    "type": "n8n-nodes-base.stickyNote",
    "typeVersion": 1,
    "position": [
-    -1300,
+    -1080,
     -560
    ]
   },
