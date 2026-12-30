@@ -92,3 +92,17 @@
 - O robô nunca dispensa vendedor: quando não serve, ou acabam as 4 mensagens da conversa, ele não responde e avisa "VOCÊ DECIDE" (status `decidir`; trava `DISPENSA`). Bateria ruim não descarta, é motivo de desconto.
 - PS4: meta = 800 + 50 por controle extra + 100 com 1 TB + 10 por jogo em disco (até 10). Anúncio até R$ 1.000 + esses extras entra na negociação calada. Voltar: `.bak_30dez_h`.
 - PENDENTE: o vigia de notebook não avisa quando o texto não diz se tela/teclado funcionam, mesmo com foto boa (caso Dell 1539528759). Duas tentativas de 30/12 não passaram no teste e foram desfeitas.
+
+- Áudio do vendedor ou anexo (30/12): `sem_ouvir` faz o robô não responder, não marcar como lido e avisar a dona uma vez. Voltar: `.bak_30dez_j`.
+
+## Oferta na hora (dona, 30/12/2026, 17h)
+- Achado novo de PS4, iPhone ou notebook dentro do pedido: `olx_chat.oferta` monta mensagem pronta (sem IA) com R$ 100 a menos; o laço do chat olha a fila a cada 20 s (`tem_novo`) e chama antes das outras conversas. Confere se o anúncio ainda está no ar. Defeito grave (`GRAVE`) só avisa.
+- Cota de `chat_max_dia` por prioridade em `_cota`. `resumo_hora.py` = novidades para o chat do Claude (chamado por `E:\claude-central\olx-hora.ps1` no notebook). Voltar: `.bak_30dez_k`.
+
+
+## Login, pedido de entrega e oferta de 1000 (dona, 30/12/2026, noite)
+- Deslogou da OLX: o chat espera (`estado/chat_sem_login.json`), avisa uma vez e volta sozinho. Tarefa `OlxLoginVisivel` abre a tela de login no pc1. Voltar: `.bak_30dez_l`.
+- `pedir_entrega.py`: anúncio barato SEM entrega e com o botão "Solicitar" (stickyCTA `optin`): aperta o botão e põe a oferta na fila do chat. Até 20 pedidos por dia, 4 por volta, 45 s entre eles; recusa = pausa 12 h. Confere a cada 25 min, por 5 dias, se ativou; quem ativa volta para a vigia normal com frete real. Estado: `estado/pedidos_entrega.json`.
+- O botão pede "pagamento online e Garantia da OLX"; não está provado que ativar isso sempre liga o envio. Anúncio que já tem pagamento online mas não tem envio não mostra o botão.
+- PS4 acima de 1000 até 1200 com 1 TB, ou 3+ controles, ou 2+ controles e 2+ jogos: oferta fixa de 1000 (`oferta_fixa` na busca 1, `vale_mil`). Slim e Pro vão na frente.
+- Voltar tudo: `.bak_30dez_m` e apagar `pedir_entrega.py`.

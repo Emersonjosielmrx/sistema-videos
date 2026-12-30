@@ -146,7 +146,8 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ]
+  ],
+  "viral_desde": "2026-12-30T17:33:23"
  },
  "filmes": {
   "degrau": 5,
@@ -179,7 +180,7 @@
     "motivo": "encheu o teto, sem bloqueio"
    }
   ],
-  "viral_desde": "2026-12-30T15:41:47"
+  "viral_desde": "2026-12-30T18:23:22"
  },
  "bicho_noturno": {
   "degrau": 4,
@@ -352,7 +353,8 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ]
+  ],
+  "viral_desde": "2026-12-30T18:26:53"
  },
  "fio_da_meada": {
   "degrau": 5,
@@ -521,7 +523,8 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ]
+  ],
+  "viral_desde": "2026-12-30T17:38:32"
  },
  "manhwa_hindi": {
   "degrau": 1,

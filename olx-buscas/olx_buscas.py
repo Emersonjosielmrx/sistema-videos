@@ -432,6 +432,14 @@ def teto(b, v):
     return min(int(b["max"]), n["base"] + valor_extras(b, v))
 
 
+def vale_mil(b, v, p):
+    """Dona 30/12: PS4 acima de 1000 até 1200 com 1 TB, ou com vários controles e jogos, recebe oferta fixa de 1000."""
+    f = b.get("oferta_fixa")
+    num = lambda k: v[k] if isinstance(v.get(k), (int, float)) else 0
+    return bool(f and f["de"] < (p or 0) <= f["ate"] and (num("hd_gb") >= 900 or num("controles") >= 3
+                                                          or num("controles") >= 2 and num("jogos_fisicos") >= 2))
+
+
 def valor_extras(b, v):
     n = b.get("bonus") or {}
     num = lambda k: v[k] if isinstance(v.get(k), (int, float)) else 0
@@ -556,7 +564,7 @@ def rodar_busca(b, vistos, avisar=True, mostrar=False):
                       f"prod={v.get('e_o_produto')} req={v.get('atende_requisitos')}  {a.get('subject')}\n"
                       f"         {v.get('resumo')} | {v.get('itens')} | {v.get('alerta')} | {v.get('motivo')}",
                       flush=True)
-            if avisar and ok_sem_frete and not ok and b.get("negociar_abaixo") and pr_item <= b["negociar_abaixo"] + valor_extras(b, v):
+            if avisar and ok_sem_frete and not ok and b.get("negociar_abaixo") and (pr_item <= b["negociar_abaixo"] + valor_extras(b, v) or vale_mil(b, v, pr_item)):
                 try:  # acima da meta: o robô pede desconto calado (dona 30/12)
                     import olx_chat
                     olx_chat.negociar(b, a, v)
@@ -913,11 +921,25 @@ def principal():
             except Exception as e:
                 log(f"chat: {e}")
             try:
+                import pedir_entrega
+                pedir_entrega.clicar()
+            except Exception as e:
+                log(f"pedir entrega: {e}")
+            try:
                 import ml_buscas
                 ml_buscas.ciclo()
             except Exception as e:
                 log(f"ml: {e}")
-            time.sleep(int(cfg().get("chat_ciclo_min", 10)) * 60)
+            fim = time.time() + int(cfg().get("chat_ciclo_min", 10)) * 60
+            while time.time() < fim:
+                time.sleep(20)
+                try:
+                    if olx_chat.tem_novo():
+                        olx_chat.ciclo(urgente=True)
+                        time.sleep(40)
+                except Exception as e:
+                    log(f"chat urgente: {e}")
+                    time.sleep(60)
     threading.Thread(target=laco_chat, daemon=True).start()
 
     def laco_revenda():
@@ -928,6 +950,12 @@ def principal():
                 vigia_revenda.ciclo()
             except Exception as e:
                 log(f"revenda: {e}")
+            try:
+                import pedir_entrega
+                pedir_entrega.conferir()
+                pedir_entrega.procurar()
+            except Exception as e:
+                log(f"pedir entrega: {str(e)[:120]}")
             time.sleep(int(cfg().get("revenda_intervalo_min", 10)) * 60)
     threading.Thread(target=laco_revenda, daemon=True).start()
     erros_seguidos = 0

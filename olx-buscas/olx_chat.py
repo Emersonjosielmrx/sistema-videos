@@ -7,7 +7,7 @@ A dona autorizou (04/11/2026) o robô a mandar mensagens sozinho, sem confirmaç
   - nunca fecha compra, nunca passa telefone/Pix/dados, nunca negocia fora da OLX; no máximo N mensagens por conversa;
   - toda resposta do vendedor vai pro Telegram com resumo e o link.
 """
-import json, re, socket, subprocess, time, html, urllib.parse, ctypes
+import json, random, re, socket, subprocess, time, html, urllib.parse, ctypes
 from contextlib import contextmanager
 from datetime import datetime, date
 from pathlib import Path
@@ -24,7 +24,7 @@ PAUSA = o.BASE / "estado" / "chat_pausa.json"  # OLX recusou envio: não abre co
 JS_BOLHAS = r"""() => Array.from(document.querySelectorAll("div[class*='group/bubble']")).map(e => {
   let a = e; for (let i = 0; i < 3 && a; i++) a = a.parentElement;
   const cl = (a && a.className || '').toString();
-  return [cl.includes('items-end') ? 'eu' : 'vendedor', (e.innerText || '').trim()];
+  return [cl.includes('items-end') ? 'eu' : 'vendedor', ((e.querySelector('#wrapper') || e).textContent || '').trim()];
 })"""
 
 
@@ -107,7 +107,17 @@ def _abrir_conversa(pg, list_id):
 
 
 def ler_bolhas(pg):
-    return list(reversed(pg.evaluate(JS_BOLHAS)))  # DOM vem do mais novo pro mais velho
+    b = list(reversed(pg.evaluate(JS_BOLHAS)))  # DOM vem do mais novo pro mais velho
+    return [[l, "[ÁUDIO]" if AUDIO.match(x) else x or "[ANEXO]"] for l, x in b]
+
+
+AUDIO = re.compile(r"^\d{1,2}:\d{2}\s*(\d([.,]\d+)?\s*x)?$")  # o player mostra só "00:54 1x"
+
+
+def sem_ouvir(bolhas):
+    """True se o vendedor mandou áudio ou anexo depois da nossa última mensagem."""
+    ult = max([i for i, (l, _) in enumerate(bolhas) if l == "eu"], default=-1)
+    return any(l == "vendedor" and x in ("[ÁUDIO]", "[ANEXO]") for l, x in bolhas[ult + 1:])
 
 
 def ela_escreveu(bolhas, minhas):
@@ -122,6 +132,8 @@ def enviar(pg, list_id, texto, so_se_vazia=False):
     antes = ler_bolhas(pg)
     if so_se_vazia and antes:
         return None, antes  # já existe conversa (a dona falou com ele) -> não mexe
+    if sem_ouvir(antes):
+        raise RuntimeError("chegou áudio ou anexo do vendedor")
     campo.click()
     campo.fill(texto)
     pg.wait_for_timeout(500)
@@ -209,12 +221,55 @@ DISPENSA = re.compile(r"procurar outro|n[aã]o (vou querer|quero mais|tenho (mai
 FECHA = re.compile(r"\b(fechad[oa]|fechamos|fecho|combinado|vou (comprar|levar|ficar com)|pode (enviar|postar))\b", re.I)
 
 
+ABRE = {1: ["Faz por {p} ? Tudo funcionando ? Qual a versao do firmware ? Ja foi aberto ?", "Consegue fazer por {p} ? Qual a versao do firmware dele ? Ja foi aberto ? Ta tudo funcionando ?"],
+        2: ["Faz por {p} ? Teclado, touchpad e tela funcionam ? Qual o processador ?", "Consegue fazer por {p} ? Qual o processador ? Todas as teclas e o pad funcionam ?"],
+        3: ["Faz por {p} ? Ta sem conta apple ? Face id e tela funcionam ? Ja foi aberto ?", "Consegue fazer por {p} ? Ja foi aberto ? Ta livre de conta apple e o face id funciona ?"]}
+
+
+def oferta(b, a):
+    """Dona 30/12: chamar na hora com oferta de R$ 100 a menos. Texto pronto, não depende de IA."""
+    p = o.preco(a)
+    if not p or p < 200 or b["id"] not in ABRE:
+        return {}
+    return {"novo": True, "oferta": p - 100, "teto": p, "texto": random.choice(ABRE[b["id"]]).format(p=p - 100)}
+
+
+def _novo(i):
+    return bool(i.get("novo")) and time.time() - i["quando"] < 7200
+
+
+def _cota(i, limite):
+    """Mensagens do dia: tudo para achado novo já na meta; PS4 novo acima da meta deixa 5; anúncio antigo deixa 10."""
+    return limite - 10 if not _novo(i) else limite if i.get("falta", 0) <= 0 else limite - 5
+
+
+def tem_novo():
+    c = o.cfg()
+    if not c.get("chat_ligado", True) or time.time() < o.ler(PAUSA, {}).get("ate", 0):
+        return False
+    if o.ler(SEM_LOGIN, {}).get("desde") and sem_login():
+        return False
+    n, lim = _enviadas_hoje(o.ler(CONVERSAS, {})), int(c.get("chat_max_dia", 20))
+    return any(_novo(i) and n < _cota(i, lim) for i in o.ler(FILA, []))
+
+
+SLIM = re.compile(r"\bsl[ia][mn]\b|\bpro\b", re.I)  # ela prefere Slim ou Pro
+
+
+def oferta_fixa(b, a, v):
+    s = {"slim": bool(SLIM.search(f"{a.get('subject')} {v.get('itens')} {v.get('resumo')}"))}
+    if not o.vale_mil(b, v, o.preco(a)):
+        return s
+    p = b["oferta_fixa"]["valor"]
+    return {**s, "mil": True, "novo": True, "oferta": p, "teto": p, "texto": random.choice(ABRE[b["id"]]).format(p=p)}
+
+
 def negociar(b, a, v):
     """Anúncio bom mas acima da meta (dona 30/12): pergunta e pede desconto calado; só avisa se chegar na meta."""
     f = v["frete"] if isinstance(v.get("frete"), (int, float)) else o.cfg().get("frete_estimado", 50)
     meta = o.teto(b, v)
     enfileirar(b, a, v, {"quieto": True, "frete": f, "meta": meta, "teto": int(meta - f), "falta": round(v["total"] - meta),
-                         "controles": v.get("controles"), "hd_gb": v.get("hd_gb"), "jogos_fisicos": v.get("jogos_fisicos")})
+                         "controles": v.get("controles"), "hd_gb": v.get("hd_gb"), "jogos_fisicos": v.get("jogos_fisicos"), **oferta_fixa(b, a, v)})
 
 
 def _salva_fila(fila, lidos):
@@ -235,7 +290,7 @@ def enfileirar(b, a, v, extra=None):
             return
         fila.append({"listId": lid, "busca": b["id"], "titulo": a.get("subject"), "preco": a.get("priceValue"),
                      "url": a.get("url"), "resumo": v.get("resumo"), "itens": v.get("itens"),
-                     "duvidas": v.get("duvidas"), "fotos": v.get("fotos_info"), "quando": time.time(), **(extra or {})})
+                     "duvidas": v.get("duvidas"), "fotos": v.get("fotos_info"), "quando": time.time(), **oferta(b, a), **(extra or {})})
         o.gravar(FILA, fila)
 
 
@@ -244,14 +299,62 @@ def _enviadas_hoje(conv):
     return sum(1 for c in conv.values() for m in c.get("minhas", []) if m.get("dia") == hoje)
 
 
-def ciclo():
+SEM_LOGIN = o.BASE / "estado" / "chat_sem_login.json"
+
+
+def _abas():
+    try:
+        return [x.get("url", "") for x in o.cr.get(f"http://127.0.0.1:{PORTA}/json", timeout=5).json() if x.get("type") == "page"]
+    except Exception:
+        return []
+
+
+def sem_login():
+    """True enquanto a OLX está deslogada. Não abre aba enquanto a tela de login está na frente da dona; testa de novo a cada 30 min."""
+    x = o.ler(SEM_LOGIN, {})
+    if not x.get("desde"):
+        return False
+    abas = _abas()
+    if any("conta.olx.com.br" in u for u in abas):
+        return True
+    if not any("olx.com.br" in u for u in abas) and time.time() - x.get("teste", 0) < 1800:
+        return True
+    try:
+        with navegador() as pg:
+            pg.goto("https://chat.olx.com.br/", wait_until="domcontentloaded")
+            pg.wait_for_timeout(8000)
+            fora = "chat.olx.com.br" not in pg.url
+    except Exception as e:
+        o.log(f"teste de login: {str(e)[:80]}")
+        fora = True
+    if fora:
+        o.gravar(SEM_LOGIN, {**x, "teste": time.time()})
+        return True
+    o.gravar(SEM_LOGIN, {})
+    with o.trava_arq:  # os achados que esperavam o login voltam para a frente
+        o.gravar(FILA, [{**i, "quando": time.time()} if i.get("novo") else i for i in o.ler(FILA, [])])
+    o.log("chat: login da OLX voltou")
+    return False
+
+
+def _deslogou():
+    if not o.ler(SEM_LOGIN, {}).get("desde"):
+        o.gravar(SEM_LOGIN, {"desde": time.time(), "teste": time.time()})
+        o.mandar("⚠️ A OLX deslogou o Chrome do robô no pc1. Entre de novo na conta; os avisos continuam, só as mensagens param.")
+
+
+def ciclo(urgente=False):
     c = o.cfg()
     if not c.get("chat_ligado", True):
         return
     conv = o.ler(CONVERSAS, {})
     fila = o.ler(FILA, [])
     ativas = [k for k, x in conv.items() if x.get("status") in ("aguardando", "negociando", "decidir")]
+    if urgente:  # achado novo: chama o vendedor antes de ler as outras conversas
+        ativas = []
     if not fila and not ativas:
+        return
+    if sem_login():
         return
     limite = int(c.get("chat_max_dia", 20))
     intervalo = int(c.get("chat_intervalo_s", 180))
@@ -266,11 +369,25 @@ def ciclo():
                 bolhas = ler_bolhas(pg)
             except Exception as e:
                 o.log(f"chat ler {lid}: {e}")
+                if "deslogado" in str(e):
+                    _deslogou()
+                    o.gravar(CONVERSAS, conv)
+                    return
                 continue
             if ela_escreveu(bolhas, x.get("minhas", [])):
                 x["status"] = "da dona"  # ela assumiu: o robô não escreve mais aqui
                 continue
             n_vend = sum(1 for l, _ in bolhas if l == "vendedor")
+            if n_vend > x.get("lidas_vendedor", 0) and sem_ouvir(bolhas):
+                # dona 30/12: não ouve = não responde e não dá como respondido; ela escuta e continua
+                if x.get("audio_avisado") != n_vend and o.mandar(
+                        f"🎤 <b>{html.escape(x['titulo'] or '')}</b> — {html.escape(x['preco'] or '')}\nO vendedor mandou áudio ou anexo e eu não "
+                        "consigo ouvir ou ver. Não respondi nada; escute e continue por lá.\n" + html.escape("\n".join(m for l, m in bolhas[-4:] if l == "vendedor")[:400])
+                        + f'\n<a href="https://chat.olx.com.br/?list-id={lid}">Abrir conversa</a> · <a href="{x["url"]}">anúncio</a>'):
+                    x["audio_avisado"] = n_vend
+                    o.log(f"chat {lid}: áudio ou anexo do vendedor, avisei e não respondi")
+                    o.gravar(CONVERSAS, conv)
+                continue
             if n_vend <= x.get("lidas_vendedor", 0):
                 if time.time() - x.get("inicio", time.time()) > 3 * 86400:
                     x["status"] = "sem resposta"
@@ -312,7 +429,7 @@ def ciclo():
                     if num(k):
                         x[k] = d[k]
                 x["meta"] = o.teto(buscas.get(x["busca"], {"max": x["meta"]}), x)
-                x["teto"] = int(x["meta"] - x["frete"])
+                x["teto"] = max(int(x["meta"] - x["frete"]), x.get("oferta") or 0)  # aceitou a nossa oferta = avisa
                 chegou = num("preco_final") and 0 < d["preco_final"] <= x["teto"] and d.get("veredito") != "descartar"
                 if chegou:
                     resp, d["veredito"] = "", "comprar"
@@ -348,14 +465,20 @@ def ciclo():
             o.gravar(CONVERSAS, conv)
         # 2) primeiras mensagens da fila
         lidos, novas = {i["listId"] for i in fila}, 0
-        fila = sorted((i for i in fila if time.time() - i["quando"] < 3 * 86400), key=lambda i: i.get("falta", 0))
+        fila = sorted((i for i in fila if time.time() - i["quando"] < 3 * 86400), key=lambda i: (not _novo(i), i.get("falta", 0) > 0, not i.get("slim"), not i.get("mil"), i.get("falta", 0)))
         # até 4 conversas novas por volta e 5 mensagens do dia guardadas para responder vendedor
-        while fila and novas < 4 and _enviadas_hoje(conv) < limite - 5 and time.time() > o.ler(PAUSA, {}).get("ate", 0):
+        while fila and novas < 4 and _enviadas_hoje(conv) < _cota(fila[0], limite) and time.time() > o.ler(PAUSA, {}).get("ate", 0):
             item = fila.pop(0)
             lid = item["listId"]
             b = buscas.get(item["busca"])
             if not b or lid in conv:
                 continue
+            try:
+                o.detalhe(item["url"])
+            except Exception as e:
+                if re.search("410|404", str(e)):
+                    o.log(f"chat: {lid} saiu do ar, não chamei")
+                    continue
             texto = _limpa(item.get("texto") or _txt_ia(PRIMEIRA.format(como=COMO_PERGUNTAR, titulo=item["titulo"], preco=item["preco"], resumo=item["resumo"],
                                                    itens=item["itens"], duvidas=item["duvidas"] or "nenhuma",
                                                    fotos=item.get("fotos") or "não analisadas",
@@ -371,7 +494,7 @@ def ciclo():
             except Exception as e:
                 o.log(f"chat enviar {lid}: {e}")
                 if "deslogado" in str(e):
-                    o.mandar("⚠️ A OLX deslogou o Chrome do robô. Preciso que você entre de novo na conta.")
+                    _deslogou()
                     fila.insert(0, item)
                     break
                 if "envio recusado" in str(e):

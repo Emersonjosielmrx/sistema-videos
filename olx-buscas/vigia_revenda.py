@@ -58,6 +58,11 @@ def confere_note(v):
     return True
 
 
+GRAVE = re.compile(r'(bot[ãa]o|conector|placa|[áa]udio|som|microfone|c[âa]mera|touch)[^,;.]*(n[ãa]o|ruim|problema|defeito|consertad|zuad|queimad)|(problema|defeito) n[oa] (bot|conector|placa|som)', re.I)
+REGRAS = {'note': ['tela, teclado e touchpad têm que funcionar; bateria viciada é aceitável', 'pedir desconto; nunca passar do preço anunciado'],
+          'iphone': ['só serve sem conta Apple/iCloud, com tela, toque e Face ID funcionando; traseira quebrada e bateria ruim são aceitáveis', 'pedir desconto; nunca passar do preço anunciado']}
+
+
 def cats(perfil, v):
     if perfil == 'iphone':
         return [v['modelo']]
@@ -192,10 +197,18 @@ def avisa(perfil, x, v, b, lim):
     cab = f"🔔 <b>{html.escape(b['nome'])}</b>\nIgual ou mais barato que os que você chamou: " + ', '.join(f'{html.escape(c)} (até R$ {r.R(teto(b, lim, c))})' for c in ok)
     if x.get('antes'):
         cab += f"\n⬇️ baixou de R$ {r.R(x['antes'])}"
+    if x.get('pediu'):
+        cab += '\n✅ o vendedor ativou a entrega que eu pedi'
     corpo = re.sub(r'^<b>1\. ', '<b>', r.linha(perfil, v, 1))
     mid = o.mandar(cab + f"\n{html.escape(x['subject'])}\n" + corpo, (v.get('fotos') or [None])[0])
     if mid:
         v['avisou'] = True
+        if b.get('chat', True) and not GRAVE.search(str(v.get('defeitos') or '')):
+            try:  # dona 30/12: chamar na hora com oferta de R$ 100 a menos
+                import olx_chat
+                olx_chat.enfileirar(b, {'listId': x['id'], 'subject': x['subject'], 'priceValue': f"R$ {x['p']}", 'url': x['url']}, v, {'regras': REGRAS[perfil]})
+            except Exception as e:
+                o.log(f'enfileirar chat falhou: {e}')
         o.registrar_aviso(mid, b, {'listId': x['id'], 'subject': x['subject'], 'priceValue': x['priceValue'], 'url': x['url']},
                           {'resumo': v.get('resumo'), 'alerta': v.get('defeitos')})
     return bool(mid)

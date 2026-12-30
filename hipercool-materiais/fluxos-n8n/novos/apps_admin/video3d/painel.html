@@ -267,19 +267,32 @@ function pedeAudio() {
     pedeAudio(); if (!faltaAudio()) previa();
   };
 }
+// texto corrigido → palavras com tempo: mesma quantidade mantém os tempos; senão divide a frase pelo tamanho das palavras
+function refaz(f, txt) {
+  const ws = txt.trim().split(/\s+/).filter(Boolean); if (!ws.length || ws.join(' ') === f.t) return false;
+  if (ws.length === f.p.length) f.p = f.p.map((p, i) => [ws[i], p[1], p[2]]);
+  else { const tot = ws.reduce((s, w) => s + w.length + 1, 0); let t = f.i; f.p = ws.map(w => { const d = (f.f - f.i) * (w.length + 1) / tot, r = [w, +t.toFixed(2), +(t + d).toFixed(2)]; t += d; return r; }); }
+  f.t = ws.join(' '); return true;
+}
+function corrige(x) {
+  const fs = P.frases.slice(x.de, x.ate + 1);
+  modal(`<h3>Corrigir a legenda</h3><p class="mu pq" style="margin:6px 0 10px">Muda só o texto escrito. O áudio continua igual.</p>${fs.map(f => `<textarea data-f maxlength="400" style="min-height:60px;margin-bottom:8px">${esc(f.t)}</textarea>`).join('')}<div class="acoes"><button class="btn" data-fechar>Cancelar</button><button class="btn pri" id="c-ok">Salvar</button></div>`,
+    m => { $('#c-ok', m).onclick = () => { const mexeu = $$('[data-f]', m).map((e, i) => refaz(fs[i], e.value)).some(Boolean); m.fechar(); if (mexeu) { CORTES = {}; desenhaPartes(); mudou(); } }; });
+}
 function desenhaPartes() {
   const n = P.partes.length;
   $('#partes').innerHTML = P.partes.map((x, i) => { const c = x.cena;
     return `<div class="card parte ${x.tipo}" data-i="${i}"><div class="cab"><span class="selo ${x.tipo === 'ia' ? 'pri' : 'info'}">${i + 1} · ${x.tipo === 'ia' ? 'Narração' : 'Áudio real'}</span><span class="esp"></span>
      <button class="btn fant ic" data-ouvir title="Ver esta parte">▶</button><button class="btn fant ic" data-m="-1" title="Subir"${i ? '' : ' disabled'}>↑</button><button class="btn fant ic" data-m="1" title="Descer"${i < n - 1 ? '' : ' disabled'}>↓</button><button class="btn fant ic er" data-x title="Tirar">${ic('lixo')}</button></div>
      ${x.tipo === 'ia' ? `<textarea data-texto maxlength="300" style="min-height:60px" placeholder="O que a narração fala">${esc(x.texto)}</textarea>`
-      : `<p class="trecho">“${esc(P.frases.slice(x.de, x.ate + 1).map(f => f.t).join(' '))}”</p><div class="cena"><div><label>Começa em</label><select data-de>${P.frases.map((f, k) => `<option value="${k}"${k === x.de ? ' selected' : ''}>${k + 1}. ${esc(f.t.slice(0, 60))}</option>`).join('')}</select></div><div><label>Termina em</label><select data-ate>${P.frases.map((f, k) => k >= x.de && f.a === P.frases[x.de].a ? `<option value="${k}"${k === x.ate ? ' selected' : ''}>${k + 1}. ${esc(f.t.slice(-60))}</option>` : '').join('')}</select></div></div>`}
+      : `<p class="trecho">“${esc(P.frases.slice(x.de, x.ate + 1).map(f => f.t).join(' '))}” <button class="btn pq" data-corrige>Corrigir a legenda</button></p><div class="cena"><div><label>Começa em</label><select data-de>${P.frases.map((f, k) => `<option value="${k}"${k === x.de ? ' selected' : ''}>${k + 1}. ${esc(f.t.slice(0, 60))}</option>`).join('')}</select></div><div><label>Termina em</label><select data-ate>${P.frases.map((f, k) => k >= x.de && f.a === P.frases[x.de].a ? `<option value="${k}"${k === x.ate ? ' selected' : ''}>${k + 1}. ${esc(f.t.slice(-60))}</option>` : '').join('')}</select></div></div>`}
      <div class="cena"><div><label>Lugar</label><select data-c="lugar">${ops(M.LUGARES, c.lugar)}</select></div><div><label>Objeto</label><select data-c="objeto">${ops(M.OBJETOS, c.objeto, prim)}</select></div><div><label>Emoção</label><select data-c="emocao">${ops(M.EMOCOES, c.emocao, prim)}</select></div>
      <div><label>Ícone</label><select data-c="icone">${ops(M.ICONES, c.icone)}</select></div><div><label>Pessoas</label><select data-c="segundo"><option value="">Uma</option><option value="1"${c.segundo ? ' selected' : ''}>Duas</option></select></div><div><label>Texto na tela</label><input data-c="placa" maxlength="90" value="${esc(c.placa)}"></div></div></div>`; }).join('');
   $$('.parte').forEach(d => { const i = +d.dataset.i, x = P.partes[i];
     $$('[data-c]', d).forEach(e => e.oninput = () => { x.cena[e.dataset.c] = e.dataset.c === 'segundo' ? !!e.value : e.value; mudou(); });
     const t = $('[data-texto]', d); if (t) t.oninput = () => { x.texto = t.value; mudou(); };
     const de = $('[data-de]', d); if (de) { de.onchange = () => { x.de = +de.value; if (x.ate < x.de || P.frases[x.ate].a !== P.frases[x.de].a) x.ate = x.de; desenhaPartes(); mudou(); }; $('[data-ate]', d).onchange = e => { x.ate = +e.target.value; desenhaPartes(); mudou(); }; }
+    const co = $('[data-corrige]', d); if (co) co.onclick = () => corrige(x);
     $$('[data-m]', d).forEach(b => b.onclick = () => { const k = i + +b.dataset.m; [P.partes[i], P.partes[k]] = [P.partes[k], P.partes[i]]; desenhaPartes(); mudou(); });
     $('[data-x]', d).onclick = () => { P.partes.splice(i, 1); desenhaPartes(); mudou(); };
     $('[data-ouvir]', d).onclick = async () => { if (OCUPADO) return; if (SUJO || !MONTADO) await previa(); if (!MONTADO || SUJO) return; const k = P.partes.slice(0, i).filter(y => y.tipo === 'real' || y.texto.trim()).length, q = MONTADO.partes[k]; if (q) { para(); mostra(Math.max(0, q.ini - .05)); toca(); } };

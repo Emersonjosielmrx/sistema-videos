@@ -133,7 +133,7 @@ def le(perfil, x):
         det = o.detalhe(x['url'], CEP)
     except Exception as e:
         return {'erro': str(e)[:60]}
-    if not det['entrega']:
+    if not det['entrega'] and not x.get('sem_entrega_ok'):
         return {'sem_entrega': True}
     filtro = '; '.join(f'{k}: {v}' for k, v in det['props'].items() if v)
     p = ('Analise este anúncio USADO da OLX para quem compra barato e revende. O texto do vendedor vale mais que o filtro. Não invente nada.\n'

@@ -1,30 +1,31 @@
-# Vigilância 24 h — 2026-12-30T15:50:59
+# Vigilância 24 h — 2026-12-30T19:50:51
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (20)
+## Alarmes desta volta (21)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa GloboSolar_Reel terminou com erro 267014
 - facebook: mesmo erro 16x em 6 h
 - facebook: mesmo erro 9x em 6 h
 - facebook: mesmo erro 7x em 6 h
-- Carrossel Advance Solar: sem sucesso há 630 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 545 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 628 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 503 h (limite 30 h)
+- Carrossel Advance Solar: sem sucesso há 634 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 549 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 632 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 507 h (limite 30 h)
+- TikTok: sem sucesso há 11 h (limite 8 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - celulares: 5 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 30 06:10)
 - [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 30 06:20)
-- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 30 13:20)
-- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 379 h (limite 30 h)
+- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 30 17:20)
+- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 383 h (limite 30 h)
 - [ronda] asusx: [asusx] !! FORA
 - [ronda] hp: !! servicos falhos: systemd-coredump@4-1306338-0.service systemd-coredump@6-1681366-0.service systemd-coredump@8-1885124-0.service
 - [ronda] sti: !! DISCO ACIMA DE 85% (85%)
 - [ronda] x200ma: [x200ma] !! FORA
 
-## Casos abertos (148)
+## Casos abertos (149)
 - [revisar] Facebook Invento React: mesmo erro 3x em 6 h (kr/claude-sonnet-4.5)
 - [revisar] [ronda] TAREFAS COM ERRO: ParceiroKaijinre-Postagem (0x1, 06 01:15) (kr/claude-sonnet-4.5)
 - [revisar] [ronda] TAREFAS COM ERRO: PrioridadeVSCode (0x41306, 06 10:12) (kr/claude-sonnet-4.5)
@@ -173,6 +174,7 @@
 - [consertar] [ronda] sti: !! DISCO ACIMA DE 85% (85%) (-)
 - [consertar] Gemini sem navegador (imagem/vídeo): sem sucesso há 6 h (limite 6 h) (-)
 - [consertar] [ronda] TAREFAS COM ERRO: PlantaoTelegram (0x1, 30 12:19) (-)
+- [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): OlxLoginVisivel (-)
 
 ## Últimos fechados
 - [dona] facebook: mesmo erro 6x em 6 h — gemini/gemini-4-hydrogen / -
@@ -180,7 +182,6 @@
 - [dona] [ronda] PRODUCAO DE VIDEO: !! anuncios sem nenhum mp4 — gemini/gemini-4-hydrogen / -
 - [dona] solares: 2 posts até 12:30, normal ~5 — gemini/gemini-4-hydrogen / -
 - [dona] Facebook Fio da Meada: 0 Reels hoje — gemini/gemini-4-hydrogen / -
-- [dona] TikTok: sem sucesso há 8 h (limite 8 h) — gemini-4-argon / -
 - [dona] Facebook Inovare Manhwa Thai: 0 Reels hoje — gemini-4-argon / -
 - [dona] Carrossel Advance Solar: sem sucesso há 30 h (limite 30 h) — gemini-4-argon / -
 - [dona] Reel Advance Solar: sem sucesso há 30 h (limite 30 h) — gemini-4-argon / -
@@ -190,6 +191,7 @@
 - [dona] Facebook Mundo Que Não Existe: 0 Reels hoje — gemini/gemini-4-hydrogen / -
 - [dona] tiktok: mesmo erro 32x em 6 h — gemini/gemini-4-hydrogen / -
 - [dona] [ronda] sti: !! DISCO ACIMA DE 85% (85%) — gemini/gemini-4-hydrogen / -
+- [dona] TikTok: sem sucesso há 8 h (limite 8 h) — gemini-4-argon / -
 
 ## Placar dos consertadores
 - **gemini-4-argon**: 195 casos, nota 2% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/28 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/3 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/6 (voltou 0), sem-sucesso-longos: 0/3 (voltou 0), sem-sucesso-msenergy: 0/5 (voltou 0), postagem-celulares: 0/17 (voltou 0), ronda-tarefa: 0/61 (voltou 0), ronda-producao-de-video: 0/8 (voltou 0), sem-sucesso-cortes: 0/3 (voltou 0), ronda-asusx: 0/7 (voltou 0), ronda-maquinas: 0/2 (voltou 0), ronda-sti: 0/3 (voltou 0), ronda-estado: 0/1 (voltou 0), postagem-facebook: 0/23 (voltou 0), sem-sucesso-claude-code-video: 0/2 (voltou 0), saude-solar: 0/9 (voltou 0), sem-sucesso-postador: 0/1 (voltou 0), vigilancia: 0/2 (voltou 0)

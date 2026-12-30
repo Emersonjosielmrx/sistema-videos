@@ -15,7 +15,7 @@
   },
   "so_funcionando": false,
   "cep": "68630720",
-  "chat": false,
+  "chat": true,
   "ml": true,
   "ml_termo": "console ps4",
   "ml_consoles": true,
@@ -32,13 +32,18 @@
    "se o anúncio não diz se funciona, marcar estado incerto, aprovar e pôr no alerta: 'perguntar se funciona perfeitamente'",
    "jogo em disco conta como extra pequeno; jogo digital ou em conta não conta"
   ],
-  "ultima": "30/12 15:59",
+  "ultima": "30/12 19:54",
   "erro": null,
   "codigo": {
    "tem": "ps ?4|play ?station ?4|play ?4",
    "lixo": "^\\s*(\\d+ )?(controles?|manetes?|jogos?|cabo|fonte|hd\\b|leitor|placa|carca[çc]a|cooler|volante|headset|fone|suporte|base|case|capa|dualshock|carregador|skin|adesivo|caixa)|jogos? (de |para |do )?(ps|play)|m[íi]dia f[íi]sica|\\bps ?[1235]\\b|play ?station ?[1235]\\b|xbox|lacrado|sucata|defeito|n[ãa]o liga|troco\\b|procuro|compro\\b|aluguel|conserto"
   },
-  "negociar_abaixo": 1000
+  "negociar_abaixo": 1000,
+  "oferta_fixa": {
+   "de": 1000,
+   "ate": 1200,
+   "valor": 1000
+  }
  },
  {
   "id": 2,

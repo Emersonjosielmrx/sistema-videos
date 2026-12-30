@@ -2574,9 +2574,10 @@
    "source_url": "https://www.youtube.com/watch?v=p5tHbKxhnGM"
   },
   "publicar": false,
-  "estado": "pendente",
-  "tentativas": 1,
-  "em": "2026-12-30T14:56"
+  "estado": "segurado",
+  "tentativas": 2,
+  "em": "2026-12-30T14:56",
+  "motivo": "30/12: capa de biquini com personagens que podem ser menores; esperando o dono"
  },
  {
   "canal": "novo_animenoturno",
@@ -2597,8 +2598,56 @@
    "source_url": "https://www.youtube.com/watch?v=IlTF7q78VNs"
   },
   "publicar": false,
-  "estado": "pendente",
+  "estado": "segurado",
   "tentativas": 0,
-  "em": "2026-12-30T15:36"
+  "em": "2026-12-30T15:36",
+  "motivo": "30/12: capa de biquini com personagens que podem ser menores; esperando o dono"
+ },
+ {
+  "canal": "novo_animenoturno",
+  "vid": "3-2X9S4SsUQ",
+  "pasta": "D:\\hipercool-materiais\\animes recap\\videos laterais\\sem-obra-59cb1a_cap1_20261230",
+  "params": {
+   "anime": "sem-obra-59cb1a",
+   "cap": 1,
+   "texto": "PODERES ABSURDOS",
+   "cena": "20 TRANSFORMAÇÕES MAIS INSANAS DOS ANIMES: qual delas é a mais poderosa?",
+   "protagonista": "A collage of various anime characters in their peak transformed states, showing glowing eyes, aura effects, unique hair colors like white and gold, and battle-damaged outfits, high quality, vibrant colors.",
+   "generos": [
+    "acao",
+    "fantasia",
+    "poder",
+    "aventura"
+   ],
+   "formato": "16:9",
+   "source_url": "https://www.youtube.com/watch?v=JNrNDrDSTUc"
+  },
+  "publicar": false,
+  "estado": "segurado",
+  "tentativas": 0,
+  "em": "2026-12-30T17:19"
+ },
+ {
+  "canal": "novo_animenoturno",
+  "vid": "1-JmJhFl_6c",
+  "pasta": "D:\\hipercool-materiais\\animes recap\\videos laterais\\sem-obra-0e7bf0_cap1_20261230",
+  "params": {
+   "anime": "sem-obra-0e7bf0",
+   "cap": 1,
+   "texto": "CLIENTE ARROGANTE",
+   "cena": "O BAR QUE LIGA DOIS MUNDOS: ele serve comida para clientes de outro mundo",
+   "protagonista": "Adult male chef, Japanese appearance, short dark hair, wearing a white traditional chef uniform and a headband, focused expression, holding a cooking knife in a professional kitchen environment.",
+   "generos": [
+    "isekai",
+    "fantasia",
+    "comedia"
+   ],
+   "formato": "16:9",
+   "source_url": "https://www.youtube.com/watch?v=cf5jcXWQhXk"
+  },
+  "publicar": false,
+  "estado": "segurado",
+  "tentativas": 0,
+  "em": "2026-12-30T19:16"
  }
 ]

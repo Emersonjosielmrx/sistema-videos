@@ -76,7 +76,8 @@ def registrar(cred, vid, pasta, params, publicar):
     """Chamado pelo postar_longos depois do envio ok."""
     fila = ler()
     fila.append({"canal": cred, "vid": vid, "pasta": str(pasta), "params": params, "publicar": bool(publicar),
-                 "estado": "pendente", "tentativas": 0, "em": datetime.now().isoformat("T", "minutes")})
+                 "estado": "segurado" if cred == "novo_animenoturno" else "pendente",  # 30/12: anime com personagem menor, sem capa de biquini
+                 "tentativas": 0, "em": datetime.now().isoformat("T", "minutes")})
     gravar(fila)
 
 
