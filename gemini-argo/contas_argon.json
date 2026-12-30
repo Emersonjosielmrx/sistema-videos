@@ -347,20 +347,19 @@
    "email": "e4487017@gmail.com",
    "apelido": "e4487017",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-28T14:04",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-30T15:57",
+   "erros_seguidos": 2,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 857,
-    "erros": 232,
-    "seg_total": 50701.2
+    "ok": 862,
+    "erros": 234,
+    "seg_total": 51968.8
    },
    "ultimo_erro": "resposta vazia",
    "volta_exata": false,
    "voltou_em": "2026-12-01T00:53",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true,
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "confirmar_volta": true
   },
   {
    "email": "fabricadeautomacoes0@gmail.com",
@@ -385,12 +384,12 @@
    "email": "inovarecap@gmail.com",
    "apelido": "inovarecap",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-30T08:05",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-30T14:06",
+   "erros_seguidos": 1,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 289,
-    "erros": 207,
+    "erros": 208,
     "seg_total": 14921.2
    },
    "volta_exata": false,
@@ -465,12 +464,12 @@
    "email": "fabiovideoseducativos@gmail.com",
    "apelido": "fabiovideoseducativos",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-28T19:01",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-30T13:45",
+   "erros_seguidos": 1,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 253,
-    "erros": 160,
+    "erros": 161,
     "seg_total": 11980.5
    },
    "ultimo_erro": "fabiovideoseducativos: ressincronização pelo cofre falhou (conta deslogada?)",
@@ -545,19 +544,20 @@
    "email": "emersonjosiel2031@gmail.com",
    "apelido": "emersonjosiel2031",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-30T11:36",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-12-30T12:41",
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 533,
+    "ok": 534,
     "erros": 178,
-    "seg_total": 42325.6
+    "seg_total": 42363.9
    },
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "volta_exata": false,
    "voltou_em": "2026-12-14T03:14",
-   "confirmar_volta": true
+   "confirmar_volta": true,
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "entrevistacomia@gmail.com",

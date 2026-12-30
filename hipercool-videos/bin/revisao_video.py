@@ -77,7 +77,9 @@ PANELS = Path(r"D:\hipercool-materiais\panels")
 # Gemini do proxy (os mesmos da localização da censura). Uma pergunta por quadro: o filtro do Google recusa
 # qualquer pedido com vários quadros numerados na mesma imagem (testado 16/10).
 MODELOS = ["antigravity/gemini-3-flash", "antigravity/gemini-3.5-flash-lite", "antigravity/gemini-3.8-flash-tiered",
-           "antigravity/gemini-3.1-flash-lite"]
+           "antigravity/gemini-3.1-flash-lite",
+           # 30/12: antigravity fora do ar gastava 1 h por longo sem resposta; estes so entram se os de cima falharem
+           "gemini/gemini-flash-lite-latest", "gemini/gemini-2.5-flash"]
 
 # Vocabulário de moderação, igual ao do censura_visual. Palavras anatômicas mais diretas, ou um campo de texto
 # livre na resposta ("o_que": "<parte exposta>"), fazem o filtro do Google recusar o PEDIDO inteiro (16/10).

@@ -1,0 +1,126 @@
+{
+ "conta": "futebolcom.ia2",
+ "produto": "cardapio_digital",
+ "marca": "Cardápio Digital",
+ "titulo": "Cardápio digital simples para seu negócio",
+ "legenda": "Facilite a vida do seu cliente e a sua rotina de atendimento. O cardápio digital abre direto no celular e organiza seus pedidos no WhatsApp.\n\nLink no perfil. 📱\n\n👉 Chame no direct • link no perfil\n\n#cardapiodigital #delivery #restaurante #lanchonete #gestaoderestaurante",
+ "roteiro": {
+  "gancho_tela": "Cardápio fácil no celular",
+  "pergunta_cliente": "Preciso instalar algum programa no meu celular para ver o cardápio?",
+  "blocos": [
+   {
+    "rotulo": "O medo",
+    "fala": "Muitos donos temem que o sistema seja complicado, mas o cliente não precisa instalar nada.",
+    "visual": "imagem",
+    "cenario_en": "standing at the counter of a small, tidy and well-lit Brazilian restaurant, professional atmosphere",
+    "destaques": [
+     "não precisa instalar"
+    ],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261220_134956_1.png",
+    "prompt_en": "standing at the counter of a small, tidy and well-lit Brazilian restaurant, professional atmosphere, no people in focus"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "O cardápio digital abre direto no navegador do celular, com fotos e pedido via WhatsApp.",
+    "visual": "veo",
+    "prompt_en": "a customer using a smartphone to view a digital menu with appetizing food photos in a cozy Brazilian restaurant, warm lighting, cinematic, high quality",
+    "destaques": [
+     "abre direto",
+     "pedido via WhatsApp"
+    ],
+    "conversa": [
+     {
+      "de": "cliente",
+      "texto": "Olá, queria ver o cardápio."
+     },
+     {
+      "de": "empresa",
+      "texto": "Olá! Veja nosso cardápio completo com fotos aqui: [link]"
+     },
+     {
+      "de": "cliente",
+      "texto": "Gostaria de um hambúrguer clássico, por favor."
+     }
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "A IA tira dúvidas e o pedido chega pronto no meu WhatsApp, sem esforço algum.",
+    "visual": "apresentador",
+    "cenario_en": "standing at the counter of a small, tidy and well-lit Brazilian restaurant, professional atmosphere",
+    "destaques": [
+     "IA tira dúvidas",
+     "pedido chega pronto"
+    ],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261220_134956_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261220_134956_1.png"
+   }
+  ],
+  "legenda": "Facilite a vida do seu cliente e a sua rotina de atendimento. O cardápio digital abre direto no celular e organiza seus pedidos no WhatsApp.\n\nLink no perfil. 📱",
+  "titulo": "Cardápio digital simples para seu negócio",
+  "modelo_roteiro": "antigravity/gemini-3.8-flash-tiered (Argon falhou)",
+  "pauta_id": "pauta_configuracao_complexa",
+  "pauta_tipo": "objecao",
+  "tempo_roteiro_s": 138,
+  "tentativas_roteiro": 1
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "moana",
+ "efeito_transicao": "glitch",
+ "trilha": "calm_chill.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\futebolcom.ia2_20261230_134437\\dono_3.mp4",
+ "duracao_s": 28.39,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-30T15:41:38",
+ "variante": "dono_abre_fecha_veo_meio",
+ "cenas_dono_feitas": [
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [
+  2
+ ],
+ "veo_extra_feitos": [],
+ "veo_total": 2,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 4.7,
+   "fala": "Preciso instalar algum programa no meu celular para ver o cardápio?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 4.7,
+   "fim": 10.89,
+   "fala": "Muitos donos temem que o sistema seja complicado, mas o cliente não precisa instalar nada.",
+   "tipo": "imagem"
+  },
+  {
+   "n": 2,
+   "ini": 10.89,
+   "fim": 17.44,
+   "fala": "O cardápio digital abre direto no navegador do celular, com fotos e pedido via WhatsApp.",
+   "tipo": "veo"
+  },
+  {
+   "n": 3,
+   "ini": 17.44,
+   "fim": 24.55,
+   "fala": "A IA tira dúvidas e o pedido chega pronto no meu WhatsApp, sem esforço algum.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 24.55,
+   "fim": 28.39,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ]
+}

@@ -2553,5 +2553,52 @@
   "estado": "feito",
   "tentativas": 1,
   "em": "2026-11-30T20:55"
+ },
+ {
+  "canal": "novo_animenoturno",
+  "vid": "jQuFvMa6BwQ",
+  "pasta": "D:\\hipercool-materiais\\animes recap\\videos laterais\\martial-god-asura_cap1_20261230",
+  "params": {
+   "anime": "Martial God Asura",
+   "cap": 1,
+   "texto": "O TESTE IMPOSSÍVEL",
+   "cena": "RESUMO DE ANIME DE AÇÃO E CULTIVO ONDE O protagonista entra NA seita dragão azul",
+   "protagonista": "young man, short dark hair, determined eyes, simple traditional martial arts clothing, brown and beige colors, energetic aura",
+   "generos": [
+    "acao",
+    "fantasia",
+    "poder",
+    "aventura"
+   ],
+   "formato": "16:9",
+   "source_url": "https://www.youtube.com/watch?v=p5tHbKxhnGM"
+  },
+  "publicar": false,
+  "estado": "pendente",
+  "tentativas": 1,
+  "em": "2026-12-30T14:56"
+ },
+ {
+  "canal": "novo_animenoturno",
+  "vid": "k1pI-FbZRQY",
+  "pasta": "D:\\hipercool-materiais\\animes recap\\videos laterais\\soul-land_cap1_20261230",
+  "params": {
+   "anime": "Soul Land",
+   "cap": 1,
+   "texto": "PODER FORA DE CONTROLE",
+   "cena": "Ele FORÇOU a ENERGIA do CRISTAL e agora TODOS os MESTRES estão de olho nele",
+   "protagonista": "young male, black hair, simple traditional clothes, confused expression, glowing blue energy in hands, fantasy academy background",
+   "generos": [
+    "fantasia",
+    "poder",
+    "aventura"
+   ],
+   "formato": "16:9",
+   "source_url": "https://www.youtube.com/watch?v=IlTF7q78VNs"
+  },
+  "publicar": false,
+  "estado": "pendente",
+  "tentativas": 0,
+  "em": "2026-12-30T15:36"
  }
 ]
