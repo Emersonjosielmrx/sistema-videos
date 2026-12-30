@@ -1,0 +1,342 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Vídeo 3D com áudios do WhatsApp</title><meta name="theme-color" content="#050507">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/"} }</script>
+<style>__CSS__
+.solta{border:2px dashed var(--borda2);border-radius:18px;padding:34px 18px;text-align:center;cursor:pointer;transition:.15s;background:var(--card2)}
+.solta:hover,.solta.em{border-color:var(--pri);background:color-mix(in srgb,var(--pri) 9%,var(--card2))}.solta .em1{font-size:40px}
+.arq{display:flex;gap:10px;align-items:center;padding:10px 12px;border:1px solid var(--borda);border-radius:12px;margin-top:8px;background:var(--card2)}
+.arq b{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.edita{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:18px;align-items:start}
+.previa{position:sticky;top:82px}.tela{aspect-ratio:9/16;width:100%;max-height:62vh;background:#000;border-radius:16px;overflow:hidden;display:grid;place-items:center;color:#aaa;text-align:center}
+.tela canvas{width:100%;height:100%;object-fit:contain;display:block}
+@media (max-width:980px){.edita{grid-template-columns:minmax(0,1fr)}.previa{position:static;order:-1}}
+.parte{border-left:4px solid var(--info);margin-bottom:12px;padding:14px}.parte.ia{border-left-color:var(--pri)}
+.parte .cab{display:flex;gap:6px;align-items:center;margin-bottom:8px}.parte .cab .esp{flex:1}
+.cena{display:grid;grid-template-columns:repeat(auto-fill,minmax(135px,1fr));gap:8px;margin-top:8px}.cena label{margin:0 0 3px;font-size:11.5px}.cena select,.cena input{padding:7px 9px;min-height:36px;font-size:13px}
+.trecho{color:var(--tx2);font-size:14px;margin:8px 0}.passo{display:flex;gap:10px;align-items:center;padding:7px 0;color:var(--mu)}.passo.on{color:var(--tx);font-weight:650}.passo.ok{color:var(--ok)}
+input[type=range]{padding:0;min-height:24px;accent-color:var(--pri)}
+.proj{cursor:pointer}.proj h3{margin-bottom:4px}
+</style></head><body><div id="app"></div>
+<script>
+const API = location.origin + '/webhook/v3d-api';
+__BASE__
+tema();
+// ───── conta (a página do n8n às vezes não tem localStorage: window.name segura a sessão no F5) ─────
+const mem = () => { try { return JSON.parse(window.name.startsWith('v3d:') ? window.name.slice(4) : '{}'); } catch (e) { return {}; } };
+window.TOKEN = mem().s || guarda.ler('v3d_sessao') || '';
+let EU = {}, M = null, P = null, CODIGO = '', AUD = [], VOZES = {}, CORTES = {}, PLAYER = null, MONTADO = null, SOM = null, SUJO = true, OCUPADO = false;
+function abreSessao(j) { window.TOKEN = j.token; window.name = 'v3d:' + JSON.stringify({ s: j.token }); guarda.gravar('v3d_sessao', j.token); guarda.gravar('v3d_conta', j.conta); }
+function sair(s) { if (!s) api('sair'); para(); window.TOKEN = ''; window.name = ''; guarda.gravar('v3d_sessao', null); $$('.modal-fundo').forEach(m => m.remove()); entrar(); }
+function entrar(novo = !guarda.ler('v3d_conta')) {
+  $('#app').innerHTML = `<div class="login"><div class="card aparece"><div class="topo-l"><div class="logo">🎬</div><h2>Vídeo 3D com áudios do WhatsApp</h2>
+    <p class="mu">Solte os áudios e baixe o Short pronto, com personagens 3D e legenda.</p></div>
+    <label>${novo ? 'Seu nome ou nome do canal' : 'Código da conta'}</label><input id="l-a" maxlength="60" value="${novo ? '' : esc(guarda.ler('v3d_conta') || '')}">
+    <label>Senha</label><input id="l-b" type="password" placeholder="mínimo 6 caracteres">
+    <button class="btn pri gr bl" style="margin-top:18px" id="l-ok">${novo ? 'Criar conta' : 'Entrar'}</button>
+    <p class="pq" style="margin-top:14px;text-align:center"><a href="#" id="l-t">${novo ? 'Já tenho conta' : 'Criar uma conta nova'}</a></p></div></div>`;
+  $('#l-t').onclick = e => { e.preventDefault(); entrar(!novo); };
+  $('#l-ok').onclick = () => ocupado($('#l-ok'), async () => {
+    const j = await chama(novo ? 'cadastro' : 'login', { [novo ? 'nome' : 'conta']: $('#l-a').value, senha: $('#l-b').value });
+    if (!j) return;
+    abreSessao(j);
+    if (novo) modal(`<h3>🎉 Conta criada</h3><p class="mu" style="margin:8px 0">Guarde este código para entrar depois:</p><p style="font-size:20px;font-weight:800" id="cod-conta">${esc(j.conta)}</p><div class="acoes"><button class="btn pri" data-fechar>Guardei</button></div>`);
+    iniciar();
+  });
+  $$('.login input').forEach(i => i.onkeydown = e => { if (e.key === 'Enter') $('#l-ok').click(); });
+}
+async function iniciar() {
+  if (!window.TOKEN) return entrar();
+  const j = await api('eu');
+  if (!j.ok) { if (window.TOKEN) { aviso(j.erro, true); entrar(false); } return; }
+  EU = j;
+  casca({ marca: 'Vídeo 3D', sub: 'Áudios do WhatsApp', abas: [{ id: 'novo', nome: 'Criar vídeo', icone: 'mais' }, { id: 'videos', nome: 'Meus vídeos', icone: 'imagem' }], usuario: j.nome, papel: j.conta,
+    aoAbrir: async a => { if (OCUPADO) return aviso('Espere terminar o que está rodando.', true); para(); a === 'novo' ? telaNovo() : telaVideos(); } });
+  telaNovo();
+}
+// ───── motor 3D (baixa uma vez) ─────
+let MOD = null;
+async function motor() {
+  if (M) return M;
+  const u = n => `${location.origin}/webhook/v3d-arq?n=${n}&v=__VERSAO__`;
+  const [m, j] = await Promise.all([import(u('motor.js')), fetch(u('modelos.json')).then(r => r.json())]);
+  MOD = j; return M = m;
+}
+const modelo = async n => { if (!MOD[n]) throw new Error('Falta o modelo ' + n); return Uint8Array.from(atob(MOD[n]), c => c.charCodeAt(0)).buffer; };
+
+// ───── 1. áudios ─────
+let ESCOLHIDOS = [];
+function telaNovo() {
+  P = null; CODIGO = ''; AUD = []; VOZES = {}; CORTES = {}; MONTADO = null; ESCOLHIDOS = [];
+  marcaAba('novo', 'Criar vídeo');
+  $('#tela').innerHTML = `<div style="max-width:760px"><div class="card"><h3>1. Os áudios</h3>
+    <div class="solta" id="solta" role="button" tabindex="0"><div class="em1">🎤</div><b>Solte aqui os áudios do WhatsApp</b><p class="mu pq">ou clique para escolher (ogg, opus, mp3, m4a, wav). Até 10 minutos no total.</p></div>
+    <input type="file" id="arqs" accept="audio/*,video/mp4,.ogg,.opus,.m4a,.mp3,.wav,.aac" multiple hidden><div id="lista"></div>
+    <div class="linha" style="margin-top:12px"><button class="btn pq" id="exemplo">Usar um áudio de exemplo</button><span class="mu pq">Voz de IA, só para testar.</span></div></div>
+    <div class="card" style="margin-top:14px"><h3>2. O vídeo</h3><div class="g2"><div><label>Jeito</label><select id="jeito"><option value="engracado">Engraçado, estilo meme</option><option value="emocionante">Emocionante</option><option value="informativo">Dica ou informação</option></select></div>
+    <div><label>Tamanho</label><select id="tamanho"><option value="medio">Médio (25 a 45 s)</option><option value="curto">Curto (15 a 25 s)</option><option value="longo">Longo (45 a 58 s)</option></select></div></div>
+    <label>Conte o contexto (opcional, mas ajuda muito)</label><textarea id="contexto" maxlength="500" placeholder="ex.: minha tia contando que a cachorra dela dorme na cama"></textarea>
+    <div class="linha" style="margin-top:12px"><label class="chave"><input type="checkbox" id="limpar" checked><span></span></label><span>Tirar o ruído de fundo</span></div>
+    <label style="display:flex;gap:9px;align-items:flex-start;margin-top:16px;font-size:13.5px"><input type="checkbox" id="pode" style="margin-top:3px"><span>As pessoas que falam nos áudios autorizaram o uso da voz.</span></label>
+    <button class="btn pri gr bl" id="criar" style="margin-top:16px">Criar o vídeo</button></div></div>`;
+  const s = $('#solta'), i = $('#arqs');
+  s.onclick = () => i.click(); s.onkeydown = e => { if (e.key === 'Enter') i.click(); };
+  i.onchange = () => { junta([...i.files]); i.value = ''; };
+  s.ondragover = e => { e.preventDefault(); s.classList.add('em'); }; s.ondragleave = () => s.classList.remove('em');
+  s.ondrop = e => { e.preventDefault(); s.classList.remove('em'); junta([...e.dataTransfer.files]); };
+  $('#exemplo').onclick = () => ocupado($('#exemplo'), exemplo);
+  $('#criar').onclick = criar;
+}
+const seg = t => { t = Math.round(t); return `${Math.floor(t / 60)}:${String(t % 60).padStart(2, '0')}`; };
+async function junta(fs) {
+  if (!fs.length) return;
+  $('#lista').innerHTML = '<p class="mu pq" style="margin-top:10px"><span class="girando"></span> Abrindo os áudios…</p>';
+  try { await motor(); } catch (e) { listaArqs(); return aviso('Não consegui baixar o motor 3D. Confira a internet.', true); }
+  for (const a of fs) {
+    try { const s = await M.abreAudio(await a.arrayBuffer()); if (s.length < M.SR) throw 0; ESCOLHIDOS.push({ nome: a.name, s, dur: s.length / M.SR }); }
+    catch (e) { aviso(`Não consegui abrir "${a.name}" (ou tem menos de 1 segundo).`, true); }
+  }
+  listaArqs();
+}
+function listaArqs() {
+  if (!$('#lista')) return;
+  $('#lista').innerHTML = ESCOLHIDOS.map((a, i) => `<div class="arq"><span class="selo pri">${i + 1}</span><b>${esc(a.nome)}</b><span class="mu num">${seg(a.dur)}</span><button class="btn fant ic er" data-t="${i}" title="Tirar">${ic('x')}</button></div>`).join('');
+  $$('[data-t]', $('#lista')).forEach(b => b.onclick = () => { ESCOLHIDOS.splice(+b.dataset.t, 1); listaArqs(); });
+}
+const FALA_EXEMPLO = 'Rapaz, é um negócio muito engraçado, esse meu cachorro. Eu comprei uma cama nova pra ele, paguei caro. Aí ele cheirou a cama, olhou pra mim, e foi dormir em cima da minha. Agora quem dorme no sofá sou eu!';
+async function exemplo() {
+  try { await motor(); } catch (e) { return aviso('Não consegui baixar o motor 3D. Confira a internet.', true); }
+  try { const j = await narra('homem', [FALA_EXEMPLO]), s = await pegaVoz(j.job, 0); ESCOLHIDOS = [{ nome: 'exemplo.mp3', s, dur: s.length / M.SR }]; } catch (e) { return aviso('O exemplo não carregou: ' + e.message, true); }
+  $('#contexto').value = 'Um homem conta o que o cachorro fez com a cama nova.'; $('#pode').checked = true; listaArqs();
+}
+async function pegaVoz(job, n) {
+  const r = await fetch(`${location.origin}/webhook/v3d-voz?j=${job.replace(/^v3d/, '')}&n=${n}`); if (!r.ok) throw new Error('A voz não chegou.');
+  return M.abreAudio(await r.arrayBuffer());
+}
+function passos(lista) {
+  $('#tela').innerHTML = `<div class="card" style="max-width:620px"><h3><span class="girando"></span> Criando o vídeo</h3>${lista.map((t, i) => `<div class="passo" data-p="${i}"><span>○</span><span>${esc(t)}</span><span class="mu pq" data-d></span></div>`).join('')}<p class="mu pq" style="margin-top:12px">Pode levar alguns minutos. Deixe esta página aberta.</p></div>`;
+  return (n, det = '') => $$('.passo').forEach((x, i) => { x.className = 'passo' + (i < n ? ' ok' : i === n ? ' on' : ''); x.firstChild.textContent = i < n ? '✓' : i === n ? '●' : '○'; if (i === n) $('[data-d]', x).textContent = det; });
+}
+// transcrição e roteiro rodam em segundo plano: pergunta de 2 em 2 s até ficar pronto
+async function pedeIA(acao, dados) {
+  let erro = '';
+  for (let v = 0; v < 2; v++) {
+    const j = await api(acao, dados, 1); if (!j.ok) { erro = j.erro; if (j.sair) break; continue; }
+    const fim = Date.now() + 230000;
+    while (Date.now() < fim) {
+      await new Promise(r => setTimeout(r, 2000));
+      const r = await api('tarefa', { id: j.tarefa }); if (r.esperando) continue;
+      if (r.ok) return r; erro = r.erro; break;
+    }
+  }
+  throw new Error(erro || 'A IA demorou demais. Tente de novo em alguns minutos.');
+}
+// o serviço de voz às vezes falha por instantes: tenta 3 vezes
+async function narra(voz, textos) {
+  let j; for (let i = 0; i < 3; i++) { j = await api('narrar', { voz, textos }, 1); if (j.ok || j.sair) break; await new Promise(r => setTimeout(r, 4000)); }
+  if (!j.ok) throw new Error(j.erro); return j;
+}
+// palavras da IA → tempos do áudio: ordena e, se o relógio dela correu diferente, estica para caber na fala
+function acerta(ps, s, exato) {
+  if (!ps.length) return [];
+  const n = Math.round(M.SR * .05), lim = M.nivel(s) * .18; let a = -1, b = 0;
+  for (let i = 0; i + n <= s.length; i += n) { let e = 0; for (let k = 0; k < n; k++) e += s[i + k] * s[i + k]; if (Math.sqrt(e / n) > lim) { if (a < 0) a = i / M.SR; b = (i + n) / M.SR; } }
+  a = Math.max(0, a);
+  const i0 = ps[0].i, f0 = ps[ps.length - 1].f, dur = s.length / M.SR;
+  if (!exato && (Math.abs(f0 - b) > .8 || f0 > dur + .1) && f0 > i0 && b > a) ps = ps.map(p => ({ w: p.w, i: a + (p.i - i0) * (b - a) / (f0 - i0), f: a + (p.f - i0) * (b - a) / (f0 - i0) }));
+  let u = 0;
+  return ps.map(p => { const i = Math.min(dur, Math.max(u, p.i)), f = Math.min(dur, Math.max(i + .05, p.f)); u = i; return { w: p.w, i, f }; });
+}
+function emFrases(ps, a) {
+  const fr = []; let at = [];
+  const fecha = () => { if (at.length) fr.push({ a, i: at[0].i, f: at[at.length - 1].f, t: at.map(p => p.w).join(' '), p: at.map(p => [p.w, +p.i.toFixed(2), +p.f.toFixed(2)]) }); at = []; };
+  ps.forEach((p, k) => { at.push(p); const prox = ps[k + 1]; if (!prox || /[.!?…]$/.test(p.w) || prox.i - p.f > .6 || (p.f - at[0].i > 5 && /[,;:]$/.test(p.w)) || p.f - at[0].i > 8) fecha(); });
+  return fr;
+}
+async function criar() {
+  if (!ESCOLHIDOS.length) return aviso('Escolha pelo menos um áudio.', true);
+  if (!$('#pode').checked) return aviso('Confirme que as pessoas autorizaram o uso da voz.', true);
+  if (ESCOLHIDOS.reduce((t, a) => t + a.dur, 0) > 600) return aviso('Passou de 10 minutos. Tire algum áudio.', true);
+  const op = { jeito: $('#jeito').value, tamanho: $('#tamanho').value, contexto: $('#contexto').value.trim(), limpar: $('#limpar').checked };
+  const arqs = ESCOLHIDOS, p = passos(['Limpar o som', 'Transcrever a fala', 'Escolher os cortes e as cenas', 'Gravar a voz da narração', 'Montar a prévia']);
+  OCUPADO = true;
+  try {
+    AUD = [];
+    for (let i = 0; i < arqs.length; i++) { p(0, `${i + 1} de ${arqs.length}`); AUD.push(op.limpar ? await M.limpaRuido(arqs[i].s) : arqs[i].s); }
+    const pedacos = [];
+    AUD.forEach((s, a) => { let i = 0; const d = s.length / M.SR; while (d - i > .3) { const f = d - i > 60 ? M.calmo(s, i + 48, 6, 6) : d; pedacos.push({ a, i, s: s.slice(Math.round(i * M.SR), Math.round(f * M.SR)) }); i = f; } });
+    const frases = [];
+    for (let k = 0; k < pedacos.length; k++) {
+      p(1, `${k + 1} de ${pedacos.length}`);
+      const x = pedacos[k]; if (M.nivel(x.s) < .0008) continue;
+      const j = await pedeIA('transcrever', { b64: await M.wav16(x.s) });
+      frases.push(...emFrases(acerta(j.palavras, x.s, j.exato).map(w => ({ w: w.w, i: w.i + x.i, f: w.f + x.i })), x.a));
+    }
+    if (!frases.length) throw new Error('Não achei fala nesses áudios. Tente sem tirar o ruído de fundo.');
+    p(2);
+    const r = await pedeIA('roteiro', { ...op, frases: frases.map(f => ({ a: f.a, d: f.f - f.i, t: f.t })) });
+    const partes = r.partes.map(x => { if (x.tipo === 'real') while (frases[x.ate].a !== frases[x.de].a) x.ate--; return { ...x, cena: M.arrumaCena(x.cena) }; });
+    const el = r.elenco || {};
+    P = { ...op, titulo: r.titulo || 'Meu vídeo', descricao: r.descricao, hashtags: r.hashtags, avisos: r.avisos, voz: 'mulher', qualidade: 'media', frases, partes, audios: arqs.map(a => ({ nome: a.nome, dur: +a.dur.toFixed(2) })),
+      elenco: { principal: M.PESSOAS[el.principal] ? el.principal : 'homem', segundo: M.PESSOAS[el.segundo] ? el.segundo : 'mulher' } };
+    CODIGO = ''; VOZES = {}; CORTES = {};
+    await salva();
+    p(3); await vozes();
+    p(4); telaEditar(); await previa();
+  } catch (e) {
+    if (P) { telaEditar(); aviso(e.message, true); }
+    else { const m = e.message; telaNovo(); ESCOLHIDOS = arqs; $('#contexto').value = op.contexto; $('#jeito').value = op.jeito; $('#tamanho').value = op.tamanho; $('#limpar').checked = op.limpar; $('#pode').checked = true; listaArqs(); aviso(m, true); }
+  } finally { OCUPADO = false; }
+}
+// ───── 2. som: narração + cortes reais numa linha do tempo ─────
+const chaveVoz = t => P.voz + '|' + t.trim();
+async function vozes() {
+  const falta = [...new Set(P.partes.filter(x => x.tipo === 'ia' && x.texto.trim()).map(x => x.texto.trim()))].filter(t => !VOZES[chaveVoz(t)]).slice(0, 20);
+  if (!falta.length) return;
+  const voz = P.voz, j = await narra(voz, falta);
+  await Promise.all(j.trechos.map(async t => {
+    const s = await pegaVoz(j.job, t.n), ps = t.palavras, tx = falta[t.n], soltas = tx.split(/\s+/).filter(x => /[\p{L}\p{N}]/u.test(x));
+    const i = ps.length ? Math.max(0, ps[0].t - .05) : 0, u = ps[ps.length - 1], f = u ? Math.min(s.length / M.SR, u.t + u.d + .14) : s.length / M.SR;
+    VOZES[voz + '|' + tx] = { s: await M.tratar(s.slice(Math.round(i * M.SR), Math.round(f * M.SR)), false), p: ps.map((w, k) => [soltas.length === ps.length ? soltas[k] : w.w, w.t - i, w.t + w.d - i]) };
+  }));
+}
+async function corte(x) {
+  const a = P.frases[x.de], b = P.frases[x.ate], s = AUD[a.a]; if (!s) throw new Error('Solte de novo os áudios deste vídeo.');
+  const k = x.de + '-' + x.ate; if (CORTES[k]) return CORTES[k];
+  const i = M.calmo(s, a.i, .22, .06), f = Math.max(i + .3, M.calmo(s, b.f, .05, .35));
+  return CORTES[k] = { s: await M.tratar(s.slice(Math.round(i * M.SR), Math.round(f * M.SR)), true), p: P.frases.slice(x.de, x.ate + 1).flatMap(q => q.p).map(w => [w[0], Math.max(0, w[1] - i), Math.max(.05, w[2] - i)]) };
+}
+async function monta() {
+  const vale = P.partes.filter(x => x.tipo === 'real' || x.texto.trim()); if (!vale.length) throw new Error('O vídeo está vazio. Adicione uma parte.');
+  await vozes();
+  const partes = [], palavras = [], sons = []; let t = .1;
+  for (const x of vale) {
+    const c = x.tipo === 'ia' ? VOZES[chaveVoz(x.texto)] : await corte(x); if (!c) throw new Error('A narração não saiu. Tente de novo.');
+    const dur = c.s.length / M.SR; partes.push({ tipo: x.tipo, ini: t, dur, cena: x.cena }); sons.push([t, c.s]);
+    palavras.push(...c.p.map((w, k) => ({ palavra: w[0], inicio: t + w[1], fim: t + w[2], ultima: k === c.p.length - 1 }))); t += dur + .12;
+  }
+  const duracao = Math.round((t + .8) * 30) / 30, audio = new Float32Array(Math.ceil(duracao * M.SR));
+  sons.forEach(([q, s]) => audio.set(s, Math.round(q * M.SR)));
+  return { sb: M.montaCenas({ partes, elenco: P.elenco, duracao }), palavras, audio, duracao, partes };
+}
+// ───── 3. editar ─────
+const ops = (o, v, nome = x => x) => Object.entries(o).map(([k, x]) => `<option value="${k}"${k === v ? ' selected' : ''}>${esc(nome(x))}</option>`).join('');
+const prim = x => x[0];
+let ESPERA = 0;
+function mudou(visual = true) { if (visual) { SUJO = true; const b = $('#atualiza'); if (b) b.classList.add('pri'); } clearTimeout(ESPERA); ESPERA = setTimeout(salva, 1500); }
+async function salva() {
+  clearTimeout(ESPERA); if (!P) return;
+  const alvo = P, j = await api('projeto_salvar', { codigo: CODIGO, titulo: P.titulo, dados: P });
+  if (!j.ok) return aviso('Não salvou: ' + j.erro, true);
+  if (P === alvo) CODIGO = j.codigo;
+}
+const faltaAudio = () => P.partes.some(x => x.tipo === 'real' && !AUD[P.frases[x.de].a]);
+function telaEditar() {
+  marcaAba('novo', 'Editar vídeo', `<button class="btn" id="novo">${ic('mais')}<span>Outro vídeo</span></button>`);
+  $('#novo').onclick = () => { if (OCUPADO) return aviso('Espere terminar o que está rodando.', true); para(); salva(); telaNovo(); };
+  $('#tela').innerHTML = `${P.avisos && P.avisos.length ? `<div class="alerta" style="margin:0 0 14px">⚠️ Antes de postar: ${P.avisos.map(esc).join(' · ')}</div>` : ''}
+   <div id="pede"></div><div class="edita"><div><div class="card" style="margin-bottom:14px"><label style="margin-top:0">Título</label><input id="e-tit" maxlength="100" value="${esc(P.titulo)}">
+    <div class="cena"><div><label>Quem fala</label><select id="e-p">${ops(M.PESSOAS, P.elenco.principal)}</select></div><div><label>Segunda pessoa</label><select id="e-s">${ops(M.PESSOAS, P.elenco.segundo)}</select></div>
+    <div><label>Voz da narração</label><select id="e-v">${ops({ mulher: 'Mulher 1', mulher2: 'Mulher 2', homem: 'Homem' }, P.voz)}</select></div></div></div>
+    <div id="partes"></div><div class="linha"><button class="btn" id="mais-ia">${ic('mais')} Narração</button><button class="btn" id="mais-real">${ic('mais')} Trecho do áudio</button></div>
+    <div class="card" style="margin-top:14px"><h3>Texto para postar</h3><textarea id="e-desc" maxlength="700">${esc([P.descricao, (P.hashtags || []).join(' ')].filter(Boolean).join('\n\n'))}</textarea><button class="btn pq" id="copia" style="margin-top:8px">${ic('copiar')} Copiar título e texto</button></div></div>
+    <div class="previa"><div class="tela" id="tela3d"><span>A prévia aparece aqui</span></div><input type="range" id="linha" min="0" max="1000" value="0" aria-label="Ponto do vídeo"><div class="linha"><button class="btn" id="toca" disabled>▶ Tocar</button><span class="mu num" id="tempo"></span><span class="esp"></span><button class="btn pri" id="atualiza">Atualizar prévia</button></div>
+    <div class="card" style="margin-top:12px;padding:14px"><label style="margin-top:0">Qualidade</label><select id="e-q">${ops({ media: 'Boa (rápida)', alta: 'Máxima (bem mais lenta)' }, P.qualidade)}</select>
+    <button class="btn pri gr bl" id="baixar" style="margin-top:12px">${ic('baixar')} Gerar e baixar MP4</button><div id="prog" hidden style="margin-top:12px"><div class="barra-prog"><i style="width:0"></i></div><div class="linha" style="margin-top:6px"><span class="mu pq" id="prog-t"></span><span class="esp"></span><button class="btn pq" id="cancela">Cancelar</button></div></div>
+    <p class="mu pq" style="margin-top:10px">1080×1920, com legenda. Nada é postado sozinho.</p></div></div></div>`;
+  $('#e-tit').oninput = e => { P.titulo = e.target.value; mudou(false); };
+  $('#e-p').onchange = e => { P.elenco.principal = e.target.value; mudou(); }; $('#e-s').onchange = e => { P.elenco.segundo = e.target.value; mudou(); };
+  $('#e-v').onchange = e => { P.voz = e.target.value; mudou(); }; $('#e-q').onchange = e => { P.qualidade = e.target.value; mudou(false); };
+  $('#e-desc').oninput = e => { P.descricao = e.target.value; P.hashtags = []; mudou(false); };
+  $('#copia').onclick = () => copiar(P.titulo + '\n\n' + $('#e-desc').value);
+  $('#mais-ia').onclick = () => { P.partes.push({ tipo: 'ia', texto: '', cena: M.arrumaCena({}) }); desenhaPartes(); mudou(); };
+  $('#mais-real').onclick = () => { P.partes.push({ tipo: 'real', de: 0, ate: 0, cena: M.arrumaCena({}) }); desenhaPartes(); mudou(); };
+  $('#atualiza').onclick = () => ocupado($('#atualiza'), () => previa()); $('#toca').onclick = toca; $('#linha').oninput = e => { para(); mostra(e.target.value / 1000 * (MONTADO ? MONTADO.duracao : 0)); };
+  $('#baixar').onclick = baixar; $('#cancela').onclick = () => { CANCELA = true; };
+  desenhaPartes(); pedeAudio();
+}
+function pedeAudio() {
+  const d = $('#pede'); if (!d) return; if (!faltaAudio()) { d.innerHTML = ''; return; }
+  d.innerHTML = `<div class="card" style="margin-bottom:14px"><h3>Solte de novo os áudios deste vídeo</h3><p class="sub">Eles não ficam guardados no servidor. Preciso de: ${P.audios.filter((a, i) => !AUD[i]).map(a => `<b>${esc(a.nome)}</b> (${seg(a.dur)})`).join(', ')}.</p><input type="file" id="de-novo" accept="audio/*,video/mp4,.ogg,.opus,.m4a" multiple></div>`;
+  $('#de-novo').onchange = async e => {
+    for (const a of e.target.files) try {
+      const s = await M.abreAudio(await a.arrayBuffer()), i = P.audios.findIndex((x, k) => !AUD[k] && Math.abs(x.dur - s.length / M.SR) < .15);
+      if (i < 0) { aviso(`"${a.name}" não é um dos áudios deste vídeo.`, true); continue; }
+      AUD[i] = P.limpar ? await M.limpaRuido(s) : s;
+    } catch (x) { aviso(`Não consegui abrir "${a.name}".`, true); }
+    pedeAudio(); if (!faltaAudio()) previa();
+  };
+}
+function desenhaPartes() {
+  const n = P.partes.length;
+  $('#partes').innerHTML = P.partes.map((x, i) => { const c = x.cena;
+    return `<div class="card parte ${x.tipo}" data-i="${i}"><div class="cab"><span class="selo ${x.tipo === 'ia' ? 'pri' : 'info'}">${i + 1} · ${x.tipo === 'ia' ? 'Narração' : 'Áudio real'}</span><span class="esp"></span>
+     <button class="btn fant ic" data-ouvir title="Ver esta parte">▶</button><button class="btn fant ic" data-m="-1" title="Subir"${i ? '' : ' disabled'}>↑</button><button class="btn fant ic" data-m="1" title="Descer"${i < n - 1 ? '' : ' disabled'}>↓</button><button class="btn fant ic er" data-x title="Tirar">${ic('lixo')}</button></div>
+     ${x.tipo === 'ia' ? `<textarea data-texto maxlength="300" style="min-height:60px" placeholder="O que a narração fala">${esc(x.texto)}</textarea>`
+      : `<p class="trecho">“${esc(P.frases.slice(x.de, x.ate + 1).map(f => f.t).join(' '))}”</p><div class="cena"><div><label>Começa em</label><select data-de>${P.frases.map((f, k) => `<option value="${k}"${k === x.de ? ' selected' : ''}>${k + 1}. ${esc(f.t.slice(0, 60))}</option>`).join('')}</select></div><div><label>Termina em</label><select data-ate>${P.frases.map((f, k) => k >= x.de && f.a === P.frases[x.de].a ? `<option value="${k}"${k === x.ate ? ' selected' : ''}>${k + 1}. ${esc(f.t.slice(-60))}</option>` : '').join('')}</select></div></div>`}
+     <div class="cena"><div><label>Lugar</label><select data-c="lugar">${ops(M.LUGARES, c.lugar)}</select></div><div><label>Objeto</label><select data-c="objeto">${ops(M.OBJETOS, c.objeto, prim)}</select></div><div><label>Emoção</label><select data-c="emocao">${ops(M.EMOCOES, c.emocao, prim)}</select></div>
+     <div><label>Ícone</label><select data-c="icone">${ops(M.ICONES, c.icone)}</select></div><div><label>Pessoas</label><select data-c="segundo"><option value="">Uma</option><option value="1"${c.segundo ? ' selected' : ''}>Duas</option></select></div><div><label>Texto na tela</label><input data-c="placa" maxlength="90" value="${esc(c.placa)}"></div></div></div>`; }).join('');
+  $$('.parte').forEach(d => { const i = +d.dataset.i, x = P.partes[i];
+    $$('[data-c]', d).forEach(e => e.oninput = () => { x.cena[e.dataset.c] = e.dataset.c === 'segundo' ? !!e.value : e.value; mudou(); });
+    const t = $('[data-texto]', d); if (t) t.oninput = () => { x.texto = t.value; mudou(); };
+    const de = $('[data-de]', d); if (de) { de.onchange = () => { x.de = +de.value; if (x.ate < x.de || P.frases[x.ate].a !== P.frases[x.de].a) x.ate = x.de; desenhaPartes(); mudou(); }; $('[data-ate]', d).onchange = e => { x.ate = +e.target.value; desenhaPartes(); mudou(); }; }
+    $$('[data-m]', d).forEach(b => b.onclick = () => { const k = i + +b.dataset.m; [P.partes[i], P.partes[k]] = [P.partes[k], P.partes[i]]; desenhaPartes(); mudou(); });
+    $('[data-x]', d).onclick = () => { P.partes.splice(i, 1); desenhaPartes(); mudou(); };
+    $('[data-ouvir]', d).onclick = async () => { if (OCUPADO) return; if (SUJO || !MONTADO) await previa(); if (!MONTADO || SUJO) return; const k = P.partes.slice(0, i).filter(y => y.tipo === 'real' || y.texto.trim()).length, q = MONTADO.partes[k]; if (q) { para(); mostra(Math.max(0, q.ini - .05)); toca(); } };
+  });
+}
+// ───── 4. prévia ─────
+let TEMPO = 0;
+async function previa() {
+  para(); if (faltaAudio()) return aviso('Solte de novo os áudios deste vídeo.', true);
+  const antes = OCUPADO; OCUPADO = true;
+  try {
+    const m = await monta(); if (PLAYER) { PLAYER.fecha(); PLAYER = null; }
+    PLAYER = await M.criarPlayer({ sb: m.sb, palavras: m.palavras, modelo, largura: 540, altura: 960, qualidade: 'media' });
+    MONTADO = m; SUJO = false; $('#tela3d').replaceChildren(PLAYER.tela); $('#toca').disabled = false; $('#atualiza').classList.remove('pri'); mostra(Math.min(TEMPO, m.duracao - .1) || .8);
+  } catch (e) { aviso(/webgl/i.test(e.message) ? 'Este aparelho não abre 3D. Use o Chrome no computador.' : e.message, true); }
+  finally { OCUPADO = antes; }
+}
+function mostra(t) { if (!PLAYER || !MONTADO) return; TEMPO = t; PLAYER.renderAt(t); const l = $('#linha'); if (l) { l.value = t / MONTADO.duracao * 1000; $('#tempo').textContent = `${seg(t)} / ${seg(MONTADO.duracao)}`; } }
+function para() { if (!SOM) return; const s = SOM; SOM = null; try { s.f.stop(); } catch (e) {} s.c.close(); const b = $('#toca'); if (b) b.textContent = '▶ Tocar'; }
+function toca() {
+  if (SOM) return para(); if (!PLAYER || !MONTADO) return;
+  if (TEMPO > MONTADO.duracao - .15) TEMPO = 0;
+  const c = new AudioContext({ sampleRate: M.SR }), b = c.createBuffer(1, MONTADO.audio.length, M.SR), f = c.createBufferSource(), de = TEMPO; b.copyToChannel(MONTADO.audio, 0); f.buffer = b; f.connect(c.destination);
+  const t0 = c.currentTime + .05; f.start(t0, de); const eu = SOM = { c, f }; $('#toca').textContent = '❚❚ Parar';
+  const anda = () => { if (SOM !== eu) return; const t = de + Math.max(0, c.currentTime - t0); if (t >= MONTADO.duracao) { mostra(MONTADO.duracao); return para(); } mostra(t); requestAnimationFrame(anda); }; anda();
+}
+// ───── 5. gravar ─────
+let CANCELA = false;
+async function baixar() {
+  if (OCUPADO) return; para(); if (faltaAudio()) return aviso('Solte de novo os áudios deste vídeo.', true);
+  OCUPADO = true; CANCELA = false; $('#baixar').disabled = $('#atualiza').disabled = $('#toca').disabled = true; $('#prog').hidden = false; let pl = null;
+  try {
+    if (!await M.podeGravar()) throw new Error('Este navegador não grava MP4. Abra no Chrome ou no Edge do computador.');
+    $('#prog-t').textContent = 'Preparando…'; const m = await monta();
+    pl = await M.criarPlayer({ sb: m.sb, palavras: m.palavras, modelo, qualidade: P.qualidade });
+    const t0 = performance.now();
+    const blob = await M.gravarMP4({ player: pl, audio: m.audio, parar: () => CANCELA, progresso: k => { $('#prog i').style.width = k * 100 + '%'; const r = (performance.now() - t0) / 1000 * (1 - k) / k; $('#prog-t').textContent = `${Math.round(k * 100)}%${k > .04 && k < 1 ? ` · faltam ${seg(r)}` : ''}`; } });
+    window.ULTIMO = blob; const a = document.createElement('a'); a.href = URL.createObjectURL(blob);
+    a.download = (P.titulo.normalize('NFD').replace(/[^\w ]/g, '').trim().replace(/\s+/g, '-').slice(0, 60) || 'video') + '.mp4'; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 60000);
+    aviso(`Vídeo pronto: ${seg(m.duracao)}, ${(blob.size / 1e6).toFixed(1).replace('.', ',')} MB.`); await salva(); if (CODIGO) api('projeto_baixado', { codigo: CODIGO });
+  } catch (e) { aviso(e.message, true); }
+  finally { if (pl) pl.fecha(); OCUPADO = false; if ($('#baixar')) { $('#baixar').disabled = $('#atualiza').disabled = false; $('#toca').disabled = !PLAYER; $('#prog').hidden = true; } }
+}
+// ───── meus vídeos ─────
+async function telaVideos() {
+  marcaAba('videos', 'Meus vídeos'); $('#tela').innerHTML = '<div class="esqueleto" style="height:120px"></div>';
+  const j = await chama('projetos'); if (!j) return;
+  $('#tela').innerHTML = j.projetos.length ? `<div class="gauto">${j.projetos.map(p => `<div class="card proj" data-c="${p.codigo}"><h3>${esc(p.titulo || 'Sem título')}</h3><p class="mu pq">${p.partes} partes · ${quando(p.atualizado_em)}</p><div class="linha" style="margin-top:10px"><span class="selo ${p.baixado_em ? 'ok' : ''}">${p.baixado_em ? 'Baixado' : 'Rascunho'}</span><span class="esp"></span><button class="btn fant ic er" data-x title="Apagar">${ic('lixo')}</button></div></div>`).join('')}</div>`
+    : '<div class="vazio"><div class="em">🎬</div><b>Nenhum vídeo ainda</b>Os vídeos criados aparecem aqui.</div>';
+  $$('.proj').forEach(d => { d.onclick = () => abre(d.dataset.c);
+    $('[data-x]', d).onclick = async e => { e.stopPropagation(); if (await confirma('Apagar este vídeo da lista?', 'Apagar') && await chama('projeto_excluir', { codigo: d.dataset.c }, 'Apagado.')) telaVideos(); }; });
+}
+async function abre(codigo) {
+  const j = await chama('projeto_ver', { codigo }); if (!j) return;
+  try { await motor(); } catch (e) { return aviso('Não consegui baixar o motor 3D. Confira a internet.', true); }
+  P = j.dados; CODIGO = codigo; AUD = []; VOZES = {}; CORTES = {}; MONTADO = null; SUJO = true; TEMPO = 0; telaEditar(); if (!faltaAudio()) previa();
+}
+addEventListener('beforeunload', e => { if (OCUPADO) e.preventDefault(); });
+iniciar();
+</script></body></html>

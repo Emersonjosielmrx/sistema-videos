@@ -159,7 +159,7 @@ def le(perfil, x):
             else:
                 time.sleep(3)
     pr = v['preco_real'] if isinstance(v.get('preco_real'), (int, float)) and v['preco_real'] > 0 else x['p']
-    v.update(frete=det.get('frete'), preco=pr, total=round(o.total(pr, det), 2), fotos=det['fotos'][:5], url=x['url'],
+    v.update(frete=det.get('frete'), preco=pr, total=round(o.total(pr, det), 2), fotos=det['fotos'][:8], url=x['url'],
              tit=x['subject'], local=x['local'])
     if perfil == 'iphone':
         v['modelo'] = str(v.get('modelo') or '').lower().replace('iphone', '').strip()

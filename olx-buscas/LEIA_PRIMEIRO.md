@@ -74,3 +74,10 @@
 - Buscas com "tipo": "revenda" em buscas.json; código em vigia_revenda.py (usa pesquisa_revenda.py). Laço próprio dentro do olx_buscas.py, a cada 10 min.
 - Limite = mais barato bom da pesquisa de 29/12 (estado/rev3.json) por categoria/modelo; fica em estado/vigia_revenda.json ("lim"). Só liga quando a pesquisa do perfil termina.
 - Voltar atrás: olx_buscas.py.bak_29dez.
+
+
+## Vigia de revenda desde 30/12/2026 (dona)
+- Os limites vêm do campo `lim` das buscas 2 e 3 em `buscas.json`: total com frete dos anúncios em que ela mandou mensagem. Modelo sem limite não avisa.
+- Notebook: só i5/i7 (ou Ryzen 5/7) com 4 GB+, e com tela, teclado e touchpad funcionando segundo o vendedor. `confere_note` olha as fotos e barra processador fraco, tecla faltando e tela danificada. O campo "processador" da OLX não é confiável.
+- `olx_chat.py`: `COMO_PERGUNTAR` = dúvida real que ajuda a baixar o preço, nunca inventar defeito. Se ela escreveu na conversa, o robô para. Se a OLX recusar envio, pausa 12 h (`estado/chat_pausa.json`).
+- Voltar atrás: arquivos `.bak_30dez_d` (vigia_revenda.py, pesquisa_revenda.py, buscas.json).

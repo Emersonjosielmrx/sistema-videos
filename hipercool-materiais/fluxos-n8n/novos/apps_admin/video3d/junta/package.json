@@ -1,1 +1,1 @@
-{"private":true,"dependencies":{"esbuild":"^0.28.2"}}
+{"private":true,"dependencies":{"@shiguredo/rnnoise-wasm":"^2025.1.5","esbuild":"^0.28.2","mp4-muxer":"^5.1.3"}}

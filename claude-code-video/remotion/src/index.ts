@@ -1,1 +1,8 @@
-import "./videos/globosolarenergiag_20261225_132052/index";
+import { registerRoot } from 'remotion';
+import { Raiz } from './videos/globosolarenergiag_20261229_232051/Video';
+
+export const RemotionRoot = () => {
+  return null;
+};
+
+registerRoot(Raiz);

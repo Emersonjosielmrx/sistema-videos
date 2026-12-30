@@ -3,7 +3,7 @@
  "nodes": [
   {
    "parameters": {
-    "path": "teste-ff21d8f3f25f4e72b4001499d3f45666",
+    "path": "teste-25904477b5274adfbf6e4c4398a3b06d",
     "responseMode": "responseNode",
     "options": {},
     "httpMethod": "POST"
@@ -16,7 +16,7 @@
     0,
     0
    ],
-   "webhookId": "e4273fbf-f4d9-5063-932f-de31b2c08d74"
+   "webhookId": "e1ee2465-ce0b-5da8-9c2b-028131be5b4b"
   },
   {
    "parameters": {
@@ -134,7 +134,7 @@
     "method": "POST",
     "sendBody": true,
     "specifyBody": "json",
-    "jsonBody": "={{ JSON.stringify({ job: 'z3dteste2b8f77ff', segmentos: [{ n: 0, texto: $json.body.texto }] }) }}"
+    "jsonBody": "={{ JSON.stringify({ job: 'z3dtesteb275627c', voz: 'pt-BR-FranciscaNeural', segmentos: [{ n: 0, texto: $json.body.texto }] }) }}"
    },
    "id": "fb158418-a31a-5889-8717-eef2e193ce8a",
    "name": "🛠️ narra",

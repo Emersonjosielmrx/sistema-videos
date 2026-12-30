@@ -16,41 +16,84 @@ MIN = {'note': 100, 'iphone': 500}
 VARREDURA_H = 8  # de quanto em quanto tempo relê tudo abaixo do limite, para pegar quem baixou o preço
 
 
+DANO = re.compile(r'trinc|quebrad|rachad|mancha|danificad|outra coisa', re.I)
+PECAS = re.compile(r'pe[çc]as|n[ãa]o (d[áa]|tem) (v[íi]deo|imagem)|problema na placa|liga e desliga|n[ãa]o (sabe|foi testad)|recondicion', re.I)
+LEVE = re.compile(r'\s*(poucas |pequenas |leves )?marcas de uso\.?\s*$', re.I)
+
+
+CPU_BOA = re.compile(r'\bi[579]\b|ryzen\s*[579]|\bm[1-4]\b', re.I)
+CPU_FRACA = re.compile(r'celeron|pentium|atom|centrino|core\s*2|\bduo\b|dual.?core|quad.?core|\bi3\b|ryzen\s*3|phenom|athlon|turion|sempron|amd\s*(a\d|c-|e\d?-|e\d)', re.I)
+VE_NOTE = '''Fotos de um notebook usado à venda. Olhe TODAS com atenção: o teclado tecla por tecla, o adesivo do processador e a tela de propriedades do sistema.
+Escreva só o que dá para VER. Responda SÓ um JSON:
+{"cpu_visto": "processador escrito na tela ou no adesivo, copiado" ou null, "ram_gb_vista": número ou null, "disco_visto": "como aparece, dizendo HD ou SSD se der" ou null,
+ "ligado": true/false (tela acesa com imagem), "teclas_faltando": true/false/null, "tela_dano": "trinca, mancha, linha... ou vazio", "outros_danos": "curto ou vazio"}'''
+
+
+def confere_note(v):
+    """Cruza o texto do vendedor com as fotos (dona 30/12: 'i5' que na foto é Celeron, tecla faltando). False = a foto desmente."""
+    f = None
+    for _ in range(2):
+        try:
+            f = o.ler_fotos(v.get('fotos') or [], VE_NOTE, 8)
+            if f:
+                break
+        except Exception as e:
+            o.log(f'foto notebook: {str(e)[:60]}')
+    if not f:
+        v['foto_obs'] = 'não consegui conferir as fotos, olhe o processador e as teclas'
+        return True
+    cpu = str(f.get('cpu_visto') or '')
+    if f.get('teclas_faltando') is True or not r.sem_defeito(f.get('tela_dano')):
+        return False
+    if CPU_BOA.search(cpu):
+        v['classe'], v['cpu'] = 'i5', cpu
+    elif CPU_FRACA.search(cpu):
+        return False
+    if r.n(f, 'ram_gb_vista') >= 1:
+        v['ram_gb'] = f['ram_gb_vista']
+    v['foto_obs'] = '; '.join(filter(None, [
+        f'processador na foto: {cpu}' if CPU_BOA.search(cpu) else 'processador NÃO aparece na foto, perguntar', 'ligado na foto' if f.get('ligado') else 'não aparece ligado',
+        f"disco na foto: {f['disco_visto']}" if f.get('disco_visto') else 'perguntar se é HD ou SSD e o tamanho',
+        '' if r.sem_defeito(f.get('outros_danos')) else str(f['outros_danos'])]))
+    return True
+
+
 def cats(perfil, v):
     if perfil == 'iphone':
         return [v['modelo']]
-    c = []
-    if r.n(v, 'ram_gb') >= 8:
-        c.append('8 GB ou mais')
-    if len(v.get('discos') or []) >= 2 or r.n(v, 'total_gb') >= 720:
-        c.append('2 discos ou 750 GB+')
-    elif r.n(v, 'total_gb') >= 480:
-        c.append('disco de 500 GB')
-    c.append({'i7': 'i5/i7', 'i5': 'i5/i7', 'i3': 'i3'}.get(v.get('classe'), 'básico'))
-    return c
+    if v.get('classe') not in ('i5', 'i7') or r.n(v, 'ram_gb') < 4:
+        return []
+    return ['i5/i7 com 8 GB ou mais' if r.n(v, 'ram_gb') >= 8 else 'i5/i7 com 4 a 7 GB']
 
 
 def bom(perfil, v):
     """Serve de referência: sem dúvida sobre o que importa."""
+    d = str(v.get('defeitos') or '')
+    if DANO.search(v.get('foto_obs') or '') or PECAS.search(d):
+        return False
     if perfil == 'note':
         return all(v.get(k) == 'ok' for k in ('tela', 'teclado', 'touchpad'))
-    return r.sem_defeito(v.get('defeitos')) and v.get('face_id') != 'ruim' and v.get('tela') != 'trocada' and 'outra coisa' not in (v.get('foto_obs') or '')
+    return (r.sem_defeito(d) or bool(LEVE.match(d))) and v.get('face_id') != 'ruim' and v.get('tela') != 'trocada'
 
 
 def limites(perfil, lidos):
+    """Mais barato bom de cada categoria, conferindo as fotos antes de aceitar como referência."""
     lim = {}
     for v in sorted((v for v in lidos.values() if v.get('total') and r.vale(perfil, v) and bom(perfil, v)), key=lambda v: v['total']):
-        for c in cats(perfil, v):
-            lim.setdefault(c, round(v['total']))
+        falta = [c for c in cats(perfil, v) if c not in lim]
+        if falta:
+            r.olha_fotos(v)
+            if bom(perfil, v):
+                lim.update({c: round(v['total']) for c in falta})
     return lim
 
 
-def ativar(perfil, S):
+def ativar(perfil, S, b):
     """Só depois que a pesquisa do perfil terminou: congela os limites e marca o que já existia como visto."""
     P = o.ler(PESQ, {}).get(perfil, {})
     if not P.get('pronto'):
         return False
-    lim = limites(perfil, P['lidos'])
+    lim = b.get('lim') or limites(perfil, P['lidos'])
     if not lim:
         return False
     nome = {'note': '💻 Vigia de notebooks ligado', 'iphone': '📱 Vigia de iPhones ligado (11 ao 13, 128 GB+, sem bloqueio)'}[perfil]
@@ -61,7 +104,7 @@ def ativar(perfil, S):
 
 
 def teto(b, lim, c):
-    return min(lim.get(c, b['max']), b['max'])
+    return min(lim.get(c, 0), b['max'])  # sem referência de hoje = não avisa
 
 
 def interessa(perfil, x, b, lim):
@@ -69,14 +112,14 @@ def interessa(perfil, x, b, lim):
     if r.LIXO.search(x['subject']) or x['p'] < MIN[perfil]:
         return False
     if perfil == 'note':
-        return x['p'] < max(teto(b, lim, c) for c in lim)
+        return x['p'] <= max(teto(b, lim, c) for c in lim)
     m = r.mod_iphone(x['subject']) or r.mod_iphone(x['props'].get('Modelo'))
     gb = re.search(r'\b(64|128|256|512)\s*(?:gb|g\b|giga)', x['subject'] + ' ' + x['props'].get('Memória interna', ''), re.I)
     if gb and gb.group(1) == '64':
         return False
     if not m:
         return bool(re.search('iphone', x['subject'], re.I)) and not re.search(r'iphone\s*([4-9]|x|se)', x['subject'], re.I)
-    return m in r.IPH and r.MIN_IPH[m[:2]] <= x['p'] < teto(b, lim, m)
+    return m in r.IPH and r.MIN_IPH[m[:2]] <= x['p'] <= teto(b, lim, m)
 
 
 def sem_ia(perfil, x):
@@ -132,17 +175,27 @@ def avisa(perfil, x, v, b, lim):
     """Devolve False só se era para avisar e o Telegram falhou."""
     if not v.get('total') or not r.vale(perfil, {**v, 'total': 0}):
         return True
-    ok = [c for c in cats(perfil, v) if v['total'] < teto(b, lim, c)]
+    if v['total'] > max(teto(b, lim, c) for c in lim) or v.get('face_id') == 'ruim':
+        return True
+    if perfil == 'note':
+        semia = str(v.get('defeitos') or '').startswith('SEM IA')
+        if PECAS.search(str(v.get('defeitos') or '')) or not (semia or bom('note', v)) or (v.get('cpu') and v.get('classe') not in ('i5', 'i7')):
+            return True
+        if not confere_note(v):
+            o.log(f"[{b['nome']}] foto desmente o anúncio: {x['url']}")
+            return True
+    ok = [c for c in cats(perfil, v) if v['total'] <= teto(b, lim, c)]
     if not ok:
         return True
     r.olha_fotos(v)
     v['fb'] = (o.ler(PESQ, {}).get('fb') or {}).get(v.get('modelo')) if perfil == 'iphone' else None
-    cab = f"🔔 <b>{html.escape(b['nome'])}</b>\nMais barato que hoje em: " + ', '.join(f'{html.escape(c)} (era R$ {r.R(teto(b, lim, c))})' for c in ok)
+    cab = f"🔔 <b>{html.escape(b['nome'])}</b>\nIgual ou mais barato que os que você chamou: " + ', '.join(f'{html.escape(c)} (até R$ {r.R(teto(b, lim, c))})' for c in ok)
     if x.get('antes'):
         cab += f"\n⬇️ baixou de R$ {r.R(x['antes'])}"
     corpo = re.sub(r'^<b>1\. ', '<b>', r.linha(perfil, v, 1))
     mid = o.mandar(cab + f"\n{html.escape(x['subject'])}\n" + corpo, (v.get('fotos') or [None])[0])
     if mid:
+        v['avisou'] = True
         o.registrar_aviso(mid, b, {'listId': x['id'], 'subject': x['subject'], 'priceValue': x['priceValue'], 'url': x['url']},
                           {'resumo': v.get('resumo'), 'alerta': v.get('defeitos')})
     return bool(mid)
@@ -154,9 +207,11 @@ def ciclo(S=None):
     for b in [b for b in o.ler(o.BUSCAS, []) if b.get('tipo') == 'revenda' and b.get('ativa', True)]:
         perfil = b['perfil']
         try:
-            if perfil not in S and not ativar(perfil, S):
+            if perfil not in S and not ativar(perfil, S, b):
                 continue
             P = S[perfil]
+            if b.get('lim'):  # dona 30/12: preço dos anúncios em que ela mandou mensagem
+                P['lim'] = b['lim']
             for x in novos(perfil, b, S):
                 P['pend'][x['id']] = x
             fila = list(P['pend'].values())[:40]
@@ -174,7 +229,7 @@ def ciclo(S=None):
                         continue  # tenta na próxima volta
                 if avisa(perfil, x, v, b, P['lim']):
                     P['pend'].pop(x['id'], None)
-                    avisados += 1 if v.get('total') and any(v['total'] < teto(b, P['lim'], c) for c in cats(perfil, v)) and r.vale(perfil, {**v, 'total': 0}) else 0
+                    avisados += bool(v.get('avisou'))
             if len(P['vistos']) > 30000:
                 P['vistos'] = dict(list(P['vistos'].items())[-20000:])
             P['ultima'], P['erro'] = time.strftime('%d/%m %H:%M'), None
@@ -198,7 +253,7 @@ if __name__ == '__main__' and 'ensaio' in sys.argv:
     todas = [{'id': 98, 'nome': 'ensaio note', 'tipo': 'revenda', 'perfil': 'note', 'max': 350}, {'id': 99, 'nome': 'ensaio iphone', 'tipo': 'revenda', 'perfil': 'iphone', 'max': 3000}]
     ler = o.ler
     o.ler = lambda p, padrao: todas if p == o.BUSCAS else ler(p, padrao)
-    tudo = {c: 350 for c in ('i5/i7', 'i3', '8 GB ou mais')}
+    tudo = {c: 350 for c in ('i5/i7 com 8 GB ou mais', 'i5/i7 com 4 a 7 GB')}
     agora = time.time()
     novos_ = novos
     globals()['novos'] = lambda perfil, b, S: novos_(perfil, b, S)[:5]

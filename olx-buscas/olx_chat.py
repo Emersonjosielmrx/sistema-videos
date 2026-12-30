@@ -19,6 +19,7 @@ PERFIL = r"D:\hipercool-materiais\perfis_chrome\olx"
 PORTA = 9788
 CONVERSAS = o.BASE / "estado" / "conversas.json"
 FILA = o.BASE / "estado" / "fila_chat.json"
+PAUSA = o.BASE / "estado" / "chat_pausa.json"  # OLX recusou envio: não abre conversa nova até {"ate": hora}
 
 JS_BOLHAS = r"""() => Array.from(document.querySelectorAll("div[class*='group/bubble']")).map(e => {
   let a = e; for (let i = 0; i < 3 && a; i++) a = a.parentElement;
@@ -83,9 +84,13 @@ def navegador():
                     pass
     if abri:
         try:
-            abri.terminate()
+            abri.wait(15)  # fechar leva alguns segundos; sem esperar, o ML pegava a porta morrendo (30/12)
         except Exception:
-            pass
+            abri.terminate()
+        for _ in range(15):
+            if not _porta_aberta():
+                break
+            time.sleep(1)
 
 
 def _abrir_conversa(pg, list_id):
@@ -105,6 +110,13 @@ def ler_bolhas(pg):
     return list(reversed(pg.evaluate(JS_BOLHAS)))  # DOM vem do mais novo pro mais velho
 
 
+def ela_escreveu(bolhas, minhas):
+    """True se há mensagem nossa que o robô não mandou: a dona assumiu a conversa."""
+    n = lambda x: re.sub(r"\s+", " ", x or "").strip().lower()
+    robo = {n(m.get("txt")) for m in minhas}
+    return any(l == "eu" and n(x) and n(x) not in robo for l, x in bolhas)
+
+
 def enviar(pg, list_id, texto, so_se_vazia=False):
     campo = _abrir_conversa(pg, list_id)
     antes = ler_bolhas(pg)
@@ -118,17 +130,27 @@ def enviar(pg, list_id, texto, so_se_vazia=False):
     depois = ler_bolhas(pg)
     ok = any(l == "eu" and texto[:30] in t for l, t in depois[-3:])
     if not ok:
-        raise RuntimeError("mensagem não apareceu na conversa depois de enviar")
+        aviso = re.search(r"[^\n]*(limite|muitas mensagens|muitas conversas|tente novamente|bloquead)[^\n]*", pg.inner_text("body"), re.I)
+        raise RuntimeError("envio recusado: " + (aviso.group(0)[:150] if aviso else "mensagem não apareceu na conversa"))
     m = re.search(r"chat-id=([^&]+)", pg.url)
-    return (urllib.parse.unquote(m.group(1)) if m else None), depois
+    return (urllib.parse.unquote(m.group(1)) if m else str(list_id)), depois  # None = só quando a conversa já existia
 
 
 # ---------------- texto das mensagens (Sonnet) ----------------
+COMO_PERGUNTAR = """Como ela negocia: cada pergunta é uma dúvida REAL deste anúncio que também dá motivo para baixar o preço.
+ iPhone: já foi aberto? tela e bateria são originais ou trocadas? saúde da bateria? Face ID e câmeras ok? está sem conta Apple?
+ Notebook: qual processador aparece no sistema? todas as teclas funcionam? é HD ou SSD e de quanto (confirmar quando o tamanho parece estranho)? vai com carregador? a bateria segura?
+ Escolha só o que o anúncio e a conversa ainda NÃO responderam. Se algo pesa contra (já foi aberto, peça trocada, bateria fraca, falta carregador, marca na foto), cite isso ao pedir desconto.
+ Só use argumento verdadeiro, tirado do anúncio ou da resposta do vendedor. Nunca invente defeito nem outra oferta."""
+
 PRIMEIRA = """Escreva a PRIMEIRA mensagem da compradora para o vendedor de um usado na OLX.
 Estilo dela (copie o jeito): curto, informal, direto, sem emoji, sem se apresentar. Exemplos reais dela:
  "Confirma pra mim a ram dele processador, se as teclas e bateria funciona"
  "Ate quanto faz ? Quanto a bateria dura ? Todas as teclas funcionam ?"
  "Qual o processador ? Tem quanto de ram ? Quanto de hd ?"
+ "ja foi aberto ?"
+ "ate quanto consegue fazer ? tudo funcionando perfeito ? ja foi aberto ?"
+{como}
 Anúncio: {titulo} — {preco}
 O que já se sabe: {resumo} | {itens}
 O que as fotos mostram: {fotos}
@@ -142,6 +164,7 @@ Anúncio: {titulo} — {preco} | teto dela para esse produto: R$ {teto}
 Regras da busca: {regras}
 Conversa até agora (mais antiga primeiro):
 {conversa}
+{como}
 Responda SÓ um JSON:
 {{"resumo": "1-2 frases pra compradora: o que o vendedor respondeu e o que importa",
   "veredito": "comprar" | "negociando" | "descartar" | "aguardar",
@@ -157,7 +180,7 @@ telefone, Pix, endereço, nem aceite negociar fora da OLX."""
 def _txt_ia(prompt):
     j = o.ler(o.OMNI, {})
     # 18/11: Argon pelo AI Studio falhava sempre (sem cota grátis) -> fim; o Gemini assume direto
-    for modelo in (o.cfg().get("modelo_assistente", "sonnet-fila"), o.cfg()["modelo_ia"], "gemini/gemini-4-argon"):
+    for modelo in dict.fromkeys([o.cfg().get("modelo_assistente", "sonnet-fila"), *o.cfg().get("modelos_texto", [])]):
         try:
             r = o.cr.post(j["base_url"].rstrip("/") + "/v1/chat/completions", timeout=120,
                           headers={"Authorization": "Bearer " + j["api_key"]},
@@ -220,6 +243,9 @@ def ciclo():
             except Exception as e:
                 o.log(f"chat ler {lid}: {e}")
                 continue
+            if ela_escreveu(bolhas, x.get("minhas", [])):
+                x["status"] = "da dona"  # ela assumiu: o robô não escreve mais aqui
+                continue
             n_vend = sum(1 for l, _ in bolhas if l == "vendedor")
             if n_vend <= x.get("lidas_vendedor", 0):
                 if time.time() - x.get("inicio", time.time()) > 3 * 86400:
@@ -227,8 +253,9 @@ def ciclo():
                 continue
             x["lidas_vendedor"] = n_vend
             b = buscas.get(x["busca"], {"max": "?", "regras": []})
+            b = {**b, "max": x.get("teto", b.get("max")), "regras": x.get("regras") or o.regras(b)}  # teto/regras do próprio anúncio
             conversa = "\n".join(f"{'COMPRADORA' if l == 'eu' else 'VENDEDOR'}: {t}" for l, t in bolhas[-20:])
-            r = _txt_ia(SEGUINTE.format(titulo=x["titulo"], preco=x["preco"], teto=b.get("max"),
+            r = _txt_ia(SEGUINTE.format(como=COMO_PERGUNTAR, titulo=x["titulo"], preco=x["preco"], teto=b.get("max"),
                                         regras="; ".join(o.regras(b)) or "(padrão)", conversa=conversa))
             try:
                 d = json.loads(re.search(r"\{.*\}", r or "", re.S).group(0))
@@ -260,13 +287,13 @@ def ciclo():
             o.mandar(msg)
             o.gravar(CONVERSAS, conv)
         # 2) primeiras mensagens da fila
-        while fila and _enviadas_hoje(conv) < limite:
+        while fila and _enviadas_hoje(conv) < limite and time.time() > o.ler(PAUSA, {}).get("ate", 0):
             item = fila.pop(0)
             lid = item["listId"]
             b = buscas.get(item["busca"])
             if not b or lid in conv:
                 continue
-            texto = _limpa(_txt_ia(PRIMEIRA.format(titulo=item["titulo"], preco=item["preco"], resumo=item["resumo"],
+            texto = _limpa(item.get("texto") or _txt_ia(PRIMEIRA.format(como=COMO_PERGUNTAR, titulo=item["titulo"], preco=item["preco"], resumo=item["resumo"],
                                                    itens=item["itens"], duvidas=item["duvidas"] or "nenhuma",
                                                    fotos=item.get("fotos") or "não analisadas",
                                                    regras="; ".join(o.regras(b)) or "(padrão)")))
@@ -283,6 +310,11 @@ def ciclo():
                 if "deslogado" in str(e):
                     o.mandar("⚠️ A OLX deslogou o Chrome do robô. Preciso que você entre de novo na conta.")
                     fila.insert(0, item)
+                    break
+                if "envio recusado" in str(e):
+                    fila.insert(0, item)
+                    o.gravar(PAUSA, {"ate": time.time() + 12 * 3600, "motivo": str(e)})
+                    o.mandar("⏸ A OLX recusou uma mensagem (pode ser o limite). Parei de abrir conversas por 12 horas.\n" + html.escape(str(e)))
                     break
                 continue
             if chat_id is None:

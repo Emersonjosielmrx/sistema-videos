@@ -545,20 +545,21 @@
    "email": "emersonjosiel2031@gmail.com",
    "apelido": "emersonjosiel2031",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-27T05:53",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-12-30T03:58",
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 512,
-    "erros": 175,
-    "seg_total": 38532.4
+    "ok": 526,
+    "erros": 177,
+    "seg_total": 41026.2
    },
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "volta_exata": false,
    "voltou_em": "2026-12-14T03:14",
    "confirmar_volta": true,
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "espera_min": 14,
+   "sem_cota_ate": "2026-12-30T04:14"
   },
   {
    "email": "entrevistacomia@gmail.com",

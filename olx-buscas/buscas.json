@@ -31,7 +31,7 @@
    "sem controle ou sem cabo pode aprovar, mas colocar isso no alerta",
    "se o anúncio não diz se funciona, marcar estado incerto, aprovar e pôr no alerta: 'perguntar se funciona perfeitamente'"
   ],
-  "ultima": "30/12 00:05",
+  "ultima": "30/12 03:55",
   "erro": null,
   "codigo": {
    "tem": "ps ?4|play ?station ?4|play ?4",
@@ -46,7 +46,11 @@
   "tipo": "revenda",
   "perfil": "note",
   "max": 350,
-  "regras": []
+  "regras": [],
+  "lim": {
+   "i5/i7 com 8 GB ou mais": 335,
+   "i5/i7 com 4 a 7 GB": 288
+  }
  },
  {
   "id": 3,
@@ -56,6 +60,13 @@
   "tipo": "revenda",
   "perfil": "iphone",
   "max": 3000,
-  "regras": []
+  "regras": [],
+  "lim": {
+   "12": 785,
+   "12 pro": 885,
+   "12 pro max": 1005,
+   "13": 1000,
+   "13 pro max": 1225
+  }
  }
 ]

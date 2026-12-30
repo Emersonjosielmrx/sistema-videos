@@ -1,4 +1,4 @@
-# Os nossos Shorts medidos — 29/12 23:29
+# Os nossos Shorts medidos — 30/12 03:29
 
 Gerado por `medir_nossos.py` (sem IA). Medidos 1043: elegíveis 376, não elegíveis 599, sem dado 68. Elegível = o feed deu o lote de teste (Fable ER_01).
 
@@ -16,7 +16,7 @@ Gerado por `medir_nossos.py` (sem IA). Medidos 1043: elegíveis 376, não elegí
 | vol_2s | -16.50 | -16.60 |
 | vol_dif | 0.40 | 0.30 |
 | silencio_ini_s | 0.00 | 0.00 |
-| pct_media | 58.05 | 50.87 |
+| pct_media | 57.84 | 50.87 |
 
 ### Elegível (A) x não elegível (B) — no MESMO canal (25 canais)
 
@@ -30,7 +30,7 @@ Gerado por `medir_nossos.py` (sem IA). Medidos 1043: elegíveis 376, não elegí
 | vol_2s | +0.10 | 14 / 11 |
 | vol_dif | +0.15 | 13 / 11 |
 | silencio_ini_s | +0.00 | 2 / 0 |
-| pct_media | +2.43 | 17 / 8 |
+| pct_media | +2.43 | 16 / 9 |
 
 ## 2. Entre os elegíveis: 2º lote x só o 1º
 
@@ -60,14 +60,14 @@ Gerado por `medir_nossos.py` (sem IA). Medidos 1043: elegíveis 376, não elegí
 | vol_2s | -0.10 | 7 / 10 |
 | vol_dif | -0.10 | 6 / 11 |
 | silencio_ini_s | +0.00 | 0 / 1 |
-| pct_media | +35.42 | 19 / 0 |
+| pct_media | +35.42 | 18 / 1 |
 
 ## 3. Duração
 
 | duração | n | % elegível | mediana % assistido (elegíveis) |
 |---|---|---|---|
 | 0–20 s | 138 | 38% | 105.86 |
-| 20–30 s | 239 | 43% | 66.23 |
+| 20–30 s | 239 | 43% | 66.15 |
 | 30–45 s | 243 | 46% | 56.25 |
 | 45–60 s | 136 | 34% | 46.4 |
 | 60–90 s | 176 | 36% | 40.03 |
