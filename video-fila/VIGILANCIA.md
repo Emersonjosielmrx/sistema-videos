@@ -1,24 +1,25 @@
-# Vigilância 24 h — 2026-12-31T07:51:20
+# Vigilância 24 h — 2026-12-31T11:50:58
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (19)
+## Alarmes desta volta (20)
 - tarefa AdvanceSolar_Reel DESLIGADA
-- tarefa AdvanceSolar_Carrossel terminou com erro 267014
 - tarefa GloboSolar_Reel terminou com erro 267014
-- Carrossel Advance Solar: sem sucesso há 646 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 561 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 644 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 519 h (limite 30 h)
+- facebook: mesmo erro 16x em 6 h
+- facebook: mesmo erro 9x em 6 h
+- facebook: mesmo erro 7x em 6 h
+- Carrossel Advance Solar: sem sucesso há 650 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 565 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 648 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 523 h (limite 30 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - celulares: 5 celulares fora do adb
-- [ronda] TAREFAS COM ERRO: AdvanceSolar_Carrossel (0x41306, 30 22:00)
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 31 06:10)
 - [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 31 06:20)
-- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 30 21:20)
-- [ronda] PRODUCAO DE VIDEO: !! parceiro parado ha 84 h (limite 30 h)
-- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 395 h (limite 30 h)
+- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 31 09:20)
+- [ronda] PRODUCAO DE VIDEO: !! parceiro parado ha 88 h (limite 30 h)
+- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 399 h (limite 30 h)
 - [ronda] asusx: [asusx] !! FORA
 - [ronda] hp: !! servicos falhos: systemd-coredump@4-1306338-0.service systemd-coredump@6-1681366-0.service systemd-coredump@8-1885124-0.service
 - [ronda] x200ma: [x200ma] !! FORA

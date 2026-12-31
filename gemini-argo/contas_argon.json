@@ -42,13 +42,13 @@
    "email": "comoseriasecomia@gmail.com",
    "apelido": "comoseriasecomia",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-30T09:35",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-31T09:46",
+   "erros_seguidos": 1,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 1190,
-    "erros": 243,
+    "erros": 244,
     "seg_total": 44351.8
    },
    "ultimo_erro": "comoseriasecomia: ressincronização pelo cofre falhou (conta deslogada?)",
@@ -385,12 +385,12 @@
    "email": "inovarecap@gmail.com",
    "apelido": "inovarecap",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-31T02:15",
-   "erros_seguidos": 2,
+   "ultimo_uso": "2026-12-31T08:23",
+   "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 289,
-    "erros": 209,
+    "erros": 210,
     "seg_total": 14921.2
    },
    "volta_exata": false,
@@ -465,12 +465,12 @@
    "email": "fabiovideoseducativos@gmail.com",
    "apelido": "fabiovideoseducativos",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-30T13:45",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-12-31T08:05",
+   "erros_seguidos": 2,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 253,
-    "erros": 161,
+    "erros": 162,
     "seg_total": 11980.5
    },
    "ultimo_erro": "fabiovideoseducativos: ressincronização pelo cofre falhou (conta deslogada?)",
@@ -545,20 +545,19 @@
    "email": "emersonjosiel2031@gmail.com",
    "apelido": "emersonjosiel2031",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-31T04:54",
+   "ultimo_uso": "2026-12-31T11:41",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 571,
-    "erros": 178,
-    "seg_total": 46528.9
+    "ok": 575,
+    "erros": 179,
+    "seg_total": 47089.4
    },
-   "ultimo_erro": "passou de 580s (a VPS já desistiu)",
+   "ultimo_erro": "passou de 580s (a VPS já desistiu): corto para não gastar cota",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "volta_exata": false,
    "voltou_em": "2026-12-14T03:14",
-   "confirmar_volta": true,
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "confirmar_volta": true
   },
   {
    "email": "entrevistacomia@gmail.com",
