@@ -13525,5 +13525,93 @@
    "leielucro": 1.0,
    "fatochocante": 1.0
   }
+ },
+ "veo:fatos_bizarros_20261231_115602": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fatochocante": 10.0,
+   "clinicalucrativaia": 4.0,
+   "fiodameada": 3.0,
+   "historiasemframes": 2.0,
+   "animenoturno": 0.0,
+   "cenareact": 0.0
+  }
+ },
+ "veo:corpo_humano_20261231_113644": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fatochocante": 10.0,
+   "clinicalucrativaia": 5.0,
+   "codigobilhao3d": 2.0,
+   "fiodameada": 2.0,
+   "historiasemframes": 1.0,
+   "animenoturno": 0.0
+  }
+ },
+ "veo:fatos_bizarros_20261231_124924": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fatochocante": 8.0,
+   "fiodameada": 6.0,
+   "historiasemframes": 3.0,
+   "cenareact": 2.0,
+   "animenoturno": 1.0,
+   "codigobilhao3d": 1.0
+  }
+ },
+ "veo:recenas_ia_20261231_122118": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "cenareact": 7.0,
+   "animenoturno": 6.0,
+   "fatochocante": 5.0,
+   "fiodameada": 4.0,
+   "empresariointeligenteia": 3.0,
+   "assistiainvestimentos": 2.0
+  }
+ },
+ "veo:stand-up_ia_20261231_140927": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fiodameada": 4.0,
+   "fatochocante": 3.0,
+   "animenoturno": 2.0,
+   "cenareact": 2.0,
+   "historiasemframes": 1.0,
+   "inovaremanhwabr": 0.0
+  }
+ },
+ "veo:dicas_financeir_20261231_134543": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "assistiainvestimentos": 7.0,
+   "codigobilhao3d": 6.0,
+   "empresariointeligenteia": 5.0,
+   "vendasqueescalam": 4.0,
+   "leielucro": 3.0,
+   "clinicalucrativaia": 3.0
+  }
+ },
+ "veo:mitos_vs_verdad_20261231_150807": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fatochocante": 8.0,
+   "fiodameada": 7.0,
+   "historiasemframes": 5.0,
+   "codigobilhao3d": 4.0,
+   "assistiainvestimentos": 3.0,
+   "cenareact": 2.0
+  }
+ },
+ "veo:recordes_mundia_20261231_144749": {
+  "canais": "bfca41ddf6",
+  "notas": {
+   "fatochocante": 9.0,
+   "fiodameada": 6.0,
+   "cenareact": 3.0,
+   "historiasemframes": 2.0,
+   "animenoturno": 1.0,
+   "codigobilhao3d": 1.0
+  }
  }
 }

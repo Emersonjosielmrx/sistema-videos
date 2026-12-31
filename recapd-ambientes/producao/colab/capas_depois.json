@@ -2697,5 +2697,28 @@
   "estado": "segurado",
   "tentativas": 0,
   "em": "2026-12-31T07:41"
+ },
+ {
+  "canal": "novo_animenoturno",
+  "vid": "4bwKtD6eDzQ",
+  "pasta": "D:\\hipercool-materiais\\animes recap\\videos laterais\\dungeon-meshi_cap1_20261231",
+  "params": {
+   "anime": "Dungeon Meshi",
+   "cap": 1,
+   "texto": "MUDANÇA DE TOM",
+   "cena": "ELE PARECIA APENAS UM ANIME DE CULINÁRIA MAS ESCONDIA UM segredo aterrorizante",
+   "protagonista": "adult male, messy light hair, determined expression, wearing leather armor with adventurer gear, holding a sword, fantasy dungeon background",
+   "generos": [
+    "fantasia",
+    "aventura",
+    "comedia"
+   ],
+   "formato": "16:9",
+   "source_url": "https://www.youtube.com/watch?v=DwuniJH94fc"
+  },
+  "publicar": false,
+  "estado": "segurado",
+  "tentativas": 0,
+  "em": "2026-12-31T12:51"
  }
 ]

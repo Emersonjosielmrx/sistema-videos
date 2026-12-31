@@ -1,0 +1,113 @@
+{
+ "conta": "futebolcom.ia2",
+ "produto": "cardapio_digital",
+ "marca": "Cardápio Digital",
+ "titulo": "Agilize pedidos com cardápio digital e IA no WhatsApp",
+ "legenda": "Otimize o atendimento do seu negócio com um cardápio digital integrado ao WhatsApp.\nVeja as opções no link do perfil.\n\n👉 Chame no direct • link no perfil\n\n#cardapiodigital #delivery #restaurante #lanchonete #gestaoderestaurante",
+ "roteiro": {
+  "gancho_tela": "Vendas perdidas no WhatsApp?",
+  "pergunta_cliente": "Tem cardápio com fotos para eu ver as opções?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Eu perdia muito tempo digitando o menu e fotos para cada cliente que me procurava.",
+    "visual": "apresentador",
+    "cenario_en": "standing at the counter of a small, tidy and well-lit Brazilian snack bar",
+    "destaques": [
+     "perdia muito tempo",
+     "menu e fotos"
+    ],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261216_044829_2.png"
+   },
+   {
+    "rotulo": "Como funciona",
+    "fala": "Agora, o cliente acessa o cardápio digital pelo celular e a IA atende sem interrupções.",
+    "visual": "veo",
+    "prompt_en": "a customer's hand navigating a digital food menu with clear photos on a smartphone screen, cinematic lighting",
+    "destaques": [
+     "acessa o cardápio",
+     "IA atende"
+    ]
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Com o atendimento automático, o pedido chega pronto no meu WhatsApp e não perco mais vendas.",
+    "visual": "apresentador",
+    "cenario_en": "standing at the counter of a small, tidy and well-lit Brazilian snack bar",
+    "destaques": [
+     "pedido chega pronto",
+     "não perco mais vendas"
+    ],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261216_044829_2.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_futebolcom.ia2_20261216_044829_2.png"
+   }
+  ],
+  "legenda": "Otimize o atendimento do seu negócio com um cardápio digital integrado ao WhatsApp.\nVeja as opções no link do perfil.",
+  "titulo": "Agilize pedidos com cardápio digital e IA no WhatsApp",
+  "modelo_roteiro": "antigravity/gemini-3.8-flash-tiered (Argon falhou)",
+  "pauta_id": "pauta_antes_depois_atendimento",
+  "pauta_tipo": "antes_depois",
+  "tempo_roteiro_s": 76,
+  "tentativas_roteiro": 2
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "moana",
+ "efeito_transicao": "glitch",
+ "trilha": "calm_chill.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\futebolcom.ia2_20261231_134452\\dono_3.mp4",
+ "duracao_s": 29.94,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-31T15:24:15",
+ "variante": "dono_abre_fecha_veo_meio",
+ "cenas_dono_feitas": [
+  1,
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [
+  2
+ ],
+ "veo_extra_feitos": [],
+ "veo_total": 3,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 3.98,
+   "fala": "Tem cardápio com fotos para eu ver as opções?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 3.98,
+   "fim": 11.19,
+   "fala": "Eu perdia muito tempo digitando o menu e fotos para cada cliente que me procurava.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 11.19,
+   "fim": 18.75,
+   "fala": "Agora, o cliente acessa o cardápio digital pelo celular e a IA atende sem interrupções.",
+   "tipo": "veo"
+  },
+  {
+   "n": 3,
+   "ini": 18.75,
+   "fim": 26.1,
+   "fala": "Com o atendimento automático, o pedido chega pronto no meu WhatsApp e não perco mais vendas.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 26.1,
+   "fim": 29.94,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ]
+}
