@@ -2,6 +2,18 @@
  "_leia": "09/11 dona: 'prioridade aos vídeos que dão mais visualizações, independente do canal' + autorização dos canais novos (8 escolhidos pela dona 09/11 21h30 (lista colada), pesquisa de 09/11, conferida na página). O alimentador (cliente.py alimentar) pega DESTA lista primeiro, do mais visto pro menos, 1 por vez; vídeo já feito/enviado é pulado; lista vazia = só o canal normal. FONTES_PRIORIDADE=0 desliga. tipo: anime | manhwa.",
  "videos": [
   {
+   "id": "emqdZgqRxBE",
+   "canal": "Cold Karma Manhwa",
+   "views": 196493,
+   "min": 64,
+   "titulo": "My Cruel CEO Wife Abandoned Me—Then I Lost My Memory and Forgot Our Marriage! | Manhwa Recap",
+   "tipo": "manhwa",
+   "canal_destino": "novo_ia_agora_h3n",
+   "tema": "ex_arrependida",
+   "garimpado": "2026-12-31",
+   "parecido": true
+  },
+  {
    "id": "eO8D0v-bqQ4",
    "canal": "Manhwa Fresh",
    "views": 672417,
@@ -2679,6 +2691,7 @@
   "eO8D0v-bqQ4",
   "eRJ1kFR196s",
   "eRtXIsVbJko",
+  "emqdZgqRxBE",
   "fH-Wy_tDk80",
   "f_zcwjp3DUE",
   "gI-8SneqmR4",

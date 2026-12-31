@@ -406,12 +406,12 @@
    "email": "emersongenc@gmail.com",
    "apelido": "emersongenc",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-29T05:05",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-12-31T05:45",
+   "erros_seguidos": 2,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 290,
-    "erros": 183,
+    "erros": 184,
     "seg_total": 11075.8
    },
    "ultimo_erro": "emersongenc: ressincronização pelo cofre falhou (conta deslogada?)",
@@ -545,19 +545,20 @@
    "email": "emersonjosiel2031@gmail.com",
    "apelido": "emersonjosiel2031",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-31T03:25",
+   "ultimo_uso": "2026-12-31T04:54",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 564,
+    "ok": 571,
     "erros": 178,
-    "seg_total": 45535.2
+    "seg_total": 46528.9
    },
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "volta_exata": false,
    "voltou_em": "2026-12-14T03:14",
-   "confirmar_volta": true
+   "confirmar_volta": true,
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "entrevistacomia@gmail.com",

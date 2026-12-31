@@ -1,0 +1,118 @@
+{
+ "conta": "inovarecrm",
+ "produto": "crm_chatwoot",
+ "marca": "Inovare CRM",
+ "titulo": "Como unificar o histórico de atendimento do seu cliente",
+ "legenda": "Evite falhas de comunicação e mantenha seu atendimento alinhado com um histórico unificado.\nConfira o link no perfil para conhecer nossa solução. 🚀\n\n👉 Chame no direct • link no perfil",
+ "roteiro": {
+  "gancho_tela": "Informações conflitantes no atendimento",
+  "pergunta_cliente": "Como evitar que atendentes passem informações diferentes ao mesmo cliente?",
+  "blocos": [
+   {
+    "rotulo": "O problema",
+    "fala": "Eu perdia credibilidade quando dois atendentes passavam informações desencontradas sobre o mesmo atendimento. Era muito frustrante.",
+    "visual": "apresentador",
+    "prompt_en": "a professional man with glasses standing in a clean, modern, well-lit office, soft daylight, professional attire, cinematic",
+    "cenario_en": "a tidy, well-lit professional office with a desk and minimal decor",
+    "destaques": [
+     "informações desencontradas",
+     "muito frustrante"
+    ],
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261227_163527_1.png"
+   },
+   {
+    "rotulo": "Como resolvemos",
+    "fala": "O CRM Chatwoot IA unifica o histórico de chamados e todo o atendimento em uma única tela.",
+    "visual": "apresentador",
+    "prompt_en": "a professional man with glasses standing in a clean, modern, well-lit office, soft daylight, professional attire, cinematic",
+    "cenario_en": "a tidy, well-lit professional office with a desk and minimal decor",
+    "destaques": [
+     "unifica o histórico",
+     "única tela"
+    ],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261227_163527_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261227_163527_1.png"
+   },
+   {
+    "rotulo": "O resultado",
+    "fala": "Hoje minha equipe atende com segurança, pois consulta o histórico completo antes de qualquer resposta ao cliente.",
+    "visual": "apresentador",
+    "prompt_en": "a professional man with glasses standing in a clean, modern, well-lit office, soft daylight, professional attire, cinematic",
+    "cenario_en": "a tidy, well-lit professional office with a desk and minimal decor",
+    "destaques": [
+     "atende com segurança",
+     "histórico completo"
+    ],
+    "conversa": [],
+    "foto_fixa": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261227_163527_1.png",
+    "foto_dono": "D:\\veo\\fotos_na_hora\\produto_inovarecrm_20261227_163527_1.png"
+   }
+  ],
+  "legenda": "Evite falhas de comunicação e mantenha seu atendimento alinhado com um histórico unificado.\nConfira o link no perfil para conhecer nossa solução. 🚀",
+  "titulo": "Como unificar o histórico de atendimento do seu cliente",
+  "modelo_roteiro": "antigravity/gemini-3.8-flash-tiered (Argon falhou)",
+  "pauta_id": "retrabalho_historico_ausente",
+  "pauta_tipo": "dor",
+  "tempo_roteiro_s": 62,
+  "tentativas_roteiro": 1
+ },
+ "voz": "pt-BR-FranciscaNeural",
+ "voz_clonada": "pica_pau",
+ "efeito_transicao": "eletrico",
+ "trilha": "calm_chill.mp3",
+ "veo": "D:\\video-fila\\produto_tmp\\inovarecrm_20261231_062029\\dono_3.mp4",
+ "duracao_s": 32.78,
+ "trava_final": {
+  "ok": true,
+  "motivos": []
+ },
+ "formato": "explicativo+veo",
+ "gerado_em": "2026-12-31T07:24:53",
+ "variante": "dono_tres",
+ "cenas_dono_feitas": [
+  1,
+  2,
+  3
+ ],
+ "mesma_foto": false,
+ "veo_broll_feitos": [],
+ "veo_extra_feitos": [],
+ "veo_total": 3,
+ "cenas": [
+  {
+   "n": 0,
+   "ini": 0.0,
+   "fim": 5.56,
+   "fala": "Como evitar que atendentes passem informações diferentes ao mesmo cliente?",
+   "tipo": "pergunta"
+  },
+  {
+   "n": 1,
+   "ini": 5.56,
+   "fim": 13.32,
+   "fala": "Eu perdia credibilidade quando dois atendentes passavam informações desencontradas sobre o mesmo atendimento. Era muito frustrante.",
+   "tipo": "dono"
+  },
+  {
+   "n": 2,
+   "ini": 13.32,
+   "fim": 21.07,
+   "fala": "O CRM Chatwoot IA unifica o histórico de chamados e todo o atendimento em uma única tela.",
+   "tipo": "dono"
+  },
+  {
+   "n": 3,
+   "ini": 21.07,
+   "fim": 28.84,
+   "fala": "Hoje minha equipe atende com segurança, pois consulta o histórico completo antes de qualquer resposta ao cliente.",
+   "tipo": "dono"
+  },
+  {
+   "n": 4,
+   "ini": 28.84,
+   "fim": 32.78,
+   "fala": "Chame a gente no direct.",
+   "tipo": "cartao"
+  }
+ ]
+}

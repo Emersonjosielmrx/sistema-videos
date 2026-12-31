@@ -5763,5 +5763,45 @@
   "descricao": "Flash de luz/brilho intenso em momentos de ação",
   "origem": "aplicado pela sessão: Advance Solar ad (motion design)",
   "em": "2026-12-29T20:29:54"
+ },
+ {
+  "descricao": "Ritmo de narração sincronizado com a troca de quadros",
+  "origem": "aplicado pela sessão: Agenda IA: Implementado técnicas de ritmo de narração.",
+  "em": "2026-12-31T05:39:26"
+ },
+ {
+  "descricao": "Legenda ultra-compacta de 1 a 2 palavras com amarelo vibrante e glow/sombra suave sem caixa de fundo",
+  "origem": "aplicado pela sessão: Agenda IA: Implementado legendas compactas.",
+  "em": "2026-12-31T05:39:30"
+ },
+ {
+  "descricao": "Nome dos personagens aparece em legenda amarela junto com eles (ex: 'AO VELHO', 'FILHO THEO', 'NICOLE')",
+  "origem": "aplicado pela sessão: Agenda IA: Implementado destaque de funcionalidades em cores.",
+  "em": "2026-12-31T05:39:35"
+ },
+ {
+  "descricao": "Referência cultural brasileira deslocada no final ('Leon, meu Deus, se eu tivesse que lidar com essa gente na Espanha')",
+  "origem": "reprovado pela sessão: nao se aplica a video de produto",
+  "em": "2026-12-31T05:47:09"
+ },
+ {
+  "descricao": "Inserção de gráfico ou dado específico (ex: '+12%') com moldura vermelha.",
+  "origem": "aplicado pela sessão: Aplicado em src/videos/inovarecrm_20261231_062029/Video.tsx na cena 3, adicionando uma caixa com borda vermelha e texto para destacar o resultado do atendimento seguro.",
+  "em": "2026-12-31T07:33:55"
+ },
+ {
+  "descricao": "Raios/traços de energia conectando personagens",
+  "origem": "aplicado pela sessão: inovarecrm_20261231_062029 - Implementação de efeitos visuais para melhoria da qualidade do motion design do projeto.",
+  "em": "2026-12-31T07:38:35"
+ },
+ {
+  "descricao": "Efeito espelhado/simétrico no personagem (s. 3.4)",
+  "origem": "aplicado pela sessão: inovarecrm_20261231_062029 - Implementação de efeitos visuais para melhoria da qualidade do motion design do projeto.",
+  "em": "2026-12-31T07:38:35"
+ },
+ {
+  "descricao": "Balão de pensamento oval contendo imagem realista/fotográfica dentro da animação",
+  "origem": "aplicado pela sessão: inovarecrm_20261231_062029 - Implementação de efeitos visuais para melhoria da qualidade do motion design do projeto.",
+  "em": "2026-12-31T07:38:36"
  }
 ]

@@ -1,21 +1,23 @@
-# Regras aprendidas (atualizado 31/12 02:08, depois de advance_novoestrela_20261230_214052)
-1. Manter rosto, pescoço e torso 100% livres de sobreposição, enquadrando ou recortando o apresentador fora da faixa de legenda (y=1320–1450) e de logos/textos.
-2. Garantir movimento contínuo (>25% de mudança visual por cena) com elementos cinéticos, infográficos e movimento de câmera em todo o vídeo, inclusive no CTA e na cena final.
-3. Executar gancho de alto impacto nos primeiros 2 s com >40% de movimento e estética nativa de Reels (camadas animadas e tipografia cinética desde o frame 1), proibindo slides estáticos.
-4. Construir o CTA e o cartão final com hierarquia visual distinta, animação contínua (>25% de movimento em fundo, botão e textos) e ausência absoluta de redundância textual.
-5. Manter todos os elementos visuais e textuais dentro estritamente da zona segura (y=150–1580) com margens laterais mínimas de 60 px.
-6. Usar tamanho mínimo de fonte de 32 px em qualquer texto (títulos ≥48 px) com contraste mínimo de 4.5:1 e zero erros ortográficos ou gramaticais.
-7. Seguir estritamente os fatos do briefing, proibindo inventar números, percentuais, prazos, preços, garantias ou criar tautologias textuais.
-8. Animar entrada e saída de todos os textos, ícones e caixas com spring, slide, scale ou reveal (0,2–0,4 s) e micro-movimento contínuo, proibindo aparições estáticas ou repetitivas.
-9. Alternar layout, composição, posicionamento e mecânica de movimento a cada cena (tela dividida, card de UI, texto cinético, paralaxe), proibindo repetir estruturas idênticas.
-10. Utilizar transições dinâmicas e fluidas entre todas as cenas (slide/push, whip-pan, zoom-through ou mask wipe em 0,25–0,45 s), proibindo cortes secos ou fades simples.
-11. Agrupar legendas em 3–5 palavras na faixa y=1320–1450 com fundo de opacidade mínima de 85% e fonte ≥32 px.
-12. Usar caixas de fundo de alto contraste com cantos arredondados (mínimo 24 px) em todos os textos sobrepostos, evitando blocos estáticos concorrentes.
-13. Limitar textos sobrepostos a 5–7 palavras por segmento para garantir leitura rápida e sem cortes de frase.
-14. Aplicar movimento contínuo (zoom, pan ou drift de 2–4%) em todas as fotos e B-rolls para evitar imagens congeladas, variando a direção entre cenas.
-15. Exibir o logotipo oficial da marca de forma clara, legível e com movimento animado no cartão final.
-16. Sincronizar estritamente textos, ícones e elementos visuais com a narração e o tema exato da cena, proibindo textos genéricos, redundantes ou visuais desconexos.
-17. Validar que todas as roupas e logotipos do apresentador correspondem estritamente ao kit de marca autorizado, eliminando elementos estranhos à marca.
-18. Manter consistência absoluta do apresentador ao longo do vídeo, proibindo a troca de personagens.
-19. Representar dados financeiros ou numéricos do briefing exclusivamente por infográficos animados ou elementos gráficos dinâmicos, nunca como texto estático.
-20. Escalar elementos e mockups de interface para ocupar ≥75% da largura da tela com texto interno ≥34 px.
+# Regras aprendidas (atualizado 31/12 06:47, depois de globosolarenergiag_20261231_022046)
+1. 1. Rosto, pescoço e torso 100% livres de sobreposição, enquadrando o apresentador fora da faixa de legenda (y=1320–1450).
+2. 2. Movimento contínuo (>30% de mudança visual) com elementos cinéticos, infográficos e câmera em todo o vídeo, inclusive no CTA.
+3. 3. Gancho (primeiros 2 s) com >40% de movimento, tipografia cinética e elementos animados desde o frame 1.
+4. 4. CTA e cartão final com hierarquia visual, animação contínua e presença obrigatória do @perfil da marca.
+5. 5. Zona segura estrita (y=150–1580, margens laterais ≥60 px).
+6. 6. Fonte mínima 32 px (títulos ≥48 px) e contraste ≥4.5:1.
+7. 7. Revisão ortográfica rigorosa de todo texto exibido na tela antes da renderização.
+8. 8. Fatos estritamente do briefing (proibido inventar números, preços ou prazos).
+9. 9. Animação de entrada/saída (spring/slide/scale, 0,2–0,4 s) em todos os elementos visuais.
+10. 10. Alternar layouts e mecânicas de movimento a cada cena (proibido repetir estruturas).
+11. 11. Transições fluidas (slide/push, zoom-through, 0,25–0,45 s) entre todas as cenas (proibido cortes secos).
+12. 12. Legendas y=1320–1450, 3–5 palavras, fundo opacidade ≥85% e fonte ≥32 px.
+13. 13. Caixas de fundo de alto contraste com cantos arredondados (≥24 px) em todos os textos.
+14. 14. Textos sobrepostos com 5–7 palavras por segmento para leitura rápida.
+15. 15. Movimento contínuo (zoom/pan, 2–4%) em todas as fotos e B-rolls (variar direção entre cenas).
+16. 16. Logotipo oficial da marca animado no cartão final.
+17. 17. Sincronização estrita de textos/elementos com a narração.
+18. 18. Roupas e logotipos do apresentador conforme kit de marca autorizado.
+19. 19. Consistência absoluta do apresentador (proibido trocar).
+20. 20. Dados financeiros/numéricos via infográficos animados (proibido texto estático).
+21. 21. Mockups de interface ocupando ≥75% da tela com fonte interna ≥34 px.
+22. 22. Tipografia cinética obrigatória em todos os textos (proibido slides estáticos estilo PowerPoint).

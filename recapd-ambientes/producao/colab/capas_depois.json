@@ -2673,5 +2673,29 @@
   "estado": "segurado",
   "tentativas": 0,
   "em": "2026-12-30T20:54"
+ },
+ {
+  "canal": "novo_animenoturno",
+  "vid": "AEEP9_r1V_c",
+  "pasta": "D:\\hipercool-materiais\\animes recap\\videos laterais\\perfect-world_cap1_20261231",
+  "params": {
+   "anime": "Perfect World",
+   "cap": 1,
+   "texto": "O SEGREDO REVELADO",
+   "cena": "Resumo de anime: O confronto contra o Tigre Branco e a fuga do Reino Celestial",
+   "protagonista": "Young man, long dark hair, intense expression, wearing traditional ancient oriental warrior robes with intricate patterns, holding a glowing sword, forest background with magical energy effects.",
+   "generos": [
+    "acao",
+    "fantasia",
+    "aventura",
+    "poder"
+   ],
+   "formato": "16:9",
+   "source_url": "https://www.youtube.com/watch?v=cbylUaNcZQM"
+  },
+  "publicar": false,
+  "estado": "segurado",
+  "tentativas": 0,
+  "em": "2026-12-31T07:41"
  }
 ]

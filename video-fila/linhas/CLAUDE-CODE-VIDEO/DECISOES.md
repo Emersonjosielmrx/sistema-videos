@@ -1,5 +1,6 @@
 # CLAUDE-CODE-VIDEO — DECISÕES (mais nova em cima)
 
+- 31/12 04:07 [melhorador] APLICADO: Obrigatoriedade de memes e engajamento (remotion/EDITOR.md) — hipótese: Torna obrigatória a aplicação correta do catálogo de memes e engajamento conforme pedido da dona, aumentando a retenção.; base 1ª versão 7.08; julga em 2 vídeo(s) de anuncio; desfazer: copiar 20261231_040714_EDITOR.md de volta. Modelos: {'analista': 'agy/gemini-3.8-flash-high', 'propositor': 'agy/gemini-3.8-flash-high', 'critico': 'agy/gemini-3.8-flash-high'}
 - 30/12 21:40 [melhorador] ficou: Refinar regras de memes e engajamento — 1ª versão 6.42 → 6.75
 - 30/12 13:52 [melhorador] APLICADO: Refinar regras de memes e engajamento (remotion/EDITOR.md) — hipótese: Atender o pedido da dona sobre memes exclusivos de entretenimento e engajamento direcionado aumenta a retenção e alinhamento estratégico.; base 1ª versão 6.42; julga em 2 vídeo(s) de anuncio; desfazer: copiar 20261230_135213_EDITOR.md de volta. Modelos: {'analista': 'agy/gemini-3.8-flash-high', 'propositor': 'agy/gemini-3.8-flash-high', 'critico': 'agy/gemini-3.8-flash-high'}
 - 30/12 12:22 [melhorador] DESFEITO — NÃO REPROPOR: refinar_zona_segura_texto — 1ª versão caiu 6.33 → 5.75

@@ -1,7 +1,7 @@
 import React from 'react';
 import {registerRoot, Composition} from 'remotion';
-import {Raiz} from './videos/inovarecrm_20261226_154517/Video';
-import briefing from '../trabalhos/inovarecrm_20261226_154517/public/briefing.json';
+import {Raiz} from './videos/inovarecrm_20261231_062029/Video';
+import briefing from '../trabalhos/inovarecrm_20261231_062029/public/briefing.json';
 
 export const Root = () => {
   return (
