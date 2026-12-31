@@ -319,7 +319,8 @@
     "delta": 1,
     "motivo": "encheu o teto, sem bloqueio"
    }
-  ]
+  ],
+  "viral_desde": "2026-12-31T17:28:39"
  },
  "cartucho_react": {
   "degrau": 5,

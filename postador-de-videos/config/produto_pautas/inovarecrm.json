@@ -279,6 +279,132 @@
    "ideia": "O gestor teme que a plataforma não acompanhe as mudanças do seu processo, descobrindo a flexibilidade da personalização a partir do Chatwoot.",
    "pergunta_cliente": "O sistema continua atendendo se os processos da minha empresa mudarem?",
    "criada": "2026-12-12T20:08:45"
+  },
+  {
+   "id": "demora_historico",
+   "tipo": "dor",
+   "ideia": "Clientes ficam frustrados ao repetir a mesma história para diferentes atendentes, problema resolvido pelo histórico unificado do nosso CRM.",
+   "pergunta_cliente": "Como evitar que o cliente tenha que explicar o problema várias vezes?",
+   "criada": "2026-12-31T16:07:41"
+  },
+  {
+   "id": "etiquetas_renovacao",
+   "tipo": "caso_de_uso",
+   "ideia": "Uso de etiquetas customizadas no CRM para identificar clientes próximos ao vencimento de contrato, facilitando o trabalho de retenção.",
+   "pergunta_cliente": "Consigo organizar meus clientes por data de renovação no sistema?",
+   "criada": "2026-12-31T16:07:41"
+  },
+  {
+   "id": "separacao_vendas_suporte",
+   "tipo": "pergunta_frequente",
+   "ideia": "Como configurar o CRM para separar conversas de vendas de solicitações de suporte técnico usando a mesma interface do Chatwoot.",
+   "pergunta_cliente": "Dá para separar o que é venda do que é suporte no mesmo chat?",
+   "criada": "2026-12-31T16:07:41"
+  },
+  {
+   "id": "medo_treinamento",
+   "tipo": "objeção",
+   "ideia": "Dúvida comum sobre a complexidade do sistema, mostrando como a interface intuitiva do Chatwoot personalizado reduz o tempo de treinamento da equipe.",
+   "pergunta_cliente": "Minha equipe vai demorar muito para aprender a usar esse sistema?",
+   "criada": "2026-12-31T16:07:41"
+  },
+  {
+   "id": "ia_resumo_conversa",
+   "tipo": "como_funciona",
+   "ideia": "A IA analisa o histórico de conversas longas e gera um resumo em segundos para o atendente assumir o ticket sem ler tudo.",
+   "pergunta_cliente": "Como a IA ajuda o atendente a entender um caso antigo rapidamente?",
+   "criada": "2026-12-31T16:07:41"
+  },
+  {
+   "id": "metas_sem_dados",
+   "tipo": "antes_depois",
+   "ideia": "De gestores que chutam metas por falta de dados para uma gestão baseada no funil de vendas integrado ao CRM.",
+   "pergunta_cliente": "O sistema me entrega relatórios de desempenho da equipe?",
+   "criada": "2026-12-31T16:07:41"
+  },
+  {
+   "id": "notas_internas",
+   "tipo": "caso_de_uso",
+   "ideia": "Uso de notas internas dentro dos tickets para que o suporte passe informações confidenciais para a equipe de vendas sem que o cliente veja.",
+   "pergunta_cliente": "Posso deixar observações internas para a equipe dentro do chat?",
+   "criada": "2026-12-31T16:07:41"
+  },
+  {
+   "id": "campos_personalizados",
+   "tipo": "pergunta_frequente",
+   "ideia": "Esclarecimento sobre a possibilidade de criar campos personalizados no CRM para capturar dados específicos do nicho do cliente.",
+   "pergunta_cliente": "Posso criar campos específicos para o meu tipo de produto?",
+   "criada": "2026-12-31T16:07:41"
+  },
+  {
+   "id": "ia_humanizada",
+   "tipo": "objeção",
+   "ideia": "Empresário receoso de que a IA deixe o atendimento 'robótico', demonstrando que ela atua como suporte para o humano, não substituto.",
+   "pergunta_cliente": "A IA tira o tom humano do meu atendimento?",
+   "criada": "2026-12-31T16:07:41"
+  },
+  {
+   "id": "caos_multicanal",
+   "tipo": "antes_depois",
+   "ideia": "De equipes sobrecarregadas respondendo WhatsApp, e-mail e site separadamente para a unificação total em um único painel de CRM.",
+   "pergunta_cliente": "Posso centralizar WhatsApp e outras redes em um só lugar?",
+   "criada": "2026-12-31T16:07:41"
+  },
+  {
+   "id": "falta_relatorio",
+   "tipo": "dor",
+   "ideia": "O gestor não consegue medir o gargalo do atendimento, resolvido através dos relatórios de performance de tickets no CRM.",
+   "pergunta_cliente": "Como sei qual atendente está sendo mais produtivo?",
+   "criada": "2026-12-31T16:07:41"
+  },
+  {
+   "id": "ia_sugerindo_produtos",
+   "tipo": "caso_de_uso",
+   "ideia": "Uso da IA integrada ao CRM para sugerir produtos complementares ao cliente baseando-se no histórico de compras anterior.",
+   "pergunta_cliente": "A IA pode ajudar o vendedor a vender mais com base no que o cliente já comprou?",
+   "criada": "2026-12-31T16:07:41"
+  },
+  {
+   "id": "retencao_tickets",
+   "tipo": "pergunta_frequente",
+   "ideia": "Como o sistema de tickets ajuda a reverter insatisfações ao manter o registro centralizado de todo o processo de resolução.",
+   "pergunta_cliente": "Um cliente insatisfeito tem mais chances de ser retido com esse sistema?",
+   "criada": "2026-12-31T16:07:41"
+  },
+  {
+   "id": "custo_separado",
+   "tipo": "objeção",
+   "ideia": "Dúvida sobre o investimento, demonstrando a economia de assinar uma solução integrada em vez de vários softwares de CRM e Helpdesk.",
+   "pergunta_cliente": "Vale a pena trocar minhas ferramentas atuais por uma única plataforma?",
+   "criada": "2026-12-31T16:07:41"
+  },
+  {
+   "id": "fluxo_qualificacao",
+   "tipo": "como_funciona",
+   "ideia": "Demonstrar a transição do lead qualificado pelo bot de IA para um humano, que recebe o histórico completo no CRM.",
+   "pergunta_cliente": "Como o lead passa do bot para o atendente humano?",
+   "criada": "2026-12-31T16:07:41"
+  },
+  {
+   "id": "busca_inteligente",
+   "tipo": "antes_depois",
+   "ideia": "Do tempo perdido procurando mensagens antigas em e-mails vs a busca inteligente com histórico de tickets no CRM.",
+   "pergunta_cliente": "Quanto tempo minha equipe perde procurando dados de clientes antigos?",
+   "criada": "2026-12-31T16:07:41"
+  },
+  {
+   "id": "erros_cadastro",
+   "tipo": "dor",
+   "ideia": "Funcionários esquecem de registrar dados no CRM, problema resolvido pelo fluxo obrigatório do sistema personalizado.",
+   "pergunta_cliente": "Como forçar a equipe a preencher os dados do cliente no sistema?",
+   "criada": "2026-12-31T16:07:41"
+  },
+  {
+   "id": "gestao_vip",
+   "tipo": "caso_de_uso",
+   "ideia": "Gestão de clientes VIP utilizando o CRM para identificar o perfil e priorizar automaticamente tickets destes clientes na fila.",
+   "pergunta_cliente": "Posso dar um atendimento preferencial para meus clientes mais importantes?",
+   "criada": "2026-12-31T16:07:41"
   }
  ]
 }
