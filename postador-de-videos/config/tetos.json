@@ -2359,9 +2359,9 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-31T01:07:58",
     "ultimo_sinal": {
-     "em": "2026-12-30T15:26:38",
+     "em": "2026-12-30T20:13:16",
      "tipo": "sessao_expirada",
-     "maquina": "?"
+     "maquina": "pc1"
     },
     "historico": [
      {
@@ -4662,9 +4662,9 @@
    "desde": "2026-10-29T22:09:34",
    "ultimo_degrau": "2026-10-29T22:09:34",
    "ultimo_sinal": {
-    "em": "2026-12-30T17:56:04",
+    "em": "2026-12-30T20:13:16",
     "tipo": "sessao_expirada",
-    "conta": "e4487017"
+    "conta": "solarmundo195"
    },
    "historico": [
     {

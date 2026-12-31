@@ -428,7 +428,7 @@ def teto(b, v):
     """Teto do TOTAL. Com "bonus" na busca (28/12): base + valor por controle extra (além do 1º) + valor por HD de 1 TB ou mais."""
     n = b.get("bonus")
     if not n:
-        return int(b["max"])
+        return int(b.get("teto_total") or b["max"])
     return min(int(b["max"]), n["base"] + valor_extras(b, v))
 
 

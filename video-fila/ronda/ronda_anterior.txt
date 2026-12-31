@@ -1,54 +1,55 @@
-RONDA AUTOMATICA 30/12 18:20 (PC1)
+RONDA AUTOMATICA 30/12 22:20 (PC1)
 ########## PC1
-RONDA PC1 30/12 18:20
-[MAQUINA] D livre 2,6 GB | C livre 19 GB | RAM livre 8,4 GB | commit 23,3 GB | CPU 69%
+RONDA PC1 30/12 22:20
+[MAQUINA] D livre 2,1 GB | C livre 18,9 GB | RAM livre 7,6 GB | commit 24,1 GB | CPU 50%
   !! DISCO D QUASE CHEIO (preparo de celular para abaixo de 3 GB)
 [POSTAGEM] ligada
 [TAREFAS COM ERRO] 5
   - BuscarFontesCampeas (0x1, 30 06:10)
   - DecisorAB (0x1, 30 06:20)
-  - GloboSolar_Reel (0x41306, 30 17:20)
-  - MSEnergy_VigiaClientes (0x1, 30 18:15)
+  - GloboSolar_Reel (0x41306, 30 21:20)
+  - MSEnergy_VigiaClientes (0x1, 30 22:15)
   - Produto_Videos (0x41306, 30 13:41)
 [LACOS] todos vivos
-[PONTES KAGGLE/COLAB] 70 portas abertas
+[PONTES KAGGLE/COLAB] 71 portas abertas
 [CELULARES adb] 0 conectados (esperado 5: A2 G20 A3 S20 S20U): 
-[ALARMES DO VIGIA] (relatorio de 8 min atras)
+[ALARMES DO VIGIA] (relatorio de 9 min atras)
   - tarefa AdvanceSolar_Reel DESLIGADA
   - facebook: mesmo erro 16x em 6 h
   - facebook: mesmo erro 9x em 6 h
   - facebook: mesmo erro 7x em 6 h
-  - Carrossel Advance Solar: sem sucesso há 632 h (limite 30 h)
-  - Carrossel Globo Solar: sem sucesso há 547 h (limite 30 h)
-  - Reel Advance Solar: sem sucesso há 630 h (limite 30 h)
-  - Reel Globo Solar: sem sucesso há 505 h (limite 30 h)
-  - TikTok: sem sucesso há 9 h (limite 8 h)
+  - Facebook Inovare Manhwa Hindi: 0 Reels hoje
+  - Facebook Inovare Manhwa Thai: 0 Reels hoje
+  - Facebook Inovare Manga Indonesia: 0 Reels hoje
+  - Facebook Entrevista com IA: 0 Reels hoje
+  - Carrossel Advance Solar: sem sucesso há 636 h (limite 30 h)
+  - Carrossel Globo Solar: sem sucesso há 551 h (limite 30 h)
+  - Reel Advance Solar: sem sucesso há 634 h (limite 30 h)
+  - Reel Globo Solar: sem sucesso há 509 h (limite 30 h)
   - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
   - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
   - celulares: 5 celulares fora do adb
-  - [ronda] TAREFAS COM ERRO: AdvanceSolar_Carrossel (0x41306, 30 14:00)
+  - [ronda] TAREFAS COM ERRO: AdvanceSolar_Carrossel (0x41306, 30 18:00)
   - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 30 06:10)
   - [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 30 06:20)
-  - [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 381 h (limite 30 h)
+  - [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 385 h (limite 30 h)
   - [ronda] asusx: [asusx] !! FORA
   - [ronda] hp: !! servicos falhos: systemd-coredump@4-1306338-0.service systemd-coredump@6-1681366-0.service systemd-coredump@8-1885124-0.service
   - [ronda] sti: !! DISCO ACIMA DE 85% (85%)
   - [ronda] x200ma: [x200ma] !! FORA
-[RELATORIOS VELHOS] Diario supervisor (7 h), Estado fila Facebook (4 h)
-[ANUNCIOS REMOTION] ultimo: msenergycap_20261230_170046 (0,4 h atras)
-[LOGS COM TRACEBACK no fim do log (mexidos na ultima hora)] produto_videos.log (2), gemini_aprendiz.log (1), vigia_clientes.log (6)
+[RELATORIOS VELHOS] Diario supervisor (11 h)
+[ANUNCIOS REMOTION] ultimo: advance_novoestrela_20261230_214052 (0,1 h atras)
+[LOGS COM TRACEBACK no fim do log (mexidos na ultima hora)] gemini_aprendiz.log (1), vigia_clientes.log (6)
 [FACEBOOK] pontes: 18558 ok, 18569 ok / travas de PID morto: 0 / bloqueios 368 em 2h: 0
 [CELULARES] posts PRONTO hoje: 0 / ultimo: 17/12 18:58:15 20261219_2105_A3_el2054: PRONTO 
-  !! nenhum post de celular ha mais de 4 h
-[SUPERVISOR] Shorts parceiro AGENDADO hoje: 345 / TikTok OK hoje: 76
-[INSTAGRAM] OK hoje: 18 / falhas de link publico (uguu/litterbox): 0 / ultimo OK: 18:17
+[SUPERVISOR] Shorts parceiro AGENDADO hoje: 432 / TikTok OK hoje: 89
+[INSTAGRAM] OK hoje: 30 / falhas de link publico (uguu/litterbox): 0 / ultimo OK: 22:12
 [TAREFAS ATRASADAS] nenhuma
-  !! TAREFA NOVA no PC1 (incluir na lista mestra): OlxLoginVisivel
-[INVENTARIO] 291 tarefas / novas: 1 / sumiram: 0
+[INVENTARIO] 291 tarefas / novas: 0 / sumiram: 0
 [HANDOFFS 24h no PC1] 
-[VIEWS 24h x 24h antes] 24 canais medidos | coleta de 0 h atras
+[VIEWS 24h x 24h antes] 24 canais medidos | coleta de 1 h atras
   !! VIEWS DESABARARAM: Clínica Lucrativa IA 599->126 (ganho do dia anterior -> ultimas 24 h)
-[KAGGLE] GPUs curto 0/46 | longo 0/11 | reserva na meta 3/21 | balanco de 0.2 h atras | canais sem estoque: 4
+[KAGGLE] GPUs curto 0/46 | longo 0/11 | reserva na meta 2/21 | balanco de 0.2 h atras | canais sem estoque: 4
   !! NENHUMA GPU do Kaggle rodando
 [ESTADO] arquivos .json de controle conferidos em 15 pastas | vazios/quebrados: 0
 [CATALOGO] 41 projetos (ativo 32, parado 4, parcial 4, teste 1) | 221 tarefas com dono | 24 avulsas | sem dono: 32 | avisos: 33
@@ -77,50 +78,50 @@ RONDA PC1 30/12 18:20
   !! AVISO catalogo: TAREFA SEM DONO no catalogo (ligada): LongoHibrido_Noite
   !! AVISO catalogo: TAREFA SEM DONO no catalogo (ligada): MoverCelPostadosDrive_02dez
   !! AVISO catalogo: TAREFA SEM DONO no catalogo (desligada): MusicasRVC
-[PRODUCAO DE VIDEO] (do catalogo) ok: parceiro 20h, anuncios 3h, empresas 3h, produtos 0h, ia-midia 1h
-  !! manhwa-react parado ha 382 h (limite 30 h)
-  !! celulares parado ha 8 h (limite 8 h)
-[UNIFICACAO] 7 dia(s) de uso real, 115556 processos | vivos reais 1193 | mortos candidatos 2221 | python: PRONTA para trocar 4, falta no principal 1, ja no principal 93, sem uso registrado ainda 78, so manual 2
+[PRODUCAO DE VIDEO] (do catalogo) ok: parceiro 1h, anuncios 2h, empresas 2h, produtos 4h, ia-midia 0h
+  !! manhwa-react parado ha 386 h (limite 30 h)
+  !! celulares parado ha 12 h (limite 8 h)
+[UNIFICACAO] 7 dia(s) de uso real, 118625 processos | vivos reais 1220 | mortos candidatos 2220 | python: PRONTA para trocar 4, falta no principal 1, ja no principal 93, sem uso registrado ainda 78, so manual 2
 [O QUE ESTA SEGURADO] PROJETO 1, CANAL 20 (python D:\sistema\catalogo\motivos.py)
 [MAQUINAS] 23 na lista unica | ssh config desta maquina: 22 conferidas | diferentes: 0
 ########## NOTEBOOKS
 [asusx] !! FORA
-[hp] disco 41% | carga 0.01 | ram livre 6057 MB | ligado desde 2026-12-19 08:13:56
+[hp] disco 41% | carga 1.52 | ram livre 6041 MB | ligado desde 2026-12-19 08:13:56
   !! servicos falhos: systemd-coredump@4-1306338-0.service systemd-coredump@6-1681366-0.service systemd-coredump@8-1885124-0.service 
-  temperatura max 57 C
-[sti] disco 85% | carga 0.14 | ram livre 6608 MB | ligado desde 2026-12-29 08:55:17
+  temperatura max 58 C
+[sti] disco 85% | carga 0.04 | ram livre 6582 MB | ligado desde 2026-12-29 08:55:17
   !! DISCO ACIMA DE 85% (85%)
-  temperatura max 52 C
+  temperatura max 51 C
 [x200ma] !! FORA
-[itau] disco 42% | carga 0.71 | ram livre 9942 MB | ligado desde 2026-12-30 11:41:18
-  temperatura max 56 C
+[itau] disco 42% | carga 0.00 | ram livre 10731 MB | ligado desde 2026-12-30 11:41:18
+  temperatura max 54 C
 [asus] !! FORA
 ########## VPS
-[hermes-prod] disco 68% | ram livre 6136 MB
+[hermes-prod] disco 68% | ram livre 5992 MB
   !! backup_v2.log: [backup] ERRO: container infra_postgres não encontrado
-[hermes-staging] disco 36% | ram livre 17051 MB
+[hermes-staging] disco 36% | ram livre 17049 MB
   !! container parou recente: zap3d-coleta Exited (0) 39 minutes ago
-  !! container parou recente: evo3_evolution.1.w3ai1zcn8li5chyuhfkkrfqxn Exited (137) 20 minutes ago
-  !! container parou recente: evo3_evolution.1.nff72l5xnes1ldjcopice5db6 Exited (137) 6 hours ago
-  !! container parou recente: evo3_evolution.1.1kndxsw37l0yfcni5evjh30oi Exited (137) 12 hours ago
-  !! container parou recente: wuzapi_wuzapi.1.dx4uopk0gzo765x3fk87zltnv Exited (1) 24 hours ago
-  !! container parou recente: evo3_evolution.1.n8weodfe8o1pkhiuj6prgf19y Exited (137) 18 hours ago
-  !! container parou recente: wuzapi_wuzapi.1.5v2jm6v71a54ghk75jlsmwfnx Exited (255) 24 hours ago
-  !! container parou recente: hermes_call_refactor_hermes-call-refactor.1.1rp28z98ep1dylgx4k1x05ok6 Exited (255) 24 hours ago
-[hermes-bloqueio] disco 90% | ram livre 7109 MB
-  !! container parou recente: fluxia_teste_marmitas.1.56yvts9ju91homk44m44c576b Exited (0) 22 hours ago
-  !! container parou recente: fluxia_teste_marmitas.1.ylwussclfbsx1ib0318ody93o Exited (255) 24 hours ago
-  !! container parou recente: fluxia_teste_marmitas.1.jcrgifezlyytaq898na0r99v9 Exited (0) 32 hours ago
-  !! container parou recente: fluxia_teste_marmitas.1.t8nrgeheo48uer3bxtkdqjgis Exited (0) 33 hours ago
-  !! container parou recente: fluxia_fluxia.1.cvl1wffup77es58btkq1o5s51 Exited (255) 24 hours ago
-  !! container parou recente: n8n_worker2_n8n_worker2.1.w8jlh0w9ite4g5oib5y0cglr2 Exited (255) 24 hours ago
-  !! container parou recente: licibot_painel.1.p4q55tkvezm98yzm03til2xt2 Exited (255) 24 hours ago
-  !! container parou recente: video-oficina.1.77q3q8at9m19nf8raql7j7hsi Exited (255) 24 hours ago
-  !! VPS hermes-bloqueio DISCO ACIMA DE 85% (90%)
+  !! container parou recente: evo3_evolution.1.w3ai1zcn8li5chyuhfkkrfqxn Exited (137) 4 hours ago
+  !! container parou recente: evo3_evolution.1.nff72l5xnes1ldjcopice5db6 Exited (137) 10 hours ago
+  !! container parou recente: evo3_evolution.1.1kndxsw37l0yfcni5evjh30oi Exited (137) 16 hours ago
+  !! container parou recente: wuzapi_wuzapi.1.dx4uopk0gzo765x3fk87zltnv Exited (1) 28 hours ago
+  !! container parou recente: evo3_evolution.1.n8weodfe8o1pkhiuj6prgf19y Exited (137) 22 hours ago
+  !! container parou recente: wuzapi_wuzapi.1.5v2jm6v71a54ghk75jlsmwfnx Exited (255) 28 hours ago
+  !! container parou recente: hermes_call_refactor_hermes-call-refactor.1.1rp28z98ep1dylgx4k1x05ok6 Exited (255) 28 hours ago
+[hermes-bloqueio] disco 91% | ram livre 6912 MB
+  !! container parou recente: fluxia_teste_marmitas.1.56yvts9ju91homk44m44c576b Exited (0) 26 hours ago
+  !! container parou recente: n8n_editor2_n8n_editor2.1.1el6jykxtppe9hlnl0en89zx9 Exited (137) 37 minutes ago
+  !! container parou recente: fluxia_teste_marmitas.1.ylwussclfbsx1ib0318ody93o Exited (255) 28 hours ago
+  !! container parou recente: fluxia_teste_marmitas.1.jcrgifezlyytaq898na0r99v9 Exited (0) 36 hours ago
+  !! container parou recente: fluxia_teste_marmitas.1.t8nrgeheo48uer3bxtkdqjgis Exited (0) 37 hours ago
+  !! container parou recente: fluxia_fluxia.1.cvl1wffup77es58btkq1o5s51 Exited (255) 28 hours ago
+  !! container parou recente: n8n_worker2_n8n_worker2.1.w8jlh0w9ite4g5oib5y0cglr2 Exited (255) 28 hours ago
+  !! container parou recente: licibot_painel.1.p4q55tkvezm98yzm03til2xt2 Exited (255) 28 hours ago
+  !! VPS hermes-bloqueio DISCO ACIMA DE 85% (91%)
 ########## CELULARES
 [s20] !! sem ssh
-[s20ultra] ok | bateria 100% FULL | 35.7 C
-[a2] ok | bateria 100% FULL | 33.6 C
+[s20ultra] ok | bateria 100% FULL | 36.8 C
+[a2] ok | bateria 100% FULL | 34.8 C
 [a3] !! sem ssh
 [g20] !! sem ssh
 ########## OMARCHY (creditos das IAs, vigias, chats - gravado pela Omarchy)
@@ -185,4 +186,4 @@ RONDA PC1 30/12 18:20
    dona: oi
    chat: Oi! Como posso ajudar?
 (omarchy.txt gravado 28/11 13:47)
-  !! parte da Omarchy velha ha 46353 min (Omarchy desligada ou timer ronda-omarchy parado)
+  !! parte da Omarchy velha ha 46592 min (Omarchy desligada ou timer ronda-omarchy parado)

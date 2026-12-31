@@ -94,6 +94,17 @@ for v in o.ler(E / 'avisos.json', {}).values():
             C[k] = {'perfil': 'iphone', 'p': 0, 'total': 0, 'tit': v['titulo'], 'url': v['url'], 'cat': m, 'desc': f"{v.get('resumo')} | defeitos: {v.get('alerta') or 'nenhum dito'}", 'visto': time.time()}
 
 
+b5, j5 = B.get(4), o.ler(o.VISTOS, {}).get('4', {})
+if b5:
+    try:
+        for a in o.baixar_anuncios(o.montar_url(b5)):
+            k = str(a['listId'])
+            if (j5.get(k) or {}).get('ok') and k not in C and k not in S['fora']:
+                C[k] = {'perfil': 'ps5', 'p': o.preco(a), 'total': 0, 'tit': a['subject'], 'local': a.get('location'), 'url': a['url'], 'desc': '', 'visto': time.time()}
+    except Exception as e:
+        falhou = falhou or 'PS5 ' + str(e)[:60]
+
+
 def confere(k):
     x = C[k]; d = abre(x['url'])
     if not d:
@@ -104,6 +115,8 @@ def confere(k):
             return None
         if not v['foto_obs'].startswith('não consegui'):
             x['foto'] = v['foto_obs']
+    if x['perfil'] == 'ps5':
+        x['desc'] = re.sub(r'\s+', ' ', d['descricao'])[:260]
     return {'frete': d.get('frete')}
 
 
@@ -130,15 +143,29 @@ o.gravar(ARQ, S)
 # ---------- nota: quanto fica abaixo do que vale ----------
 
 
+# número do anúncio cresce ~18 mil por hora: 'novo' = publicado nas últimas ~6 h e ainda não mostrado (anúncio antigo lido tarde não conta)
+RECENTE = max([int(k) for k in atuais] + [0]) - 110000
+
+
+def novo(k):
+    return C[k]['visto'] > antes > 0 and (C[k]['perfil'] != 'ps4' or int(k) > RECENTE)
+
+
 def folga(x):
     if x['perfil'] == 'ps4':  # meta dela: 800 + extras; Slim/Pro têm preferência
         return 800 + o.valor_extras(b1, x) + (50 if x['slim'] else 0) - x['total']
+    if x['perfil'] == 'ps5':
+        return 2000 - x['total'] if x['total'] else -9999
     ref = fb.get(x['cat']) if x['perfil'] == 'iphone' else fb.get('note i5')
     return ref[0] - x['total'] if ref and ref[2] >= 3 and x['total'] else -9999
 
 
+QUEBRA = re.compile(r'desliga(ndo)? sozinh|precisa(ndo)? de (reparo|conserto)|n[ãa]o liga|liga e desliga|defeito grave', re.I)
+
+
 def ordem(pf):
-    return sorted((k for k, x in C.items() if x['perfil'] == pf and not x.get('ruim') and folga(x) > -9999), key=lambda k: -folga(C[k]))
+    return sorted((k for k, x in C.items() if x['perfil'] == pf and not x.get('ruim') and folga(x) > -9999
+                   and not (pf != 'ps4' and QUEBRA.search(x['tit'] + ' ' + x['desc']))), key=lambda k: -folga(C[k]))
 
 
 def ia_ps4(k):
@@ -155,7 +182,7 @@ def ia_ps4(k):
 
 
 for _ in range(3):  # a IA lê os primeiros colocados; quem cai dá lugar ao próximo
-    l = [k for k in ordem('ps4')[:9] + [k for k in ordem('ps4') if C[k]['visto'] > antes > 0][:6] if C[k].get('lido') != C[k]['p']]
+    l = [k for k in ordem('ps4')[:9] + [k for k in ordem('ps4') if novo(k)][:6] if C[k].get('lido') != C[k]['p']]
     if not l or sobra() < 25:
         break
     for k, x in paralelo(ia_ps4, list(dict.fromkeys(l)), 3):
@@ -170,6 +197,8 @@ def linha(k):
     x = C[k]; ex = ''
     if x['perfil'] == 'ps4':
         ex = f"{'Slim/Pro' if x['slim'] else 'Fat ou não diz'} | controles {x['controles']} | hd {x['hd_gb']} | jogos em disco {x['jogos_fisicos']} | {'lido por IA' if x.get('lido') else 'SEM IA, conferir'}"
+    elif x['perfil'] == 'ps5':
+        ex = 'PS5'
     elif x['perfil'] == 'iphone':
         ex = f"iPhone {x['cat']} | bateria {x.get('bateria')} | em Paragominas a partir de {fb[x['cat']][0]}"
     else:
@@ -180,12 +209,12 @@ def linha(k):
 
 
 print('MELHORES', time.strftime('%d/%m %H:%M'), '| PS4 com entrega', len(atuais), 'aprovados', len(bons), 'ainda não lidos', faltou, '| falha:', falhou or 'nenhuma')
-for pf, n in (('ps4', 6), ('iphone', 4), ('note', 4)):
+for pf, n in (('ps4', 6), ('ps5', 4), ('iphone', 4), ('note', 4)):
     print(f'\n== MELHORES ATUAIS {pf}')
     for k in ordem(pf)[:n]:
         linha(k)
-for pf, n in (('ps4', 5), ('iphone', 3), ('note', 3)):
-    l = [k for k in ordem(pf) if C[k]['visto'] > antes > 0]
+for pf, n in (('ps4', 5), ('ps5', 4), ('iphone', 3), ('note', 3)):
+    l = [k for k in ordem(pf) if novo(k)]
     print(f'\n== NOVOS DA RODADA {pf}:', len(l), '' if antes else '(primeira vez: sem comparação)')
     for k in l[:n]:
         linha(k)

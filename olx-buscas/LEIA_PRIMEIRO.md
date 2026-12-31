@@ -106,3 +106,12 @@
 - O botão pede "pagamento online e Garantia da OLX"; não está provado que ativar isso sempre liga o envio. Anúncio que já tem pagamento online mas não tem envio não mostra o botão.
 - PS4 acima de 1000 até 1200 com 1 TB, ou 3+ controles, ou 2+ controles e 2+ jogos: oferta fixa de 1000 (`oferta_fixa` na busca 1, `vale_mil`). Slim e Pro vão na frente.
 - Voltar tudo: `.bak_30dez_m` e apagar `pedir_entrega.py`.
+
+## Duas listas no chat do Claude (dona, 30/12/2026, 20h)
+- `melhores.py` (só leitura): melhores ATUAIS e NOVOS da rodada, só com entrega ativa, PS4 primeiro. Catálogo em `estado/melhores.json`. `--teste` não grava a hora da rodada.
+- PS4: nota = 800 + extras (+50 se Slim/Pro) menos o total. iPhone e notebook: menor preço em Paragominas menos o total. Usa Kiro (Sonnet/Haiku) porque o Gemini da fila trava.
+- Chamado junto com `resumo_hora.py` por `E:\claude-central\olx-hora.ps1` (volta: `.bak_30dez_m`).
+
+## PS5 até R$ 2.000 (dona, 30/12/2026, 21h)
+- Busca 4: preço até 2000, total com frete até 2100 (`teto_total`). Com entrega: avisa e oferta R$ 100 a menos. Sem entrega: aperta "Solicitar" se houver botão e pergunta "envia pela olx pay ?" no chat; sem botão, só pergunta (status `perguntado`).
+- Descarta Portal, PS VR, controle, conta, tampa e PS4 com título de PS5. Entra em `melhores.py`. Voltar: `.bak_30dez_n`.

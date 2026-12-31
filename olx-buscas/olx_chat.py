@@ -221,7 +221,8 @@ DISPENSA = re.compile(r"procurar outro|n[aã]o (vou querer|quero mais|tenho (mai
 FECHA = re.compile(r"\b(fechad[oa]|fechamos|fecho|combinado|vou (comprar|levar|ficar com)|pode (enviar|postar))\b", re.I)
 
 
-ABRE = {1: ["Faz por {p} ? Tudo funcionando ? Qual a versao do firmware ? Ja foi aberto ?", "Consegue fazer por {p} ? Qual a versao do firmware dele ? Ja foi aberto ? Ta tudo funcionando ?"],
+ABRE = {4: ["Faz por {p} ? Vc envia pela olx pay ? Ta tudo funcionando ? Ja foi aberto ?", "Consegue fazer por {p} ? Envia pela olx pay ? Funciona tudo certinho ? Ja foi aberto ?"],
+        1: ["Faz por {p} ? Tudo funcionando ? Qual a versao do firmware ? Ja foi aberto ?", "Consegue fazer por {p} ? Qual a versao do firmware dele ? Ja foi aberto ? Ta tudo funcionando ?"],
         2: ["Faz por {p} ? Teclado, touchpad e tela funcionam ? Qual o processador ?", "Consegue fazer por {p} ? Qual o processador ? Todas as teclas e o pad funcionam ?"],
         3: ["Faz por {p} ? Ta sem conta apple ? Face id e tela funcionam ? Ja foi aberto ?", "Consegue fazer por {p} ? Ja foi aberto ? Ta livre de conta apple e o face id funciona ?"]}
 

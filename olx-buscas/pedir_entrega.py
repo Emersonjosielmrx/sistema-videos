@@ -13,6 +13,7 @@ import vigia_revenda as w
 ARQ = o.BASE / 'estado' / 'pedidos_entrega.json'
 PAGINAS = 8  # para antes, na primeira página sem novidade
 URL = {'ps4': 'https://www.olx.com.br/games/consoles-de-video-game?q=ps4&sf=1&ps=150&pe=1200',
+       'ps5': 'https://www.olx.com.br/games/consoles-de-video-game?q=ps5&sf=1&ps=700&pe=2000',
        'iphone': 'https://www.olx.com.br/celulares/apple?sf=1&ps=500&pe=1225',
        'note': 'https://www.olx.com.br/informatica/notebooks?sf=1&ps=100&pe=335'}
 MAX_DIA, POR_VOLTA, ESPERA_S, DIAS, LER = 20, 4, 45, 5, 25
@@ -29,7 +30,7 @@ def tem_botao(ad):
 
 def barato(perfil, a, b):
     """Mesmo critério das vigias, com o frete estimado. Devolve a leitura do anúncio, False, ou None se não deu para ler."""
-    if perfil == 'ps4':
+    if perfil in ('ps4', 'ps5'):
         det = o.detalhe(a['url'], b.get('cep'))
         v = o.julgar(a, b, det)
         if v is None:
@@ -52,7 +53,7 @@ def barato(perfil, a, b):
 
 def serve(perfil, a, b):
     """Corte pelo título e preço, antes de abrir."""
-    if perfil != 'ps4':
+    if perfil not in ('ps4', 'ps5'):
         return w.interessa(perfil, r.item(a), b, b['lim'])
     c, t = b['codigo'], a.get('subject') or ''
     return bool(re.search(c['tem'], t, re.I)) and not re.search(c['lixo'], t, re.I)
@@ -61,7 +62,7 @@ def serve(perfil, a, b):
 def procurar():
     S = o.ler(ARQ, {})
     vistos = S.get('vistos', {})
-    B = {'ps4' if not b.get('tipo') else b['perfil']: b for b in o.ler(o.BUSCAS, []) if b.get('ativa', True) and (b['id'] == 1 or b.get('lim'))}
+    B = {{1: 'ps4', 4: 'ps5'}.get(b['id']) or b['perfil']: b for b in o.ler(o.BUSCAS, []) if b.get('ativa', True) and (b['id'] in (1, 4) or b.get('lim'))}
     for perfil, b in B.items():
         achei = []
         for pg in range(1, PAGINAS + 1):
@@ -75,7 +76,8 @@ def procurar():
 
         def ve(a):
             try:
-                if not tem_botao(anuncio(a['url'])):
+                a['botao'] = tem_botao(anuncio(a['url']))
+                if not a['botao'] and perfil != 'ps5':  # PS5: sem o botão, pergunta pelo chat (dona 30/12)
                     return a, False
                 return a, barato(perfil, a, b)
             except Exception as e:
@@ -93,6 +95,14 @@ def procurar():
                     'v': {k: v.get(k) for k in ('resumo', 'itens', 'duvidas', 'controles', 'hd_gb', 'jogos_fisicos', 'total')}, 'total_estimado': round(v['total']), 'resumo': v.get('resumo'), 'status': 'fila', 'achado': time.time()})
             S['vistos'] = dict(list(vistos.items())[-20000:])
             o.gravar(ARQ, S)
+        for a, v in ok:
+            p = S['pedidos'][str(a['listId'])]
+            if not a['botao'] and p['status'] == 'fila':
+                with o.trava_arq:
+                    S = o.ler(ARQ, {})
+                    S['pedidos'][str(a['listId'])].update(status='perguntado', quando=time.time())
+                    o.gravar(ARQ, S)
+                mensagem(p)
         if res:
             o.log(f'pedir entrega [{perfil}]: {len(res)} lidos sem entrega, {len(ok)} baratos')
 
@@ -104,7 +114,7 @@ def conferir():
         return
     muda = {}
     for lid, p in S.get('pedidos', {}).items():
-        if p['status'] != 'pedido':
+        if p['status'] not in ('pedido', 'perguntado'):
             continue
         try:
             if (anuncio(p['x']['url']).get('olxDelivery') or {}).get('enabled'):
@@ -162,6 +172,8 @@ def mensagem(p):
             o.gravar(c.FILA, F)
         return
     of = c.oferta(b, a)
+    if p['perfil'] == 'ps5':  # a mensagem pronta já pergunta do envio; fica atrás dos PS4 Slim/Pro com oferta de 1000
+        return c.enfileirar(b, a, v, {**of, 'falta': 1, 'slim': True})
     of['texto'] = (of.get('texto') or 'Ate quanto faz ? Tudo funcionando ?') + ' Consegue ativar a entrega pela olx ?'
     c.enfileirar(b, a, v, {**of, 'falta': 1, 'regras': w.REGRAS.get(p['perfil'])})
 

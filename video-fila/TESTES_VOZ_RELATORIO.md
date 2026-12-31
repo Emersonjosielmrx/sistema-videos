@@ -1,14 +1,14 @@
-# Teste gradual de formatos e vozes — 30/12 17:35
+# Teste gradual de formatos e vozes — 30/12 23:35
 
 Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: recapd `bin\anime_testes.py`, config `config\testes_voz.json` (ligado=True, 15% dos Shorts com clone + 15% pros promovidos).
 
-**Controle (solo):** 1582.5 de 3283 Shorts medidos passaram da mediana do canal (taxa 0.48). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
+**Controle (solo):** 1597.0 de 3306 Shorts medidos passaram da mediana do canal (taxa 0.48). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
 
 | Item | Estado | Produzidos | Refeitos solo | Segurados | Postados | Medidos 48 h | Vitórias | Taxa | Views (mediana) | Continuaram (mediana) | Áudio ok/ruim | Falhas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | voz:cintilante_she_ra_flavia_saddy | testando | 60 | 0 | 0 | 53 | 19 | 25.0/52 | 0.48 | 0 | 49% (6) | 59/0 | 0 |
-| voz:moana | testando | 13 | 0 | 0 | 8 | 3 | 23.5/45 | 0.52 | 83 | 61% (1) | 13/0 | 0 |
-| voz:chapolin_colorado | testando | 9 | 0 | 0 | 8 | 5 | 16.0/37 | 0.44 | 2 | 53% (2) | 9/0 | 0 |
+| voz:moana | testando | 13 | 0 | 0 | 8 | 2 | 23.5/45 | 0.52 | 83 | 61% (1) | 13/0 | 0 |
+| voz:chapolin_colorado | testando | 9 | 0 | 0 | 8 | 6 | 17.0/38 | 0.45 | 2 | 53% (2) | 9/0 | 0 |
 | formato:chaves_chiquinha | testando | 24 | 0 | 0 | 16 | 6 | 7.5/18 | 0.42 | 0 | 47% (3) | 22/0 | 0 |
 | voz:chamber_valorant | promovido | 2 | 0 | 0 | 1 | 0 | 11.0/16 | 0.67 | - | 36% (1) | 2/0 | 0 |
 | voz:magneto_santa_cruz | testando | 0 | 0 | 0 | 0 | 0 | 5.5/10 | 0.54 | - | - | 0/0 | 0 |
@@ -28,6 +28,7 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | voz:pato_donald | testando | 3 | 0 | 0 | 3 | 0 | 1.0/4 | 0.33 | - | - | 3/0 | 0 |
 | formato:cameo_interrupcao | testando | 3 | 0 | 0 | 2 | 0 | 1.0/3 | 0.40 | - | - | 2/0 | 0 |
 | formato:chaves_quico | testando | 8 | 0 | 0 | 3 | 1 | 3.0/3 | 0.80 | 1 | 47% (1) | 4/0 | 0 |
+| voz:anya_forger_e500 | testando | 0 | 0 | 0 | 0 | 0 | 1.0/3 | 0.40 | - | - | 0/0 | 0 |
 | voz:aracy_top_therm | testando | 2 | 0 | 0 | 2 | 0 | 1.5/3 | 0.50 | - | - | 2/0 | 0 |
 | voz:bills | testando | 3 | 0 | 0 | 3 | 0 | 1.0/3 | 0.40 | - | 81% (1) | 3/0 | 0 |
 | voz:chico_selton | testando | 3 | 0 | 0 | 3 | 0 | 2.5/3 | 0.70 | - | 44% (1) | 3/0 | 0 |
@@ -37,7 +38,6 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | voz:quico | testando | 5 | 0 | 0 | 5 | 0 | 2.5/3 | 0.70 | - | 68% (2) | 5/0 | 0 |
 | voz:ram | testando | 2 | 0 | 0 | 2 | 2 | 1.0/3 | 0.40 | 1 | - | 2/0 | 0 |
 | formato:transmissao | testando | 1 | 0 | 0 | 1 | 1 | 0.0/2 | 0.25 | 3 | - | 1/0 | 0 |
-| voz:anya_forger_e500 | testando | 0 | 0 | 0 | 0 | 0 | 0.5/2 | 0.38 | - | - | 0/0 | 0 |
 | voz:cassidy_overwatch | testando | 3 | 0 | 0 | 3 | 1 | 1.0/2 | 0.50 | 0 | - | 3/0 | 0 |
 | voz:chopper | testando | 3 | 0 | 0 | 2 | 2 | 1.0/2 | 0.50 | 2 | - | 3/0 | 0 |
 | voz:jett_valorant | testando | 2 | 0 | 0 | 2 | 1 | 1.0/2 | 0.50 | 1 | - | 2/0 | 0 |
@@ -77,6 +77,6 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | voz:muzan | testando | 1 | 0 | 0 | 0 | 0 | 0/0 | 0.50 | - | - | 1/0 | 0 |
 | voz:shadow_cid | testando | 2 | 0 | 0 | 1 | 0 | 0/0 | 0.50 | - | - | 2/0 | 0 |
 | voz:sukuna | testando | 1 | 0 | 0 | 0 | 0 | 0/0 | 0.50 | - | - | 1/0 | 0 |
-| voz:yor_forger | testando | 1 | 0 | 0 | 0 | 0 | 0/0 | 0.50 | - | - | 1/0 | 0 |
+| voz:yor_forger | testando | 1 | 0 | 0 | 1 | 0 | 0/0 | 0.50 | - | - | 1/0 | 0 |
 
 Legenda: *novo* = ainda não saiu; *testando* = saindo, sem medida suficiente; *promovido* = rendeu acima do solo, sai mais vezes; *pausado* = rendeu abaixo, soou mal ou a dona pausou (config `pausados`).

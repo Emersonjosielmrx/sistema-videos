@@ -32,7 +32,7 @@
    "se o anúncio não diz se funciona, marcar estado incerto, aprovar e pôr no alerta: 'perguntar se funciona perfeitamente'",
    "jogo em disco conta como extra pequeno; jogo digital ou em conta não conta"
   ],
-  "ultima": "30/12 19:54",
+  "ultima": "31/12 00:04",
   "erro": null,
   "codigo": {
    "tem": "ps ?4|play ?station ?4|play ?4",
@@ -75,5 +75,33 @@
    "13": 1000,
    "13 pro max": 1225
   }
+ },
+ {
+  "id": 4,
+  "ativa": true,
+  "nome": "PS5 até R$ 2.000",
+  "termo": "ps5",
+  "url": "https://www.olx.com.br/games/consoles-de-video-game?q=ps5",
+  "max": 2000,
+  "min": 700,
+  "teto_total": 2100,
+  "so_funcionando": false,
+  "cep": "68630720",
+  "chat": true,
+  "sem": [],
+  "regras": [
+   "só console PlayStation 5 (Fat, Slim ou Pro) inteiro; rejeitar PlayStation Portal/'PS5 portátil', PS VR, controle, jogo, conta, tampa, kit, drive, caixa, PS4 e outros consoles, 'procuro/compro' e quem quer trocar por PS5",
+   "se a descrição ou o modelo mostrar que é PS4, rejeitar",
+   "rejeitar defeito declarado (placa, não liga, sem vídeo, superaquece) e console banido",
+   "se o anúncio não diz se funciona, marcar estado incerto, aprovar e pôr no alerta: 'perguntar se funciona perfeitamente'",
+   "preço muito baixo não reprova: pôr no alerta 'preço muito baixo, cuidado com golpe, pagar só pela OLX'",
+   "não reprovar por preço: o teto com frete é calculado depois pelo sistema"
+  ],
+  "codigo": {
+   "tem": "ps ?5|play ?station ?5|play ?5",
+   "lixo": "^\\s*(\\d+ )?(controles?|manetes?|jogos?|cabo|fonte|hd\\b|ssd|leitor|drive|kit|conta|tampa|placa|carca[çc]a|cooler|volante|headset|fone|suporte|base|case|capa|dualsense|carregador|skin|adesivo|caixa)|\\bps ?[1234]\\b|play ?station ?[1234]\\b|xbox|nintendo|sucata|(?<!sem )defeito|n[ãa]o liga|troco\\b|troca por|procuro|compro\\b|compra-se|aluguel|conserto|port[aá]til|portal|remote player|\\bps ?vr|psvr|\\bvr ?2?\\b|dualsense|arcade"
+  },
+  "ultima": "30/12 23:58",
+  "erro": null
  }
 ]

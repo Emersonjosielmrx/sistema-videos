@@ -12175,6 +12175,14 @@
    "config": "1",
    "quando": "28/12 16:33",
    "nicho": "curiosidades"
+  },
+  "julius:kokoro:r1.28": {
+   "video": "D:\\hipercool-materiais\\animes recap\\shorts\\sem-obra-f08920_cap1_20261230\\video.mp4",
+   "txt": "D:\\hipercool-materiais\\videos_voz_clonada\\julius\\v2_r1_kokoro_config2_30-12_2207_sem-obra-f08920_cap1_20261230.txt",
+   "postagem": "D:\\hipercool-materiais\\animes recap\\shorts\\sem-obra-f08920_cap1_20261230",
+   "config": "2",
+   "quando": "30/12 22:07",
+   "nicho": "pesca"
   }
  },
  "falhas": {
@@ -12182,7 +12190,7 @@
   "guugou:francisca:r1": 1,
   "naruto:francisca:r1": 1
  },
- "proxima_config": "2",
+ "proxima_config": "1",
  "falhas_em": {
   "thomas_shelby_peaky_blinders:kokoro:r1": "2026-11-02T19:30:51",
   "thomas_shelby_peaky_blinders:francisca:r1": "2026-10-22T05:36:33",

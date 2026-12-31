@@ -16,7 +16,7 @@ elif not S:
 buscas = {b['id']: b for b in o.ler(o.BUSCAS, [])}
 print('AGORA', time.strftime('%d/%m %H:%M'), '| desde', time.strftime('%d/%m %H:%M', time.localtime(S['t'])))
 rev = o.ler(E / 'vigia_revenda.json', {})
-print('VIGIAS PS4', buscas[1].get('ultima'), buscas[1].get('erro') or 'ok', '|', *(f"{p} {rev.get(p, {}).get('ultima')} {rev.get(p, {}).get('erro') or 'ok'} |" for p in ('note', 'iphone')))
+print('VIGIAS PS4', buscas[1].get('ultima'), buscas[1].get('erro') or 'ok', '| PS5', (buscas.get(4) or {}).get('ultima'), (buscas.get(4) or {}).get('erro') or 'ok', '|', *(f"{p} {rev.get(p, {}).get('ultima')} {rev.get(p, {}).get('erro') or 'ok'} |" for p in ('note', 'iphone')))
 
 av = o.ler(E / 'avisos.json', {})
 novos = {k: v for k, v in av.items() if k not in S['avisos']}

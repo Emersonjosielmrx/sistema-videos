@@ -1,0 +1,9 @@
+Narrador (voz clonada): julius
+Voz base: Kokoro
+Config 2 (timbre forte, como as amostras aprovadas): index_rate 0,80, protect 0,33, volume_envelope 0,80 em todas as frases
+Canal: novo_curiosidadesnoturnas  |  título: ELE FOI SUBESTIMADO na PESCARIA mas a ARUANA GIGANTE trouxe um PREJUÍZO inesperado 🎣
+Vídeo: D:\hipercool-materiais\animes recap\shorts\sem-obra-f08920_cap1_20261230\video.mp4
+
+frase 0: kokoro x1.25 | clima normal | tom +0 | index 0.8 | protect 0.33 | vol 0.8 | O pessoal tá ali na maior animação com a Aruana.
+frase 1: kokoro x1.3 | clima normal | tom +0 | index 0.8 | protect 0.33 | vol 0.8 | A festa tá rolando solta e o clima tá lá no alto.
+frase 2: kokoro x1.39 | clima normal | tom +1 | index 0.8 | protect 0.33 | vol 0.8 | E eles agradecem pela recepção, mas será que alguém calculou quanto custa cada centavo des

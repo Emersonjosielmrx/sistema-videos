@@ -2649,5 +2649,29 @@
   "estado": "segurado",
   "tentativas": 0,
   "em": "2026-12-30T19:16"
+ },
+ {
+  "canal": "novo_animenoturno",
+  "vid": "rq9Rpw60LbE",
+  "pasta": "D:\\hipercool-materiais\\animes recap\\videos laterais\\sem-obra-5e9884_cap1_20261230",
+  "params": {
+   "anime": "sem-obra-5e9884",
+   "cap": 1,
+   "texto": "OS MELHORES DE 2025",
+   "cena": "Os MELHORES ANIMES de CULTIVAÇÃO de 2025 que Você PRECISA ASSISTIR",
+   "protagonista": "Young male warrior with long dark hair, wearing traditional martial arts robes in blue and white, standing in a glowing spiritual environment with magical energy effects",
+   "generos": [
+    "acao",
+    "fantasia",
+    "aventura",
+    "poder"
+   ],
+   "formato": "16:9",
+   "source_url": "https://www.youtube.com/watch?v=-IYgJKuvb_M"
+  },
+  "publicar": false,
+  "estado": "segurado",
+  "tentativas": 0,
+  "em": "2026-12-30T20:54"
  }
 ]
