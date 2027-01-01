@@ -1,23 +1,23 @@
-# 🩺 Médico da recuperação — 31/12 07:10
+# 🩺 Médico da recuperação — 01/01 07:10
 
 Leitura principal (dona 25/11): **ontem x anteontem** — 🟢 subiu 10%+, 🔴 caiu 10%+, ⚪ igual. O % da média de antes do ban fica só de referência.
 
 | Canal | Anteontem | Ontem | Ontem x anteontem | Últimos 3 dias | % da média pré-ban | Situação | Nobre 7 d | Decisão |
 |---|---:|---:|---:|---|---:|---|---:|---|
-| Comédia Noturna | 1 | 3 | +200% 🟢 | 8 / 1 / 3 | 0% | 🔴 restrito | 0/0 | observar |
-| CenaReact | 21 | 20 | -5% ⚪ | 31 / 21 / 20 | 0% | 🔴 restrito | 16/16 | observar |
-| Curiosidades Noturnas | 10 | 9 | -10% ⚪ | 17 / 10 / 9 | 1% | 🔴 restrito | 16/16 | observar |
-| Filme Noturno | 20 | 17 | -15% 🔴 | 10 / 20 / 17 | 1% | 🔴 restrito | 16/16 | observar |
-| HistoriasEmFrames | 15 | 12 | -20% 🔴 | 12 / 15 / 12 | 0% | 🔴 restrito | 16/17 | observar |
-| Imóvel em Foco | 89 | 59 | -34% 🔴 | 148 / 89 / 59 | 5% | 🔴 restrito | 16/16 | observar |
-| inovare manhwa br | 2.601 | 1.360 | -48% 🔴 | 1.372 / 2.601 / 1.360 | 21% | 🔴 restrito | 8/39 | observar |
-| Assist-IA Investimentos | 22 | 11 | -50% 🔴 | 5 / 22 / 11 | 1% | 🔴 restrito | 16/16 | observar |
-| Vendas que Escalam | 504 | 200 | -60% 🔴 | 99 / 504 / 200 | 55% | 🟡 parcial | 16/16 | observar |
-| Clínica Lucrativa IA | 596 | 201 | -66% 🔴 | 95 / 596 / 201 | 20% | 🔴 restrito | 16/17 | observar |
-| Lei e Lucro | 678 | 195 | -71% 🔴 | 544 / 678 / 195 | 50% | 🟡 parcial | 16/16 | observar |
-| Fio da Meada | 19 | 3 | -84% 🔴 | 8 / 19 / 3 | 0% | 🔴 restrito | 16/16 | observar |
+| Fio da Meada | 3 | 11 | +267% 🟢 | 19 / 3 / 11 | 0% | 🔴 restrito | 16/17 | observar |
+| Imóvel em Foco | 59 | 214 | +263% 🟢 | 89 / 59 / 214 | 20% | 🔴 restrito | 16/16 | observar |
+| Curiosidades Noturnas | 9 | 18 | +100% 🟢 | 10 / 9 / 18 | 2% | 🔴 restrito | 16/16 | observar |
+| inovare manhwa br | 1.360 | 2.442 | +80% 🟢 | 2.601 / 1.360 / 2.442 | 37% | 🟡 parcial | 8/41 | observar |
+| CenaReact | 20 | 29 | +45% 🟢 | 21 / 20 / 29 | 0% | 🔴 restrito | 16/17 | observar |
+| Filme Noturno | 17 | 23 | +35% 🟢 | 20 / 17 / 23 | 2% | 🔴 restrito | 16/16 | observar |
+| Assist-IA Investimentos | 11 | 13 | +18% 🟢 | 22 / 11 / 13 | 1% | 🔴 restrito | 16/16 | observar |
+| Clínica Lucrativa IA | 201 | 224 | +11% 🟢 | 596 / 201 / 224 | 23% | 🔴 restrito | 16/17 | observar |
+| HistoriasEmFrames | 12 | 11 | -8% ⚪ | 15 / 12 / 11 | 0% | 🔴 restrito | 16/17 | observar |
+| Lei e Lucro | 195 | 174 | -11% 🔴 | 678 / 195 / 174 | 44% | 🟡 parcial | 16/16 | observar |
+| Comédia Noturna | 3 | 2 | -33% 🔴 | 1 / 3 / 2 | 0% | 🔴 restrito | 0/0 | observar |
+| Vendas que Escalam | 200 | 77 | -62% 🔴 | 504 / 200 / 77 | 21% | 🔴 restrito | 16/16 | observar |
 
-**Resumo:** 1 subiram, 9 caíram, 2 iguais (ontem x anteontem).
+**Resumo:** 8 subiram, 3 caíram, 1 iguais (ontem x anteontem).
 
 ## Decisões desta rodada
 - nenhuma

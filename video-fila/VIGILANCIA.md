@@ -1,33 +1,34 @@
-# Vigilância 24 h — 2027-01-01T03:50:58
+# Vigilância 24 h — 2027-01-01T07:51:11
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (23)
+## Alarmes desta volta (24)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa AdvanceSolar_Carrossel terminou com erro 267014
 - tarefa GloboSolar_Reel terminou com erro 267014
-- facebook: mesmo erro 16x em 6 h
-- facebook: mesmo erro 9x em 6 h
-- facebook: mesmo erro 7x em 6 h
-- Carrossel Advance Solar: sem sucesso há 666 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 581 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 664 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 539 h (limite 30 h)
-- MS Energy TikTok: sem sucesso há 40 h (limite 30 h)
+- Carrossel Advance Solar: sem sucesso há 670 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 585 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 668 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 543 h (limite 30 h)
+- MS Energy TikTok: sem sucesso há 44 h (limite 30 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - celulares: 5 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: AdvanceSolar_Carrossel (0x41306, 31 22:00)
-- [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 31 06:10)
-- [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 31 06:20)
+- [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 01 06:10)
+- [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 01 06:20)
 - [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 31 21:20)
-- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 415 h (limite 30 h)
+- [ronda] TAREFAS COM ERRO: ManhwaReact-Comentarios (0x1, 01 06:54)
+- [ronda] TAREFAS COM ERRO: PainelCanais (0x1, 01 06:30)
+- [ronda] TAREFAS COM ERRO: TrechosNoite (0x1, 01 03:20)
+- [ronda] PRODUCAO DE VIDEO: !! anuncios sem nenhum mp4
+- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 419 h (limite 30 h)
 - [ronda] asusx: [asusx] !! FORA
 - [ronda] hp: !! servicos falhos: systemd-coredump@4-1306338-0.service systemd-coredump@6-1681366-0.service systemd-coredump@8-1885124-0.service
 - [ronda] sti: !! DISCO ACIMA DE 85% (85%)
 - [ronda] x200ma: [x200ma] !! FORA
 
-## Casos abertos (146)
+## Casos abertos (149)
 - [revisar] Facebook Invento React: mesmo erro 3x em 6 h (kr/claude-sonnet-4.5)
 - [revisar] [ronda] TAREFAS COM ERRO: ParceiroKaijinre-Postagem (0x1, 06 01:15) (kr/claude-sonnet-4.5)
 - [revisar] [ronda] TAREFAS COM ERRO: PrioridadeVSCode (0x41306, 06 10:12) (kr/claude-sonnet-4.5)
@@ -174,15 +175,18 @@
 - [consertar] [ronda] TAREFAS ATRASADAS: !! TAREFA NOVA no PC1 (incluir na lista mestra): OlxLoginVisivel (-)
 - [consertar] MS Energy TikTok: sem sucesso há 30 h (limite 30 h) (-)
 - [consertar] Facebook Assist-IA Investimentos: 0 Reels hoje (-)
+- [consertar] celulares: guarda do garantir_noite parada ha 76 min (-)
+- [vigia_rodando] [ronda] TAREFAS COM ERRO: ManhwaReact-Comentarios (0x1, 01 06:54) (-)
+- [vigia_rodando] [ronda] TAREFAS COM ERRO: TrechosNoite (0x1, 01 03:20) (-)
 
 ## Últimos fechados
+- [dona] [ronda] TAREFAS COM ERRO: VigiaCelularesIA (0x1, 06 13:35) — gemini/gemini-4-hydrogen / -
 - [dona] tarefa GloboSolar_Carrossel terminou com erro 267014 — gemini/gemini-4-hydrogen / -
 - [dona] Facebook Mundo Que Não Existe: 0 Reels hoje — gemini/gemini-4-hydrogen / -
 - [dona] tiktok: mesmo erro 32x em 6 h — gemini/gemini-4-hydrogen / -
 - [dona] Facebook Bicho Noturno: 0 Reels hoje — gemini/gemini-4-hydrogen / -
 - [dona] Facebook Jornal com IA: 0 Reels hoje — gemini/gemini-4-hydrogen / -
 - [dona] Facebook Comédia Noturna: 0 Reels hoje — gemini/gemini-4-hydrogen / -
-- [dona] [ronda] sti: !! DISCO ACIMA DE 85% (85%) — gemini/gemini-4-hydrogen / -
 - [dona] [ronda] PRODUCAO DE VIDEO: !! anuncios sem nenhum mp4 — gemini/gemini-4-hydrogen / -
 - [dona] TikTok: sem sucesso há 8 h (limite 8 h) — gemini-4-argon / -
 - [dona] Facebook Inovare Manga Indonesia: 0 Reels hoje — gemini/gemini-4-hydrogen / -

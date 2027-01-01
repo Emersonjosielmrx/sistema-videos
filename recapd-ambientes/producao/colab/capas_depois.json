@@ -2720,5 +2720,24 @@
   "estado": "segurado",
   "tentativas": 0,
   "em": "2026-12-31T12:51"
+ },
+ {
+  "canal": "novo_animenoturno",
+  "vid": "I8AJ_5Kllz0",
+  "pasta": "D:\\hipercool-materiais\\animes recap\\videos laterais\\isekai_cap1_20270101",
+  "params": {
+   "anime": "Isekai",
+   "cap": 1,
+   "texto": "PROTAGONISTAS APELÕES",
+   "cena": "⚡ Ele Perdeu TUDO e Renasceu no Mundo Mais Perigoso!",
+   "protagonista": "",
+   "generos": null,
+   "formato": "16:9",
+   "source_url": "https://www.youtube.com/watch?v=1kXiZ5a8u1I"
+  },
+  "publicar": false,
+  "estado": "segurado",
+  "tentativas": 0,
+  "em": "2027-01-01T07:39"
  }
 ]
