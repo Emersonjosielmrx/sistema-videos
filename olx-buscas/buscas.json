@@ -32,7 +32,7 @@
    "se o anúncio não diz se funciona, marcar estado incerto, aprovar e pôr no alerta: 'perguntar se funciona perfeitamente'",
    "jogo em disco conta como extra pequeno; jogo digital ou em conta não conta"
   ],
-  "ultima": "01/01 08:01",
+  "ultima": "01/01 11:44",
   "erro": null,
   "codigo": {
    "tem": "ps ?4|play ?station ?4|play ?4",
@@ -101,7 +101,7 @@
    "tem": "ps ?5|play ?station ?5|play ?5",
    "lixo": "^\\s*(\\d+ )?(controles?|manetes?|jogos?|cabo|fonte|hd\\b|ssd|leitor|drive|kit|conta|tampa|placa|carca[çc]a|cooler|volante|headset|fone|suporte|base|case|capa|dualsense|carregador|skin|adesivo|caixa)|\\bps ?[1234]\\b|play ?station ?[1234]\\b|xbox|nintendo|sucata|(?<!sem )defeito|n[ãa]o liga|troco\\b|troca por|procuro|compro\\b|compra-se|aluguel|conserto|port[aá]til|portal|remote player|\\bps ?vr|psvr|\\bvr ?2?\\b|dualsense|arcade"
   },
-  "ultima": "01/01 08:01",
+  "ultima": "01/01 11:38",
   "erro": null
  }
 ]

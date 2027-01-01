@@ -165,12 +165,12 @@
    "email": "inovaremanhwaverseing@gmail.com",
    "apelido": "inovaremanhwaverseing",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-31T16:25",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2027-01-01T10:45",
+   "erros_seguidos": 1,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 2020,
-    "erros": 497,
+    "erros": 498,
     "seg_total": 67533.3
    },
    "volta_exata": true,
@@ -328,38 +328,38 @@
    "email": "mentoriaiapro@gmail.com",
    "apelido": "mentoriaiapro",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-30T10:25",
+   "ultimo_uso": "2027-01-01T11:35",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 862,
+    "ok": 875,
     "erros": 297,
-    "seg_total": 56577.9
+    "seg_total": 57631.5
    },
    "volta_exata": false,
    "voltou_em": "2026-12-01T15:08",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "ultimo_erro": "HTTPSConnectionPool(host='gemini.google.com', port=443): Max retries exceeded with url: /app (Caused by NameResolutionEr",
-   "confirmar_volta": true,
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "confirmar_volta": true
   },
   {
    "email": "e4487017@gmail.com",
    "apelido": "e4487017",
    "bloqueada": false,
-   "ultimo_uso": "2027-01-01T07:56",
+   "ultimo_uso": "2027-01-01T09:40",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
-    "ok": 889,
+    "ok": 924,
     "erros": 235,
-    "seg_total": 53018.2
+    "seg_total": 54338.0
    },
    "ultimo_erro": "passou de 580s (a VPS já desistiu)",
    "volta_exata": false,
    "voltou_em": "2026-12-01T00:53",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
-   "confirmar_volta": true
+   "confirmar_volta": true,
+   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
   },
   {
    "email": "fabricadeautomacoes0@gmail.com",

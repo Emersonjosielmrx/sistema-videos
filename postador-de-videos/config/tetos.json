@@ -304,7 +304,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-30T23:07:57",
     "ultimo_sinal": {
-     "em": "2027-01-01T00:58:06",
+     "em": "2027-01-01T09:43:04",
      "tipo": "sessao_expirada",
      "maquina": "?"
     },
@@ -404,7 +404,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-29T22:09:34",
     "ultimo_sinal": {
-     "em": "2026-12-31T17:29:14",
+     "em": "2027-01-01T09:35:06",
      "tipo": "sessao_expirada",
      "maquina": "?"
     },
@@ -1599,9 +1599,9 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-31T04:07:57",
     "ultimo_sinal": {
-     "em": "2026-12-08T14:19:13",
-     "tipo": "saude_morto",
-     "maquina": "pc2"
+     "em": "2027-01-01T09:39:01",
+     "tipo": "sessao_expirada",
+     "maquina": "?"
     },
     "historico": [
      {
@@ -1849,7 +1849,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-12-13T03:07:57",
     "ultimo_sinal": {
-     "em": "2027-01-01T05:40:41",
+     "em": "2027-01-01T09:39:01",
      "tipo": "sessao_expirada",
      "maquina": "?"
     },
@@ -2364,7 +2364,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-31T01:07:58",
     "ultimo_sinal": {
-     "em": "2027-01-01T04:58:13",
+     "em": "2027-01-01T11:06:11",
      "tipo": "sessao_expirada",
      "maquina": "pc1"
     },
@@ -4667,9 +4667,9 @@
    "desde": "2026-10-29T22:09:34",
    "ultimo_degrau": "2026-10-29T22:09:34",
    "ultimo_sinal": {
-    "em": "2027-01-01T05:40:41",
+    "em": "2027-01-01T11:06:11",
     "tipo": "sessao_expirada",
-    "conta": "inovaremanhwaverseita"
+    "conta": "solarmundo195"
    },
    "historico": [
     {
