@@ -1,20 +1,15 @@
-# Regras aprendidas (atualizado 01/01 09:39, depois de advance_novoestrela_20270101_054046)
-1. Gancho inicial (0-2s): >40% movimento dinâmico, tipografia cinética imediata e interrupção de padrão para reter o scroll.
-2. Zona segura estrita: y=150–1580 e margens laterais ≥60px, mantendo banners, textos e ícones dentro dos limites.
-3. Movimento contínuo (>30% mudança visual por cena): zoom/pan 2–4% variando direção em fotos e B-rolls.
-4. Alternância rigorosa de layouts e moldes visuais a cada cena, proibindo repetir o mesmo design consecutivamente.
-5. Cartão final e CTA: animação contínua (ex: pulsação de botão), presença obrigatória do @perfil e destaque máximo.
-6. Infográficos dinâmicos e ícones animados para dados/conceitos, proibindo estritamente slides ou fotos estáticas.
-7. Transições fluidas (slide/push, zoom-through, 0,25–0,45s) obrigatórias entre cenas, proibindo cortes secos.
-8. Legendas: sincronizadas com áudio, y=1320–1450, 3-5 palavras/segmento, fonte ≥32px.
-9. Tipografia cinética: obrigatória em todos textos, fonte ≥32px (títulos ≥48px) e contraste ≥4.5:1.
-10. Caixas de texto: fundo de alto contraste com cantos arredondados (≥24px) para garantir legibilidade.
-11. Animação de entrada/saída (spring/scale, 0,2–0,4s) obrigatória em todos elementos visuais e textos.
-12. Fatos estritamente baseados no briefing: proibido inventar dados ou usar terminologia divergente (ex: casa/campo).
-13. Sincronização estrita de textos, infográficos e elementos visuais com o tempo exato da narração em áudio.
-14. Mockups de interface ocupando ≥75% da tela com elementos ativos e fonte interna ≥34px.
-15. Apresentador: usar apenas kit oficial; recortes com máscara precisa, sombras naturais e integração realista.
-16. Legibilidade: textos nunca devem sobrepor elementos faciais críticos (olhos/óculos/boca) do apresentador.
-17. Revisão ortográfica e verificação de integridade de todo texto exibido antes da renderização final.
-18. Dinamismo global: manter >20% de movimentação em todas as cenas para evitar sensação de slide estático.
-19. Presença de marca: @perfil deve estar visível e integrado em todos os momentos críticos do anúncio.
+# Regras aprendidas (atualizado 01/01 13:18, depois de msenergycap_20270101_094045)
+1. Hook (0-2s): Immediate attention capture using high-energy kinetic typography, rapid cuts, and dynamic movement to break scroll pattern.
+2. Strict Zone: All visual elements (text, banners, icons) must remain within y=150–1580 and lateral margins ≥60px.
+3. Continuous Movement: >30% visual change per scene with active pan/zoom (2-4%), strictly avoiding static photo/slide presentation.
+4. Brand Consistency: @perfil must be visible, integrated, and high-contrast in every scene, with maximum prominence in the final CTA.
+5. Face Protection: Never place any text or visual element over the presenter's facial features (eyes/mouth/nose).
+6. Legibility: Minimum font size 32px (titles ≥48px), contrast ratio ≥4.5:1, and solid backgrounds for all text elements.
+7. Transition Fluidity: Mandatory fluid transitions (slide/zoom, 0.25–0.45s) between scenes; no static jump cuts permitted.
+8. Dynamic Assets: All data/concepts must utilize animated icons or dynamic infographics; static photos/slides are prohibited.
+9. Briefing Accuracy: Strictly adhere to provided briefing facts; do not invent numbers, prices, or terminology.
+10. Element Animation: All visual elements/text require entry/exit spring/scale animation (0.2–0.4s).
+11. Temporal Sync: Strict synchronization of all texts, icons, and visual elements with the exact audio narrative timeline.
+12. Presenter Realism: Use authorized assets only, with precise masking, natural shadows, and seamless scene integration.
+13. Layout Variety: Force layout changes every scene; strictly prohibit repeating the same structure consecutively.
+14. Final Quality Check: Mandatory orthographic and integrity review of all visible text before final render.

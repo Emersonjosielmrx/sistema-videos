@@ -1,4 +1,4 @@
-# Vigilância 24 h — 2027-01-01T11:41:12
+# Vigilância 24 h — 2027-01-01T15:50:58
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
@@ -6,31 +6,31 @@
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa GloboSolar_Reel terminou com erro 267014
 - facebook: mesmo erro 27x em 6 h
+- facebook: mesmo erro 11x em 6 h
 - facebook: mesmo erro 9x em 6 h
-- facebook: mesmo erro 7x em 6 h
-- Facebook Bicho Noturno: mesmo erro 3x em 6 h
-- Facebook Mistérios Noturnos: mesmo erro 3x em 6 h
-- Carrossel Advance Solar: sem sucesso há 674 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 588 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 672 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 546 h (limite 30 h)
-- MS Energy TikTok: sem sucesso há 48 h (limite 30 h)
+- Carrossel Advance Solar: sem sucesso há 678 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 593 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 676 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 551 h (limite 30 h)
+- MS Energy TikTok: sem sucesso há 52 h (limite 30 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - celulares: 5 celulares fora do adb
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 01 06:10)
+- [ronda] TAREFAS COM ERRO: BuscasOLX (0x1, 01 14:13)
 - [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 01 06:20)
-- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 01 09:20)
-- [ronda] TAREFAS COM ERRO: ManhwaReact-Comentarios (0x1, 01 10:54)
-- [ronda] TAREFAS COM ERRO: PainelCanais (0x1, 01 09:30)
+- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 01 13:20)
+- [ronda] TAREFAS COM ERRO: ManhwaReact-Comentarios (0x1, 01 13:54)
+- [ronda] TAREFAS COM ERRO: NotificarTelegram (0x1, 01 14:19)
+- [ronda] TAREFAS COM ERRO: PainelCanais (0x1, 01 12:30)
 - [ronda] TAREFAS COM ERRO: TrechosNoite (0x1, 01 03:20)
-- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 423 h (limite 30 h)
+- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 426 h (limite 30 h)
 - [ronda] asusx: [asusx] !! FORA
 - [ronda] hp: !! servicos falhos: systemd-coredump@4-1306338-0.service systemd-coredump@6-1681366-0.service systemd-coredump@8-1885124-0.service
 - [ronda] sti: !! DISCO ACIMA DE 85% (85%)
 - [ronda] x200ma: [x200ma] !! FORA
 
-## Casos abertos (150)
+## Casos abertos (153)
 - [revisar] Facebook Invento React: mesmo erro 3x em 6 h (kr/claude-sonnet-4.5)
 - [revisar] [ronda] TAREFAS COM ERRO: ParceiroKaijinre-Postagem (0x1, 06 01:15) (kr/claude-sonnet-4.5)
 - [revisar] [ronda] TAREFAS COM ERRO: PrioridadeVSCode (0x41306, 06 10:12) (kr/claude-sonnet-4.5)
@@ -180,9 +180,13 @@
 - [consertar] celulares: guarda do garantir_noite parada ha 76 min (-)
 - [consertar] [ronda] TAREFAS COM ERRO: ManhwaReact-Comentarios (0x1, 01 06:54) (-)
 - [consertar] [ronda] TAREFAS COM ERRO: TrechosNoite (0x1, 01 03:20) (-)
-- [vigia_rodando] Facebook Mistérios Noturnos: mesmo erro 3x em 6 h (-)
+- [consertar] Facebook Mistérios Noturnos: mesmo erro 3x em 6 h (-)
+- [vigia_rodando] [ronda] TAREFAS COM ERRO: EmpresasPastas_Vigia (0x1, 01 11:50) (-)
+- [vigia_rodando] [ronda] TAREFAS COM ERRO: GerenteVideos (0x1, 01 11:53) (-)
+- [vigia_rodando] [ronda] TAREFAS COM ERRO: BuscasOLX (0x1, 01 14:13) (-)
 
 ## Últimos fechados
+- [dona] medidor med_saude_solar quebrou — gemini/gemini-4-hydrogen / -
 - [dona] [ronda] TAREFAS COM ERRO: VigiaCelularesIA (0x1, 06 13:35) — gemini/gemini-4-hydrogen / -
 - [dona] tarefa GloboSolar_Carrossel terminou com erro 267014 — gemini/gemini-4-hydrogen / -
 - [dona] Facebook Mundo Que Não Existe: 0 Reels hoje — gemini/gemini-4-hydrogen / -
@@ -191,7 +195,6 @@
 - [dona] Facebook Jornal com IA: 0 Reels hoje — gemini/gemini-4-hydrogen / -
 - [dona] Facebook Comédia Noturna: 0 Reels hoje — gemini/gemini-4-hydrogen / -
 - [dona] [ronda] PRODUCAO DE VIDEO: !! anuncios sem nenhum mp4 — gemini/gemini-4-hydrogen / -
-- [dona] TikTok: sem sucesso há 8 h (limite 8 h) — gemini-4-argon / -
 - [dona] Facebook Inovare Manga Indonesia: 0 Reels hoje — gemini/gemini-4-hydrogen / -
 - [dona] Facebook Inovare Manhwa Thai: 0 Reels hoje — gemini-4-argon / -
 - [sem_mudanca] Facebook Alucina AI: 0 Reels hoje — gemini-4-argon / -
