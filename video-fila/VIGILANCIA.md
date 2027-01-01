@@ -1,51 +1,47 @@
-# Vigilância 24 h — 2026-12-31T23:51:05
+# Vigilância 24 h — 2027-01-01T03:50:58
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (25)
+## Alarmes desta volta (23)
 - tarefa AdvanceSolar_Reel DESLIGADA
+- tarefa AdvanceSolar_Carrossel terminou com erro 267014
 - tarefa GloboSolar_Reel terminou com erro 267014
 - facebook: mesmo erro 16x em 6 h
 - facebook: mesmo erro 9x em 6 h
 - facebook: mesmo erro 7x em 6 h
-- Facebook Assist-IA Investimentos: 0 Reels hoje
-- Facebook Inovare Manhwa Hindi: 0 Reels hoje
-- Facebook Inovare Manhwa Thai: 0 Reels hoje
-- Facebook Inovare Manga Indonesia: 0 Reels hoje
-- Carrossel Advance Solar: sem sucesso há 662 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 577 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 660 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 535 h (limite 30 h)
-- MS Energy TikTok: sem sucesso há 36 h (limite 30 h)
+- Carrossel Advance Solar: sem sucesso há 666 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 581 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 664 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 539 h (limite 30 h)
+- MS Energy TikTok: sem sucesso há 40 h (limite 30 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - celulares: 5 celulares fora do adb
+- [ronda] TAREFAS COM ERRO: AdvanceSolar_Carrossel (0x41306, 31 22:00)
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 31 06:10)
 - [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 31 06:20)
 - [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 31 21:20)
-- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 411 h (limite 30 h)
+- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 415 h (limite 30 h)
 - [ronda] asusx: [asusx] !! FORA
 - [ronda] hp: !! servicos falhos: systemd-coredump@4-1306338-0.service systemd-coredump@6-1681366-0.service systemd-coredump@8-1885124-0.service
 - [ronda] sti: !! DISCO ACIMA DE 85% (85%)
 - [ronda] x200ma: [x200ma] !! FORA
 
-## Casos abertos (148)
+## Casos abertos (146)
 - [revisar] Facebook Invento React: mesmo erro 3x em 6 h (kr/claude-sonnet-4.5)
 - [revisar] [ronda] TAREFAS COM ERRO: ParceiroKaijinre-Postagem (0x1, 06 01:15) (kr/claude-sonnet-4.5)
 - [revisar] [ronda] TAREFAS COM ERRO: PrioridadeVSCode (0x41306, 06 10:12) (kr/claude-sonnet-4.5)
 - [revisar] [ronda] TAREFAS COM ERRO: NotificarTelegram (0x1, 06 15:19) (kr/claude-sonnet-4.5)
-- [consertar] Facebook Entrevista com IA: 0 Reels hoje (gemini/gemini-4-hydrogen)
-- [consertar] Facebook Alucina AI: 0 Reels hoje (gemini/gemini-4-hydrogen)
-- [consertar] Facebook Mentoria com IA: 0 Reels hoje (gemini/gemini-4-hydrogen)
-- [consertar] Facebook Fatos e Curiosidades IA: 0 Reels hoje (gemini/gemini-4-hydrogen)
-- [consertar] [ronda] TAREFAS COM ERRO: BackupCachesHipercool (0x1, 08 06:10) (gemini/gemini-4-hydrogen)
-- [consertar] [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 08 06:10) (gemini/gemini-4-hydrogen)
-- [consertar] [ronda] TAREFAS COM ERRO: GloboSolar_Carrossel (0x41306, 08 23:20) (gemini/gemini-4-hydrogen)
-- [consertar] [ronda] TAREFAS COM ERRO: RecapAlimentar (0x1, 09 02:15) (gemini/gemini-4-hydrogen)
-- [consertar] [ronda] x200ma: [x200ma] !! FORA (gemini/gemini-4-hydrogen)
-- [consertar] Carrossel Globo Solar: sem sucesso há 30 h (limite 30 h) (-)
-- [consertar] [ronda] MAQUINA: !! DISCO C QUASE CHEIO (-)
-- [consertar] [ronda] PRODUCAO DE VIDEO: !! ia-midia parado ha 12 h (limite 12 h) (-)
+- [consertar] Facebook Entrevista com IA: 0 Reels hoje (gemini-4-argon)
+- [consertar] Facebook Fatos e Curiosidades IA: 0 Reels hoje (gemini-4-argon)
+- [consertar] [ronda] TAREFAS COM ERRO: BackupCachesHipercool (0x1, 08 06:10) (gemini-4-argon)
+- [consertar] [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 08 06:10) (gemini-4-argon)
+- [consertar] [ronda] TAREFAS COM ERRO: GloboSolar_Carrossel (0x41306, 08 23:20) (gemini-4-argon)
+- [consertar] [ronda] TAREFAS COM ERRO: RecapAlimentar (0x1, 09 02:15) (gemini-4-argon)
+- [consertar] [ronda] x200ma: [x200ma] !! FORA (gemini-4-argon)
+- [consertar] Carrossel Globo Solar: sem sucesso há 30 h (limite 30 h) (gemini-4-argon)
+- [consertar] [ronda] MAQUINA: !! DISCO C QUASE CHEIO (gemini-4-argon)
+- [consertar] [ronda] PRODUCAO DE VIDEO: !! ia-midia parado ha 12 h (limite 12 h) (gemini-4-argon)
 - [consertar] [ronda] asusx: [asusx] !! FORA (-)
 - [consertar] [ronda] hp: [hp] !! FORA (-)
 - [consertar] Facebook Forja React: 0 Reels hoje (-)
@@ -180,13 +176,9 @@
 - [consertar] Facebook Assist-IA Investimentos: 0 Reels hoje (-)
 
 ## Últimos fechados
-- [dona] medidor med_saude_solar quebrou — gemini/gemini-4-hydrogen / -
-- [dona] [ronda] TAREFAS COM ERRO: VigiaCelularesIA (0x1, 06 13:35) — gemini/gemini-4-hydrogen / -
 - [dona] tarefa GloboSolar_Carrossel terminou com erro 267014 — gemini/gemini-4-hydrogen / -
 - [dona] Facebook Mundo Que Não Existe: 0 Reels hoje — gemini/gemini-4-hydrogen / -
 - [dona] tiktok: mesmo erro 32x em 6 h — gemini/gemini-4-hydrogen / -
-- [dona] Carrossel Advance Solar: sem sucesso há 30 h (limite 30 h) — gemini-4-argon / -
-- [dona] Reel Advance Solar: sem sucesso há 30 h (limite 30 h) — gemini-4-argon / -
 - [dona] Facebook Bicho Noturno: 0 Reels hoje — gemini/gemini-4-hydrogen / -
 - [dona] Facebook Jornal com IA: 0 Reels hoje — gemini/gemini-4-hydrogen / -
 - [dona] Facebook Comédia Noturna: 0 Reels hoje — gemini/gemini-4-hydrogen / -
@@ -195,9 +187,13 @@
 - [dona] TikTok: sem sucesso há 8 h (limite 8 h) — gemini-4-argon / -
 - [dona] Facebook Inovare Manga Indonesia: 0 Reels hoje — gemini/gemini-4-hydrogen / -
 - [dona] Facebook Inovare Manhwa Thai: 0 Reels hoje — gemini-4-argon / -
+- [sem_mudanca] Facebook Alucina AI: 0 Reels hoje — gemini-4-argon / -
+- [dona] Facebook Mentoria com IA: 0 Reels hoje — gemini-4-argon / -
+- [dona] Carrossel Advance Solar: sem sucesso há 30 h (limite 30 h) — gemini-4-argon / -
+- [dona] Reel Advance Solar: sem sucesso há 30 h (limite 30 h) — gemini-4-argon / -
 
 ## Placar dos consertadores
-- **gemini-4-argon**: 195 casos, nota 2% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/28 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/3 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/6 (voltou 0), sem-sucesso-longos: 0/3 (voltou 0), sem-sucesso-msenergy: 0/5 (voltou 0), postagem-celulares: 0/17 (voltou 0), ronda-tarefa: 0/61 (voltou 0), ronda-producao-de-video: 0/8 (voltou 0), sem-sucesso-cortes: 0/3 (voltou 0), ronda-asusx: 0/7 (voltou 0), ronda-maquinas: 0/2 (voltou 0), ronda-sti: 0/3 (voltou 0), ronda-estado: 0/1 (voltou 0), postagem-facebook: 0/23 (voltou 0), sem-sucesso-claude-code-video: 0/2 (voltou 0), saude-solar: 0/9 (voltou 0), sem-sucesso-postador: 0/1 (voltou 0), vigilancia: 0/2 (voltou 0)
+- **gemini-4-argon**: 206 casos, nota 1% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/28 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/3 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/6 (voltou 0), sem-sucesso-longos: 0/3 (voltou 0), sem-sucesso-msenergy: 0/6 (voltou 0), postagem-celulares: 0/17 (voltou 0), ronda-tarefa: 0/65 (voltou 0), ronda-producao-de-video: 0/9 (voltou 0), sem-sucesso-cortes: 0/3 (voltou 0), ronda-asusx: 0/7 (voltou 0), ronda-maquinas: 0/2 (voltou 0), ronda-sti: 0/3 (voltou 0), ronda-estado: 0/1 (voltou 0), postagem-facebook: 0/26 (voltou 0), sem-sucesso-claude-code-video: 0/2 (voltou 0), saude-solar: 0/9 (voltou 0), sem-sucesso-postador: 0/1 (voltou 0), vigilancia: 0/2 (voltou 0), ronda-x-ma: 0/1 (voltou 0), ronda-maquina: 0/1 (voltou 0)
 - **gemini/gemini-4-hydrogen**: 64 casos, nota 0% — postagem-tiktok: 0/2 (voltou 0), postagem-facebook: 0/25 (voltou 0), ronda-tarefa: 0/16 (voltou 0), reserva-canal: 0/2 (voltou 0), postagem-celulares: 0/2 (voltou 0), sem-sucesso-claude-code-video: 0/1 (voltou 0), sem-sucesso-longos: 0/1 (voltou 0), sem-sucesso-postador: 0/3 (voltou 0), ronda-producao-de-video: 0/2 (voltou 0), ronda-sti: 0/2 (voltou 0), sem-sucesso-msenergy: 0/4 (voltou 0), postagem-solares: 0/1 (voltou 0), vigilancia: 0/1 (voltou 0), saude-solar: 0/1 (voltou 0), ronda-x-ma: 0/1 (voltou 0)
 - **cw/claude-sonnet-5-5**: 32 casos, nota 6% — capa-longo: 2/27 (voltou 0), postagem-tiktok: 0/1 (voltou 0), qualidade-longo: 0/4 (voltou 0)
 - **kr/claude-sonnet-4.5**: 6 casos, nota 33% — capa-longo: 1/1 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-facebook: 0/1 (voltou 0), ronda-tarefa: 0/3 (voltou 0)
