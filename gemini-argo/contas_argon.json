@@ -42,13 +42,13 @@
    "email": "comoseriasecomia@gmail.com",
    "apelido": "comoseriasecomia",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-31T09:46",
-   "erros_seguidos": 1,
+   "ultimo_uso": "2026-12-31T22:04",
+   "erros_seguidos": 2,
    "volta_exata": false,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 1190,
-    "erros": 244,
+    "erros": 245,
     "seg_total": 44351.8
    },
    "ultimo_erro": "comoseriasecomia: ressincronização pelo cofre falhou (conta deslogada?)",
@@ -444,33 +444,30 @@
    "email": "empressinovare@gmail.com",
    "apelido": "empressinovare",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-31T16:07",
+   "ultimo_uso": "2027-01-01T00:03",
    "erros_seguidos": 0,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "volta_exata": false,
    "stats": {
-    "ok": 286,
+    "ok": 329,
     "erros": 181,
-    "seg_total": 16804.3
+    "seg_total": 18005.6
    },
    "ultimo_erro": "resposta vazia",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "voltou_em": "2026-12-04T02:55",
-   "confirmar_volta": true,
-   "espera_min": 14,
-   "sem_cota_ate": "2026-12-31T16:23",
-   "cookies_mortos_ate": "<SEGREDO_REMOVIDO>"
+   "confirmar_volta": true
   },
   {
    "email": "fabiovideoseducativos@gmail.com",
    "apelido": "fabiovideoseducativos",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-31T14:06",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-31T20:08",
+   "erros_seguidos": 1,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 253,
-    "erros": 163,
+    "erros": 164,
     "seg_total": 11980.5
    },
    "ultimo_erro": "fabiovideoseducativos: ressincronização pelo cofre falhou (conta deslogada?)",
@@ -505,15 +502,15 @@
    "email": "vendeafiliados3@gmail.com",
    "apelido": "vendeafiliados3",
    "bloqueada": false,
-   "ultimo_uso": "2026-12-27T01:22",
-   "erros_seguidos": 0,
+   "ultimo_uso": "2026-12-31T20:35",
+   "erros_seguidos": 1,
    "cookies_vistos_em": "<SEGREDO_REMOVIDO>",
    "stats": {
     "ok": 105,
-    "erros": 174,
+    "erros": 175,
     "seg_total": 9932.7
    },
-   "ultimo_erro": "passou de 580s (a VPS já desistiu)",
+   "ultimo_erro": "vendeafiliados3: ressincronização pelo cofre falhou (conta deslogada?)",
    "cookies_novos_em": "<SEGREDO_REMOVIDO>",
    "volta_exata": false,
    "voltou_em": "2026-11-16T03:52",

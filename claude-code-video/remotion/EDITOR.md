@@ -40,8 +40,8 @@ do botão). Pode aparecer em mais cenas. Nunca cubra, estique, espelhe, recolora
 Se `cenas[i].quem` existe, o anúncio é falado por personagens: identifique QUEM fala no canto/pílula na cor dele. Se `cenas[i].bordao` existe, o áudio original toca de `bordao.ini` a `bordao.fim` (já está na narração): escreva `bordao.texto` ENORME com `<Surgir como="carimbo">` + `<Impacto em>`. Nunca escreva `bordao.nome` ou descrição do áudio.
 
 ### Memes e Engajamento (Obrigatório)
-- **Memes (1s):** insira obrigatoriamente 1 meme visual de 1s (catálogo `D:\hipercool-videos\config\memes_catalogo.json`, estritamente no modo entretenimento, nunca em clientes) com `<Surgir como="pop" />` na cena de pico emocional.
-- **Engajamento:** insira obrigatoriamente pergunta de engajamento no terço médio do vídeo (referência `community_hooks.py`) com `<Flutuar>` e instrução clara para fixação de comentário.
+- **Memes (1s):** insira memes visuais de 1 s ligados à emoção da cena usando o catálogo em `D:\hipercool-videos\config\memes_catalogo.json` e a lógica de `memes_catalogo.py` (estritamente no modo entretenimento, nunca em anúncio de cliente), com `<Surgir como="pop" />` por 1s com movimento fluido.
+- **Engajamento:** inclua pergunta de engajamento no meio do vídeo baseada em `community_hooks.py`, acompanhada de instrução para fixar comentário, usando animação `<Flutuar>` e texto claro para interações.
 
 ## VIVO — a foto se mexe por dentro (28/10, do historias-em-frames)
 `cenas[i].vivo` traz o que já foi preparado da foto: `profundidade`, `camadas`, `recorte` + `fundo_limpo` +

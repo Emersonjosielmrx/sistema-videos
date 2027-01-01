@@ -2925,3 +2925,6 @@
 - 2026-12-31 18:18 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): MS Energy TikTok: sem sucesso há 30 h (limite 30 h) EVIDÊNCIA: D:\ms-energy\video → [20261231_181107_624e.md](20261231_181107_624e.md)
 - 2026-12-31 18:31 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): MS Energy TikTok: sem sucesso há 30 h (limite 30 h) EVIDÊNCIA: D:\ms-energy\video → [20261231_183115_b7be.md](20261231_183115_b7be.md)
 - 2026-12-31 18:52 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): MS Energy TikTok: sem sucesso há 30 h (limite 30 h) EVIDÊNCIA: D:\ms-energy\video → [20261231_185125_32ca.md](20261231_185125_32ca.md)
+- 2026-12-31 22:04 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): Facebook Assist-IA Investimentos: 0 Reels hoje EVIDÊNCIA: logs\facebook_paginas.j → [20261231_220100_d9e2.md](20261231_220100_d9e2.md)
+- 2026-12-31 22:21 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): Facebook Assist-IA Investimentos: 0 Reels hoje EVIDÊNCIA: logs\facebook_paginas.j → [20261231_222124_6cda.md](20261231_222124_6cda.md)
+- 2026-12-31 22:41 | pergunta | OK | ALARME DA VIGILÂNCIA (medidor sem IA): Facebook Assist-IA Investimentos: 0 Reels hoje EVIDÊNCIA: logs\facebook_paginas.j → [20261231_224121_cf3c.md](20261231_224121_cf3c.md)
