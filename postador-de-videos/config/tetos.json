@@ -2364,7 +2364,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-31T01:07:58",
     "ultimo_sinal": {
-     "em": "2027-01-01T18:34:27",
+     "em": "2027-01-02T00:35:52",
      "tipo": "sessao_expirada",
      "maquina": "pc1"
     },
@@ -2454,7 +2454,7 @@
     "desde": "2026-10-29T23:08:42",
     "ultimo_degrau": "2026-10-29T23:08:42",
     "ultimo_sinal": {
-     "em": "2027-01-01T00:58:06",
+     "em": "2027-01-02T00:35:28",
      "tipo": "sessao_expirada",
      "maquina": "?"
     },
@@ -4667,7 +4667,7 @@
    "desde": "2026-10-29T22:09:34",
    "ultimo_degrau": "2026-10-29T22:09:34",
    "ultimo_sinal": {
-    "em": "2027-01-01T18:34:27",
+    "em": "2027-01-02T00:35:52",
     "tipo": "sessao_expirada",
     "conta": "solarmundo195"
    },
