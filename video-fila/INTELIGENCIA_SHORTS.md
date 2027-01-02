@@ -1,28 +1,28 @@
-# Inteligência dos Shorts — 01/01/2027 05:40
+# Inteligência dos Shorts — 02/01/2027 05:40
 
-3834 Shorts de parceiro com 48 h+ (Studio). Gerado por `video-fila/inteligencia_ajustada.py` (tarefa FocoShorts, 05:40).
+3871 Shorts de parceiro com 48 h+ (Studio). Gerado por `video-fila/inteligencia_ajustada.py` (tarefa FocoShorts, 05:40).
 
 ## Horário nobre (21-23 h de Brasília) x resto do dia — mediana de views no MESMO canal
 
 | Canal | Noite | n | Resto | n | Noite ÷ resto |
 |---|---|---|---|---|---|
-| filmenoturno | 2 | 99 | 22 | 100 | 0.1x |
-| fiodameada | 1 | 81 | 357 | 75 | 0.0x |
+| filmenoturno | 2 | 101 | 22 | 100 | 0.1x |
+| fiodameada | 1 | 83 | 357 | 75 | 0.0x |
 | inovareq8l | 273 | 80 | 179 | 241 | 1.5x |
-| vendasqueescalam | 43 | 77 | 2 | 27 | 14.7x |
-| historiasemframes | 1 | 75 | 342 | 125 | 0.0x |
-| cenareact | 1 | 73 | 394 | 137 | 0.0x |
-| curiosidadesnoturnas | 1 | 70 | 1 | 94 | 1.0x |
-| empresariointeligenteia | 20 | 69 | 3 | 32 | 5.2x |
-| assistiainvestimentos | 1 | 66 | 3 | 129 | 0.5x |
-| leielucro | 47 | 61 | 2 | 84 | 13.7x |
-| imovelemfoco | 49 | 58 | 2 | 36 | 20.0x |
-| inovaremanhwabr | 1000 | 56 | 658 | 288 | 1.5x |
-| clinicalucrativaia | 102 | 56 | 4 | 79 | 20.5x |
+| vendasqueescalam | 43 | 79 | 2 | 27 | 14.7x |
+| historiasemframes | 1 | 77 | 316 | 126 | 0.0x |
+| cenareact | 1 | 75 | 394 | 137 | 0.0x |
+| curiosidadesnoturnas | 1 | 72 | 1 | 94 | 1.0x |
+| empresariointeligenteia | 20 | 71 | 3 | 33 | 5.2x |
+| assistiainvestimentos | 1 | 68 | 3 | 129 | 0.5x |
+| leielucro | 40 | 62 | 2 | 84 | 13.8x |
+| imovelemfoco | 49 | 60 | 2 | 36 | 20.0x |
+| clinicalucrativaia | 83 | 58 | 4 | 80 | 16.8x |
+| inovaremanhwabr | 1000 | 57 | 620 | 292 | 1.6x |
 | inovareu8b | 970 | 51 | 544 | 181 | 1.8x |
-| forjareact | 0 | 46 | 0 | 50 | 1.0x |
-| animenoturno | 776 | 40 | 26 | 144 | 28.8x |
-| fatochocante | 0 | 28 | 0 | 16 | 0.7x |
+| forjareact | 0 | 47 | 0 | 50 | 1.0x |
+| animenoturno | 690 | 41 | 23 | 149 | 28.8x |
+| fatochocante | 0 | 29 | 0 | 16 | 0.7x |
 | gamenoturno | 284 | 26 | 7 | 46 | 35.6x |
 | bichonoturno | 1259 | 23 | 11 | 72 | 105.0x |
 | esportenoturno | 1292 | 22 | 1216 | 97 | 1.1x |
@@ -38,13 +38,13 @@
 
 ## Fontes (nota sem o efeito do horário; 1,00 = normal do canal)
 
-Melhores: richan 2.22 (22), xiuliamelo 2.14 (65), exploramundofc 2.13 (8), Traíras em Ação 1.91 (4), gplottwist09 1.75 (10), digofatos 1.67 (14), avidamaravilha 1.56 (6), kaiquebelgames 1.55 (11), fatoviralof 1.54 (31), O Verdadeiro Amazonas 1.53 (4), oalfredo 1.5 (26), sobanalisee 1.49 (27)
+Melhores: richan 2.22 (22), xiuliamelo 2.16 (65), exploramundofc 2.13 (8), gplottwist09 1.75 (10), Traíras em Ação 1.62 (5), digofatos 1.59 (14), avidamaravilha 1.56 (6), kaiquebelgames 1.56 (11), O Verdadeiro Amazonas 1.56 (4), fatoviralof 1.52 (31), levisaosensei 1.51 (33), oalfredo 1.5 (26)
 
-Piores: RecapandoManhwa 0.4 (43), spotniks 0.4 (8), entendenciabr 0.42 (23), nucleotech_ofc 0.44 (24), FocanaHistória 0.44 (4), conspiracoessecretas 0.45 (18), grananerd-k3r 0.46 (44), Black RJ - Futebol BR 0.46 (4), king_chan01 0.5 (24), ddedits5 0.5 (4), fabioindaia2006 0.52 (13), coldfusion 0.52 (5)
+Piores: RecapandoManhwa 0.4 (43), spotniks 0.4 (8), entendenciabr 0.42 (23), nucleotech_ofc 0.44 (24), FocanaHistória 0.45 (4), grananerd-k3r 0.46 (44), Black RJ - Futebol BR 0.46 (4), conspiracoessecretas 0.47 (19), king_chan01 0.5 (24), ddedits5 0.5 (4), fabioindaia2006 0.52 (13), coldfusion 0.53 (5)
 
 ## Narradores (log2 da razão ajustada; 0 = normal, +1 = dobro, -1 = metade; entre parênteses, vídeos)
 
-Melhores: ilulu_kobayashi_san_dragon_maid +1.13 (12), jett_valorant +0.97 (11), mei_overwatch +0.87 (17), quico +0.72 (5), pato_donald +0.60 (7), julius +0.54 (107), d_va_overwatch +0.43 (8)
+Melhores: ilulu_kobayashi_san_dragon_maid +1.13 (12), jett_valorant +0.97 (11), mei_overwatch +0.92 (17), pato_donald +0.80 (8), quico +0.74 (5), julius +0.56 (107), ashley_graham_re4_remake +0.44 (15)
 
-Piores: wolverine_bardavid -1.33 (5), mc_melody_brazilian_singer_v2_500 -1.10 (15), faustao -0.75 (5), sukuna -0.74 (5), chico_selton -0.67 (14), bulma -0.67 (6), saitama -0.61 (5)
+Piores: wolverine_bardavid -1.33 (5), mc_melody_brazilian_singer_v2_500 -1.10 (15), sukuna -0.70 (5), bulma -0.67 (6), chico_selton -0.66 (14), saitama -0.60 (5), faustao -0.60 (7)
 

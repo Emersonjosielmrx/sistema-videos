@@ -1264,9 +1264,9 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-11-06T02:07:56",
     "ultimo_sinal": {
-     "em": "2026-12-03T15:23:24",
-     "tipo": "saude_morto",
-     "maquina": "sti"
+     "em": "2027-01-02T06:37:44",
+     "tipo": "sessao_expirada",
+     "maquina": "?"
     },
     "historico": [
      {
@@ -1574,9 +1574,9 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-29T22:09:34",
     "ultimo_sinal": {
-     "em": "2026-11-23T14:53:09",
-     "tipo": "saude_morto",
-     "maquina": "desktop"
+     "em": "2027-01-02T05:19:29",
+     "tipo": "sessao_expirada",
+     "maquina": "?"
     },
     "historico": [
      {
@@ -1849,7 +1849,7 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-12-13T03:07:57",
     "ultimo_sinal": {
-     "em": "2027-01-01T09:39:01",
+     "em": "2027-01-02T05:19:29",
      "tipo": "sessao_expirada",
      "maquina": "?"
     },
@@ -2364,9 +2364,9 @@
     "desde": "2026-10-29T22:09:34",
     "ultimo_degrau": "2026-10-31T01:07:58",
     "ultimo_sinal": {
-     "em": "2027-01-02T00:35:52",
+     "em": "2027-01-02T06:37:44",
      "tipo": "sessao_expirada",
-     "maquina": "pc1"
+     "maquina": "?"
     },
     "historico": [
      {
@@ -4667,9 +4667,9 @@
    "desde": "2026-10-29T22:09:34",
    "ultimo_degrau": "2026-10-29T22:09:34",
    "ultimo_sinal": {
-    "em": "2027-01-02T00:35:52",
+    "em": "2027-01-02T06:37:44",
     "tipo": "sessao_expirada",
-    "conta": "solarmundo195"
+    "conta": "gameoftroneskingsroadbrasil"
    },
    "historico": [
     {

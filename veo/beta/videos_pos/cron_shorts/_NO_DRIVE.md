@@ -715,3 +715,4 @@ Trazer de volta: `D:\tools\rclone.exe copyto "<no Drive>" "<esta pasta>\<arquivo
 | 2026-12-31 05:10 | alienigenas_20261211_231737.mp4 | 9.5 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/alienigenas_20261211_231737.mp4` |
 | 2026-12-31 05:10 | aulas_ia_20261211_234844.mp4 | 8.0 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/aulas_ia_20261211_234844.mp4` |
 | 2026-12-31 05:10 | danca_e_musica__20261229_161941.mp4 | 11.6 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/danca_e_musica__20261229_161941.mp4` |
+| 2027-01-02 05:10 | danca_e_musica__20261231_211658.mp4 | 12.3 | V2 | `manhwa-drive:videos-backup/veo/postados_pc1/videos_pos/cron_shorts/danca_e_musica__20261231_211658.mp4` |

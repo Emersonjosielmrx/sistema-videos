@@ -165,7 +165,7 @@ def escrever_lista(est):
     for i, (cid, c) in enumerate(bons[:60], 1):
         a = max(c["achados"], key=lambda a: a.get("views") or 0)
         linhas.append(f"| {i} | {nota(c)} | {c['nome'][:30]} | {len(c['achados'])} | {a.get('views') or '?'} | "
-                      f"{a['parecido_com'][:50]} ({int(a['nossas_views'] if isinstance(a['nossas_views'], (int, float)) else float(a['nossas_views']))} views em {a['nosso_canal']}) | "
+                      f"{a['parecido_com'][:50]} ({int(a.get('nossas_views', 0) if isinstance(a.get('nossas_views', 0), (int, float)) else float(a.get('nossas_views', 0) or 0))} views em {a.get('nosso_canal', '?')}) | "
                       f"{a['tipo']} | {c['url']} |")
     LISTA.write_text("\n".join(linhas) + "\n", encoding="utf-8")
 

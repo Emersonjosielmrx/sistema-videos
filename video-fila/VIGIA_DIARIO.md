@@ -1974,3 +1974,9 @@ otificar_telegram.py para pular entradas com publish_at sem fuso.
 ## 20261229_0235 — carrossel_globo: limite de 50 min no insistir (pelo painel)
 - Motivo / O que fiz (arquivos) / Como conferi / Como desfazer: GloboSolar_Carrossel terminava com erro 267014 (limite de 1h da tarefa). CAUSA: carrossel_advance.py:488 função insistir com ate_min=210 (3,5h padrão) > 1h da tarefa. Log 28/12 11:20-14:41 tentou 3h20 até o Agendador matar. MUDANÇA: carrossel_globo.py:118 acrescentei ate_min=50 (50 min < 60 min da tarefa). Compilou OK. botão "Desfazer" no painel (pedido 20261229_023500_de9c)
 - Estado: RESOLVIDO
+
+## 20270102_0414 — BuscarFontesCampeas: KeyError 'nossas_views' corrigido (pelo painel)
+- Motivo / O que fiz (arquivos): buscar_fontes_campeas.py:168 — trocado acesso direto a['nossas_views'] por a.get('nossas_views', 0) com fallback. Achados antigos no estado fontes_candidatas.json não tinham essa chave, causando KeyError ao escrever FONTES_PARA_AUTORIZAR.md.
+- Como conferi: python buscar_fontes_campeas.py --buscas 1 rodou sem erro (saída: "02/01 04:15 buscas=1 canais novos=9 total=3646").
+- Como desfazer: botão "Desfazer" no painel (pedido 20270102_041452_b361)
+- Estado: RESOLVIDO

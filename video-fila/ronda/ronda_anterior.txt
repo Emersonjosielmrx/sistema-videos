@@ -1,31 +1,26 @@
-RONDA AUTOMATICA 02/01 02:20 (PC1)
+RONDA AUTOMATICA 02/01 06:20 (PC1)
 ########## PC1
-RONDA PC1 02/01 02:20
-[MAQUINA] D livre 0 GB | C livre 15,4 GB | RAM livre 7,7 GB | commit 26,2 GB | CPU 50%
+RONDA PC1 02/01 06:20
+[MAQUINA] D livre 0,5 GB | C livre 15,8 GB | RAM livre 7,5 GB | commit 26,9 GB | CPU 81%
   !! DISCO D QUASE CHEIO (preparo de celular para abaixo de 3 GB)
 [POSTAGEM] ligada
-[TAREFAS COM ERRO] 21
+[TAREFAS COM ERRO] 16
   - AdvanceSolar_Carrossel (0x41306, 01 22:00)
-  - BackupDriveVideos (0x1, 02 01:40)
-  - BuscarFontesCampeas (0x1, 01 06:10)
-  - CofreChecar (0x1, 01 05:37)
-  - ComentariosProducao (0x1, 02 00:52)
-  - DecisorAB (0x1, 01 06:20)
-  - EmpresasPastas_Vigia (0x1, 02 01:50)
+  - CofreChecar (0x1, 02 05:37)
+  - ControladorVideos (0x1, 02 06:10)
   - GloboSolar_Reel (0x41306, 01 21:20)
-  - ManhwaReact-Comentarios (0x78, 02 01:54)
-  - MSEnergy_VigiaClientes (0x1, 02 02:15)
-  - NotificarTelegram (0x1, 02 02:19)
-  - PainelCanais (0x1, 02 00:30)
-  - PainelClientes_Coletar (0x1, 02 02:02)
+  - GuardaEstado (0x1, 02 06:13)
+  - ManhwaReact-Comentarios (0x1, 02 05:54)
+  - MSEnergy_VigiaClientes (0x1, 02 06:15)
+  - NSN_Saude (0x1, 02 06:13)
+  - PainelCanais (0x1, 02 03:30)
   - ReacoesColheita (0x78, 02 01:30)
-  - RecapPostarLongos (0x1, 02 02:10)
-  - ShortsNoITAU (0x1, 02 02:11)
-  - ShortsNoSTI (0x1, 02 02:16)
+  - RecapPostarLongos (0x1, 02 06:10)
+  - SincronizarPoolKaggle (0x1, 02 06:10)
   - TikTokRodadaExtra (0x1, 01 19:35)
-  - TrechosNoite (0x1, 01 03:20)
-  - TrocaPythonVerificar (0x1, 02 02:17)
-  - WebshareSaude (0x1, 01 23:48)
+  - TrechosNoite (0x1, 02 03:20)
+  - TrocaPythonVerificar (0x1, 02 06:17)
+  - VigiaVideos (0x1, 02 06:15)
 [LACOS] todos vivos
 [PONTES KAGGLE/COLAB] 71 portas abertas
 [CELULARES adb] 0 conectados (esperado 5: A2 G20 A3 S20 S20U): 
@@ -33,60 +28,46 @@ RONDA PC1 02/01 02:20
   - tarefa AdvanceSolar_Reel DESLIGADA
   - tarefa AdvanceSolar_Carrossel terminou com erro 267014
   - tarefa GloboSolar_Reel terminou com erro 267014
-  - tiktok: 3 posts até 02:10, normal ~28
-  - facebook: mesmo erro 27x em 6 h
-  - facebook: mesmo erro 11x em 6 h
-  - facebook: mesmo erro 9x em 6 h
-  - Carrossel Advance Solar: sem sucesso há 688 h (limite 30 h)
-  - Carrossel Globo Solar: sem sucesso há 603 h (limite 30 h)
-  - Reel Advance Solar: sem sucesso há 686 h (limite 30 h)
-  - Reel Globo Solar: sem sucesso há 561 h (limite 30 h)
-  - MS Energy TikTok: sem sucesso há 62 h (limite 30 h)
+  - Carrossel Advance Solar: sem sucesso há 692 h (limite 30 h)
+  - Carrossel Globo Solar: sem sucesso há 607 h (limite 30 h)
+  - Reel Advance Solar: sem sucesso há 690 h (limite 30 h)
+  - Reel Globo Solar: sem sucesso há 565 h (limite 30 h)
+  - MS Energy TikTok: sem sucesso há 66 h (limite 30 h)
   - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
   - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
   - celulares: 5 celulares fora do adb
   - [ronda] TAREFAS COM ERRO: AdvanceSolar_Carrossel (0x41306, 01 22:00)
-  - [ronda] TAREFAS COM ERRO: BackupDriveVideos (0x1, 02 00:40)
   - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 01 06:10)
-  - [ronda] TAREFAS COM ERRO: ClaudeCodeVideo (0x78, 02 01:00)
-  - [ronda] TAREFAS COM ERRO: ComentariosProducao (0x1, 02 00:52)
-  - [ronda] TAREFAS COM ERRO: ControladorVideos (0x1, 02 01:10)
   - [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 01 06:20)
-  - [ronda] TAREFAS COM ERRO: DescartarSegurados (0x1, 01 23:47)
-  - [ronda] TAREFAS COM ERRO: EngenhariaReversaMedir (0x1, 02 00:56)
   - [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 01 21:20)
-  - [ronda] TAREFAS COM ERRO: GuardaEstado (0x1, 02 01:13)
-  - [ronda] TAREFAS COM ERRO: ManhwaReact-Comentarios (0x78, 02 00:54)
-  - [ronda] TAREFAS COM ERRO: NSN_Saude (0x1, 02 01:13)
-  - [ronda] TAREFAS COM ERRO: PainelCanais (0x1, 02 00:30)
-  - [ronda] TAREFAS COM ERRO: PainelClientes_Coletar (0x1, 02 01:02)
-  - [ronda] TAREFAS COM ERRO: ShortsNoITAU (0x1, 02 01:11)
+  - [ronda] TAREFAS COM ERRO: ManhwaReact-Comentarios (0x1, 02 04:54)
+  - [ronda] TAREFAS COM ERRO: PainelCanais (0x1, 02 03:30)
+  - [ronda] TAREFAS COM ERRO: ReacoesColheita (0x78, 02 01:30)
   - [ronda] TAREFAS COM ERRO: TikTokRodadaExtra (0x1, 01 19:35)
-  - [ronda] TAREFAS COM ERRO: TrechosNoite (0x1, 01 03:20)
-  - [ronda] TAREFAS COM ERRO: TrocaPythonVerificar (0x1, 02 01:17)
-  - [ronda] TAREFAS COM ERRO: VigiaCelularesIA (0x1, 01 22:35)
+  - [ronda] TAREFAS COM ERRO: TrechosNoite (0x1, 02 03:20)
+  - [ronda] TAREFAS COM ERRO: TrocaPythonVerificar (0x1, 02 05:17)
   - [ronda] TAREFAS COM ERRO: WebshareSaude (0x1, 01 23:48)
-  - [ronda] PRODUCAO DE VIDEO: !! produtos parado ha 34 h (limite 30 h)
-  - [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 437 h (limite 30 h)
+  - [ronda] PRODUCAO DE VIDEO: !! produtos parado ha 38 h (limite 30 h)
+  - [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 441 h (limite 30 h)
   - [ronda] asusx: [asusx] !! FORA
   - [ronda] hp: !! servicos falhos: systemd-coredump@4-1306338-0.service systemd-coredump@6-1681366-0.service systemd-coredump@8-1885124-0.service
   - [ronda] sti: !! DISCO ACIMA DE 85% (85%)
   - [ronda] x200ma: [x200ma] !! FORA
-[RELATORIOS VELHOS] Diario supervisor (63 h), Estado fila Facebook (18 h)
-[ANUNCIOS REMOTION] ultimo: msenergycap_20270102_000047 (0,3 h atras)
-[LOGS COM TRACEBACK no fim do log (mexidos na ultima hora)] fb_painel.log (8), fb_vigia_cron.log (3), tiktok_20270102.log (2), gemini_aprendiz.log (2), parceiro_postar.log (2), parceiro_postar_auto.log (1), gerar_diario.log (2), vigia_clientes.log (6), vigia_pastas.log (5), backup_drive.log (7), lote_noturno.log (1), rede_20270102.log (3), rede_comentarios.log (4)
+[RELATORIOS VELHOS] Diario supervisor (67 h), Estado fila Facebook (22 h)
+[ANUNCIOS REMOTION] ultimo: advance_novoestrela_20270102_052046 (0,5 h atras)
+[LOGS COM TRACEBACK no fim do log (mexidos na ultima hora)] fb_painel.log (3), fb_vigia_cron.log (3), produto_videos.log (3), tiktok_20270102.log (1), buscar_fontes_campeas.log (12), gemini_aprendiz.log (2), vigia_clientes.log (6), vigia_pastas.log (4), backup_drive.log (6), rede_20270102.log (4), rede_comentarios.log (3)
 [FACEBOOK] pontes: 18558 ok, 18569 ok / travas de PID morto: 0 / bloqueios 368 em 2h: 0
 [CELULARES] posts PRONTO hoje: 0 / ultimo: 17/12 18:58:15 20261219_2105_A3_el2054: PRONTO 
-[SUPERVISOR] Shorts parceiro AGENDADO hoje: 8 / TikTok OK hoje: 10
+[SUPERVISOR] Shorts parceiro AGENDADO hoje: 69 / TikTok OK hoje: 47
 [INSTAGRAM] OK hoje: 0 / falhas de link publico (uguu/litterbox): 0 / ultimo OK: nenhum
 [TAREFAS ATRASADAS] nenhuma
 [INVENTARIO] 291 tarefas / novas: 0 / sumiram: 0
 [HANDOFFS 24h no PC1] 
-[VIEWS 24h x 24h antes] 24 canais medidos | coleta de 0 h atras | subiram: inovare manhwa br 1652->3360
-[KAGGLE] GPUs curto 0/46 | longo 0/11 | reserva na meta 2/21 | balanco de 0.2 h atras | canais sem estoque: 4
+[VIEWS 24h x 24h antes] 24 canais medidos | coleta de 1 h atras
+[KAGGLE] GPUs curto 0/46 | longo 0/11 | reserva na meta 3/21 | balanco de 0.2 h atras | canais sem estoque: 4
   !! NENHUMA GPU do Kaggle rodando
 [ESTADO] arquivos .json de controle conferidos em 15 pastas | vazios/quebrados: 1
-  !! ESTADO QUEBRADO (pode travar o projeto; restaurar de .bak/.anterior): D:\video-fila\estado\liberar_ram.json (0 byte)
+  !! ESTADO QUEBRADO (pode travar o projeto; restaurar de .bak/.anterior): D:\video-fila\estado\vigia_estado.json (0 byte)
 [CATALOGO] 41 projetos (ativo 32, parado 4, parcial 4, teste 1) | 221 tarefas com dono | 24 avulsas | sem dono: 32 | avisos: 33
   !! AVISO catalogo: projeto vozes: pasta sumiu D:\tmp\xtts88
   !! AVISO catalogo: TAREFA SEM DONO no catalogo (ligada): AbrirAdvance_tmp
@@ -113,40 +94,40 @@ RONDA PC1 02/01 02:20
   !! AVISO catalogo: TAREFA SEM DONO no catalogo (ligada): LongoHibrido_Noite
   !! AVISO catalogo: TAREFA SEM DONO no catalogo (ligada): MoverCelPostadosDrive_02dez
   !! AVISO catalogo: TAREFA SEM DONO no catalogo (desligada): MusicasRVC
-[PRODUCAO DE VIDEO] (do catalogo) ok: parceiro 0h, anuncios 4h, empresas 1h, ia-midia 4h
-  !! produtos parado ha 35 h (limite 30 h)
-  !! manhwa-react parado ha 438 h (limite 30 h)
-  !! celulares parado ha 42 h (limite 8 h)
-[UNIFICACAO] 7 dia(s) de uso real, 99737 processos | vivos reais 1157 | mortos candidatos 2220 | python: PRONTA para trocar 4, falta no principal 1, ja no principal 93, sem uso registrado ainda 78, so manual 2
+[PRODUCAO DE VIDEO] (do catalogo) ok: parceiro 0h, anuncios 8h, empresas 0h, ia-midia 8h
+  !! produtos parado ha 39 h (limite 30 h)
+  !! manhwa-react parado ha 442 h (limite 30 h)
+  !! celulares parado ha 46 h (limite 8 h)
+[UNIFICACAO] 7 dia(s) de uso real, 102242 processos | vivos reais 1159 | mortos candidatos 2220 | python: PRONTA para trocar 4, falta no principal 1, ja no principal 93, sem uso registrado ainda 78, so manual 2
 [O QUE ESTA SEGURADO] PROJETO 1, CANAL 23 (python D:\sistema\catalogo\motivos.py)
 [MAQUINAS] 23 na lista unica | ssh config desta maquina: 22 conferidas | diferentes: 0
 ########## NOTEBOOKS
 [asusx] !! FORA
-[hp] disco 41% | carga 0.60 | ram livre 5631 MB | ligado desde 2026-12-19 08:13:56
+[hp] disco 41% | carga 0.01 | ram livre 5939 MB | ligado desde 2026-12-19 08:13:56
   !! servicos falhos: systemd-coredump@4-1306338-0.service systemd-coredump@6-1681366-0.service systemd-coredump@8-1885124-0.service 
-  temperatura max 59 C
-[sti] disco 85% | carga 0.22 | ram livre 6532 MB | ligado desde 2026-12-29 08:55:17
+  temperatura max 57 C
+[sti] disco 85% | carga 2.25 | ram livre 6569 MB | ligado desde 2026-12-29 08:55:17
   !! DISCO ACIMA DE 85% (85%)
-  temperatura max 52 C
-[x200ma] !! FORA
-[itau] disco 42% | carga 0.03 | ram livre 10207 MB | ligado desde 2026-12-30 11:41:18
   temperatura max 55 C
+[x200ma] !! FORA
+[itau] disco 42% | carga 1.32 | ram livre 10601 MB | ligado desde 2026-12-30 11:41:18
+  temperatura max 61 C
 [asus] !! FORA
 ########## VPS
-[hermes-prod] disco 70% | ram livre 5517 MB
+[hermes-prod] disco 80% | ram livre 5545 MB
   !! backup_v2.log: [backup] ERRO: container infra_postgres não encontrado
-[hermes-staging] disco 36% | ram livre 16889 MB
-  !! container parou recente: evo3_evolution.1.xlauh32qckd03psf8hz6wydkk Exited (137) 2 hours ago
-  !! container parou recente: evo3_evolution.1.c4h8s2vo43kfg4zqis8909oqd Exited (137) 8 hours ago
-  !! container parou recente: evo3_evolution.1.i8uz54joolcdx42tji8t9mloo Exited (137) 14 hours ago
-  !! container parou recente: evo3_evolution.1.1z6ccj0exenbqy8ibmo5q6ur4 Exited (137) 20 hours ago
-  !! container parou recente: zap3d-coleta Exited (0) 39 hours ago
-[hermes-bloqueio] disco 89% | ram livre 7097 MB
+[hermes-staging] disco 36% | ram livre 16922 MB
+  !! container parou recente: evo3_evolution.1.jqxtc1guxn7kzl3uifnzvo0sv Exited (137) 20 minutes ago
+  !! container parou recente: evo3_evolution.1.xlauh32qckd03psf8hz6wydkk Exited (137) 6 hours ago
+  !! container parou recente: evo3_evolution.1.c4h8s2vo43kfg4zqis8909oqd Exited (137) 12 hours ago
+  !! container parou recente: evo3_evolution.1.i8uz54joolcdx42tji8t9mloo Exited (137) 18 hours ago
+  !! container parou recente: zap3d-coleta Exited (0) 43 hours ago
+[hermes-bloqueio] disco 89% | ram livre 6666 MB
   !! VPS hermes-bloqueio DISCO ACIMA DE 85% (89%)
 ########## CELULARES
 [s20] !! sem ssh
-[s20ultra] ok | bateria 100% FULL | 34.6 C
-[a2] ok | bateria 100% FULL | 34.2 C
+[s20ultra] ok | bateria 100% FULL | 35.5 C
+[a2] ok | bateria 100% FULL | 34.1 C
 [a3] !! sem ssh
 [g20] !! sem ssh
 ########## OMARCHY (creditos das IAs, vigias, chats - gravado pela Omarchy)
@@ -211,4 +192,4 @@ RONDA PC1 02/01 02:20
    dona: oi
    chat: Oi! Como posso ajudar?
 (omarchy.txt gravado 28/11 13:47)
-  !! parte da Omarchy velha ha 49712 min (Omarchy desligada ou timer ronda-omarchy parado)
+  !! parte da Omarchy velha ha 49952 min (Omarchy desligada ou timer ronda-omarchy parado)
