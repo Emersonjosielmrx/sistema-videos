@@ -5684,3 +5684,67 @@ Não mexido: `assets\overlays\elemental`, `mascote_mov`, `memes_img`, `_download
   - transformacao_20261211_140729_intro.mp4
   - transformacao_20261211_140729_prop.mp4
   - transformacao_20261211_140729_punch.mp4
+
+## 2027-01-01 17:10 — 304 MB movidos
+
+- **D:\veo\beta\pos_producao\tmp\_montar_final** -> `manhwa-drive:veo_backups/render_tmp` (304 MB) — 60 arquivos:
+  - alucinaai_20261215_010119_final.mp4
+  - alucinaai_20261215_010119_imp.mp4
+  - alucinaai_20261215_010119_intro.mp4
+  - alucinaai_20261215_010119_prop.mp4
+  - alucinaai_20261215_010119_punch.mp4
+  - alucinaai_20261215_045956_final.mp4
+  - alucinaai_20261215_045956_imp.mp4
+  - alucinaai_20261215_045956_intro.mp4
+  - alucinaai_20261215_045956_prop.mp4
+  - alucinaai_20261215_045956_punch.mp4
+  - cerebro_digital_20261214_192551_final.mp4
+  - cerebro_digital_20261214_192551_imp.mp4
+  - cerebro_digital_20261214_192551_intro.mp4
+  - cerebro_digital_20261214_192551_prop.mp4
+  - cerebro_digital_20261214_192551_punch.mp4
+  - corpo_humano_20261214_190050_final.mp4
+  - corpo_humano_20261214_190050_imp.mp4
+  - corpo_humano_20261214_190050_intro.mp4
+  - corpo_humano_20261214_190050_prop.mp4
+  - corpo_humano_20261214_190050_punch.mp4
+  - humor_de_ia_20261212_132918_final.mp4
+  - humor_de_ia_20261212_132918_imp.mp4
+  - humor_de_ia_20261212_132918_intro.mp4
+  - humor_de_ia_20261212_132918_prop.mp4
+  - humor_de_ia_20261212_132918_punch.mp4
+  - humor_de_ia_20261212_135819_final.mp4
+  - humor_de_ia_20261212_135819_imp.mp4
+  - humor_de_ia_20261212_135819_intro.mp4
+  - humor_de_ia_20261212_135819_prop.mp4
+  - humor_de_ia_20261212_135819_punch.mp4
+  - motivacao_ia_20261212_085925_final.mp4
+  - motivacao_ia_20261212_085925_imp.mp4
+  - motivacao_ia_20261212_085925_intro.mp4
+  - motivacao_ia_20261212_085925_prop.mp4
+  - motivacao_ia_20261212_085925_punch.mp4
+  - motivacao_ia_20261212_110532_final.mp4
+  - motivacao_ia_20261212_110532_imp.mp4
+  - motivacao_ia_20261212_110532_intro.mp4
+  - motivacao_ia_20261212_110532_prop.mp4
+  - motivacao_ia_20261212_110532_punch.mp4
+  - motivacao_ia_20261214_191531_final.mp4
+  - motivacao_ia_20261214_191531_imp.mp4
+  - motivacao_ia_20261214_191531_intro.mp4
+  - motivacao_ia_20261214_191531_prop.mp4
+  - motivacao_ia_20261214_191531_punch.mp4
+  - recordes_mundia_20261215_124804_final.mp4
+  - recordes_mundia_20261215_124804_imp.mp4
+  - recordes_mundia_20261215_124804_intro.mp4
+  - recordes_mundia_20261215_124804_prop.mp4
+  - recordes_mundia_20261215_124804_punch.mp4
+  - robos_desastrad_20261215_121118_final.mp4
+  - robos_desastrad_20261215_121118_imp.mp4
+  - robos_desastrad_20261215_121118_intro.mp4
+  - robos_desastrad_20261215_121118_prop.mp4
+  - robos_desastrad_20261215_121118_punch.mp4
+  - stand-up_ia_20261212_120711_final.mp4
+  - stand-up_ia_20261212_120711_imp.mp4
+  - stand-up_ia_20261212_120711_intro.mp4
+  - stand-up_ia_20261212_120711_prop.mp4
+  - stand-up_ia_20261212_120711_punch.mp4

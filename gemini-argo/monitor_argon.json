@@ -3,11 +3,11 @@
   "previsao_avisada": null,
   "teste_falhou_em": null,
   "leitura": {
-    "em": "2027-01-01T15:54:57",
+    "em": "2027-01-02T00:04:57",
     "contas": 29,
-    "prontas": 4,
+    "prontas": 1,
     "voltas": [],
     "exata": false,
-    "cookies_mortos": 25
+    "cookies_mortos": 28
   }
 }

@@ -1,37 +1,51 @@
-# Vigilância 24 h — 2027-01-01T15:50:58
+# Vigilância 24 h — 2027-01-01T23:31:08
 
 (gerado por vigilancia.py; detalhe em estado\vigilancia_casos.jsonl)
 
-## Alarmes desta volta (26)
+## Alarmes desta volta (41)
 - tarefa AdvanceSolar_Reel DESLIGADA
 - tarefa GloboSolar_Reel terminou com erro 267014
 - facebook: mesmo erro 27x em 6 h
-- facebook: mesmo erro 11x em 6 h
 - facebook: mesmo erro 9x em 6 h
-- Carrossel Advance Solar: sem sucesso há 678 h (limite 30 h)
-- Carrossel Globo Solar: sem sucesso há 593 h (limite 30 h)
-- Reel Advance Solar: sem sucesso há 676 h (limite 30 h)
-- Reel Globo Solar: sem sucesso há 551 h (limite 30 h)
-- MS Energy TikTok: sem sucesso há 52 h (limite 30 h)
+- facebook: mesmo erro 7x em 6 h
+- Facebook Assist-IA Investimentos: 0 Reels hoje
+- Facebook Inovare Manhwa Hindi: 0 Reels hoje
+- Facebook Inovare Manhwa Thai: 0 Reels hoje
+- Facebook Inovare Manga Indonesia: 0 Reels hoje
+- Carrossel Advance Solar: sem sucesso há 686 h (limite 30 h)
+- Carrossel Globo Solar: sem sucesso há 600 h (limite 30 h)
+- Reel Advance Solar: sem sucesso há 684 h (limite 30 h)
+- Reel Globo Solar: sem sucesso há 558 h (limite 30 h)
+- MS Energy TikTok: sem sucesso há 59 h (limite 30 h)
 - canal codigobilhao3d com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - canal comedianoturna com 0 vídeo agendado e 0 pronto (regra: nenhum canal 1 dia sem postar)
 - celulares: 5 celulares fora do adb
+- [ronda] TAREFAS COM ERRO: BackupDriveVideos (0x1, 01 22:40)
 - [ronda] TAREFAS COM ERRO: BuscarFontesCampeas (0x1, 01 06:10)
-- [ronda] TAREFAS COM ERRO: BuscasOLX (0x1, 01 14:13)
+- [ronda] TAREFAS COM ERRO: ClaudeCodeVideo (0x78, 01 23:00)
+- [ronda] TAREFAS COM ERRO: ControladorVideos (0x1, 01 23:10)
 - [ronda] TAREFAS COM ERRO: DecisorAB (0x1, 01 06:20)
-- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 01 13:20)
-- [ronda] TAREFAS COM ERRO: ManhwaReact-Comentarios (0x1, 01 13:54)
-- [ronda] TAREFAS COM ERRO: NotificarTelegram (0x1, 01 14:19)
-- [ronda] TAREFAS COM ERRO: PainelCanais (0x1, 01 12:30)
+- [ronda] TAREFAS COM ERRO: GloboSolar_Reel (0x41306, 01 21:20)
+- [ronda] TAREFAS COM ERRO: ManhwaReact-Comentarios (0x1, 01 22:54)
+- [ronda] TAREFAS COM ERRO: NSN_ManterCookies (0x1, 01 23:11)
+- [ronda] TAREFAS COM ERRO: PainelCanais (0x1, 01 21:30)
+- [ronda] TAREFAS COM ERRO: SalvarGithub (0x1, 01 20:00)
+- [ronda] TAREFAS COM ERRO: TikTokRodadaExtra (0x1, 01 19:35)
 - [ronda] TAREFAS COM ERRO: TrechosNoite (0x1, 01 03:20)
-- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 426 h (limite 30 h)
+- [ronda] TAREFAS COM ERRO: TrocaPythonVerificar (0x1, 01 23:17)
+- [ronda] TAREFAS COM ERRO: UsoMaquinas (0x1, 01 23:15)
+- [ronda] TAREFAS COM ERRO: VigiaCelularesIA (0x1, 01 22:35)
+- [ronda] TAREFAS COM ERRO: VigiaFlow (0x1, 01 23:10)
+- [ronda] TAREFAS COM ERRO: VigilanciaSistema (0x1, 01 23:10)
+- [ronda] PRODUCAO DE VIDEO: !! empresas parado ha 12 h (limite 12 h)
+- [ronda] PRODUCAO DE VIDEO: !! produtos parado ha 32 h (limite 30 h)
+- [ronda] PRODUCAO DE VIDEO: !! manhwa-react parado ha 435 h (limite 30 h)
 - [ronda] asusx: [asusx] !! FORA
 - [ronda] hp: !! servicos falhos: systemd-coredump@4-1306338-0.service systemd-coredump@6-1681366-0.service systemd-coredump@8-1885124-0.service
 - [ronda] sti: !! DISCO ACIMA DE 85% (85%)
 - [ronda] x200ma: [x200ma] !! FORA
 
-## Casos abertos (153)
-- [revisar] Facebook Invento React: mesmo erro 3x em 6 h (kr/claude-sonnet-4.5)
+## Casos abertos (165)
 - [revisar] [ronda] TAREFAS COM ERRO: ParceiroKaijinre-Postagem (0x1, 06 01:15) (kr/claude-sonnet-4.5)
 - [revisar] [ronda] TAREFAS COM ERRO: PrioridadeVSCode (0x41306, 06 10:12) (kr/claude-sonnet-4.5)
 - [revisar] [ronda] TAREFAS COM ERRO: NotificarTelegram (0x1, 06 15:19) (kr/claude-sonnet-4.5)
@@ -184,10 +198,24 @@
 - [vigia_rodando] [ronda] TAREFAS COM ERRO: EmpresasPastas_Vigia (0x1, 01 11:50) (-)
 - [vigia_rodando] [ronda] TAREFAS COM ERRO: GerenteVideos (0x1, 01 11:53) (-)
 - [vigia_rodando] [ronda] TAREFAS COM ERRO: BuscasOLX (0x1, 01 14:13) (-)
+- [consertar] [ronda] TAREFAS COM ERRO: AnteciparAgendados (0x78, 01 14:52) (-)
+- [consertar] [ronda] TAREFAS COM ERRO: TrocaPythonVerificar (0x1, 01 16:17) (-)
+- [vigia_rodando] [ronda] TAREFAS COM ERRO: VigiaCelularesIA (0x1, 01 16:35) (-)
+- [consertar] [ronda] TAREFAS COM ERRO: RecapPostarLongos (0x1, 01 18:10) (-)
+- [vigia_rodando] [ronda] TAREFAS COM ERRO: Kit3dDiario (0x1, 01 20:00) (-)
+- [consertar] [ronda] TAREFAS COM ERRO: RecapCentralCasa (0x78, 01 20:17) (-)
+- [consertar] [ronda] TAREFAS COM ERRO: SalvarGithub (0x1, 01 20:00) (-)
+- [consertar] [ronda] TAREFAS COM ERRO: TikTokRodadaExtra (0x1, 01 19:35) (-)
+- [consertar] [ronda] TAREFAS COM ERRO: GuardaEstado (0x1, 01 21:13) (-)
+- [consertar] [ronda] ESTADO: !! ESTADO QUEBRADO (pode travar o projeto; restaurar de .bak/.anterior): D:\recapd-ambientes\producao\colab\views_longos.json (0 byte) (-)
+- [vigia_rodando] [ronda] PRODUCAO DE VIDEO: !! produtos parado ha 31 h (limite 30 h) (-)
+- [vigia_rodando] [ronda] TAREFAS COM ERRO: NSN_ManterCookies (0x1, 01 23:11) (-)
+- [vigia_rodando] [ronda] TAREFAS COM ERRO: UsoMaquinas (0x1, 01 23:15) (-)
 
 ## Últimos fechados
+- [dona] solares: 2 posts até 12:30, normal ~5 — gemini/gemini-4-hydrogen / -
+- [dona] Facebook Fio da Meada: 0 Reels hoje — gemini/gemini-4-hydrogen / -
 - [dona] medidor med_saude_solar quebrou — gemini/gemini-4-hydrogen / -
-- [dona] [ronda] TAREFAS COM ERRO: VigiaCelularesIA (0x1, 06 13:35) — gemini/gemini-4-hydrogen / -
 - [dona] tarefa GloboSolar_Carrossel terminou com erro 267014 — gemini/gemini-4-hydrogen / -
 - [dona] Facebook Mundo Que Não Existe: 0 Reels hoje — gemini/gemini-4-hydrogen / -
 - [dona] tiktok: mesmo erro 32x em 6 h — gemini/gemini-4-hydrogen / -
@@ -195,12 +223,11 @@
 - [dona] Facebook Jornal com IA: 0 Reels hoje — gemini/gemini-4-hydrogen / -
 - [dona] Facebook Comédia Noturna: 0 Reels hoje — gemini/gemini-4-hydrogen / -
 - [dona] [ronda] PRODUCAO DE VIDEO: !! anuncios sem nenhum mp4 — gemini/gemini-4-hydrogen / -
-- [dona] Facebook Inovare Manga Indonesia: 0 Reels hoje — gemini/gemini-4-hydrogen / -
-- [dona] Facebook Inovare Manhwa Thai: 0 Reels hoje — gemini-4-argon / -
 - [sem_mudanca] Facebook Alucina AI: 0 Reels hoje — gemini-4-argon / -
 - [dona] Facebook Mentoria com IA: 0 Reels hoje — gemini-4-argon / -
-- [dona] Carrossel Advance Solar: sem sucesso há 30 h (limite 30 h) — gemini-4-argon / -
-- [dona] Reel Advance Solar: sem sucesso há 30 h (limite 30 h) — gemini-4-argon / -
+- [dona] [ronda] TAREFAS COM ERRO: VigiaCelularesIA (0x1, 06 13:35) — gemini/gemini-4-hydrogen / -
+- [dona] Facebook Inovare Manga Indonesia: 0 Reels hoje — gemini/gemini-4-hydrogen / -
+- [dona] Facebook Inovare Manhwa Thai: 0 Reels hoje — gemini-4-argon / -
 
 ## Placar dos consertadores
 - **gemini-4-argon**: 206 casos, nota 1% — capa-longo: 0/5 (voltou 0), reserva-canal: 0/28 (voltou 0), qualidade-longo: 0/1 (voltou 0), producao-cortes: 2/4 (voltou 0), postagem-solares: 0/3 (voltou 0), solar-montagem: 1/1 (voltou 0), postagem-tiktok: 0/6 (voltou 0), sem-sucesso-longos: 0/3 (voltou 0), sem-sucesso-msenergy: 0/6 (voltou 0), postagem-celulares: 0/17 (voltou 0), ronda-tarefa: 0/65 (voltou 0), ronda-producao-de-video: 0/9 (voltou 0), sem-sucesso-cortes: 0/3 (voltou 0), ronda-asusx: 0/7 (voltou 0), ronda-maquinas: 0/2 (voltou 0), ronda-sti: 0/3 (voltou 0), ronda-estado: 0/1 (voltou 0), postagem-facebook: 0/26 (voltou 0), sem-sucesso-claude-code-video: 0/2 (voltou 0), saude-solar: 0/9 (voltou 0), sem-sucesso-postador: 0/1 (voltou 0), vigilancia: 0/2 (voltou 0), ronda-x-ma: 0/1 (voltou 0), ronda-maquina: 0/1 (voltou 0)

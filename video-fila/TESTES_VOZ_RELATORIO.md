@@ -1,14 +1,14 @@
-# Teste gradual de formatos e vozes — 01/01 14:35
+# Teste gradual de formatos e vozes — 01/01 23:35
 
 Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: recapd `bin\anime_testes.py`, config `config\testes_voz.json` (ligado=True, 15% dos Shorts com clone + 15% pros promovidos).
 
-**Controle (solo):** 1635.5 de 3406 Shorts medidos passaram da mediana do canal (taxa 0.48). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
+**Controle (solo):** 1643.5 de 3424 Shorts medidos passaram da mediana do canal (taxa 0.48). Promove com >= 5 medidos e taxa >= solo + 0.1; pausa com taxa <= solo - 0.1 ou 2 áudios ruins.
 
 | Item | Estado | Produzidos | Refeitos solo | Segurados | Postados | Medidos 48 h | Vitórias | Taxa | Views (mediana) | Continuaram (mediana) | Áudio ok/ruim | Falhas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | voz:cintilante_she_ra_flavia_saddy | testando | 60 | 0 | 0 | 53 | 18 | 25.0/53 | 0.47 | 0 | 49% (6) | 59/0 | 0 |
 | voz:moana | testando | 13 | 0 | 0 | 8 | 2 | 24.0/46 | 0.52 | 83 | 61% (1) | 13/0 | 0 |
-| voz:chapolin_colorado | testando | 9 | 0 | 0 | 8 | 6 | 17.5/39 | 0.45 | 2 | 53% (2) | 9/0 | 0 |
+| voz:chapolin_colorado | testando | 9 | 0 | 0 | 8 | 6 | 17.5/40 | 0.44 | 2 | 53% (2) | 9/0 | 0 |
 | formato:chaves_chiquinha | testando | 24 | 0 | 0 | 16 | 5 | 7.5/18 | 0.42 | 0 | 47% (3) | 22/0 | 0 |
 | voz:chamber_valorant | promovido | 2 | 0 | 0 | 1 | 0 | 11.0/16 | 0.67 | - | 36% (1) | 2/0 | 0 |
 | voz:magneto_santa_cruz | testando | 0 | 0 | 0 | 0 | 0 | 5.5/11 | 0.50 | - | - | 0/0 | 0 |
@@ -25,7 +25,7 @@ Gerado pelo vigia `D:\video-fila\avaliar_testes_voz.py` (a cada 3 h). Teste: rec
 | formato:escolinha | testando | 5 | 0 | 0 | 4 | 0 | 3.0/4 | 0.67 | - | 28% (1) | 5/0 | 0 |
 | formato:videocassetadas | testando | 2 | 0 | 0 | 2 | 0 | 1.5/4 | 0.42 | - | - | 2/0 | 0 |
 | voz:anya_forger_e500 | testando | 0 | 0 | 0 | 0 | 0 | 1.0/4 | 0.33 | - | - | 0/0 | 0 |
-| voz:cell | testando | 3 | 0 | 0 | 3 | 1 | 4.0/4 | 0.83 | 1314 | 51% (2) | 3/0 | 0 |
+| voz:cell | testando | 3 | 0 | 0 | 3 | 0 | 4.0/4 | 0.83 | - | 51% (2) | 3/0 | 0 |
 | voz:pato_donald | testando | 3 | 0 | 0 | 3 | 0 | 1.0/4 | 0.33 | - | - | 3/0 | 0 |
 | formato:cameo_interrupcao | testando | 3 | 0 | 0 | 2 | 0 | 1.0/3 | 0.40 | - | - | 2/0 | 0 |
 | formato:chaves_quico | testando | 8 | 0 | 0 | 3 | 1 | 3.0/3 | 0.80 | 1 | 47% (1) | 4/0 | 0 |

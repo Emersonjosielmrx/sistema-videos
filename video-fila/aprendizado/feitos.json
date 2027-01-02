@@ -5093,5 +5093,10 @@
   "em": "2026-12-30T21:36:18",
   "achados": 0,
   "erros": "claude-sonnet: HTTPError HTTP Error 503: Service Unavailable"
+ },
+ "x4EyVhpEw5w_EVERY_ROMANCE_ANIME_to_watch_this_Winter": {
+  "em": "2027-01-01T17:38:02",
+  "achados": 0,
+  "erros": "claude-sonnet: HTTPError HTTP Error 503: Service Unavailable"
  }
 }
